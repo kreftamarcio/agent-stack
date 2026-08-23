@@ -10,7 +10,7 @@
 [![Skills](https://img.shields.io/badge/Skills-305%2B-green)]()
 [![MCP](https://img.shields.io/badge/MCP_Servers-6-orange)]()
 
-*Built by [Marcio Krefta Fontella](https://github.com/kreftamarcio) — AI Engineer, Q1 Digital*
+*Built by [Marcio Krefta Fontella](https://github.com/kreftamarcio) — AI Developer, Q1 Digital*
 
 </div>
 
