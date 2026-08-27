@@ -7,18 +7,18 @@ description: Design portable Delta Lake tables with explicit keys, schema policy
 
 ## Source and license boundary
 
-Base implementation on the open-source Delta Lake specification/project under Apache-2.0. Do not copy Databricks website prose, proprietary examples, UI assets, or restricted materials. Cite links instead.
+Use only the exact upstream Delta Lake source, protocol, or example whose license and version were verified for the intended reuse. Apache-2.0 at the repository level does not grant rights to unrelated third-party assets. Do not copy Databricks website prose, proprietary examples, UI assets, course content, or restricted materials. Cite external references and write the implementation independently when permission is unclear.
 
 ## Workflow
 
-1. Define table purpose, grain, keys, update/delete semantics, readers, retention, and expected volume.
-2. Choose append, overwrite, or `MERGE` from source semantics. Prove merge-source uniqueness before execution.
+1. Define table purpose, grain, keys, update/delete semantics, readers, retention, engine/runtime compatibility, and expected volume.
+2. Choose append, overwrite, or `MERGE` from source semantics. Prove merge-source uniqueness before execution and define deterministic conflict handling.
 3. Enforce schema intentionally; version incompatible changes and test old/new readers.
 4. Partition only from measured pruning and file-layout needs. Avoid high-cardinality partitions and tiny-file creation.
-5. Define compaction, data skipping/clustering strategy, vacuum/retention, and time-travel requirements without deleting files needed by active readers.
+5. Define compaction, data skipping or clustering strategy, retention, and time-travel requirements using features supported by the selected open-source engine/version. Do not delete files required by active readers or recovery policy.
 6. Make streaming checkpoints unique and durable; test replay and duplicate delivery.
-7. Record source lineage, transaction/run identity, code commit, and quality result.
+7. Record source lineage, transaction/run identity, code commit, quality result, and any vendor-specific extension.
 
 ## Verification
 
-Test duplicate source keys, late updates, deletes, schema drift, interrupted writes, replay, concurrent writers, and recovery to a known table version. Keep vendor-only features in a clearly labeled optional adapter.
+Test duplicate source keys, late updates, deletes, schema drift, interrupted writes, replay, concurrent writers, and recovery to a known table version. Keep vendor-only features in a clearly labeled optional adapter and do not present them as portable Delta behavior.
