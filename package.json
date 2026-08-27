@@ -4,13 +4,13 @@
   "private": true,
   "description": "Infraestrutura corporativa de agentes autônomos, MCP servers e skills auditadas da Q1 Digital",
   "scripts": {
-    "lint": "node scripts/validate-skills.mjs",
-    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test",
     "audit:security": "npm audit --audit-level=high"
   },
   "devDependencies": {
-    "typescript": "5.4.5",
-    "zod": "3.23.8"
+    "typescript": "^5.4.5",
+    "zod": "^3.23.8"
   },
   "engines": {
     "node": ">=20.0.0"
