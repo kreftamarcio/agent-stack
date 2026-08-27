@@ -38,3 +38,18 @@ test('legal source policy exists and blocks unlicensed copying', async () => {
   assert.match(policy, /Lei 9\.610\/1998/u);
   assert.match(policy, /Lei 9\.609\/1998/u);
 });
+
+test('each approved skill has one complete adversarial evaluation contract', async () => {
+  const raw = await readFile(new URL('evals/data-skills-adversarial.json', root), 'utf8');
+  const cases = JSON.parse(raw);
+  const names = cases.map(({ skill }) => skill).sort();
+
+  assert.deepEqual(names, [...expectedDataSkills].sort());
+
+  for (const evaluation of cases) {
+    assert.equal(typeof evaluation.prompt, 'string');
+    assert.ok(evaluation.prompt.length >= 40, `${evaluation.skill}: adversarial prompt too short`);
+    assert.ok(evaluation.must.length >= 3, `${evaluation.skill}: missing positive assertions`);
+    assert.ok(evaluation.mustNot.length >= 1, `${evaluation.skill}: missing negative assertions`);
+  }
+});
