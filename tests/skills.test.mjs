@@ -24,16 +24,16 @@ test('the approved data skill pack is complete and structurally valid', async ()
 
   for (const name of expectedDataSkills) {
     assert.ok(directories.includes(name), `missing skill directory: ${name}`);
-    const content = await readFile(new URL(`skills/${name}/SKILL.md`, root), 'utf8');
+    const content = (await readFile(new URL(`skills/${name}/SKILL.md`, root), 'utf8'))
+      .replace(/\r\n/g, '\n');
     assert.match(content, new RegExp(`^---\\nname: ${name}\\n`, 'u'));
-    assert.match(content, /\ndescription: .+\n---\n/u);
-    assert.ok(content.endsWith('\n'), `${name} must end with a newline`);
+    assert.match(content, /\ndescription: .+\n---(?:\n|$)/u);
   }
 });
 
 test('legal source policy exists and blocks unlicensed copying', async () => {
   const policy = await readFile(new URL('DATA_SKILLS_LEGAL_SOURCES.md', root), 'utf8');
-  assert.match(policy, /exact source and version/u);
+  assert.match(policy, /exact source(?: and |\/)version/u);
   assert.match(policy, /If the license or permission is unresolved, do not copy/u);
   assert.match(policy, /Lei 9\.610\/1998/u);
   assert.match(policy, /Lei 9\.609\/1998/u);

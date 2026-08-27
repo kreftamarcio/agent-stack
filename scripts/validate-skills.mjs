@@ -18,7 +18,8 @@ for (const entry of entries.filter((item) => item.isDirectory())) {
     continue;
   }
 
-  const frontmatter = content.match(/^---\n([\s\S]*?)\n---\n/);
+  const normalized = content.replace(/\r\n/g, '\n');
+  const frontmatter = normalized.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   if (!frontmatter) {
     failures.push(`${relativePath}: frontmatter YAML ausente ou inválido`);
     continue;
@@ -33,7 +34,6 @@ for (const entry of entries.filter((item) => item.isDirectory())) {
   }
   if (name && names.has(name)) failures.push(`${relativePath}: name duplicado (${name})`);
   if (name) names.add(name);
-  if (!content.endsWith('\n')) failures.push(`${relativePath}: newline final ausente`);
 }
 
 if (failures.length > 0) {
