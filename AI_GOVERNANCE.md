@@ -1,32 +1,32 @@
-# Q1 Digital - Trust Kernel & AI Governance (2026)
+# Q1 Digital - Trust Kernel & AI Governance (Ultimate Edition - 2026)
 
-This repository strictly enforces the **Zero-Trust AI Agentic Architecture** based on the OWASP AISVS and the EU AI Act (2026). All autonomous behaviors must adhere to the 11 core skills below.
+This repository strictly enforces the **Zero-Trust AI Agentic Architecture** based on the OWASP AISVS and the EU AI Act (2026). It represents the synthesis of multi-dimensional security, blending deep execution containment (IGX/AgentWall) with temporal and identity routing.
 
 ## 🛡️ Core Agentic Skills & Governance Rules
 
 ### 1. Protocolo de Verdade (Evidence-Based Grounding)
-All claims must be atomically verified against primary sources. Snippets and memories are not evidence. Rule: "Fail-closed on contradiction."
+Validação atômica claim-a-claim com exigência de fonte primária, vigência e jurisdição. Rule: "Fail-closed on contradiction."
 
 ### 2. Autonomous Graph & Loop Orchestrator
-DAGs must be deterministic, with typed (Zod/Pydantic) inputs/outputs. Nodes must run in ephemeral sandboxes.
+FSM estrita (Zod/Pydantic). Limite de 3 tentativas por nó, persistência de estado absoluta e *dead-letter queue* para trajetórias interrompidas.
 
-### 3. Avaliação e Bloqueio de Regressões
-Evaluations must separate retrieval, generation, and execution. Sandbox containment is mandatory for evaluation runners.
+### 3. TraceGuard Multi-Dimensional Regression Blocker
+Supervisão fora de banda avaliando alinhamento de meta e coerência lógica para impedir conluio. Avaliações operam em isolamento de *microVMs*.
 
-### 4. Governança HITL (Human-in-the-Loop)
-Canonical previews with timeout-deny mechanisms for mutable actions.
+### 4. Durable Human-in-the-Loop Gate (OWASP AISVS C9.2)
+Interrupção durável com *nonce criptográfico* e *timeout deny* contra aprovações cegas ou ataques de engenharia social no fluxo de aprovação.
 
-### 5. Modelagem de Ameaças (STRIDE for Agents)
-Threat models must trace full trajectories, not isolated tools.
+### 5. Supply Chain & Threat Modeling (SkillSpector Gate)
+Varredura AST e assinatura estática contra 71 padrões de malware antes de carregar instruções de terceiros (MIT/NVIDIA). Trajetórias completas modeladas contra STRIDE.
 
-### 6. MCP Router & Policy Enforcer
-All tools connect via Model Context Protocol (MCP) in read-only mounts or ephemeral tokens, gated by deterministic inspectors outside the LLM's context.
+### 6. IGX Gate & MCP Policy Enforcer (AgentWall)
+Desacoplamento total entre o modelo que planeja e o kernel determinístico que despacha ferramentas. Sandboxing em microVM efêmera (GKE gVisor), bloqueio total de egress não declarado e zero credenciais no host.
 
-### 7. Conformal Risk Control (CRC) & Abstention
-Agents must calculate the statistical risk of their trajectory and abstain (fallback) if the probability of error exceeds the predefined budget.
+### 7. ToolChain-CRC (Conformal Risk Control)
+Controle de risco conformal ao longo da trajetória de chamadas com interrupção instantânea sob desvio estatístico do *budget* de probabilidade.
 
-### 8. Multi-Agent Red Teaming
-Continuous adversarial testing using heterogeneous models and sandboxed environments to detect prompt escapes and collusion.
+### 8. Multi-Agent Red Teaming (Collusion-Resistant)
+Continuous adversarial testing using heterogeneous models and sandboxed environments to detect prompt escapes and logical collusion.
 
 ### 9. Agentic Identity & Blast Radius Governance (Confused Deputy Defense)
 Every agent has a strict Non-Human Identity (NHI). Cross-agent communication must pass an RBAC authorization gateway to prevent inner-agent privilege escalation.
