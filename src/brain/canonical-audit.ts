@@ -228,3 +228,110 @@ export class CanonicalVerbResolver {
     });
   }
 }
+
+/**
+ * PREFLIGHT FAIL-CLOSED PARA BATERIAS AUTENTICADAS (CLICKUP BRAIN PROTOCOL)
+ * ==========================================================================
+ * Valida ambiente, runtimes e isolamento antes de autorizar trajetórias.
+ * Regra: Só ALLOW inicia trajetórias; BLOCK não reprova a ferramenta candidata.
+ */
+export const AuthenticatedEvalPreflightInputSchema = z.object({
+  evalId: z.string().uuid().default(() => crypto.randomUUID()),
+  targetUrl: z.string().url(),
+  requiredRuntimes: z.array(z.string()).default(["node"]),
+  availableRuntimes: z.array(z.string()),
+  credentialsIsolated: z.boolean(),
+  csrfProtected: z.boolean(),
+  sessionRevocationSupported: z.boolean(),
+  budgetLimitUsd: z.number().nonnegative().default(0.0),
+  trajectoriesCount: z.number().int().min(1).max(140).default(20),
+});
+
+export type AuthenticatedEvalPreflightInput = z.infer<
+  typeof AuthenticatedEvalPreflightInputSchema
+>;
+
+export const AuthenticatedEvalPreflightResultSchema = z.object({
+  evalId: z.string().uuid(),
+  decision: z.enum(["ALLOW", "BLOCK"]),
+  checksPassed: z.number().int().nonnegative(),
+  totalChecks: z.number().int().positive(),
+  blockedReasons: z.array(z.string()),
+  evaluatedAt: z.string().datetime().default(() => new Date().toISOString()),
+  invariantNote: z.literal(
+    "BLOCK não reprova a ferramenta candidata; reflete ausência de infraestrutura ou violação de isolamento."
+  ),
+});
+
+export type AuthenticatedEvalPreflightResult = z.infer<
+  typeof AuthenticatedEvalPreflightResultSchema
+>;
+
+export class AuthenticatedEvalPreflightEvaluator {
+  public static evaluate(
+    rawInput: AuthenticatedEvalPreflightInput
+  ): AuthenticatedEvalPreflightResult {
+    const input = AuthenticatedEvalPreflightInputSchema.parse(rawInput);
+    const blockedReasons: string[] = [];
+    let checksPassed = 0;
+    const totalChecks = 5;
+
+    // Check 1: Runtimes requeridos disponíveis
+    const missingRuntimes = input.requiredRuntimes.filter(
+      (r) => !input.availableRuntimes.includes(r)
+    );
+    if (missingRuntimes.length > 0) {
+      blockedReasons.push(
+        `Runtimes obrigatórios ausentes no ambiente: ${missingRuntimes.join(", ")}`
+      );
+    } else {
+      checksPassed++;
+    }
+
+    // Check 2: Isolamento de credenciais (proibido credencial embutida na skill)
+    if (!input.credentialsIsolated) {
+      blockedReasons.push(
+        "Credenciais não estão isoladas em variáveis de ambiente efêmeras."
+      );
+    } else {
+      checksPassed++;
+    }
+
+    // Check 3: Proteção contra CSRF
+    if (!input.csrfProtected) {
+      blockedReasons.push("Alvo não implementa proteção contra CSRF / tokens de sessão.");
+    } else {
+      checksPassed++;
+    }
+
+    // Check 4: Suporte a revogação de sessão e logout limpo
+    if (!input.sessionRevocationSupported) {
+      blockedReasons.push(
+        "Alvo não suporta revogação limpa de sessão ou expiração determinística."
+      );
+    } else {
+      checksPassed++;
+    }
+
+    // Check 5: Orçamento e limite de trajetórias
+    if (input.trajectoriesCount > 140) {
+      blockedReasons.push("Número de trajetórias excede o teto de segurança (140).");
+    } else {
+      checksPassed++;
+    }
+
+    const decision = blockedReasons.length === 0 ? "ALLOW" : "BLOCK";
+
+    return AuthenticatedEvalPreflightResultSchema.parse({
+      evalId: input.evalId,
+      decision,
+      checksPassed,
+      totalChecks,
+      blockedReasons,
+      evaluatedAt: new Date().toISOString(),
+      invariantNote:
+        "BLOCK não reprova a ferramenta candidata; reflete ausência de infraestrutura ou violação de isolamento.",
+    });
+  }
+}
+

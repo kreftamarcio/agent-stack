@@ -4,6 +4,7 @@ import {
   CanonicalVerbResolver,
   CanonicalVerbDecision,
   CanonicalAuditExecutionSchema,
+  AuthenticatedEvalPreflightEvaluator,
 } from "./canonical-audit.js";
 
 describe("Canonical Verb & Audit Engine (ClickUp Brain Standard)", () => {
@@ -60,5 +61,58 @@ describe("Canonical Verb & Audit Engine (ClickUp Brain Standard)", () => {
     const parsed = CanonicalAuditExecutionSchema.parse(sampleBatch);
     assert.strictEqual(parsed.final_verdict, undefined); // aggregate.final_verdict is parsed
     assert.strictEqual(parsed.aggregate.final_verdict, "PASS");
+  });
+
+  it("deve retornar ALLOW quando todos os requisitos do preflight autenticado forem atendidos", () => {
+    const preflight = AuthenticatedEvalPreflightEvaluator.evaluate({
+      evalId: crypto.randomUUID(),
+      targetUrl: "http://127.0.0.1:8765",
+      requiredRuntimes: ["node", "playwright"],
+      availableRuntimes: ["node", "playwright", "crawlee"],
+      credentialsIsolated: true,
+      csrfProtected: true,
+      sessionRevocationSupported: true,
+      trajectoriesCount: 20,
+    });
+
+    assert.strictEqual(preflight.decision, "ALLOW");
+    assert.strictEqual(preflight.checksPassed, 5);
+    assert.strictEqual(preflight.blockedReasons.length, 0);
+  });
+
+  it("deve retornar BLOCK (sem reprovar ferramenta) quando runtime estiver ausente", () => {
+    const preflight = AuthenticatedEvalPreflightEvaluator.evaluate({
+      evalId: crypto.randomUUID(),
+      targetUrl: "http://127.0.0.1:8765",
+      requiredRuntimes: ["node", "chromium", "crawlee", "crawl4ai"],
+      availableRuntimes: ["node"],
+      credentialsIsolated: true,
+      csrfProtected: true,
+      sessionRevocationSupported: true,
+      trajectoriesCount: 140,
+    });
+
+    assert.strictEqual(preflight.decision, "BLOCK");
+    assert.ok(preflight.blockedReasons.some((r) => r.includes("Runtimes obrigatórios ausentes")));
+    assert.strictEqual(
+      preflight.invariantNote,
+      "BLOCK não reprova a ferramenta candidata; reflete ausência de infraestrutura ou violação de isolamento."
+    );
+  });
+
+  it("deve retornar BLOCK se credenciais não estiverem isoladas ou faltar CSRF", () => {
+    const preflight = AuthenticatedEvalPreflightEvaluator.evaluate({
+      evalId: crypto.randomUUID(),
+      targetUrl: "http://127.0.0.1:8765",
+      requiredRuntimes: ["node"],
+      availableRuntimes: ["node"],
+      credentialsIsolated: false,
+      csrfProtected: false,
+      sessionRevocationSupported: false,
+      trajectoriesCount: 20,
+    });
+
+    assert.strictEqual(preflight.decision, "BLOCK");
+    assert.strictEqual(preflight.blockedReasons.length, 3);
   });
 });
