@@ -22,14 +22,15 @@
 
 ---
 
-## 🌟 Por que o Q1 Agent Stack é o Melhor do Mundo?
+## 🎯 Filosofia de Engenharia e Princípios Fundamentais
 
-A maioria dos ecossistemas de agentes espalha código, prompts, servidores MCP e lógica de decisão em dezenas de repositórios desarticulados. O **Q1 Agent Stack** redefine o estado da arte tratando infraestrutura de IA como engenharia de software determinística:
+O **Q1 Agent Stack** foi construído com base em uma premissa clara: infraestrutura para agentes autônomos deve ser tratada com o mesmo rigor de sistemas distribuídos de missão crítica, e não como scripts ou prompts experimentais.
 
-1. **Monorepo Unificado (80 Módulos Integrados):** Todos os componentes essenciais (enxames multi-agente, RAG em grafos, feature stores, sagas distribuídas e firewalls de IA) em um único workspace desacoplado e tipado (`@q1digital/*`).
-2. **Loop & Graph Engineering:** Circuit breakers fechados, limites estritos de retentativas (`max_attempts`), backoff exponencial e detecção de ciclos infinitos em transições de estado.
-3. **Contratos Estritos de I/O em Tempo de Execução:** Validação 100% via **Zod & TypeScript** em cada nó e camada de comunicação.
-4. **Integração Nativa Google Antigravity & ClickUp:** Suporte a plugins de primeira classe, automações auditadas e pipelines CI/CD automatizados com SAST e CodeQL.
+1. **Unificação Modular (80 Módulos Integrados):** Centralização de agentes, Graph RAG, MLOps, transações Saga e segurança em um único workspace desacoplado e versionado (`@q1digital/*`).
+2. **Loop & Graph Engineering:** Circuit breakers determinísticos, limites rígidos de retentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
+3. **Contratos Estritos de I/O em Tempo de Execução:** Validação 100% via **Zod & TypeScript** em cada nó, garantindo que nenhum dado não tipado ou inválido transite entre agentes.
+4. **Separação entre Implementação e Auditoria:** Papéis bem definidos onde executores não aprovam o próprio trabalho e a verificação é baseada em evidências reproduzíveis.
+5. **Integração Nativa Google Antigravity & ClickUp:** Suporte a plugins de primeira classe, automações auditadas e pipelines CI/CD automatizados com SAST e CodeQL.
 
 ---
 
