@@ -164,6 +164,6 @@ npm run consolidate:all
 
 <div align="center">
 
-Desenvolvido com excelência por **[Marcio Krefta](https://github.com/kreftamarcio)** & **Q1 Digital Engineering Team**.
+Desenvolvido por **[Marcio Krefta](https://github.com/kreftamarcio)** — Desenvolvedor de Software com IA.
 
 </div>
