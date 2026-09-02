@@ -1,21 +1,43 @@
-name: CI
+name: Q1 Agent Stack — Enterprise CI & Loop Verification
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
-  build-and-test:
+  validate-and-test:
+    name: Build, Typecheck & Test (Node ${{ matrix.node-version }})
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20.x, 22.x]
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 📥 Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: 🟢 Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: ${{ matrix.node-version }}
           cache: 'npm'
-      - run: npm ci
-      - run: npm run typecheck --if-present
-      - run: npm run lint --if-present
-      - run: npm test --if-present
+
+      - name: 📦 Install Dependencies
+        run: npm ci || npm install
+
+      - name: 🛡️ Security Audit
+        run: npm run audit:security
+
+      - name: 🔍 TypeScript Typecheck
+        run: npm run typecheck
+
+      - name: 🧪 Unit & Graph Contract Tests
+        run: npm test
+
+      - name: 📋 Packages Manifest Consistency Check
+        run: |
+          python3 scripts/consolidate.py --manifest-only
+          git diff --exit-code PACKAGES_MANIFEST.md || (echo "PACKAGES_MANIFEST.md is out of sync. Run 'npm run consolidate:manifest'!" && exit 1)

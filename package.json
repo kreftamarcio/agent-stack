@@ -2,13 +2,21 @@
   "name": "@q1digital/q1-agent-stack",
   "version": "1.0.0",
   "private": true,
-  "description": "Infraestrutura corporativa de agentes autônomos, MCP servers e skills auditadas da Q1 Digital",
+  "description": "Infraestrutura corporativa de agentes autônomos, MCP servers, skills auditadas e pacotes unificados da Q1 Digital",
+  "type": "module",
+  "workspaces": [
+    "packages/*/*",
+    "packages/*"
+  ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "node --test",
-    "audit:security": "npm audit --audit-level=high"
+    "test": "npx tsx --test src/**/*.test.ts",
+    "audit:security": "npm audit --audit-level=high",
+    "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
+    "consolidate:all": "python3 scripts/consolidate.py --all"
   },
   "devDependencies": {
+    "tsx": "^4.19.0",
     "typescript": "^5.4.5",
     "zod": "^3.23.8"
   },

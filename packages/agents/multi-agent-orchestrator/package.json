@@ -1,0 +1,67 @@
+{
+  "name": "@q1digital/multi-agent-orchestrator",
+  "version": "0.1.0",
+  "description": "Contract-first substrate for orchestrating cooperative LLM agents: declarative topologies, explicit failure semantics, schema-gated outputs, MCP tool interoperability, and structural observability.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "ARCHITECTURE.md",
+    "SYSTEM_DESIGN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src routers observability evals tools tests",
+    "lint:fix": "eslint src routers observability evals tools tests --fix",
+    "typecheck": "tsc --noEmit",
+    "eval": "tsx evals/cli/run.ts",
+    "eval:power": "tsx evals/cli/power.ts",
+    "eval:calibrate": "tsx evals/cli/calibrate.ts",
+    "eval:regression": "tsx evals/cli/regression.ts",
+    "trace:cost": "tsx observability/cli/cost-report.ts",
+    "mcp:serve": "tsx tools/mcp/server.ts",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "keywords": [
+    "multi-agent",
+    "llm",
+    "orchestrator",
+    "ai-agents",
+    "contract-first",
+    "llm-as-judge",
+    "evals",
+    "mcp",
+    "model-context-protocol",
+    "opentelemetry",
+    "circuit-breaker",
+    "fault-tolerance",
+    "typescript"
+  ],
+  "author": "Marcio Krefta <kreftamarcio@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "zod": "^3.23.0",
+    "ioredis": "^5.4.0",
+    "eventemitter3": "^5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0",
+    "@vitest/coverage-v8": "^2.0.0",
+    "tsx": "^4.16.0",
+    "eslint": "^9.9.0",
+    "@eslint/js": "^9.9.0",
+    "typescript-eslint": "^8.2.0",
+    "@types/node": "^20.14.0"
+  },
+  "private": true
+}
