@@ -1,22 +1,51 @@
-# Skills Manifest — Q1 Digital Agent Stack
+# Q1 Agent Stack — Catálogo de Skills Auditadas
 
-Mapeamento estruturado das skills ativas, módulos de inteligência e protocolos de engenharia no repositório `kreftamarcio/q1-agent-stack`.
+Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema do **Q1 Agent Stack** (`@q1digital/q1-agent-stack`) para o **Google Antigravity** e orquestração de agentes autônomos.
 
-## 1. Módulos Anti-Alucinação & Compliance
-- **`anti-hallucination-adversarial-11`**: Protocolo de auditoria adversarial com 11 camadas de checagem.
-- **`anti-hallucination-source-driven`**: Validação estrita baseada exclusivamente em fontes e evidências auditadas.
-- **`anti-hallucination-doubt-driven`**: Princípio da dúvida metódica e recusa determinística de suposições.
-- **`anti-hallucination-structured-output`**: Enforcement de esquemas estruturados Zod / JSON Schema.
-- **`anti-hallucination-memory-anchor`**: Ancoragem temporal e semântica de memórias.
-- **`anti-hallucination-clickup-brain`**: Diretrizes operacionais e de governança do workspace.
+---
 
-## 2. Módulos Ultra Hard Dev (Orquestração & Resiliência)
-- **`dag-orchestrator-loop-gating`**: Orquestração determinística de DAGs com prevenção de ciclos e limites de profundidade.
-- **`formal-verification-state-guard`**: Asserções de invariantes em runtime e rollbacks automáticos.
-- **`distributed-rate-mesh`**: Mesh distribuído de rate limiting, fallback e circuit breaking multi-provedor.
-- **`self-healing-ci-remediation`**: Recuperação de falhas via AST e saneamento automático de builds.
-- **`semantic-memory-router`**: Roteamento semântico isolado com higienização estrita de dados sensíveis.
+## 🏛️ Matriz de Skills por Domínio
 
-## 3. Módulos de Automação n8n & Bridge MCP
-- **`n8n-deterministic-workflow-guard`**: Validação determinística de webhooks, idempotência por hash e circuit breaker para n8n.
-- **`n8n-mcp-agentic-bridge`**: Ponte padronizada entre workflows do n8n e ferramentas MCP com esquemas Zod e sanitização de contexto.
+### 1. 🔁 Loop & Graph Engineering
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`loop-graph-engineering`](skills/loop-graph-engineering/SKILL.md) | Contratos Zod estritos, topologia de grafos acíclicos e circuit breakers. | `task-decomposer`, `conversation-state-machine` |
+| [`dag-orchestrator-loop-gating`](skills/dag-orchestrator-loop-gating/SKILL.md) | Gating formal de loops em DAGs, resolução de concorrência e hashes SHA-256. | `pipeline-orchestrator`, `plan-executor` |
+| [`formal-verification-state-guard`](skills/formal-verification-state-guard/SKILL.md) | Verificação formal de invariantes de estado e mitigação de drift. | `git-native-agent-state`, `agent-runtime` |
+
+### 2. 🤖 Multi-Agent Systems & Swarm Orchestration
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`multi-agent-swarm-orchestrator`](skills/multi-agent-swarm-orchestrator/SKILL.md) | Consenso, leilão de tarefas, handoffs de contexto e sandboxing. | `swarm-coordinator`, `agent-handoff`, `agent-replay` |
+| [`semantic-memory-router`](skills/semantic-memory-router/SKILL.md) | Roteamento semântico entre memórias episódica, factual e procedural. | `agent-memory-index`, `agent-memory` |
+
+### 3. 🧠 Graph RAG, Retrieval & Anti-Alucinação
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`graph-rag-knowledge-mesh`](skills/graph-rag-knowledge-mesh/SKILL.md) | RAG em grafos de conhecimento, busca híbrida e reranking cross-encoder. | `graph-rag`, `hybrid-search`, `reranker-server` |
+| [`anti-hallucination-adversarial-11`](skills/anti-hallucination-adversarial-11/SKILL.md) | 11 regras de auditoria adversarial e checagem de fontes primárias. | `hallucination-detector` |
+| [`anti-hallucination-doubt-driven`](skills/anti-hallucination-doubt-driven/SKILL.md) | Verificação de dúvidas e proibição de preenchimento plausível. | `hallucination-detector` |
+| [`anti-hallucination-source-driven`](skills/anti-hallucination-source-driven/SKILL.md) | Exigência estrita de fontes primárias antes de qualquer resposta. | `citation-extractor` |
+| [`anti-hallucination-structured-output`](skills/anti-hallucination-structured-output/SKILL.md) | Outputs estruturados 100% tipados em Zod/JSON Schema. | `prompt-compiler` |
+| [`anti-hallucination-memory-anchor`](skills/anti-hallucination-memory-anchor/SKILL.md) | Ancoragem de fatos e entidades em nós imutáveis de memória. | `agent-memory` |
+| [`anti-hallucination-clickup-brain`](skills/anti-hallucination-clickup-brain/SKILL.md) | Validação cruzada de tarefas e especificações com o ClickUp Brain. | `clickup-mcp` |
+
+### 4. ⚙️ MLOps & Resiliência Distribuída
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`mlops-feature-pipeline-guard`](skills/mlops-feature-pipeline-guard/SKILL.md) | Point-in-time correctness, feature store e roteamento por custo/latência. | `feature-store`, `model-router`, `model-monitor` |
+| [`distributed-saga-resilience`](skills/distributed-saga-resilience/SKILL.md) | Sagas distribuídas, compensações atômicas e coerência de cache. | `saga-orchestrator`, `stream-processor`, `rate-limiter-pro` |
+| [`distributed-rate-mesh`](skills/distributed-rate-mesh/SKILL.md) | Malha distribuída de controle de taxa e proteção contra rate limits. | `agent-rate-controller`, `rate-limiter-pro` |
+
+### 5. 🔒 Segurança, DevSecOps & Automação
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`agent-supply-chain-security`](skills/agent-supply-chain-security/SKILL.md) | Firewall de ferramentas MCP, audit chain imutável e testes de estresse. | `agent-supply-chain-firewall`, `audit-chain` |
+| [`self-healing-ci-remediation`](skills/self-healing-ci-remediation/SKILL.md) | Auto-recuperação e correção autônoma de falhas de pipeline CI/CD. | `github-clickup-auto-healer` |
+| [`n8n-deterministic-workflow-guard`](skills/n8n-deterministic-workflow-guard/SKILL.md) | Validação de workflows determinísticos no n8n com schemas estritos. | `n8n` |
+| [`n8n-mcp-agentic-bridge`](skills/n8n-mcp-agentic-bridge/SKILL.md) | Ponte bidirecional entre agentes Antigravity e nodes do n8n. | `mcp` |
+| [`instaantigravity-automation-engine`](skills/instaantigravity-automation-engine/SKILL.md) | Automação ética e segura para Instagram via Meta Graph API. | `instaantigravity` |
+
+---
+
+**Total de Skills Auditadas:** 20

@@ -1,0 +1,20 @@
+---
+name: instaantigravity-automation-engine
+description: Motor de automação ética e crescimento para Instagram integrado nativamente ao Google Antigravity 2.0 via Meta Graph API oficial.
+---
+
+# Q1 Skill: InstaAntigravity Automation Engine
+
+## 1. Visão Geral
+Gerencia publicação, métricas analíticas e interações no Instagram em 100% de conformidade com os Termos de Serviço da Meta Graph API, empacotado como extensão de primeira classe do Google Antigravity.
+
+## 2. Padrões de Integração
+1. **Compliance com Meta Graph API Oficial:**
+   - Zero web scraping não autorizado; autenticação segura via OAuth 2.0 e tokens de longa duração.
+2. **Controle de Taxa & Adaptive Throttling:**
+   - Respeito integral aos limites de chamadas da API do Instagram com backoff inteligente.
+3. **Agendamento e Publicação Determinística:**
+   - Validação de mídia, proporções de imagem/vídeo e tags antes da postagem.
+
+## 3. Pacotes Monorepo Conectados
+- [`@q1digital/instaantigravity`](packages/plugins/instaantigravity)
