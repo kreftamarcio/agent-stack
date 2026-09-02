@@ -174,7 +174,7 @@ function estimateCost(trace: any): number {
 async function main() {
   const testCases = [
     'I love this product! The team did amazing work.',
-    'Can you help me write a cover letter for a software engineering job?',
+    'Can you help me write a cover letter for a software architecture & development job?',
     'The weather in Florianopolis is beautiful this time of year.',
   ];
 

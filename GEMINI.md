@@ -3,7 +3,7 @@
 Carregado automaticamente pelo Antigravity CLI no início da sessão.
 Modelo único: **gemini-3.1-pro**. Sem fallback.
 
-Regras compartilhadas: ver **ENGINEERING.md**
+Regras compartilhadas: ver **DEVELOPMENT.md**
 
 **Pré-requisitos:** context-mode instalado com hooks configurados em `~/.gemini/settings.json` (ver `settings.json` neste repo).
 

@@ -1,10 +1,10 @@
-# Loop Engineering: A Manifesto
+# Loop Architecture: A Manifesto
 
 > The discipline of building AI systems that self-correct, converge, and improve without human intervention.
 
-## What is Loop Engineering?
+## What is Loop Architecture?
 
-Loop Engineering is the practice of designing AI systems where **every output passes through an evaluation gate before reaching users**, and failures trigger adaptive retry strategies rather than hard crashes.
+Loop Architecture is the practice of designing AI systems where **every output passes through an evaluation gate before reaching users**, and failures trigger adaptive retry strategies rather than hard crashes.
 
 It's the difference between:
 - **Pipeline thinking**: input → model → output (pray it works)
@@ -14,16 +14,16 @@ It's the difference between:
 
 ### 1. Every Output Has an Exit Condition
 
-A loop without a termination condition is a `while(true)`. Engineering means defining:
+A loop without a termination condition is a `while(true)`. Architecture means defining:
 - What "good enough" looks like (schema validation, assertion pass, confidence threshold)
 - Maximum iterations (circuit breaker, not infinite retry)
 - Escalation path (when the loop can't converge, route to human/fallback)
 
 ```typescript
-// Not loop engineering:
+// Not loop architecture:
 const result = await model.generate(prompt); // hope for the best
 
-// Loop engineering:
+// Loop architecture:
 let result;
 for (let i = 0; i < MAX_RETRIES; i++) {
   result = await model.generate(prompt);
@@ -34,9 +34,9 @@ for (let i = 0; i < MAX_RETRIES; i++) {
 
 ### 2. Failures Are Expected States
 
-Traditional systems treat failures as bugs. Loop-engineered systems treat them as **expected states with defined handlers**.
+Traditional systems treat failures as bugs. Loop-architected systems treat them as **expected states with defined handlers**.
 
-| Event | Traditional | Loop Engineering |
+| Event | Traditional | Loop Architecture |
 |-------|------------|------------------|
 | LLM timeout | Crash/500 error | Circuit breaker trips, route to fallback provider |
 | Invalid output | Return garbage to user | Retry with stricter constraints |
@@ -130,7 +130,7 @@ Implemented in: `src/core/orchestrator.ts` + `src/core/circuit-breaker.ts`
 
 Most AI demos are single-shot. Most production systems need loops.
 
-| Metric | Single-Shot | Loop-Engineered |
+| Metric | Single-Shot | Loop-Architected |
 |--------|------------|------------------|
 | Reliability (SLA) | ~90% | 99.5%+ |
 | User trust | Erodes with each failure | Self-heals before user notices |

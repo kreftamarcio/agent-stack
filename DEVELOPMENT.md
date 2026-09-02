@@ -1,11 +1,11 @@
-# Engineering Rules (Shared)
+# Development Rules (Shared)
 
 This file contains rules shared across all model configs (CLAUDE.md, GEMINI.md, AGENTS.md).
 Each model config references this file and adds only model-specific anti-hallucination rules.
 
 ---
 
-## Engenharia de Loop
+## Arquitetura de Loops
 
 Todo ciclo iterativo segue 6 fases:
 
@@ -34,7 +34,7 @@ GATHER → ACT → OBSERVE → VERIFY → UPDATE → DECIDE
 
 ---
 
-## Engenharia de Grafos (DAG)
+## Arquitetura de Grafos (DAG)
 
 ```
 1. Feature → decompor em sub-tasks (nós atômicos)

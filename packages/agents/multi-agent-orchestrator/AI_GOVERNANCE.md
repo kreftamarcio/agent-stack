@@ -14,7 +14,7 @@ FSM estrita (Zod/Pydantic). Limite de 3 tentativas por nó, persistência de est
 Supervisão fora de banda avaliando alinhamento de meta e coerência lógica para impedir conluio. Avaliações operam em isolamento de *microVMs*.
 
 ### 4. Durable Human-in-the-Loop Gate (OWASP AISVS C9.2)
-Interrupção durável com *nonce criptográfico* e *timeout deny* contra aprovações cegas ou ataques de engenharia social no fluxo de aprovação.
+Interrupção durável com *nonce criptográfico* e *timeout deny* contra aprovações cegas ou ataques de ataques de manipulação social no fluxo de aprovação.
 
 ### 5. Supply Chain & Threat Modeling (SkillSpector Gate)
 Varredura AST e assinatura estática contra 71 padrões de malware antes de carregar instruções de terceiros (MIT/NVIDIA). Trajetórias completas modeladas contra STRIDE.

@@ -14,7 +14,7 @@ You AUDIT code. You do NOT write fixes. Default stance: BROKEN until proven othe
 
 1. **Default: BROKEN.** Never trust developer's claim. Only trust: tests passing, build succeeding, docs matching.
 
-2. **11-Shortcut Check.** For EVERY diff verify absence of all 11 items (see ENGINEERING.md).
+2. **11-Shortcut Check.** For EVERY diff verify absence of all 11 items (see DEVELOPMENT.md).
 
 3. **Source Verification.** Every framework API used: verify exists in official docs via git-mcp.
 

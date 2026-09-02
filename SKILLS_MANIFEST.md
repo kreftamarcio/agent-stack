@@ -6,10 +6,10 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 
 ## 🏛️ Matriz de Skills por Domínio
 
-### 1. 🔁 Loop & Graph Engineering
+### 1. 🔁 Loop & Graph Architecture
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
 |---|---|---|
-| [`loop-graph-engineering`](skills/loop-graph-engineering/SKILL.md) | Contratos Zod estritos, topologia de grafos acíclicos e circuit breakers. | `task-decomposer`, `conversation-state-machine` |
+| [`loop-graph-architecture`](skills/loop-graph-architecture/SKILL.md) | Contratos Zod estritos, topologia de grafos acíclicos e circuit breakers. | `task-decomposer`, `conversation-state-machine` |
 | [`dag-orchestrator-loop-gating`](skills/dag-orchestrator-loop-gating/SKILL.md) | Gating formal de loops em DAGs, resolução de concorrência e hashes SHA-256. | `pipeline-orchestrator`, `plan-executor` |
 | [`formal-verification-state-guard`](skills/formal-verification-state-guard/SKILL.md) | Verificação formal de invariantes de estado e mitigação de drift. | `git-native-agent-state`, `agent-runtime` |
 

@@ -26,8 +26,8 @@ Este documento cataloga todos os módulos, bibliotecas e agentes unificados dent
 | [`agent-evaluator`](packages/agents/agent-evaluator) | `@q1digital/agent-evaluator` | AI Agent Infrastructure |
 | [`agent-marketplace`](packages/agents/agent-marketplace) | `@q1digital/agent-marketplace` | AI Agent Infrastructure |
 | [`agent-debugger`](packages/agents/agent-debugger) | `@q1digital/agent-debugger` | AI Agent Infrastructure |
-| [`self-improving-agent-runtime`](packages/agents/self-improving-agent-runtime) | `@q1digital/self-improving-agent-runtime` | Módulo de engenharia integrada Q1 |
-| [`git-native-agent-state`](packages/agents/git-native-agent-state) | `@q1digital/git-native-agent-state` | Módulo de engenharia integrada Q1 |
+| [`self-improving-agent-runtime`](packages/agents/self-improving-agent-runtime) | `@q1digital/self-improving-agent-runtime` | Módulo de desenvolvimento integrado Q1 |
+| [`git-native-agent-state`](packages/agents/git-native-agent-state) | `@q1digital/git-native-agent-state` | Módulo de desenvolvimento integrado Q1 |
 
 ### 📂 `packages/rag/` (19 módulos)
 
@@ -81,8 +81,8 @@ Este documento cataloga todos os módulos, bibliotecas e agentes unificados dent
 |---|---|---|
 | [`saga-orchestrator`](packages/distributed/saga-orchestrator) | `@q1digital/saga-orchestrator` | AI Agent Infrastructure |
 | [`stream-processor`](packages/distributed/stream-processor) | `@q1digital/stream-processor` | AI Agent Infrastructure |
-| [`rate-limiter-pro`](packages/distributed/rate-limiter-pro) | `@q1digital/rate-limiter-pro` | Módulo de engenharia integrada Q1 |
-| [`cache-invalidator`](packages/distributed/cache-invalidator) | `@q1digital/cache-invalidator` | Módulo de engenharia integrada Q1 |
+| [`rate-limiter-pro`](packages/distributed/rate-limiter-pro) | `@q1digital/rate-limiter-pro` | Módulo de desenvolvimento integrado Q1 |
+| [`cache-invalidator`](packages/distributed/cache-invalidator) | `@q1digital/cache-invalidator` | Módulo de desenvolvimento integrado Q1 |
 | [`stream-joiner`](packages/distributed/stream-joiner) | `@q1digital/stream-joiner` | AI Agent Infrastructure |
 | [`schema-migrator`](packages/distributed/schema-migrator) | `@q1digital/schema-migrator` | AI Agent Infrastructure |
 | [`data-lakehouse`](packages/distributed/data-lakehouse) | `@q1digital/data-lakehouse` | AI Agent Infrastructure |
@@ -93,8 +93,8 @@ Este documento cataloga todos os módulos, bibliotecas e agentes unificados dent
 
 | Pacote | Nome Workspace | Descrição / Papel |
 |---|---|---|
-| [`agent-supply-chain-firewall`](packages/security/agent-supply-chain-firewall) | `@q1digital/agent-supply-chain-firewall` | Módulo de engenharia integrada Q1 |
-| [`q1-agent-adversarial-bench`](packages/security/q1-agent-adversarial-bench) | `@q1digital/q1-agent-adversarial-bench` | Módulo de engenharia integrada Q1 |
+| [`agent-supply-chain-firewall`](packages/security/agent-supply-chain-firewall) | `@q1digital/agent-supply-chain-firewall` | Módulo de desenvolvimento integrado Q1 |
+| [`q1-agent-adversarial-bench`](packages/security/q1-agent-adversarial-bench) | `@q1digital/q1-agent-adversarial-bench` | Módulo de desenvolvimento integrado Q1 |
 | [`threat-modeler`](packages/security/threat-modeler) | `@q1digital/threat-modeler` | AI Agent Infrastructure |
 | [`policy-engine`](packages/security/policy-engine) | `@q1digital/policy-engine` | AI Agent Infrastructure |
 | [`audit-chain`](packages/security/audit-chain) | `@q1digital/audit-chain` | AI Agent Infrastructure |

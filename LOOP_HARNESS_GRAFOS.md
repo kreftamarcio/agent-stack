@@ -1,10 +1,10 @@
 # Loop + Harness + Grafos
 
-As 3 engenharias que governam como os agentes iteram, verificam, e se organizam.
+As 3 arquiteturas que governam como os agentes iteram, verificam, e se organizam.
 
 ---
 
-## 1. Loop Engineering
+## 1. Loop Architecture
 
 Todo ciclo iterativo segue 6 fases:
 
@@ -61,7 +61,7 @@ O verificador recebe artefato + contrato. Nunca recebe justificativa do executor
 
 ---
 
-## 3. Engenharia de Grafos (DAG)
+## 3. Arquitetura de Grafos (DAG)
 
 Tasks são nós num grafo acíclico dirigido. Execução segue ordem topológica.
 

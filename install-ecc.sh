@@ -200,7 +200,7 @@ done
 echo ""
 echo "── Installing AI & Agent Skills ──"
 SKILLS_AI=(
-  "agentic-engineering"
+  "agentic-architecture"
   "autonomous-agent-harness"
   "autonomous-loops"
   "cost-aware-llm-pipeline"
