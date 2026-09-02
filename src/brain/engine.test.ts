@@ -79,4 +79,22 @@ describe("Q1 Brain Orchestrator — Central Neural Hub", () => {
     assert.strictEqual(gates.gate4_evidence_discipline, "PASS");
     assert.strictEqual(gates.gate5_claims_integrity, "PASS");
   });
+
+  it("deve autenticar e aplicar as 4 novas skills de elite (code review, segurança, evals, arquitetura)", async () => {
+    const request = Q1LawAdapter.createReviewRequest({
+      documentId: "doc-elite-spec-100",
+      contractType: "saas_sla",
+      clauses: ["zero trust security", "strict zod contracts", "sub-100ms latency"],
+      jurisdiction: "Global - ISO/IEC/IEEE 24765",
+    });
+
+    const result = await brain.execute(request);
+
+    assert.strictEqual(result.status, "success");
+    // Autenticação dos 4 novos gates
+    assert.strictEqual(result.outputPayload._strictCodeReviewed, true);
+    assert.strictEqual(result.outputPayload._strideThreatModelEvaluated, true);
+    assert.strictEqual(result.outputPayload._promptRAGEvalsPassed, true);
+    assert.strictEqual(result.outputPayload._architectureInvariantsVerified, true);
+  });
 });

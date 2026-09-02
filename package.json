@@ -9,6 +9,7 @@
     "packages/*"
   ],
   "scripts": {
+    "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
     "audit:security": "npm audit --audit-level=high",
