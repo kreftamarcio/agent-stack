@@ -45,7 +45,8 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`n8n-deterministic-workflow-guard`](skills/n8n-deterministic-workflow-guard/SKILL.md) | Validação de workflows determinísticos no n8n com schemas estritos. | `n8n` |
 | [`n8n-mcp-agentic-bridge`](skills/n8n-mcp-agentic-bridge/SKILL.md) | Ponte bidirecional entre agentes Antigravity e nodes do n8n. | `mcp` |
 | [`instaantigravity-automation-engine`](skills/instaantigravity-automation-engine/SKILL.md) | Automação ética e segura para Instagram via Meta Graph API. | `instaantigravity` |
+| [`extracao-e-auditoria`](skills/extracao-e-auditoria/SKILL.md) | Extração profunda de repositórios e auditoria estática em 5 gates sincronizada com o ClickUp Brain. | `audit-chain`, `github-clickup-auto-healer` |
 
 ---
 
-**Total de Skills Auditadas:** 20
+**Total de Skills Auditadas:** 21

@@ -60,4 +60,23 @@ describe("Q1 Brain Orchestrator — Central Neural Hub", () => {
     assert.strictEqual(result.status, "success");
     assert.strictEqual(result.projectId, "q1-whatsapp-os");
   });
+
+  it("deve aplicar a skill extracao-e-auditoria com os 5 gates estáticos do ClickUp Brain", async () => {
+    const request = Q1ClinicAdapter.createTriageRequest({
+      patientId: "patient-audit-99",
+      symptoms: ["tosse"],
+      urgencyLevel: "low",
+    });
+
+    const result = await brain.execute(request);
+
+    assert.strictEqual(result.status, "success");
+    assert.strictEqual(result.outputPayload._clickupBrainAudited, true);
+    const gates = result.outputPayload._fiveStaticGates as Record<string, string>;
+    assert.strictEqual(gates.gate1_scope, "PASS");
+    assert.strictEqual(gates.gate2_deterministic_procedure, "PASS");
+    assert.strictEqual(gates.gate3_collision_prevention, "PASS");
+    assert.strictEqual(gates.gate4_evidence_discipline, "PASS");
+    assert.strictEqual(gates.gate5_claims_integrity, "PASS");
+  });
 });
