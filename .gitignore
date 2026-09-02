@@ -7,6 +7,7 @@
 .omg/
 .context-mode/
 node_modules/
+dist/
 __pycache__/
 *.pyc
 
