@@ -12,6 +12,7 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`loop-graph-architecture`](skills/loop-graph-architecture/SKILL.md) | Contratos Zod estritos, topologia de grafos acíclicos e circuit breakers. | `task-decomposer`, `conversation-state-machine` |
 | [`dag-orchestrator-loop-gating`](skills/dag-orchestrator-loop-gating/SKILL.md) | Gating formal de loops em DAGs, resolução de concorrência e hashes SHA-256. | `pipeline-orchestrator`, `plan-executor` |
 | [`formal-verification-state-guard`](skills/formal-verification-state-guard/SKILL.md) | Verificação formal de invariantes de estado e mitigação de drift. | `git-native-agent-state`, `agent-runtime` |
+| [`review-de-arquitetura`](skills/review-de-arquitetura/SKILL.md) | Auditoria de acoplamento, coesão, invariantes de estado e grafos de agentes. | `task-decomposer`, `agent-runtime` |
 
 ### 2. 🤖 Multi-Agent Systems & Swarm Orchestration
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
@@ -29,6 +30,7 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`anti-hallucination-structured-output`](skills/anti-hallucination-structured-output/SKILL.md) | Outputs estruturados 100% tipados em Zod/JSON Schema. | `prompt-compiler` |
 | [`anti-hallucination-memory-anchor`](skills/anti-hallucination-memory-anchor/SKILL.md) | Ancoragem de fatos e entidades em nós imutáveis de memória. | `agent-memory` |
 | [`anti-hallucination-clickup-brain`](skills/anti-hallucination-clickup-brain/SKILL.md) | Validação cruzada de tarefas e especificações com o ClickUp Brain. | `clickup-mcp` |
+| [`evals-de-prompt-e-rag`](skills/evals-de-prompt-e-rag/SKILL.md) | Avaliação quantitativa de fidelidade, relevância e conformidade de schemas. | `hallucination-detector`, `graph-rag` |
 
 ### 4. ⚙️ MLOps & Resiliência Distribuída
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
@@ -41,6 +43,8 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
 |---|---|---|
 | [`agent-supply-chain-security`](skills/agent-supply-chain-security/SKILL.md) | Firewall de ferramentas MCP, audit chain imutável e testes de estresse. | `agent-supply-chain-firewall`, `audit-chain` |
+| [`preflight-de-seguranca`](skills/preflight-de-seguranca/SKILL.md) | Modelagem STRIDE, gates fail-closed, isolamento de fronteiras de confiança. | `agent-supply-chain-firewall` |
+| [`code-review-estrito`](skills/code-review-estrito/SKILL.md) | Revisão técnica estrita de invariantes, concorrência, tipos e segurança. | `git-native-agent-state` |
 | [`self-healing-ci-remediation`](skills/self-healing-ci-remediation/SKILL.md) | Auto-recuperação e correção autônoma de falhas de pipeline CI/CD. | `github-clickup-auto-healer` |
 | [`n8n-deterministic-workflow-guard`](skills/n8n-deterministic-workflow-guard/SKILL.md) | Validação de workflows determinísticos no n8n com schemas estritos. | `n8n` |
 | [`n8n-mcp-agentic-bridge`](skills/n8n-mcp-agentic-bridge/SKILL.md) | Ponte bidirecional entre agentes Antigravity e nodes do n8n. | `mcp` |
@@ -49,4 +53,4 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 
 ---
 
-**Total de Skills Auditadas:** 21
+**Total de Skills Auditadas:** 25
