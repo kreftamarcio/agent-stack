@@ -38,3 +38,8 @@ export const ModelRoutePolicySchema = z.object({
 - [`@q1digital/model-monitor`](packages/mlops/model-monitor)
 - [`@q1digital/model-router`](packages/mlops/model-router)
 - [`@q1digital/experiment-tracker`](packages/mlops/experiment-tracker)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de mlops-feature-pipeline-guard.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

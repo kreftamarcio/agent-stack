@@ -97,3 +97,8 @@ If it genuinely passes ALL 11 checks: `{"passes": true}`
 - [ ] Every failure has a specific line number and explanation
 - [ ] No self-assessment ("looks good") accepted as verification
 - [ ] Deterministic checks run (tests, build, lint) in addition to this
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de anti-hallucination-adversarial-11.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

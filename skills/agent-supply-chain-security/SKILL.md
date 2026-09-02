@@ -40,3 +40,8 @@ export const AuditBlockSchema = z.object({
 - [`@q1digital/threat-modeler`](packages/security/threat-modeler)
 - [`@q1digital/policy-engine`](packages/security/policy-engine)
 - [`@q1digital/input-sanitizer`](packages/security/input-sanitizer)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de agent-supply-chain-security.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

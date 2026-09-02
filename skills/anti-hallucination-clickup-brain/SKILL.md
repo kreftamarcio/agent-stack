@@ -164,3 +164,8 @@ If no decision found, say "NO DECISION RECORDED" — do not infer.
 - [ ] Brain used for search/retrieval, not unconstrained generation
 - [ ] Prompts structured as specific queries, not vague wishes
 - [ ] Cross-validation with Antigravity for any code-related claims
+
+
+## Regras e Contratos de Segurança (Safety & Contracts)
+- Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
+- Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.

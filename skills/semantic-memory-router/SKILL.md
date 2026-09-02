@@ -1,3 +1,8 @@
+---
+name: semantic-memory-router
+description: High Level Dev Skill: Zero-Leak Semantic Memory Router — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # High Level Dev Skill: Zero-Leak Semantic Memory Router
 
 ## Overview
@@ -31,3 +36,8 @@ export const SemanticMemoryPayloadSchema = z.object({
 ## Integration
 - Projetado para o ecossistema C-Suite AI e MCP da Q1 Digital.
 - Execução isolada com tipagem estrita no runtime do Node 20+.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de semantic-memory-router.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

@@ -41,3 +41,8 @@ export const AgentHandoffPayloadSchema = z.object({
 - [`@q1digital/agent-sandbox`](packages/agents/agent-sandbox)
 - [`@q1digital/reflection-engine`](packages/agents/reflection-engine)
 - [`@q1digital/agent-memory-index`](packages/agents/agent-memory-index)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de multi-agent-swarm-orchestrator.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

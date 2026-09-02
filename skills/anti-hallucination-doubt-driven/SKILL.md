@@ -100,3 +100,8 @@ When doubt cycle reveals actionable issues:
 - [ ] Stop condition met (trivial / 3 cycles / user override)
 - [ ] Actionable findings fixed
 - [ ] Trade-offs documented in ClickUp decision-log
+
+
+## Regras e Contratos de Segurança (Safety & Contracts)
+- Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
+- Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.

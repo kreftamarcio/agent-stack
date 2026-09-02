@@ -1,3 +1,8 @@
+---
+name: dag-orchestrator-loop-gating
+description: Ultra Hard Dev Skill: Formal DAG Orchestrator & Loop Gating — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Ultra Hard Dev Skill: Formal DAG Orchestrator & Loop Gating
 
 ## Overview
@@ -34,3 +39,8 @@ export const DAGExecutionPlanSchema = z.object({
 - MIT / Apache 2.0 compatible.
 - Zero external unverified network calls.
 - Totalmente compatível com MCP servers e Antigravity.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de dag-orchestrator-loop-gating.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

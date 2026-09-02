@@ -1,3 +1,8 @@
+---
+name: distributed-rate-mesh
+description: Ultra Hard Dev Skill: Distributed Multi-Tenant Rate Mesh — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Ultra Hard Dev Skill: Distributed Multi-Tenant Rate Mesh
 
 ## Overview
@@ -27,3 +32,8 @@ export const RouteDecisionSchema = z.object({
   throttleDelayMs: z.number().nonnegative().default(0),
 });
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de distributed-rate-mesh.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

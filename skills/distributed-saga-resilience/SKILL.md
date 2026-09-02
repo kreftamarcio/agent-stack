@@ -38,3 +38,8 @@ export const SagaStepSchema = z.object({
 - [`@q1digital/rate-limiter-pro`](packages/distributed/rate-limiter-pro)
 - [`@q1digital/cache-invalidator`](packages/distributed/cache-invalidator)
 - [`@q1digital/data-lakehouse`](packages/distributed/data-lakehouse)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de distributed-saga-resilience.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

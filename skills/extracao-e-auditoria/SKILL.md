@@ -189,3 +189,8 @@ execution:
     unresolved_gaps: [string]
     final_verdict: PASS | PASS_WITH_GAPS | REPAIR | ABSTAIN
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de extracao-e-auditoria.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
