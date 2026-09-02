@@ -97,3 +97,8 @@ When using ClickUp's AI (Brain), these same rules apply:
 - [ ] No-progress detected and handled (different approach or escalation)
 - [ ] Checkpoint saved before complex operations
 - [ ] ClickUp work-log updated with progress
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de anti-hallucination-memory-anchor.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

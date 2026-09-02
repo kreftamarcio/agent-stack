@@ -88,3 +88,13 @@ Verify before using in production.
 - [ ] Citations with full URLs included
 - [ ] Anything unverified is explicitly flagged
 - [ ] No deprecated APIs used
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de anti-hallucination-source-driven.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
+
+
+## Regras e Contratos de Segurança (Safety & Contracts)
+- Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
+- Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.

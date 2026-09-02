@@ -18,3 +18,13 @@ Gerencia publicação, métricas analíticas e interações no Instagram em 100%
 
 ## 3. Pacotes Monorepo Conectados
 - [`@q1digital/instaantigravity`](packages/plugins/instaantigravity)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de instaantigravity-automation-engine.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
+
+
+## Regras e Contratos de Segurança (Safety & Contracts)
+- Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
+- Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.

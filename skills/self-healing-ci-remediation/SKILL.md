@@ -1,3 +1,8 @@
+---
+name: self-healing-ci-remediation
+description: High Level Dev Skill: Self-Healing CI & Automated AST Fixer — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # High Level Dev Skill: Self-Healing CI & Automated AST Fixer
 
 ## Overview
@@ -21,3 +26,8 @@ export const ASTCorrectionPayloadSchema = z.object({
   confidence: z.number().min(0).max(1),
 });
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de self-healing-ci-remediation.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

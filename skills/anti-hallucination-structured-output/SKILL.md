@@ -100,3 +100,8 @@ If unsure about ANY of these: run the check before outputting.
 - [ ] All packages verified with npm info
 - [ ] All URLs confirmed accessible
 - [ ] No invented APIs
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de anti-hallucination-structured-output.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

@@ -1,3 +1,8 @@
+---
+name: n8n-deterministic-workflow-guard
+description: Ultra Hard Dev Skill: N8N Deterministic Workflow & Payload Guard — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Ultra Hard Dev Skill: N8N Deterministic Workflow & Payload Guard
 
 ## Overview
@@ -40,3 +45,8 @@ export const N8NExecutionResultSchema = z.object({
 - 100% aderente a licenças permissivas (MIT / Apache 2.0).
 - Zero dados sensíveis expostos em logs de execução.
 - Compatível nativamente com instâncias n8n auto-hospedadas e Vercel Serverless.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de n8n-deterministic-workflow-guard.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

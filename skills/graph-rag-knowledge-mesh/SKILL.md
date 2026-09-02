@@ -44,3 +44,8 @@ export const RetrievalResultSchema = z.object({
 - [`@q1digital/reranker-server`](packages/rag/reranker-server)
 - [`@q1digital/chunk-optimizer`](packages/rag/chunk-optimizer)
 - [`@q1digital/knowledge-graph-builder`](packages/rag/knowledge-graph-builder)
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de graph-rag-knowledge-mesh.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

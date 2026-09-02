@@ -1,3 +1,8 @@
+---
+name: n8n-mcp-agentic-bridge
+description: High Level Dev Skill: N8N-MCP Agentic Bridge — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # High Level Dev Skill: N8N-MCP Agentic Bridge
 
 ## Overview
@@ -29,3 +34,8 @@ export const N8NMCPResponseSchema = z.object({
 
 ## Integration
 - Integração plug-and-play para pipelines n8n, WhatsApp API e C-Suite AI da Q1 Digital.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de n8n-mcp-agentic-bridge.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

@@ -48,3 +48,8 @@ export const GraphStateSchema = z.object({
 
 ## 4. Integração com o Monorepo
 - Pacotes associados: [`@q1digital/task-decomposer`](packages/agents/task-decomposer), [`@q1digital/conversation-state-machine`](packages/agents/conversation-state-machine), [`@q1digital/pipeline-orchestrator`](packages/mlops/pipeline-orchestrator).
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de loop-graph-architecture.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
