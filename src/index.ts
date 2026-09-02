@@ -39,3 +39,4 @@ export * from "./brain/contracts.js";
 export * from "./brain/skills-bridge.js";
 export * from "./brain/adapters.js";
 export * from "./brain/engine.js";
+export * from "./brain/canonical-audit.js";
