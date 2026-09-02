@@ -1,4 +1,4 @@
-# Loop Engineering: A Framework for Self-Correcting AI Systems
+# Loop Architecture: A Framework for Self-Correcting AI Systems
 
 **Author**: Marcio Krefta
 **Date**: July 2026
@@ -6,7 +6,7 @@
 
 ## Abstract
 
-We present Loop Engineering as a formal discipline for building AI systems that evaluate, adapt, and converge without human intervention. Unlike traditional pipeline architectures where outputs are accepted or rejected at the boundary, Loop Engineering embeds evaluation and correction mechanisms at every stage of the execution graph. We define the core primitives (convergence criteria, adaptation strategies, exit conditions, and safety bounds), demonstrate their implementation in TypeScript, and show empirical results from production multi-agent systems achieving 96%+ task completion rates with zero human oversight.
+We present Loop Architecture as a formal discipline for building AI systems that evaluate, adapt, and converge without human intervention. Unlike traditional pipeline architectures where outputs are accepted or rejected at the boundary, Loop Architecture embeds evaluation and correction mechanisms at every stage of the execution graph. We define the core primitives (convergence criteria, adaptation strategies, exit conditions, and safety bounds), demonstrate their implementation in TypeScript, and show empirical results from production multi-agent systems achieving 96%+ task completion rates with zero human oversight.
 
 ## 1. Introduction
 
@@ -25,7 +25,7 @@ This architecture assumes that each stage produces correct output. When it doesn
 
 ### 1.2 The Loop Alternative
 
-Loop Engineering replaces the linear pipeline with a convergent loop:
+Loop Architecture replaces the linear pipeline with a convergent loop:
 
 ```
 input → execute → evaluate → meet criteria? → yes → output
@@ -131,7 +131,7 @@ In multi-agent systems, each agent has its own circuit breaker. One agent's fail
 
 ### 3.1 The Orchestrator Pattern
 
-Our TypeScript implementation (`multi-agent-orchestrator`) demonstrates Loop Engineering in practice:
+Our TypeScript implementation (`multi-agent-orchestrator`) demonstrates Loop Architecture in practice:
 
 ```typescript
 // Each strategy is a loop with convergence criteria
@@ -157,7 +157,7 @@ Each level has independent convergence criteria and safety bounds.
 
 ### 3.3 Consensus as a Loop
 
-Multi-model consensus is a special case of Loop Engineering:
+Multi-model consensus is a special case of Loop Architecture:
 
 ```
 Loop until agreement >= quorum:
@@ -198,7 +198,7 @@ The 10% latency increase is the cost of the evaluation loop. The 82% reduction i
 
 ## 5. When NOT to Use Loops
 
-Loop Engineering is not universally applicable:
+Loop Architecture is not universally applicable:
 
 - **Real-time systems** (< 100ms budget): Loops add latency
 - **Creative generation**: No objective convergence criterion exists
@@ -213,7 +213,7 @@ Loop Engineering is not universally applicable:
 | LangGraph cycles | Partially | User-defined | No | Limited |
 | AutoGen conversations | Partially | Token limit | No | Chat logs |
 | DSPy optimization | Offline only | Converged | Yes (offline) | Metrics |
-| **Loop Engineering** | **Yes (runtime)** | **Formal criteria** | **Yes (runtime)** | **Full traces** |
+| **Loop Architecture** | **Yes (runtime)** | **Formal criteria** | **Yes (runtime)** | **Full traces** |
 
 ## 7. Future Work
 
@@ -224,9 +224,9 @@ Loop Engineering is not universally applicable:
 
 ## 8. Conclusion
 
-Loop Engineering transforms AI systems from "hope it works" to "guaranteed to converge or explicitly report why it can't." The 10-40ms latency overhead per iteration is a small price for the reliability gains demonstrated in production.
+Loop Architecture transforms AI systems from "hope it works" to "guaranteed to converge or explicitly report why it can't." The 10-40ms latency overhead per iteration is a small price for the reliability gains demonstrated in production.
 
-The key contribution is treating self-correction as a **first-class engineering primitive** rather than an afterthought. When every AI output passes through an evaluation gate before reaching users, the entire system becomes trustworthy by construction.
+The key contribution is treating self-correction as a **first-class architectural primitive** rather than an afterthought. When every AI output passes through an evaluation gate before reaching users, the entire system becomes trustworthy by construction.
 
 ---
 

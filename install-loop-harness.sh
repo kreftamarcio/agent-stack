@@ -6,7 +6,7 @@
 # https://github.com/kreftamarcio/q1-agent-stack
 # ─────────────────────────────────────────────────────────────────────
 # ============================================================
-# Q1 Digital — Loop Engineering + Harness + Graph Skills
+# Q1 Digital — Loop Architecture + Harness + Graph Skills
 # Installs: COG second-brain skills, loopkit skills
 # ============================================================
 
@@ -22,7 +22,7 @@ warn() { echo -e "${YELLOW}[!]${NC} $1"; }
 err() { echo -e "${RED}[✗]${NC} $1"; }
 
 echo "══════════════════════════════════════════════════════"
-echo "  Loop Engineering + Harness + Graph Skills Installer"
+echo "  Loop Architecture + Harness + Graph Skills Installer"
 echo "══════════════════════════════════════════════════════"
 echo ""
 
@@ -42,7 +42,7 @@ if [ ! -d "$COG_TEMP/skills" ]; then
 fi
 
 COG_SKILLS=(
-  "loop-engineering"
+  "loop-architecture"
   "closed-loop"
   "review-cockpit"
   "no-ai-slop"
@@ -166,12 +166,12 @@ echo "  ✅ Loop + Harness + Graph Skills Installed!"
 echo "══════════════════════════════════════════════════════"
 echo ""
 echo "Installed:"
-echo "  • COG: ${#COG_SKILLS[@]} skills (loop-engineering, closed-loop, etc)"
+echo "  • COG: ${#COG_SKILLS[@]} skills (loop-architecture, closed-loop, etc)"
 echo "  • Loopkit: ${#LOOPKIT_SKILLS[@]} skills (harness, verification, etc)"
 echo "  • Total new skills: $((${#COG_SKILLS[@]} + ${#LOOPKIT_SKILLS[@]}))"
 echo ""
 echo "Key capabilities added:"
-echo "  • Loop Engineering (COG patterns: ReAct, Reflexion, Plan-Execute-Verify)"
+echo "  • Loop Architecture (COG patterns: ReAct, Reflexion, Plan-Execute-Verify)"
 echo "  • Closed-Loop Harness (V-Model: worker never self-grades)"
 echo "  • Adversarial Verification (red-team your own output)"
 echo "  • Subagent Fanout (graph fork: parallel sub-agents)"

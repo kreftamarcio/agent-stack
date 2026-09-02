@@ -54,7 +54,7 @@ Multi-agent is frequently cargo-culted. The honest justification is narrow:
    call frequently beats a five-agent chain.
 2. "Give each agent a persona." Personas are prompt content, not architecture.
 3. "It looks sophisticated." This is the actual reason most of the time, and it
-   is not an engineering justification.
+   is not an architectural justification.
 
 **Design rule derived from this:** the framework must make single-agent execution
 as ergonomic as multi-agent, so that topology is chosen on merit rather than

@@ -216,7 +216,7 @@ TypeScript is the only supported language. No Python bindings planned.
 
 ### Rationale
 
-- **Target audience**: Backend engineers building production AI features
+- **Target audience**: Backend developers building production AI features
   in existing TypeScript/Node.js stacks. They shouldn't need a Python
   sidecar for agent orchestration.
 - **Type safety at boundaries**: Multi-agent systems have many interfaces

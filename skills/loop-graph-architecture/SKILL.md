@@ -1,14 +1,14 @@
 ---
-name: loop-graph-engineering
-description: Diretrizes estritas de Loop Engineering, arquitetura orientada a grafos acíclicos dirigidos (DAGs), validação de contratos tipados Zod em tempo de execução e resiliência via circuit breakers determinísticos.
+name: loop-graph-architecture
+description: Diretrizes estritas de Loop Architecture, arquitetura orientada a grafos acíclicos dirigidos (DAGs), validação de contratos tipados Zod em tempo de execução e resiliência via circuit breakers determinísticos.
 ---
 
-# Q1 Skill: Loop & Graph Engineering Protocol
+# Q1 Skill: Loop & Graph Architecture Protocol
 
 ## 1. Visão Geral
 Este protocolo rege o design, implementação e auditoria de qualquer fluxo de agentes, loops de validação e grafos de computação no **Q1 Agent Stack**. Toda execução deve ser determinística, observável, idempotente e protegida contra ciclos infinitos.
 
-## 2. Invariantes de Engenharia de Grafos
+## 2. Invariantes de Arquitetura de Grafos
 1. **Contratos Estritos de I/O (Zod/TypeScript):**
    - Cada nó/agente do grafo **DEVE** declarar um schema Zod explícito para entrada (`InputSchema`) e saída (`OutputSchema`).
    - Nenhuma transição de borda (edge) é permitida sem validação em tempo de execução.

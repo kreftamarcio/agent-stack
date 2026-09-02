@@ -193,7 +193,7 @@ def generate_manifest():
         
         for r in repos:
             pkg_dir = PACKAGES_DIR / domain / r
-            desc = "Módulo de engenharia integrada Q1"
+            desc = "Módulo de desenvolvimento integrado Q1"
             if pkg_dir.exists() and (pkg_dir / "package.json").exists():
                 try:
                     with open(pkg_dir / "package.json", "r") as f:

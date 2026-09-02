@@ -2,7 +2,7 @@
 
 # ⚡ Q1 AGENT STACK
 
-**The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Engineering Monorepo**
+**The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
 [![CI Status](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/ci.yml)
 [![CodeQL Security](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/codeql.yml/badge.svg)](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/codeql.yml)
@@ -16,18 +16,18 @@
 
 ---
 
-[Módulos & Pacotes](#-catálogo-de-módulos-consolidados) • [Arquitetura de Grafos](#-arquitetura-e-topologia-de-grafos) • [Contratos Estritos](#-loop--graph-engineering-padrões) • [Instalação Rápida](#-instalação-e-início-rápido) • [Contribuindo](#-governança-e-contribuição)
+[Módulos & Pacotes](#-catálogo-de-módulos-consolidados) • [Arquitetura de Grafos](#-arquitetura-e-topologia-de-grafos) • [Contratos Estritos](#-loop--graph-architecture-padrões) • [Instalação Rápida](#-instalação-e-início-rápido) • [Contribuindo](#-governança-e-contribuição)
 
 </div>
 
 ---
 
-## 🎯 Filosofia de Engenharia e Princípios Fundamentais
+## 🎯 Princípios de Desenvolvimento e Arquitetura e Princípios Fundamentais
 
 O **Q1 Agent Stack** foi construído com base em uma premissa clara: infraestrutura para agentes autônomos deve ser tratada com o mesmo rigor de sistemas distribuídos de missão crítica, e não como scripts ou prompts experimentais.
 
 1. **Unificação Modular (80 Módulos Integrados):** Centralização de agentes, Graph RAG, MLOps, transações Saga e segurança em um único workspace desacoplado e versionado (`@q1digital/*`).
-2. **Loop & Graph Engineering:** Circuit breakers determinísticos, limites rígidos de retentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
+2. **Loop & Graph Architecture:** Circuit breakers determinísticos, limites rígidos de retentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
 3. **Contratos Estritos de I/O em Tempo de Execução:** Validação 100% via **Zod & TypeScript** em cada nó, garantindo que nenhum dado não tipado ou inválido transite entre agentes.
 4. **Separação entre Implementação e Auditoria:** Papéis bem definidos onde executores não aprovam o próprio trabalho e a verificação é baseada em evidências reproduzíveis.
 5. **Integração Nativa Google Antigravity & ClickUp:** Suporte a plugins de primeira classe, automações auditadas e pipelines CI/CD automatizados com SAST e CodeQL.
@@ -104,7 +104,7 @@ O monorepo está organizado em 6 pilares de domínio técnico em `packages/`:
 
 ---
 
-## 🔁 Loop & Graph Engineering Padrões
+## 🔁 Loop & Graph Architecture Padrões
 
 1. **Idempotência de Nós:** Nenhum nó do grafo produz efeitos colaterais sem persistência explícita de checkpoint.
 2. **Circuit Breakers & Retentativas Limitadas:** Máximo de 3 tentativas com backoff e transição para estado seguro de fallback.
@@ -154,7 +154,7 @@ npm run consolidate:all
 
 ## 📜 Governança e Contribuição
 
-- [`ENGINEERING.md`](ENGINEERING.md): Regras de desenvolvimento e padrões de código.
+- [`DEVELOPMENT.md`](DEVELOPMENT.md): Regras de desenvolvimento e padrões de código.
 - [`MONOREPO_ARCHITECTURE.md`](MONOREPO_ARCHITECTURE.md): Detalhamento técnico da arquitetura.
 - [`LOOP_HARNESS_GRAFOS.md`](LOOP_HARNESS_GRAFOS.md): Guia de arquitetura de grafos e loops.
 - [`MCP_ARCHITECTURE.md`](MCP_ARCHITECTURE.md): Topologia e especificações dos servidores MCP.

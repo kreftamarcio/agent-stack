@@ -126,7 +126,7 @@ fi
 
 # ─── 9. Loop + Harness Skills (COG + loopkit) ────────────────
 echo ""
-echo "── Step 9/9: Installing Loop Engineering + Harness Skills ──"
+echo "── Step 9/9: Installing Loop Architecture + Harness Skills ──"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 if [ -f "$SCRIPT_DIR/install-loop-harness.sh" ]; then
   bash "$SCRIPT_DIR/install-loop-harness.sh"
@@ -175,7 +175,7 @@ echo "  • clickup-agentic-native (ClickUp↔GitHub MCP bridge)"
 echo "  • github-mcp-server (repos, issues, PRs, security)"
 echo "  • git-mcp (anti-hallucination via real docs)"
 echo "  • code-reasoning (sequential thinking)"
-echo "  • COG skills (loop-engineering, closed-loop)"
+echo "  • COG skills (loop-architecture, closed-loop)"
 echo "  • loopkit (53 harness skills)"
 echo ""
 echo "MCP Servers: 6 | Skills: 305+ | Commands: 122+ | Agents: 74+"

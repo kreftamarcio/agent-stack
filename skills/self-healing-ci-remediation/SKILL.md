@@ -6,7 +6,7 @@ Agente especializado em análise de Abstract Syntax Trees (AST) para auto-recupe
 ## Core Rules
 1. **Targeted AST Mutations**: Modificações de código são restritas a nós sintáticos específicos (imports, retornos e tipos explícitos), preservando a lógica de negócio original.
 2. **Zero Breaking Changes**: Nenhuma correção de auto-recuperação é aplicada sem passar previamente por checagem estática (`tsc --noEmit`) em sandbox temporário.
-3. **Audit Log & Semantic Diffs**: Toda alteração gera um diff semântico estruturado para revisão de engenharia.
+3. **Audit Log & Semantic Diffs**: Toda alteração gera um diff semântico estruturado para revisão de desenvolvimento.
 
 ## Schema Definition (TypeScript & Zod)
 ```typescript

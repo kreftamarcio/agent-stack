@@ -3,7 +3,7 @@
 Este arquivo é lido automaticamente pelo OpenAI Codex CLI, GitHub Copilot Workspace, e outras tools que consomem AGENTS.md.
 Modelo único: **gpt-5.6-sol**. Sem fallback.
 
-Regras compartilhadas: ver **ENGINEERING.md**
+Regras compartilhadas: ver **DEVELOPMENT.md**
 
 ---
 

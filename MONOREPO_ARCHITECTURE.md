@@ -18,13 +18,13 @@ q1-agent-stack/
 ├── scripts/             # Engines de consolidação e automação
 ├── PACKAGES_MANIFEST.md # Catálogo de 80 módulos
 ├── MCP_ARCHITECTURE.md  # Topologia de servidores MCP
-├── ENGINEERING.md       # Regras de engenharia e verificação
-└── LOOP_HARNESS_GRAFOS.md # Padrões de Loop Engineering & Grafos
+├── DEVELOPMENT.md       # Regras de desenvolvimento e verificação
+└── LOOP_HARNESS_GRAFOS.md # Padrões de Loop Architecture & Grafos
 ```
 
 ---
 
-## 2. Padrões de Loop & Graph Engineering
+## 2. Padrões de Loop & Graph Architecture
 1. **Contratos Estritos de I/O (Zod/TypeScript):**
    Cada pacote expõe schemas tipados em `src/contracts/` ou `src/types/`. Toda comunicação entre nós ou agentes é validada em tempo de execução via Zod.
 2. **Topologia de Grafos e Estado Idempotente:**

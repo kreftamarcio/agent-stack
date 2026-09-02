@@ -60,7 +60,7 @@ const TechStackSchema = z.object({
   cloudProvider: z.string().optional(),
   programmingLanguages: z.array(z.string()),
   frameworks: z.array(z.string()),
-  hasEngineering: z.boolean(),
+  hasTechTeam: z.boolean(),
 });
 
 const orchestrator = new Orchestrator({
@@ -96,7 +96,7 @@ const orchestrator = new Orchestrator({
     new Agent({
       name: 'tech-stack-detector',
       model: 'groq/llama-3.1-70b-versatile',
-      role: 'Given a company domain, determine their likely technology stack: programming languages, frameworks, cloud provider, and whether they have an engineering team.',
+      role: 'Given a company domain, determine their likely technology stack: programming languages, frameworks, cloud provider, and whether they have a software development team.',
       outputSchema: TechStackSchema,
       dependsOn: ['parser'],
       temperature: 0.2,
@@ -117,7 +117,7 @@ const orchestrator = new Orchestrator({
       model: 'groq/llama-3.1-8b-instant',
       role: `Score this lead 0-100 based on:
         - C-level/VP contact: +25
-        - Engineering team present: +20
+        - Software development team present: +20
         - Company size > 50: +15
         - Known tech stack overlap with our product: +20
         - Valid LinkedIn URL: +10

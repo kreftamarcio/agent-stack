@@ -3,7 +3,7 @@
 Carregado automaticamente pelo Claude Code no início da sessão.
 Modelo único: **claude-opus-5**. Sem fallback.
 
-Regras compartilhadas: ver **ENGINEERING.md**
+Regras compartilhadas: ver **DEVELOPMENT.md**
 
 ---
 
