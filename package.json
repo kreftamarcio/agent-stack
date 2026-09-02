@@ -10,12 +10,13 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "npx tsx --test src/**/*.test.ts",
+    "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
     "audit:security": "npm audit --audit-level=high",
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all"
   },
   "devDependencies": {
+    "@types/node": "^26.4.1",
     "tsx": "^4.19.0",
     "typescript": "^5.4.5",
     "zod": "^3.23.8"

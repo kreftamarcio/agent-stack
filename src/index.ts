@@ -33,3 +33,9 @@ export const GraphNodeContractSchema = z.object({
 });
 
 export type GraphNodeContract = z.infer<typeof GraphNodeContractSchema>;
+
+// Re-export Q1 Brain Neural Core & Satellite Adapters
+export * from "./brain/contracts.js";
+export * from "./brain/skills-bridge.js";
+export * from "./brain/adapters.js";
+export * from "./brain/engine.js";
