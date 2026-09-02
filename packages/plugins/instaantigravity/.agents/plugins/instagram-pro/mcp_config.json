@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "instaantigravity": {
+      "command": "node",
+      "args": ["build/index.js"],
+      "env": {
+        "INSTAGRAM_ACCESS_TOKEN": "${INSTAGRAM_ACCESS_TOKEN}",
+        "INSTAGRAM_FB_ACCESS_TOKEN": "${INSTAGRAM_FB_ACCESS_TOKEN}",
+        "INSTAGRAM_FB_IG_USER_ID": "${INSTAGRAM_FB_IG_USER_ID}"
+      }
+    }
+  }
+}
