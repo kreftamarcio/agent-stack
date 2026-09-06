@@ -1,40 +1,28 @@
-<div align="center">
-
 # ⚡ Q1 AGENT STACK
+
+[![pipeline status](https://gitlab.com/Q1digital/q1-agent-stack/badges/main/pipeline.svg)](https://gitlab.com/Q1digital/q1-agent-stack/-/pipelines)
 
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
-[![CI Status](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/ci.yml)
-[![CodeQL Security](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/codeql.yml/badge.svg)](https://github.com/kreftamarcio/q1-agent-stack/actions/workflows/codeql.yml)
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
-[![Node: >=20.0.0](https://img.shields.io/badge/Node.js-%3E%3D20.0.0-339933?logo=node.js)](package.json)
-[![TypeScript: 5.4+](https://img.shields.io/badge/TypeScript-5.4+-3178C6?logo=typescript)](tsconfig.json)
-[![Zod Validated](https://img.shields.io/badge/Contracts-Zod--Validated-3E67B1?logo=zod)](src/index.ts)
-[![Antigravity 2.0 Ready](https://img.shields.io/badge/Google_Antigravity-2.0_Native-FF6F00)](packages/plugins/instaantigravity)
-
-*A unified, versioned, observable monorepo consolidating 80+ state-of-the-art AI agent packages, Graph RAG engines, MLOps platforms, resilient distributed sagas, and enterprise security tools.*
+- **Repositório GitLab:** https://gitlab.com/Q1digital/q1-agent-stack
+- **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native, ClickUp Integration.
+- **Licença:** AGPL-3.0
 
 ---
 
-[Módulos & Pacotes](#-catálogo-de-módulos-consolidados) • [Arquitetura de Grafos](#-arquitetura-e-topologia-de-grafos) • [Contratos Estritos](#-loop--graph-architecture-padrões) • [Instalação Rápida](#-instalação-e-início-rápido) • [Contribuindo](#-governança-e-contribuição)
+## 🎯 Princípios Fundamentais & Arquitetura
 
-</div>
+O **Q1 Agent Stack** é um monorepo consolidando 80+ módulos modulares organizados sob a premissa de sistemas distribuídos de missão crítica:
 
----
-
-## 🎯 Princípios de Desenvolvimento e Arquitetura e Princípios Fundamentais
-
-O **Q1 Agent Stack** foi construído com base em uma premissa clara: infraestrutura para agentes autônomos deve ser tratada com o mesmo rigor de sistemas distribuídos de missão crítica, e não como scripts ou prompts experimentais.
-
-1. **Unificação Modular (80 Módulos Integrados):** Centralização de agentes, Graph RAG, MLOps, transações Saga e segurança em um único workspace desacoplado e versionado (`@q1digital/*`).
-2. **Loop & Graph Architecture:** Circuit breakers determinísticos, limites rígidos de retentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
-3. **Contratos Estritos de I/O em Tempo de Execução:** Validação 100% via **Zod & TypeScript** em cada nó, garantindo que nenhum dado não tipado ou inválido transite entre agentes.
-4. **Separação entre Implementação e Auditoria:** Papéis bem definidos onde executores não aprovam o próprio trabalho e a verificação é baseada em evidências reproduzíveis.
-5. **Integração Nativa Google Antigravity & ClickUp:** Suporte a plugins de primeira classe, automações auditadas e pipelines CI/CD automatizados com SAST e CodeQL.
+1. **Unificação Modular (80 Módulos Integrados):** Workspace unificado em `@q1digital/*` divididos em 6 domínios técnicos em `packages/`.
+2. **Loop & Graph Architecture:** Circuit breakers determinísticos, limite estrito de 3 tentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
+3. **Contratos Estritos de I/O em Tempo de Execução:** Validação 100% tipada com Zod e TypeScript em cada nó/agente (`AgentStateSchema`, `GraphNodeContractSchema`).
+4. **Separação entre Implementação e Auditoria:** Papéis desacoplados onde quem executa não audita o próprio resultado, com verificação formal de integridade.
+5. **Integração Google Antigravity & ClickUp:** Suporte a plugins de primeira classe, automações auditadas e pipelines CI/CD nativos do GitLab com SAST, Secret Detection e Dependency Scanning.
 
 ---
 
-## 🏛️ Arquitetura e Topologia de Grafos
+## 🏛️ Topologia de Grafos e Domínios
 
 ```mermaid
 flowchart TD
@@ -87,83 +75,96 @@ flowchart TD
 
 ---
 
-## 📦 Catálogo de Módulos Consolidados
-
-O monorepo está organizado em 6 pilares de domínio técnico em `packages/`:
+## 📦 Catálogo de Módulos (80 Pacotes em `packages/`)
 
 | Domínio | Qtd | Pacotes Notáveis | Finalidade |
 |---|:---:|---|---|
-| [`packages/agents/`](packages/agents/) | **20** | `swarm-coordinator`, `agent-replay`, `agent-sandbox`, `agent-memory-index`, `task-decomposer`, `reflection-engine` | Execução, coordenação multi-agente, consenso e time-travel debugging. |
-| [`packages/rag/`](packages/rag/) | **19** | `graph-rag`, `hybrid-search`, `hallucination-detector`, `reranker-server`, `chunk-optimizer`, `knowledge-graph-builder` | RAG aumentado por grafos de conhecimento, reranking e grounding factual. |
-| [`packages/mlops/`](packages/mlops/) | **17** | `feature-store`, `pipeline-orchestrator`, `model-monitor`, `model-router`, `experiment-tracker`, `synthetic-data-gen` | Orquestração de pipelines de ML, feature stores online/offline e roteamento de LLMs. |
-| [`packages/distributed/`](packages/distributed/) | **9** | `saga-orchestrator`, `stream-processor`, `rate-limiter-pro`, `cache-invalidator`, `data-lakehouse` | Padrão Saga distribuído, tolerância a falhas e processamento de streams em tempo real. |
-| [`packages/security/`](packages/security/) | **14** | `agent-supply-chain-firewall`, `q1-agent-adversarial-bench`, `threat-modeler`, `audit-chain`, `policy-engine` | Firewalls de supply-chain, benchmarks adversariais e logs de auditoria criptográficos. |
-| [`packages/plugins/`](packages/plugins/) | **1+** | `instaantigravity` | Plugins nativos para ecossistemas de agentes de produção (Meta Graph API / Antigravity). |
-
-👉 Consulte o [**PACKAGES_MANIFEST.md**](PACKAGES_MANIFEST.md) para a lista completa com os 80 módulos e seus metadados.
+| `packages/agents/` | **20** | `swarm-coordinator`, `agent-replay`, `agent-sandbox`, `agent-memory-index`, `task-decomposer`, `reflection-engine` | Coordenação multi-agente, consenso, time-travel debugging e sandboxing. |
+| `packages/rag/` | **19** | `graph-rag`, `hybrid-search`, `hallucination-detector`, `reranker-server`, `chunk-optimizer`, `knowledge-graph-builder` | RAG em grafos de conhecimento, reranking e grounding factual. |
+| `packages/mlops/` | **17** | `feature-store`, `pipeline-orchestrator`, `model-monitor`, `model-router`, `experiment-tracker`, `synthetic-data-gen` | Orquestração MLOps, feature store online/offline e roteamento de LLMs. |
+| `packages/distributed/` | **9** | `saga-orchestrator`, `stream-processor`, `rate-limiter-pro`, `cache-invalidator`, `data-lakehouse` | Padrão Saga distribuído, tolerância a falhas e streams em tempo real. |
+| `packages/security/` | **14** | `agent-supply-chain-firewall`, `q1-agent-adversarial-bench`, `threat-modeler`, `audit-chain`, `policy-engine` | Firewalls de supply-chain de IA, benchmarks adversariais e auditoria criptográfica. |
+| `packages/plugins/` | **1+** | `instaantigravity` | Plugins nativos para ecossistemas de agentes de produção (Meta Graph API / Antigravity). |
 
 ---
 
-## 🔁 Loop & Graph Architecture Padrões
+## 🧩 Skills Engine (32 Skills em `skills/`)
 
-1. **Idempotência de Nós:** Nenhum nó do grafo produz efeitos colaterais sem persistência explícita de checkpoint.
-2. **Circuit Breakers & Retentativas Limitadas:** Máximo de 3 tentativas com backoff e transição para estado seguro de fallback.
-3. **Contratos Zod Tipados:** Schemas de dados validados estritamente no runtime:
-   ```typescript
-   import { AgentStateSchema, GraphNodeContractSchema } from "@q1digital/q1-agent-stack";
+O catálogo de skills agnósticas de agente é indexado por um **registro machine-readable** com contrato Zod estrito validado no CI a cada pipeline:
 
-   const validState = AgentStateSchema.parse({
-     agentId: "123e4567-e89b-12d3-a456-426614174000",
-     sessionId: "session-q1-001",
-     status: "executing",
-     currentStep: 1,
-     maxAttempts: 3
-   });
-   ```
+- **`skills/registry.json`** — índice canônico das 32 skills com domínio, guardrails (`maxAttempts <= 3`, `evidenceRequired: true`) e ciclo de vida `unverified → draft → validated → deprecated`. O status `validated` só é aceito pelo schema após aprovação total em casos adversariais registrados.
+- **`src/skills-registry/contract.ts`** — contrato Zod do registro, coberto por testes (`npm test`).
+- **`skills/registry.mcp-tool.json`** — ferramenta MCP `query_skill_registry` para consumo por qualquer agente compatível.
+
+Destaques do catálogo:
+
+| Grupo | Skills |
+|---|---|
+| Anti-alucinação | 6 skills `anti-hallucination-*` + `anti-hallucination-provider-playbook` (Claude, OpenAI, Gemini) |
+| Segurança de agentes | `prompt-injection-defense`, `tool-use-guardrails`, `preflight-de-seguranca`, `agent-supply-chain-security` |
+| Avaliação | `eval-harness-golden`, `llm-as-judge-calibrated`, `evals-de-prompt-e-rag` |
+| Contexto e memória | `context-window-engineering`, `semantic-memory-router` |
+| Integrações | `clickup-brain-dev-suite` (8 prompts para o chat do ClickUp Brain), `n8n-mcp-agentic-bridge` |
+| Extração e auditoria | `extracao-e-auditoria` com 17 módulos (GitHub + GitLab) |
+
+Integrações de workspace: `.gitlab/duo/mcp.json` conecta o GitLab Duo ao servidor MCP do ClickUp.
 
 ---
 
-## ⚡ Instalação e Início Rápido
+## 🔁 Padrões de Loop Engineering & Contratos Zod
+
+```typescript
+import { AgentStateSchema, GraphNodeContractSchema } from "@q1digital/q1-agent-stack";
+
+// Validação de estado estrito de runtime
+const validState = AgentStateSchema.parse({
+  agentId: "123e4567-e89b-12d3-a456-426614174000",
+  sessionId: "session-q1-001",
+  status: "executing",
+  currentStep: 1,
+  maxAttempts: 3
+});
+```
+
+---
+
+## ⚡ Comandos Principais do Monorepo
 
 ```bash
-# 1. Clonar o repositório Monorepo
-git clone https://github.com/kreftamarcio/q1-agent-stack.git
-cd q1-agent-stack
-
-# 2. Instalar dependências de todos os workspaces
+# Instalação das dependências do workspace
 npm install
 
-# 3. Executar validação de tipos e testes unitários
+# Testes e validação estrita de tipos
 npm test
 npm run typecheck
 
-# 4. Verificar conformidade de segurança
+# Auditoria de segurança
 npm run audit:security
-```
 
-### Comandos de Automação do Workspace
-```bash
-# Atualizar catálogo PACKAGES_MANIFEST.md
+# Catálogo e sincronização de pacotes
 npm run consolidate:manifest
-
-# Sincronizar e reimportar pacotes remotos
 npm run consolidate:all
 ```
 
+## 🛡️ CI/CD (GitLab nativo)
+
+Todo MR e todo push na `main` executam o pipeline definido em `.gitlab-ci.yml` (Node 22):
+
+| Estágio | Jobs |
+|---|---|
+| quality | `typecheck` |
+| test | `unit_tests` (inclui os testes do contrato do registro de skills) |
+| security | `audit_security` + **SAST**, **Secret Detection** e **Dependency Scanning** (templates oficiais GitLab) |
+
 ---
 
-## 📜 Governança e Contribuição
-
-- [`DEVELOPMENT.md`](DEVELOPMENT.md): Regras de desenvolvimento e padrões de código.
-- [`MONOREPO_ARCHITECTURE.md`](MONOREPO_ARCHITECTURE.md): Detalhamento técnico da arquitetura.
-- [`LOOP_HARNESS_GRAFOS.md`](LOOP_HARNESS_GRAFOS.md): Guia de arquitetura de grafos e loops.
-- [`MCP_ARCHITECTURE.md`](MCP_ARCHITECTURE.md): Topologia e especificações dos servidores MCP.
-- [`SECURITY.md`](SECURITY.md): Política de divulgação responsável de vulnerabilidades.
+## 📜 Documentos de Governança
+- `DEVELOPMENT.md`: Regras de desenvolvimento e padrões de código.
+- `MONOREPO_ARCHITECTURE.md`: Detalhamento técnico da arquitetura.
+- `LOOP_HARNESS_GRAFOS.md`: Guia de arquitetura de grafos e loops.
+- `PACKAGES_MANIFEST.md`: Lista completa dos 80 módulos e seus metadados.
+- `skills/registry.json`: Registro canônico e machine-readable das 32 skills.
+- `SECURITY.md`: Política de divulgação responsável de vulnerabilidades.
 
 ---
-
-<div align="center">
-
-Desenvolvido por **[Marcio Krefta](https://github.com/kreftamarcio)** — Desenvolvedor de Software com IA.
-
-</div>
+Desenvolvido por **Marcio Krefta** — Q1 Digital
