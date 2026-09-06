@@ -1,16 +1,16 @@
 #!/usr/bin/env node
 /**
- * Empacota todas as skills em um único documento Markdown
- * (`dist/clickup-brain-pack.md`) pronto para ser publicado como Doc
- * no ClickUp, permitindo que o ClickUp Brain indexe o catálogo inteiro.
+ * Empacota o ecossistema cognitivo completo do Q1 Agent Stack em um único
+ * documento Markdown (`dist/clickup-brain-pack.md`) pronto para ser publicado
+ * como Doc no ClickUp — o cérebro-mestre que o ClickUp Brain indexa.
+ *
+ * Conteúdo: 32 skills (com todos os módulos) + 7 personas de `agents/`.
  *
  * Uso:  node scripts/build-clickup-brain-pack.mjs
  *
  * Comportamento:
  * - Lê `skills/registry.json` para ordenação e metadados (domínio/status);
  *   se ausente, usa os diretórios de `skills/` em ordem alfabética.
- * - Concatena o SKILL.md de cada skill e, se existir, cada arquivo de
- *   `modules/*.md`, com âncoras e índice navegável.
  * - Sem dependências externas (node:fs / node:path).
  */
 import {
@@ -22,18 +22,19 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 
-const SRC = "skills";
+const SKILLS_SRC = "skills";
+const AGENTS_SRC = "agents";
 const OUT_DIR = "dist";
 const OUT_FILE = join(OUT_DIR, "clickup-brain-pack.md");
 
-if (!existsSync(SRC)) {
-  console.error(`[pack] diretório de origem não encontrado: ${SRC}`);
+if (!existsSync(SKILLS_SRC)) {
+  console.error(`[pack] diretório de origem não encontrado: ${SKILLS_SRC}`);
   process.exit(1);
 }
 
 /** @type {{id: string, domain?: string, status?: string}[]} */
 let skills = [];
-const registryPath = join(SRC, "registry.json");
+const registryPath = join(SKILLS_SRC, "registry.json");
 if (existsSync(registryPath)) {
   const registry = JSON.parse(readFileSync(registryPath, "utf8"));
   skills = registry.skills.map((s) => ({
@@ -42,24 +43,28 @@ if (existsSync(registryPath)) {
     status: s.status,
   }));
 } else {
-  skills = readdirSync(SRC, { withFileTypes: true })
+  skills = readdirSync(SKILLS_SRC, { withFileTypes: true })
     .filter((e) => e.isDirectory())
     .map((e) => ({ id: e.name }))
     .sort((a, b) => a.id.localeCompare(b.id));
 }
 
 const sections = [];
-const tocLines = [];
-let included = 0;
+const tocSkills = [];
+const tocPersonas = [];
+let includedSkills = 0;
+let includedModules = 0;
+let includedPersonas = 0;
 
+// --- Skills + módulos ---
 for (const skill of skills) {
-  const skillDir = join(SRC, skill.id);
+  const skillDir = join(SKILLS_SRC, skill.id);
   const skillFile = join(skillDir, "SKILL.md");
   if (!existsSync(skillFile)) {
     console.warn(`[pack] aviso: ${skillFile} não encontrado; pulando.`);
     continue;
   }
-  included += 1;
+  includedSkills += 1;
 
   const meta = [
     skill.domain ? `domínio: ${skill.domain}` : null,
@@ -68,7 +73,9 @@ for (const skill of skills) {
     .filter(Boolean)
     .join(" | ");
 
-  tocLines.push(`- [${skill.id}](#skill-${skill.id})${meta ? ` — ${meta}` : ""}`);
+  tocSkills.push(
+    `- [${skill.id}](#skill-${skill.id})${meta ? ` — ${meta}` : ""}`,
+  );
 
   const parts = [
     `<a id="skill-${skill.id}"></a>`,
@@ -83,6 +90,7 @@ for (const skill of skills) {
       .filter((f) => f.endsWith(".md"))
       .sort((a, b) => a.localeCompare(b));
     for (const file of moduleFiles) {
+      includedModules += 1;
       parts.push(
         `\n<!-- módulo: ${skill.id}/${file} -->\n`,
         readFileSync(join(modulesDir, file), "utf8").trim(),
@@ -93,23 +101,52 @@ for (const skill of skills) {
   sections.push(parts.join("\n"));
 }
 
+// --- Personas (agents/) ---
+if (existsSync(AGENTS_SRC)) {
+  const personaFiles = readdirSync(AGENTS_SRC)
+    .filter((f) => f.endsWith(".md"))
+    .sort((a, b) => a.localeCompare(b));
+  for (const file of personaFiles) {
+    includedPersonas += 1;
+    const id = file.replace(/\.md$/, "");
+    tocPersonas.push(`- [${id}](#persona-${id})`);
+    sections.push(
+      [
+        `<a id="persona-${id}"></a>`,
+        `\n---\n`,
+        `<!-- persona: ${id} -->`,
+        readFileSync(join(AGENTS_SRC, file), "utf8").trim(),
+      ].join("\n"),
+    );
+  }
+} else {
+  console.warn(`[pack] aviso: diretório ${AGENTS_SRC}/ não encontrado; personas puladas.`);
+}
+
 const header = [
-  "# ⚡ Q1 Agent Stack — ClickUp Brain Skill Pack",
+  "# 🧠 Q1 AGENT STACK — CÉREBRO-MESTRE (ClickUp Brain Pack)",
   "",
-  `> Documento gerado por \`scripts/build-clickup-brain-pack.mjs\`. Não editar manualmente.`,
-  `> Skills incluídas: ${included}. Fonte canônica: repositório GitLab \`Q1digital/q1-agent-stack\`, diretório \`skills/\`.`,
+  "> Este documento é o cérebro central do Q1 Agent Stack para o ClickUp Brain.",
+  "> Gerado por `scripts/build-clickup-brain-pack.mjs`. Não editar manualmente.",
+  `> Conteúdo: ${includedSkills} skills, ${includedModules} módulos e ${includedPersonas} personas.`,
+  "> Fonte canônica: repositório GitLab `Q1digital/q1-agent-stack` (`skills/` e `agents/`).",
   "> Skills com status diferente de 'validated' devem ser tratadas como rascunho.",
   "",
   "## Como usar no ClickUp",
   "1. Crie um Doc no ClickUp e cole este conteúdo (ou importe o arquivo).",
-  "2. O ClickUp Brain passa a indexar todas as skills nas respostas do chat.",
-  "3. Para uso direto, copie o bloco de prompt da skill desejada.",
+  "2. O ClickUp Brain passa a indexar todo o ecossistema nas respostas do chat.",
+  "3. Para uso direto, copie o bloco de prompt da skill ou persona desejada.",
   "",
-  "## Índice",
-  ...tocLines,
+  "## Índice — Skills",
+  ...tocSkills,
+  "",
+  "## Índice — Personas (agents/)",
+  ...tocPersonas,
 ].join("\n");
 
 mkdirSync(OUT_DIR, { recursive: true });
 writeFileSync(OUT_FILE, `${header}\n${sections.join("\n\n")}\n`);
 
-console.log(`[pack] ${included} skills empacotadas em ${OUT_FILE}`);
+console.log(
+  `[pack] ${includedSkills} skills, ${includedModules} módulos e ${includedPersonas} personas empacotados em ${OUT_FILE}`,
+);
