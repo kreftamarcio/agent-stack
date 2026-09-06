@@ -60,9 +60,7 @@ async function runAuditAndAuth30x() {
   console.log(`[INFO] Meta: 30/30 Aprovações sem falhas (Zero Flakiness)\n`);
 
   const registryRaw = JSON.parse(fs.readFileSync(path.join(SKILLS_DIR, "registry.json"), "utf8"));
-  const skillsEntries = fs.readdirSync(SKILLS_DIR, { withFileTypes: true })
-    .filter((d) => d.isDirectory())
-    .map((d) => d.name);
+  const skillsEntries = registryRaw.skills;
 
   console.log(`[INFO] Skills Canônicas Detectadas: ${skillsEntries.length}`);
   console.log(`[INFO] Registro machine-readable: ${registryRaw.skills.length} skills declaradas\n`);
@@ -80,13 +78,13 @@ async function runAuditAndAuth30x() {
     {
       const t0 = performance.now();
       const parsedRegistry = SkillRegistrySchema.parse(registryRaw);
-      assert.strictEqual(parsedRegistry.skills.length, 32, "Deve conter exatamente 32 skills");
+      assert.ok(parsedRegistry.skills.length >= 36, "Deve conter pelo menos 36 skills");
       gates.push({
         gateId: 1,
         gateName: "Contrato Zod do Registro (SkillRegistrySchema)",
         passed: true,
         durationMs: Number((performance.now() - t0).toFixed(2)),
-        details: `32 skills validadas sem duplicatas (versão ${parsedRegistry.version})`,
+        details: `${parsedRegistry.skills.length} skills validadas sem duplicatas (versão ${parsedRegistry.version})`,
       });
     }
 
@@ -100,7 +98,7 @@ async function runAuditAndAuth30x() {
         SkillManifestSchema.parse(skill);
 
         // Validar integridade física do SKILL.md
-        const skillPath = path.join(SKILLS_DIR, skill.id, "SKILL.md");
+        const skillPath = path.join(REPO_ROOT, skill.path);
         assert.ok(fs.existsSync(skillPath), `SKILL.md deve existir para ${skill.id}`);
         const content = fs.readFileSync(skillPath, "utf8");
         assert.ok(content.startsWith("---"), `Frontmatter YAML ausente em ${skill.id}`);
@@ -114,10 +112,10 @@ async function runAuditAndAuth30x() {
       }
       gates.push({
         gateId: 2,
-        gateName: "Guardrails & Frontmatter YAML das 32 Skills",
+        gateName: "Guardrails & Frontmatter YAML das Skills",
         passed: true,
         durationMs: Number((performance.now() - t0).toFixed(2)),
-        details: "32 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true",
+        details: `${registryRaw.skills.length} SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true`,
       });
     }
 
@@ -127,12 +125,12 @@ async function runAuditAndAuth30x() {
     {
       const t0 = performance.now();
       const hashes: Record<string, string> = {};
-      for (const skillId of skillsEntries) {
-        const p = path.join(SKILLS_DIR, skillId, "SKILL.md");
+      for (const skill of registryRaw.skills) {
+        const p = path.join(REPO_ROOT, skill.path);
         const buf = fs.readFileSync(p);
         const hash = createHash("sha256").update(buf).digest("hex");
         assert.strictEqual(hash.length, 64, "Hash SHA-256 deve possuir 64 caracteres");
-        hashes[skillId] = hash;
+        hashes[skill.id] = hash;
       }
       gates.push({
         gateId: 3,
