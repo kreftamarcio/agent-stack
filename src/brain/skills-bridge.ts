@@ -1,9 +1,16 @@
 /**
- * Q1 BRAIN — SKILLS & KNOWLEDGE BRIDGE (ANTHROPIC ON-DEMAND ROUTING)
- * =================================================================
- * Conecta e ativa em runtime as skills canônicas do Q1 Agent Stack
- * utilizando roteamento semântico por intenção e módulos sob demanda,
- * eliminando o anti-padrão de gatilho genérico "qualquer tarefa".
+ * Q1 BRAIN — SKILLS & KNOWLEDGE BRIDGE (ROTEAMENTO SOB DEMANDA)
+ * ============================================================
+ * Roteia por intenção e ativa em runtime as skills registradas do Q1 Agent Stack.
+ *
+ * REGRA DE MARCADOR (por que os nomes mudaram):
+ * Um hook aqui declara que a política é EXIGIDA para aquela execução. Ele não
+ * executa a verificação. Marcadores como `_groundingVerified: true` ou
+ * `_crossModelConsensus: "UNANIMOUS_PASS"` viravam prova falsa: qualquer leitor,
+ * humano ou agente, concluía que a checagem havia acontecido. Agora cada política
+ * expõe o par `*Required` (exigida) e `*Status` (`not_evaluated` até que um
+ * verificador real rode e sobrescreva o valor). Assim o payload nunca afirma
+ * mais do que o runtime fez.
  */
 
 import { createHash } from "node:crypto";
@@ -17,9 +24,21 @@ const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..", "..");
 const REGISTRY_PATH = path.join(REPO_ROOT, "skills", "registry.json");
 
+/** Estado de uma política roteada, antes de qualquer verificação real. */
+export const NOT_EVALUATED = "not_evaluated" as const;
+
 export interface SkillAuditHook {
   skillName: string;
-  category: "graph" | "swarm" | "rag" | "mlops" | "security" | "plugin" | "architecture" | "reasoning" | "automation";
+  category:
+    | "graph"
+    | "swarm"
+    | "rag"
+    | "mlops"
+    | "security"
+    | "plugin"
+    | "architecture"
+    | "reasoning"
+    | "automation";
   validatePrecondition: (req: BrainExecutionRequest) => boolean;
   applyPolicy: (payload: Record<string, unknown>) => Record<string, unknown>;
 }
@@ -37,7 +56,7 @@ export class SkillsBridge {
       skillName: "loop-graph-architecture",
       category: "graph",
       validatePrecondition: (req) => req.maxAttempts <= 3,
-      applyPolicy: (p) => ({ ...p, _loopGated: true }),
+      applyPolicy: (p) => ({ ...p, _loopGatingRequired: true, _loopGatingStatus: NOT_EVALUATED }),
     });
 
     // 2. Anti-Hallucination Grounding
@@ -45,7 +64,7 @@ export class SkillsBridge {
       skillName: "anti-hallucination-adversarial-11",
       category: "rag",
       validatePrecondition: (req) => req.requireGrounding === true,
-      applyPolicy: (p) => ({ ...p, _groundingVerified: true }),
+      applyPolicy: (p) => ({ ...p, _groundingRequired: true, _groundingStatus: NOT_EVALUATED }),
     });
 
     // 3. Multi-Agent Swarm Orchestrator
@@ -53,7 +72,7 @@ export class SkillsBridge {
       skillName: "multi-agent-swarm-orchestrator",
       category: "swarm",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _swarmConsensus: "achieved" }),
+      applyPolicy: (p) => ({ ...p, _swarmConsensusRequired: true, _swarmConsensusStatus: NOT_EVALUATED }),
     });
 
     // 4. MLOps Feature Pipeline Guard
@@ -61,19 +80,26 @@ export class SkillsBridge {
       skillName: "mlops-feature-pipeline-guard",
       category: "mlops",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _pointInTimeCorrect: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _pointInTimeCorrectnessRequired: true,
+        _pointInTimeCorrectnessStatus: NOT_EVALUATED,
+      }),
     });
 
-    // 5. Agent Supply Chain Security
+    // 5. Agent Supply Chain Security — hash calculado de fato sobre o payload
     this.register({
       skillName: "agent-supply-chain-security",
       category: "security",
       validatePrecondition: () => true,
       applyPolicy: (p) => {
-        const auditHash = createHash("sha256")
-          .update(JSON.stringify(p))
-          .digest("hex");
-        return { ...p, _auditChainHash: auditHash };
+        const auditHash = createHash("sha256").update(JSON.stringify(p)).digest("hex");
+        return {
+          ...p,
+          _auditChainHash: auditHash,
+          _supplyChainAuditRequired: true,
+          _supplyChainAuditStatus: NOT_EVALUATED,
+        };
       },
     });
 
@@ -82,25 +108,29 @@ export class SkillsBridge {
       skillName: "instaantigravity-automation-engine",
       category: "plugin",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _metaGraphCompliant: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _metaGraphComplianceRequired: true,
+        _metaGraphComplianceStatus: NOT_EVALUATED,
+      }),
     });
 
-    // 7. Extração e Auditoria (ClickUp Brain Protocol - 5 Gates Estáticos)
+    // 7. Extração e Auditoria — os cinco gates precisam ser avaliados, não presumidos
     this.register({
       skillName: "extracao-e-auditoria",
       category: "security",
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _clickupBrainAudited: true,
+        _auditRequired: true,
         _fiveStaticGates: {
-          gate1_scope: "PASS",
-          gate2_deterministic_procedure: "PASS",
-          gate3_collision_prevention: "PASS",
-          gate4_evidence_discipline: "PASS",
-          gate5_claims_integrity: "PASS",
+          gate1_scope: NOT_EVALUATED,
+          gate2_deterministic_procedure: NOT_EVALUATED,
+          gate3_collision_prevention: NOT_EVALUATED,
+          gate4_evidence_discipline: NOT_EVALUATED,
+          gate5_claims_integrity: NOT_EVALUATED,
         },
-        _evidenceTimestamp: new Date().toISOString(),
+        _routingTimestamp: new Date().toISOString(),
       }),
     });
 
@@ -109,7 +139,7 @@ export class SkillsBridge {
       skillName: "code-review-estrito",
       category: "security",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _strictCodeReviewed: true }),
+      applyPolicy: (p) => ({ ...p, _strictCodeReviewRequired: true, _strictCodeReviewStatus: NOT_EVALUATED }),
     });
 
     // 9. Preflight de Segurança
@@ -117,7 +147,11 @@ export class SkillsBridge {
       skillName: "preflight-de-seguranca",
       category: "security",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _strideThreatModelEvaluated: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _strideThreatModelRequired: true,
+        _strideThreatModelStatus: NOT_EVALUATED,
+      }),
     });
 
     // 10. Evals de Prompt e RAG
@@ -125,7 +159,7 @@ export class SkillsBridge {
       skillName: "evals-de-prompt-e-rag",
       category: "rag",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _promptRAGEvalsPassed: true }),
+      applyPolicy: (p) => ({ ...p, _promptRagEvalsRequired: true, _promptRagEvalsStatus: NOT_EVALUATED }),
     });
 
     // 11. Review de Arquitetura
@@ -133,7 +167,11 @@ export class SkillsBridge {
       skillName: "review-de-arquitetura",
       category: "architecture",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _architectureInvariantsVerified: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _architectureInvariantsRequired: true,
+        _architectureInvariantsStatus: NOT_EVALUATED,
+      }),
     });
 
     // 12. Anti-Hallucination Source-Driven
@@ -141,7 +179,11 @@ export class SkillsBridge {
       skillName: "anti-hallucination-source-driven",
       category: "rag",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _sourceDrivenGrounding: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _sourceDrivenGroundingRequired: true,
+        _sourceDrivenGroundingStatus: NOT_EVALUATED,
+      }),
     });
 
     // 13. Formal Verification State Guard
@@ -149,7 +191,11 @@ export class SkillsBridge {
       skillName: "formal-verification-state-guard",
       category: "security",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _formalStateGuardVerified: true }),
+      applyPolicy: (p) => ({
+        ...p,
+        _formalStateGuardRequired: true,
+        _formalStateGuardStatus: NOT_EVALUATED,
+      }),
     });
 
     // 14. Distributed Rate Mesh
@@ -157,20 +203,21 @@ export class SkillsBridge {
       skillName: "distributed-rate-mesh",
       category: "architecture",
       validatePrecondition: () => true,
-      applyPolicy: (p) => ({ ...p, _rateMeshAllocated: true }),
+      applyPolicy: (p) => ({ ...p, _rateMeshRequired: true, _rateMeshStatus: NOT_EVALUATED }),
     });
 
-    // --- FRONTIER ELITE SKILLS ---
-    // 15. Cognitive Verifier Tree (Neuro-Symbolic MCTS)
+    // --- FRONTIER SKILLS ---
+    // 15. Cognitive Verifier Tree
     this.register({
       skillName: "cognitive-verifier-tree",
       category: "reasoning",
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _cognitiveTreeVerified: true,
-        _mctsHypothesisTested: 3,
-        _proofAnchorValid: true,
+        _cognitiveTreeRequired: true,
+        _cognitiveTreeStatus: NOT_EVALUATED,
+        _mctsHypothesesTested: null,
+        _proofAnchorStatus: NOT_EVALUATED,
       }),
     });
 
@@ -181,8 +228,9 @@ export class SkillsBridge {
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _redteamProbeClean: true,
-        _zeroTrustSanitized: true,
+        _redteamProbeRequired: true,
+        _redteamProbeStatus: NOT_EVALUATED,
+        _zeroTrustSanitizationStatus: NOT_EVALUATED,
       }),
     });
 
@@ -193,8 +241,9 @@ export class SkillsBridge {
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _dagAcyclicPlan: true,
-        _subgoalCount: 3,
+        _dagAcyclicPlanRequired: true,
+        _dagAcyclicPlanStatus: NOT_EVALUATED,
+        _subgoalCount: null,
       }),
     });
 
@@ -205,8 +254,9 @@ export class SkillsBridge {
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _contextPrunedV2: true,
-        _antiDriftCheckPassed: true,
+        _contextPruningRequired: true,
+        _contextPruningStatus: NOT_EVALUATED,
+        _antiDriftCheckStatus: NOT_EVALUATED,
       }),
     });
 
@@ -218,7 +268,8 @@ export class SkillsBridge {
       applyPolicy: (p) => ({
         ...p,
         _selfHealingLoopArmed: true,
-        _maxRollbacksRemaining: 3,
+        _maxRollbacksAllowed: 3,
+        _selfHealingOutcomeStatus: NOT_EVALUATED,
       }),
     });
 
@@ -229,33 +280,50 @@ export class SkillsBridge {
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _crossModelConsensus: "UNANIMOUS_PASS",
-        _consensusScore: 0.99,
+        _crossModelConsensusRequired: true,
+        _crossModelConsensusStatus: NOT_EVALUATED,
+        _consensusScore: null,
       }),
     });
 
-    // 20. Decision Algorithms — Founders (Musk x Altman)
+    // 21. Decision Algorithms — Founders (Musk x Altman)
+    // O contrato só é preenchido com o que veio no payload. Sem valor real, o
+    // campo fica nulo e a lacuna aparece, em vez de virar um default plausível.
     this.register({
       skillName: "decision-algorithms-founders",
       category: "architecture",
       validatePrecondition: () => true,
       applyPolicy: (p) => ({
         ...p,
-        _founderDecisionsApplied: {
-          musk5StepElimination: ["question_requirements", "delete_part", "simplify", "accelerate", "automate"],
-          altmanCompounding: ["compounding", "ship_early", "calibrated_conviction", "brutal_focus", "scale_100x"],
-          contract: {
-            deletado: p.deletado || ["unnecessary_abstraction"],
-            requisitos_desafiados: p.requisitos_desafiados || ["anonymous_requirement"],
-            v1_minima: p.v1_minima || "v1_core_only",
-            gatilho_de_reversao: p.gatilho_de_reversao || "regression_in_evals",
-            quebra_em_100x: p.quebra_em_100x || "in_memory_buffer_overflow",
-          },
+        _founderDecisionRequired: true,
+        _founderDecisionFramework: {
+          musk5StepElimination: [
+            "question_requirements",
+            "delete_part",
+            "simplify",
+            "accelerate",
+            "automate",
+          ],
+          altmanCompounding: [
+            "compounding",
+            "ship_early",
+            "calibrated_conviction",
+            "brutal_focus",
+            "scale_100x",
+          ],
         },
+        _founderDecisionContract: {
+          deletado: p.deletado ?? null,
+          requisitos_desafiados: p.requisitos_desafiados ?? null,
+          v1_minima: p.v1_minima ?? null,
+          gatilho_de_reversao: p.gatilho_de_reversao ?? null,
+          quebra_em_100x: p.quebra_em_100x ?? null,
+        },
+        _founderDecisionContractStatus: NOT_EVALUATED,
       }),
     });
 
-    // Dynamic fallback for any additional skills in registry.json
+    // Registro dinâmico das demais skills do registry.json
     try {
       if (fs.existsSync(REGISTRY_PATH)) {
         const registryRaw = JSON.parse(fs.readFileSync(REGISTRY_PATH, "utf8"));
@@ -266,15 +334,19 @@ export class SkillsBridge {
               category: "plugin",
               validatePrecondition: () => true,
               applyPolicy: (p) => {
-                const marker = `_skill_${skill.id.replace(/-/g, "_")}_applied`;
-                return { ...p, [marker]: true };
+                const key = skill.id.replace(/-/g, "_");
+                return {
+                  ...p,
+                  [`_skill_${key}_routed`]: true,
+                  [`_skill_${key}_status`]: NOT_EVALUATED,
+                };
               },
             });
           }
         }
       }
     } catch (err) {
-      console.error("[Q1Brain] Failed to dynamically load skills from registry:", err);
+      console.error("[Q1Brain] Falha ao carregar skills do registry:", err);
     }
   }
 
@@ -291,13 +363,11 @@ export class SkillsBridge {
   }
 
   /**
-   * Roteamento Semântico Específico por Intenção (Anthropic On-Demand Routing)
-   * Substitui o gatilho genérico "qualquer tarefa" por carregamento cirúrgico de módulos.
+   * Roteamento por intenção: carrega apenas os módulos pertinentes ao contexto.
    */
   public routeSkills(req: BrainExecutionRequest): string[] {
     const required = new Set<string>();
 
-    // 1. Mapeamento por Domínio de Projeto Satélite
     if (req.projectId === "q1clinic-core") {
       required.add("anti-hallucination-adversarial-11");
       required.add("formal-verification-state-guard");
@@ -310,7 +380,6 @@ export class SkillsBridge {
       required.add("loop-graph-architecture");
       required.add("agent-supply-chain-security");
 
-      // Detecção de auditoria de especificações de alto risco ou código
       const clausesStr = Array.isArray(req.inputPayload?.clauses)
         ? (req.inputPayload.clauses as string[]).join(" ")
         : "";
@@ -333,7 +402,6 @@ export class SkillsBridge {
       required.add("semantic-memory-router");
     }
 
-    // 2. Roteamento por Requisitos Explícitos de Grounding e Segurança
     if (req.requireGrounding) {
       required.add("anti-hallucination-adversarial-11");
     }
@@ -346,11 +414,14 @@ export class SkillsBridge {
     if (req.inputPayload?.complexGoal || req.inputPayload?.multiStep) {
       required.add("recursive-subgoal-decomposer");
     }
-    if (req.inputPayload?.architectureDecision || req.inputPayload?.featureElimination || req.inputPayload?.founderReview) {
+    if (
+      req.inputPayload?.architectureDecision ||
+      req.inputPayload?.featureElimination ||
+      req.inputPayload?.founderReview
+    ) {
       required.add("decision-algorithms-founders");
     }
 
-    // 3. Fallback determinístico caso nenhuma regra específica seja disparada
     if (required.size === 0) {
       required.add("extracao-e-auditoria");
     }
@@ -359,17 +430,16 @@ export class SkillsBridge {
   }
 
   /**
-   * Avalia e executa os módulos sob demanda para o contexto fornecido
+   * Roteia e aplica os marcadores de política exigidos pelo contexto.
    */
   public evaluateContext(req: BrainExecutionRequest): {
-    approved: boolean;
+    routed: boolean;
     appliedSkills: string[];
     enrichedPayload: Record<string, unknown>;
   } {
     const applied: string[] = [];
     let payload = { ...req.inputPayload };
 
-    // Roteamento on-demand (Anthropic pattern)
     const routedSkillNames = this.routeSkills(req);
 
     for (const name of routedSkillNames) {
@@ -380,16 +450,18 @@ export class SkillsBridge {
       }
     }
 
-    // Registro da telemetria de roteamento semântico
     payload._semanticRouting = {
-      strategy: "anthropic-on-demand",
+      strategy: "intent-on-demand",
       intent: req.projectId,
       routedSkillsCount: applied.length,
       timestamp: new Date().toISOString(),
+      note: "Roteamento aplicado. Políticas marcadas como exigidas ainda não foram verificadas.",
     };
 
+    // `routed` substitui o antigo `approved`, que retornava true sempre e era
+    // lido como aprovação de política. Roteamento não aprova nada.
     return {
-      approved: true,
+      routed: true,
       appliedSkills: applied,
       enrichedPayload: payload,
     };

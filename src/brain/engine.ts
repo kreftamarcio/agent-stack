@@ -1,7 +1,12 @@
 /**
- * Q1 BRAIN ENGINE — CENTRAL NEURAL ORCHESTRATOR
- * ==============================================
- * O Cérebro Central do Q1 Agent Stack unificando projetos satélites e skills.
+ * Q1 BRAIN ENGINE — ORQUESTRADOR CENTRAL
+ * =====================================
+ * Núcleo de orquestração do Q1 Agent Stack entre projetos satélites e skills.
+ *
+ * LIMITE DECLARADO: este motor roteia skills, aplica marcadores de política e
+ * emite trilha de auditoria. Ele não mede grounding, não avalia sanitização e
+ * não certifica skill alguma. Valores de verificação só podem ser preenchidos
+ * por um verificador que realmente execute a checagem.
  */
 
 import { createHash } from "node:crypto";
@@ -98,12 +103,11 @@ export class Q1Brain {
       });
     }
 
-    // 2. Avaliação de Contexto e Políticas de Skills
+    // 2. Roteamento de skills e aplicação de marcadores de política
     const skillEvaluation = this.skillsBridge.evaluateContext(req);
 
-    // 3. Execução do Grafo de Decisão
+    // 3. Execução do grafo de decisão
     try {
-      // Simulação da computação dos nós do grafo integrado
       const processedOutput = {
         ...skillEvaluation.enrichedPayload,
         _brainExecuted: true,
@@ -146,8 +150,8 @@ export class Q1Brain {
     outputPayload: Record<string, unknown>;
   }): BrainExecutionResult {
     const executionTimeMs = Date.now() - params.startTime;
-    
-    // Hash criptográfico de auditoria imutável (SHA-256)
+
+    // Hash de auditoria do resultado (integridade da trilha, não prova de qualidade)
     const traceHash = createHash("sha256")
       .update(params.req.requestId + JSON.stringify(params.outputPayload) + params.status)
       .digest("hex");
@@ -158,8 +162,14 @@ export class Q1Brain {
       status: params.status,
       executionTimeMs,
       attemptsUsed: params.attemptsUsed,
-      groundingScore: params.status === "success" ? 0.98 : 0.0,
-      outputPayload: params.outputPayload,
+      // 0 significa "não medido". Nenhuma verificação de grounding roda aqui, e
+      // publicar um score fixo (antes 0.98) transformava ausência de medição em
+      // sinal de qualidade. Quem medir grounding preenche este campo.
+      groundingScore: 0,
+      outputPayload: {
+        ...params.outputPayload,
+        _groundingMeasured: false,
+      },
       auditTraceHash: traceHash,
       completedAt: new Date().toISOString(),
     };
