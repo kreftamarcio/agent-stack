@@ -58,3 +58,14 @@ export const SatelliteProjectMetadataSchema = z.object({
 });
 
 export type SatelliteProjectMetadata = z.infer<typeof SatelliteProjectMetadataSchema>;
+
+export const FounderDecisionContractSchema = z.object({
+  deletado: z.array(z.string()).min(1, "Pelo menos uma etapa/dependência deve ser eliminada ou justificada"),
+  requisitos_desafiados: z.array(z.string()).min(1, "Requisitos devem ser explicitamente desafiados"),
+  v1_minima: z.string().min(5, "Descrição objetiva da v1 mínima viável"),
+  gatilho_de_reversao: z.string().min(5, "Condição factual e mensurável que reverte a decisão"),
+  quebra_em_100x: z.string().min(5, "Identificação clara do gargalo sob carga 100x maior"),
+});
+
+export type FounderDecisionContract = z.infer<typeof FounderDecisionContractSchema>;
+
