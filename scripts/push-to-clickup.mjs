@@ -3,7 +3,7 @@ import fs from 'fs';
 import readline from 'readline';
 
 const content = fs.readFileSync('dist/clickup-brain-pack.md', 'utf-8');
-const chunks = content.match(/[\s\S]{1,15000}/g) || []; // chunks of 15k characters
+const chunks = content.match(/[\s\S]{1,8000}/g) || []; // chunks of 8k characters
 
 console.log(`Will update ClickUp in ${chunks.length} chunks.`);
 

@@ -16,6 +16,7 @@ import {
   existsSync,
   mkdirSync,
   readdirSync,
+  readFileSync,
   rmSync,
   writeFileSync,
 } from "node:fs";
@@ -35,18 +36,30 @@ if (!existsSync(SKILLS_SRC)) {
 rmSync(SKILLS_DEST, { recursive: true, force: true });
 mkdirSync(SKILLS_DEST, { recursive: true });
 
-const skillEntries = readdirSync(SKILLS_SRC, { withFileTypes: true });
-const skillDirs = skillEntries.filter((entry) => entry.isDirectory());
-
-for (const dir of skillDirs) {
-  cpSync(join(SKILLS_SRC, dir.name), join(SKILLS_DEST, dir.name), {
-    recursive: true,
-  });
+const registryPath = join(SKILLS_SRC, "registry.json");
+let skills = [];
+if (existsSync(registryPath)) {
+  const registry = JSON.parse(readFileSync(registryPath, "utf8"));
+  skills = registry.skills;
+  cpSync(registryPath, join(SKILLS_DEST, "registry.json"));
+} else {
+  const skillEntries = readdirSync(SKILLS_SRC, { withFileTypes: true });
+  skills = skillEntries
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => ({ id: entry.name, path: join(SKILLS_SRC, entry.name, "SKILL.md") }));
 }
 
-const registryPath = join(SKILLS_SRC, "registry.json");
-if (existsSync(registryPath)) {
-  cpSync(registryPath, join(SKILLS_DEST, "registry.json"));
+let syncCount = 0;
+for (const skill of skills) {
+  const skillDir = skill.path ? join(process.cwd(), skill.path.replace(/\/[^/]+$/, "")) : join(SKILLS_SRC, skill.id);
+  if (existsSync(skillDir)) {
+    cpSync(skillDir, join(SKILLS_DEST, skill.id), {
+      recursive: true,
+    });
+    syncCount++;
+  } else {
+    console.warn(`[sync] aviso: ${skillDir} não encontrado; pulando.`);
+  }
 }
 
 // --- Personas (agents/) ---
@@ -85,5 +98,5 @@ writeFileSync(
 );
 
 console.log(
-  `[sync] ${skillDirs.length} skills + ${personaCount} personas sincronizadas para .agents/`,
+  `[sync] ${syncCount} skills + ${personaCount} personas sincronizadas para .agents/`,
 );
