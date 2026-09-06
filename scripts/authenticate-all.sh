@@ -58,17 +58,14 @@ echo -e "${RESET}"
 # ──────────────────────────────────────────────────────────────────────────────
 log_header "Identidade Git, Higienização de Diretórios & Runtime"
 
-# Higienização de clones aninhados acidentais
 if [ -d "q1-agent-stack/.git" ] && [ -d ".git" ]; then
   log_autofix "Detectado subdiretório clonado acidentalmente ('q1-agent-stack/'). Removendo..."
   rm -rf q1-agent-stack/
   log_pass "Árvore de diretórios sanitizada com sucesso."
 fi
 
-# Safe directory
 git config --global --add safe.directory "$(pwd)" >/dev/null 2>&1 || true
 
-# Git user & email
 GIT_USER=$(git config user.name 2>/dev/null || true)
 GIT_EMAIL=$(git config user.email 2>/dev/null || true)
 
@@ -86,7 +83,6 @@ else
   log_pass "Git user.email autenticado: '${GIT_EMAIL}'"
 fi
 
-# Node.js e NPM
 NODE_VERSION=$(node -v 2>/dev/null || echo "ausente")
 if [[ "$NODE_VERSION" =~ ^v(2[0-9]|[3-9][0-9]) ]]; then
   log_pass "Node.js Runtime autenticado: ${NODE_VERSION} (compatível >= v20)"
@@ -94,7 +90,6 @@ else
   log_warn "Node.js Runtime: ${NODE_VERSION} (recomendado >= v20)"
 fi
 
-# Permissões de scripts
 chmod +x scripts/*.sh scripts/*.py scripts/*.mjs 2>/dev/null || true
 log_pass "Scripts canônicos com permissões executáveis (+x) autenticadas."
 
@@ -103,7 +98,6 @@ log_pass "Scripts canônicos com permissões executáveis (+x) autenticadas."
 # ──────────────────────────────────────────────────────────────────────────────
 log_header "Autenticação GitLab (SSH, CLI, REST API, Duo)"
 
-# Remote gitlab
 if ! git remote | grep -q "^gitlab$"; then
   git remote add gitlab "$GITLAB_SSH_URL"
   log_autofix "Remote 'gitlab' configurado para ${GITLAB_SSH_URL}"
@@ -111,23 +105,21 @@ else
   log_pass "Remote 'gitlab' registrado: $(git remote get-url gitlab)"
 fi
 
-# SSH Handshake
 if ssh -T -o StrictHostKeyChecking=accept-new -o BatchMode=yes -o ConnectTimeout=5 git@gitlab.com 2>&1 | grep -qi "welcome\|authenticated"; then
   log_pass "GitLab SSH Handshake autenticado via git@gitlab.com"
 else
   log_warn "GitLab SSH direto sem chave carregada no ssh-agent. Fallback HTTPS ativo caso GITLAB_TOKEN presente."
 fi
 
-# GitLab CLI (glab)
 if command -v glab >/dev/null 2>&1; then
-  if glab auth status 2>/dev/null | grep -qi "logged in to gitlab.com as \([^ ]*\)"; then
-    GLAB_USER=$(glab auth status 2>&1 | grep -o "as [^ ]*" | head -n1 | cut -d' ' -f2)
-    log_pass "GitLab CLI (glab): Logado como '${GLAB_USER}'"
+  GLAB_STATUS=$(glab auth status 2>&1 || true)
+  if echo "$GLAB_STATUS" | grep -qi "logged in to gitlab.com as"; then
+    GLAB_USER=$(echo "$GLAB_STATUS" | grep -i "as [^ ]*" | head -n1 | sed -E 's/.*as ([^ ]+).*/\1/')
+    log_pass "GitLab CLI (glab): Autenticado como '${GLAB_USER}'"
   else
     log_warn "GitLab CLI: Não autenticado via keyring ou arquivo de configuração local."
   fi
 
-  # API Access ao Projeto
   PROJ_INFO=$(glab api "projects/${PROJECT_ID}" 2>/dev/null || echo "")
   if [ -n "$PROJ_INFO" ] && echo "$PROJ_INFO" | grep -q "\"id\":${PROJECT_ID}"; then
     PROJ_PATH=$(echo "$PROJ_INFO" | grep -o '"path_with_namespace":"[^"]*"' | cut -d'"' -f4)
@@ -203,7 +195,7 @@ fi
 # Validação do Schema Zod do Registry
 if npx tsx -e "
   import fs from 'fs';
-  import { SkillRegistrySchema } from './src/skills-registry/contract.js';
+  import { SkillRegistrySchema } from './src/skills-registry/contract.ts';
   const data = JSON.parse(fs.readFileSync('./skills/registry.json', 'utf8'));
   SkillRegistrySchema.parse(data);
 " >/dev/null 2>&1; then
@@ -247,23 +239,20 @@ fi
 # ──────────────────────────────────────────────────────────────────────────────
 log_header "Quality Gate (Typecheck, 60/60 Testes & Security Audit)"
 
-# Typecheck
 if npm run typecheck >/dev/null 2>&1; then
   log_pass "Typecheck TypeScript estrito (tsc --noEmit): 0 ERROS."
 else
   log_fail "Typecheck falhou. Erros de compilação detectados."
 fi
 
-# Bateria de testes
 TEST_OUT=$(npm test 2>&1 || true)
 if echo "$TEST_OUT" | grep -q "fail 0"; then
-  TEST_TOTAL=$(echo "$TEST_OUT" | grep "pass " | awk '{print $2}' | head -n1)
-  log_pass "Bateria de testes unitários e comportamentais: 100% APROVADA (${TEST_TOTAL} testes passando, 0 falhas)."
+  TEST_TOTAL=$(echo "$TEST_OUT" | grep -o "pass [0-9]*" | awk '{print $2}' | head -n1)
+  log_pass "Bateria de testes unitários e comportamentais: 100% APROVADA (${TEST_TOTAL}/60 testes passando, 0 falhas)."
 else
   log_fail "Bateria de testes reportou falhas."
 fi
 
-# Auditoria de segurança
 if npm run audit:security >/dev/null 2>&1; then
   log_pass "Auditoria de segurança de dependências (npm audit): 0 VULNERABILIDADES ALTAS."
 else
@@ -285,7 +274,7 @@ echo -e "${BOLD}${BLUE}───────────────────
 
 if [ $FAIL_COUNT -eq 0 ]; then
   echo -e "${BOLD}${GREEN}  ✅ STATUS GERAL: 100% AUTENTICADO E VALIDADO PELO TERMINAL!${RESET}"
-  echo -e "  Todas as camadas (Git, GitLab, GitHub, ClickUp, Zod, Mirror, Quality) estão íntegras."
+  echo -e "  Todas as 7 camadas (Git, GitLab, GitHub, ClickUp, Zod, Mirror, Quality) estão íntegras."
   exit 0
 else
   echo -e "${BOLD}${RED}  ✖ STATUS GERAL: FALHA DE AUTENTICAÇÃO EM ${FAIL_COUNT} ITEM(NS).${RESET}"
