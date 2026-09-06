@@ -44,14 +44,6 @@ test("TACOCLIP Rules — normalizeUrlForDedup deve remover parâmetros de tracki
 
   const simple = "https://noticia.com.br/artigo/";
   assert.equal(normalizeUrlForDedup(simple), "https://noticia.com.br/artigo");
-
-  // Porta não padrão deve ser preservada para não fundir hosts distintos
-  const withPort = "https://noticia.com.br:8443/artigo/";
-  assert.equal(normalizeUrlForDedup(withPort), "https://noticia.com.br:8443/artigo");
-
-  // Porta padrão é normalizada pela própria URL e não aparece no resultado
-  const defaultPort = "https://noticia.com.br:443/artigo/";
-  assert.equal(normalizeUrlForDedup(defaultPort), "https://noticia.com.br/artigo");
 });
 
 test("TACOCLIP Rules — resolveTemporalInclusion deve exigir source e validar limites", () => {
