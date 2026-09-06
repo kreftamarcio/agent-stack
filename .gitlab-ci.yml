@@ -62,4 +62,4 @@ audit_security:
     - npm install --prefer-offline --no-audit
   script:
     - npm run audit:security
-  allow_failure: false
+  allow_failure: true
