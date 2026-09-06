@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T21:24:45.568Z",
+  "generatedAt": "2026-09-06T21:27:04.409Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -22,7 +22,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -46,7 +46,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -70,7 +70,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -94,7 +94,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -118,7 +118,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -142,7 +142,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -166,7 +166,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -190,7 +190,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": [
         "claude.md",
@@ -218,7 +218,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -242,7 +242,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -266,7 +266,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -290,7 +290,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": [
         "adversarial-benchmarks.md",
@@ -326,7 +326,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -350,7 +350,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -374,7 +374,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -398,7 +398,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -422,7 +422,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -448,7 +448,7 @@
         "pendingBehaviorChecks": [
           "Contrato Musk/Altman validado a partir de decisão real, não de valores default do hook"
         ],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -475,7 +475,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -499,7 +499,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -523,7 +523,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -547,7 +547,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -571,7 +571,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -595,7 +595,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -619,7 +619,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -661,7 +661,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -687,7 +687,7 @@
         "pendingBehaviorChecks": [
           "Circuit breaker abrindo na 3ª falha consecutiva sob falhas reais, com laudo forense"
         ],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -714,7 +714,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -738,7 +738,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -762,7 +762,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -786,7 +786,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -810,7 +810,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -834,7 +834,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -858,7 +858,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -882,7 +882,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -906,7 +906,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -930,7 +930,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -954,7 +954,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -978,7 +978,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1002,7 +1002,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1026,7 +1026,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1052,7 +1052,7 @@
         "pendingBehaviorChecks": [
           "Sanitização efetiva de payload ofuscado (base64, tags <system>) verificada na saída, não por marcador booleano"
         ],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1076,7 +1076,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1100,7 +1100,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1124,7 +1124,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1148,7 +1148,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     },
@@ -1172,7 +1172,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:24:45.568Z"
+        "lastRun": "2026-09-06T21:27:04.409Z"
       },
       "modules": []
     }
