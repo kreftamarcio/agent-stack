@@ -302,7 +302,7 @@ class MCPServer {
     const jsonSchema = toJsonSchema(definition.input);
 
     this.tools.set(definition.name, {
-      definition: definition as ToolDefinition,
+      definition: definition as unknown as ToolDefinition,
       jsonSchema,
       stats: { calls: 0, errors: 0, denied: 0, totalLatencyMs: 0 },
     });

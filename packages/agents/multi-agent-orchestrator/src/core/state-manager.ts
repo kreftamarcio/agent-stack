@@ -112,7 +112,7 @@ export class InMemoryAdapter implements StateAdapter {
   async set<T>(key: string, value: T, ttl?: number): Promise<void> {
     this.store.set(key, {
       value,
-      expiresAt: ttl ? Date.now() + ttl * 1000 : undefined,
+      ...(ttl ? { expiresAt: Date.now() + ttl * 1000 } : {}),
     });
   }
 

@@ -2,6 +2,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { Orchestrator, OrchestratorError } from '../../src/core/orchestrator.js';
 import { Agent } from '../../src/core/agent.js';
 import { CircuitBreaker } from '../../src/core/circuit-breaker.js';
+import { ProviderRegistry } from '../../src/providers/registry.js';
 
 interface MockAgentOptions {
   dependsOn?: string[];
@@ -23,6 +24,9 @@ function createMockAgent(
 ): Agent {
   let callCount = 0;
 
+  const registry = new ProviderRegistry({
+    providers: { openai: { apiKey: 'mock-key-for-test' } },
+  });
   const agent = new Agent({
     name,
     model: 'test/mock',
@@ -34,7 +38,7 @@ function createMockAgent(
       ? { circuitBreaker: options.circuitBreaker }
       : {}),
     ...(options.fallback !== undefined ? { fallback: options.fallback } : {}),
-  });
+  }, registry);
 
   // Override execute with mock implementation.
   //

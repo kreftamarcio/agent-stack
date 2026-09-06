@@ -117,7 +117,7 @@ export class Tracer {
     span.events.push({
       name,
       timestamp: performance.now(),
-      attributes,
+      ...(attributes !== undefined ? { attributes } : {}),
     });
   }
 

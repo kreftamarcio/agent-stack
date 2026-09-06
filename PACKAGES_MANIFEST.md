@@ -81,8 +81,8 @@ Este documento cataloga todos os módulos, bibliotecas e agentes unificados dent
 |---|---|---|
 | [`saga-orchestrator`](packages/distributed/saga-orchestrator) | `@q1digital/saga-orchestrator` | AI Agent Infrastructure |
 | [`stream-processor`](packages/distributed/stream-processor) | `@q1digital/stream-processor` | AI Agent Infrastructure |
-| [`rate-limiter-pro`](packages/distributed/rate-limiter-pro) | `@q1digital/rate-limiter-pro` | Módulo de desenvolvimento integrado Q1 |
-| [`cache-invalidator`](packages/distributed/cache-invalidator) | `@q1digital/cache-invalidator` | Módulo de desenvolvimento integrado Q1 |
+| [`rate-limiter-pro`](packages/distributed/rate-limiter-pro) | `@q1digital/rate-limiter-pro` | Distributed rate limiter and token bucket infrastructure for autonomous agents |
+| [`cache-invalidator`](packages/distributed/cache-invalidator) | `@q1digital/cache-invalidator` | Distributed cache invalidation and event-driven cache synchronization infrastructure |
 | [`stream-joiner`](packages/distributed/stream-joiner) | `@q1digital/stream-joiner` | AI Agent Infrastructure |
 | [`schema-migrator`](packages/distributed/schema-migrator) | `@q1digital/schema-migrator` | AI Agent Infrastructure |
 | [`data-lakehouse`](packages/distributed/data-lakehouse) | `@q1digital/data-lakehouse` | AI Agent Infrastructure |

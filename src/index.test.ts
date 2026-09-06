@@ -29,6 +29,18 @@ describe("Q1 Agent Stack — Core Contracts & Schemas", () => {
     assert.strictEqual(parsed.success, false);
   });
 
+  it("deve rejeitar AgentState com maxAttempts acima do teto estrito de 3", () => {
+    const invalidState = {
+      agentId: "123e4567-e89b-12d3-a456-426614174000",
+      sessionId: "session-001",
+      status: "executing",
+      maxAttempts: 4,
+    };
+
+    const parsed = AgentStateSchema.safeParse(invalidState);
+    assert.strictEqual(parsed.success, false);
+  });
+
   it("deve validar contratos de nós do grafo (GraphNodeContract)", () => {
     const validNode = {
       nodeId: "rag-graph-retriever",

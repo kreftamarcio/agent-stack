@@ -61,7 +61,7 @@ export class Agent {
   readonly model: string;
   readonly role: string;
   readonly outputSchema?: ZodTypeAny;
-  readonly circuitBreaker?: CircuitBreaker;
+  readonly circuitBreaker?: CircuitBreaker | undefined;
   readonly dependsOn: string[];
   readonly retryPolicy: RetryPolicy;
   readonly onFailure: 'retry' | 'fallback' | 'escalate';
@@ -70,7 +70,7 @@ export class Agent {
   private readonly temperature: number;
   private readonly maxTokens: number;
   private readonly gate?: SchemaGate<ZodTypeAny>;
-  private registry?: ProviderRegistry;
+  private registry?: ProviderRegistry | undefined;
 
   constructor(config: AgentConfig, registry?: ProviderRegistry) {
     this.name = config.name;
@@ -278,7 +278,7 @@ export class Agent {
         // JSON mode only when a schema exists to validate against. Requesting it
         // without a schema constrains the model for no benefit.
         jsonMode: this.outputSchema !== undefined,
-        signal,
+        ...(signal !== undefined ? { signal } : {}),
       },
     );
 

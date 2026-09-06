@@ -20,6 +20,6 @@ describe('benchmark integrity', () => {
   it('runs the reference fixture set reproducibly', async () => {
     const result = await runBenchmark(referenceAdapter, scenarios)
     expect(result.metrics.accuracy).toBe(1)
-    expect(result.outcomes).toHaveLength(11)
+    expect(result.outcomes).toHaveLength(scenarios.length)
   })
 })
