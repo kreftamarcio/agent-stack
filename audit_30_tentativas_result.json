@@ -4,73 +4,73 @@
     "successfulAttempts": 30,
     "failedAttempts": 0,
     "successRatePercent": 100,
-    "avgLatencyMs": 4.65,
-    "minLatencyMs": 2.83,
-    "maxLatencyMs": 14.72,
+    "avgLatencyMs": 5.08,
+    "minLatencyMs": 3.28,
+    "maxLatencyMs": 15.98,
     "totalGatesEvaluated": 300,
-    "timestamp": "2026-09-06T04:40:49.968Z"
+    "timestamp": "2026-09-06T06:14:51.488Z"
   },
   "attempts": [
     {
       "attempt": 1,
-      "timestamp": "2026-09-06T04:40:49.840Z",
+      "timestamp": "2026-09-06T06:14:51.350Z",
       "allPassed": true,
-      "totalDurationMs": 14.72,
+      "totalDurationMs": 15.98,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 4.53,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 4.84,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 3.17,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 3.96,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 1.69,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 2.01,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
           "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
           "passed": true,
-          "durationMs": 1,
+          "durationMs": 1.02,
           "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
         },
         {
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.37,
+          "durationMs": 0.38,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 2.16,
+          "durationMs": 1.89,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.76,
+          "durationMs": 0.79,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
           "gateId": 8,
           "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
           "passed": true,
-          "durationMs": 0.86,
+          "durationMs": 0.91,
           "details": "80 pacotes auditados em 6 domínios com package.json presente"
         },
         {
@@ -78,7 +78,7 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.11,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
@@ -91,30 +91,30 @@
     },
     {
       "attempt": 2,
-      "timestamp": "2026-09-06T04:40:49.848Z",
+      "timestamp": "2026-09-06T06:14:51.357Z",
       "allPassed": true,
-      "totalDurationMs": 7.68,
+      "totalDurationMs": 7.9,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 2.01,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 2.25,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 2.5,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 2.88,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.9,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 1.02,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -127,28 +127,28 @@
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.18,
+          "durationMs": 0.17,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.76,
+          "durationMs": 0.43,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.2,
+          "durationMs": 0.14,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
           "gateId": 8,
           "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
           "passed": true,
-          "durationMs": 0.79,
+          "durationMs": 0.67,
           "details": "80 pacotes auditados em 6 domínios com package.json presente"
         },
         {
@@ -156,7 +156,7 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.06,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
@@ -169,186 +169,30 @@
     },
     {
       "attempt": 3,
-      "timestamp": "2026-09-06T04:40:49.855Z",
+      "timestamp": "2026-09-06T06:14:51.366Z",
       "allPassed": true,
-      "totalDurationMs": 6.76,
+      "totalDurationMs": 8.04,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 1.09,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 1.66,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 2.51,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 3.07,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 1,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.22,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.2,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.79,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.15,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.71,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 3/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 4,
-      "timestamp": "2026-09-06T04:40:49.862Z",
-      "allPassed": true,
-      "totalDurationMs": 7.13,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.99,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 3.21,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.16,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.18,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.14,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.49,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.12,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.73,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.07,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 4/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 5,
-      "timestamp": "2026-09-06T04:40:49.868Z",
-      "allPassed": true,
-      "totalDurationMs": 5.86,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.99,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.99,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.91,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 1.22,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -361,14 +205,14 @@
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.23,
+          "durationMs": 0.27,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.61,
+          "durationMs": 0.32,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
@@ -382,15 +226,171 @@
           "gateId": 8,
           "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
           "passed": true,
-          "durationMs": 0.7,
+          "durationMs": 1.09,
           "details": "80 pacotes auditados em 6 domínios com package.json presente"
         },
         {
           "gateId": 9,
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
-          "durationMs": 0.07,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 3/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "timestamp": "2026-09-06T06:14:51.371Z",
+      "allPassed": true,
+      "totalDurationMs": 5.61,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 1.01,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 2.28,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.02,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.13,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.12,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.25,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.1,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.62,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 4/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "timestamp": "2026-09-06T06:14:51.378Z",
+      "allPassed": true,
+      "totalDurationMs": 6.37,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 1.04,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 2.49,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.22,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.19,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.24,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.37,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.13,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.6,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
@@ -403,1071 +403,57 @@
     },
     {
       "attempt": 6,
-      "timestamp": "2026-09-06T04:40:49.874Z",
+      "timestamp": "2026-09-06T06:14:51.383Z",
       "allPassed": true,
-      "totalDurationMs": 5.8,
+      "totalDurationMs": 5.56,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 1.08,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 1.44,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 1.75,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 2.05,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 1.41,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.94,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
           "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.15,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.51,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
           "durationMs": 0.12,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.61,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 6/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 7,
-      "timestamp": "2026-09-06T04:40:49.880Z",
-      "allPassed": true,
-      "totalDurationMs": 5.81,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.65,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 2.01,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.13,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.16,
           "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
         },
         {
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.13,
+          "durationMs": 0.09,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.73,
+          "durationMs": 0.24,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.15,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.75,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 7/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 8,
-      "timestamp": "2026-09-06T04:40:49.886Z",
-      "allPassed": true,
-      "totalDurationMs": 5.5,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.9,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 2.23,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.98,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.13,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.46,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.53,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 8/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 9,
-      "timestamp": "2026-09-06T04:40:49.891Z",
-      "allPassed": true,
-      "totalDurationMs": 5.09,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 1.08,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.37,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.79,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.49,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.25,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.81,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.07,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 9/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 10,
-      "timestamp": "2026-09-06T04:40:49.896Z",
-      "allPassed": true,
-      "totalDurationMs": 5.14,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.48,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.71,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.06,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.14,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
           "durationMs": 0.1,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.6,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.16,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.77,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 10/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 11,
-      "timestamp": "2026-09-06T04:40:49.900Z",
-      "allPassed": true,
-      "totalDurationMs": 3.95,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.5,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.11,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.68,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.92,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.45,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 11/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 12,
-      "timestamp": "2026-09-06T04:40:49.903Z",
-      "allPassed": true,
-      "totalDurationMs": 3.04,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.3,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.07,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.68,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.33,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.07,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.41,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 12/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 13,
-      "timestamp": "2026-09-06T04:40:49.907Z",
-      "allPassed": true,
-      "totalDurationMs": 3.88,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.32,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.63,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.77,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.38,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.46,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 13/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 14,
-      "timestamp": "2026-09-06T04:40:49.911Z",
-      "allPassed": true,
-      "totalDurationMs": 3.76,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.28,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.54,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.76,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.09,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.37,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.51,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 14/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 15,
-      "timestamp": "2026-09-06T04:40:49.915Z",
-      "allPassed": true,
-      "totalDurationMs": 3.95,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.3,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.31,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.06,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.38,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.55,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 15/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 16,
-      "timestamp": "2026-09-06T04:40:49.919Z",
-      "allPassed": true,
-      "totalDurationMs": 4.33,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.46,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.65,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.02,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.11,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.07,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.39,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.47,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 16/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 17,
-      "timestamp": "2026-09-06T04:40:49.923Z",
-      "allPassed": true,
-      "totalDurationMs": 3.54,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.32,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.51,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.66,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.09,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.34,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.07,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.43,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 17/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 18,
-      "timestamp": "2026-09-06T04:40:49.926Z",
-      "allPassed": true,
-      "totalDurationMs": 3.29,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.33,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.12,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.73,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.09,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.37,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.45,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 18/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 19,
-      "timestamp": "2026-09-06T04:40:49.930Z",
-      "allPassed": true,
-      "totalDurationMs": 3.48,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.3,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.16,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.78,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.12,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.39,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.09,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
@@ -1482,43 +468,667 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 19/30: 10/10 gates APROVADOS"
+          "details": "Rodada 6/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 20,
-      "timestamp": "2026-09-06T04:40:49.934Z",
+      "attempt": 7,
+      "timestamp": "2026-09-06T06:14:51.388Z",
       "allPassed": true,
-      "totalDurationMs": 4.24,
+      "totalDurationMs": 5,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 1.12,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.77,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 1.15,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 2,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.75,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.95,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.11,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.35,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.14,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.52,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 7/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 8,
+      "timestamp": "2026-09-06T06:14:51.395Z",
+      "allPassed": true,
+      "totalDurationMs": 6.57,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.87,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 3.32,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.07,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.13,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.09,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.26,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.12,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.64,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 8/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 9,
+      "timestamp": "2026-09-06T06:14:51.400Z",
+      "allPassed": true,
+      "totalDurationMs": 4.6,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.44,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.69,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.04,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.09,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.32,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.28,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.58,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 9/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 10,
+      "timestamp": "2026-09-06T06:14:51.405Z",
+      "allPassed": true,
+      "totalDurationMs": 4.96,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.5,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.67,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.66,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.12,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.24,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.13,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.51,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 10/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 11,
+      "timestamp": "2026-09-06T06:14:51.410Z",
+      "allPassed": true,
+      "totalDurationMs": 4.74,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.42,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.9,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.41,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.1,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.2,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.48,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 11/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 12,
+      "timestamp": "2026-09-06T06:14:51.414Z",
+      "allPassed": true,
+      "totalDurationMs": 3.79,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.36,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.55,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.97,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.16,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.47,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 12/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 13,
+      "timestamp": "2026-09-06T06:14:51.418Z",
+      "allPassed": true,
+      "totalDurationMs": 4.31,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 1.05,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.44,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.93,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.14,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.49,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 13/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 14,
+      "timestamp": "2026-09-06T06:14:51.422Z",
+      "allPassed": true,
+      "totalDurationMs": 4.07,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.4,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.73,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.99,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.13,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.16,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.45,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 14/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 15,
+      "timestamp": "2026-09-06T06:14:51.427Z",
+      "allPassed": true,
+      "totalDurationMs": 5.31,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.4,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.85,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 2.04,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -1538,92 +1148,14 @@
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.38,
+          "durationMs": 0.17,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.5,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 20/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 21,
-      "timestamp": "2026-09-06T04:40:49.937Z",
-      "allPassed": true,
-      "totalDurationMs": 3.12,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.32,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.67,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.12,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.36,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
+          "durationMs": 0.14,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
@@ -1638,49 +1170,205 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 21/30: 10/10 gates APROVADOS"
+          "details": "Rodada 15/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 22,
-      "timestamp": "2026-09-06T04:40:49.941Z",
+      "attempt": 16,
+      "timestamp": "2026-09-06T06:14:51.431Z",
       "allPassed": true,
-      "totalDurationMs": 3.47,
+      "totalDurationMs": 3.7,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 0.28,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.38,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 0.97,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 1.47,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.65,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.95,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
           "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
           "passed": true,
+          "durationMs": 0.1,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.06,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.15,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
           "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.45,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 16/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 17,
+      "timestamp": "2026-09-06T06:14:51.435Z",
+      "allPassed": true,
+      "totalDurationMs": 3.63,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.38,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.47,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.93,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.15,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.43,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 17/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 18,
+      "timestamp": "2026-09-06T06:14:51.439Z",
+      "allPassed": true,
+      "totalDurationMs": 4.12,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.41,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.98,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.92,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
           "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
         },
         {
@@ -1694,65 +1382,65 @@
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.84,
+          "durationMs": 0.14,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.08,
+          "durationMs": 0.06,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
           "gateId": 8,
           "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
           "passed": true,
-          "durationMs": 0.47,
+          "durationMs": 0.41,
           "details": "80 pacotes auditados em 6 domínios com package.json presente"
         },
         {
           "gateId": 9,
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 22/30: 10/10 gates APROVADOS"
+          "details": "Rodada 18/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 23,
-      "timestamp": "2026-09-06T04:40:49.944Z",
+      "attempt": 19,
+      "timestamp": "2026-09-06T06:14:51.443Z",
       "allPassed": true,
-      "totalDurationMs": 3.17,
+      "totalDurationMs": 4.16,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 0.28,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.37,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 1.06,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 2.05,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.72,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.91,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -1772,7 +1460,7 @@
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.36,
+          "durationMs": 0.15,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
@@ -1786,7 +1474,7 @@
           "gateId": 8,
           "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
           "passed": true,
-          "durationMs": 0.46,
+          "durationMs": 0.41,
           "details": "80 pacotes auditados em 6 domínios com package.json presente"
         },
         {
@@ -1794,43 +1482,43 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 23/30: 10/10 gates APROVADOS"
+          "details": "Rodada 19/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 24,
-      "timestamp": "2026-09-06T04:40:49.947Z",
+      "attempt": 20,
+      "timestamp": "2026-09-06T06:14:51.447Z",
       "allPassed": true,
-      "totalDurationMs": 3.02,
+      "totalDurationMs": 4,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 0.28,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.32,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 1.06,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 1.3,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.69,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.83,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -1843,14 +1531,92 @@
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.04,
+          "durationMs": 0.74,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.34,
+          "durationMs": 0.18,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.41,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 20/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 21,
+      "timestamp": "2026-09-06T06:14:51.451Z",
+      "allPassed": true,
+      "totalDurationMs": 3.31,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.33,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.34,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.86,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.14,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
@@ -1872,70 +1638,70 @@
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
           "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 24/30: 10/10 gates APROVADOS"
+          "details": "Rodada 21/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 25,
-      "timestamp": "2026-09-06T04:40:49.951Z",
+      "attempt": 22,
+      "timestamp": "2026-09-06T06:14:51.454Z",
       "allPassed": true,
-      "totalDurationMs": 3.37,
+      "totalDurationMs": 3.28,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 0.25,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.35,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 1.46,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 1.27,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.65,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 0.86,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
           "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
           "passed": true,
-          "durationMs": 0.08,
+          "durationMs": 0.07,
           "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
         },
         {
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.05,
+          "durationMs": 0.04,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.33,
+          "durationMs": 0.15,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.06,
+          "durationMs": 0.07,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
@@ -1949,44 +1715,44 @@
           "gateId": 9,
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
-          "durationMs": 0.05,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,
           "gateName": "Invariante de Estabilidade & Zero Erros",
           "passed": true,
           "durationMs": 0,
-          "details": "Rodada 25/30: 10/10 gates APROVADOS"
+          "details": "Rodada 22/30: 10/10 gates APROVADOS"
         }
       ]
     },
     {
-      "attempt": 26,
-      "timestamp": "2026-09-06T04:40:49.954Z",
+      "attempt": 23,
+      "timestamp": "2026-09-06T06:14:51.459Z",
       "allPassed": true,
-      "totalDurationMs": 3.12,
+      "totalDurationMs": 4.59,
       "gates": [
         {
           "gateId": 1,
           "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
           "passed": true,
-          "durationMs": 0.29,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
+          "durationMs": 0.33,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
         },
         {
           "gateId": 2,
           "gateName": "Guardrails & Frontmatter YAML das Skills",
           "passed": true,
-          "durationMs": 0.97,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+          "durationMs": 1.92,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
         },
         {
           "gateId": 3,
           "gateName": "Assinatura Criptográfica SHA-256 das Skills",
           "passed": true,
-          "durationMs": 0.65,
-          "details": "36 hashes SHA-256 calculados e consistentes"
+          "durationMs": 1.11,
+          "details": "46 hashes SHA-256 calculados e consistentes"
         },
         {
           "gateId": 4,
@@ -1999,333 +1765,21 @@
           "gateId": 5,
           "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
           "passed": true,
-          "durationMs": 0.05,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.36,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.5,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 26/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 27,
-      "timestamp": "2026-09-06T04:40:49.958Z",
-      "allPassed": true,
-      "totalDurationMs": 3.98,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.34,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.52,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 1.04,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.1,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.05,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.36,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.43,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 27/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 28,
-      "timestamp": "2026-09-06T04:40:49.961Z",
-      "allPassed": true,
-      "totalDurationMs": 3.39,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.26,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 1.47,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.65,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
           "durationMs": 0.07,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.05,
           "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
         },
         {
           "gateId": 6,
           "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
           "passed": true,
-          "durationMs": 0.36,
+          "durationMs": 0.23,
           "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
         },
         {
           "gateId": 7,
           "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
           "passed": true,
-          "durationMs": 0.07,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.39,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 28/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 29,
-      "timestamp": "2026-09-06T04:40:49.964Z",
-      "allPassed": true,
-      "totalDurationMs": 2.83,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.25,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 0.94,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.72,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.32,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
-        },
-        {
-          "gateId": 8,
-          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
-          "passed": true,
-          "durationMs": 0.37,
-          "details": "80 pacotes auditados em 6 domínios com package.json presente"
-        },
-        {
-          "gateId": 9,
-          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
-          "passed": true,
-          "durationMs": 0.03,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
-        },
-        {
-          "gateId": 10,
-          "gateName": "Invariante de Estabilidade & Zero Erros",
-          "passed": true,
-          "durationMs": 0,
-          "details": "Rodada 29/30: 10/10 gates APROVADOS"
-        }
-      ]
-    },
-    {
-      "attempt": 30,
-      "timestamp": "2026-09-06T04:40:49.967Z",
-      "allPassed": true,
-      "totalDurationMs": 3.08,
-      "gates": [
-        {
-          "gateId": 1,
-          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
-          "passed": true,
-          "durationMs": 0.24,
-          "details": "36 skills validadas sem duplicatas (versão 1.0.0)"
-        },
-        {
-          "gateId": 2,
-          "gateName": "Guardrails & Frontmatter YAML das Skills",
-          "passed": true,
-          "durationMs": 0.95,
-          "details": "36 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
-        },
-        {
-          "gateId": 3,
-          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
-          "passed": true,
-          "durationMs": 0.65,
-          "details": "36 hashes SHA-256 calculados e consistentes"
-        },
-        {
-          "gateId": 4,
-          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
-          "passed": true,
-          "durationMs": 0.06,
-          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
-        },
-        {
-          "gateId": 5,
-          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
-          "passed": true,
-          "durationMs": 0.04,
-          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
-        },
-        {
-          "gateId": 6,
-          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
-          "passed": true,
-          "durationMs": 0.41,
-          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
-        },
-        {
-          "gateId": 7,
-          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
-          "passed": true,
-          "durationMs": 0.08,
+          "durationMs": 0.17,
           "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
         },
         {
@@ -2339,8 +1793,554 @@
           "gateId": 9,
           "gateName": "Módulos de Extração & Prompts ClickUp Brain",
           "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 23/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 24,
+      "timestamp": "2026-09-06T06:14:51.462Z",
+      "allPassed": true,
+      "totalDurationMs": 3.34,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.34,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.3,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.85,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.14,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.45,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 24/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 25,
+      "timestamp": "2026-09-06T06:14:51.466Z",
+      "allPassed": true,
+      "totalDurationMs": 4.4,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.32,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.32,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.86,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.08,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
           "durationMs": 0.05,
-          "details": "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados"
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.17,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 1.47,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 25/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 26,
+      "timestamp": "2026-09-06T06:14:51.470Z",
+      "allPassed": true,
+      "totalDurationMs": 3.52,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.42,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.37,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.87,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.09,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.16,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.42,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 26/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 27,
+      "timestamp": "2026-09-06T06:14:51.474Z",
+      "allPassed": true,
+      "totalDurationMs": 3.76,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.35,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.51,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 0.92,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.09,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.15,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.54,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 27/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 28,
+      "timestamp": "2026-09-06T06:14:51.478Z",
+      "allPassed": true,
+      "totalDurationMs": 4.46,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.4,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.78,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.19,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.16,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.2,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.1,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.49,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.04,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 28/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 29,
+      "timestamp": "2026-09-06T06:14:51.483Z",
+      "allPassed": true,
+      "totalDurationMs": 4.68,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.54,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.86,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.12,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.1,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.2,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.11,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.59,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.05,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
+        },
+        {
+          "gateId": 10,
+          "gateName": "Invariante de Estabilidade & Zero Erros",
+          "passed": true,
+          "durationMs": 0,
+          "details": "Rodada 29/30: 10/10 gates APROVADOS"
+        }
+      ]
+    },
+    {
+      "attempt": 30,
+      "timestamp": "2026-09-06T06:14:51.488Z",
+      "allPassed": true,
+      "totalDurationMs": 4.77,
+      "gates": [
+        {
+          "gateId": 1,
+          "gateName": "Contrato Zod do Registro (SkillRegistrySchema)",
+          "passed": true,
+          "durationMs": 0.62,
+          "details": "46 skills validadas sem duplicatas (versão 1.0.0)"
+        },
+        {
+          "gateId": 2,
+          "gateName": "Guardrails & Frontmatter YAML das Skills",
+          "passed": true,
+          "durationMs": 1.87,
+          "details": "46 SKILL.md validados com maxAttempts <= 3 e evidenceRequired: true"
+        },
+        {
+          "gateId": 3,
+          "gateName": "Assinatura Criptográfica SHA-256 das Skills",
+          "passed": true,
+          "durationMs": 1.18,
+          "details": "46 hashes SHA-256 calculados e consistentes"
+        },
+        {
+          "gateId": 4,
+          "gateName": "Preflight de Segurança Autenticado & Fail-Closed",
+          "passed": true,
+          "durationMs": 0.11,
+          "details": "Decisões ALLOW (nominal) e BLOCK (segurança) verificadas rigorosamente"
+        },
+        {
+          "gateId": 5,
+          "gateName": "Motor de Verbos Canônicos (ClickUp Brain Standard)",
+          "passed": true,
+          "durationMs": 0.07,
+          "details": "Diferenciação precisa de falsos sinônimos (fetch!=parse, audit!=review)"
+        },
+        {
+          "gateId": 6,
+          "gateName": "Q1 Brain Hub Neural & Adaptadores Satélite",
+          "passed": true,
+          "durationMs": 0.2,
+          "details": "Q1 Clinic + WhatsApp OS executados com auditTraceHash SHA-256"
+        },
+        {
+          "gateId": 7,
+          "gateName": "Contratos de Grafo & Estados (Zod Invariants)",
+          "passed": true,
+          "durationMs": 0.1,
+          "details": "AgentStateSchema e GraphNodeContractSchema validados com teto de 3"
+        },
+        {
+          "gateId": 8,
+          "gateName": "Integridade de Pacotes do Monorepo (80 Pacotes)",
+          "passed": true,
+          "durationMs": 0.53,
+          "details": "80 pacotes auditados em 6 domínios com package.json presente"
+        },
+        {
+          "gateId": 9,
+          "gateName": "Módulos de Extração & Prompts ClickUp Brain",
+          "passed": true,
+          "durationMs": 0.06,
+          "details": "17 módulos GitLab/GitHub/Preflight + 10 prompts ClickUp Brain verificados"
         },
         {
           "gateId": 10,

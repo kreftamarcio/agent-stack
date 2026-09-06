@@ -2,6 +2,7 @@
 .env
 .env.local
 *.key
+mcp-server.js
 
 # Runtime state
 .omg/

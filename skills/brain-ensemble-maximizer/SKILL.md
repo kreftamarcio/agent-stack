@@ -1,3 +1,8 @@
+---
+name: brain-ensemble-maximizer
+description: Brain Ensemble Maximizer — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Brain Ensemble Maximizer
 
 > Skill de orquestração para o Q1 Brain superar qualquer modelo único de fronteira. Tese central, verificável por eval: **um ensemble bem orquestrado de modelos medianos supera um modelo de fronteira isolado** na maioria das tarefas de engenharia. Curadoria de técnicas estabelecidas e pesquisáveis (best-of-N, verifier models, cascades, self-consistency, routing, debate) — sem scraping, sem proveniência fabricada. Integra com `model-router`, `multi-agent-orchestrator`, `llm-as-judge-calibrated` e `eval-harness-golden`.
@@ -69,3 +74,8 @@ contrato_saida:
 
 ## Nota de registro
 Após o merge: adicionar ao `skills/registry.json` (status `draft`) e rodar `node scripts/sync-skills-antigravity.mjs`.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de brain-ensemble-maximizer.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

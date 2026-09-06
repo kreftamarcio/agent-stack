@@ -88,24 +88,27 @@ flowchart TD
 
 ---
 
-## 🧩 Skills Engine (32 Skills em `skills/`)
+## 🧩 Skills Engine (42 Skills Canônicas)
 
-O catálogo de skills agnósticas de agente é indexado por um **registro machine-readable** com contrato Zod estrito validado no CI a cada pipeline:
+O catálogo de skills agnósticas de agente é indexado por um **registro machine-readable** (`skills/registry.json`) com contrato Zod estrito validado no CI a cada pipeline. Seguindo as orientações da **Anthropic** (*Equipping Agents for the Real World*), o núcleo opera via **Roteamento Semântico On-Demand**, eliminando gatilhos genéricos "catch-all":
 
-- **`skills/registry.json`** — índice canônico das 32 skills com domínio, guardrails (`maxAttempts <= 3`, `evidenceRequired: true`) e ciclo de vida `unverified → draft → validated → deprecated`. O status `validated` só é aceito pelo schema após aprovação total em casos adversariais registrados.
+- **`skills/registry.json`** — índice canônico das 42 skills com domínio, guardrails (`maxAttempts <= 3`, `evidenceRequired: true`) e ciclo de vida estrito:
+  - **12 Validadas (`validated`)**: 100% de aprovação em baterias adversariais com `lastRun` registrado.
+  - **23 Em Avaliação (`unverified`)**: Skills em produção com contratos tipados e guardrails ativos.
+  - **7 Rascunhos (`draft`)**: Rascunhos de arquitetura e protótipos experimentais.
 - **`src/skills-registry/contract.ts`** — contrato Zod do registro, coberto por testes (`npm test`).
 - **`skills/registry.mcp-tool.json`** — ferramenta MCP `query_skill_registry` para consumo por qualquer agente compatível.
 
-Destaques do catálogo:
+Destaques do catálogo por domínio:
 
-| Grupo | Skills |
+| Grupo | Skills em Destaque |
 |---|---|
-| Anti-alucinação | 6 skills `anti-hallucination-*` + `anti-hallucination-provider-playbook` (Claude, OpenAI, Gemini) |
-| Segurança de agentes | `prompt-injection-defense`, `tool-use-guardrails`, `preflight-de-seguranca`, `agent-supply-chain-security` |
-| Avaliação | `eval-harness-golden`, `llm-as-judge-calibrated`, `evals-de-prompt-e-rag` |
-| Contexto e memória | `context-window-engineering`, `semantic-memory-router` |
-| Integrações | `clickup-brain-dev-suite` (8 prompts para o chat do ClickUp Brain), `n8n-mcp-agentic-bridge` |
-| Extração e auditoria | `extracao-e-auditoria` com 17 módulos (GitHub + GitLab) |
+| **Frontier Elite (Raciocínio Avançado)** | `cognitive-verifier-tree` (MCTS ToT), `adversarial-redteam-probe` (Zero-Trust), `recursive-subgoal-decomposer` (DAG Kahn), `dynamic-context-pruner-v2` (KV Cache), `deterministic-self-healing-loop` (AST Rollback), `cross-model-consensus-judge` (Opus/Fable/Astra Jury) |
+| **Anti-Alucinação & Grounding** | `anti-hallucination-adversarial-11` (validada), `anti-hallucination-source-driven` (validada), `anti-hallucination-structured-output` (validada), `anti-hallucination-doubt-driven`, `anti-hallucination-memory-anchor` |
+| **Segurança & Governança** | `preflight-de-seguranca` (validada), `agent-supply-chain-security` (validada), `formal-verification-state-guard` (validada), `prompt-injection-defense` (draft), `tool-use-guardrails` (draft) |
+| **Qualidade & Loop Engineering** | `code-review-estrito` (validada), `review-de-arquitetura` (validada), `loop-graph-architecture` (validada), `dag-orchestrator-loop-gating` (validada), `evals-de-prompt-e-rag` (validada) |
+| **Extração & Auditoria** | `extracao-e-auditoria` (validada — 5 gates estáticos e 17 módulos de diagnóstico) |
+| **Automação & Integrações** | `instaantigravity-automation-engine`, `clickup-brain-dev-suite` (draft), `n8n-mcp-agentic-bridge`, `n8n-deterministic-workflow-guard` |
 
 Integrações de workspace: `.gitlab/duo/mcp.json` conecta o GitLab Duo ao servidor MCP do ClickUp.
 
@@ -163,7 +166,7 @@ Todo MR e todo push na `main` executam o pipeline definido em `.gitlab-ci.yml` (
 - `MONOREPO_ARCHITECTURE.md`: Detalhamento técnico da arquitetura.
 - `LOOP_HARNESS_GRAFOS.md`: Guia de arquitetura de grafos e loops.
 - `PACKAGES_MANIFEST.md`: Lista completa dos 80 módulos e seus metadados.
-- `skills/registry.json`: Registro canônico e machine-readable das 32 skills.
+- `skills/registry.json`: Registro canônico e machine-readable das 42 skills.
 - `SECURITY.md`: Política de divulgação responsável de vulnerabilidades.
 
 ---

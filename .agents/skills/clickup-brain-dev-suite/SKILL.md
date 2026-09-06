@@ -21,6 +21,8 @@ description: ClickUp Brain Dev Suite — Protocolo canônico e formalizado para 
 | 6 | Engenharia e hardening de prompts | `modules/prompt-hardening.md` |
 | 7 | Decomposição de épico em subtasks | `modules/task-decomposition.md` |
 | 8 | Release notes a partir de MRs | `modules/release-notes.md` |
+| 9 | 10 Princípios do Agente de Fronteira (Protocolo dos 10 Recibos) | `modules/frontier-operating-principles.md` |
+| 10 | Suíte de 4 Testes Adversariais (Benchmark de Alucinação) | `modules/adversarial-benchmarks.md` |
 
 ## Como usar no ClickUp
 
