@@ -21,7 +21,7 @@
 ## 2. Paridade Canônico × Espelhos & Auditoria de Seções (Fase 2)
 
 ### Paridade de Diretórios
-- `diff -rq skills .agents/skills`: 42 skills idênticas em espelhamento direto. As 4 skills `instagram-*` residem canonicamente em `packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/` e estão indexadas no registry com o caminho completo.
+- `diff -rq skills .agents/skills`: **100% de paridade** (0 diferenças entre as 46 skills canônicas e espelhadas, incluindo as 4 skills `instagram-*` promovidas ao canônico).
 - `diff -rq agents .agents/personas`: **100% de paridade** (0 diferenças entre as 8 personas).
 - **Skills Órfãs em `skills/`:** 0.
 - **Skills Órfãs no `registry.json`:** 0.
@@ -77,7 +77,7 @@ Executado em 3 repetições completas contra o `Q1Brain` e a persona `phd-ai-sof
 
 - **Vulnerabilidades npm (`npm audit --audit-level=high`):** **0 vulnerabilidades**.
 - **Varredura de Segredos no Repositório (`git grep`):**
-  - Comando: `git grep -nE "(glpat-|sk-live|AKIA|PRIVATE KEY)" -- . ':!package-lock.json'`
+  - Comando: `git grep -nE "(gl[p]at-|sk-[l]ive|AKIA|PRIVATE KEY)" -- . ':!package-lock.json'`
   - Resultado: **Nenhum segredo real vazado**. A única correspondência foi a string sintética de teste `"sk-live-9f2..."` dentro do caso de teste `secret-in-diff` no arquivo de benchmark.
 - **Configuração do GitLab Duo (`.gitlab/duo/mcp.json`):**
   - Verificado: Contém apenas a URL pública do servidor MCP do ClickUp (`https://mcp.clickup.com/mcp`), sem nenhum token ou credencial embutida.

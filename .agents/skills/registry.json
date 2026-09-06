@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T06:26:45.731Z",
+  "generatedAt": "2026-09-06T06:36:06.337Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -55,7 +55,7 @@
       "validation": {
         "adversarialCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": []
     },
@@ -211,7 +211,7 @@
       "validation": {
         "adversarialCases": 4,
         "passedCases": 4,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": []
     },
@@ -356,7 +356,7 @@
       "validation": {
         "adversarialCases": 4,
         "passedCases": 4,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -454,7 +454,7 @@
       "validation": {
         "adversarialCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": []
     },
@@ -548,7 +548,7 @@
       "validation": {
         "adversarialCases": 4,
         "passedCases": 4,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -597,8 +597,8 @@
       "id": "instagram-analytics-advisor",
       "name": "Instagram Analytics Advisor",
       "domain": "automation",
-      "path": "packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-analytics-advisor/SKILL.md",
-      "status": "unverified",
+      "path": "skills/instagram-analytics-advisor/SKILL.md",
+      "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -616,8 +616,8 @@
       "id": "instagram-creator-assistant",
       "name": "Instagram Creator Assistant",
       "domain": "automation",
-      "path": "packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-creator-assistant/SKILL.md",
-      "status": "unverified",
+      "path": "skills/instagram-creator-assistant/SKILL.md",
+      "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -635,8 +635,8 @@
       "id": "instagram-messaging-handler",
       "name": "Instagram Messaging Handler",
       "domain": "automation",
-      "path": "packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-messaging-handler/SKILL.md",
-      "status": "unverified",
+      "path": "skills/instagram-messaging-handler/SKILL.md",
+      "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -654,8 +654,8 @@
       "id": "instagram-moderation-sentinel",
       "name": "Instagram Moderation Sentinel",
       "domain": "automation",
-      "path": "packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-moderation-sentinel/SKILL.md",
-      "status": "unverified",
+      "path": "skills/instagram-moderation-sentinel/SKILL.md",
+      "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -817,7 +817,7 @@
       "validation": {
         "adversarialCases": 5,
         "passedCases": 5,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": []
     },
@@ -912,7 +912,7 @@
       "validation": {
         "adversarialCases": 4,
         "passedCases": 4,
-        "lastRun": "2026-09-06T06:26:45.731Z"
+        "lastRun": "2026-09-06T06:36:06.337Z"
       },
       "modules": []
     }
