@@ -1,0 +1,60 @@
+name: Auto Update & Sync
+
+on:
+  schedule:
+    # Executa a cada 6 horas (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force_sync:
+        description: "Forçar execução de verificação e sincronização completa"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  autonomous_update:
+    name: Auto-Atualização e Sincronização Autônoma
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout com histórico completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Configurar chaves SSH para GitLab
+        env:
+          GITLAB_SSH_KEY: ${{ secrets.GITLAB_SSH_KEY }}
+        run: |
+          if [ -n "$GITLAB_SSH_KEY" ]; then
+            mkdir -p ~/.ssh
+            echo "$GITLAB_SSH_KEY" > ~/.ssh/id_ed25519
+            chmod 600 ~/.ssh/id_ed25519
+            ssh-keyscan gitlab.com >> ~/.ssh/known_hosts 2>/dev/null
+            git remote add gitlab git@gitlab.com:Q1digital/q1-agent-stack.git 2>/dev/null || git remote set-url gitlab git@gitlab.com:Q1digital/q1-agent-stack.git
+            echo "GitLab SSH configurado com sucesso."
+          else
+            echo "GITLAB_SSH_KEY não fornecida. Sincronização secundária para GitLab será ignorada."
+          fi
+
+      - name: Instalar dependências
+        run: npm ci --prefer-offline --no-audit
+
+      - name: Executar Ciclo Autônomo de Auto-Atualização
+        env:
+          CLICKUP_API_KEY: ${{ secrets.CLICKUP_API_KEY }}
+        run: node scripts/run-autonomous-update.mjs
