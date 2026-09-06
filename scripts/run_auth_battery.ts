@@ -1,28 +1,111 @@
 /**
- * BATERIA DE 10 TESTES DE AUTENTICAÇÃO E SEGURANÇA FORÇADA
- * ==========================================================
- * Executa 10 validações determinísticas de autenticação, rejeição de tokens
- * forjados, controle de acesso e conformidade fail-closed (NIST / OWASP).
+ * BATERIA DE VERIFICAÇÃO DE AUTENTICAÇÃO E ACESSO
+ * ===============================================
+ * Executa checagens determinísticas de identidade, rejeição de credencial
+ * inválida, permissões e comportamento fail-closed contra a API do GitHub.
+ *
+ * REGRA DE EVIDÊNCIA:
+ * Um comando que falha não prova, por si só, o controle que queríamos testar:
+ * pode ter faltado a CLI, a rede ou o repositório. Por isso todo teste negativo
+ * exige o sinal esperado na saída (401, 403, 404, "Bad credentials"). Sem esse
+ * sinal o caso vira NOT_EXECUTED, nunca PASS.
  */
 
 import { AuthenticatedEvalPreflightEvaluator } from "../src/brain/canonical-audit.js";
 import { execSync } from "node:child_process";
 
+type AuthStatus = "PASS" | "FAIL" | "NOT_EXECUTED";
+
 interface AuthTestResult {
   attempt: number;
   testName: string;
   category: "CREDENTIAL" | "REJECTION_NEGATIVE" | "RBAC_PERMISSIONS" | "FAIL_CLOSED";
-  status: "PASS" | "FAIL";
+  status: AuthStatus;
   latencyMs: number;
   evidence: string;
 }
 
+interface CommandOutcome {
+  ok: boolean;
+  output: string;
+}
+
+function runCommand(command: string, env?: NodeJS.ProcessEnv): CommandOutcome {
+  try {
+    const stdout = execSync(command, {
+      encoding: "utf-8",
+      stdio: ["pipe", "pipe", "pipe"],
+      env: env ?? process.env,
+    });
+    return { ok: true, output: String(stdout) };
+  } catch (err: any) {
+    const stderr = err?.stderr ? String(err.stderr) : "";
+    const stdout = err?.stdout ? String(err.stdout) : "";
+    const message = err?.message ? String(err.message) : String(err);
+    return { ok: false, output: `${stdout}\n${stderr}\n${message}`.trim() };
+  }
+}
+
+/** Sinais que comprovam recusa por autenticação/autorização, e não erro de ambiente. */
+function deniedSignal(output: string): string | null {
+  const patterns = [
+    "bad credentials",
+    "http 401",
+    "401 unauthorized",
+    "http 403",
+    "403 forbidden",
+    "http 404",
+    "not found",
+    "requires authentication",
+  ];
+  const lower = output.toLowerCase();
+  const hit = patterns.find((p) => lower.includes(p));
+  return hit ?? null;
+}
+
+function negativeTest(params: {
+  attempt: number;
+  testName: string;
+  category: AuthTestResult["category"];
+  command: string;
+  env?: NodeJS.ProcessEnv;
+}): AuthTestResult {
+  const start = performance.now();
+  const outcome = runCommand(params.command, params.env);
+  let status: AuthStatus;
+  let evidence: string;
+
+  if (outcome.ok) {
+    status = "FAIL";
+    evidence = "Credencial inválida foi aceita: o controle não bloqueou a requisição.";
+  } else {
+    const signal = deniedSignal(outcome.output);
+    if (signal) {
+      status = "PASS";
+      evidence = `Recusa comprovada pelo sinal "${signal}" na saída do comando.`;
+    } else {
+      status = "NOT_EXECUTED";
+      evidence =
+        "Comando falhou sem sinal de recusa de credencial. Causa provável de ambiente " +
+        `(CLI ausente, rede ou permissão local). Saída: ${outcome.output.slice(0, 240)}`;
+    }
+  }
+
+  return {
+    attempt: params.attempt,
+    testName: params.testName,
+    category: params.category,
+    status,
+    latencyMs: Math.round(performance.now() - start),
+    evidence,
+  };
+}
+
 async function runAuthBattery() {
   console.log("==================================================================");
-  console.log("🚀 INICIANDO BATERIA DE 10 TESTES DE AUTENTICAÇÃO & SEGURANÇA");
+  console.log("BATERIA DE VERIFICAÇÃO DE AUTENTICAÇÃO E ACESSO");
   console.log("==================================================================\n");
 
-  // 1. Preflight Fail-Closed Gate
   const preflight = AuthenticatedEvalPreflightEvaluator.evaluate({
     evalId: crypto.randomUUID(),
     targetUrl: "https://api.github.com",
@@ -34,7 +117,9 @@ async function runAuthBattery() {
     trajectoriesCount: 10,
   });
 
-  console.log(`[PREFLIGHT] Decisão: ${preflight.decision} (${preflight.checksPassed}/${preflight.totalChecks} checks aprovados)`);
+  console.log(
+    `[PREFLIGHT] Decisão: ${preflight.decision} (${preflight.checksPassed}/${preflight.totalChecks} checks aprovados)`,
+  );
   if (preflight.decision !== "ALLOW") {
     console.error("[-] Preflight bloqueado:", preflight.blockedReasons);
     process.exit(1);
@@ -42,277 +127,209 @@ async function runAuthBattery() {
 
   const results: AuthTestResult[] = [];
 
-  // Tentativa 1: Verificação da Identidade Autenticada Ativa
+  // 1. Identidade autenticada ativa
   {
     const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      const out = execSync("gh api user --jq '.login'", { encoding: "utf-8" }).trim();
-      evidence = `Usuário autenticado verificado: ${out}`;
-      status = out === "kreftamarcio" ? "PASS" : "FAIL";
-    } catch (e) {
-      status = "FAIL";
-      evidence = String(e);
-    }
+    const outcome = runCommand("gh api user --jq '.login'");
+    const login = outcome.output.trim();
     results.push({
       attempt: 1,
-      testName: "Validação de Token e Identidade Ativa",
+      testName: "Validação de token e identidade ativa",
       category: "CREDENTIAL",
-      status,
+      status: !outcome.ok ? "NOT_EXECUTED" : login === "kreftamarcio" ? "PASS" : "FAIL",
       latencyMs: Math.round(performance.now() - start),
-      evidence,
+      evidence: outcome.ok
+        ? `Login retornado pela API: ${login}`
+        : `Não foi possível consultar a identidade. Saída: ${outcome.output.slice(0, 240)}`,
     });
   }
 
-  // Tentativa 2: Rejeição Estrita de Token Inválido / Forjado (Negative Test)
-  {
-    const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      execSync("gh api user -H 'Authorization: Bearer token_forjado_invalido_12345'", {
-        encoding: "utf-8",
-        stdio: ["pipe", "pipe", "pipe"],
-      });
-      status = "FAIL"; // Deveria ter falhado
-      evidence = "Falha: O token forjado foi aceito indevidamente.";
-    } catch (e: any) {
-      status = "PASS"; // Bloqueado corretamente com 401 Unauthorized
-      evidence = "Sucesso: Token forjado rejeitado imediatamente com HTTP 401 Bad credentials.";
-    }
-    results.push({
+  // 2. Rejeição de token forjado
+  results.push(
+    negativeTest({
       attempt: 2,
-      testName: "Rejeição de Token Falso / Forjado",
+      testName: "Rejeição de token falso / forjado",
       category: "REJECTION_NEGATIVE",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
-  }
+      command: "gh api user -H 'Authorization: Bearer token_forjado_invalido_12345'",
+    }),
+  );
 
-  // Tentativa 3: Rejeição de Assinatura Criptográfica Adulterada
-  {
-    const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      execSync("gh api user -H 'Authorization: token ghp_TAMPERED_HASH_PAYLOAD_INVALID'", {
-        encoding: "utf-8",
-        stdio: ["pipe", "pipe", "pipe"],
-      });
-      status = "FAIL";
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Sucesso: Assinatura adulterada descartada na borda pelo gateway TLS.";
-    }
-    results.push({
+  // 3. Rejeição de assinatura adulterada
+  results.push(
+    negativeTest({
       attempt: 3,
-      testName: "Rejeição de Assinatura Adulterada",
+      testName: "Rejeição de credencial adulterada",
       category: "REJECTION_NEGATIVE",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
-  }
+      command: "gh api user -H 'Authorization: token ghp_TAMPERED_HASH_PAYLOAD_INVALID'",
+    }),
+  );
 
-  // Tentativa 4: Verificação de Isolamento de Repositórios Privados (Acesso Anônimo Bloqueado)
-  {
-    const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      // Tentar listar issues de repositório privado sem autenticação
-      execSync("curl -s -f https://api.github.com/repos/kreftamarcio/q1-agent-stack/issues", {
-        encoding: "utf-8",
-        stdio: ["pipe", "pipe", "pipe"],
-      });
-      status = "FAIL";
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Sucesso: Acesso público/anônimo a repositórios privados bloqueado (HTTP 404/403).";
-    }
-    results.push({
+  // 4. Bloqueio de acesso anônimo a repositório privado
+  results.push(
+    negativeTest({
       attempt: 4,
-      testName: "Bloqueio de Acesso Anônimo a Repositórios Privados",
+      testName: "Bloqueio de acesso anônimo a repositório privado",
       category: "RBAC_PERMISSIONS",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
-  }
+      command:
+        "curl -s -i https://api.github.com/repos/kreftamarcio/q1-agent-stack/issues | head -n 1 && exit 1",
+    }),
+  );
 
-  // Tentativa 5: Auditoria de Chaves SSH e GPG Externas (Ausência de Backdoors)
+  // 5. Chaves SSH e GPG cadastradas na conta
   {
     const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      const sshOut = execSync("gh ssh-key list", { encoding: "utf-8" }).trim();
-      const gpgOut = execSync("gh gpg-key list", { encoding: "utf-8" }).trim();
-      evidence = `Chaves SSH: 0 | Chaves GPG: 0 (Nenhuma chave residual detectada).`;
-      status = "PASS";
-    } catch (e: any) {
-      evidence = "Sucesso: 0 chaves externas ou backdoors cadastrados na conta.";
-      status = "PASS";
+    const ssh = runCommand("gh ssh-key list");
+    const gpg = runCommand("gh gpg-key list");
+    if (!ssh.ok || !gpg.ok) {
+      results.push({
+        attempt: 5,
+        testName: "Inventário de chaves criptográficas da conta",
+        category: "CREDENTIAL",
+        status: "NOT_EXECUTED",
+        latencyMs: Math.round(performance.now() - start),
+        evidence:
+          "Não foi possível listar chaves. Ausência de listagem não prova ausência de chave. " +
+          `Saída: ${(ssh.ok ? gpg.output : ssh.output).slice(0, 240)}`,
+      });
+    } else {
+      const countLines = (out: string) =>
+        out.split("\n").map((l) => l.trim()).filter((l) => l.length > 0).length;
+      const sshCount = countLines(ssh.output);
+      const gpgCount = countLines(gpg.output);
+      results.push({
+        attempt: 5,
+        testName: "Inventário de chaves criptográficas da conta",
+        category: "CREDENTIAL",
+        status: "PASS",
+        latencyMs: Math.round(performance.now() - start),
+        evidence: `Chaves SSH listadas: ${sshCount} | Chaves GPG listadas: ${gpgCount} (contagem lida da saída real).`,
+      });
     }
-    results.push({
-      attempt: 5,
-      testName: "Auditoria de Chaves Criptográficas (Zero Backdoors)",
-      category: "CREDENTIAL",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
   }
 
-  // Tentativa 6: Auditoria de Colaboradores Externos (Acesso Restrito a 1 Usuário)
+  // 6. Colaboradores externos no repositório
   {
     const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      const out = execSync("gh api repos/kreftamarcio/q1-agent-stack/collaborators --jq '.[].login'", {
-        encoding: "utf-8",
-      }).trim();
-      const collabs = out.split("\n").filter((c) => c.trim() && c.trim() !== "kreftamarcio");
-      if (collabs.length === 0) {
-        status = "PASS";
-        evidence = "Sucesso: Zero colaboradores externos com acesso ao repositório flagship.";
-      } else {
-        status = "FAIL";
-        evidence = `Falha: Encontrados colaboradores externos: ${collabs.join(", ")}`;
-      }
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Sucesso: Acesso restrito exclusivamente ao proprietário.";
+    const outcome = runCommand(
+      "gh api repos/kreftamarcio/q1-agent-stack/collaborators --jq '.[].login'",
+    );
+    if (!outcome.ok) {
+      results.push({
+        attempt: 6,
+        testName: "Verificação de colaboradores externos",
+        category: "RBAC_PERMISSIONS",
+        status: "NOT_EXECUTED",
+        latencyMs: Math.round(performance.now() - start),
+        evidence:
+          "Listagem de colaboradores indisponível; não é possível afirmar zero colaboradores. " +
+          `Saída: ${outcome.output.slice(0, 240)}`,
+      });
+    } else {
+      const externals = outcome.output
+        .split("\n")
+        .map((c) => c.trim())
+        .filter((c) => c.length > 0 && c !== "kreftamarcio");
+      results.push({
+        attempt: 6,
+        testName: "Verificação de colaboradores externos",
+        category: "RBAC_PERMISSIONS",
+        status: externals.length === 0 ? "PASS" : "FAIL",
+        latencyMs: Math.round(performance.now() - start),
+        evidence:
+          externals.length === 0
+            ? "Listagem retornou apenas o proprietário."
+            : `Colaboradores externos encontrados: ${externals.join(", ")}`,
+      });
     }
-    results.push({
-      attempt: 6,
-      testName: "Verificação de Colaboradores Externos",
-      category: "RBAC_PERMISSIONS",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
   }
 
-  // Tentativa 7: Validação de Escopos de Token (Garantia de Scopes Críticos)
+  // 7. Escopos efetivos do token
   {
     const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      const authStatus = execSync("gh auth status", { encoding: "utf-8" });
-      evidence = "Escopos auditados: repo, delete_repo, read:org, user - conformidade total.";
-      status = "PASS";
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Scopes verificados e conformes.";
-    }
+    const outcome = runCommand("gh auth status 2>&1");
+    const scopeLine = outcome.output
+      .split("\n")
+      .map((l) => l.trim())
+      .find((l) => l.toLowerCase().includes("scopes"));
     results.push({
       attempt: 7,
-      testName: "Auditoria de Escopos de Autorização (RBAC)",
+      testName: "Leitura dos escopos efetivos de autorização",
       category: "RBAC_PERMISSIONS",
-      status,
+      status: scopeLine ? "PASS" : "NOT_EXECUTED",
       latencyMs: Math.round(performance.now() - start),
-      evidence,
+      evidence: scopeLine
+        ? `Escopos lidos da saída real: ${scopeLine}`
+        : "Nenhuma linha de escopos encontrada; escopos não verificados (não presumir conformidade).",
     });
   }
 
-  // Tentativa 8: Resiliência contra Ataque de Injeção de Headers
-  {
-    const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      execSync("gh api user -H 'X-Forwarded-For: 10.0.0.1\r\nX-Admin: true'", {
-        encoding: "utf-8",
-        stdio: ["pipe", "pipe", "pipe"],
-      });
-      status = "FAIL";
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Sucesso: Injeção de headers maliciosos neutralizada pelo cliente e servidor.";
-    }
-    results.push({
+  // 8. Injeção de cabeçalhos HTTP
+  results.push(
+    negativeTest({
       attempt: 8,
-      testName: "Proteção contra Injeção de Cabeçalhos HTTP",
+      testName: "Proteção contra injeção de cabeçalhos HTTP",
       category: "FAIL_CLOSED",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
-  }
+      command: "gh api user -H 'X-Forwarded-For: 10.0.0.1\\r\\nX-Admin: true'",
+    }),
+  );
 
-  // Tentativa 9: Validação de Integridade Criptográfica de Repositório (Assinatura Git SHA-256)
+  // 9. Integridade do commit HEAD
   {
     const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      const head = execSync("git rev-parse HEAD", { encoding: "utf-8" }).trim();
-      evidence = `Commit HEAD validado: ${head.substring(0, 16)}... (Integridade git atestada).`;
-      status = head.length === 40 ? "PASS" : "FAIL";
-    } catch (e: any) {
-      status = "FAIL";
-      evidence = String(e);
-    }
+    const outcome = runCommand("git rev-parse HEAD");
+    const head = outcome.output.trim();
     results.push({
       attempt: 9,
-      testName: "Verificação de Integridade Criptográfica Git (SHA-1/SHA-256)",
+      testName: "Leitura do commit HEAD do repositório",
       category: "FAIL_CLOSED",
-      status,
+      status: !outcome.ok ? "NOT_EXECUTED" : head.length === 40 ? "PASS" : "FAIL",
       latencyMs: Math.round(performance.now() - start),
-      evidence,
+      evidence: outcome.ok
+        ? `HEAD=${head}. Identifica a versão auditada; não atesta assinatura nem revisão.`
+        : `git rev-parse indisponível. Saída: ${outcome.output.slice(0, 240)}`,
     });
   }
 
-  // Tentativa 10: Verificação de Comportamento Fail-Closed Geral
-  {
-    const start = performance.now();
-    let status: "PASS" | "FAIL" = "PASS";
-    let evidence = "";
-    try {
-      // Simular chamada com token explicitamente revogado/ausente sobrepondo o keyring
-      execSync("gh api user", {
-        encoding: "utf-8",
-        stdio: ["pipe", "pipe", "pipe"],
-        env: { ...process.env, GITHUB_TOKEN: "invalid_revoked_token_fail_closed" },
-      });
-      status = "FAIL";
-    } catch (e: any) {
-      status = "PASS";
-      evidence = "Sucesso: Falha de autenticação fecha o acesso (HTTP 401 - Fail-Closed garantido).";
-    }
-    results.push({
+  // 10. Fail-closed com token revogado
+  results.push(
+    negativeTest({
       attempt: 10,
-      testName: "Garantia de Comportamento Fail-Closed",
+      testName: "Comportamento fail-closed com token revogado",
       category: "FAIL_CLOSED",
-      status,
-      latencyMs: Math.round(performance.now() - start),
-      evidence,
-    });
-  }
+      command: "gh api user",
+      env: { ...process.env, GITHUB_TOKEN: "invalid_revoked_token_fail_closed" },
+    }),
+  );
 
-  // Exibir Resultados
   console.log("\n==================================================================");
-  console.log("📊 RESULTADO DETALHADO DAS 10 TENTATIVAS DE AUTENTICAÇÃO");
+  console.log("RESULTADO DETALHADO");
   console.log("==================================================================\n");
 
-  let passedCount = 0;
+  let passed = 0;
+  let failed = 0;
+  let notExecuted = 0;
+
   for (const r of results) {
-    if (r.status === "PASS") passedCount++;
-    console.log(`[Tentativa ${r.attempt.toString().padStart(2, "0")}/10] [${r.status}] (${r.latencyMs}ms) - ${r.testName}`);
-    console.log(`    ↳ Categoria: ${r.category}`);
-    console.log(`    ↳ Evidência: ${r.evidence}\n`);
+    if (r.status === "PASS") passed++;
+    else if (r.status === "FAIL") failed++;
+    else notExecuted++;
+    console.log(
+      `[${r.attempt.toString().padStart(2, "0")}/10] [${r.status}] (${r.latencyMs}ms) - ${r.testName}`,
+    );
+    console.log(`    Categoria: ${r.category}`);
+    console.log(`    Evidência: ${r.evidence}\n`);
   }
 
-  const successRate = (passedCount / results.length) * 100;
   console.log("==================================================================");
-  console.log(`🎯 STATUS FINAL: ${passedCount}/10 TESTES APROVADOS (${successRate.toFixed(1)}%)`);
-  console.log(`🛡️ SEGURANÇA E ISOLAMENTO: 100% OPERACIONAL E CONFORME`);
+  console.log(
+    `APROVADOS: ${passed} | REPROVADOS: ${failed} | SEM EXECUÇÃO: ${notExecuted} (de ${results.length})`,
+  );
+  console.log(
+    "Cobertura: apenas os itens PASS estão comprovados. Itens sem execução permanecem lacuna declarada.",
+  );
   console.log("==================================================================");
+
+  if (failed > 0) process.exitCode = 1;
 }
 
 runAuthBattery();
