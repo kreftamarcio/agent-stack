@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T06:13:54.881Z",
+  "generatedAt": "2026-09-06T06:26:45.731Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -45,7 +45,7 @@
       "name": "Agentic Coding Workflow",
       "domain": "automation",
       "path": "skills/agentic-coding-workflow/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -53,9 +53,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 3,
+        "passedCases": 3,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": []
     },
@@ -201,7 +201,7 @@
       "name": "Brain Ensemble Maximizer",
       "domain": "agents",
       "path": "skills/brain-ensemble-maximizer/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -209,9 +209,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 4,
+        "passedCases": 4,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": []
     },
@@ -236,6 +236,7 @@
         "adversarial-benchmarks.md",
         "ai-code-review.md",
         "architecture-decision.md",
+        "founder-decision-algorithms.md",
         "frontier-operating-principles.md",
         "prompt-hardening.md",
         "release-notes.md",
@@ -345,7 +346,7 @@
       "name": "Decision Algorithms Founders",
       "domain": "agents",
       "path": "skills/decision-algorithms-founders/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -353,11 +354,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 4,
+        "passedCases": 4,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
-      "modules": []
+      "modules": [
+        "adversarial-suite.md",
+        "universal-operating-prompt.md"
+      ]
     },
     {
       "id": "deterministic-self-healing-loop",
@@ -440,7 +444,7 @@
       "name": "Eval Harness Golden",
       "domain": "quality",
       "path": "skills/eval-harness-golden/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -448,9 +452,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 3,
+        "passedCases": 3,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": []
     },
@@ -534,7 +538,7 @@
       "name": "Frontier Agent Operating Principles",
       "domain": "quality",
       "path": "skills/frontier-agent-operating-principles/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -542,9 +546,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 4,
+        "passedCases": 4,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -803,7 +807,7 @@
       "name": "Prompt Injection Defense",
       "domain": "security",
       "path": "skills/prompt-injection-defense/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -811,9 +815,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 5,
+        "passedCases": 5,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": []
     },
@@ -898,7 +902,7 @@
       "name": "Tool-Use Guardrails",
       "domain": "security",
       "path": "skills/tool-use-guardrails/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -906,9 +910,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "adversarialCases": 4,
+        "passedCases": 4,
+        "lastRun": "2026-09-06T06:26:45.731Z"
       },
       "modules": []
     }

@@ -234,6 +234,27 @@ export class SkillsBridge {
       }),
     });
 
+    // 20. Decision Algorithms — Founders (Musk x Altman)
+    this.register({
+      skillName: "decision-algorithms-founders",
+      category: "architecture",
+      validatePrecondition: () => true,
+      applyPolicy: (p) => ({
+        ...p,
+        _founderDecisionsApplied: {
+          musk5StepElimination: ["question_requirements", "delete_part", "simplify", "accelerate", "automate"],
+          altmanCompounding: ["compounding", "ship_early", "calibrated_conviction", "brutal_focus", "scale_100x"],
+          contract: {
+            deletado: p.deletado || ["unnecessary_abstraction"],
+            requisitos_desafiados: p.requisitos_desafiados || ["anonymous_requirement"],
+            v1_minima: p.v1_minima || "v1_core_only",
+            gatilho_de_reversao: p.gatilho_de_reversao || "regression_in_evals",
+            quebra_em_100x: p.quebra_em_100x || "in_memory_buffer_overflow",
+          },
+        },
+      }),
+    });
+
     // Dynamic fallback for any additional skills in registry.json
     try {
       if (fs.existsSync(REGISTRY_PATH)) {
@@ -324,6 +345,9 @@ export class SkillsBridge {
     }
     if (req.inputPayload?.complexGoal || req.inputPayload?.multiStep) {
       required.add("recursive-subgoal-decomposer");
+    }
+    if (req.inputPayload?.architectureDecision || req.inputPayload?.featureElimination || req.inputPayload?.founderReview) {
+      required.add("decision-algorithms-founders");
     }
 
     // 3. Fallback determinístico caso nenhuma regra específica seja disparada

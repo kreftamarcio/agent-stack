@@ -2,6 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert";
 import { Q1Brain } from "./engine.js";
 import { Q1ClinicAdapter, Q1LawAdapter, Q1WhatsAppOSAdapter } from "./adapters.js";
+import { FounderDecisionContractSchema } from "./contracts.js";
 
 describe("Q1 Brain Orchestrator — Central Neural Hub", () => {
   const brain = Q1Brain.getInstance();
@@ -172,4 +173,35 @@ describe("Q1 Brain Orchestrator — Central Neural Hub", () => {
     assert.strictEqual(result.outputPayload._selfHealingLoopArmed, true);
     assert.strictEqual(result.outputPayload._maxRollbacksRemaining, 3);
   });
+
+  it("deve ativar Decision Algorithms Founders e validar contrato {deletado, requisitos_desafiados, v1_minima, gatilho_de_reversao, quebra_em_100x}", async () => {
+    const request = {
+      requestId: "33333333-4444-5555-6666-777777777777",
+      projectId: "q1law-core" as const,
+      taskType: "architecture_elimination",
+      inputPayload: {
+        architectureDecision: true,
+        deletado: ["rabbitmq_broker", "intermediate_aggregation_table"],
+        requisitos_desafiados: ["Requirement #402 by Product VP without named owner"],
+        v1_minima: "Direct synchronous SQLite write with memory journal",
+        gatilho_de_reversao: "P99 latency > 200ms under 500 req/s load test",
+        quebra_em_100x: "Single SQLite file write lock contention",
+      },
+      requireGrounding: false,
+      maxAttempts: 3,
+    };
+
+    const result = await brain.execute(request);
+
+    assert.strictEqual(result.status, "success");
+    assert.ok(result.outputPayload._founderDecisionsApplied);
+    const fd = result.outputPayload._founderDecisionsApplied as Record<string, unknown>;
+    assert.deepStrictEqual(fd.musk5StepElimination, ["question_requirements", "delete_part", "simplify", "accelerate", "automate"]);
+    assert.deepStrictEqual(fd.altmanCompounding, ["compounding", "ship_early", "calibrated_conviction", "brutal_focus", "scale_100x"]);
+
+    const contract = FounderDecisionContractSchema.parse(fd.contract);
+    assert.strictEqual(contract.deletado.length, 2);
+    assert.strictEqual(contract.v1_minima, "Direct synchronous SQLite write with memory journal");
+  });
 });
+
