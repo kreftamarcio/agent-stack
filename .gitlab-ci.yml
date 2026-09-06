@@ -1,0 +1,54 @@
+# ⚡ Q1 Agent Stack — GitLab CI/CD
+# Pipeline nativo GitLab: qualidade, testes e segurança (SAST, Secret Detection, Dependency Scanning)
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+stages:
+  - quality
+  - test
+  - security
+
+include:
+  - template: Jobs/SAST.gitlab-ci.yml
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
+  - template: Jobs/Dependency-Scanning.gitlab-ci.yml
+
+default:
+  image: node:22
+  interruptible: true
+
+variables:
+  npm_config_cache: "$CI_PROJECT_DIR/.npm"
+
+.node_job:
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    - node --version && npm --version
+    - npm ci --prefer-offline --no-audit
+
+typecheck:
+  extends: .node_job
+  stage: quality
+  script:
+    - npm run typecheck
+
+unit_tests:
+  extends: .node_job
+  stage: test
+  script:
+    - npm test
+
+audit_security:
+  extends: .node_job
+  stage: security
+  script:
+    - npm run audit:security
+  allow_failure: true
