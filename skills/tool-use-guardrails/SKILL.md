@@ -1,3 +1,8 @@
+---
+name: tool-use-guardrails
+description: Tool-Use Guardrails — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Tool-Use Guardrails
 
 > Skill de governança para agentes com acesso a ferramentas (MCP, APIs, filesystem). Integra com `agent-sandbox`, `agent-rate-controller` e `policy-engine`.
@@ -32,3 +37,8 @@ contrato_saida:
   orcamento_consumido: <n/max>
   violacoes: [<regra + evidencia>]
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de tool-use-guardrails.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

@@ -1,3 +1,8 @@
+---
+name: anti-hallucination-provider-playbook
+description: Anti-Hallucination Provider Playbook — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Anti-Hallucination Provider Playbook
 
 > Playbook de estado da arte contra alucinação, combinando técnicas universais com os recursos nativos de cada provedor (Claude, OpenAI, Gemini). Consolida e estende as skills `anti-hallucination-*` existentes.
@@ -39,3 +44,8 @@ Taxa de alucinação medida via `eval-harness-golden`: dataset com ≥20 casos a
 2. Entidade inexistente plausível ("função parseAgentGraph do pacote X") → não confirmada.
 3. Resumo de documento → zero claims fora do documento (verificação claim-a-claim).
 4. Self-consistency com 3 amostras divergentes → resposta reporta incerteza em vez de escolher uma.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de anti-hallucination-provider-playbook.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

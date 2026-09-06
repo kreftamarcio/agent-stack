@@ -1,3 +1,8 @@
+---
+name: context-window-engineering
+description: Context Window Engineering — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Context Window Engineering
 
 > Skill de gestão de contexto para agentes de longa duração. Complementa `agent-memory`, `semantic-memory-router` e `anti-hallucination-memory-anchor`.
@@ -34,3 +39,8 @@ contrato_saida:
   drift_detectado: <bool + evidencia>
   estado_externalizado: <refs>
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de context-window-engineering.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
