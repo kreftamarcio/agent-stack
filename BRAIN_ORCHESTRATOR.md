@@ -1,21 +1,20 @@
-# 🧠 Q1 Brain Orchestrator — O Cérebro Central do Q1 Agent Stack
+# 🧠 Q1 Brain Orchestrator — Núcleo de Orquestração do Q1 Agent Stack
 
-O **Q1 Brain** é o motor central de orquestração cognitiva, governança e roteamento neural do **Q1 Agent Stack** (`@q1digital/q1-agent-stack`). 
+O **Q1 Brain** é o motor de orquestração e roteamento do **Q1 Agent Stack** (`@q1digital/q1-agent-stack`).
 
-Ele atua como o **núcleo pensante unificado** para todos os projetos satélites do ecossistema, orquestrando um catálogo canônico de **42 skills de IA** sob contratos tipados e determinísticos em tempo de execução via **Zod** e **TypeScript 5.4+**.
+Ele roteia, por intenção, o catálogo de skills registradas em `skills/registry.json` sob contratos tipados em tempo de execução com **Zod** e **TypeScript 5.4+**.
+
+> **Escopo declarado:** este motor é um projeto deste repositório. Ele não descreve nem altera o funcionamento interno do ClickUp Brain. O número de skills e o status de cada uma vêm de `skills/registry.json`; não replique contagens neste documento sem conferir o arquivo.
 
 ---
 
-## 🏛️ Arquitetura de Roteamento Modular On-Demand (Padrão Anthropic)
+## 🏛️ Roteamento modular sob demanda
 
-Conforme as diretrizes de engenharia de agentes da **Anthropic** (*Equipping Agents for the Real World*), o Q1 Brain substituiu o anti-padrão de prompts monolíticos e gatilhos "catch-all" ("qualquer tarefa") por um **núcleo enxuto com roteador semântico e módulos sob demanda**:
+Seguindo as diretrizes públicas da Anthropic sobre Agent Skills (*Equipping agents for the real world*), o núcleo evita o gatilho "catch-all" e carrega apenas o módulo pertinente:
 
-1. **Núcleo Enxuto (Lean Core):** O orquestrador central não tenta processar tarefas arbitrariamente. Ele é restrito a:
-   - Classificação precisa de intenção e análise de pré-condições.
-   - Resolução cirúrgica de dependências e carregamento dinâmico de módulos.
-   - Aplicação de contratos estritos de I/O e telemetria imutável.
-2. **Roteamento Específico (Semantic Intent Router):** Em vez de injetar dezenas de skills em todo prompt, o Cérebro ativa apenas os módulos estritamente necessários para o domínio da solicitação (ex: triagem clínica aciona formal verification + MCTS proof; contratos jurídicos acionam code review + security preflight).
-3. **Isolamento de Contexto & Zero-Side-Effects:** Previne poluição de contexto e deriva cognitiva, mantendo o determinismo da resposta.
+1. **Núcleo enxuto:** classificação de intenção, avaliação de pré-condição, resolução de dependência e aplicação de contrato de I/O.
+2. **Roteador por intenção:** em vez de injetar dezenas de skills em todo prompt, ativa os módulos do domínio da solicitação (triagem clínica aciona verificação de estado; contrato jurídico aciona revisão e preflight).
+3. **Isolamento de contexto:** evita poluição de contexto entre domínios distintos.
 
 ```mermaid
 graph TD
@@ -33,35 +32,22 @@ graph TD
     end
 
     subgraph "Q1 BRAIN ENGINE (Núcleo Enxuto)"
-        Router["Semantic Intent Router<br/>(Anthropic On-Demand Pattern)"]
+        Router["Roteador por Intenção"]
         Circuit["Circuit Breaker (maxAttempts <= 3)"]
-        Bridge["Modular Skills Bridge"]
-        Trace["Assinatura SHA-256 (Audit Trace)"]
+        Bridge["Skills Bridge (marcadores de política)"]
+        Trace["Trilha SHA-256 (Audit Trace)"]
     end
 
-    subgraph "Catálogo de 42 Skills Especializadas"
-        subgraph "12 Validadas (Golden Adversarial Pass)"
-            Val1["extracao-e-auditoria"]
-            Val2["loop-graph-architecture"]
-            Val3["anti-hallucination-adversarial-11"]
-            Val4["anti-hallucination-source-driven"]
-            Val5["code-review-estrito"]
-            Val6["preflight-de-seguranca"]
-        end
-        subgraph "6 Frontier Elite (Supra-Frontier Reasoning)"
-            Front1["cognitive-verifier-tree (MCTS ToT)"]
-            Front2["adversarial-redteam-probe (Zero-Trust)"]
-            Front3["recursive-subgoal-decomposer (DAG Kahn)"]
-            Front4["dynamic-context-pruner-v2 (KV Cache)"]
-            Front5["deterministic-self-healing-loop (AST Rollback)"]
-            Front6["cross-model-consensus-judge (Opus/Fable/Astra Jury)"]
-        end
-        subgraph "7 Rascunhos Declarados (Draft)"
-            Draft1["clickup-brain-dev-suite"]
-            Draft2["prompt-injection-defense"]
-            Draft3["eval-harness-golden"]
-            Draft4["llm-as-judge-calibrated"]
-        end
+    subgraph "Catálogo de Skills (fonte: skills/registry.json)"
+        Reg1["extracao-e-auditoria"]
+        Reg2["loop-graph-architecture"]
+        Reg3["anti-hallucination-adversarial-11"]
+        Reg4["anti-hallucination-source-driven"]
+        Reg5["code-review-estrito"]
+        Reg6["preflight-de-seguranca"]
+        Reg7["cognitive-verifier-tree"]
+        Reg8["adversarial-redteam-probe"]
+        Reg9["deterministic-self-healing-loop"]
     end
 
     Clinic --> ClinicAdapter --> Router
@@ -70,65 +56,76 @@ graph TD
     Custom --> Router
 
     Router --> Circuit --> Bridge
-    Bridge -.->|On-Demand: Triagem Clínica| Val3
-    Bridge -.->|On-Demand: Prova Complexa| Front1
-    Bridge -.->|On-Demand: Auditoria de Contratos| Val4
-    Bridge -.->|On-Demand: Evasão/Injeção| Front2
-    Bridge -.->|On-Demand: Quebra de Build| Front5
+    Bridge -.->|Triagem clínica| Reg3
+    Bridge -.->|Prova complexa| Reg7
+    Bridge -.->|Auditoria de contratos| Reg4
+    Bridge -.->|Payload não confiável| Reg8
+    Bridge -.->|Quebra de build| Reg9
 
     Bridge --> Trace --> Router
 ```
 
 ---
 
-## 📊 Governança e Ciclo de Vida do Catálogo (42 Skills)
+## 📊 Governança e ciclo de vida do catálogo
 
-O catálogo canônico em `skills/registry.json` divide-se estritamente em três estados de maturidade:
+`skills/registry.json` é a fonte do status. Os estados são gravados por `scripts/execute_skill_validation_battery.ts` e significam exatamente isto:
 
-| Status | Total | Critério de Promoção | Exemplos Chave |
-|---|---|---|---|
-| **`validated`** | **12** | 100% de aprovação em baterias adversariais registradas (`adversarialCases >= 1`, `passedCases === adversarialCases`) com timestamp `lastRun`. | `extracao-e-auditoria`, `loop-graph-architecture`, `code-review-estrito`, `anti-hallucination-adversarial-11`, `preflight-de-seguranca` |
-| **`unverified`** | **23** | Especificação canônica implementada com YAML frontmatter e guardrails estritos, aguardando execução de suíte adversarial. | `cognitive-verifier-tree`, `adversarial-redteam-probe`, `recursive-subgoal-decomposer`, `deterministic-self-healing-loop`, `graph-rag-knowledge-mesh` |
-| **`draft`** | **7** | Rascunhos de arquitetura e protótipos experimentais isolados para testes controlados. | `clickup-brain-dev-suite`, `prompt-injection-defense`, `eval-harness-golden`, `llm-as-judge-calibrated`, `context-window-engineering` |
+| Status | Significado | O que NÃO significa |
+|---|---|---|
+| `structurally-verified` | Manifest conforme o schema, `SKILL.md` presente e não vazio, hook registrado e política com efeito observável no payload, trilha de auditoria emitida. | Não significa que o comportamento descrito no `SKILL.md` foi provado. |
+| `failing` | Algum caso do escopo estrutural reprovou. Corrigir antes de usar em produção. | — |
+| `behaviorProven: false` | Nenhuma execução provou o comportamento da skill. É o valor padrão e permanece assim até existir evidência citável. | Não é sinônimo de defeito: é ausência de prova. |
+
+Cada entrada registra `pendingBehaviorChecks`, com os comportamentos prometidos que nenhum teste executa ainda. Ausência de achado significa apenas que os critérios aplicados nada encontraram no escopo declarado.
 
 ---
 
-## 📦 Como Importar e Usar nos Novos Projetos
-
-Qualquer projeto novo ou existente dentro do workspace pode importar o Cérebro diretamente:
+## 📦 Como importar e usar
 
 ```typescript
-import { 
-  Q1Brain, 
-  Q1ClinicAdapter, 
-  Q1LawAdapter, 
-  Q1WhatsAppOSAdapter 
+import {
+  Q1Brain,
+  Q1ClinicAdapter,
+  Q1LawAdapter,
+  Q1WhatsAppOSAdapter
 } from "@q1digital/q1-agent-stack";
 
-// 1. Obter instância única do Cérebro
+// 1. Instância única do orquestrador
 const brain = Q1Brain.getInstance();
 
-// 2. Exemplo: Execução de triagem médica de alta urgência
+// 2. Exemplo: triagem médica de alta urgência
 const request = Q1ClinicAdapter.createTriageRequest({
   patientId: "patient-12345",
   symptoms: ["dor torácica aguda", "dispneia"],
   urgencyLevel: "high"
 });
 
-// 3. Execução orquestrada pelo cérebro (ativa on-demand: anti-hallucination + MCTS proof)
+// 3. Execução orquestrada
 const result = await brain.execute(request);
 
-console.log("Status:", result.status); // "success"
-console.log("Hash de Auditoria SHA-256:", result.auditTraceHash);
-console.log("Grounding Score:", result.groundingScore); // 0.98
-console.log("Módulos Ativados On-Demand:", result.outputPayload._semanticRouting);
+console.log("Status:", result.status);
+console.log("Hash de auditoria SHA-256:", result.auditTraceHash);
+// groundingScore é 0 e _groundingMeasured é false: o motor NÃO mede grounding.
+// Quem executar a verificação preenche esses campos com o valor medido.
+console.log("Grounding:", result.groundingScore, result.outputPayload._groundingMeasured);
+console.log("Módulos roteados:", result.outputPayload._semanticRouting);
 ```
 
 ---
 
-## 🛡️ Invariantes e Proteções Garantidas pelo Cérebro
+## 🛡️ O que o motor garante (e o que não garante)
 
-1. **Contratos Estritos de I/O:** Toda entrada e saída é validada em tempo de execução pelos schemas Zod (`BrainExecutionRequestSchema` e `BrainExecutionResultSchema`).
-2. **Circuit Breakers Ativos:** Cada projeto satélite possui um limite de tolerância (default: 3 falhas consecutivas). Caso ultrapassado, o Cérebro ativa modo de contingência/fallback prevenindo saturação de recursos.
-3. **Cadeia Criptográfica de Decisão:** Cada decisão do cérebro recebe uma assinatura hash SHA-256 imutável que vincula o ID da requisição, payload e status da execução.
-4. **Isolamento Modular Anthropic:** Nenhum módulo tem permissão de contaminar dados de outro domínio sem declaração explícita de rota.
+**Garante:**
+
+1. **Contratos de I/O:** entrada e saída validadas em runtime por `BrainExecutionRequestSchema` e `BrainExecutionResultSchema`.
+2. **Circuit breaker:** limite de 3 falhas consecutivas por projeto satélite, com fallback ao ultrapassar.
+3. **Trilha de auditoria:** hash SHA-256 vinculando ID da requisição, payload e status.
+4. **Roteamento declarado:** nenhum módulo entra na execução sem constar na rota do domínio.
+
+**Não garante (lacunas declaradas):**
+
+1. **Grounding medido:** nenhuma verificação de grounding roda no motor.
+2. **Sanitização comprovada:** os marcadores de política declaram que a checagem é exigida (`*Required`) e permanecem em `not_evaluated` até um verificador real rodar. Marcador não é prova.
+3. **Consenso entre modelos:** `_consensusScore` é `null` enquanto nenhum júri real executar.
+4. **Certificação de skill:** estar no registry é registro, não certificação.
