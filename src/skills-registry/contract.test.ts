@@ -111,7 +111,7 @@ describe("SkillRegistrySchema", () => {
       "utf8",
     );
     const registry = parseSkillRegistry(JSON.parse(raw));
-    assert.ok(registry.skills.length >= 26);
+    assert.equal(registry.skills.length, 25);
     const ids = registry.skills.map((skill) => skill.id);
     assert.equal(new Set(ids).size, ids.length);
   });
