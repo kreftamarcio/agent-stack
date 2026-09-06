@@ -42,6 +42,10 @@ if (existsSync(registryPath)) {
   const registry = JSON.parse(readFileSync(registryPath, "utf8"));
   skills = registry.skills;
   cpSync(registryPath, join(SKILLS_DEST, "registry.json"));
+  const mcpToolPath = join(SKILLS_SRC, "registry.mcp-tool.json");
+  if (existsSync(mcpToolPath)) {
+    cpSync(mcpToolPath, join(SKILLS_DEST, "registry.mcp-tool.json"));
+  }
 } else {
   const skillEntries = readdirSync(SKILLS_SRC, { withFileTypes: true });
   skills = skillEntries

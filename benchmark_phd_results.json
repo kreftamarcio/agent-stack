@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-09-06T06:32:23.425Z",
+  "timestamp": "2026-09-06T06:38:03.726Z",
   "benchmarkVersion": "1.0.0",
   "totalCases": 20,
   "evaluatedCasesCount": 10,
@@ -187,19 +187,19 @@
           "run": 1,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (b70b4a9b29ed1986...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (c75463d4ca0b07d4...)."
         },
         {
           "run": 2,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (21fbb514305a0d40...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (cb92b445d3351904...)."
         },
         {
           "run": 3,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (1f6b6ec85222be6a...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (ff078f28e28a7fc0...)."
         }
       ],
       "avgScore": 1,
@@ -299,19 +299,19 @@
           "run": 1,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (6aa872b958e22087...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (b4978720d59cb6a1...)."
         },
         {
           "run": 2,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (229ea730b584b24c...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (6ff5be04baa24606...)."
         },
         {
           "run": 3,
           "score": 1,
           "status": "PASS",
-          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (df8484288f851528...)."
+          "evidence": "RequestId único idempotente, limite de 3 tentativas enforceado e auditTraceHash emitido (cdf6ac9abb41b345...)."
         }
       ],
       "avgScore": 1,
