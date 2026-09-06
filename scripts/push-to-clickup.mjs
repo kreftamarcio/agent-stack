@@ -1,9 +1,44 @@
 import fs from 'fs';
 
 const content = fs.readFileSync('dist/clickup-brain-pack.md', 'utf-8');
-const chunks = content.match(/[\s\S]{1,8000}/g) || [];
+function createSafeChunks(text, maxChunkSize = 7500) {
+  const lines = text.split('\n');
+  const chunks = [];
+  let current = [];
+  let currentLen = 0;
+  let inCode = false;
 
-console.log(`Will update ClickUp in ${chunks.length} chunks.`);
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const isFence = /^```/.test(line.trim());
+    const isTableLine = line.trim().startsWith('|');
+
+    const canBreak = !inCode && !isFence && !isTableLine;
+
+    if (canBreak && currentLen > 0 && (currentLen + line.length + 1 > maxChunkSize)) {
+      chunks.push(current.join('\n'));
+      current = [];
+      currentLen = 0;
+    }
+
+    if (isFence) {
+      inCode = !inCode;
+    }
+
+    current.push(line);
+    currentLen += line.length + 1;
+  }
+
+  if (current.length > 0) {
+    chunks.push(current.join('\n'));
+  }
+
+  return chunks;
+}
+
+const chunks = createSafeChunks(content, 7500);
+
+console.log(`Will update ClickUp in ${chunks.length} safe markdown chunks.`);
 
 const API_KEY = "***REMOVED***";
 const WORKSPACE_ID = "90182843468";
