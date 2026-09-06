@@ -1,7 +1,12 @@
 /**
- * Q1 BRAIN ENGINE — CENTRAL NEURAL ORCHESTRATOR
- * ==============================================
- * O Cérebro Central do Q1 Agent Stack unificando projetos satélites e skills.
+ * Q1 BRAIN ENGINE — ORQUESTRADOR CENTRAL
+ * =====================================
+ * Núcleo de orquestração do Q1 Agent Stack entre projetos satélites e skills.
+ *
+ * LIMITE DECLARADO: este motor roteia skills, aplica marcadores de política e
+ * emite trilha de auditoria. Ele não mede grounding, não avalia sanitização e
+ * não certifica skill alguma. Valores de verificação só podem ser preenchidos
+ * por um verificador que realmente execute a checagem.
  */
 
 import { createHash } from "node:crypto";
@@ -76,6 +81,24 @@ export class Q1Brain {
     return Array.from(this.registeredProjects.values());
   }
 
+  /** Falhas consecutivas contabilizadas para o circuit breaker do projeto. */
+  public getFailureCount(projectId: SatelliteProjectId): number {
+    return this.failureCounters.get(projectId) ?? 0;
+  }
+
+  /**
+   * Reset operacional do circuit breaker.
+   *
+   * Ao abrir, o circuito é verificado ANTES da execução, então nenhuma chamada
+   * bem-sucedida pode zerar o contador sozinha: sem este reset o circuito fica
+   * travado para sempre. A própria mensagem de remediação já prometia "reset de
+   * estado do agente"; aqui ela passa a existir de fato, como ação explícita e
+   * auditável, e não como recuperação automática silenciosa.
+   */
+  public resetFailures(projectId: SatelliteProjectId): void {
+    this.failureCounters.set(projectId, 0);
+  }
+
   /**
    * Ponto central de execução do Cérebro Q1
    */
@@ -98,12 +121,15 @@ export class Q1Brain {
       });
     }
 
-    // 2. Avaliação de Contexto e Políticas de Skills
-    const skillEvaluation = this.skillsBridge.evaluateContext(req);
-
-    // 3. Execução do Grafo de Decisão
+    // 2. Roteamento de skills e execução do grafo de decisão
+    //
+    // O roteamento ficava FORA do try: uma skill que lançasse exceção escapava
+    // do execute() sem contabilizar falha, sem fallback e sem nunca abrir o
+    // circuito, tornando o guardrail inalcançável. Agora está dentro do try, que
+    // é o que faz o circuit breaker existir na prática.
     try {
-      // Simulação da computação dos nós do grafo integrado
+      const skillEvaluation = this.skillsBridge.evaluateContext(req);
+
       const processedOutput = {
         ...skillEvaluation.enrichedPayload,
         _brainExecuted: true,
@@ -111,7 +137,7 @@ export class Q1Brain {
         _processedBy: "Q1-Brain-Neural-Engine-v1",
       };
 
-      // Reset de contador de falhas em caso de sucesso
+      // Reset do contador de falhas em caso de sucesso
       this.failureCounters.set(req.projectId, 0);
 
       return this.generateResult({
@@ -129,10 +155,14 @@ export class Q1Brain {
         req,
         status: "fallback",
         startTime,
+        // Sem retry aqui de propósito: a falha de um hook é determinística, e
+        // repetir erro determinístico só queima orçamento. `maxAttempts` limita
+        // a cadeia de tentativas de quem chama, não uma reexecução cega interna.
         attemptsUsed: 1,
         outputPayload: {
           error: err instanceof Error ? err.message : String(err),
           fallbackTriggered: true,
+          consecutiveFailures: updatedFailures,
         },
       });
     }
@@ -146,8 +176,8 @@ export class Q1Brain {
     outputPayload: Record<string, unknown>;
   }): BrainExecutionResult {
     const executionTimeMs = Date.now() - params.startTime;
-    
-    // Hash criptográfico de auditoria imutável (SHA-256)
+
+    // Hash de auditoria do resultado (integridade da trilha, não prova de qualidade)
     const traceHash = createHash("sha256")
       .update(params.req.requestId + JSON.stringify(params.outputPayload) + params.status)
       .digest("hex");
@@ -158,8 +188,14 @@ export class Q1Brain {
       status: params.status,
       executionTimeMs,
       attemptsUsed: params.attemptsUsed,
-      groundingScore: params.status === "success" ? 0.98 : 0.0,
-      outputPayload: params.outputPayload,
+      // 0 significa "não medido". Nenhuma verificação de grounding roda aqui, e
+      // publicar um score fixo (antes 0.98) transformava ausência de medição em
+      // sinal de qualidade. Quem medir grounding preenche este campo.
+      groundingScore: 0,
+      outputPayload: {
+        ...params.outputPayload,
+        _groundingMeasured: false,
+      },
       auditTraceHash: traceHash,
       completedAt: new Date().toISOString(),
     };

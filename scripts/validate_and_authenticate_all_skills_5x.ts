@@ -1,9 +1,17 @@
 /**
- * BATERIA DE AUTENTICAÇÃO E VALIDAÇÃO DE SKILLS (5 TENTATIVAS POR SKILL)
- * ======================================================================
- * Executa 5 baterias de verificação determinística e criptográfica para
- * cada uma das skills do ecossistema, validando integridade, gates estáticos,
- * contratos de I/O, conformidade fail-closed e hashes SHA-256.
+ * BATERIA DE CONFERÊNCIA ESTÁTICA DOS ARQUIVOS DE SKILL (5 GATES POR SKILL)
+ * ========================================================================
+ * Confere, arquivo por arquivo, presença física, frontmatter, gatilho de
+ * ativação, menção a contrato/segurança e hash SHA-256 do conteúdo.
+ *
+ * LIMITE DECLARADO: estes gates são conferência estática de texto. Presença de
+ * palavra-chave não prova que a skill aplica o contrato, e hash de conteúdo
+ * prova apenas integridade do arquivo naquele instante. Nada aqui substitui a
+ * execução do comportamento.
+ *
+ * Skills de plugin externas ao repositório são opcionais e vêm de
+ * Q1_PLUGIN_SKILL_PATHS (caminhos separados por vírgula). Sem a variável,
+ * nenhum caminho local de máquina de desenvolvedor é assumido.
  */
 
 import fs from "node:fs";
@@ -15,7 +23,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 interface SkillCheckResult {
-  attempt: number;
+  gateNumber: number;
   gateName: string;
   passed: boolean;
   latencyMs: number;
@@ -26,30 +34,28 @@ interface SkillCheckResult {
 interface SkillAuditRecord {
   skillId: string;
   skillPath: string;
-  attempts: SkillCheckResult[];
+  gates: SkillCheckResult[];
   allPassed: boolean;
   sha256Hash: string;
 }
 
 const SKILLS_DIR = path.resolve(__dirname, "../skills");
-const PLUGIN_SKILLS = [
-  {
-    id: "modern-web-guidance",
-    path: "/home/marcio/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md",
-  },
-  {
-    id: "a11y-debugging",
-    path: "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/a11y-debugging/SKILL.md",
-  },
-  {
-    id: "gemini-api-dev",
-    path: "/home/marcio/.gemini/config/plugins/gemini-api/skills/gemini-api-dev/SKILL.md",
-  },
-];
+
+function resolvePluginSkills(): Array<{ id: string; path: string }> {
+  const raw = process.env.Q1_PLUGIN_SKILL_PATHS;
+  if (!raw) return [];
+  return raw
+    .split(",")
+    .map((p) => p.trim())
+    .filter((p) => p.length > 0)
+    .map((p) => ({ id: path.basename(path.dirname(p)) || p, path: p }));
+}
 
 async function runSkillValidationBattery() {
   console.log("==================================================================");
-  console.log("🛡️ BATERIA MESTRE: AUTENTICAÇÃO DE TODAS AS SKILLS (5 TENTATIVAS)");
+  console.log("CONFERÊNCIA ESTÁTICA DOS ARQUIVOS DE SKILL (5 GATES)");
+  console.log("Escopo: presença, frontmatter, gatilho, menção a contrato e hash.");
+  console.log("Fora de escopo: prova de comportamento da skill.");
   console.log("==================================================================\n");
 
   const skillEntries = fs.readdirSync(SKILLS_DIR, { withFileTypes: true });
@@ -60,18 +66,21 @@ async function runSkillValidationBattery() {
       path: path.join(SKILLS_DIR, e.name, "SKILL.md"),
     }));
 
-  const allSkillsToAudit = [...internalSkillDirs, ...PLUGIN_SKILLS];
+  const pluginSkills = resolvePluginSkills();
+  if (pluginSkills.length === 0) {
+    console.log("[INFO] Q1_PLUGIN_SKILL_PATHS não definida: conferindo apenas as skills do repositório.\n");
+  }
+
+  const allSkillsToAudit = [...internalSkillDirs, ...pluginSkills];
   const auditRecords: SkillAuditRecord[] = [];
-  const globalErrors: Array<{ skillId: string; attempt: number; error: string }> = [];
+  const globalErrors: Array<{ skillId: string; gate: number; error: string }> = [];
 
   for (const skill of allSkillsToAudit) {
-    const attempts: SkillCheckResult[] = [];
+    const gates: SkillCheckResult[] = [];
     let fileContent = "";
     let sha256 = "";
 
-    // -------------------------------------------------------------------------
-    // TENTATIVA 1: Gate Estrutural & Existência Física do SKILL.md
-    // -------------------------------------------------------------------------
+    // Gate 1: existência física e conteúdo mínimo
     {
       const start = performance.now();
       let passed = false;
@@ -94,20 +103,18 @@ async function runSkillValidationBattery() {
         error = err.message;
       }
 
-      if (!passed && error) globalErrors.push({ skillId: skill.id, attempt: 1, error });
-      attempts.push({
-        attempt: 1,
-        gateName: "Gate Estrutural & Existência",
+      if (!passed && error) globalErrors.push({ skillId: skill.id, gate: 1, error });
+      gates.push({
+        gateNumber: 1,
+        gateName: "Existência física e conteúdo mínimo",
         passed,
         latencyMs: Math.round(performance.now() - start),
-        evidence: passed ? evidence : (error || "Falha"),
+        evidence: passed ? evidence : error || "Falha",
         error,
       });
     }
 
-    // -------------------------------------------------------------------------
-    // TENTATIVA 2: Gate de Metadados & YAML Frontmatter
-    // -------------------------------------------------------------------------
+    // Gate 2: frontmatter YAML com name e description
     {
       const start = performance.now();
       let passed = false;
@@ -121,7 +128,7 @@ async function runSkillValidationBattery() {
 
         if (hasFrontmatter && hasName && hasDescription) {
           passed = true;
-          evidence = "YAML Frontmatter válido com name e description obrigatórios";
+          evidence = "Frontmatter presente com os campos name e description";
         } else {
           error = `Frontmatter ausente ou incompleto (frontmatter=${hasFrontmatter}, name=${hasName}, desc=${hasDescription})`;
         }
@@ -129,20 +136,18 @@ async function runSkillValidationBattery() {
         error = err.message;
       }
 
-      if (!passed && error) globalErrors.push({ skillId: skill.id, attempt: 2, error });
-      attempts.push({
-        attempt: 2,
-        gateName: "Gate de Metadados Frontmatter",
+      if (!passed && error) globalErrors.push({ skillId: skill.id, gate: 2, error });
+      gates.push({
+        gateNumber: 2,
+        gateName: "Frontmatter com name e description",
         passed,
         latencyMs: Math.round(performance.now() - start),
-        evidence: passed ? evidence : (error || "Falha"),
+        evidence: passed ? evidence : error || "Falha",
         error,
       });
     }
 
-    // -------------------------------------------------------------------------
-    // TENTATIVA 3: Gate Semântico & Gatilhos de Ativação ("Quando usar")
-    // -------------------------------------------------------------------------
+    // Gate 3: presença textual de gatilho de ativação
     {
       const start = performance.now();
       let passed = false;
@@ -161,28 +166,27 @@ async function runSkillValidationBattery() {
 
         if (hasTrigger) {
           passed = true;
-          evidence = "Gatilhos contextuais e condições de ativação formalmente declarados";
+          evidence =
+            "Texto de gatilho de ativação encontrado (presença textual, não avaliação de qualidade do gatilho)";
         } else {
-          error = "Gatilhos de ativação explícitos não encontrados na documentação da skill";
+          error = "Nenhum texto de gatilho de ativação encontrado no arquivo";
         }
       } catch (err: any) {
         error = err.message;
       }
 
-      if (!passed && error) globalErrors.push({ skillId: skill.id, attempt: 3, error });
-      attempts.push({
-        attempt: 3,
-        gateName: "Gate Semântico & Gatilhos",
+      if (!passed && error) globalErrors.push({ skillId: skill.id, gate: 3, error });
+      gates.push({
+        gateNumber: 3,
+        gateName: "Presença textual de gatilho de ativação",
         passed,
         latencyMs: Math.round(performance.now() - start),
-        evidence: passed ? evidence : (error || "Falha"),
+        evidence: passed ? evidence : error || "Falha",
         error,
       });
     }
 
-    // -------------------------------------------------------------------------
-    // TENTATIVA 4: Gate de Resiliência & Invariantes de Execução / Segurança
-    // -------------------------------------------------------------------------
+    // Gate 4: menção textual a contrato, invariante ou segurança
     {
       const start = performance.now();
       let passed = false;
@@ -204,28 +208,27 @@ async function runSkillValidationBattery() {
 
         if (hasSafetyOrContract) {
           passed = true;
-          evidence = "Contratos estritos, invariantes ou políticas de segurança identificadas";
+          evidence =
+            "Menção textual a contrato, invariante ou segurança (não verifica se o contrato é cumprido)";
         } else {
-          error = "A skill não especifica contratos, invariantes ou requisitos de segurança";
+          error = "Nenhuma menção a contrato, invariante ou requisito de segurança";
         }
       } catch (err: any) {
         error = err.message;
       }
 
-      if (!passed && error) globalErrors.push({ skillId: skill.id, attempt: 4, error });
-      attempts.push({
-        attempt: 4,
-        gateName: "Gate de Resiliência & Segurança",
+      if (!passed && error) globalErrors.push({ skillId: skill.id, gate: 4, error });
+      gates.push({
+        gateNumber: 4,
+        gateName: "Menção textual a contrato ou segurança",
         passed,
         latencyMs: Math.round(performance.now() - start),
-        evidence: passed ? evidence : (error || "Falha"),
+        evidence: passed ? evidence : error || "Falha",
         error,
       });
     }
 
-    // -------------------------------------------------------------------------
-    // TENTATIVA 5: Gate Criptográfico & Hash SHA-256 Imutável
-    // -------------------------------------------------------------------------
+    // Gate 5: hash SHA-256 do conteúdo conferido
     {
       const start = performance.now();
       let passed = false;
@@ -237,7 +240,7 @@ async function runSkillValidationBattery() {
           sha256 = createHash("sha256").update(fileContent).digest("hex");
           if (sha256.length === 64) {
             passed = true;
-            evidence = `Hash SHA-256 imutável gerado: ${sha256.substring(0, 16)}...`;
+            evidence = `SHA-256 do conteúdo conferido: ${sha256.substring(0, 16)}... (integridade do arquivo neste instante)`;
           } else {
             error = "Comprimento do hash SHA-256 inválido";
           }
@@ -248,56 +251,61 @@ async function runSkillValidationBattery() {
         error = err.message;
       }
 
-      if (!passed && error) globalErrors.push({ skillId: skill.id, attempt: 5, error });
-      attempts.push({
-        attempt: 5,
-        gateName: "Gate Criptográfico Forense SHA-256",
+      if (!passed && error) globalErrors.push({ skillId: skill.id, gate: 5, error });
+      gates.push({
+        gateNumber: 5,
+        gateName: "Hash SHA-256 do conteúdo",
         passed,
         latencyMs: Math.round(performance.now() - start),
-        evidence: passed ? evidence : (error || "Falha"),
+        evidence: passed ? evidence : error || "Falha",
         error,
       });
     }
 
-    const allPassed = attempts.every((a) => a.passed);
     auditRecords.push({
       skillId: skill.id,
       skillPath: skill.path,
-      attempts,
-      allPassed,
+      gates,
+      allPassed: gates.every((g) => g.passed),
       sha256Hash: sha256,
     });
   }
 
-  // =========================================================================
-  // RELATÓRIO CONSOLIDADO DAS 5 TENTATIVAS
-  // =========================================================================
-  let totalAttempts = 0;
+  let totalGates = 0;
   let totalPassed = 0;
 
   for (const rec of auditRecords) {
-    const passedCount = rec.attempts.filter((a) => a.passed).length;
+    const passedCount = rec.gates.filter((g) => g.passed).length;
     totalPassed += passedCount;
-    totalAttempts += rec.attempts.length;
-    const statusIcon = rec.allPassed ? "✅" : "⚠️";
-    console.log(`${statusIcon} Skill: ${rec.skillId.padEnd(36)} [${passedCount}/5 Aprovadas]`);
-    rec.attempts.forEach((a) => {
-      const checkMark = a.passed ? "✔" : "✖";
-      console.log(`     ↳ Tentativa ${a.attempt} (${a.gateName}): ${checkMark} ${a.evidence} (${a.latencyMs}ms)`);
+    totalGates += rec.gates.length;
+    const statusIcon = rec.allPassed ? "[OK]  " : "[GAPS]";
+    console.log(`${statusIcon} ${rec.skillId.padEnd(36)} [${passedCount}/${rec.gates.length} gates]`);
+    rec.gates.forEach((g) => {
+      console.log(`     - Gate ${g.gateNumber} (${g.gateName}): ${g.passed ? "OK" : "FALHOU"} ${g.evidence} (${g.latencyMs}ms)`);
     });
     console.log("");
   }
 
+  const fullyPassed = auditRecords.filter((r) => r.allPassed).length;
   console.log("==================================================================");
-  console.log(`📊 TOTAL GERAL: ${totalPassed}/${totalAttempts} TENTATIVAS APROVADAS (${((totalPassed / totalAttempts) * 100).toFixed(1)}%)`);
-  console.log(`🎯 SKILLS 100% OPERACIONAIS: ${auditRecords.filter((r) => r.allPassed).length}/${auditRecords.length}`);
+  console.log(
+    `GATES APROVADOS: ${totalPassed}/${totalGates}` +
+      (totalGates > 0 ? ` (${((totalPassed / totalGates) * 100).toFixed(1)}%)` : ""),
+  );
+  console.log(`SKILLS COM OS 5 GATES ESTÁTICOS: ${fullyPassed}/${auditRecords.length}`);
   if (globalErrors.length > 0) {
-    console.log(`⚠️ ERROS REGISTRADOS (${globalErrors.length}):`);
-    globalErrors.forEach((e) => console.log(`   - Skill: ${e.skillId} [Tentativa ${e.attempt}]: ${e.error}`));
+    console.log(`ERROS REGISTRADOS (${globalErrors.length}):`);
+    globalErrors.forEach((e) => console.log(`   - ${e.skillId} [gate ${e.gate}]: ${e.error}`));
   } else {
-    console.log("🛡️ ZERO ERROS REGISTRADOS EM TODAS AS 28 SKILLS!");
+    console.log(`Nenhum erro estático nas ${auditRecords.length} skills conferidas.`);
   }
+  console.log("Lembrete: conferência estática. Comportamento das skills não foi executado aqui.");
   console.log("==================================================================");
+
+  if (globalErrors.length > 0) process.exitCode = 1;
 }
 
-runSkillValidationBattery().catch(console.error);
+runSkillValidationBattery().catch((err) => {
+  console.error("[-] Falha na conferência estática:", err);
+  process.exit(1);
+});
