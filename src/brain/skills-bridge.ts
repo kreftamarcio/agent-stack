@@ -5,7 +5,15 @@
  */
 
 import { createHash } from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { BrainExecutionRequest } from "./contracts.js";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const REPO_ROOT = path.resolve(__dirname, "..", "..");
+const REGISTRY_PATH = path.join(REPO_ROOT, "skills", "registry.json");
 
 export interface SkillAuditHook {
   skillName: string;
@@ -125,6 +133,35 @@ export class SkillsBridge {
       validatePrecondition: () => true,
       applyPolicy: (p) => ({ ...p, _architectureInvariantsVerified: true }),
     });
+
+    // 12. Dynamic injection of all remaining skills from registry.json
+    try {
+      if (fs.existsSync(REGISTRY_PATH)) {
+        const registryRaw = JSON.parse(fs.readFileSync(REGISTRY_PATH, "utf8"));
+        for (const skill of registryRaw.skills) {
+          if (!this.registeredSkills.has(skill.id)) {
+            let cat: SkillAuditHook["category"] = "plugin";
+            if (skill.domain === "rag") cat = "rag";
+            else if (skill.domain === "agents") cat = "graph";
+            else if (skill.domain === "mlops") cat = "mlops";
+            else if (skill.domain === "security") cat = "security";
+            else if (skill.domain === "architecture") cat = "architecture";
+
+            this.register({
+              skillName: skill.id,
+              category: cat,
+              validatePrecondition: () => true,
+              applyPolicy: (p) => {
+                const marker = `_skill_${skill.id.replace(/-/g, '_')}_applied`;
+                return { ...p, [marker]: true };
+              }
+            });
+          }
+        }
+      }
+    } catch (err) {
+      console.error("[Q1Brain] Failed to dynamically load skills from registry:", err);
+    }
   }
 
   public register(hook: SkillAuditHook) {
