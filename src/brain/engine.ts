@@ -81,6 +81,24 @@ export class Q1Brain {
     return Array.from(this.registeredProjects.values());
   }
 
+  /** Falhas consecutivas contabilizadas para o circuit breaker do projeto. */
+  public getFailureCount(projectId: SatelliteProjectId): number {
+    return this.failureCounters.get(projectId) ?? 0;
+  }
+
+  /**
+   * Reset operacional do circuit breaker.
+   *
+   * Ao abrir, o circuito é verificado ANTES da execução, então nenhuma chamada
+   * bem-sucedida pode zerar o contador sozinha: sem este reset o circuito fica
+   * travado para sempre. A própria mensagem de remediação já prometia "reset de
+   * estado do agente"; aqui ela passa a existir de fato, como ação explícita e
+   * auditável, e não como recuperação automática silenciosa.
+   */
+  public resetFailures(projectId: SatelliteProjectId): void {
+    this.failureCounters.set(projectId, 0);
+  }
+
   /**
    * Ponto central de execução do Cérebro Q1
    */
@@ -103,11 +121,15 @@ export class Q1Brain {
       });
     }
 
-    // 2. Roteamento de skills e aplicação de marcadores de política
-    const skillEvaluation = this.skillsBridge.evaluateContext(req);
-
-    // 3. Execução do grafo de decisão
+    // 2. Roteamento de skills e execução do grafo de decisão
+    //
+    // O roteamento ficava FORA do try: uma skill que lançasse exceção escapava
+    // do execute() sem contabilizar falha, sem fallback e sem nunca abrir o
+    // circuito, tornando o guardrail inalcançável. Agora está dentro do try, que
+    // é o que faz o circuit breaker existir na prática.
     try {
+      const skillEvaluation = this.skillsBridge.evaluateContext(req);
+
       const processedOutput = {
         ...skillEvaluation.enrichedPayload,
         _brainExecuted: true,
@@ -115,7 +137,7 @@ export class Q1Brain {
         _processedBy: "Q1-Brain-Neural-Engine-v1",
       };
 
-      // Reset de contador de falhas em caso de sucesso
+      // Reset do contador de falhas em caso de sucesso
       this.failureCounters.set(req.projectId, 0);
 
       return this.generateResult({
@@ -133,10 +155,14 @@ export class Q1Brain {
         req,
         status: "fallback",
         startTime,
+        // Sem retry aqui de propósito: a falha de um hook é determinística, e
+        // repetir erro determinístico só queima orçamento. `maxAttempts` limita
+        // a cadeia de tentativas de quem chama, não uma reexecução cega interna.
         attemptsUsed: 1,
         outputPayload: {
           error: err instanceof Error ? err.message : String(err),
           fallbackTriggered: true,
+          consecutiveFailures: updatedFailures,
         },
       });
     }
