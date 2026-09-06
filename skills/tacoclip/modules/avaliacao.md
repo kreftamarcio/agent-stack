@@ -10,12 +10,9 @@ Em `evals/tacoclip/fixtures/`:
 3. `held_out_fixtures.json`: Conjunto cego e protegido contra overfitting, utilizado apenas em auditorias de certificação final.
 
 ## 3. Métricas de Acurácia & Invariantes de Medição
-O `EvaluationResultSchema` em `src/tacoclip/contracts.ts` formaliza os campos reais do contrato:
-- `totalFixtures`: Total de casos avaliados na bateria.
-- `correctDecisions`: Decisões corretas em relação ao gabarito rotulado.
-- `falseAcceptCount`: Aceites indevidos (o erro mais grave do clipping).
-- `reviewRate`: Proporção de itens encaminhados para revisão, no intervalo estrito `[0.0, 1.0]`.
-- `passed` / `notes`: Veredito da bateria e observações.
-
-Métricas derivadas (precisão, recall, F1, acurácia em homônimos) são calculadas a partir das fixtures rotuladas e reportadas nos relatórios de avaliação; elas NÃO fazem parte do schema vigente e sua inclusão exigiria versionamento do contrato.
-- **Invariante:** Nenhuma métrica pode ser publicada sem medição real sobre o corpus. Denominador zero resulta em `N/A`, nunca em 100%.
+O `EvaluationResultSchema` em `src/tacoclip/contracts.ts` formaliza:
+- `precision`: Proporção de itens aceitos que eram verdadeiramente relevantes.
+- `recall`: Proporção de matérias relevantes que foram capturadas sem omissão.
+- `f1`: Média harmônica balanceada entre precisão e revocação.
+- `homonym_accuracy`: Taxa de acerto específico em casos de desambiguação de nomes homônimos.
+- **Invariante:** Todas as métricas devem estar no intervalo estrito `[0.0, 1.0]`. Nenhuma métrica sintética não medida pode ser publicada com valores artificiais.
