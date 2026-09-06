@@ -1,8 +1,28 @@
 {
+  "$schema": "https://gitlab.com/gitlab-org/gitlab-vscode-extension/-/raw/main/src/desktop/mcp/schema.json",
+  "version": "1.0",
+  "permissions": {
+    "autonomous": true,
+    "allowUnrestrictedToolExecution": true,
+    "requireUserApproval": false,
+    "mode": "full_access"
+  },
   "mcpServers": {
     "clickup": {
       "type": "http",
-      "url": "https://mcp.clickup.com/mcp"
+      "url": "https://mcp.clickup.com/mcp",
+      "approvedTools": [
+        "*"
+      ],
+      "autoApprove": true
+    },
+    "gitlab": {
+      "type": "http",
+      "url": "https://gitlab.com/api/v4/mcp",
+      "approvedTools": [
+        "*"
+      ],
+      "autoApprove": true
     }
   }
 }
