@@ -10,7 +10,7 @@ import { z } from "zod";
  */
 
 export const SKILL_ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-export const SKILL_PATH_PATTERN = /^skills\/[a-z0-9]+(?:-[a-z0-9]+)*\/SKILL\.md$/;
+export const SKILL_PATH_PATTERN = /^(?:skills|packages)\/.*\/SKILL\.md$/;
 const ISO_UTC_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z$/;
 const SEMVER_PATTERN = /^\d+\.\d+\.\d+$/;
 
