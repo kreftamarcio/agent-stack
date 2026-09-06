@@ -59,7 +59,7 @@ Gera métodos que "parecem" existir mas não existem.
 
 ---
 
-## Agentes (7)
+## Agentes (8)
 
 Todos definidos em `agents/`. Operam em loop orquestrado:
 
@@ -70,15 +70,16 @@ orchestrator (DIRECTOR)
 ├─ auditor      → Verificar adversarialmente (11-check)
 ├─ debugger     → Root-cause quando dev falha 2x
 ├─ security     → OWASP gate pré-deploy
-└─ deployer     → Pipeline Vercel (preview → production)
+├─ deployer     → Pipeline Vercel (preview → production)
+└─ phd-ai-software-engineer → Validação teórica e benchmark estrito
 ```
 
 Fluxo principal:
 ```
 orchestrator → architect → developer → auditor
                                          │
-                              PASS → security → deployer
-                              FAIL → developer (retry) ou debugger (se 2x fail)
+                               PASS → security → deployer
+                               FAIL → developer (retry) ou debugger (se 2x fail)
 ```
 
 ---
@@ -87,3 +88,8 @@ orchestrator → architect → developer → auditor
 
 Todos os projetos vão pro ar via Vercel. Skills de deploy disponíveis após `./install-vercel.sh`.
 Ver `VERCEL_SKILLS.md` pra o catálogo completo (41 skills + 3 agents + 4 commands).
+
+---
+
+## Memória Canônica do Q1 Agent Stack
+Consulte sempre `MEMORY.md` para a topologia completa de 46 skills, 8 personas, os 10 princípios de fronteira e o protocolo de sincronização com o ClickUp Brain.
