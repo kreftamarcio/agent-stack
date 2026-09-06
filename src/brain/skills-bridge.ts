@@ -323,6 +323,21 @@ export class SkillsBridge {
       }),
     });
 
+    // 22. TACOCLIP Master Engine
+    this.register({
+      skillName: "tacoclip",
+      category: "automation",
+      validatePrecondition: () => true,
+      applyPolicy: (p) => ({
+        ...p,
+        _clippingAuditedRequired: true,
+        _clippingAuditedStatus: NOT_EVALUATED,
+        _temporalInclusionStatus: NOT_EVALUATED,
+        _channelClassificationStatus: NOT_EVALUATED,
+        _safeFetchPolicyStatus: NOT_EVALUATED,
+      }),
+    });
+
     // Registro dinâmico das demais skills do registry.json
     try {
       if (fs.existsSync(REGISTRY_PATH)) {
@@ -442,6 +457,29 @@ export class SkillsBridge {
     if (req.inputPayload?.engineeringCanon || req.inputPayload?.bestPractices) {
       required.add("global-engineering-canon");
     }
+
+    // TACOCLIP — Roteamento positivo e verificação de intenções negativas
+    const taskType = String(req.inputPayload?.taskType || req.taskType || "");
+    const negativeClippingIntents = [
+      "draft_release",
+      "pr_pitching",
+      "journalist_contact",
+      "publish_external",
+      "crisis_management",
+    ];
+    if (negativeClippingIntents.includes(taskType)) {
+      if (req.inputPayload) {
+        req.inputPayload._negativeRoutingReason =
+          "Intenção não suportada pelo catálogo de clipping (release/pitching/publicação/crise fora de escopo)";
+      }
+    } else if (
+      req.inputPayload?.clippingBriefing ||
+      taskType === "monitor_mentions" ||
+      taskType === "locate_publications" ||
+      req.inputPayload?.tacoclip
+    ) {
+      required.add("tacoclip");
+    }
     if (Array.isArray(req.inputPayload?.skills)) {
       for (const s of req.inputPayload.skills) {
         if (typeof s === "string") required.add(s);
@@ -464,9 +502,8 @@ export class SkillsBridge {
     enrichedPayload: Record<string, unknown>;
   } {
     const applied: string[] = [];
-    let payload = { ...req.inputPayload };
-
     const routedSkillNames = this.routeSkills(req);
+    let payload = { ...req.inputPayload };
 
     for (const name of routedSkillNames) {
       const hook = this.registeredSkills.get(name);

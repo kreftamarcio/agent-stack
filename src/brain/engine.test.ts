@@ -290,6 +290,38 @@ describe("Q1 Brain Orchestrator — roteamento, contrato e trilha de auditoria",
     assert.strictEqual(FounderDecisionContractSchema.safeParse(contract).success, false);
   });
 
+  it("deve rotear tacoclip com políticas canônicas e barrar intenções negativas", async () => {
+    // 1. Roteamento positivo
+    const positiveReq = {
+      projectId: "custom-satellite" as const,
+      taskType: "monitor_mentions",
+      inputPayload: {
+        clippingBriefing: true,
+      },
+    };
+
+    const positiveRes = await brain.execute(positiveReq);
+    assert.strictEqual(positiveRes.status, "success");
+    assert.strictEqual((positiveRes.outputPayload._appliedSkills as string[]).includes("tacoclip"), true);
+    assert.strictEqual(positiveRes.outputPayload._clippingAuditedRequired, true);
+    assert.strictEqual(positiveRes.outputPayload._clippingAuditedStatus, NOT_EVALUATED);
+
+    // 2. Roteamento negativo (recusa de tarefas fora de escopo)
+    const negativeReq = {
+      projectId: "custom-satellite" as const,
+      taskType: "draft_release",
+      inputPayload: {},
+    };
+
+    const negativeRes = await brain.execute(negativeReq);
+    assert.strictEqual(negativeRes.status, "success");
+    assert.strictEqual((negativeRes.outputPayload._appliedSkills as string[]).includes("tacoclip"), false);
+    assert.strictEqual(
+      typeof negativeRes.outputPayload._negativeRoutingReason,
+      "string"
+    );
+  });
+
   /**
    * Este bloco fica por último de propósito: ele suja o contador de falhas do
    * projeto no singleton, e o reset é feito no fim.
