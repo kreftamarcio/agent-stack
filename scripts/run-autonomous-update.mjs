@@ -77,9 +77,32 @@ async function main() {
     execSync("git config user.email \"bot@q1digital.com.br\"");
   } catch (e) {}
 
-  // Stage de arquivos canônicos
-  run("git add skills/registry.json validation_run_1_report.json .agents/ skills/", "Stage dos artefatos canônicos", true);
-  run("git add -A", "Stage geral", true);
+  // Stage estrito de arquivos canônicos (R4: sem git add -A cego)
+  const canonicalPaths = [
+    "skills/registry.json",
+    "validation_run_1_report.json",
+    "reports/audit_history.jsonl",
+    "skills/",
+    ".agents/",
+    "src/",
+    "scripts/",
+    ".gitlab/",
+    ".github/"
+  ];
+  for (const p of canonicalPaths) {
+    if (fs.existsSync(p)) {
+      run(`git add "${p}"`, `Stage do artefato canônico: ${p}`, true);
+    }
+  }
+
+  // Verifica se há arquivos em stage após filtro estrito
+  try {
+    execSync("git diff --cached --quiet");
+    console.log("ℹ️ Nenhuma alteração canônica em stage após filtro. Abortando commit redundante.");
+    return;
+  } catch (e) {
+    // Existem alterações canônicas prontas para commit
+  }
 
   const commitMsg = "chore(auto-update): sincronização autônoma periódica de skills, registry e evidências [skip ci]";
   run(`git commit -m "${commitMsg}"`, "Commit atômico de autoatualização");
@@ -89,7 +112,9 @@ async function main() {
   console.log(`\n🚀 Propagando atualização para a branch ${currentBranch}...`);
 
   const remotesOutput = execSync("git remote", { encoding: "utf8" }).trim().split("\n");
-  const remotes = remotesOutput.filter(Boolean);
+  const rawRemotes = remotesOutput.filter(Boolean);
+  // R2: GitLab como autoridade primária de governança, GitHub como réplica
+  const remotes = rawRemotes.sort((a, b) => (a.includes("gitlab") ? -1 : 1));
 
   for (const remote of remotes) {
     let success = false;

@@ -2,6 +2,16 @@
 
 Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema do **Q1 Agent Stack** (`@q1digital/q1-agent-stack`) para o **Google Antigravity** e orquestração de agentes autônomos.
 
+
+### 8. 📰 TACOCLIP Suite (Inteligência Editorial & Clipping de Mídia)
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`tacoclip`](skills/tacoclip/SKILL.md) | Motor mestre de clipping de mídia, apuração factual e classificação por canais canônicos. | `tacoclip`, `audit-chain` |
+| [`tacoclip-territorio`](skills/tacoclip-territorio/SKILL.md) | Delimitação geográfica, mapeamento de veículos regionais e regras de jurisdição. | `tacoclip` |
+| [`tacoclip-apuracao`](skills/tacoclip-apuracao/SKILL.md) | Checagem de fontes primárias e classificação em EARNED/SHARED/OWNED/AGENDA/BROADCAST/RELATED/UNMEASURED. | `tacoclip`, `citation-extractor` |
+| [`tacoclip-editor`](skills/tacoclip-editor/SKILL.md) | Curação editorial, síntese jornalística e elaboração de briefings executivos com guardrails. | `tacoclip`, `prompt-compiler` |
+| [`tacoclip-eval`](skills/tacoclip-eval/SKILL.md) | Avaliação contínua de fidelidade factual, benchmark contra golden datasets e cálculo da taxa livre de alucinação. | `tacoclip`, `agent-evaluator` |
+
 ---
 
 ## 🏛️ Matriz de Skills por Domínio

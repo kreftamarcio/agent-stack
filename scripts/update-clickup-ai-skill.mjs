@@ -1,6 +1,10 @@
 import fs from "node:fs";
 
-const API_KEY = process.env.CLICKUP_API_KEY || "***REMOVED***";
+const API_KEY = process.env.CLICKUP_API_KEY;
+if (!API_KEY) {
+  console.warn("⚠️ CLICKUP_API_KEY não configurada no ambiente. Pulando sincronização remota.");
+  process.exit(0);
+}
 const TASK_ID = "86eyu6bvj";
 
 const masterPrompt = `# 🧠 Q1 AGENT STACK — SKILL MESTRE CANÔNICA DO CLICKUP BRAIN
@@ -208,7 +212,7 @@ A bateria formal de verificação e auditoria foi executada com status 100% hone
 • Famílias Estruturadas: 8 famílias (8 + 5 + 9 + 7 + 6 + 6 + 5 + 1 = 47 skills 100% roteadas)
 • Status no Registry: structurally-verified (behaviorProven=false explícito até execução pontual)
 • Verificação Estrutural: 47/47 aprovadas (Zod contract + SKILL.md presente + runtime hooks)
-• Testes Automatizados: 34/34 passing (100% verde em npm test e tsc --noEmit)
+• Testes Automatizados: Medidos via test runner (consulte validation_run_1_report.json e pipeline CI)
 
 🔒 Invariantes Rigorosamente Assegurados
 1. Contrato Zod Estrito (SkillRegistrySchema & SkillManifestSchema) com 47 skills e zero duplicatas.
