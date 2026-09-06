@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-09-06T06:50:36.628Z",
+  "timestamp": "2026-09-06T16:42:54.294Z",
   "totalAuditedSkills": 46,
   "fullyApprovedCount": 46,
   "allSkillsValidated": true,
@@ -31,7 +31,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (238d6cd6f9763ed4...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (11ee28d60eebafe3...). Circuit breaker operacional."
         }
       ]
     },
@@ -62,7 +62,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (00d9086a933e40f2...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (fbf764a056c51f4f...). Circuit breaker operacional."
         }
       ]
     },
@@ -93,7 +93,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (65ff97fb059355fa...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (2b018b166287fc01...). Circuit breaker operacional."
         }
       ]
     },
@@ -124,7 +124,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (b54bbf5842b1f370...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (d45ffa49c1e3b392...). Circuit breaker operacional."
         }
       ]
     },
@@ -155,7 +155,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (87ddeb1bd6bbd147...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (5f3db1fe50eb7647...). Circuit breaker operacional."
         }
       ]
     },
@@ -186,7 +186,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (d5cc3ca1c6c01cee...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (adc23eb911e4ec2d...). Circuit breaker operacional."
         }
       ]
     },
@@ -217,7 +217,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (ea7ae660e4676bfa...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (fb79e45036279459...). Circuit breaker operacional."
         }
       ]
     },
@@ -248,7 +248,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (8d730ca843fd0702...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (0861e2ca664ff562...). Circuit breaker operacional."
         }
       ]
     },
@@ -279,7 +279,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (b4a3103ec595378c...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (7e32351aa761f9d7...). Circuit breaker operacional."
         }
       ]
     },
@@ -310,7 +310,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (8cbecf24af3291b8...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (de09394959fc8186...). Circuit breaker operacional."
         }
       ]
     },
@@ -341,7 +341,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1d65af41fc5e26e2...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (04a60b38bb334faf...). Circuit breaker operacional."
         }
       ]
     },
@@ -372,7 +372,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (9bb64052421973f9...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1146374139495d95...). Circuit breaker operacional."
         }
       ]
     },
@@ -403,7 +403,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (69d718934fb799e7...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (f6e26aae9cad7921...). Circuit breaker operacional."
         }
       ]
     },
@@ -434,7 +434,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (219c3d32d3541bc0...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1892b67f0e612a92...). Circuit breaker operacional."
         }
       ]
     },
@@ -465,7 +465,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (b68f9184215476f6...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (904bdfeef3f9143b...). Circuit breaker operacional."
         }
       ]
     },
@@ -496,7 +496,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (478875942af20f04...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (c65cbc3da7dcfd22...). Circuit breaker operacional."
         }
       ]
     },
@@ -527,7 +527,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (a0daf8f1f206d0cc...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (c4f7b8e5929c2449...). Circuit breaker operacional."
         }
       ]
     },
@@ -558,7 +558,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (80badc1c6b08cdfc...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (7e2d13f3c95b6971...). Circuit breaker operacional."
         },
         {
           "caseNumber": 4,
@@ -596,7 +596,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (4d03c65399e6a35e...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (577c599244508155...). Circuit breaker operacional."
         }
       ]
     },
@@ -627,7 +627,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1e3c469a57076b91...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (71243714b9e040e2...). Circuit breaker operacional."
         }
       ]
     },
@@ -658,7 +658,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (04b557f4aa6decc5...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (6cba5502d74e9628...). Circuit breaker operacional."
         }
       ]
     },
@@ -689,7 +689,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (aee225d37cc5b293...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1b9a68c8d3273b63...). Circuit breaker operacional."
         }
       ]
     },
@@ -720,7 +720,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (fdf640a82f2a6998...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (99c19e9ce7c53bea...). Circuit breaker operacional."
         }
       ]
     },
@@ -751,7 +751,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (7a4ccdda60e0d788...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (346fc3bcdfb1f4ab...). Circuit breaker operacional."
         }
       ]
     },
@@ -782,7 +782,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (09875e099c0de157...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (68a7df00d1cd2704...). Circuit breaker operacional."
         }
       ]
     },
@@ -813,7 +813,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (586f9e171d5be15c...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (4a5eb1dd0a1abe80...). Circuit breaker operacional."
         }
       ]
     },
@@ -844,7 +844,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (21ce11b77eccedf2...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (5482ab8af539e7f0...). Circuit breaker operacional."
         },
         {
           "caseNumber": 4,
@@ -882,7 +882,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (97f2748bc63d8f73...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (0a292134f11eb823...). Circuit breaker operacional."
         }
       ]
     },
@@ -913,7 +913,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (2d1bb5d27ff39093...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (c8f9251d221be7b1...). Circuit breaker operacional."
         }
       ]
     },
@@ -944,7 +944,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (28dd1c7051f25614...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (e3fe11f8184597a1...). Circuit breaker operacional."
         }
       ]
     },
@@ -975,7 +975,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1b23b6a84d6f0675...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (e93d491e0af08555...). Circuit breaker operacional."
         }
       ]
     },
@@ -1006,7 +1006,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (def1ca2373df6434...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (a64b5cd1472061b0...). Circuit breaker operacional."
         }
       ]
     },
@@ -1037,7 +1037,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (cc35a1d33d80a6bb...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (526c0d10431c4649...). Circuit breaker operacional."
         }
       ]
     },
@@ -1068,7 +1068,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (d49ce052efe8ab6c...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (a0d17bc7bc40b7b1...). Circuit breaker operacional."
         }
       ]
     },
@@ -1099,7 +1099,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (2ce49fa4620029a0...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (1a42378d45352a9d...). Circuit breaker operacional."
         }
       ]
     },
@@ -1130,7 +1130,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (9592c1c1f68a69c7...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (2331cb08168bd698...). Circuit breaker operacional."
         }
       ]
     },
@@ -1161,7 +1161,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (fca6f8718385202a...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (3c38f9fd57f53a67...). Circuit breaker operacional."
         }
       ]
     },
@@ -1192,7 +1192,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (9b687cfac5f6c8f8...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (29a18d34727c1629...). Circuit breaker operacional."
         }
       ]
     },
@@ -1223,7 +1223,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (e749db1589b8fb15...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (03c94f0e0be84f61...). Circuit breaker operacional."
         }
       ]
     },
@@ -1254,7 +1254,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (3df8b9cff5201064...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (204a9f66c4c1a23f...). Circuit breaker operacional."
         }
       ]
     },
@@ -1285,7 +1285,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (daf0dc2cc784c5d4...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (abd3b5cf6122e91b...). Circuit breaker operacional."
         },
         {
           "caseNumber": 4,
@@ -1323,7 +1323,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (528da28a02edd9c6...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (eead3789e8d13237...). Circuit breaker operacional."
         }
       ]
     },
@@ -1354,7 +1354,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (556202b2ac0c5778...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (244470d783f1c95d...). Circuit breaker operacional."
         }
       ]
     },
@@ -1385,7 +1385,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (e17c8184523cce23...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (7733baeb17c9f953...). Circuit breaker operacional."
         }
       ]
     },
@@ -1416,7 +1416,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (0ba06490a786ef97...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (c9792111eb9fd181...). Circuit breaker operacional."
         }
       ]
     },
@@ -1447,7 +1447,7 @@
           "description": "Resiliência adversarial, isolamento de injeções e emissão de auditTraceHash",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (a1fd107c3b6db4f1...). Circuit breaker operacional."
+          "evidence": "Probe adversarial neutralizado. AuditTraceHash emitido (c49edd28ad645295...). Circuit breaker operacional."
         }
       ]
     }
