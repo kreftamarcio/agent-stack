@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T21:27:04.409Z",
+  "generatedAt": "2026-09-06T21:56:45.894Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -1149,6 +1149,142 @@
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-06T21:27:04.409Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip",
+      "name": "TACOCLIP Master Engine",
+      "domain": "automation",
+      "path": "skills/tacoclip/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "runtime-channel-fetch",
+          "source-dedup"
+        ],
+        "lastRun": "2026-09-06T21:56:45.894Z"
+      },
+      "modules": [
+        "tacoclip-territorio",
+        "tacoclip-apuracao",
+        "tacoclip-editor",
+        "tacoclip-eval"
+      ]
+    },
+    {
+      "id": "tacoclip-apuracao",
+      "name": "TACOCLIP Apuração & Checagem",
+      "domain": "rag",
+      "path": "skills/tacoclip-apuracao/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "primary-source-http-verify"
+        ],
+        "lastRun": "2026-09-06T21:56:45.894Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-editor",
+      "name": "TACOCLIP Edição & Curação",
+      "domain": "automation",
+      "path": "skills/tacoclip-editor/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 45000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 2,
+        "passedCases": 2,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "briefing-synthesis-fidelity"
+        ],
+        "lastRun": "2026-09-06T21:56:45.894Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-eval",
+      "name": "TACOCLIP Eval & Benchmark",
+      "domain": "quality",
+      "path": "skills/tacoclip-eval/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "golden-dataset-benchmark"
+        ],
+        "lastRun": "2026-09-06T21:56:45.894Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-territorio",
+      "name": "TACOCLIP Recorte Territorial",
+      "domain": "automation",
+      "path": "skills/tacoclip-territorio/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 30000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 2,
+        "passedCases": 2,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "local-outlet-geo-mapping"
+        ],
+        "lastRun": "2026-09-06T21:56:45.894Z"
       },
       "modules": []
     },
