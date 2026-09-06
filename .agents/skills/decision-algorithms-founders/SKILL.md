@@ -1,84 +1,71 @@
 ---
 name: decision-algorithms-founders
-description: Os algoritmos de decisão dos fundadores (Elon Musk 5-Step Algorithm & Sam Altman Compounding Principles) para engenharia de software com IA e governança de produto.
+description: Algoritmos de decisão dos fundadores (Elon Musk 5-Step Elimination Algorithm & Sam Altman Compounding Principles) para design de produto, arquitetura de software e governança agêntica.
 ---
 
-# Q1 Frontier Skill: Decision Algorithms of Founders (Musk & Altman)
+# Decision Algorithms — Founders (Musk × Altman)
 
-## 1. Visão Geral & Filosofia
-Esta skill formaliza os algoritmos de pensamento, eliminação e escala derivados das práticas públicas e documentadas de **Elon Musk** e **Sam Altman**. Ela atua como o filtro de alto nível para o ClickUp Brain e o Q1 Agent Stack, determinando **o que NÃO construir** antes de gastar um único token em implementação.
+> Algoritmos de decisão publicados/documentados por Elon Musk (entrevistas públicas,
+> biografia de Isaacson) e Sam Altman (ensaios publicados) [forte-evidência — verificar
+> nas fontes]. Musk = algoritmo de ELIMINAÇÃO; Altman = algoritmo de COMPOSIÇÃO.
 
 ---
 
-## 2. O Algoritmo de 5 Passos de Elon Musk (Ordem Inviolável)
+## 1. Algoritmo de Musk (5 passos, NESTA ordem, sem pular)
 
-O algoritmo **DEVE** ser aplicado nesta sequência rigorosa, sem pular etapas:
-
-1. **Questione todos os requisitos ("Make your requirements less dumb"):**
-   - Todo requisito deve ter um autor humano nomeado (uma pessoa física com e-mail, nunca um departamento ou comitê).
-   - Questione com o dobro de rigor os requisitos vindos de pessoas inteligentes — são os mais perigosos porque ninguém ousa contestar.
-2. **Delete a peça ou o processo ("The best part is no part"):**
-   - Se você não for forçado a reinserir pelo menos 10% do que deletou, está deletando pouco.
-   - A melhor dependência, função, tabela ou chamada de API é aquela que não precisa existir.
-3. **Simplifique e otimize (SOMENTE após deletar):**
-   - O erro mais comum do engenheiro brilhante é otimizar algo que sequer deveria existir.
-4. **Acelere o tempo de ciclo (SOMENTE após simplificar):**
-   - Acelerar um processo não-simplificado apenas gera dívida técnica e erros mais rapidamente.
-5. **Automatize (POR ÚLTIMO, NUNCA PRIMEIRO):**
-   - Automatizar no início do ciclo cristaliza a ineficiência. Agentes só devem ser automatizados após o processo manual demonstrar valor.
+1. **QUESTIONE requisitos:** Todo requisito tem dono NOMEADO (pessoa, não departamento/comitê); desafie especialmente os vindos de gente inteligente.
+2. **DELETE a parte/processo:** Se não re-adiciona 10% do deletado, deletou pouco. *"The best part is no part"* — a melhor dependência é a que não existe.
+3. **SIMPLIFIQUE:** Só após deletar. Otimizar o que não deveria existir é o erro clássico do engenheiro brilhante.
+4. **ACELERE o ciclo:** Só após simplificar. Acelerar processo errado = errar mais rápido.
+5. **AUTOMATIZE:** Por último, nunca primeiro. Automação precoce cimenta desperdício.
 
 *Corolários Fundamentais:*
-- **First Principles Thinking:** Decomponha qualquer gargalo em seus custos fundamentais e limites físicos, rejeitando o raciocínio por analogia ("sempre foi feito assim").
-- **Teste até a falha (Failure is Data):** Quebrar o agente no benchmark não é falha, é coleta de dados em alta densidade informacional.
+- **First principles:** Raciocine do custo/limite físico fundamental, não por analogia ou convenção.
+- **Teste até quebrar:** Falha em teste é DADO em alta densidade, não vergonha.
 
 ---
 
-## 3. Princípios de Composição e Escala de Sam Altman
+## 2. Algoritmo de Altman (composição)
 
-1. **Composição Exponencial (Compounding):**
-   - Priorize sistemas que se tornam progressivamente mais baratos e rápidos a cada iteração (ex: o `registry.json` e os `evals` que barateiam a validação de cada skill subsequente).
-2. **Ship Cedo, Itere com o Real:**
-   - A versão 1 imperfeita que coleta telemetria com usuários reais supera infinitamente a arquitetura idealizada que nunca sai da branch.
-3. **Convicção Calibrada (Strong Opinions, Weakly Held):**
-   - Tenha hipóteses fortes e claras, mas reverta decisões instantaneamente no momento em que os testes de regressão ou dados factuais apresentarem contra-evidência.
-4. **Foco Brutal (Ruthless Prioritization):**
-   - 99% das tarefas geram ruído. Diga "NÃO" para quase tudo para manter a energia concentrada no 1% que escala.
-5. **Aposta em Escala ("O que quebra em 100x?"):**
-   - Antes de aprovar uma arquitetura, audite a fronteira de validade: se o tráfego ou o contexto crescer 100 vezes, onde o sistema quebra?
+1. **COMPOUNDING:** Priorize o que melhora exponencialmente (no stack: registry + evals tornam cada skill nova mais barata de validar).
+2. **SHIP cedo:** v1 constrangedora com usuários reais > v-perfeita inexistente.
+3. **CONVICÇÃO CALIBRADA:** Opiniões fortes, fracamente seguradas; mude rápido diante de dado novo (= gate de regressão do eval).
+4. **FOCO BRUTAL:** Pouquíssimas coisas importam desproporcionalmente; diga não ao resto.
+5. **PERGUNTA DE ESCALA:** Funcionou? O que quebra em 100x? (= fronteira de validade do sistema).
 
 ---
 
-## 4. Prompt Injetável para o ClickUp Brain & Antigravity
+## 3. Prompt Injetável (Copy-Paste para Qualquer Agente)
 
-```markdown
-Você está operando sob o Algoritmo de Decisão dos Fundadores (Musk & Altman):
-
-Antes de propor qualquer código, schema ou arquitetura, responda ao filtro preliminar:
-1. QUESTIONAMENTO: Quem é o dono nomeado deste requisito e por que ele não pode ser eliminado?
-2. DELEÇÃO: Qual módulo, dependência ou etapa pode ser destruída antes de construir?
-3. COMPOSIÇÃO: Como esta solução torna as próximas 10 tarefas mais fáceis de validar?
-4. ESCALA 100X: Onde este grafo ou banco de dados colapsa se o volume multiplicar por 100?
-
-### CONTRATO DE SAÍDA:
-```json
-{
-  "decisao": "ELIMINAR" | "SIMPLIFICAR" | "COMPOSTAR" | "AUTOMATIZAR",
-  "requisito_questionado": "<análise crítica do requisito>",
-  "dependencias_deletadas": ["<o que foi removido>"],
-  "potencial_de_escala_100x": "<ponto de ruptura identificado e mitigado>",
-  "proximo_passo": "<ação cirúrgica>"
-}
-```
+```text
+Antes de qualquer decisão de design/produto, execute EM ORDEM:
+[ELIMINAÇÃO-Musk] 1.Requisito tem dono nomeado? Desafie-o. 2.Pode deletar a
+parte/etapa? Delete (meta: re-adicionar ~10%). 3.Simplifique o que sobrou.
+4.Acelere o ciclo. 5.Automatize por último.
+[COMPOSIÇÃO-Altman] 6.Isto compõe com o tempo ou é ganho linear? 7.Qual a v1
+mínima que toca usuário real? 8.Que dado me faria mudar de ideia? 9.É foco ou
+distração? 10.O que quebra em 100x?
+Saída: {deletado: [...], requisitos_desafiados: [...], v1_minima, gatilho_de_reversao, quebra_em_100x}
 ```
 
 ---
 
-## 5. Quando usar (Triggers de Ativação)
-- Ative esta skill durante refinamentos de épicos, decisões arquiteturais (mini-ADRs), priorização de sprints e revisão de débitos técnicos.
-- Utilize no início de qualquer projeto para vetar complexidade desnecessária.
+## 4. Contrato Estrito de I/O (Schema Zod)
+
+```typescript
+import { z } from 'zod';
+
+export const FounderDecisionContractSchema = z.object({
+  deletado: z.array(z.string()).min(1, 'Pelo menos uma etapa/dependência deve ser eliminada ou justificada'),
+  requisitos_desafiados: z.array(z.string()).min(1, 'Requisitos devem ser explicitamente desafiados'),
+  v1_minima: z.string().min(5, 'Descrição objetiva da v1 mínima viável'),
+  gatilho_de_reversao: z.string().min(5, 'Condição factual e mensurável que reverte a decisão'),
+  quebra_em_100x: z.string().min(5, 'Identificação clara do gargalo sob carga 100x maior'),
+});
+```
 
 ---
 
-## 6. Regras e Contratos de Segurança (Safety & Contracts)
-- Toda decisão deve respeitar contratos tipados estritos (Zod/TypeScript).
-- Política fail-closed: se o requisito não tiver dono ou justificativa de primeiros princípios, rejeite antes de implementar.
+## 5. Triggers de Ativação & Roteamento Semântico
+- **Gatilho de Ativação:** Discussão de novas features, adição de dependências externas (npm, APIs, tabelas), refatoração arquitetural (ADRs), priorização de roadmap e automação de pipelines.
+- **Fail-Closed:** Requisitos originados de "departamentos" anônimos sem pessoa responsável nomeada são sumariamente bloqueados para implementação até atribuição nominal.
