@@ -91,14 +91,16 @@ export const SkillManifestSchema = z
       const fullPass =
         advCases >= 1 &&
         manifest.validation.passedCases === advCases &&
+        (manifest.validation.notExecutedCases ?? 0) === 0 &&
+        (manifest.validation.pendingBehaviorChecks ?? []).length === 0 &&
         manifest.validation.lastRun !== null &&
-        manifest.validation.behaviorProven !== false;
+        manifest.validation.behaviorProven === true;
       if (!fullPass) {
         ctx.addIssue({
           code: "custom",
           path: ["status"],
           message:
-            "status 'validated' requires adversarialCases >= 1, a full pass and a lastRun timestamp",
+            "status 'validated' requires adversarialCases >= 1, a full pass, behaviorProven === true, zero pending/not-executed checks and a lastRun timestamp",
         });
       }
     }
