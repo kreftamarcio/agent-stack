@@ -17,7 +17,7 @@ include:
   - template: Jobs/Dependency-Scanning.gitlab-ci.yml
 
 default:
-  image: node:20
+  image: node:22
   interruptible: true
 
 variables:
