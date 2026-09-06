@@ -96,8 +96,7 @@ export function normalizeUrlForDedup(inputUrl: string): string {
     for (const param of trackingParams) {
       parsed.searchParams.delete(param);
     }
-    const portSegment = parsed.port ? `:${parsed.port}` : "";
-    let normalized = `${parsed.protocol}//${parsed.hostname.toLowerCase()}${portSegment}${parsed.pathname}`;
+    let normalized = `${parsed.protocol}//${parsed.hostname.toLowerCase()}${parsed.pathname}`;
     if (normalized.endsWith("/") && parsed.pathname !== "/") {
       normalized = normalized.slice(0, -1);
     }
