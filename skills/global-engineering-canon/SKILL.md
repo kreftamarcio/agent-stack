@@ -1,3 +1,10 @@
+---
+name: global-engineering-canon
+description: >-
+  Curadoria dos cânones de engenharia publicados mais citados do mundo (Google SRE,
+  Accelerate/DORA, Ousterhout, Kent Beck TDD) adaptados com rigor ao Q1 Agent Stack.
+---
+
 # Global Engineering Canon
 
 > Curadoria dos cânones de engenharia **publicados** mais citados do mundo, adaptados ao Q1 Agent Stack. Fontes verificáveis [forte-evidência — conferir nos originais]: *Site Reliability Engineering* (Google, livro público), *Accelerate/relatórios DORA* (Forsgren, Humble, Kim), *A Philosophy of Software Design* (John Ousterhout), *Test-Driven Development: By Example* (Kent Beck). Sem scraping; sem proveniência fabricada.
@@ -66,3 +73,12 @@ contrato_saida:
 
 ## Nota de registro
 Após o merge: registry (status draft) + node scripts/sync-skills-antigravity.mjs.
+
+
+## Quando usar / Gatilho de Ativação
+Use quando projetar arquitetura de sistemas, estabelecer SLOs e error budgets, definir métricas DORA ou implementar práticas rigorosas de TDD e redução de complexidade.
+
+## Contrato & Invariantes de Segurança
+- Invariante de Confiabilidade: error budget congela deploys quando excedido.
+- Contrato de Design: complexidade zero sem justificativa formal; módulos profundos com interfaces estreitas.
+- Segurança de Entrega: trunk-based development com gates de CI determinísticos antes de qualquer merge.

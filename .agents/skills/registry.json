@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T16:53:26.768Z",
+  "generatedAt": "2026-09-06T17:03:36.556Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
       "name": "Adversarial Redteam Probe",
       "domain": "security",
       "path": "skills/adversarial-redteam-probe/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -15,9 +15,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -26,7 +31,7 @@
       "name": "Agent Supply Chain Security",
       "domain": "security",
       "path": "skills/agent-supply-chain-security/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -34,9 +39,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -45,7 +55,7 @@
       "name": "Agentic Coding Workflow",
       "domain": "automation",
       "path": "skills/agentic-coding-workflow/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -53,9 +63,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -64,7 +79,7 @@
       "name": "Anti-Hallucination Adversarial 11",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-adversarial-11/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -72,9 +87,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -83,7 +103,7 @@
       "name": "Anti-Hallucination ClickUp Brain",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-clickup-brain/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -91,9 +111,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -102,7 +127,7 @@
       "name": "Anti-Hallucination Doubt Driven",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-doubt-driven/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -110,9 +135,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -121,7 +151,7 @@
       "name": "Anti-Hallucination Memory Anchor",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-memory-anchor/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -129,9 +159,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -140,7 +175,7 @@
       "name": "Anti-Hallucination Provider Playbook",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-provider-playbook/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -148,9 +183,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": [
         "claude.md",
@@ -163,7 +203,7 @@
       "name": "Anti-Hallucination Source Driven",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-source-driven/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -171,9 +211,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -182,7 +227,7 @@
       "name": "Anti-Hallucination Structured Output",
       "domain": "anti-hallucination",
       "path": "skills/anti-hallucination-structured-output/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -190,9 +235,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -201,7 +251,7 @@
       "name": "Brain Ensemble Maximizer",
       "domain": "agents",
       "path": "skills/brain-ensemble-maximizer/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -209,9 +259,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -220,7 +275,7 @@
       "name": "ClickUp Brain Dev Suite",
       "domain": "integration",
       "path": "skills/clickup-brain-dev-suite/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -228,9 +283,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": [
         "adversarial-benchmarks.md",
@@ -251,7 +311,7 @@
       "name": "Code Review Estrito",
       "domain": "quality",
       "path": "skills/code-review-estrito/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -259,9 +319,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -270,7 +335,7 @@
       "name": "Cognitive Verifier Tree",
       "domain": "agents",
       "path": "skills/cognitive-verifier-tree/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -278,9 +343,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -289,7 +359,7 @@
       "name": "Context Window Engineering",
       "domain": "context",
       "path": "skills/context-window-engineering/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -297,9 +367,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -308,7 +383,7 @@
       "name": "Cross Model Consensus Judge",
       "domain": "quality",
       "path": "skills/cross-model-consensus-judge/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -316,9 +391,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -327,7 +407,7 @@
       "name": "DAG Orchestrator Loop Gating",
       "domain": "agents",
       "path": "skills/dag-orchestrator-loop-gating/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -335,9 +415,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -346,7 +431,7 @@
       "name": "Decision Algorithms Founders",
       "domain": "agents",
       "path": "skills/decision-algorithms-founders/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -354,9 +439,16 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 4,
-        "passedCases": 4,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 1,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "Contrato Musk/Altman validado a partir de decisão real, não de valores default do hook"
+        ],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -368,7 +460,7 @@
       "name": "Deterministic Self Healing Loop",
       "domain": "automation",
       "path": "skills/deterministic-self-healing-loop/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -376,9 +468,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -387,7 +484,7 @@
       "name": "Distributed Rate Mesh",
       "domain": "distributed",
       "path": "skills/distributed-rate-mesh/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -395,9 +492,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -406,7 +508,7 @@
       "name": "Distributed Saga Resilience",
       "domain": "distributed",
       "path": "skills/distributed-saga-resilience/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -414,9 +516,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -425,7 +532,7 @@
       "name": "Dynamic Context Pruner V2",
       "domain": "context",
       "path": "skills/dynamic-context-pruner-v2/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -433,9 +540,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -444,7 +556,7 @@
       "name": "Eval Harness Golden",
       "domain": "quality",
       "path": "skills/eval-harness-golden/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -452,9 +564,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -463,7 +580,7 @@
       "name": "Evals de Prompt e RAG",
       "domain": "quality",
       "path": "skills/evals-de-prompt-e-rag/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -471,9 +588,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -482,7 +604,7 @@
       "name": "Extracao e Auditoria",
       "domain": "automation",
       "path": "skills/extracao-e-auditoria/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -490,9 +612,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -519,7 +646,7 @@
       "name": "Formal Verification State Guard",
       "domain": "security",
       "path": "skills/formal-verification-state-guard/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -527,9 +654,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -538,7 +670,7 @@
       "name": "Frontier Agent Operating Principles",
       "domain": "quality",
       "path": "skills/frontier-agent-operating-principles/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -546,9 +678,16 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 4,
-        "passedCases": 4,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 1,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "Circuit breaker abrindo na 3ª falha consecutiva sob falhas reais, com laudo forense"
+        ],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -560,7 +699,7 @@
       "name": "Global Engineering Canon",
       "domain": "quality",
       "path": "skills/global-engineering-canon/SKILL.md",
-      "status": "draft",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -568,9 +707,14 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "adversarialCases": 0,
-        "passedCases": 0,
-        "lastRun": null
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -579,7 +723,7 @@
       "name": "Graph RAG Knowledge Mesh",
       "domain": "rag",
       "path": "skills/graph-rag-knowledge-mesh/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -587,9 +731,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -598,7 +747,7 @@
       "name": "InstaAntigravity Automation Engine",
       "domain": "automation",
       "path": "skills/instaantigravity-automation-engine/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -606,9 +755,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -617,7 +771,7 @@
       "name": "Instagram Analytics Advisor",
       "domain": "automation",
       "path": "skills/instagram-analytics-advisor/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -625,9 +779,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -636,7 +795,7 @@
       "name": "Instagram Creator Assistant",
       "domain": "automation",
       "path": "skills/instagram-creator-assistant/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -644,9 +803,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -655,7 +819,7 @@
       "name": "Instagram Messaging Handler",
       "domain": "automation",
       "path": "skills/instagram-messaging-handler/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -663,9 +827,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -674,7 +843,7 @@
       "name": "Instagram Moderation Sentinel",
       "domain": "automation",
       "path": "skills/instagram-moderation-sentinel/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -682,9 +851,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -693,7 +867,7 @@
       "name": "LLM-as-Judge Calibrated",
       "domain": "quality",
       "path": "skills/llm-as-judge-calibrated/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -701,9 +875,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -712,7 +891,7 @@
       "name": "Loop Graph Architecture",
       "domain": "agents",
       "path": "skills/loop-graph-architecture/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -720,9 +899,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -731,7 +915,7 @@
       "name": "MLOps Feature Pipeline Guard",
       "domain": "mlops",
       "path": "skills/mlops-feature-pipeline-guard/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -739,9 +923,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -750,7 +939,7 @@
       "name": "Multi-Agent Swarm Orchestrator",
       "domain": "agents",
       "path": "skills/multi-agent-swarm-orchestrator/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -758,9 +947,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -769,7 +963,7 @@
       "name": "n8n Deterministic Workflow Guard",
       "domain": "automation",
       "path": "skills/n8n-deterministic-workflow-guard/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -777,9 +971,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -788,7 +987,7 @@
       "name": "n8n MCP Agentic Bridge",
       "domain": "integration",
       "path": "skills/n8n-mcp-agentic-bridge/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -796,9 +995,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -807,7 +1011,7 @@
       "name": "Preflight de Seguranca",
       "domain": "security",
       "path": "skills/preflight-de-seguranca/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -815,9 +1019,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -826,7 +1035,7 @@
       "name": "Prompt Injection Defense",
       "domain": "security",
       "path": "skills/prompt-injection-defense/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -834,9 +1043,16 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 4,
-        "passedCases": 4,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 3,
+        "failedCases": 0,
+        "notExecutedCases": 1,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [
+          "Sanitização efetiva de payload ofuscado (base64, tags <system>) verificada na saída, não por marcador booleano"
+        ],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -845,7 +1061,7 @@
       "name": "Recursive Subgoal Decomposer",
       "domain": "agents",
       "path": "skills/recursive-subgoal-decomposer/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -853,9 +1069,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -864,7 +1085,7 @@
       "name": "Review de Arquitetura",
       "domain": "quality",
       "path": "skills/review-de-arquitetura/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -872,9 +1093,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -883,7 +1109,7 @@
       "name": "Self-Healing CI Remediation",
       "domain": "automation",
       "path": "skills/self-healing-ci-remediation/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -891,9 +1117,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -902,7 +1133,7 @@
       "name": "Semantic Memory Router",
       "domain": "context",
       "path": "skills/semantic-memory-router/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -910,9 +1141,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     },
@@ -921,7 +1157,7 @@
       "name": "Tool-Use Guardrails",
       "domain": "security",
       "path": "skills/tool-use-guardrails/SKILL.md",
-      "status": "validated",
+      "status": "structurally-verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -929,9 +1165,14 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "adversarialCases": 3,
+        "scope": "structural+runtime-hook",
+        "totalCases": 3,
         "passedCases": 3,
-        "lastRun": "2026-09-06T16:42:54.294Z"
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T17:03:36.556Z"
       },
       "modules": []
     }

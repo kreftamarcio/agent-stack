@@ -22,3 +22,7 @@ Use this skill when the user wants to publish or schedule content to Instagram.
 3. **Publish**:
    - Use `publish_image`, `publish_video`, `publish_reel`, or `publish_carousel`.
    - Provide the returned media ID and confirmation link to the user.
+
+## Contrato & Invariantes de Segurança
+- Contrato de Publicação: respeito ao teto de 24h e limite da Meta API.
+- Invariante de Integridade: mídias validadas previamente por hash e URL HTTPS pública.

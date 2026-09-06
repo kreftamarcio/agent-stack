@@ -22,3 +22,7 @@ Use this skill when the user requests insights, analytics reports, or competitor
 
 4. **Strategic Summary**:
    - Present a formatted Markdown table with actionable growth recommendations.
+
+## Contrato & Invariantes de Segurança
+- Contrato de Dados: leitura estrita de métricas sem persistência de credenciais em disco.
+- Segurança de API: tokens autenticados via Graph API oficial em ambiente isolado.

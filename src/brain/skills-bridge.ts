@@ -421,6 +421,32 @@ export class SkillsBridge {
     ) {
       required.add("decision-algorithms-founders");
     }
+    if (
+      req.inputPayload?.contextPruning ||
+      req.inputPayload?.compression ||
+      req.inputPayload?.contextWindow
+    ) {
+      required.add("context-window-engineering");
+      required.add("dynamic-context-pruner-v2");
+    }
+    if (
+      req.inputPayload?.featureStore ||
+      req.inputPayload?.mlops ||
+      req.inputPayload?.dataDrift
+    ) {
+      required.add("mlops-feature-pipeline-guard");
+    }
+    if (req.inputPayload?.clickupDev || req.inputPayload?.clickupTask) {
+      required.add("clickup-brain-dev-suite");
+    }
+    if (req.inputPayload?.engineeringCanon || req.inputPayload?.bestPractices) {
+      required.add("global-engineering-canon");
+    }
+    if (Array.isArray(req.inputPayload?.skills)) {
+      for (const s of req.inputPayload.skills) {
+        if (typeof s === "string") required.add(s);
+      }
+    }
 
     if (required.size === 0) {
       required.add("extracao-e-auditoria");
