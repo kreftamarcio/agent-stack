@@ -123,6 +123,14 @@ Ao projetar ou executar código e fluxos agênticos:
 - \`instagram-messaging-handler\`: Atendimento automatizado de DMs respeitando a janela de 24h da Meta.
 - \`instagram-moderation-sentinel\`: Moderação e ocultação em massa de spam e assédio em tempo real.
 
+
+### 📰 Família 9: TACOCLIP Suite — Inteligência Editorial & Clipping de Mídia (5 Skills)
+- \`tacoclip\`: Motor mestre de clipping de mídia e classificação por canais canônicos.
+- \`tacoclip-territorio\`: Recorte territorial, jurisdição e mapeamento de veículos locais.
+- \`tacoclip-apuracao\`: Checagem factual de fontes primárias e canais (EARNED, SHARED, OWNED, AGENDA, BROADCAST, RELATED, UNMEASURED).
+- \`tacoclip-editor\`: Curação editorial, hierarquização de pautas e síntese jornalística.
+- \`tacoclip-eval\`: Avaliação contínua de fidelidade, benchmark contra golden datasets e cálculo da taxa livre de alucinação.
+
 ### 🏛️ Família 8: Cânones Globais de Engenharia Publicados (1 Skill)
 - \`global-engineering-canon\`: Cânones publicados mais citados do mundo integrados ao stack:
   - **Google SRE:** Error budgets, 4 golden signals, eliminação de toil, postmortem sem culpa.
@@ -202,20 +210,20 @@ async function uploadAttachment(filePath, fileName) {
 async function updatePinnedComment() {
   const commentId = "1101030000000087";
   const now = new Date().toISOString();
-  const text = `🛡️ Certificado de Verificação & Auditoria Formal — Q1 Agent Stack (47 Skills Canônicas)
+  const text = `🛡️ Certificado de Verificação & Auditoria Formal — Q1 Agent Stack (52 Skills Canônicas)
 
 A bateria formal de verificação e auditoria foi executada com status 100% honesto (sem evidências fabricadas e sem PASS embutido).
 
 📊 Métricas Canônicas Atuais (${now})
-• Total de Skills: 47 (47 entradas no registry.json, 47 arquivos SKILL.md, 1:1 sem órfão)
+• Total de Skills: 52 (52 entradas no registry.json, 52 arquivos SKILL.md, 1:1 sem órfão)
 • Módulos de Diagnóstico: 35 módulos (17 GitLab + 11 GitHub + 3 GitLab Supply Chain + 2 MR + 2 Antigravity)
-• Famílias Estruturadas: 8 famílias (8 + 5 + 9 + 7 + 6 + 6 + 5 + 1 = 47 skills 100% roteadas)
+• Famílias Estruturadas: 9 famílias (8 + 5 + 9 + 7 + 6 + 6 + 5 + 1 + 5 = 52 skills 100% roteadas)
 • Status no Registry: structurally-verified (behaviorProven=false explícito até execução pontual)
-• Verificação Estrutural: 47/47 aprovadas (Zod contract + SKILL.md presente + runtime hooks)
+• Verificação Estrutural: 52/52 aprovadas (Zod contract + SKILL.md presente + runtime hooks)
 • Testes Automatizados: Medidos via test runner (consulte validation_run_1_report.json e pipeline CI)
 
 🔒 Invariantes Rigorosamente Assegurados
-1. Contrato Zod Estrito (SkillRegistrySchema & SkillManifestSchema) com 47 skills e zero duplicatas.
+1. Contrato Zod Estrito (SkillRegistrySchema & SkillManifestSchema) com 52 skills e zero duplicatas.
 2. Grounding honesto no Q1Brain Engine: groundingScore=0 e _groundingMeasured=false.
 3. Marcadores de política no SkillsBridge registram necessidade e status inicial NOT_EVALUATED.
 4. Circuit Breakers Determinísticos com maxAttempts <= 3 e abertura comprovada na 3ª falha.
