@@ -1,0 +1,60 @@
+# Q1 Agent Stack — CI no GitHub
+#
+# Espelha os jobs do .gitlab-ci.yml para que Pull Requests abertos no GitHub
+# também tenham verificação automática. Antes deste arquivo, PR no GitHub passava
+# sem nenhum check: o único gate real vivia no GitLab.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Typecheck e testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --prefer-offline --no-audit
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Testes unitários
+        run: npm test
+
+  security:
+    name: Auditoria de dependências
+    runs-on: ubuntu-latest
+    # Informativo: não bloqueia o merge, mas o resultado fica registrado no PR.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --prefer-offline --no-audit
+
+      - name: npm audit (high)
+        run: npm run audit:security
