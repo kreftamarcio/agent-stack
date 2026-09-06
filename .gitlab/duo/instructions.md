@@ -17,3 +17,10 @@ Toda contribuição ou modificação gerada pelo GitLab Duo deve seguir:
 ## 3. Integrações de Ecossistema
 - **ClickUp MCP:** Conectado via servidor remoto (`https://mcp.clickup.com/mcp`) para sincronização de tasks, extração de brain e relatórios.
 - **GitLab CI/CD & Job Tokens:** `ci_push_repository_for_job_token_allowed: true` está ativo no projeto, permitindo commits e automações diretamente via pipeline.
+
+## 4. Contexto de Grupos Integrados & Sessões Duo Chat
+- **Grupos Integrados:**
+  - `test3701636` (ID `141543415`, https://gitlab.com/test3701636) com permissão Maintainer (40).
+  - `Q1` (`q1570030`, ID `137964979`, https://gitlab.com/groups/q1570030) com permissão Maintainer (40).
+- **Projeto Primário:** `Q1digital/q1-agent-stack` (ID `86137903`).
+- **Sessões Duo Chat Autorizadas:** Threads `7023889` e `7024284` possuem delegação de autoridade total sob as diretrizes de governança autônoma do Q1 Agent Stack.
