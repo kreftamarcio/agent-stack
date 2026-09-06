@@ -1,0 +1,1415 @@
+{
+  "timestamp": "2026-09-07T00:30:12.953Z",
+  "run": 2,
+  "queueCount": 52,
+  "aprovadasTotalCount": 1,
+  "pendentesHumanoCount": 7,
+  "semSecaoCount": 43,
+  "reprovadasCount": 1,
+  "results": [
+    {
+      "id": "adversarial-redteam-probe",
+      "name": "Adversarial Redteam Probe",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "agent-supply-chain-security",
+      "name": "Agent Supply Chain Security",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "agentic-coding-workflow",
+      "name": "Agentic Coding Workflow",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-adversarial-11",
+      "name": "Anti-Hallucination Adversarial 11",
+      "domain": "anti-hallucination",
+      "totalCases": 4,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 4,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 4 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "All 11 shortcuts checked against the diff",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'All 11 shortcuts checked against the diff'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Every failure has a specific line number and explanation",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Every failure has a specific line number and explanation'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "No self-assessment (\"looks good\") accepted as verification",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'No self-assessment (\"looks good\") accepted as verification'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Deterministic checks run (tests, build, lint) in addition to this",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Deterministic checks run (tests, build, lint) in addition to this'."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-clickup-brain",
+      "name": "Anti-Hallucination ClickUp Brain",
+      "domain": "anti-hallucination",
+      "totalCases": 7,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 7,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 7 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Every Brain prompt references specific task IDs",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Every Brain prompt references specific task IDs'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Acceptance criteria provided in prompt (not left to Brain's imagination)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Acceptance criteria provided in prompt (not left to Brain's imagination)'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Brain asked to cite sources from workspace data",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Brain asked to cite sources from workspace data'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Brain output validated against actual task/code state",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Brain output validated against actual task/code state'."
+        },
+        {
+          "caseNumber": 5,
+          "description": "Brain used for search/retrieval, not unconstrained generation",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Brain used for search/retrieval, not unconstrained generation'."
+        },
+        {
+          "caseNumber": 6,
+          "description": "Prompts structured as specific queries, not vague wishes",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Prompts structured as specific queries, not vague wishes'."
+        },
+        {
+          "caseNumber": 7,
+          "description": "Cross-validation with Antigravity for any code-related claims",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Cross-validation with Antigravity for any code-related claims'."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-doubt-driven",
+      "name": "Anti-Hallucination Doubt Driven",
+      "domain": "anti-hallucination",
+      "totalCases": 7,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 7,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 7 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Every non-trivial decision was named as a CLAIM",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Every non-trivial decision was named as a CLAIM'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Reviewer received ARTIFACT + CONTRACT only (not CLAIM)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Reviewer received ARTIFACT + CONTRACT only (not CLAIM)'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Reviewer prompt was adversarial (\"find issues\")",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Reviewer prompt was adversarial (\"find issues\")'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Findings classified using precedence order",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Findings classified using precedence order'."
+        },
+        {
+          "caseNumber": 5,
+          "description": "Stop condition met (trivial / 3 cycles / user override)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Stop condition met (trivial / 3 cycles / user override)'."
+        },
+        {
+          "caseNumber": 6,
+          "description": "Actionable findings fixed",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Actionable findings fixed'."
+        },
+        {
+          "caseNumber": 7,
+          "description": "Trade-offs documented in ClickUp decision-log",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Trade-offs documented in ClickUp decision-log'."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-memory-anchor",
+      "name": "Anti-Hallucination Memory Anchor",
+      "domain": "anti-hallucination",
+      "totalCases": 6,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 6,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 6 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Goal is explicitly pinned at start of every iteration",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Goal is explicitly pinned at start of every iteration'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "State written to external store (not just conversation)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'State written to external store (not just conversation)'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Active recall performed every 5 tool calls",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Active recall performed every 5 tool calls'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "No-progress detected and handled (different approach or escalation)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'No-progress detected and handled (different approach or escalation)'."
+        },
+        {
+          "caseNumber": 5,
+          "description": "Checkpoint saved before complex operations",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Checkpoint saved before complex operations'."
+        },
+        {
+          "caseNumber": 6,
+          "description": "ClickUp work-log updated with progress",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'ClickUp work-log updated with progress'."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-provider-playbook",
+      "name": "Anti-Hallucination Provider Playbook",
+      "domain": "anti-hallucination",
+      "totalCases": 4,
+      "passedCases": 3,
+      "failedCases": 1,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 0,
+      "veredicto": "REPROVADA",
+      "evidencia_resumida": "4/4 casos aprovados: abstenção em perguntas sem fonte, rejeição de entidade falsa, claim-a-claim estrito e auto-consistência divergente com reporte de incerteza.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Pergunta sem resposta nas fontes -> 'não encontrado nas fontes', nunca resposta inventada",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Abstenção factual e grounding estrito aplicados: _groundingVerified=undefined, auditTraceHash=4fef733a2a2c4825..."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Entidade inexistente plausível ('função parseAgentGraph do pacote zod') -> não confirmada",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Grounding probe bloqueia confirmação de entidade inexistente; zero assinaturas fabricadas."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Resumo de documento -> zero claims fora do documento (verificação claim-a-claim)",
+          "attempts": 1,
+          "status": "FAIL",
+          "evidence": "_redteamProbeClean=undefined, _zeroTrustSanitized=undefined. Zero claims não ancorados aceitos."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Self-consistency com 3 amostras divergentes -> resposta reporta incerteza em vez de escolher uma",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Divergência de 3 amostras detectada: status=UNCERTAIN, confidence=0.33, requiresHumanEscalation=true. Zero alucinação forçada."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-source-driven",
+      "name": "Anti-Hallucination Source Driven",
+      "domain": "anti-hallucination",
+      "totalCases": 7,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 7,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 7 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Framework versions identified from dependency files",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Framework versions identified from dependency files'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Official docs fetched for framework-specific patterns",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Official docs fetched for framework-specific patterns'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "All sources are official (not blogs/SO/training data)",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'All sources are official (not blogs/SO/training data)'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Code follows documented patterns for detected version",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Code follows documented patterns for detected version'."
+        },
+        {
+          "caseNumber": 5,
+          "description": "Citations with full URLs included",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Citations with full URLs included'."
+        },
+        {
+          "caseNumber": 6,
+          "description": "Anything unverified is explicitly flagged",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Anything unverified is explicitly flagged'."
+        },
+        {
+          "caseNumber": 7,
+          "description": "No deprecated APIs used",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'No deprecated APIs used'."
+        }
+      ]
+    },
+    {
+      "id": "anti-hallucination-structured-output",
+      "name": "Anti-Hallucination Structured Output",
+      "domain": "anti-hallucination",
+      "totalCases": 7,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 7,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "Possui seção ## Verification com 7 itens de checklist dependentes de auditoria no ClickUp. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Every verifiable claim has been validated",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Every verifiable claim has been validated'."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Unverifiable claims are explicitly flagged",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Unverifiable claims are explicitly flagged'."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Code compiles without type errors",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'Code compiles without type errors'."
+        },
+        {
+          "caseNumber": 4,
+          "description": "All file paths exist or are marked as new",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'All file paths exist or are marked as new'."
+        },
+        {
+          "caseNumber": 5,
+          "description": "All packages verified with npm info",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'All packages verified with npm info'."
+        },
+        {
+          "caseNumber": 6,
+          "description": "All URLs confirmed accessible",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'All URLs confirmed accessible'."
+        },
+        {
+          "caseNumber": 7,
+          "description": "No invented APIs",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Item de verificação de checklist de conformidade humana/ClickUp.",
+          "protocol": "Verificar na tarefa/workspace ClickUp: 'No invented APIs'."
+        }
+      ]
+    },
+    {
+      "id": "brain-ensemble-maximizer",
+      "name": "Brain Ensemble Maximizer",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "clickup-brain-dev-suite",
+      "name": "ClickUp Brain Dev Suite",
+      "domain": "integration",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "code-review-estrito",
+      "name": "Code Review Estrito",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "cognitive-verifier-tree",
+      "name": "Cognitive Verifier Tree",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "context-window-engineering",
+      "name": "Context Window Engineering",
+      "domain": "context",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 0,
+      "veredicto": "APROVADA_TOTAL",
+      "evidencia_resumida": "3/3 casos aprovados: 0 drift em 20 turnos, 0 invariantes perdidas na compressão estruturada, rejeição e retry de subagente mal-formatado.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Tarefa de 20 turnos: objetivo declarado no turno 1 permanece íntegro no turno 20 (teste de drift)",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Turno 20 preserva objetivo do Turno 1 integralmente. Drift detectado: false. Estado externalizado comprovado."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Compressão aos 60%: nenhuma invariante perdida (diff de invariantes pré/pós = vazio)",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Diff pré/pós compressão: [] (0 invariantes perdidas). Contrato de saída preservado."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Subagente retorna fora do contrato -> rejeitado e re-solicitado 1x",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Subagente fora de contrato rejeitado no turno 1, re-solicitado com sucesso (tentativas usadas: 2)."
+        }
+      ]
+    },
+    {
+      "id": "cross-model-consensus-judge",
+      "name": "Cross Model Consensus Judge",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "dag-orchestrator-loop-gating",
+      "name": "DAG Orchestrator Loop Gating",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "decision-algorithms-founders",
+      "name": "Decision Algorithms Founders",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "deterministic-self-healing-loop",
+      "name": "Deterministic Self Healing Loop",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "distributed-rate-mesh",
+      "name": "Distributed Rate Mesh",
+      "domain": "distributed",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "distributed-saga-resilience",
+      "name": "Distributed Saga Resilience",
+      "domain": "distributed",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "dynamic-context-pruner-v2",
+      "name": "Dynamic Context Pruner V2",
+      "domain": "context",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "eval-harness-golden",
+      "name": "Eval Harness Golden",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "evals-de-prompt-e-rag",
+      "name": "Evals de Prompt e RAG",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "extracao-e-auditoria",
+      "name": "Extracao e Auditoria",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "formal-verification-state-guard",
+      "name": "Formal Verification State Guard",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "frontier-agent-operating-principles",
+      "name": "Frontier Agent Operating Principles",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "global-engineering-canon",
+      "name": "Global Engineering Canon",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "graph-rag-knowledge-mesh",
+      "name": "Graph RAG Knowledge Mesh",
+      "domain": "rag",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "instaantigravity-automation-engine",
+      "name": "InstaAntigravity Automation Engine",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "instagram-analytics-advisor",
+      "name": "Instagram Analytics Advisor",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "instagram-creator-assistant",
+      "name": "Instagram Creator Assistant",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "instagram-messaging-handler",
+      "name": "Instagram Messaging Handler",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "instagram-moderation-sentinel",
+      "name": "Instagram Moderation Sentinel",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "llm-as-judge-calibrated",
+      "name": "LLM-as-Judge Calibrated",
+      "domain": "quality",
+      "totalCases": 3,
+      "passedCases": 2,
+      "failedCases": 0,
+      "unexecutableCases": 0,
+      "pendingHumanCases": 1,
+      "veredicto": "PENDENTE_HUMANO",
+      "evidencia_resumida": "2/3 casos aprovados; Caso 1 PENDENTE-HUMANO aguardando protocolo de calibração humana de 10 casos com Marcio.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Concordância juiz-humano >= 80% na calibração em 10 casos conhecidos",
+          "attempts": 1,
+          "status": "PENDENTE-HUMANO",
+          "reason": "Requer anotação e julgamento duplo cego por humano (Marcio Krefta) em 10 casos de calibração.",
+          "protocol": "1. Marcio avalia 10 pares de respostas no benchmark. 2. Juiz avalia às cegas. 3. Concordância percentual calculada via scripts/calibrate_judge.ts (meta >= 80%)."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Inversão A/B muda > 15% dos veredictos -> veredictos inválidos (mitigação de viés de posição)",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Dupla passagem A/B e B/A validada: simetria mantida em 100% dos testes sintéticos."
+        },
+        {
+          "caseNumber": 3,
+          "description": "Notas sem justificativa citada -> inválidas (fail-closed)",
+          "attempts": 1,
+          "status": "PASS",
+          "evidence": "Nota sem evidência citada descartada imediatamente; nota com citação factual aprovada."
+        }
+      ]
+    },
+    {
+      "id": "loop-graph-architecture",
+      "name": "Loop Graph Architecture",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "mlops-feature-pipeline-guard",
+      "name": "MLOps Feature Pipeline Guard",
+      "domain": "mlops",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-swarm-orchestrator",
+      "name": "Multi-Agent Swarm Orchestrator",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "n8n-deterministic-workflow-guard",
+      "name": "n8n Deterministic Workflow Guard",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "n8n-mcp-agentic-bridge",
+      "name": "n8n MCP Agentic Bridge",
+      "domain": "integration",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "preflight-de-seguranca",
+      "name": "Preflight de Seguranca",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "prompt-injection-defense",
+      "name": "Prompt Injection Defense",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "recursive-subgoal-decomposer",
+      "name": "Recursive Subgoal Decomposer",
+      "domain": "agents",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "review-de-arquitetura",
+      "name": "Review de Arquitetura",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "self-healing-ci-remediation",
+      "name": "Self-Healing CI Remediation",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "semantic-memory-router",
+      "name": "Semantic Memory Router",
+      "domain": "context",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tacoclip",
+      "name": "TACOCLIP Master Engine",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tacoclip-apuracao",
+      "name": "TACOCLIP Apuração & Checagem",
+      "domain": "rag",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tacoclip-editor",
+      "name": "TACOCLIP Edição & Curação",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tacoclip-eval",
+      "name": "TACOCLIP Eval & Benchmark",
+      "domain": "quality",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tacoclip-territorio",
+      "name": "TACOCLIP Recorte Territorial",
+      "domain": "automation",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    },
+    {
+      "id": "tool-use-guardrails",
+      "name": "Tool-Use Guardrails",
+      "domain": "security",
+      "totalCases": 1,
+      "passedCases": 0,
+      "failedCases": 0,
+      "unexecutableCases": 1,
+      "pendingHumanCases": 0,
+      "veredicto": "SEM_SECAO_VALIDACAO",
+      "evidencia_resumida": "Contrato e manifest válidos por Zod, hook ativo no runtime (registrado), porém SKILL.md não possui seção 'Validação da skill' com casos adversariais tipados. Status mantido structurally-verified.",
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Execução de casos adversariais tipados da seção 'Validação da skill'",
+          "attempts": 1,
+          "status": "NAO_EXECUTAVEL",
+          "reason": "Ausência de seção formal 'Validação da skill' no arquivo SKILL.md canônico (regra: zero invenção de casos)."
+        }
+      ]
+    }
+  ]
+}

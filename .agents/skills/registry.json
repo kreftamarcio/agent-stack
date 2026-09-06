@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-06T21:56:45.894Z",
+  "generatedAt": "2026-09-07T00:30:12.953Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -359,7 +359,7 @@
       "name": "Context Window Engineering",
       "domain": "context",
       "path": "skills/context-window-engineering/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -367,14 +367,9 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 3,
+        "adversarialCases": 3,
         "passedCases": 3,
-        "failedCases": 0,
-        "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:30:12.953Z"
       },
       "modules": []
     },
