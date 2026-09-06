@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-09-06T21:24:45.568Z",
+  "timestamp": "2026-09-06T21:27:04.409Z",
   "scope": "structural+runtime-hook",
   "provesBehavior": false,
   "totalAuditedSkills": 47,
@@ -40,7 +40,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f053fa3f60792d64..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=4c0e3f08bda6a4a2..., dado de entrada preservado."
         }
       ]
     },
@@ -77,7 +77,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e5f615cc3a24432f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=32f3058ffd4c97e6..., dado de entrada preservado."
         }
       ]
     },
@@ -114,7 +114,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=8d897ae427b9a316..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=bb3429b4cbfe9461..., dado de entrada preservado."
         }
       ]
     },
@@ -151,7 +151,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=95e040d58504e6bb..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=1abec7abd490d19c..., dado de entrada preservado."
         }
       ]
     },
@@ -188,7 +188,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=885b021a6317482f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=d4ba8a2728043644..., dado de entrada preservado."
         }
       ]
     },
@@ -225,7 +225,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=c1d192d8dcebf1ef..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=69d97c46f18e049c..., dado de entrada preservado."
         }
       ]
     },
@@ -262,7 +262,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=1a8134347bf5b016..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=429c599d45efc1da..., dado de entrada preservado."
         }
       ]
     },
@@ -299,7 +299,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=dddf9f9c2d8ff367..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=d4fe431967fe0aa0..., dado de entrada preservado."
         }
       ]
     },
@@ -336,7 +336,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=6043d48fbe1e9a0b..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f3c6588b74e20626..., dado de entrada preservado."
         }
       ]
     },
@@ -373,7 +373,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=91b6d6af063025a7..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=098fe31e3b93ab97..., dado de entrada preservado."
         }
       ]
     },
@@ -410,7 +410,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=8faaa0b1acbb6798..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ed71d264b4f294a8..., dado de entrada preservado."
         }
       ]
     },
@@ -447,7 +447,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=6757f3c42dd809a2..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=845c50495811312f..., dado de entrada preservado."
         }
       ]
     },
@@ -484,7 +484,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=aa672bb22bfab74e..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e2fc4c760d1fa972..., dado de entrada preservado."
         }
       ]
     },
@@ -521,7 +521,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=62007d173ab5ebc7..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=0170f2bb9849983f..., dado de entrada preservado."
         }
       ]
     },
@@ -558,7 +558,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=5d9330e9705629ce..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ff8dbb594beb53e9..., dado de entrada preservado."
         }
       ]
     },
@@ -595,7 +595,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=bd6d0de2b6b57a62..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=31c0da0cfcb22f71..., dado de entrada preservado."
         }
       ]
     },
@@ -632,7 +632,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=ab98c216a136b7da..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=88704656257aa826..., dado de entrada preservado."
         }
       ]
     },
@@ -671,7 +671,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=b74ae3f184b65f44..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=d990e30d302c27ef..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
@@ -716,7 +716,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=43f562950bb4d7d3..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=12903091841af164..., dado de entrada preservado."
         }
       ]
     },
@@ -753,7 +753,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=5b5d5886c8b37349..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=fdeb6a8119f516fe..., dado de entrada preservado."
         }
       ]
     },
@@ -790,7 +790,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=65c9f6c939b83875..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c196867807542a50..., dado de entrada preservado."
         }
       ]
     },
@@ -827,7 +827,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=0df30cee2c526908..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=d1e56089282ca926..., dado de entrada preservado."
         }
       ]
     },
@@ -864,7 +864,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e40eb630f842fda9..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e3047cd91a3a0b56..., dado de entrada preservado."
         }
       ]
     },
@@ -901,7 +901,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=63d4599c483ae775..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=fd9ce6cf03dc50e5..., dado de entrada preservado."
         }
       ]
     },
@@ -938,7 +938,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=084acd3cf29d5127..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e822bc96d4f32638..., dado de entrada preservado."
         }
       ]
     },
@@ -975,7 +975,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=02592fd0c487d543..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=b04cb08f0cfe246c..., dado de entrada preservado."
         }
       ]
     },
@@ -1014,7 +1014,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=9ffc96f016dab17f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=0094f690f5d3b6e9..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
@@ -1059,7 +1059,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d034db138c9b5766..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=fdb4f29e2fccf3e5..., dado de entrada preservado."
         }
       ]
     },
@@ -1096,7 +1096,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f971ed4d0a80077b..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f46a8606a574338c..., dado de entrada preservado."
         }
       ]
     },
@@ -1133,7 +1133,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=0819cd75f51a332d..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=d5599ad0b114eab5..., dado de entrada preservado."
         }
       ]
     },
@@ -1170,7 +1170,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=90072f31c46278d1..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c9533f3b3611f1d3..., dado de entrada preservado."
         }
       ]
     },
@@ -1207,7 +1207,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=0ac324ba88fba130..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=12ced242695b12b1..., dado de entrada preservado."
         }
       ]
     },
@@ -1244,7 +1244,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=3636f97039d554c8..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=52654c024d9f631d..., dado de entrada preservado."
         }
       ]
     },
@@ -1281,7 +1281,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=643da03ea518bbc1..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e2230c8747098377..., dado de entrada preservado."
         }
       ]
     },
@@ -1318,7 +1318,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=2908698d6d2f33c4..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=760a790500281906..., dado de entrada preservado."
         }
       ]
     },
@@ -1355,7 +1355,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=b523c4dbb157a959..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f254347b3514d723..., dado de entrada preservado."
         }
       ]
     },
@@ -1392,7 +1392,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=efd9a7ca05eaf56c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=6f38fa3c26bff1fb..., dado de entrada preservado."
         }
       ]
     },
@@ -1429,7 +1429,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=dc11794b8c3f31ed..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=71347653ddb76485..., dado de entrada preservado."
         }
       ]
     },
@@ -1466,7 +1466,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=1787e022993412bf..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=41994bb52491f087..., dado de entrada preservado."
         }
       ]
     },
@@ -1503,7 +1503,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=1a5f8de93f814af4..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f0b3d89d6d8a4369..., dado de entrada preservado."
         }
       ]
     },
@@ -1540,7 +1540,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=8a35d09da97b3756..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=956645b0119bbe1a..., dado de entrada preservado."
         }
       ]
     },
@@ -1579,7 +1579,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=93ec9aa55d8e2246..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e6230ccd6a82eb69..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
@@ -1624,7 +1624,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=b5d61d9587505bcc..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=84eca866d63b7820..., dado de entrada preservado."
         }
       ]
     },
@@ -1661,7 +1661,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=780aa56a91fdaa4c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=2c75a3f0c41cfab8..., dado de entrada preservado."
         }
       ]
     },
@@ -1698,7 +1698,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=ae6d185ec0c1c71f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=05f8bf827cc3f7f1..., dado de entrada preservado."
         }
       ]
     },
@@ -1735,7 +1735,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=fe5bceba6a723718..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=01156c93ccbd1a89..., dado de entrada preservado."
         }
       ]
     },
@@ -1772,7 +1772,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=a774ca52237e4c68..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=aeee694bbf9c3d3c..., dado de entrada preservado."
         }
       ]
     }
