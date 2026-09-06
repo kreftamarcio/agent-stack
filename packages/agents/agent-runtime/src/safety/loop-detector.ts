@@ -151,6 +151,11 @@ export class LoopDetector {
       const tail = signatures.slice(-(period * repetitions));
       const block = tail.slice(0, period);
 
+      // If all signatures in the candidate block are identical, this is period 1
+      // (exact repetition). Exact repetition has its own dedicated threshold and
+      // must not be short-circuited here as a multi-step cycle.
+      if (block.every(s => s === block[0])) continue;
+
       let matches = true;
       for (let r = 1; r < repetitions && matches; r++) {
         for (let i = 0; i < period; i++) {

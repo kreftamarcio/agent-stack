@@ -31,13 +31,17 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`anti-hallucination-memory-anchor`](skills/anti-hallucination-memory-anchor/SKILL.md) | Ancoragem de fatos e entidades em nós imutáveis de memória. | `agent-memory` |
 | [`anti-hallucination-clickup-brain`](skills/anti-hallucination-clickup-brain/SKILL.md) | Validação cruzada de tarefas e especificações com o ClickUp Brain. | `clickup-mcp` |
 | [`evals-de-prompt-e-rag`](skills/evals-de-prompt-e-rag/SKILL.md) | Avaliação quantitativa de fidelidade, relevância e conformidade de schemas. | `hallucination-detector`, `graph-rag` |
+| [`anti-hallucination-provider-playbook`](skills/anti-hallucination-provider-playbook/SKILL.md) | Playbook de mitigação de alucinações específico por provedor (Claude, OpenAI, Gemini). | `hallucination-detector`, `model-router` |
+| [`context-window-engineering`](skills/context-window-engineering/SKILL.md) | Engenharia e compressão de janela de contexto para retenção de fatos críticos. | `context-window-optimizer`, `chunk-optimizer` |
 
-### 4. ⚙️ MLOps & Resiliência Distribuída
+### 4. ⚙️ MLOps, Qualidade & Resiliência Distribuída
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
 |---|---|---|
 | [`mlops-feature-pipeline-guard`](skills/mlops-feature-pipeline-guard/SKILL.md) | Point-in-time correctness, feature store e roteamento por custo/latência. | `feature-store`, `model-router`, `model-monitor` |
 | [`distributed-saga-resilience`](skills/distributed-saga-resilience/SKILL.md) | Sagas distribuídas, compensações atômicas e coerência de cache. | `saga-orchestrator`, `stream-processor`, `rate-limiter-pro` |
 | [`distributed-rate-mesh`](skills/distributed-rate-mesh/SKILL.md) | Malha distribuída de controle de taxa e proteção contra rate limits. | `agent-rate-controller`, `rate-limiter-pro` |
+| [`eval-harness-golden`](skills/eval-harness-golden/SKILL.md) | Harness de avaliação com datasets golden versionados e scores reprodutíveis. | `rag-benchmark-suite`, `agent-evaluator` |
+| [`llm-as-judge-calibrated`](skills/llm-as-judge-calibrated/SKILL.md) | Avaliação calibrada com LLM-as-a-judge para alinhamento sem viés de posição. | `agent-evaluator`, `model-monitor` |
 
 ### 5. 🔒 Segurança, DevSecOps & Automação
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
@@ -45,12 +49,15 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`agent-supply-chain-security`](skills/agent-supply-chain-security/SKILL.md) | Firewall de ferramentas MCP, audit chain imutável e testes de estresse. | `agent-supply-chain-firewall`, `audit-chain` |
 | [`preflight-de-seguranca`](skills/preflight-de-seguranca/SKILL.md) | Modelagem STRIDE, gates fail-closed, isolamento de fronteiras de confiança. | `agent-supply-chain-firewall` |
 | [`code-review-estrito`](skills/code-review-estrito/SKILL.md) | Revisão técnica estrita de invariantes, concorrência, tipos e segurança. | `git-native-agent-state` |
+| [`prompt-injection-defense`](skills/prompt-injection-defense/SKILL.md) | Defesa em camadas contra jailbreaks, injeção indireta de prompts e vazamento de dados. | `agent-supply-chain-firewall`, `input-sanitizer` |
+| [`tool-use-guardrails`](skills/tool-use-guardrails/SKILL.md) | Guardrails estritos para execução determinística de ferramentas e chamadas de API. | `agent-sandbox`, `agent-runtime` |
 | [`self-healing-ci-remediation`](skills/self-healing-ci-remediation/SKILL.md) | Auto-recuperação e correção autônoma de falhas de pipeline CI/CD. | `github-clickup-auto-healer` |
 | [`n8n-deterministic-workflow-guard`](skills/n8n-deterministic-workflow-guard/SKILL.md) | Validação de workflows determinísticos no n8n com schemas estritos. | `n8n` |
 | [`n8n-mcp-agentic-bridge`](skills/n8n-mcp-agentic-bridge/SKILL.md) | Ponte bidirecional entre agentes Antigravity e nodes do n8n. | `mcp` |
 | [`instaantigravity-automation-engine`](skills/instaantigravity-automation-engine/SKILL.md) | Automação ética e segura para Instagram via Meta Graph API. | `instaantigravity` |
+| [`clickup-brain-dev-suite`](skills/clickup-brain-dev-suite/SKILL.md) | Suíte de desenvolvimento integrada ao ClickUp Brain (specs, RCA, testes de risco). | `clickup-mcp`, `task-decomposer` |
 | [`extracao-e-auditoria`](skills/extracao-e-auditoria/SKILL.md) | Extração profunda de repositórios e auditoria estática em 5 gates sincronizada com o ClickUp Brain. | `audit-chain`, `github-clickup-auto-healer` |
 
 ---
 
-**Total de Skills Auditadas:** 25
+**Total de Skills Auditadas:** 32

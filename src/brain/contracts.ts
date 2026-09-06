@@ -26,7 +26,7 @@ export const BrainExecutionRequestSchema = z.object({
   inputPayload: z.record(z.unknown()),
   contextData: z.record(z.unknown()).default({}),
   priority: BrainTaskPrioritySchema.default("normal"),
-  maxAttempts: z.number().int().min(1).max(5).default(3),
+  maxAttempts: z.number().int().min(1).max(3).default(3),
   timeoutMs: z.number().int().positive().default(30000),
   requireGrounding: z.boolean().default(true),
   timestamp: z.string().datetime().default(() => new Date().toISOString()),

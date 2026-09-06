@@ -60,9 +60,9 @@ export class CircuitBreaker {
   private readonly resetTimeout: number;
   private readonly monitorWindow: number;
   private readonly halfOpenMaxAttempts: number;
-  private readonly onTrip?: (context: { failures: number; windowMs: number }) => void;
-  private readonly onReset?: () => void;
-  private readonly onHalfOpen?: () => void;
+  private readonly onTrip?: ((context: { failures: number; windowMs: number }) => void) | undefined;
+  private readonly onReset?: (() => void) | undefined;
+  private readonly onHalfOpen?: (() => void) | undefined;
 
   constructor(config: CircuitBreakerConfig) {
     if (config.threshold < 1) {

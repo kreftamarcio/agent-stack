@@ -70,7 +70,7 @@ export interface OpenAICompletionResponse {
 
 export class OpenAIProvider {
   private readonly apiKey: string;
-  private readonly organization?: string;
+  private readonly organization?: string | undefined;
   private readonly baseUrl: string;
   private readonly maxRetries: number;
   private readonly timeout: number;
@@ -140,7 +140,7 @@ export class OpenAIProvider {
 
     return {
       content: choice.message.content,
-      toolCalls: choice.message.tool_calls,
+      ...(choice.message.tool_calls ? { toolCalls: choice.message.tool_calls } : {}),
       usage: {
         promptTokens: response.usage.prompt_tokens,
         completionTokens: response.usage.completion_tokens,

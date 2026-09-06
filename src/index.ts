@@ -14,7 +14,7 @@ export const AgentStateSchema = z.object({
   sessionId: z.string().min(1),
   status: z.enum(["idle", "planning", "executing", "evaluating", "halted", "completed", "error"]),
   currentStep: z.number().int().nonnegative().default(0),
-  maxAttempts: z.number().int().positive().default(3),
+  maxAttempts: z.number().int().min(1).max(3).default(3),
   metadata: z.record(z.unknown()).default({}),
   timestamp: z.string().datetime().default(() => new Date().toISOString()),
 });

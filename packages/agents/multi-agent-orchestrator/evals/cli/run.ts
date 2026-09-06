@@ -25,8 +25,8 @@ import { randomUUID } from 'node:crypto';
 interface GoldenCase {
   id: string;
   input: Record<string, unknown>;
-  expected?: Record<string, unknown>;
-  tags?: string[];
+  expected?: Record<string, unknown> | undefined;
+  tags?: string[] | undefined;
 }
 
 interface CaseOutcome {

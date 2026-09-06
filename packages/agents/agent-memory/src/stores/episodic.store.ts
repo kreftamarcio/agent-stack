@@ -168,6 +168,17 @@ export class EpisodicStore {
   }
 
   /**
+   * Reinforce an episode by updating access count and recency.
+   */
+  touch(id: string): void {
+    const episode = this.episodes.find(e => e.id === id);
+    if (episode) {
+      episode.accessCount++;
+      episode.lastAccessed = Date.now();
+    }
+  }
+
+  /**
    * Consolidate old episodes: summarize groups and replace with compressed versions.
    * Mimics human memory consolidation during sleep.
    */
