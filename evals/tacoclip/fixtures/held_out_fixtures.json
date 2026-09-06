@@ -1,0 +1,20 @@
+{
+  "partition": "held_out",
+  "synthetic": true,
+  "provisional": true,
+  "fixtures": [
+    {
+      "id": "fix-held-01",
+      "event_group": "partial_entity_match",
+      "candidate": {
+        "title": "Debate regulatório no Congresso cita players do mercado digital",
+        "url": "https://congressoemfoco.exemplo.com.br/debate-digital",
+        "client_id": "cliente-tech",
+        "published_at": { "iso": "2026-09-06T15:00:00Z", "source": "agencia_camara", "precision": "exact" },
+        "channel": "RELATED"
+      },
+      "expected": "REVIEW",
+      "rationale": "Citação indireta sem confirmação no título principal."
+    }
+  ]
+}

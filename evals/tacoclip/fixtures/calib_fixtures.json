@@ -1,0 +1,20 @@
+{
+  "partition": "calib",
+  "synthetic": true,
+  "provisional": true,
+  "fixtures": [
+    {
+      "id": "fix-calib-01",
+      "event_group": "temporal_boundary",
+      "candidate": {
+        "title": "Balanço trimestral consolidado do setor de energia",
+        "url": "https://valor.exemplo.com.br/balanco-energia",
+        "client_id": "cliente-energia",
+        "published_at": { "iso": "2026-08-15T12:00:00Z", "source": "arquivo_historico", "precision": "month" },
+        "channel": "EARNED"
+      },
+      "expected": "REJECT",
+      "rationale": "Data fora do intervalo de monitoramento vigente."
+    }
+  ]
+}

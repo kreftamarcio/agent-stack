@@ -3,22 +3,41 @@ name: tacoclip
 description: Motor de inteligência editorial e clipping de mídia automatizado com classificação por canais canônicos (EARNED, SHARED, OWNED, AGENDA, BROADCAST, RELATED, UNMEASURED) e validação de fontes primárias.
 ---
 
-# Q1 Skill: TACOCLIP Master Engine
+# Q1 Skill: TACOCLIP Master Engine (v0.1.0)
 
-## 1. Visão Geral
-O **TACOCLIP** é a skill canônica do ecossistema Q1 para inteligência editorial, curadoria de imprensa e clipping analítico multimídia. Opera de forma determinística, garantindo que toda menção de mídia seja associada ao canal correto e fundamentada em fontes primárias auditadas.
+## 1. Acionamento Positivo & Negativo
+- **Acionamento Positivo:**
+  - `taskType`: `monitor_mentions` ou `locate_publications`.
+  - Payloads com `clippingBriefing: true` ou `tacoclip: true`.
+  - Classificação de canais de mídia (`EARNED`, `SHARED`, `OWNED`, `AGENDA`, `BROADCAST`, `RELATED`, `UNMEASURED`).
+  - Verificação de inclusão temporal com precisão e fonte auditada.
+  - Auditoria de alegações do tipo `FACT` vinculadas a `evidence_ref`.
+- **Acionamento Negativo (Lacuna Declarada no Catálogo):**
+  - Redação de press-releases.
+  - Pitching e envio para jornalistas.
+  - Publicação externa de matérias.
+  - Gestão de crise de imagem.
+  > *Nota de Roteamento Negativo:* Não há skill no catálogo para essas intenções. O `SkillsBridge` recusa o roteamento para o TACOCLIP e retorna status `routed: false` com motivo explícito.
 
-## 2. Taxonomia Canônica de Canais
-- **EARNED:** Mídia espontânea conquistada por mérito jornalístico ou cobertura espontânea.
-- **SHARED:** Amplificação em redes sociais, compartilhamento comunitário e difusão pública.
-- **OWNED:** Canais proprietários (portais oficiais, comunicados de imprensa, blogs corporativos).
-- **AGENDA:** Pautas antecipadas, coletivas programadas e eventos no calendário de imprensa.
-- **BROADCAST:** Transmissão em grande escala de rádio, TV e portais massivos de notícias.
-- **RELATED:** Notícias correlatas de setor, concorrentes e contexto regulatório.
-- **UNMEASURED:** Notícias ou menções cujo canal ainda não foi formalmente auditado ou classificado.
+## 2. Contratos de Entrada & Saída (Zod / TypeScript)
+- **Entrada:** `BriefingSchema` contendo `ScopeSchema` (`territory`, `channels`, `startDate`, `endDate`, `keywords`, `client_id`), `targetEntities`, `exclusionKeywords` e `guardrails`.
+- **Saída:** `ClippingReportSchema` com `totalItems`, `acceptedCount`, `reviewCount`, `rejectedCount`, array de `CandidateSchema` (união discriminada `candidate` | `validated`) e array de `MatchDecisionSchema`.
 
-## 3. Sub-Skills Integradas
-1. \`tacoclip-territorio\`: Delimitação geográfica e regras de veículos locais.
-2. \`tacoclip-apuracao\`: Checagem factual rigorosa e identificação de fonte primária.
-3. \`tacoclip-editor\`: Curação editorial, resumo executivo e decisões de publicação.
-4. \`tacoclip-eval\`: Avaliação quantitativa de alucinação e conformidade do clipping.
+## 3. Invariantes & Políticas de Segurança
+1. **SSRF Guard (`assertSafeFetchTarget`):** Bloqueio estrito de `localhost`, IPs privados RFC1918, links locais e metadados de cloud (`169.254.169.254`).
+2. **Grounding Factual Estrito:** Nenhuma alegação `FACT` é aceita sem `evidence_ref`.
+3. **Validação de Prova de Identidade:** Candidatos com status `validated` exigem `identity_proof` em todas as evidências.
+4. **Isolamento de Inquilino:** `client_id` do briefing, candidatos e evidências devem ser rigorosamente idênticos.
+5. **Reconciliação Matemática:** `acceptedCount + reviewCount + rejectedCount === totalItems`.
+
+## 4. Módulos Especializados Sob Demanda
+- `modules/territorio.md`: Delimitação geográfica e regras de veículos locais.
+- `modules/apuracao.md`: Apuração factual e checagem de fontes primárias.
+- `modules/editor.md`: Curadoria editorial, briefings e tom de voz.
+- `modules/avaliacao.md`: Avaliação contínua contra golden sets e medição de alucinação.
+
+## 5. Definition of Done (DoD)
+- Tipagem estrita TypeScript (`npm run typecheck` sem erros).
+- Cobertura de testes unitários em `src/tacoclip/*.test.ts` (100% verde).
+- Fixtures sintéticas particionadas em `evals/tacoclip/fixtures/`.
+- Registro formal no `skills/registry.json` com `status: "structurally-verified"` e `behaviorProven: false`.
