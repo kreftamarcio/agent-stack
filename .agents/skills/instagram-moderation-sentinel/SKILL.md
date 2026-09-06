@@ -19,3 +19,7 @@ Use this skill when the user asks to clean up comments, moderate toxic feedback,
 
 3. **Report Audit**:
    - Provide a clean summary table of scanned comments and hidden items without displaying toxic language verbatim to the user.
+
+## Contrato & Invariantes de Segurança
+- Contrato de Moderação: ocultação idempotente sem deleção permanente de evidências.
+- Invariante de Segurança: termos tóxicos nunca são expostos em logs limpos ou respostas ao usuário.

@@ -32,6 +32,8 @@ export const SkillDomainSchema = z.enum([
 export const SkillStatusSchema = z.enum([
   "unverified",
   "draft",
+  "structurally-verified",
+  "failing",
   "validated",
   "deprecated",
 ]);
@@ -47,8 +49,14 @@ export const SkillGuardrailsSchema = z
 
 export const SkillValidationSchema = z
   .object({
-    adversarialCases: z.number().int().min(0),
+    scope: z.string().optional(),
+    totalCases: z.number().int().min(0).optional(),
     passedCases: z.number().int().min(0),
+    failedCases: z.number().int().min(0).optional(),
+    notExecutedCases: z.number().int().min(0).optional(),
+    adversarialCases: z.number().int().min(0).optional(),
+    behaviorProven: z.boolean().optional(),
+    pendingBehaviorChecks: z.array(z.string()).optional(),
     lastRun: z.string().regex(ISO_UTC_PATTERN).nullable(),
   })
   .strict();
@@ -66,18 +74,25 @@ export const SkillManifestSchema = z
   })
   .strict()
   .superRefine((manifest, ctx) => {
-    if (manifest.validation.passedCases > manifest.validation.adversarialCases) {
+    const total =
+      manifest.validation.adversarialCases ??
+      manifest.validation.totalCases ??
+      manifest.validation.passedCases;
+    if (manifest.validation.passedCases > total) {
       ctx.addIssue({
         code: "custom",
         path: ["validation", "passedCases"],
-        message: "passedCases cannot exceed adversarialCases",
+        message: "passedCases cannot exceed adversarialCases/totalCases",
       });
     }
     if (manifest.status === "validated") {
+      const advCases =
+        manifest.validation.adversarialCases ?? manifest.validation.totalCases ?? 0;
       const fullPass =
-        manifest.validation.adversarialCases >= 1 &&
-        manifest.validation.passedCases === manifest.validation.adversarialCases &&
-        manifest.validation.lastRun !== null;
+        advCases >= 1 &&
+        manifest.validation.passedCases === advCases &&
+        manifest.validation.lastRun !== null &&
+        manifest.validation.behaviorProven !== false;
       if (!fullPass) {
         ctx.addIssue({
           code: "custom",

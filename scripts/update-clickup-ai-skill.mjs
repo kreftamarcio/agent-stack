@@ -57,7 +57,7 @@ Ao projetar ou executar código e fluxos agênticos:
 
 ---
 
-## 📚 4. ROTEAMENTO SEMÂNTICO DAS 46 SKILLS CANÔNICAS
+## 📚 4. ROTEAMENTO SEMÂNTICO DAS 47 SKILLS CANÔNICAS (100% ENDEREÇADAS)
 
 ### 🛡️ Família 1: Anti-Alucinação & Grounding (8 Skills)
 - \`anti-hallucination-adversarial-11\`: Checagem dos 11 atalhos adversariais antes de aprovar qualquer código.
@@ -76,7 +76,7 @@ Ao projetar ou executar código e fluxos agênticos:
 - \`prompt-injection-defense\`: Fuzzing e neutralização de injeções diretas e indiretas de prompt.
 - \`tool-use-guardrails\`: Sanitização de parâmetros de ferramentas, budgets e controle de execução.
 
-### 🧠 Família 3: Agentes de Fronteira, Loop & Grafos (8 Skills)
+### 🧠 Família 3: Agentes de Fronteira, Loop & Grafos (9 Skills)
 - \`frontier-agent-operating-principles\`: 10 princípios de operação de agentes, test runner como juiz factual supremo.
 - \`decision-algorithms-founders\`: Eliminação de Musk e Composição de Altman aplicados à engenharia.
 - \`brain-ensemble-maximizer\`: Júri de múltiplos modelos e roteamento por complexidade.
@@ -85,35 +85,42 @@ Ao projetar ou executar código e fluxos agênticos:
 - \`multi-agent-swarm-orchestrator\`: Coordenação de enxames de agentes com leilão de tarefas e handoffs determinísticos.
 - \`cognitive-verifier-tree\`: Árvore de pensamento com busca Monte Carlo Tree Search (MCTS).
 - \`adversarial-redteam-probe\`: Sonda contínua contra jailbreaks e evasões de fronteira.
+- \`recursive-subgoal-decomposer\`: Decomposição topológica em DAGs para raciocínio ultra-profundo e prevenção de ciclos.
 
-### 🎯 Família 4: Avaliação, Evals & Qualidade (6 Skills)
+### 🎯 Família 4: Avaliação, Evals & Qualidade (7 Skills)
 - \`agentic-coding-workflow\`: Protocolo canônico Anthropic/Boris Cherny (Explore -> Plan -> Code -> Commit).
 - \`code-review-estrito\`: Revisão técnica rigorosa de invariantes, concorrência, tipos e segurança.
 - \`review-de-arquitetura\`: Análise estrutural de grafos de agentes e desacoplamento de dependências.
 - \`eval-harness-golden\`: Baterias empíricas quantitativas sobre golden datasets versionados.
 - \`evals-de-prompt-e-rag\`: Medição empírica de precisão semântica de recuperação e conformidade de tokens.
 - \`llm-as-judge-calibrated\`: Avaliação via LLM com calibração contra viés de posição e prolixidade.
+- \`cross-model-consensus-judge\`: Júri calibrado multimodelo (Opus 5 / Fable 5.1 / Astra 6) com pontuação Elo e debate pairwise.
 
-### ⚡ Família 5: Extração, Auditoria & CI/CD (5 Skills)
+### ⚡ Família 5: Extração, Auditoria & CI/CD (6 Skills)
 - \`extracao-e-auditoria\`: Motor canônico ClickUp Brain com 17 módulos de diagnóstico (GitLab e GitHub).
 - \`self-healing-ci-remediation\`: Diagnóstico e auto-cura de pipelines CI/CD quebrados.
 - \`deterministic-self-healing-loop\`: Telemetria de runtime com rollback de mutações a nível de AST.
 - \`n8n-deterministic-workflow-guard\`: Automação determinística e idempotência no n8n.
 - \`n8n-mcp-agentic-bridge\`: Integração profunda de ferramentas MCP no n8n.
+- \`clickup-brain-dev-suite\`: Suite canônica de desenvolvimento agêntico ClickUp Brain sem alucinações de tarefas e campos.
 
-### 🌐 Família 6: Sistemas Distribuídos & Resiliência (3 Skills)
+### 🌐 Família 6: Sistemas Distribuídos, MLOps & Context Window (6 Skills)
 - \`distributed-rate-mesh\`: Rate limiting distribuído com Token Bucket e coerência global.
 - \`distributed-saga-resilience\`: Padrão Saga para transações de longa duração com compensação reversível.
 - \`semantic-memory-router\`: Roteamento semântico de memória de curto e longo prazo.
+- \`context-window-engineering\`: Engenharia de janelas de contexto com ancoragem determinística contra drift.
+- \`dynamic-context-pruner-v2\`: Poda semântica KV-cache guiada por atenção e defesa contra degradação de contexto.
+- \`mlops-feature-pipeline-guard\`: Governança de feature store online/offline com point-in-time correctness e detecção de drift.
 
-### 📱 Família 7: Automação Especializada Instagram (4 Skills)
+### 📱 Família 7: Automação Especializada Instagram (5 Skills)
 - \`instaantigravity-automation-engine\`: Motor ético de automação Meta Graph API.
 - \`instagram-analytics-advisor\`: Auditoria estratégica e analytics de engajamento.
 - \`instagram-creator-assistant\`: Redação, otimização e publicação de Reels e Carrosséis.
-- \`instagram-messaging-handler\` / \`instagram-moderation-sentinel\`: Atendimento de DMs e moderação em tempo real.
+- \`instagram-messaging-handler\`: Atendimento automatizado de DMs respeitando a janela de 24h da Meta.
+- \`instagram-moderation-sentinel\`: Moderação e ocultação em massa de spam e assédio em tempo real.
 
-### 🏛️ Família 8: Cânones Globais de Engenharia Publicados
-- \`global-engineering-canon\`: Cânones publicados mais citados do mundo:
+### 🏛️ Família 8: Cânones Globais de Engenharia Publicados (1 Skill)
+- \`global-engineering-canon\`: Cânones publicados mais citados do mundo integrados ao stack:
   - **Google SRE:** Error budgets, 4 golden signals, eliminação de toil, postmortem sem culpa.
   - **DORA / Accelerate:** As 4 métricas de elite (Deployment Frequency, Lead Time for Changes, MTTR, Change Failure Rate) e o aviso de Goodhart.
   - **Ousterhout:** A Philosophy of Software Design (complexidade como inimigo nº 1, módulos profundos, erros definidos fora de existência, design it twice).
@@ -159,7 +166,7 @@ Toda resposta gerada por esta skill deve seguir a estrutura:
 
 ## 📁 7. ARTEFATOS ANEXOS & BASE DE CONHECIMENTO VINCULADA
 Esta skill tem anexados diretamente os artefatos mestres do ecossistema:
-- \`clickup-brain-pack.md\` (202 KB com o código integral das 46 skills, 35 módulos e 8 personas).
+- \`clickup-brain-pack.md\` (202 KB com o código integral das 47 skills, 35 módulos e 8 personas).
 - \`registry.json\` (catálogo canônico com hashes e metadados).
 - \`MEMORY.md\` (memória de longo prazo canônica do Q1 Brain).
 - \`RELATORIO_AUTENTICACAO.md\` e \`LOOP_HARNESS_GRAFOS.md\`.
