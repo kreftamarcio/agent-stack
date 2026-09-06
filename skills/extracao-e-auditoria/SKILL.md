@@ -202,3 +202,88 @@ execution:
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de extracao-e-auditoria.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
+
+
+## 💻 Script Operacional: Validação Total & Auto-Cura Direto no Terminal GitLab / CI
+
+Para forçar a validação irrestrita de ponta a ponta ("direto no coração") com autocorreção automática de ambiente, sanitização de diretórios, autenticação multi-camada (SSH/Token), gates estritos (typecheck, tests, audit:security) e push com abertura de Merge Request no GitLab:
+
+### 1. Execução Rápida no Terminal
+```bash
+# Execução direta a partir da raiz do monorepo (local, GitLab Web IDE terminal ou runner)
+bash scripts/gitlab-terminal-audit-core.sh
+```
+
+### 2. Script Canônico de Auto-Cura & Validação Total
+```bash
+#!/usr/bin/env bash
+# ==============================================================================
+# Q1 AGENT STACK — MOTOR CANÔNICO DE AUDITORIA, AUTO-CURA E SINCRONIZAÇÃO GITLAB
+# Arquivo: scripts/gitlab-terminal-audit-core.sh
+# Finalidade: Execução direta no terminal do GitLab (Web IDE, CI Runner ou Local)
+# Invariantes: Autocorreção determinística, Zero-Interrupção, Fail-Closed
+# ==============================================================================
+set -euo pipefail
+
+readonly PROJECT_ID="86137903"
+readonly CANONICAL_GITLAB_PATH="test3701636/q1-agent-stack"
+readonly GITLAB_SSH_URL="git@gitlab.com:test3701636/q1-agent-stack.git"
+readonly GITLAB_HTTPS_URL="https://gitlab.com/test3701636/q1-agent-stack.git"
+readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
+
+# 1. Sanitização e autocorreção do ambiente de execução
+[ -d "q1-agent-stack/.git" ] && [ -d ".git" ] && rm -rf q1-agent-stack/
+git config --global --add safe.directory "$(pwd)" >/dev/null 2>&1 || true
+[ -z "$(git config user.name 2>/dev/null || true)" ] && git config user.name "Q1 Agent Stack Bot"
+[ -z "$(git config user.email 2>/dev/null || true)" ] && git config user.email "bot@q1digital.com.br"
+chmod +x scripts/*.sh scripts/*.py scripts/*.mjs 2>/dev/null || true
+
+# 2. Autenticação e remotes GitLab & GitHub
+git remote | grep -q "^gitlab$" || git remote add gitlab "$GITLAB_SSH_URL"
+git remote | grep -q "^origin$" || git remote add origin "$GITHUB_HTTPS_URL"
+
+if ! ssh -T -o StrictHostKeyChecking=accept-new -o BatchMode=yes -o ConnectTimeout=4 git@gitlab.com 2>&1 | grep -qi "welcome\|authenticated"; then
+  if [ -n "${GITLAB_TOKEN:-}" ]; then
+    git remote set-url gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/${CANONICAL_GITLAB_PATH}.git"
+  fi
+fi
+
+git fetch --all --prune --tags >/dev/null 2>&1 || true
+
+# 3. Dependências determinísticas
+[ ! -d "node_modules" ] && (npm ci || npm install)
+
+# 4. Quality Gate (typecheck)
+npm run typecheck
+
+# 5. Test Gate (bateria completa de testes)
+npm test
+
+# 6. Security Gate (npm audit)
+npm run audit:security
+
+# 7. Sincronização do espelho .agents/ & Teste de Deriva
+node scripts/sync-skills-antigravity.mjs
+python3 scripts/consolidate.py --manifest-only
+
+if [ -n "$(git status --porcelain .agents/ PACKAGES_MANIFEST.md skills/registry.json 2>/dev/null)" ]; then
+  git add .agents/ PACKAGES_MANIFEST.md skills/registry.json
+  git commit -m "chore(agents): sincronização determinística do espelho .agents e manifestos"
+fi
+
+node scripts/sync-skills-antigravity.mjs
+git diff --exit-code .agents/ || { echo "[FATAL] Deriva detectada no espelho .agents/."; exit 1; }
+
+# 8. Publicação com Push Options nativas do GitLab
+CURRENT_BRANCH=$(git rev-parse --abbrev-ref HEAD)
+if [ "$CURRENT_BRANCH" = "main" ]; then
+  git push gitlab main || true
+  git push origin main || true
+else
+  git push gitlab "${CURRENT_BRANCH}"     -o merge_request.create     -o merge_request.target=main     -o merge_request.title="chore(${CURRENT_BRANCH}): sincronização e validação total pós-auditoria"     -o merge_request.description="Validação total via terminal GitLab. Quality, test, audit e drift gates verdes." || true
+  git push origin "${CURRENT_BRANCH}" 2>/dev/null || true
+fi
+
+echo "✅ AUDITORIA CONCLUÍDA — 100% DOS GATES VÁLIDOS."
+```
+
