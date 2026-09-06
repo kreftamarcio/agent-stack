@@ -1,6 +1,6 @@
 # GitLab Duo — Diretrizes de Operação Autônoma (100% Full Access)
 
-Este repositório (`Q1digital/q1-agent-stack`) autoriza explicitamente a execução autônoma irrestrita pelo **GitLab Duo** (Duo Chat, Duo Workflow, Duo Code Review e Duo CLI).
+Este repositório (`test3701636/q1-agent-stack`) autoriza explicitamente a execução autônoma irrestrita pelo **GitLab Duo** (Duo Chat, Duo Workflow, Duo Code Review e Duo CLI).
 
 ## 1. Autorização e Modo Zero-Interrupção
 - **Acesso Total Concedido:** O GitLab Duo possui 100% de autorização para ler, criar, modificar arquivos, rodar testes, abrir issues, submeter merge requests e executar ferramentas MCP sem interrupções manuais.
@@ -22,5 +22,5 @@ Toda contribuição ou modificação gerada pelo GitLab Duo deve seguir:
 - **Grupos Integrados:**
   - `test3701636` (ID `141543415`, https://gitlab.com/test3701636) com permissão Maintainer (40).
   - `Q1` (`q1570030`, ID `137964979`, https://gitlab.com/groups/q1570030) com permissão Maintainer (40).
-- **Projeto Primário:** `Q1digital/q1-agent-stack` (ID `86137903`).
+- **Projeto Primário:** `test3701636/q1-agent-stack` (ID `86137903`).
 - **Sessões Duo Chat Autorizadas:** Threads `7023889` e `7024284` possuem delegação de autoridade total sob as diretrizes de governança autônoma do Q1 Agent Stack.

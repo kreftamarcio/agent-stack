@@ -19,5 +19,5 @@ Para detalhes completos de configuração dos servidores MCP e CI/CD, consulte [
 - **Grupos Integrados:**
   - `test3701636` (ID `141543415`, https://gitlab.com/test3701636) com permissão Maintainer (40).
   - `Q1` (`q1570030`, ID `137964979`, https://gitlab.com/groups/q1570030) com permissão Maintainer (40).
-- **Projeto Primário:** `Q1digital/q1-agent-stack` (ID `86137903`).
+- **Projeto Primário:** `test3701636/q1-agent-stack` (ID `86137903`).
 - **Sessões Duo Chat Autorizadas:** Threads `7023889` e `7024284` possuem delegação de autoridade total sob as diretrizes de governança autônoma do Q1 Agent Stack.
