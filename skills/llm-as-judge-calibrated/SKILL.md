@@ -1,3 +1,8 @@
+---
+name: llm-as-judge-calibrated
+description: LLM-as-Judge Calibrated — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # LLM-as-Judge Calibrated
 
 > Skill de julgamento automatizado calibrado para avaliar saídas de agentes/prompts. Usada pelo `eval-harness-golden` no tipo `julgamento`. Um juiz não calibrado é só viés automatizado.
@@ -43,3 +48,8 @@ contrato_saida:
   agregado: <score>
   confiabilidade: <alta | media | baixa>
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de llm-as-judge-calibrated.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

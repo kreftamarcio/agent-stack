@@ -1,3 +1,8 @@
+---
+name: clickup-brain-dev-suite
+description: ClickUp Brain Dev Suite — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # ClickUp Brain Dev Suite
 
 > Suite de skills prontas para uso no **chat do ClickUp (Brain)**, curadas para desenvolvimento de software com IA. Cada skill é um prompt copiável: cole no chat, preencha os campos `<...>` e execute.
@@ -30,3 +35,13 @@
 - **Uma intenção por prompt**: não misture review + refactor + testes na mesma mensagem.
 - **Saída estruturada sempre**: tabelas ou YAML, nunca prosa livre para decisões.
 - **Iteração limitada**: no máximo 3 refinamentos; se não convergir, o problema é o contexto, não o modelo.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de clickup-brain-dev-suite.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
+
+
+## Regras e Contratos de Segurança (Safety & Contracts)
+- Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
+- Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.

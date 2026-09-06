@@ -1,3 +1,8 @@
+---
+name: eval-harness-golden
+description: Eval Harness Golden — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Eval Harness Golden
 
 > Skill de avaliação sistemática de agentes/prompts com golden datasets. Generaliza o padrão `evals/golden` do `multi-agent-orchestrator` para todo o stack. Sem eval, toda melhoria é anedota.
@@ -44,3 +49,8 @@ contrato_saida:
   gate_regressao: <aprovado | reprovado>
   decisao: <adotar | descartar | investigar>
 ```
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de eval-harness-golden.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
