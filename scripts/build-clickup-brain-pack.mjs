@@ -41,6 +41,7 @@ if (existsSync(registryPath)) {
     id: s.id,
     domain: s.domain,
     status: s.status,
+    path: s.path,
   }));
 } else {
   skills = readdirSync(SKILLS_SRC, { withFileTypes: true })
@@ -58,8 +59,9 @@ let includedPersonas = 0;
 
 // --- Skills + módulos ---
 for (const skill of skills) {
-  const skillDir = join(SKILLS_SRC, skill.id);
-  const skillFile = join(skillDir, "SKILL.md");
+  const skillFile = skill.path ? join(process.cwd(), skill.path) : join(SKILLS_SRC, skill.id, "SKILL.md");
+  const skillDir = skill.path ? join(process.cwd(), skill.path.replace(/\/[^/]+$/, "")) : join(SKILLS_SRC, skill.id);
+  
   if (!existsSync(skillFile)) {
     console.warn(`[pack] aviso: ${skillFile} não encontrado; pulando.`);
     continue;
