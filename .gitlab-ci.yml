@@ -47,8 +47,19 @@ unit_tests:
     - npm test
 
 audit_security:
-  extends: .node_job
   stage: security
+  image: node:22
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  variables:
+    npm_config_cache: "$CI_PROJECT_DIR/.npm"
+  before_script:
+    - node --version && npm --version
+    - npm install --prefer-offline --no-audit
   script:
     - npm run audit:security
   allow_failure: true
