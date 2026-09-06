@@ -80,17 +80,50 @@ describe("SkillManifestSchema", () => {
     );
   });
 
-  it("accepts 'validated' status only with a full pass and lastRun", () => {
+  it("accepts 'validated' status only with a full pass, behaviorProven and lastRun", () => {
     const parsed = SkillManifestSchema.parse({
       ...validManifest,
       status: "validated",
       validation: {
         adversarialCases: 5,
         passedCases: 5,
+        notExecutedCases: 0,
+        pendingBehaviorChecks: [],
+        behaviorProven: true,
         lastRun: "2026-09-06T00:00:00Z",
       },
     });
     assert.equal(parsed.status, "validated");
+  });
+
+  it("rejects 'validated' when behaviorProven is not explicitly true (anti circular approval)", () => {
+    assert.throws(() =>
+      SkillManifestSchema.parse({
+        ...validManifest,
+        status: "validated",
+        validation: {
+          adversarialCases: 5,
+          passedCases: 5,
+          lastRun: "2026-09-06T00:00:00Z",
+        },
+      }),
+    );
+  });
+
+  it("rejects 'validated' with pending behavior checks", () => {
+    assert.throws(() =>
+      SkillManifestSchema.parse({
+        ...validManifest,
+        status: "validated",
+        validation: {
+          adversarialCases: 5,
+          passedCases: 5,
+          behaviorProven: true,
+          pendingBehaviorChecks: ["real-run"],
+          lastRun: "2026-09-06T00:00:00Z",
+        },
+      }),
+    );
   });
 });
 
