@@ -58,6 +58,25 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`clickup-brain-dev-suite`](skills/clickup-brain-dev-suite/SKILL.md) | Suíte de desenvolvimento integrada ao ClickUp Brain (specs, RCA, testes de risco). | `clickup-mcp`, `task-decomposer` |
 | [`extracao-e-auditoria`](skills/extracao-e-auditoria/SKILL.md) | Extração profunda de repositórios e auditoria estática em 5 gates sincronizada com o ClickUp Brain. | `audit-chain`, `github-clickup-auto-healer` |
 
+### 6. 🚀 Frontier Elite (Supra-Frontier Reasoning & Neuro-Symbolic Governance)
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`cognitive-verifier-tree`](skills/cognitive-verifier-tree/SKILL.md) | Raciocínio Tree-of-Thought (ToT) neuro-simbólico com Monte Carlo Tree Search (MCTS) e ancoragem formal. | `task-decomposer`, `agent-runtime` |
+| [`adversarial-redteam-probe`](skills/adversarial-redteam-probe/SKILL.md) | Fuzzing adversarial autônomo, defesa contra jailbreak multi-turno e sanitização zero-trust. | `agent-supply-chain-firewall`, `input-sanitizer` |
+| [`recursive-subgoal-decomposer`](skills/recursive-subgoal-decomposer/SKILL.md) | Decomposição topológica em DAG com verificação formal de aciclicidade (Kahn) e orçamento atômico. | `task-decomposer`, `pipeline-orchestrator` |
+| [`dynamic-context-pruner-v2`](skills/dynamic-context-pruner-v2/SKILL.md) | Poda semântica de KV-cache guiada por densidade de informação e proteção anti-deriva. | `context-window-optimizer`, `chunk-optimizer` |
+| [`deterministic-self-healing-loop`](skills/deterministic-self-healing-loop/SKILL.md) | Auto-remediação em runtime com análise em nível de AST, rollback cirúrgico e circuit breaker (max 3). | `github-clickup-auto-healer`, `debugger` |
+| [`cross-model-consensus-judge`](skills/cross-model-consensus-judge/SKILL.md) | Tribunal multi-modelo calibrado (síntese Opus 5 / Fable 5.1 / Astra 6) com arbitragem cega e veto formal. | `agent-evaluator`, `model-monitor` |
+
+### 7. 📸 Instagram Pro Suite (Plataforma & Automação)
+| Skill | Descrição / Diretriz | Pacotes Relacionados |
+|---|---|---|
+| [`instagram-analytics-advisor`](packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-analytics-advisor/SKILL.md) | Consultoria e inteligência preditiva de engajamento via Meta Graph API. | `instaantigravity` |
+| [`instagram-creator-assistant`](packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-creator-assistant/SKILL.md) | Assistência criativa multivariada e roteirização orientada a retenção. | `instaantigravity` |
+| [`instagram-messaging-handler`](packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-messaging-handler/SKILL.md) | Roteador e processador determinístico de mensagens e DMs. | `instaantigravity` |
+| [`instagram-moderation-sentinel`](packages/plugins/instaantigravity/.agents/plugins/instagram-pro/skills/instagram-moderation-sentinel/SKILL.md) | Sentinela de moderação e triagem ética de comentários em tempo real. | `instaantigravity` |
+
 ---
 
-**Total de Skills Auditadas:** 32
+**Total de Skills Canônicas:** 42 (12 Validadas, 23 Em Avaliação, 7 Rascunhos)
+

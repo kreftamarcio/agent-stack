@@ -1,3 +1,8 @@
+---
+name: frontier-agent-operating-principles
+description: Frontier Agent Operating Principles — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Frontier Agent Operating Principles
 
 > Skill destilada de comportamento **observado e verificável** de agentes de fronteira operando neste próprio repositório (MRs !1–!13, incidente e recuperação de 2026-09-06). Proveniência real: cada princípio cita a evidência no histórico do projeto. Nenhuma proveniência fabricada.
@@ -49,3 +54,8 @@ contrato_saida:
 
 ## Nota de registro
 Após o merge, adicionar esta skill ao `skills/registry.json` (status `draft`) e re-executar `node scripts/sync-skills-antigravity.mjs` para propagar ao Antigravity e ao pack do ClickUp Brain.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de frontier-agent-operating-principles.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

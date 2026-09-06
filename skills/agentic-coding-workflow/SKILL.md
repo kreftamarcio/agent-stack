@@ -1,3 +1,8 @@
+---
+name: agentic-coding-workflow
+description: Agentic Coding Workflow — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+---
+
 # Agentic Coding Workflow
 
 > Codificação das práticas de codificação agêntica **publicadas pela Anthropic** (Boris Cherny, criador do Claude Code) [forte-evidência — verificar na fonte: blog de engenharia da Anthropic, "Claude Code: Best practices for agentic coding"]. Adaptadas ao Q1 Agent Stack e prontas para o ClickUp Brain e o Antigravity. Fecha a cobertura: 8 das 10 práticas já existiam como skills do stack; esta formaliza o workflow completo.
@@ -64,3 +69,8 @@ contrato_saida:
 
 ## Nota de registro
 Após o merge: adicionar ao `skills/registry.json` (status `draft`) e rodar `node scripts/sync-skills-antigravity.mjs` — a skill entra no `.agents/skills/` (Antigravity) e no pack do ClickUp Brain automaticamente.
+
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de agentic-coding-workflow.
+- Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

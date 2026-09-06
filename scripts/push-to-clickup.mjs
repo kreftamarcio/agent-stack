@@ -1,88 +1,49 @@
-import { spawn } from 'child_process';
 import fs from 'fs';
-import readline from 'readline';
 
 const content = fs.readFileSync('dist/clickup-brain-pack.md', 'utf-8');
-const chunks = content.match(/[\s\S]{1,8000}/g) || []; // chunks of 8k characters
+const chunks = content.match(/[\s\S]{1,8000}/g) || [];
 
 console.log(`Will update ClickUp in ${chunks.length} chunks.`);
 
-const mcp = spawn('/home/marcio/.local/bin/npx', ['-y', 'mcp-remote', 'https://mcp.clickup.com/mcp'], {
-    env: { ...process.env, MCP_REMOTE_CONFIG_DIR: '/home/marcio/.mcp-auth-clickup-fresh' }
-});
+const API_KEY = "***REMOVED***";
+const WORKSPACE_ID = "90182843468";
+const DOC_ID = "2kzn1z2c-2938";
+const PAGE_ID = "2kzn1z2c-1698";
 
-const rl = readline.createInterface({ input: mcp.stdout });
-let currentChunk = 0;
+async function pushChunks() {
+    for (let i = 0; i < chunks.length; i++) {
+        const chunk = chunks[i];
+        const isFirst = i === 0;
+        
+        console.log(`Sending chunk ${i + 1}/${chunks.length}, mode: ${isFirst ? 'replace' : 'append'}`);
+        
+        const payload = {
+            content: chunk,
+            content_edit_mode: isFirst ? "replace" : "append",
+            content_format: "text/md"
+        };
 
-mcp.stdin.write(JSON.stringify({
-    jsonrpc: "2.0",
-    id: 1,
-    method: "initialize",
-    params: { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "1.0.0" } }
-}) + '\n');
+        const response = await fetch(`https://api.clickup.com/api/v3/workspaces/${WORKSPACE_ID}/docs/${DOC_ID}/pages/${PAGE_ID}`, {
+            method: 'PUT',
+            headers: {
+                'Authorization': API_KEY,
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        });
 
-mcp.stderr.on('data', (d) => {
-    // console.error(`MCP STDERR: ${d}`);
-});
-
-rl.on('line', (line) => {
-    try {
-        const msg = JSON.parse(line);
-        if (msg.id === 1) {
-            mcp.stdin.write(JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" }) + '\n');
-            sendChunk();
-        } else if (msg.id > 1) {
-            console.log(`Chunk ${msg.id - 1} sent. Response:`, JSON.stringify(msg).substring(0, 200));
-            if (msg.result?.isError) {
-                console.error("Error updating clickup", msg.result.content);
-                retryCount++;
-                if (retryCount <= 5) {
-                    console.log(`Retrying chunk... attempt ${retryCount}`);
-                    currentChunk--; // retry the same chunk
-                    setTimeout(sendChunk, 2000);
-                } else {
-                    console.error("Max retries reached.");
-                    process.exit(1);
-                }
-                return;
-            }
-            
-            // success, reset retry and continue
-            retryCount = 0;
-            if (currentChunk < chunks.length) {
-                sendChunk();
-            } else {
-                console.log("Finished updating document.");
-                process.exit(0);
-            }
+        if (!response.ok) {
+            const error = await response.text();
+            console.error(`Failed to send chunk ${i + 1}. Status: ${response.status} ${response.statusText}`, error);
+            process.exit(1);
         }
-    } catch (e) {
-        console.error("Parse error:", e, line);
+        
+        console.log(`Chunk ${i + 1} successfully pushed.`);
+        // Sleep for 1.5 seconds to respect rate limits
+        await new Promise(r => setTimeout(r, 1500));
     }
-});
-
-let retryCount = 0;
-
-function sendChunk() {
-    const chunk = chunks[currentChunk];
-    const isFirst = currentChunk === 0;
-    currentChunk++;
     
-    console.log(`Sending chunk ${currentChunk}/${chunks.length}, mode: ${isFirst ? 'replace' : 'append'}`);
-    
-    const payload = {
-        jsonrpc: "2.0",
-        id: currentChunk + 1,
-        method: "tools/call",
-        params: {
-            name: "clickup_update_document_page",
-            arguments: {
-                document_id: "2kzn1z2c-2938",
-                page_id: "2kzn1z2c-1698",
-                content: chunk,
-                content_edit_mode: isFirst ? "replace" : "append"
-            }
-        }
-    };
-    mcp.stdin.write(JSON.stringify(payload) + '\n');
+    console.log("✅ All skills successfully pushed to ClickUp Brain!");
 }
+
+pushChunks().catch(console.error);

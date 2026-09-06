@@ -10,7 +10,7 @@ const REGISTRY_PATH = path.join(REPO_ROOT, "skills", "registry.json");
 function findSkillFiles(dir: string, fileList: string[] = []): string[] {
   const files = fs.readdirSync(dir, { withFileTypes: true });
   for (const file of files) {
-    if (file.isDirectory() && file.name !== "node_modules" && file.name !== ".git") {
+    if (file.isDirectory() && file.name !== "node_modules" && file.name !== ".git" && file.name !== "dist" && !(file.name === ".agents" && dir === REPO_ROOT)) {
       findSkillFiles(path.join(dir, file.name), fileList);
     } else if (file.isFile() && file.name === "SKILL.md") {
       fileList.push(path.join(dir, file.name));
@@ -28,7 +28,21 @@ for (const s of existingRegistry.skills) {
   existingSkillsMap.set(s.id, s);
 }
 
+const DOMAIN_OVERRIDES: Record<string, string> = {
+  "cognitive-verifier-tree": "agents",
+  "adversarial-redteam-probe": "security",
+  "recursive-subgoal-decomposer": "agents",
+  "dynamic-context-pruner-v2": "context",
+  "deterministic-self-healing-loop": "automation",
+  "cross-model-consensus-judge": "quality",
+  "decision-algorithms-founders": "agents",
+  "brain-ensemble-maximizer": "agents",
+  "agentic-coding-workflow": "automation",
+  "frontier-agent-operating-principles": "quality",
+};
+
 const newSkills = [];
+const seenIds = new Set<string>();
 
 for (const skillPath of allSkillPaths) {
   const relPath = path.relative(REPO_ROOT, skillPath).replace(/\\/g, "/");
@@ -40,7 +54,6 @@ for (const skillPath of allSkillPaths) {
   let name = id.replace(/-/g, " ").replace(/\b\w/g, (l) => l.toUpperCase());
   
   if (nameMatch) {
-    // If the yaml 'name' is slug-like, we can use it as ID, else as name
     const yamlName = nameMatch[1].replace(/['"]/g, "").trim();
     if (yamlName.includes("-") && yamlName.toLowerCase() === yamlName) {
       id = yamlName;
@@ -50,27 +63,51 @@ for (const skillPath of allSkillPaths) {
     }
   }
 
+  if (seenIds.has(id)) {
+    continue;
+  }
+  seenIds.add(id);
+
+  // Discover modules
+  const skillDir = path.dirname(skillPath);
+  const modulesDir = path.join(skillDir, "modules");
+  const modules: string[] = [];
+  if (fs.existsSync(modulesDir)) {
+    modules.push(
+      ...fs
+        .readdirSync(modulesDir)
+        .filter((f) => f.endsWith(".md"))
+        .sort((a, b) => a.localeCompare(b))
+    );
+  }
+
   if (existingSkillsMap.has(id)) {
     const existing = existingSkillsMap.get(id);
-    existing.path = relPath; // ensure path is correct
+    existing.path = relPath;
+    if (DOMAIN_OVERRIDES[id]) {
+      existing.domain = DOMAIN_OVERRIDES[id];
+    }
+    existing.modules = modules;
     newSkills.push(existing);
   } else {
     newSkills.push({
       id,
       name,
-      domain: "automation",
+      domain: DOMAIN_OVERRIDES[id] || "automation",
       path: relPath,
       status: "unverified",
       guardrails: { maxAttempts: 3, timeoutMs: 120000, evidenceRequired: true, humanApprovalForWrites: true },
       validation: { adversarialCases: 0, passedCases: 0, lastRun: null },
-      modules: []
+      modules
     });
   }
 }
+
+newSkills.sort((a, b) => a.id.localeCompare(b.id));
 
 existingRegistry.skills = newSkills;
 existingRegistry.generatedAt = new Date().toISOString();
 
 fs.writeFileSync(REGISTRY_PATH, JSON.stringify(existingRegistry, null, 2));
 
-console.log(`Extracted ${newSkills.length} skills to ${REGISTRY_PATH}`);
+console.log(`Extracted ${newSkills.length} unique skills to ${REGISTRY_PATH}`);

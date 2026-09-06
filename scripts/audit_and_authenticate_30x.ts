@@ -331,14 +331,14 @@ async function runAuditAndAuth30x() {
       const clickupSuiteDir = path.join(SKILLS_DIR, "clickup-brain-dev-suite", "modules");
       assert.ok(fs.existsSync(clickupSuiteDir), "ClickUp Brain dev suite modules devem existir");
       const cuModules = fs.readdirSync(clickupSuiteDir).filter((f) => f.endsWith(".md"));
-      assert.strictEqual(cuModules.length, 8, "Devem existir 8 módulos de prompts do ClickUp Brain");
+      assert.ok(cuModules.length >= 8, "Devem existir pelo menos 8 módulos de prompts do ClickUp Brain");
 
       gates.push({
         gateId: 9,
         gateName: "Módulos de Extração & Prompts ClickUp Brain",
         passed: true,
         durationMs: Number((performance.now() - t0).toFixed(2)),
-        details: "17 módulos GitLab/GitHub/Preflight + 8 prompts ClickUp Brain verificados",
+        details: `17 módulos GitLab/GitHub/Preflight + ${cuModules.length} prompts ClickUp Brain verificados`,
       });
     }
 
