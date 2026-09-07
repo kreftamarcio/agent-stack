@@ -10,5 +10,11 @@ Medir empiricamente se as menções coletadas são reais, se os canais foram atr
 
 ## 2. Invariantes
 1. Golden dataset com casos de teste positivos e controles negativos.
-2. Taxa livre de alucinação calculada com fórmula matemática estrita (\`hallucinationFreeRate\`).
+2. Taxa livre de alucinação (`hallucinationFreeRate`) com definição operacional estrita:
+   - **Unidade de avaliação:** alegação atômica (`AtomicClaim`) emitida em itens aceitos do relatório.
+   - **Numerador:** alegações cujo `evidence_ref` aponta para evidência registrada que sustenta o enunciado.
+   - **Denominador:** total de alegações factuais (`FACT` e `STATISTIC`) emitidas nos itens aceitos. Não misturar claims e ocorrências no mesmo denominador.
+   - **Abstenção:** não conta como acerto factual; é medida à parte como cobertura de resposta (abstenção correta vs excessiva).
+   - **Denominador zero:** resulta em `N/A`, nunca em 100%.
+   - **Publicação:** sempre acompanhada da cobertura de resposta e das limitações do corpus avaliado.
 3. Relatório com distribuição transparente de todos os canais de mídia.

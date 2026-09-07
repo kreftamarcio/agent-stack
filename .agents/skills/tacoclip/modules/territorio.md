@@ -15,3 +15,4 @@ Toda definição territorial deve satisfazer o `ScopeSchema` em `src/tacoclip/co
 1. **Preservação de Jurisdição:** Veículos regionais de imprensa têm precedência na apuração local sobre agregadores nacionais.
 2. **Proibição de Inferência Espúria:** Se o texto da matéria não mencionar a localidade ou a entidade regional explicitamente, a matéria NÃO pode ser classificada como pertencente ao território por presunção de IP ou autor.
 3. **Exclusões Geográficas Ativas:** Menções ocorridas em municípios homônimos de outros estados (ex.: "Nova York do Maranhão" vs "New York") devem ser filtradas na fase de escopo.
+4. **Território Ausente Permanece Desconhecido:** Quando a localidade não puder ser determinada com evidência, o item mantém território desconhecido com motivo registrado. É proibido preencher por padrão como "Nacional" ou global. Sede do veículo, local do evento, vínculo do cliente e audiência comprovada são dimensões distintas e não intercambiáveis.

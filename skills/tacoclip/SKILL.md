@@ -17,7 +17,7 @@ description: Motor de inteligência editorial e clipping de mídia automatizado 
   - Pitching e envio para jornalistas.
   - Publicação externa de matérias.
   - Gestão de crise de imagem.
-  > *Nota de Roteamento Negativo:* Não há skill no catálogo para essas intenções. O `SkillsBridge` recusa o roteamento para o TACOCLIP e retorna status `routed: false` com motivo explícito.
+  > *Nota de Roteamento Negativo:* Não há skill no catálogo para essas intenções. O `SkillsBridge` não adiciona o TACOCLIP ao conjunto roteado e registra o motivo em `inputPayload._negativeRoutingReason`. O retorno `routed: true` indica apenas que o roteamento foi executado; ele não aprova política nem inclui a skill recusada.
 
 ## 2. Contratos de Entrada & Saída (Zod / TypeScript)
 - **Entrada:** `BriefingSchema` contendo `ScopeSchema` (`territory`, `channels`, `startDate`, `endDate`, `keywords`, `client_id`), `targetEntities`, `exclusionKeywords` e `guardrails`.
