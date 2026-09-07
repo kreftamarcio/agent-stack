@@ -128,7 +128,9 @@ fi
 echo ""
 echo "── Step 9/9: Installing Loop Architecture + Harness Skills ──"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-if [ -f "$SCRIPT_DIR/install-loop-harness.sh" ]; then
+if [ -f "$SCRIPT_DIR/scripts/install-loop-harness.sh" ]; then
+  bash "$SCRIPT_DIR/scripts/install-loop-harness.sh"
+elif [ -f "$SCRIPT_DIR/install-loop-harness.sh" ]; then
   bash "$SCRIPT_DIR/install-loop-harness.sh"
 else
   warn "install-loop-harness.sh not found. Run it separately."
