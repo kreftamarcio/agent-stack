@@ -67,4 +67,4 @@ Ver `VERCEL_SKILLS.md` e `./install-vercel.sh`.
 ---
 
 ## Memória Canônica do Q1 Agent Stack
-Consulte sempre `MEMORY.md` para a topologia completa de 46 skills, 8 personas, os 10 princípios de fronteira e o protocolo de sincronização com o ClickUp Brain.
+Consulte sempre `MEMORY.md` para a topologia completa de 59 skills, as personas, os 10 princípios de fronteira e o protocolo de sincronização com o ClickUp Brain.
