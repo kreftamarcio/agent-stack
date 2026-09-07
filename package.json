@@ -2,6 +2,7 @@
   "name": "@q1digital/q1-agent-stack",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Infraestrutura corporativa de agentes aut\u00f4nomos, MCP servers, skills auditadas e pacotes unificados da Q1 Digital",
   "type": "module",
   "workspaces": [
