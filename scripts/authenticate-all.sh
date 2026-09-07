@@ -188,7 +188,11 @@ ORPHAN_AUDIT=$(node -e "
   const regData = JSON.parse(fs.readFileSync('./skills/registry.json', 'utf8'));
   const skills = Array.isArray(regData) ? regData : regData.skills;
   const regIds = new Set(skills.map(s => s.id));
-  const diskIds = new Set(fs.readdirSync('./skills').filter(d => fs.statSync('./skills/' + d).isDirectory()));
+  const moduleDirs = fs.existsSync('./skills/q1-agent-stack/modules')
+    ? fs.readdirSync('./skills/q1-agent-stack/modules').filter(d => fs.statSync('./skills/q1-agent-stack/modules/' + d).isDirectory())
+    : [];
+  const topDirs = fs.readdirSync('./skills').filter(d => fs.statSync('./skills/' + d).isDirectory());
+  const diskIds = new Set([...topDirs, ...moduleDirs]);
   const inRegNotDisk = [...regIds].filter(x => !diskIds.has(x));
   const inDiskNotReg = [...diskIds].filter(x => !regIds.has(x));
   if (inRegNotDisk.length === 0 && inDiskNotReg.length === 0) {

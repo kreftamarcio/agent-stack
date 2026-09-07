@@ -15,7 +15,8 @@
     "audit:security": "npm audit --audit-level=high",
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all",
-    "auto-update": "node scripts/run-autonomous-update.mjs"
+    "auto-update": "node scripts/run-autonomous-update.mjs",
+    "validate:webhooks": "npx tsx scripts/validate-clickup-gitlab-webhooks.ts"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
