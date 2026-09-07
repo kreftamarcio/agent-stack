@@ -5,7 +5,7 @@ if (!API_KEY) {
   console.warn("⚠️ CLICKUP_API_KEY não configurada no ambiente. Pulando sincronização remota.");
   process.exit(0);
 }
-const TASK_ID = "86eyu6bvj";
+const TASK_ID = "z9c630jzba";
 
 const masterPrompt = `# 🧠 Q1 AGENT STACK — SKILL MESTRE CANÔNICA DO CLICKUP BRAIN
 

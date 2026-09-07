@@ -23,7 +23,7 @@ import {
 import { join } from "node:path";
 
 const SKILLS_SRC = "skills";
-const AGENTS_SRC = "agents";
+const AGENTS_SRC = existsSync(".agents/personas") ? ".agents/personas" : (existsSync("agents") ? "agents" : ".agents/personas");
 const OUT_DIR = "dist";
 const OUT_FILE = join(OUT_DIR, "clickup-brain-pack.md");
 
