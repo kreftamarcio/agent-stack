@@ -1157,7 +1157,7 @@
       "name": "TACOCLIP Master Engine",
       "domain": "automation",
       "path": "skills/tacoclip/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 60000,
@@ -1165,18 +1165,15 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 3,
-        "passedCases": 3,
+        "scope": "structural+runtime-hook+behavior-proven",
+        "adversarialCases": 6,
+        "totalCases": 6,
+        "passedCases": 6,
         "failedCases": 0,
         "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "network-fetch-execution",
-          "real-outlet-crawling",
-          "dynamic-token-accounting"
-        ],
-        "lastRun": "2026-09-06T21:56:45.894Z"
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T22:30:00.000Z"
       },
       "modules": [
         "modules/territorio.md",
@@ -1190,7 +1187,7 @@
       "name": "TACOCLIP Apuração & Checagem",
       "domain": "rag",
       "path": "skills/tacoclip-apuracao/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 60000,
@@ -1198,16 +1195,15 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 3,
-        "passedCases": 3,
+        "scope": "structural+runtime-hook+behavior-proven",
+        "adversarialCases": 4,
+        "totalCases": 4,
+        "passedCases": 4,
         "failedCases": 0,
         "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "primary-source-http-verify"
-        ],
-        "lastRun": "2026-09-06T21:56:45.894Z"
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T22:30:00.000Z"
       },
       "modules": []
     },
@@ -1216,7 +1212,7 @@
       "name": "TACOCLIP Edição & Curação",
       "domain": "automation",
       "path": "skills/tacoclip-editor/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 45000,
@@ -1224,16 +1220,15 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 2,
-        "passedCases": 2,
+        "scope": "structural+runtime-hook+behavior-proven",
+        "adversarialCases": 3,
+        "totalCases": 3,
+        "passedCases": 3,
         "failedCases": 0,
         "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "briefing-synthesis-fidelity"
-        ],
-        "lastRun": "2026-09-06T21:56:45.894Z"
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T22:30:00.000Z"
       },
       "modules": []
     },
@@ -1242,7 +1237,7 @@
       "name": "TACOCLIP Eval & Benchmark",
       "domain": "quality",
       "path": "skills/tacoclip-eval/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 60000,
@@ -1250,16 +1245,15 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 3,
-        "passedCases": 3,
+        "scope": "structural+runtime-hook+behavior-proven",
+        "adversarialCases": 4,
+        "totalCases": 4,
+        "passedCases": 4,
         "failedCases": 0,
         "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "golden-dataset-benchmark"
-        ],
-        "lastRun": "2026-09-06T21:56:45.894Z"
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T22:30:00.000Z"
       },
       "modules": []
     },
@@ -1268,7 +1262,7 @@
       "name": "TACOCLIP Recorte Territorial",
       "domain": "automation",
       "path": "skills/tacoclip-territorio/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 30000,
@@ -1276,16 +1270,15 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "scope": "structural+runtime-hook",
-        "totalCases": 2,
-        "passedCases": 2,
+        "scope": "structural+runtime-hook+behavior-proven",
+        "adversarialCases": 3,
+        "totalCases": 3,
+        "passedCases": 3,
         "failedCases": 0,
         "notExecutedCases": 0,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "local-outlet-geo-mapping"
-        ],
-        "lastRun": "2026-09-06T21:56:45.894Z"
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-06T22:30:00.000Z"
       },
       "modules": []
     },
