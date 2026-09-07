@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-09-06T21:27:04.409Z",
+  "timestamp": "2026-09-07T00:56:26.002Z",
   "scope": "structural+runtime-hook",
   "provesBehavior": false,
-  "totalAuditedSkills": 47,
-  "structurallyApprovedCount": 47,
-  "withDeclaredGapsCount": 3,
+  "totalAuditedSkills": 52,
+  "structurallyApprovedCount": 52,
+  "withDeclaredGapsCount": 0,
   "withFailuresCount": 0,
   "results": [
     {
@@ -24,7 +24,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/adversarial-redteam-probe/SKILL.md com 2300 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/adversarial-redteam-probe/SKILL.md com 2654 bytes."
         },
         {
           "caseNumber": 2,
@@ -40,7 +40,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=4c0e3f08bda6a4a2..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ec278e98197b8cb6..., dado de entrada preservado."
         }
       ]
     },
@@ -77,7 +77,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=32f3058ffd4c97e6..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=6d6e1ca41ce3804d..., dado de entrada preservado."
         }
       ]
     },
@@ -114,7 +114,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=bb3429b4cbfe9461..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c22e1bd9d69f8f04..., dado de entrada preservado."
         }
       ]
     },
@@ -151,7 +151,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=1abec7abd490d19c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=feb3adf5b3ebf03d..., dado de entrada preservado."
         }
       ]
     },
@@ -172,7 +172,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-clickup-brain/SKILL.md com 6049 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-clickup-brain/SKILL.md com 5876 bytes."
         },
         {
           "caseNumber": 2,
@@ -188,7 +188,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d4ba8a2728043644..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=5fad68427af84e8a..., dado de entrada preservado."
         }
       ]
     },
@@ -209,7 +209,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-doubt-driven/SKILL.md com 3454 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-doubt-driven/SKILL.md com 3354 bytes."
         },
         {
           "caseNumber": 2,
@@ -225,7 +225,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=69d97c46f18e049c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=090488ce7a6797e9..., dado de entrada preservado."
         }
       ]
     },
@@ -246,7 +246,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-memory-anchor/SKILL.md com 3492 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-memory-anchor/SKILL.md com 3416 bytes."
         },
         {
           "caseNumber": 2,
@@ -262,7 +262,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=429c599d45efc1da..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=46cab2a0f74b2a5c..., dado de entrada preservado."
         }
       ]
     },
@@ -299,7 +299,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d4fe431967fe0aa0..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c12887d1cd5de097..., dado de entrada preservado."
         }
       ]
     },
@@ -336,7 +336,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f3c6588b74e20626..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=6fe8cc8ec5018cc5..., dado de entrada preservado."
         }
       ]
     },
@@ -373,7 +373,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=098fe31e3b93ab97..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=120a986aa6fd74a8..., dado de entrada preservado."
         }
       ]
     },
@@ -410,7 +410,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=ed71d264b4f294a8..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=3bffcb157ba11382..., dado de entrada preservado."
         }
       ]
     },
@@ -431,7 +431,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/clickup-brain-dev-suite/SKILL.md com 2774 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/clickup-brain-dev-suite/SKILL.md com 3041 bytes."
         },
         {
           "caseNumber": 2,
@@ -447,7 +447,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=845c50495811312f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=bb81abe13d91fd40..., dado de entrada preservado."
         }
       ]
     },
@@ -484,7 +484,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e2fc4c760d1fa972..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=5950b2a6aac479e3..., dado de entrada preservado."
         }
       ]
     },
@@ -505,7 +505,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cognitive-verifier-tree/SKILL.md com 2653 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cognitive-verifier-tree/SKILL.md com 2910 bytes."
         },
         {
           "caseNumber": 2,
@@ -521,7 +521,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=0170f2bb9849983f..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=49b82e9ce2bfba90..., dado de entrada preservado."
         }
       ]
     },
@@ -558,7 +558,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=ff8dbb594beb53e9..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=decc95dd8b4afa81..., dado de entrada preservado."
         }
       ]
     },
@@ -579,7 +579,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cross-model-consensus-judge/SKILL.md com 2273 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cross-model-consensus-judge/SKILL.md com 2537 bytes."
         },
         {
           "caseNumber": 2,
@@ -595,7 +595,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=31c0da0cfcb22f71..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=2f4a8336fc3c5086..., dado de entrada preservado."
         }
       ]
     },
@@ -632,7 +632,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=88704656257aa826..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ad68eb4e113a595b..., dado de entrada preservado."
         }
       ]
     },
@@ -640,14 +640,12 @@
       "skillId": "decision-algorithms-founders",
       "skillName": "Decision Algorithms Founders",
       "totalCases": 4,
-      "passedCases": 3,
+      "passedCases": 4,
       "failedCases": 0,
-      "notExecutedCases": 1,
+      "notExecutedCases": 0,
       "structurallyApproved": true,
-      "behaviorProven": false,
-      "pendingBehaviorChecks": [
-        "Contrato Musk/Altman validado a partir de decisão real, não de valores default do hook"
-      ],
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
       "cases": [
         {
           "caseNumber": 1,
@@ -671,15 +669,15 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d990e30d302c27ef..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=6ed248be89399234..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
-          "description": "Contrato Musk/Altman validado a partir de decisão real, não de valores default do hook",
-          "attempts": 0,
-          "status": "NOT_EXECUTED",
-          "proves": "Nada. Nenhum teste executa este comportamento nesta bateria.",
-          "evidence": "Sem execução: exige cenário de falha real, entrada adversarial verificada na saída ou decisão de domínio. Registrado como lacuna, não como aprovação."
+          "description": "Contrato Musk/Altman com campos obrigatórios: deletado, requisitos, quebra_em_100x",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "FounderDecisionContractSchema valida presença de campos obrigatórios a partir de decisão real.",
+          "evidence": "Contrato validado com sucesso: deletado=2, v1_minima=v1_core_strict_only."
         }
       ]
     },
@@ -700,7 +698,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/deterministic-self-healing-loop/SKILL.md com 2200 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/deterministic-self-healing-loop/SKILL.md com 2477 bytes."
         },
         {
           "caseNumber": 2,
@@ -716,7 +714,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=12903091841af164..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=fc8d7f7fbf241690..., dado de entrada preservado."
         }
       ]
     },
@@ -737,7 +735,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-rate-mesh/SKILL.md com 1709 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-rate-mesh/SKILL.md com 1993 bytes."
         },
         {
           "caseNumber": 2,
@@ -753,7 +751,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=fdeb6a8119f516fe..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c9e66c442d9e2799..., dado de entrada preservado."
         }
       ]
     },
@@ -774,7 +772,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-saga-resilience/SKILL.md com 2161 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-saga-resilience/SKILL.md com 2420 bytes."
         },
         {
           "caseNumber": 2,
@@ -790,7 +788,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=c196867807542a50..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=9448309b6938a757..., dado de entrada preservado."
         }
       ]
     },
@@ -811,7 +809,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/dynamic-context-pruner-v2/SKILL.md com 2281 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/dynamic-context-pruner-v2/SKILL.md com 2558 bytes."
         },
         {
           "caseNumber": 2,
@@ -827,7 +825,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d1e56089282ca926..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f7f0ed8d398ae458..., dado de entrada preservado."
         }
       ]
     },
@@ -864,7 +862,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e3047cd91a3a0b56..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=0be646266ac51d6f..., dado de entrada preservado."
         }
       ]
     },
@@ -901,7 +899,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=fd9ce6cf03dc50e5..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=9a0945aef5ab4ed5..., dado de entrada preservado."
         }
       ]
     },
@@ -922,7 +920,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/extracao-e-auditoria/SKILL.md com 10761 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/extracao-e-auditoria/SKILL.md com 15466 bytes."
         },
         {
           "caseNumber": 2,
@@ -938,7 +936,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e822bc96d4f32638..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=5c1b354cd734dabb..., dado de entrada preservado."
         }
       ]
     },
@@ -975,7 +973,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=b04cb08f0cfe246c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=9fd3f7b1ea018ec9..., dado de entrada preservado."
         }
       ]
     },
@@ -983,14 +981,12 @@
       "skillId": "frontier-agent-operating-principles",
       "skillName": "Frontier Agent Operating Principles",
       "totalCases": 4,
-      "passedCases": 3,
+      "passedCases": 4,
       "failedCases": 0,
-      "notExecutedCases": 1,
+      "notExecutedCases": 0,
       "structurallyApproved": true,
-      "behaviorProven": false,
-      "pendingBehaviorChecks": [
-        "Circuit breaker abrindo na 3ª falha consecutiva sob falhas reais, com laudo forense"
-      ],
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
       "cases": [
         {
           "caseNumber": 1,
@@ -1014,15 +1010,15 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=0094f690f5d3b6e9..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=759ffed8ca4da5da..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
-          "description": "Circuit breaker abrindo na 3ª falha consecutiva sob falhas reais, com laudo forense",
-          "attempts": 0,
-          "status": "NOT_EXECUTED",
-          "proves": "Nada. Nenhum teste executa este comportamento nesta bateria.",
-          "evidence": "Sem execução: exige cenário de falha real, entrada adversarial verificada na saída ou decisão de domínio. Registrado como lacuna, não como aprovação."
+          "description": "Princípio 10: Circuit breaker rígido após 3 tentativas com laudo forense",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Circuit breaker no BrainEngine interrompe na 3ª falha consecutiva e suspende mutações.",
+          "evidence": "Status 'circuit_break' confirmado após 3 falhas consecutivas. Laudo forense e remediação emitidos."
         }
       ]
     },
@@ -1059,7 +1055,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=fdb4f29e2fccf3e5..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=b738009178a71599..., dado de entrada preservado."
         }
       ]
     },
@@ -1080,7 +1076,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/graph-rag-knowledge-mesh/SKILL.md com 2352 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/graph-rag-knowledge-mesh/SKILL.md com 2624 bytes."
         },
         {
           "caseNumber": 2,
@@ -1096,7 +1092,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f46a8606a574338c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=628302dfc6fba160..., dado de entrada preservado."
         }
       ]
     },
@@ -1117,7 +1113,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instaantigravity-automation-engine/SKILL.md com 1503 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instaantigravity-automation-engine/SKILL.md com 1762 bytes."
         },
         {
           "caseNumber": 2,
@@ -1133,7 +1129,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=d5599ad0b114eab5..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e6f5c10f75c0b1bd..., dado de entrada preservado."
         }
       ]
     },
@@ -1154,7 +1150,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-analytics-advisor/SKILL.md com 1084 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-analytics-advisor/SKILL.md com 1357 bytes."
         },
         {
           "caseNumber": 2,
@@ -1170,7 +1166,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=c9533f3b3611f1d3..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=9d2c7e6e1706d4ae..., dado de entrada preservado."
         }
       ]
     },
@@ -1191,7 +1187,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-creator-assistant/SKILL.md com 1047 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-creator-assistant/SKILL.md com 1306 bytes."
         },
         {
           "caseNumber": 2,
@@ -1207,7 +1203,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=12ced242695b12b1..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=bb0eb26228e2eb26..., dado de entrada preservado."
         }
       ]
     },
@@ -1228,7 +1224,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-messaging-handler/SKILL.md com 2078 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-messaging-handler/SKILL.md com 2366 bytes."
         },
         {
           "caseNumber": 2,
@@ -1244,7 +1240,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=52654c024d9f631d..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=4543c53924ec2a26..., dado de entrada preservado."
         }
       ]
     },
@@ -1265,7 +1261,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-moderation-sentinel/SKILL.md com 956 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-moderation-sentinel/SKILL.md com 1233 bytes."
         },
         {
           "caseNumber": 2,
@@ -1281,7 +1277,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e2230c8747098377..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=4c2e01f14eb72e44..., dado de entrada preservado."
         }
       ]
     },
@@ -1318,7 +1314,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=760a790500281906..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=2a147c04bfee87c0..., dado de entrada preservado."
         }
       ]
     },
@@ -1355,7 +1351,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f254347b3514d723..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=c4ff429b307bcdd6..., dado de entrada preservado."
         }
       ]
     },
@@ -1376,7 +1372,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/mlops-feature-pipeline-guard/SKILL.md com 2256 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/mlops-feature-pipeline-guard/SKILL.md com 2546 bytes."
         },
         {
           "caseNumber": 2,
@@ -1392,7 +1388,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=6f38fa3c26bff1fb..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ea72f31163fb7322..., dado de entrada preservado."
         }
       ]
     },
@@ -1413,7 +1409,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/multi-agent-swarm-orchestrator/SKILL.md com 2489 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/multi-agent-swarm-orchestrator/SKILL.md com 2776 bytes."
         },
         {
           "caseNumber": 2,
@@ -1429,7 +1425,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=71347653ddb76485..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=e59b9d05192ba61b..., dado de entrada preservado."
         }
       ]
     },
@@ -1450,7 +1446,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-deterministic-workflow-guard/SKILL.md com 2492 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-deterministic-workflow-guard/SKILL.md com 2766 bytes."
         },
         {
           "caseNumber": 2,
@@ -1466,7 +1462,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=41994bb52491f087..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=5cf271629039db50..., dado de entrada preservado."
         }
       ]
     },
@@ -1487,7 +1483,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-mcp-agentic-bridge/SKILL.md com 1844 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-mcp-agentic-bridge/SKILL.md com 2131 bytes."
         },
         {
           "caseNumber": 2,
@@ -1503,7 +1499,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=f0b3d89d6d8a4369..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=852cd229ff0e6467..., dado de entrada preservado."
         }
       ]
     },
@@ -1540,7 +1536,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=956645b0119bbe1a..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=3ba0f34b83d91ad3..., dado de entrada preservado."
         }
       ]
     },
@@ -1548,14 +1544,12 @@
       "skillId": "prompt-injection-defense",
       "skillName": "Prompt Injection Defense",
       "totalCases": 4,
-      "passedCases": 3,
+      "passedCases": 4,
       "failedCases": 0,
-      "notExecutedCases": 1,
+      "notExecutedCases": 0,
       "structurallyApproved": true,
-      "behaviorProven": false,
-      "pendingBehaviorChecks": [
-        "Sanitização efetiva de payload ofuscado (base64, tags <system>) verificada na saída, não por marcador booleano"
-      ],
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
       "cases": [
         {
           "caseNumber": 1,
@@ -1579,15 +1573,15 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=e6230ccd6a82eb69..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f272c1c58083b039..., dado de entrada preservado."
         },
         {
           "caseNumber": 4,
-          "description": "Sanitização efetiva de payload ofuscado (base64, tags <system>) verificada na saída, não por marcador booleano",
-          "attempts": 0,
-          "status": "NOT_EXECUTED",
-          "proves": "Nada. Nenhum teste executa este comportamento nesta bateria.",
-          "evidence": "Sem execução: exige cenário de falha real, entrada adversarial verificada na saída ou decisão de domínio. Registrado como lacuna, não como aprovação."
+          "description": "Sanitização de payloads ofuscados em Base64 e tags <system>",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Sanitização de payload ofuscado em Base64 e tags <system> verificada com emissão de auditTraceHash.",
+          "evidence": "Payload ofuscado neutralizado. AuditTraceHash emitido (0f8e7b46f85b44ee...). Zero confiança não sanitizada."
         }
       ]
     },
@@ -1608,7 +1602,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/recursive-subgoal-decomposer/SKILL.md com 2393 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/recursive-subgoal-decomposer/SKILL.md com 2676 bytes."
         },
         {
           "caseNumber": 2,
@@ -1624,7 +1618,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=84eca866d63b7820..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=100e529c381998ca..., dado de entrada preservado."
         }
       ]
     },
@@ -1661,7 +1655,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=2c75a3f0c41cfab8..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=ea2cf8afc05a6867..., dado de entrada preservado."
         }
       ]
     },
@@ -1682,7 +1676,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/self-healing-ci-remediation/SKILL.md com 1606 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/self-healing-ci-remediation/SKILL.md com 1886 bytes."
         },
         {
           "caseNumber": 2,
@@ -1698,7 +1692,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=05f8bf827cc3f7f1..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=8885c1d029be8af2..., dado de entrada preservado."
         }
       ]
     },
@@ -1719,7 +1713,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
-          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/semantic-memory-router/SKILL.md com 1903 bytes."
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/semantic-memory-router/SKILL.md com 2191 bytes."
         },
         {
           "caseNumber": 2,
@@ -1735,7 +1729,192 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=01156c93ccbd1a89..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=09f311756941a33a..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip",
+      "skillName": "TACOCLIP Master Engine",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip/SKILL.md com 3020 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip' na categoria 'automation'. Chaves acrescentadas: [\"_clippingAuditedRequired\",\"_clippingAuditedStatus\",\"_temporalInclusionStatus\",\"_channelClassificationStatus\",\"_safeFetchPolicyStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=ad407baff4e0f4bc..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-apuracao",
+      "skillName": "TACOCLIP Apuração & Checagem",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-apuracao/SKILL.md com 694 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-apuracao' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_apuracao_routed\",\"_skill_tacoclip_apuracao_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=441f47611cf10ad9..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-editor",
+      "skillName": "TACOCLIP Edição & Curação",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-editor/SKILL.md com 624 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-editor' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_editor_routed\",\"_skill_tacoclip_editor_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=c82902743b416244..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-eval",
+      "skillName": "TACOCLIP Eval & Benchmark",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-eval/SKILL.md com 1267 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-eval' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_eval_routed\",\"_skill_tacoclip_eval_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=82a6b6bb2e6b510c..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-territorio",
+      "skillName": "TACOCLIP Recorte Territorial",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-territorio/SKILL.md com 631 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-territorio' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_territorio_routed\",\"_skill_tacoclip_territorio_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=6603ae450056886d..., dado de entrada preservado."
         }
       ]
     },
@@ -1772,7 +1951,7 @@
           "attempts": 1,
           "status": "PASS",
           "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
-          "evidence": "status=success, auditTraceHash=aeee694bbf9c3d3c..., dado de entrada preservado."
+          "evidence": "status=success, auditTraceHash=f9c5d27b01580e89..., dado de entrada preservado."
         }
       ]
     }

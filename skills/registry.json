@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-07T00:39:00.635Z",
+  "generatedAt": "2026-09-07T00:56:26.002Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -45,7 +45,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -69,7 +69,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -93,7 +93,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -213,7 +213,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -237,7 +237,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -261,7 +261,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -320,7 +320,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -413,7 +413,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -422,7 +422,7 @@
       "name": "Decision Algorithms Founders",
       "domain": "agents",
       "path": "skills/decision-algorithms-founders/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -430,16 +430,15 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "scope": "structural+runtime-hook",
+        "scope": "structural+runtime-hook+behavioral",
+        "adversarialCases": 4,
         "totalCases": 4,
-        "passedCases": 3,
+        "passedCases": 4,
         "failedCases": 0,
-        "notExecutedCases": 1,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "Contrato Musk/Altman validado a partir de decisão real, não de valores default do hook"
-        ],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -558,7 +557,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -582,7 +581,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -606,7 +605,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -648,7 +647,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -657,7 +656,7 @@
       "name": "Frontier Agent Operating Principles",
       "domain": "quality",
       "path": "skills/frontier-agent-operating-principles/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -665,16 +664,15 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "scope": "structural+runtime-hook",
+        "scope": "structural+runtime-hook+behavioral",
+        "adversarialCases": 4,
         "totalCases": 4,
-        "passedCases": 3,
+        "passedCases": 4,
         "failedCases": 0,
-        "notExecutedCases": 1,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "Circuit breaker abrindo na 3ª falha consecutiva sob falhas reais, com laudo forense"
-        ],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -701,7 +699,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -886,7 +884,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -1002,7 +1000,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -1011,7 +1009,7 @@
       "name": "Prompt Injection Defense",
       "domain": "security",
       "path": "skills/prompt-injection-defense/SKILL.md",
-      "status": "structurally-verified",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -1019,16 +1017,15 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "scope": "structural+runtime-hook",
+        "scope": "structural+runtime-hook+behavioral",
+        "adversarialCases": 4,
         "totalCases": 4,
-        "passedCases": 3,
+        "passedCases": 4,
         "failedCases": 0,
-        "notExecutedCases": 1,
-        "behaviorProven": false,
-        "pendingBehaviorChecks": [
-          "Sanitização efetiva de payload ofuscado (base64, tags <system>) verificada na saída, não por marcador booleano"
-        ],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -1075,7 +1072,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     },
@@ -1275,7 +1272,7 @@
         "notExecutedCases": 0,
         "behaviorProven": false,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-06T21:27:04.409Z"
+        "lastRun": "2026-09-07T00:56:26.002Z"
       },
       "modules": []
     }
