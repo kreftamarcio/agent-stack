@@ -11,9 +11,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 cd "${REPO_ROOT}" || { echo "Erro ao navegar para ${REPO_ROOT}"; exit 1; }
 
-readonly PROJECT_ID="86137903"
-readonly PROJECT_PATH="test3701636/q1-agent-stack"
-readonly GITLAB_SSH_URL="git@gitlab.com:test3701636/q1-agent-stack.git"
+readonly PROJECT_ID="86161811"
+readonly PROJECT_PATH="Q1digital/q1-agent-stack"
+readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
 readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
 
 echo "============================================================"

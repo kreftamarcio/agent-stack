@@ -7,7 +7,7 @@ Este diretório define as configurações do **GitLab Duo** (Agentic Chat, Duo W
 O projeto está configurado com autorização total para o GitLab Duo operar sem interrupções manuais:
 - **`mcp.json`**: Conecta servidores MCP com `"approvedTools": ["*"]` e `"autoApprove": true`, permitindo execução contínua de ferramentas sem caixas de diálogo de confirmação repetitivas.
 - **`instructions.md`**: Diretrizes de sistema que instruem o Duo a agir de forma autônoma, adotando o canon do Q1 Agent Stack (Zero-Interrupção, Loop & Graph Engineering, contratos Zod, circuit breakers).
-- **GitLab CI/CD Job Tokens**: A flag `ci_push_repository_for_job_token_allowed: true` está habilitada no projeto (ID `86137903`), permitindo que agentes no pipeline realizem push direto no repositório.
+- **GitLab CI/CD Job Tokens**: A flag `ci_push_repository_for_job_token_allowed: true` está habilitada no projeto (ID `86161811`), permitindo que agentes no pipeline realizem push direto no repositório.
 
 ## 2. Servidores MCP Configurados
 
