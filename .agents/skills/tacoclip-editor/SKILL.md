@@ -9,6 +9,6 @@ description: Curadoria editorial, síntese jornalística, hierarquização de pa
 Sintetizar o material apurado em briefings executivos e estruturados, aplicando decisões editoriais justificadas por evidência.
 
 ## 2. Invariantes
-1. Todo briefing possui \`briefingId\`, data, sumário e lista de decisões editoriais.
-2. Respeito estrito aos guardrails (\`maxAttempts <= 3\`, \`timeoutMs\`, \`evidenceRequired: true\`).
+1. Todo briefing possui `briefingId`, data, sumário e lista de decisões editoriais.
+2. Respeito estrito aos guardrails (`maxAttempts <= 3`, `timeoutMs`, `evidenceRequired: true`).
 3. Formato conciso sem enrolação, com links diretos e citações fidedignas.
