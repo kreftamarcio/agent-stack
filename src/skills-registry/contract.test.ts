@@ -127,6 +127,64 @@ describe("SkillManifestSchema", () => {
   });
 });
 
+const provenManifest = {
+  ...validManifest,
+  status: "validated",
+  validation: {
+    adversarialCases: 5,
+    passedCases: 5,
+    notExecutedCases: 0,
+    pendingBehaviorChecks: [],
+    behaviorProven: true,
+    lastRun: "2026-09-06T00:00:00.000Z",
+  },
+};
+
+describe("SkillRegistrySchema — proveniencia da evidencia", () => {
+  it("rejects a lastRun later than the registry generatedAt", () => {
+    assert.throws(() =>
+      SkillRegistrySchema.parse({
+        version: "1.0.0",
+        generatedAt: "2026-09-06T01:00:00.000Z",
+        skills: [
+          {
+            ...provenManifest,
+            validation: { ...provenManifest.validation, lastRun: "2026-09-06T15:00:00.000Z" },
+          },
+        ],
+      }),
+    );
+  });
+
+  it("rejects validated skills batch-stamped with a single identical lastRun", () => {
+    const stamp = "2026-09-06T00:00:00.000Z";
+    assert.throws(() =>
+      SkillRegistrySchema.parse({
+        version: "1.0.0",
+        generatedAt: "2026-09-06T12:00:00.000Z",
+        skills: ["alpha-skill", "beta-skill", "gamma-skill"].map((id) => ({
+          ...provenManifest,
+          id,
+          validation: { ...provenManifest.validation, lastRun: stamp },
+        })),
+      }),
+    );
+  });
+
+  it("accepts validated skills with distinct lastRun timestamps", () => {
+    const parsed = SkillRegistrySchema.parse({
+      version: "1.0.0",
+      generatedAt: "2026-09-06T12:00:00.000Z",
+      skills: [
+        { ...provenManifest, id: "alpha-skill", validation: { ...provenManifest.validation, lastRun: "2026-09-06T00:00:01.000Z" } },
+        { ...provenManifest, id: "beta-skill", validation: { ...provenManifest.validation, lastRun: "2026-09-06T00:00:02.000Z" } },
+        { ...provenManifest, id: "gamma-skill", validation: { ...provenManifest.validation, lastRun: "2026-09-06T00:00:03.000Z" } },
+      ],
+    });
+    assert.equal(parsed.skills.length, 3);
+  });
+});
+
 describe("SkillRegistrySchema", () => {
   it("rejects duplicate skill ids", () => {
     assert.throws(() =>
