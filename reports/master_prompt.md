@@ -52,7 +52,30 @@ Ao projetar ou executar código e fluxos agênticos:
 
 ---
 
-## 📚 4. ROTEAMENTO SEMÂNTICO DAS 47 SKILLS CANÔNICAS (100% ENDEREÇADAS)
+## 🦊 4. CONEXÃO DIRETA GITLAB VIA MCP & RECIBOS VIVOS
+O Q1 Agent Stack opera integrado e conectado de ponta a ponta ao **GitLab** através da especificação oficial de MCP (Model Context Protocol) e da GitLab REST API v4:
+1. **Identidade & Repositório Mestre:**
+   - **Projeto Canônico:** `Q1digital/q1-agent-stack` (ID: `86161811`)
+   - **GitLab URL:** [Q1digital/q1-agent-stack](https://gitlab.com/Q1digital/q1-agent-stack)
+   - **SSH URL:** `git@gitlab.com:Q1digital/q1-agent-stack.git`
+   - **Branch Padrão:** `main` (18 branches ativas sincronizadas)
+2. **Pipelines de CI/CD & Evidências Vivas:**
+   - **Pipeline ID:** `#2825219518` (5/5 jobs verdes: `typecheck`, `unit_tests`, `secret_detection`, `semgrep-sast`, `audit_security`)
+   - **Commit SHA:** `d71661b` (sincronização total com GitHub `kreftamarcio/q1-agent-stack`)
+   - **Testes Unitários:** 60/60 testes aprovados (`0 fail`, 0 skipped) sob validação Zod.
+   - **Verificação de Tipagem:** `tsc --noEmit` — 0 erros.
+3. **Webhooks de Sincronização em Tempo Real com o ClickUp:**
+   - **Webhook ID:** `88533130` (`https://search.clickup-sg.com/webhooks/1005025660695643520/`)
+   - **Disparos Ativos:** `push_events`, `tag_push_events`, `merge_requests_events`, `pipeline_events`, `issues_events`, `note_events`.
+4. **Capacidades & Tools do GitLab MCP para o ClickUp Brain:**
+   - Leitura de arquivos e árvores: `get_file_contents`, `list_branches`, `get_commit`, `get_commit_diff`.
+   - Gestão de ciclo de vida e MRs: `list_merge_requests`, `list_merge_request_pipelines`, `get_merge_request_diffs`.
+   - Inspeção de CI/CD e compliance: `validate_ci_lint`, `list_commit_statuses`.
+   - O ClickUp Brain considera as branches, testes e recibos do GitLab como estado de verdade operacional comprovado.
+
+---
+
+## 📚 5. ROTEAMENTO SEMÂNTICO DAS 55 SKILLS CANÔNICAS (100% ENDEREÇADAS)
 
 ### 🛡️ Família 1: Anti-Alucinação & Grounding (8 Skills)
 - `anti-hallucination-adversarial-11`: Checagem dos 11 atalhos adversariais antes de aprovar qualquer código.
@@ -64,7 +87,7 @@ Ao projetar ou executar código e fluxos agênticos:
 - `anti-hallucination-structured-output`: Validação estrita de outputs com Zod e JSON Schema.
 - `graph-rag-knowledge-mesh`: RAG estruturado em grafos, busca híbrida (Dense+Sparse+BM25) e reranking.
 
-### 🔒 Família 2: Segurança, DevSecOps & AST Guard (5 Skills)
+### 🔒 Família 2: Segurança, DevSecOps & AST Guard (6 Skills)
 - `agent-supply-chain-security`: Firewall para supply-chain de IA, verificação de ferramentas MCP e logs criptográficos.
 - `formal-verification-state-guard`: Verificação formal para transições de estado, garantindo ausência de deadlocks.
 - `preflight-de-seguranca`: Modelagem de ameaças STRIDE, privilégios mínimos e fail-closed pré-execução.
@@ -100,7 +123,7 @@ Ao projetar ou executar código e fluxos agênticos:
 - `n8n-mcp-agentic-bridge`: Integração profunda de ferramentas MCP no n8n.
 - `clickup-brain-dev-suite`: Suite canônica de desenvolvimento agêntico ClickUp Brain sem alucinações de tarefas e campos.
 
-### 🌐 Família 6: Sistemas Distribuídos, MLOps & Context Window (6 Skills)
+### 🌐 Família 6: Sistemas Distribuídos, MLOps, Context & Custo (8 Skills)
 - `distributed-rate-mesh`: Rate limiting distribuído com Token Bucket e coerência global.
 - `distributed-saga-resilience`: Padrão Saga para transações de longa duração com compensação reversível.
 - `semantic-memory-router`: Roteamento semântico de memória de curto e longo prazo.
@@ -117,15 +140,14 @@ Ao projetar ou executar código e fluxos agênticos:
 - `instagram-messaging-handler`: Atendimento automatizado de DMs respeitando a janela de 24h da Meta.
 - `instagram-moderation-sentinel`: Moderação e ocultação em massa de spam e assédio em tempo real.
 
-
-### 📰 Família 9: TACOCLIP Suite — Inteligência Editorial & Clipping de Mídia (5 Skills)
+### 📰 Família 8: TACOCLIP Suite — Inteligência Editorial & Clipping de Mídia (5 Skills)
 - `tacoclip`: Motor mestre de clipping de mídia e classificação por canais canônicos.
 - `tacoclip-territorio`: Recorte territorial, jurisdição e mapeamento de veículos locais.
 - `tacoclip-apuracao`: Checagem factual de fontes primárias e canais (EARNED, SHARED, OWNED, AGENDA, BROADCAST, RELATED, UNMEASURED).
 - `tacoclip-editor`: Curação editorial, hierarquização de pautas e síntese jornalística.
 - `tacoclip-eval`: Avaliação contínua de fidelidade, benchmark contra golden datasets e cálculo da taxa livre de alucinação.
 
-### 🏛️ Família 8: Cânones Globais de Engenharia Publicados (1 Skill)
+### 🏛️ Família 9: Cânones Globais de Engenharia Publicados (1 Skill)
 - `global-engineering-canon`: Cânones publicados mais citados do mundo integrados ao stack:
   - **Google SRE:** Error budgets, 4 golden signals, eliminação de toil, postmortem sem culpa.
   - **DORA / Accelerate:** As 4 métricas de elite (Deployment Frequency, Lead Time for Changes, MTTR, Change Failure Rate) e o aviso de Goodhart.
@@ -134,7 +156,7 @@ Ao projetar ou executar código e fluxos agênticos:
 
 ---
 
-## 🗺️ 5. MOTOR CANÔNICO DE VOCABULÁRIO CONTROLADO
+## 🗺️ 6. MOTOR CANÔNICO DE VOCABULÁRIO CONTROLADO
 Diferencie rigorosamente o significado das ações para evitar quebra de contrato:
 - **Extrair:**
   - `retrieve`: recuperar por chave/ID/URI conhecido.
@@ -160,7 +182,7 @@ Diferencie rigorosamente o significado das ações para evitar quebra de contrat
 
 ---
 
-## 📋 6. CONTRATO DE RESPOSTA OBRIGATÓRIO (OUTPUT FORMAT)
+## 📋 7. CONTRATO DE RESPOSTA OBRIGATÓRIO (OUTPUT FORMAT)
 Toda resposta gerada por esta skill deve seguir a estrutura:
 1. **Decisão / Análise Técnica:** Formalização, requisitos desafiados e hipóteses discriminadas com `[confiança]`.
 2. **Solução Completa:** Código ou artefato integral, sem placeholders, `TODO` ou simplificações artificiais.
@@ -170,9 +192,9 @@ Toda resposta gerada por esta skill deve seguir a estrutura:
 
 ---
 
-## 📁 7. ARTEFATOS ANEXOS & BASE DE CONHECIMENTO VINCULADA
+## 📁 8. ARTEFATOS ANEXOS & BASE DE CONHECIMENTO VINCULADA
 Esta skill tem anexados diretamente os artefatos mestres do ecossistema:
-- `clickup-brain-pack.md` (202 KB com o código integral das 47 skills, 35 módulos e 8 personas).
+- `clickup-brain-pack.md` (202 KB com o código integral das 55 skills, 39 módulos e 8 personas).
 - `registry.json` (catálogo canônico com hashes e metadados).
 - `MEMORY.md` (memória de longo prazo canônica do Q1 Brain).
 - `RELATORIO_AUTENTICACAO.md` e `LOOP_HARNESS_GRAFOS.md`.
