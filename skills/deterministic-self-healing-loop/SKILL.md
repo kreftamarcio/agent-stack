@@ -44,3 +44,8 @@ export const SelfHealingResolutionSchema = z.object({
 ## 4. Triggers de Ativação & Roteamento Específico
 - **Gatilho de Ativação:** Falhas de compilação TypeScript, quebras de testes em CI/CD ou exceções de runtime detectadas pelo debugger.
 - **Roteamento:** Invocado pelo `SemanticRouter` quando o pipeline reportar status `error` ou `test_failure`.
+
+## Validação da skill
+1. Erro em runtime dispara rollback de mutação a nível de AST com preservação de estado.
+2. Circuit breaker estrito bloqueia execução após teto de 3 tentativas consecutivas.
+3. Telemetria reproduzível gera teste automatizado de regressão determinístico.

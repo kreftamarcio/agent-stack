@@ -8,6 +8,13 @@ description: >-
 
 # Instagram Messaging Handler
 
+
+## Validação da skill
+1. Imposição da janela de mensagens de 24 horas da Meta para respostas automáticas.
+2. Escalonamento humano acionado imediatamente por palavras-chave críticas ou jurídicas.
+3. Sanitização de respostas automáticas impedindo vazamento de dados sensíveis ou tokens.
+
+
 ## Quando usar / Gatilho de Ativação
 Use when responding to Instagram DMs, processing customer inquiries, or triggering automated customer support within the 24h Meta window.
 

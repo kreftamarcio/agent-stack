@@ -43,3 +43,8 @@ export const DecomposedPlanDAGSchema = z.object({
 ## 4. Triggers de Ativação & Roteamento Específico
 - **Gatilho de Ativação:** Solicitações que envolvam migrações completas de banco, criação de novas stacks de ponta a ponta ou diagnósticos multi-repositório.
 - **Roteamento:** Invocado pelo `SemanticRouter` quando o intent for classificado como `multi_step_complex_task`.
+
+## Validação da skill
+1. Decomposição topológica em DAG gera árvore de subtarefas sem dependências cíclicas.
+2. Verificação de aciclicidade rejeita dependências circulares com erro fail-closed.
+3. Orçamento de recursos impõe teto de profundidade de decomposição menor ou igual a 5.

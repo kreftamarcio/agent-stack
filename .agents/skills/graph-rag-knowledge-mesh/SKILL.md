@@ -46,6 +46,13 @@ export const RetrievalResultSchema = z.object({
 - [`@q1digital/knowledge-graph-builder`](packages/rag/knowledge-graph-builder)
 
 
+
+## Validação da skill
+1. Busca híbrida combinando dense embeddings e BM25 sparse recupera nós relevantes.
+2. Reranking por cross-encoder ordena nós por relevância semântica estrita.
+3. Filtro de alucinação expurga triplas do grafo não ancoradas em evidências factuais.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de graph-rag-knowledge-mesh.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

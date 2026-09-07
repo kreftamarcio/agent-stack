@@ -39,6 +39,13 @@ description: ClickUp Brain Dev Suite — Protocolo canônico e formalizado para 
 - **Iteração limitada**: no máximo 3 refinamentos; se não convergir, o problema é o contexto, não o modelo.
 
 
+
+## Validação da skill
+1. Validação estrita do identificador de tarefa ClickUp contra o padrão `^[a-z0-9]+$`.
+2. Resolução determinística de membros do workspace sem assignees fabricados.
+3. Merge de documentos com detecção de conflitos e bloqueio de concorrência.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de clickup-brain-dev-suite.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

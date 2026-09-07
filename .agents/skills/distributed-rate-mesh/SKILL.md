@@ -34,6 +34,13 @@ export const RouteDecisionSchema = z.object({
 ```
 
 
+
+## Validação da skill
+1. Limitador por token bucket bloqueia requisições excedentes ao limite por segundo.
+2. Capacidade de burst distribuído acomoda picos transitórios dentro da cota configurada.
+3. Esgotamento de cota emite resposta 429 com cabeçalho Retry-After determinístico.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de distributed-rate-mesh.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

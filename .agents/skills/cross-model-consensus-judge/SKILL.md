@@ -42,3 +42,8 @@ export const ConsensusVerdictSchema = z.object({
 ## 4. Triggers de Ativação & Roteamento Específico
 - **Gatilho de Ativação:** Mudanças em regras de firewall, aprovação de MRs para a `main`, diagnósticos clínicos e pareceres de conformidade.
 - **Roteamento:** Invocado pelo `SemanticRouter` na fase de gate final (`auditor` / `compliance_gate`).
+
+## Validação da skill
+1. Consenso unânime entre modelos gera veredicto aprovado e registrado.
+2. Divergência entre modelos aciona árbitro de debate par a par com mitigação de viés.
+3. Ponderação de confiança ranqueada por Elo elimina alucinações de modelo único.

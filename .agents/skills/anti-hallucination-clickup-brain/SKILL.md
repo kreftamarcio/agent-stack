@@ -155,17 +155,12 @@ For each decision found:
 If no decision found, say "NO DECISION RECORDED" — do not infer.
 ```
 
-## Verification
-
-- [ ] Every Brain prompt references specific task IDs
-- [ ] Acceptance criteria provided in prompt (not left to Brain's imagination)
-- [ ] Brain asked to cite sources from workspace data
-- [ ] Brain output validated against actual task/code state
-- [ ] Brain used for search/retrieval, not unconstrained generation
-- [ ] Prompts structured as specific queries, not vague wishes
-- [ ] Cross-validation with Antigravity for any code-related claims
-
 
 ## Regras e Contratos de Segurança (Safety & Contracts)
 - Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
 - Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.
+
+## Validação da skill
+1. Rejeição ou sinalização fail-closed de prompt sem identificador de tarefa (`taskId`).
+2. Validação estrita do estado da tarefa contra o schema do ClickUp, impedindo alucinação de status.
+3. Exigência de cross-validation com motor Antigravity para claims de código.

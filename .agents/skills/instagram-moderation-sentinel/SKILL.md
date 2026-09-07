@@ -23,3 +23,8 @@ Use this skill when the user asks to clean up comments, moderate toxic feedback,
 ## Contrato & Invariantes de Segurança
 - Contrato de Moderação: ocultação idempotente sem deleção permanente de evidências.
 - Invariante de Segurança: termos tóxicos nunca são expostos em logs limpos ou respostas ao usuário.
+
+## Validação da skill
+1. Filtro de toxicidade identifica comentários maliciosos e spam com tolerância zero.
+2. Ação de ocultação em lote é idempotente contra chamadas duplicadas da API.
+3. Trilha de auditoria imutável registra data, usuário, comentário e motivo da moderação.
