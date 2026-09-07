@@ -6,7 +6,7 @@
       "id": "adversarial-redteam-probe",
       "name": "Adversarial Redteam Probe",
       "domain": "security",
-      "path": "skills/adversarial-redteam-probe/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/adversarial-redteam-probe/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -21,7 +21,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -29,7 +29,7 @@
       "id": "agent-supply-chain-security",
       "name": "Agent Supply Chain Security",
       "domain": "security",
-      "path": "skills/agent-supply-chain-security/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/agent-supply-chain-security/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -44,7 +44,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -52,7 +52,7 @@
       "id": "agentic-coding-workflow",
       "name": "Agentic Coding Workflow",
       "domain": "automation",
-      "path": "skills/agentic-coding-workflow/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/agentic-coding-workflow/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -67,7 +67,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -75,7 +75,7 @@
       "id": "anti-hallucination-adversarial-11",
       "name": "Anti-Hallucination Adversarial 11",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-adversarial-11/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-adversarial-11/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -90,7 +90,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -98,7 +98,7 @@
       "id": "anti-hallucination-clickup-brain",
       "name": "Anti-Hallucination ClickUp Brain",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-clickup-brain/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-clickup-brain/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -113,7 +113,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -121,7 +121,7 @@
       "id": "anti-hallucination-doubt-driven",
       "name": "Anti-Hallucination Doubt Driven",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-doubt-driven/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-doubt-driven/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -136,7 +136,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -144,7 +144,7 @@
       "id": "anti-hallucination-memory-anchor",
       "name": "Anti-Hallucination Memory Anchor",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-memory-anchor/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-memory-anchor/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -159,7 +159,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -167,7 +167,7 @@
       "id": "anti-hallucination-provider-playbook",
       "name": "Anti-Hallucination Provider Playbook",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-provider-playbook/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-provider-playbook/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -182,7 +182,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "claude.md",
@@ -194,7 +194,7 @@
       "id": "anti-hallucination-source-driven",
       "name": "Anti-Hallucination Source Driven",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-source-driven/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-source-driven/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -209,7 +209,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -217,7 +217,7 @@
       "id": "anti-hallucination-structured-output",
       "name": "Anti-Hallucination Structured Output",
       "domain": "anti-hallucination",
-      "path": "skills/anti-hallucination-structured-output/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-structured-output/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -232,7 +232,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -240,7 +240,7 @@
       "id": "brain-ensemble-maximizer",
       "name": "Brain Ensemble Maximizer",
       "domain": "agents",
-      "path": "skills/brain-ensemble-maximizer/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/brain-ensemble-maximizer/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -255,7 +255,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -263,7 +263,7 @@
       "id": "clickup-brain-dev-suite",
       "name": "ClickUp Brain Dev Suite",
       "domain": "integration",
-      "path": "skills/clickup-brain-dev-suite/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/clickup-brain-dev-suite/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -278,7 +278,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "adversarial-benchmarks.md",
@@ -298,7 +298,7 @@
       "id": "code-review-estrito",
       "name": "Code Review Estrito",
       "domain": "quality",
-      "path": "skills/code-review-estrito/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/code-review-estrito/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -313,7 +313,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -321,7 +321,7 @@
       "id": "cognitive-verifier-tree",
       "name": "Cognitive Verifier Tree",
       "domain": "agents",
-      "path": "skills/cognitive-verifier-tree/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/cognitive-verifier-tree/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -336,7 +336,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -344,7 +344,7 @@
       "id": "context-window-engineering",
       "name": "Context Window Engineering",
       "domain": "context",
-      "path": "skills/context-window-engineering/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/context-window-engineering/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -359,7 +359,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -367,7 +367,7 @@
       "id": "cross-model-consensus-judge",
       "name": "Cross Model Consensus Judge",
       "domain": "quality",
-      "path": "skills/cross-model-consensus-judge/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/cross-model-consensus-judge/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -382,7 +382,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -390,7 +390,7 @@
       "id": "dag-orchestrator-loop-gating",
       "name": "DAG Orchestrator Loop Gating",
       "domain": "agents",
-      "path": "skills/dag-orchestrator-loop-gating/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/dag-orchestrator-loop-gating/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -405,7 +405,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -413,7 +413,7 @@
       "id": "decision-algorithms-founders",
       "name": "Decision Algorithms Founders",
       "domain": "agents",
-      "path": "skills/decision-algorithms-founders/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/decision-algorithms-founders/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -428,7 +428,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -439,7 +439,7 @@
       "id": "deterministic-self-healing-loop",
       "name": "Deterministic Self Healing Loop",
       "domain": "automation",
-      "path": "skills/deterministic-self-healing-loop/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/deterministic-self-healing-loop/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -454,7 +454,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -462,7 +462,7 @@
       "id": "distributed-rate-mesh",
       "name": "Distributed Rate Mesh",
       "domain": "distributed",
-      "path": "skills/distributed-rate-mesh/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/distributed-rate-mesh/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -477,7 +477,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -485,7 +485,7 @@
       "id": "distributed-saga-resilience",
       "name": "Distributed Saga Resilience",
       "domain": "distributed",
-      "path": "skills/distributed-saga-resilience/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/distributed-saga-resilience/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -500,7 +500,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -508,7 +508,7 @@
       "id": "dynamic-context-pruner-v2",
       "name": "Dynamic Context Pruner V2",
       "domain": "context",
-      "path": "skills/dynamic-context-pruner-v2/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/dynamic-context-pruner-v2/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -523,7 +523,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -531,7 +531,7 @@
       "id": "eval-harness-golden",
       "name": "Eval Harness Golden",
       "domain": "quality",
-      "path": "skills/eval-harness-golden/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/eval-harness-golden/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -546,7 +546,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -554,7 +554,7 @@
       "id": "evals-de-prompt-e-rag",
       "name": "Evals de Prompt e RAG",
       "domain": "quality",
-      "path": "skills/evals-de-prompt-e-rag/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/evals-de-prompt-e-rag/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -569,7 +569,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -577,7 +577,7 @@
       "id": "extracao-e-auditoria",
       "name": "Extracao e Auditoria",
       "domain": "automation",
-      "path": "skills/extracao-e-auditoria/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/extracao-e-auditoria/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -592,7 +592,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -618,7 +618,7 @@
       "id": "formal-verification-state-guard",
       "name": "Formal Verification State Guard",
       "domain": "security",
-      "path": "skills/formal-verification-state-guard/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/formal-verification-state-guard/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -633,7 +633,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -641,7 +641,7 @@
       "id": "frontier-agent-operating-principles",
       "name": "Frontier Agent Operating Principles",
       "domain": "quality",
-      "path": "skills/frontier-agent-operating-principles/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/frontier-agent-operating-principles/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -656,7 +656,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -667,7 +667,7 @@
       "id": "global-engineering-canon",
       "name": "Global Engineering Canon",
       "domain": "quality",
-      "path": "skills/global-engineering-canon/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/global-engineering-canon/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -682,7 +682,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -690,7 +690,7 @@
       "id": "graph-rag-knowledge-mesh",
       "name": "Graph RAG Knowledge Mesh",
       "domain": "rag",
-      "path": "skills/graph-rag-knowledge-mesh/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/graph-rag-knowledge-mesh/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -705,7 +705,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -713,7 +713,7 @@
       "id": "instaantigravity-automation-engine",
       "name": "InstaAntigravity Automation Engine",
       "domain": "automation",
-      "path": "skills/instaantigravity-automation-engine/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/instaantigravity-automation-engine/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -728,7 +728,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -736,7 +736,7 @@
       "id": "instagram-analytics-advisor",
       "name": "Instagram Analytics Advisor",
       "domain": "automation",
-      "path": "skills/instagram-analytics-advisor/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/instagram-analytics-advisor/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -751,7 +751,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -759,7 +759,7 @@
       "id": "instagram-creator-assistant",
       "name": "Instagram Creator Assistant",
       "domain": "automation",
-      "path": "skills/instagram-creator-assistant/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/instagram-creator-assistant/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -774,7 +774,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -782,7 +782,7 @@
       "id": "instagram-messaging-handler",
       "name": "Instagram Messaging Handler",
       "domain": "automation",
-      "path": "skills/instagram-messaging-handler/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/instagram-messaging-handler/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -797,7 +797,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -805,7 +805,7 @@
       "id": "instagram-moderation-sentinel",
       "name": "Instagram Moderation Sentinel",
       "domain": "automation",
-      "path": "skills/instagram-moderation-sentinel/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/instagram-moderation-sentinel/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -820,7 +820,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -828,7 +828,7 @@
       "id": "llm-as-judge-calibrated",
       "name": "LLM-as-Judge Calibrated",
       "domain": "quality",
-      "path": "skills/llm-as-judge-calibrated/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/llm-as-judge-calibrated/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -843,7 +843,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -851,7 +851,7 @@
       "id": "llm-cost-engineering",
       "name": "LLM Cost Engineering",
       "domain": "context",
-      "path": "skills/llm-cost-engineering/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/llm-cost-engineering/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -866,7 +866,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -874,7 +874,7 @@
       "id": "llm-observability-tracing",
       "name": "LLM Observability & Tracing",
       "domain": "quality",
-      "path": "skills/llm-observability-tracing/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/llm-observability-tracing/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -889,7 +889,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -897,7 +897,7 @@
       "id": "loop-graph-architecture",
       "name": "Loop Graph Architecture",
       "domain": "agents",
-      "path": "skills/loop-graph-architecture/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/loop-graph-architecture/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -912,7 +912,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -920,7 +920,7 @@
       "id": "mlops-feature-pipeline-guard",
       "name": "MLOps Feature Pipeline Guard",
       "domain": "mlops",
-      "path": "skills/mlops-feature-pipeline-guard/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/mlops-feature-pipeline-guard/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -935,7 +935,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -943,7 +943,7 @@
       "id": "multi-agent-swarm-orchestrator",
       "name": "Multi-Agent Swarm Orchestrator",
       "domain": "agents",
-      "path": "skills/multi-agent-swarm-orchestrator/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/multi-agent-swarm-orchestrator/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -958,7 +958,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -966,7 +966,7 @@
       "id": "n8n-deterministic-workflow-guard",
       "name": "n8n Deterministic Workflow Guard",
       "domain": "automation",
-      "path": "skills/n8n-deterministic-workflow-guard/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/n8n-deterministic-workflow-guard/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -981,7 +981,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -989,7 +989,7 @@
       "id": "n8n-mcp-agentic-bridge",
       "name": "n8n MCP Agentic Bridge",
       "domain": "integration",
-      "path": "skills/n8n-mcp-agentic-bridge/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/n8n-mcp-agentic-bridge/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1004,7 +1004,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1012,7 +1012,7 @@
       "id": "pii-guard-lgpd",
       "name": "PII Guard LGPD",
       "domain": "security",
-      "path": "skills/pii-guard-lgpd/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/pii-guard-lgpd/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1027,7 +1027,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1035,7 +1035,7 @@
       "id": "preflight-de-seguranca",
       "name": "Preflight de Seguranca",
       "domain": "security",
-      "path": "skills/preflight-de-seguranca/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/preflight-de-seguranca/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1050,7 +1050,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1058,7 +1058,7 @@
       "id": "prompt-injection-defense",
       "name": "Prompt Injection Defense",
       "domain": "security",
-      "path": "skills/prompt-injection-defense/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/prompt-injection-defense/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1073,7 +1073,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1081,7 +1081,7 @@
       "id": "recursive-subgoal-decomposer",
       "name": "Recursive Subgoal Decomposer",
       "domain": "agents",
-      "path": "skills/recursive-subgoal-decomposer/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/recursive-subgoal-decomposer/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1096,7 +1096,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1104,7 +1104,7 @@
       "id": "review-de-arquitetura",
       "name": "Review de Arquitetura",
       "domain": "quality",
-      "path": "skills/review-de-arquitetura/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/review-de-arquitetura/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1119,7 +1119,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1127,7 +1127,7 @@
       "id": "self-healing-ci-remediation",
       "name": "Self-Healing CI Remediation",
       "domain": "automation",
-      "path": "skills/self-healing-ci-remediation/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/self-healing-ci-remediation/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1142,7 +1142,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1150,7 +1150,7 @@
       "id": "semantic-memory-router",
       "name": "Semantic Memory Router",
       "domain": "context",
-      "path": "skills/semantic-memory-router/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/semantic-memory-router/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1165,7 +1165,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1173,7 +1173,7 @@
       "id": "tacoclip",
       "name": "TACOCLIP Master Engine",
       "domain": "automation",
-      "path": "skills/tacoclip/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1188,7 +1188,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": [
         "modules/territorio.md",
@@ -1201,7 +1201,7 @@
       "id": "tacoclip-apuracao",
       "name": "TACOCLIP Apuração & Checagem",
       "domain": "rag",
-      "path": "skills/tacoclip-apuracao/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip-apuracao/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1216,7 +1216,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1224,7 +1224,7 @@
       "id": "tacoclip-editor",
       "name": "TACOCLIP Edição & Curação",
       "domain": "automation",
-      "path": "skills/tacoclip-editor/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip-editor/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1239,7 +1239,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1247,7 +1247,7 @@
       "id": "tacoclip-eval",
       "name": "TACOCLIP Eval & Benchmark",
       "domain": "quality",
-      "path": "skills/tacoclip-eval/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip-eval/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1262,7 +1262,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1270,7 +1270,7 @@
       "id": "tacoclip-territorio",
       "name": "TACOCLIP Recorte Territorial",
       "domain": "automation",
-      "path": "skills/tacoclip-territorio/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip-territorio/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1285,7 +1285,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1293,7 +1293,7 @@
       "id": "tool-use-guardrails",
       "name": "Tool-Use Guardrails",
       "domain": "security",
-      "path": "skills/tool-use-guardrails/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tool-use-guardrails/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1308,7 +1308,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1316,7 +1316,7 @@
       "id": "kernel-de-confianca",
       "name": "Kernel de Confiança",
       "domain": "security",
-      "path": "skills/kernel-de-confianca/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/kernel-de-confianca/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1331,7 +1331,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1339,7 +1339,7 @@
       "id": "inventario-ai-bom",
       "name": "Inventário AI-BOM",
       "domain": "security",
-      "path": "skills/inventario-ai-bom/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/inventario-ai-bom/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1354,7 +1354,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1362,7 +1362,7 @@
       "id": "triagem-ice-rice",
       "name": "Triagem ICE RICE",
       "domain": "quality",
-      "path": "skills/triagem-ice-rice/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/triagem-ice-rice/SKILL.md",
       "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
@@ -1377,7 +1377,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
       "modules": []
     },
@@ -1400,9 +1400,68 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:48:17.597Z"
+        "lastRun": "2026-09-07T15:23:19.357Z"
       },
-      "modules": []
+      "modules": [
+        "adversarial-redteam-probe",
+        "agent-supply-chain-security",
+        "agentic-coding-workflow",
+        "anti-hallucination-adversarial-11",
+        "anti-hallucination-clickup-brain",
+        "anti-hallucination-doubt-driven",
+        "anti-hallucination-memory-anchor",
+        "anti-hallucination-provider-playbook",
+        "anti-hallucination-source-driven",
+        "anti-hallucination-structured-output",
+        "brain-ensemble-maximizer",
+        "clickup-brain-dev-suite",
+        "code-review-estrito",
+        "cognitive-verifier-tree",
+        "context-window-engineering",
+        "cross-model-consensus-judge",
+        "dag-orchestrator-loop-gating",
+        "decision-algorithms-founders",
+        "deterministic-self-healing-loop",
+        "distributed-rate-mesh",
+        "distributed-saga-resilience",
+        "dynamic-context-pruner-v2",
+        "eval-harness-golden",
+        "evals-de-prompt-e-rag",
+        "extracao-e-auditoria",
+        "formal-verification-state-guard",
+        "frontier-agent-operating-principles",
+        "global-engineering-canon",
+        "graph-rag-knowledge-mesh",
+        "instaantigravity-automation-engine",
+        "instagram-analytics-advisor",
+        "instagram-creator-assistant",
+        "instagram-messaging-handler",
+        "instagram-moderation-sentinel",
+        "llm-as-judge-calibrated",
+        "llm-cost-engineering",
+        "llm-observability-tracing",
+        "loop-graph-architecture",
+        "mlops-feature-pipeline-guard",
+        "multi-agent-swarm-orchestrator",
+        "n8n-deterministic-workflow-guard",
+        "n8n-mcp-agentic-bridge",
+        "pii-guard-lgpd",
+        "preflight-de-seguranca",
+        "prompt-injection-defense",
+        "recursive-subgoal-decomposer",
+        "review-de-arquitetura",
+        "self-healing-ci-remediation",
+        "semantic-memory-router",
+        "tacoclip",
+        "tacoclip-apuracao",
+        "tacoclip-editor",
+        "tacoclip-eval",
+        "tacoclip-territorio",
+        "tool-use-guardrails",
+        "kernel-de-confianca",
+        "inventario-ai-bom",
+        "triagem-ice-rice"
+      ]
     }
   ]
 }
