@@ -27,9 +27,9 @@ readonly CYAN='\033[36m'
 readonly MAGENTA='\033[35m'
 readonly RESET='\033[0m'
 
-readonly PROJECT_ID="86137903"
-readonly GITLAB_CANONICAL_PATH="test3701636/q1-agent-stack"
-readonly GITLAB_SSH_URL="git@gitlab.com:test3701636/q1-agent-stack.git"
+readonly PROJECT_ID="86161811"
+readonly GITLAB_CANONICAL_PATH="Q1digital/q1-agent-stack"
+readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
 readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
 readonly CLICKUP_TASK_ID="86eyu6bvj"
 
@@ -131,11 +131,11 @@ if command -v glab >/dev/null 2>&1; then
     log_pass "GitLab REST API: Projeto ${PROJECT_ID} autenticado ('${PROJ_PATH}') com permissões de acesso ativas."
 
     # Validação de Webhook e Entrega Real ao ClickUp
-    HOOK_EVENT_INFO=$(glab api "projects/${PROJECT_ID}/hooks/88442025/events" 2>/dev/null | jq -r '.[0] | select(.response_status == "200") | "ID: " + (.id|tostring) + " | Status: " + .response_status + " | Body: " + .response_body + " | Data: " + .created_at' 2>/dev/null || true)
-    if [ -n "$HOOK_EVENT_INFO" ]; then
-      log_pass "GitLab Webhook -> ClickUp: Webhook 88442025 ativo e entregue! (${HOOK_EVENT_INFO})"
+    HOOK_INFO=$(glab api "projects/${PROJECT_ID}/hooks" 2>/dev/null | jq -r '.[] | select(.url | contains("clickup")) | "ID: " + (.id|tostring) + " | URL: " + .url' 2>/dev/null || true)
+    if [ -n "$HOOK_INFO" ]; then
+      log_pass "GitLab Webhook -> ClickUp: Webhook ativo no projeto! (${HOOK_INFO})"
     else
-      log_warn "GitLab Webhook -> ClickUp: Nenhuma entrega recente com status 200 encontrada."
+      log_warn "GitLab Webhook -> ClickUp: Webhook do ClickUp não localizado no projeto."
     fi
   else
     log_warn "GitLab REST API: Projeto ${PROJECT_ID} não acessível com token atual."

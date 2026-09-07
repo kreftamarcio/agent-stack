@@ -23,10 +23,10 @@ readonly MAGENTA='\033[35m'
 readonly RESET='\033[0m'
 
 # --- Constantes do Projeto ---
-readonly PROJECT_ID="86137903"
-readonly CANONICAL_GITLAB_PATH="test3701636/q1-agent-stack"
-readonly GITLAB_SSH_URL="git@gitlab.com:test3701636/q1-agent-stack.git"
-readonly GITLAB_HTTPS_URL="https://gitlab.com/test3701636/q1-agent-stack.git"
+readonly PROJECT_ID="86161811"
+readonly CANONICAL_GITLAB_PATH="Q1digital/q1-agent-stack"
+readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
+readonly GITLAB_HTTPS_URL="https://gitlab.com/Q1digital/q1-agent-stack.git"
 readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
 
 log_info()    { echo -e "${CYAN}[$(date -u +%H:%M:%SZ)] [INFO]${RESET} $*"; }
