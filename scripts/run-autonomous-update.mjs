@@ -9,8 +9,17 @@
  * Invariantes Garantidos:
  * - Fail-Closed: Qualquer falha em testes ou tipos interrompe imediatamente.
  * - Zero Evidência Fabricada: Roda baterias com saída mensurada.
- * - Circuit Breaker: Máximo de 3 tentativas para operações de rede/push.
+ * - Nunca escreve na branch padrão: cria branch dedicada e faz push nela.
+ * - Kill switch: AUTO_UPDATE_DISABLED=1 aborta antes de qualquer efeito.
+ * - Dry-run: DRY_RUN=1 executa o ciclo sem commit e sem push.
+ * - Caminhos proibidos: src/, scripts/, .gitlab/, .github/ e migrations/ nunca entram em stage.
+ * - Retry de push: até 3 tentativas com backoff (NÃO é circuit breaker por causa-raiz).
  */
+
+const AUTO_UPDATE_DISABLED = process.env.AUTO_UPDATE_DISABLED === "1";
+const DRY_RUN = process.env.DRY_RUN === "1";
+const FORBIDDEN_PATHS = ["src/", "scripts/", ".gitlab/", ".github/", "migrations/"];
+const PROTECTED_BRANCHES = new Set(["main", "master"]);
 
 import { execSync } from "node:child_process";
 import fs from "node:fs";
@@ -31,6 +40,10 @@ function run(cmd, desc, allowFailure = false) {
 }
 
 async function main() {
+  if (AUTO_UPDATE_DISABLED) {
+    console.log("Kill switch ativo (AUTO_UPDATE_DISABLED=1). Abortando antes de qualquer efeito.");
+    return;
+  }
   const startTime = Date.now();
   console.log("================================================================================");
   console.log("Q1 AGENT STACK — MOTOR DE AUTOATUALIZAÇÃO & SINCRONIZAÇÃO AUTÔNOMA");
@@ -83,13 +96,13 @@ async function main() {
     "validation_run_1_report.json",
     "reports/audit_history.jsonl",
     "skills/",
-    ".agents/",
-    "src/",
-    "scripts/",
-    ".gitlab/",
-    ".github/"
+    ".agents/"
   ];
   for (const p of canonicalPaths) {
+    if (FORBIDDEN_PATHS.some((f) => p === f || p.startsWith(f))) {
+      console.error(`Caminho proibido para escrita autônoma: ${p}. Abortando.`);
+      process.exit(2);
+    }
     if (fs.existsSync(p)) {
       run(`git add "${p}"`, `Stage do artefato canônico: ${p}`, true);
     }
@@ -104,11 +117,23 @@ async function main() {
     // Existem alterações canônicas prontas para commit
   }
 
-  const commitMsg = "chore(auto-update): sincronização autônoma periódica de skills, registry e evidências [skip ci]";
+  const commitMsg = "chore(auto-update): sincronização autônoma periódica de skills, registry e evidências";
+  if (DRY_RUN) {
+    console.log("DRY_RUN=1: alterações em stage, commit e push suprimidos.");
+    run("git diff --cached --stat", "Prévia do que seria commitado", true);
+    return;
+  }
   run(`git commit -m "${commitMsg}"`, "Commit atômico de autoatualização");
 
   // Circuit Breaker para Push (Máximo 3 tentativas com backoff)
-  const currentBranch = execSync("git rev-parse --abbrev-ref HEAD", { encoding: "utf8" }).trim() || "main";
+  let currentBranch = execSync("git rev-parse --abbrev-ref HEAD", { encoding: "utf8" }).trim() || "main";
+  if (PROTECTED_BRANCHES.has(currentBranch)) {
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+    const autoBranch = `chore/auto-update-${stamp}`;
+    console.log(`Branch atual "${currentBranch}" é protegida. Criando ${autoBranch} — escrita autônoma nunca vai para a branch padrão.`);
+    run(`git checkout -b ${autoBranch}`, "Criação da branch de autoatualização");
+    currentBranch = autoBranch;
+  }
   console.log(`\n🚀 Propagando atualização para a branch ${currentBranch}...`);
 
   const remotesOutput = execSync("git remote", { encoding: "utf8" }).trim().split("\n");
