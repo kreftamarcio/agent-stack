@@ -26,3 +26,8 @@ Use this skill when the user requests insights, analytics reports, or competitor
 ## Contrato & Invariantes de Segurança
 - Contrato de Dados: leitura estrita de métricas sem persistência de credenciais em disco.
 - Segurança de API: tokens autenticados via Graph API oficial em ambiente isolado.
+
+## Validação da skill
+1. Cálculo determinístico da taxa de engajamento conforme fórmula oficial da plataforma.
+2. Detecção de anomalias estatísticas em métricas de alcance e crescimento.
+3. Comparativo de benchmark concorrente preservando isolamento de dados de clientes.

@@ -43,6 +43,13 @@ export const AgentHandoffPayloadSchema = z.object({
 - [`@q1digital/agent-memory-index`](packages/agents/agent-memory-index)
 
 
+
+## Validação da skill
+1. Leilão de tarefas descentralizado atribui subtarefa ao agente com perfil compatível.
+2. Handoff com preservação de contexto valida contratos tipados na transição entre agentes.
+3. Detecção e isolamento de nós bizantinos impede propagação de falhas no enxame.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de multi-agent-swarm-orchestrator.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
