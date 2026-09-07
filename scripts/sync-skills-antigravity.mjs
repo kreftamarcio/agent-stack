@@ -2,8 +2,8 @@
 /**
  * Sincroniza o ecossistema cognitivo canônico para `.agents/`,
  * o diretório de descoberta do Antigravity IDE:
- * - `skills/`  -> `.agents/skills/`    (32 skills + módulos + registry.json)
- * - `agents/`  -> `.agents/personas/`  (7 personas: architect, auditor, ...)
+ * - `skills/`  -> `.agents/skills/`    (skills + módulos + registry.json)
+ * - `agents/`  -> `.agents/personas/`  (personas: architect, auditor, ...)
  *
  * Uso:  node scripts/sync-skills-antigravity.mjs
  *
