@@ -1,12 +1,11 @@
 # ⚡ Q1 AGENT STACK
 
-[![pipeline status](https://gitlab.com/Q1digital/q1-agent-stack/badges/main/pipeline.svg)](https://gitlab.com/Q1digital/q1-agent-stack/-/pipelines)
-
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
-- **Repositório GitLab:** https://gitlab.com/Q1digital/q1-agent-stack
+- **Repositório:** https://github.com/kreftamarcio/q1-agent-stack
+- **Espelho GitLab:** https://gitlab.com/Q1digital/q1-agent-stack
 - **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native, ClickUp Integration.
-- **Licença:** AGPL-3.0
+- **Licença:** MIT — ver [`LICENSE`](LICENSE)
 
 ---
 
