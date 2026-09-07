@@ -21,9 +21,13 @@
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": -27.5855,
-    "longitude": -48.6258
+    "latitude": -27.5528292,
+    "longitude": -48.6179217
   },
+  "hasMap": "https://www.google.com/maps/dir//-27.5528292,-48.6179217/@-27.5528292,-48.6179217,17z",
+  "sameAs": [
+    "https://instagram.com/ferreira_desentupidora_"
+  ],
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",

@@ -93,6 +93,17 @@ export function evaluateRegulatoryGates(input: BusinessProfileInput): {
     }
   }
 
+  // Gate D: Autenticação Google Search Console (Instant Verification Readiness)
+  if (input.googleSearchConsoleVerified) {
+    gates.push({
+      passed: true,
+      gateName: "GOOGLE_SEARCH_CONSOLE_INSTANT_VERIFICATION",
+      status: "CLEAR",
+      details: "Propriedade de domínio previamente verificada no Google Search Console. Elegível para verificação automática e instantânea no Google Business Profile utilizando a mesma Conta Google.",
+      requiredMitigations: [],
+    });
+  }
+
   // Decisão de Veredito
   const hasBlock = gates.some((g) => g.status === "BLOCK");
   const hasCondition = gates.some((g) => g.status === "CONDITION_APPLIED") || conditions.length > 0;
@@ -207,7 +218,7 @@ export function buildGoogleBusinessPayload(input: BusinessProfileInput): GoogleS
       radiusKm: input.serviceRadiusKm,
     },
     labels: ["desentupidora 24h", "sao jose", "florianopolis", "limpa fossa", "hidrojato"],
-    verificationMethodTarget: "SMS",
+    verificationMethodTarget: input.googleSearchConsoleVerified ? "SEARCH_CONSOLE_INSTANT" : "SMS",
   };
 
   return GoogleSubmissionPayloadSchema.parse(payload);

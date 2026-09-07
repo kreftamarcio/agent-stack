@@ -24,8 +24,8 @@ const FERREIRA_INPUT_FIXTURE: BusinessProfileInput = {
     state: "SC",
     postalCode: "88113-030",
     country: "Brasil",
-    latitude: -27.5855,
-    longitude: -48.6258,
+    latitude: -27.5528292,
+    longitude: -48.6179217,
   },
   serviceRadiusKm: 25,
   serviceCities: ["São José", "Florianópolis", "Palhoça", "Biguaçu"],
@@ -129,3 +129,25 @@ test("Business Onboarding — deve rejeitar CEP fora do padrão", () => {
     });
   });
 });
+
+test("Business Onboarding — deve ativar verificação instantânea quando autenticado no Google Search Console", () => {
+  const gscInput: BusinessProfileInput = {
+    ...FERREIRA_INPUT_FIXTURE,
+    googleSearchConsoleVerified: true,
+  };
+
+  const report = executeBusinessOnboarding(gscInput);
+  const gscGate = report.gatesEvaluated.find((g) => g.gateName === "GOOGLE_SEARCH_CONSOLE_INSTANT_VERIFICATION");
+
+  assert.ok(gscGate, "Gate de Search Console deve estar presente");
+  assert.equal(gscGate.status, "CLEAR");
+  assert.equal(report.googlePayload.verificationMethodTarget, "SEARCH_CONSOLE_INSTANT");
+
+  // Coordenadas exatas do site oficial
+  assert.equal(report.googlePayload.address.latitude, -27.5528292);
+  assert.equal(report.googlePayload.address.longitude, -48.6179217);
+  const geo = (report.localSeo.schemaJsonLd as { geo: { latitude: number; longitude: number } }).geo;
+  assert.equal(geo.latitude, -27.5528292);
+  assert.equal(geo.longitude, -48.6179217);
+});
+
