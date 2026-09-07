@@ -87,14 +87,12 @@ flowchart TD
 
 ---
 
-## 🧩 Skills Engine (42 Skills Canônicas)
+## 🧩 Skills Engine (59 Skills Indexadas)
 
 O catálogo de skills agnósticas de agente é indexado por um **registro machine-readable** (`skills/registry.json`) com contrato Zod estrito validado no CI a cada pipeline. Seguindo as orientações da **Anthropic** (*Equipping Agents for the Real World*), o núcleo opera via **Roteamento Semântico On-Demand**, eliminando gatilhos genéricos "catch-all":
 
-- **`skills/registry.json`** — índice canônico das 42 skills com domínio, guardrails (`maxAttempts <= 3`, `evidenceRequired: true`) e ciclo de vida estrito:
-  - **12 Validadas (`validated`)**: 100% de aprovação em baterias adversariais com `lastRun` registrado.
-  - **23 Em Avaliação (`unverified`)**: Skills em produção com contratos tipados e guardrails ativos.
-  - **7 Rascunhos (`draft`)**: Rascunhos de arquitetura e protótipos experimentais.
+- **`skills/registry.json`** — índice canônico das 59 skills com domínio, guardrails (`maxAttempts <= 3`, `evidenceRequired: true`) e ciclo de vida estrito. Estado do arquivo medido em 07/09/2026: **59 entradas, todas marcadas `validated`**; nenhuma em `unverified` ou `draft`.
+  - ⚠️ **A proveniência dessas marcações está sob revisão.** As 59 entradas compartilham um único `lastRun`, idêntico ao milissegundo e posterior ao próprio `generatedAt` do arquivo. Até que o registro seja regenerado com execução por skill, trate `validated` como não comprovado. Ver "Limitações e não implementado".
 - **`src/skills-registry/contract.ts`** — contrato Zod do registro, coberto por testes (`npm test`).
 - **`skills/registry.mcp-tool.json`** — ferramenta MCP `query_skill_registry` para consumo por qualquer agente compatível.
 
@@ -156,7 +154,11 @@ Todo MR e todo push na `main` executam o pipeline definido em `.gitlab-ci.yml` (
 |---|---|
 | quality | `typecheck` |
 | test | `unit_tests` (inclui os testes do contrato do registro de skills) |
-| security | `audit_security` + **SAST**, **Secret Detection** e **Dependency Scanning** (templates oficiais GitLab) |
+| security | `audit_security` + templates de **SAST** e **Secret Detection** |
+
+O template de Dependency Scanning está incluído no `.gitlab-ci.yml`, mas o job correspondente não aparece nas execuções observadas.
+
+No GitHub, `.github/workflows/ci.yml` roda em pull requests e pushes para `main` com quatro jobs bloqueantes: `typecheck`, `unit tests`, `dependency audit` e `lockfile drift`.
 
 ---
 
@@ -165,8 +167,29 @@ Todo MR e todo push na `main` executam o pipeline definido em `.gitlab-ci.yml` (
 - [`docs/MONOREPO_ARCHITECTURE.md`](docs/MONOREPO_ARCHITECTURE.md): Detalhamento técnico da arquitetura.
 - [`docs/LOOP_HARNESS_GRAFOS.md`](docs/LOOP_HARNESS_GRAFOS.md): Guia de arquitetura de grafos e loops.
 - [`docs/PACKAGES_MANIFEST.md`](docs/PACKAGES_MANIFEST.md): Lista completa dos 80 módulos e seus metadados.
-- [`skills/registry.json`](skills/registry.json): Registro canônico e machine-readable das 55 skills.
+- [`skills/registry.json`](skills/registry.json): Registro canônico e machine-readable das 59 skills.
 - [`SECURITY.md`](SECURITY.md): Política de divulgação responsável de vulnerabilidades.
+
+---
+
+## ⚠️ Limitações e não implementado
+
+Seção mantida deliberadamente: documentação que corre à frente da implementação é pior que documentação nenhuma.
+
+**Não implementado**
+- `scripts/q1-clickup-sync.ts` não existe. O workflow `clickup-brain-integration.yml` está declarado como não implementado e falha se acionado.
+- `Dockerfile` é esqueleto: imagens base sem digest, `COPY` comentado e `ENTRYPOINT` para um binário ausente no contexto de build.
+- Nenhuma tag e nenhuma release publicadas, apesar de `package.json` declarar `version: 1.0.0`. Não há `CHANGELOG`.
+- Sem `.github/dependabot.yml`.
+
+**Cobertura parcial**
+- `typecheck` e testes alcançam apenas `src/`: o `tsconfig.json` da raiz usa `include: ["src/**/*"]` e o script `test` roda `src/**/*.test.ts`. Os 80 pacotes de `packages/*` não são compilados nem testados por nenhuma pipeline.
+- Não há gate de cobertura de testes.
+
+**Dívida datada (07/09/2026)**
+- `registry.json`: 59 entradas `validated` com um único `lastRun` compartilhado, posterior ao `generatedAt`. Regeneração com execução por skill pendente.
+- `zod` está em `devDependencies` embora `src/index.ts` o importe em tempo de execução.
+- `PACKAGES_MANIFEST.md` existe na raiz e em `docs/` com o mesmo conteúdo.
 
 ---
 Desenvolvido por **Marcio Krefta** — Q1 Digital
