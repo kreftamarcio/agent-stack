@@ -313,7 +313,116 @@ export const ClippingReportSchema = z
   });
 export type ClippingReport = z.infer<typeof ClippingReportSchema>;
 
+/**
+ * 12. TacoclipExecutionReport — Contrato de Execução e Saída YAML (ClickUp AI Skill Standard)
+ */
+export const PlacementAccessStatusSchema = z.enum(["OPENED", "BLOCKED", "PARTIAL"]);
+export type PlacementAccessStatus = z.infer<typeof PlacementAccessStatusSchema>;
+
+export const PlacementConfidenceSchema = z.enum(["HIGH", "MEDIUM", "LOW"]);
+export type PlacementConfidence = z.infer<typeof PlacementConfidenceSchema>;
+
+export const ExclusionReasonSchema = z.enum([
+  "DUPLICATE",
+  "HOMONYM",
+  "OUT_OF_WINDOW",
+  "NO_TARGET_EVIDENCE",
+  "INACCESSIBLE",
+]);
+export type ExclusionReason = z.infer<typeof ExclusionReasonSchema>;
+
+export const ExecutionVerdictSchema = z.enum(["PASS", "PASS_WITH_GAPS", "ABSTAIN"]);
+export type ExecutionVerdict = z.infer<typeof ExecutionVerdictSchema>;
+
+export const ExecutionMetadataSchema = z
+  .object({
+    client: z.string().min(1),
+    target: z.string().min(1),
+    cutoff: z.string().regex(ISO_UTC_REGEX),
+    territories_checked: z.array(z.string().min(1)).min(1),
+    channels_checked: z.array(TacoClipChannelSchema).min(1),
+    queries_run: z.array(z.string().min(1)).min(1),
+    candidates_found: z.number().int().min(0),
+    urls_opened: z.number().int().min(0),
+    placements_validated: z.number().int().min(0),
+    independent_origins: z.number().int().min(0),
+    canonical_stories: z.number().int().min(0),
+  })
+  .strict();
+export type ExecutionMetadata = z.infer<typeof ExecutionMetadataSchema>;
+
+export const ValidatedPlacementOutputSchema = z
+  .object({
+    title: z.string().min(1),
+    canonical_url: z.string().url(),
+    outlet: z.string().min(1),
+    author: z.string().nullable(),
+    published_at: z.string().regex(ISO_UTC_REGEX).nullable(),
+    channel: TacoClipChannelSchema,
+    territory: z.string().min(1),
+    origin_group: z.string().min(1),
+    evidence_excerpt: z.string().min(1),
+    access_status: PlacementAccessStatusSchema,
+    confidence: PlacementConfidenceSchema,
+  })
+  .strict();
+export type ValidatedPlacementOutput = z.infer<typeof ValidatedPlacementOutputSchema>;
+
+export const ExcludedItemSchema = z
+  .object({
+    url: z.string().url(),
+    reason: ExclusionReasonSchema,
+  })
+  .strict();
+export type ExcludedItem = z.infer<typeof ExcludedItemSchema>;
+
+export const TacoclipExecutionReportSchema = z
+  .object({
+    execution: ExecutionMetadataSchema,
+    placements: z.array(ValidatedPlacementOutputSchema),
+    excluded: z.array(ExcludedItemSchema),
+    gaps: z.array(z.string()),
+    next_action: z.string().min(1),
+    verdict: ExecutionVerdictSchema,
+  })
+  .strict()
+  .superRefine((report, ctx) => {
+    if (report.execution.placements_validated !== report.placements.length) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["execution", "placements_validated"],
+        message: `placements_validated (${report.execution.placements_validated}) não coincide com o tamanho do array placements (${report.placements.length})`,
+      });
+    }
+    if (report.execution.independent_origins > report.execution.placements_validated) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["execution", "independent_origins"],
+        message: `independent_origins (${report.execution.independent_origins}) não pode exceder placements_validated (${report.execution.placements_validated})`,
+      });
+    }
+    if (report.execution.canonical_stories > report.execution.independent_origins) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["execution", "canonical_stories"],
+        message: `canonical_stories (${report.execution.canonical_stories}) não pode exceder independent_origins (${report.execution.independent_origins})`,
+      });
+    }
+    for (let i = 0; i < report.placements.length; i++) {
+      const p = report.placements[i];
+      if (p.access_status === "BLOCKED") {
+        ctx.addIssue({
+          code: "custom",
+          path: ["placements", i, "access_status"],
+          message: `Hard gate: placement '${p.canonical_url}' com status BLOCKED não pode constar como placement validado.`,
+        });
+      }
+    }
+  });
+export type TacoclipExecutionReport = z.infer<typeof TacoclipExecutionReportSchema>;
+
 // Aliases de retrocompatibilidade
 export const TacoClipTerritorySchema = ScopeSchema;
 export const TacoClipEditorialBriefingSchema = BriefingSchema;
 export const TacoClipItemSchema = CandidateSchema;
+

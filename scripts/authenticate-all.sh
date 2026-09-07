@@ -6,7 +6,7 @@
 #             1. Identidade Git & Runtime
 #             2. GitLab (SSH, CLI, REST API, Duo)
 #             3. GitHub (Remote & Conectividade)
-#             4. ClickUp Brain (API & Tarefa Mestre 86eyu6bvj)
+#             4. ClickUp Brain (API & Tarefa Mestre z9c630jzba)
 #             5. Contratos Zod & 55 Skills (0 Órfãs)
 #             6. Espelho .agents & Anti-Deriva
 #             7. Quality Gate (Typecheck, 60/60 Testes, Audit Security)
@@ -31,7 +31,7 @@ readonly PROJECT_ID="86161811"
 readonly GITLAB_CANONICAL_PATH="Q1digital/q1-agent-stack"
 readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
 readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
-readonly CLICKUP_TASK_ID="86eyu6bvj"
+readonly CLICKUP_TASK_ID="z9c630jzba"
 
 TOTAL_STEPS=7
 CURRENT_STEP=0
@@ -165,7 +165,7 @@ fi
 # ──────────────────────────────────────────────────────────────────────────────
 # 4. CLICKUP BRAIN (API & TAREFA MESTRE)
 # ──────────────────────────────────────────────────────────────────────────────
-log_header "Autenticação ClickUp Brain (API & Tarefa Mestre 86eyu6bvj)"
+log_header "Autenticação ClickUp Brain (API & Tarefa Mestre z9c630jzba)"
 
 if [ -n "${CLICKUP_API_KEY:-}" ]; then
   TASK_CHECK=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: ${CLICKUP_API_KEY}" "https://api.clickup.com/api/v2/task/${CLICKUP_TASK_ID}" || echo "000")
