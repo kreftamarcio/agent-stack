@@ -1,55 +1,63 @@
-name: Q1 ClickUp Brain & AI Integration
+# Q1 ClickUp Brain — ponte de integração
+#
+# ESTADO: NÃO IMPLEMENTADO. O script que este workflow deveria executar
+# (scripts/q1-clickup-sync.ts) não existe no repositório. Enquanto não existir,
+# este workflow é acionável apenas manualmente e falha de forma explícita em vez
+# de imprimir sucesso.
+#
+# Postura de segurança desta pipeline:
+# - Sem gatilhos automáticos. Só workflow_dispatch (acionamento manual).
+#   Os gatilhos anteriores (push, pull_request, issues, issue_comment) faziam
+#   qualquer evento do repositório iniciar uma execução com secrets disponíveis.
+# - permissions: contents: read. Antes não havia bloco permissions, então o
+#   GITHUB_TOKEN assumia a permissão padrão do repositório.
+# - Sem token de administrador no checkout e persist-credentials: false, para
+#   que nenhuma credencial fique gravada no .git/config do runner.
+# - Sem instalação de dependências. Não há script para executar, e um
+#   `npm ci` na raiz resolveria os 80 workspaces, executando scripts de
+#   ciclo de vida de toda a árvore sem necessidade.
+# - Actions fixadas por SHA de commit completo, com a tag em comentário.
+#   Origem dos SHAs (API do GitHub, lidos em 2026-09-07):
+#     actions/checkout v7.0.1 -> 3d3c42e5aac5ba805825da76410c181273ba90b1
+#
+# Quando scripts/q1-clickup-sync.ts existir: reintroduzir a instalação com
+# `npm ci` (sem rota alternativa) e injetar apenas os secrets estritamente
+# necessários, no step que os usa.
+
+name: Q1 ClickUp Brain (não implementado)
 
 on:
-  push:
-    branches: [ "main", "master", "develop" ]
-  pull_request:
-    types: [opened, synchronize, reopened, closed]
-  issues:
-    types: [opened, edited, closed, reopened]
-  issue_comment:
-    types: [created, edited]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: clickup-brain-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
 jobs:
-  q1-brain-sync:
-    name: Sync with ClickUp Brain
-    runs-on: ubuntu-latest
+  clickup-brain-sync:
+    name: ClickUp Brain sync
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          # Ensure full history for semantic routing and brain context
-          fetch-depth: 0
-          token: ${{ secrets.GH_ADMIN_TOKEN || secrets.GITHUB_TOKEN }}
+          persist-credentials: false
 
-      - name: Setup Node.js (Q1 Agent Stack Runtime)
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-          cache: 'npm'
-
-      - name: Install Dependencies
-        run: npm ci || npm install
-
-      - name: Execute ClickUp Brain Telemetry & Hooks
-        env:
-          GITHUB_ADMIN_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
-          CLICKUP_API_KEY: ${{ secrets.CLICKUP_API_KEY }}
-          CLICKUP_LIST_ID: "2kzn1z2c"
-          WORKSPACE_ID: "90182843468"
+      - name: Verificar se o script de sincronização existe
         run: |
-          echo "Conectando ao ClickUp Brain (List: $CLICKUP_LIST_ID, Workspace: $WORKSPACE_ID)..."
-          
-          if [ -z "$GITHUB_ADMIN_TOKEN" ]; then
-            echo "Aviso: GH_ADMIN_TOKEN não encontrado. Executando com token padrão."
-          else
-            echo "✅ GH_ADMIN_TOKEN autenticado para controle de repositório."
+          if [ ! -f "scripts/q1-clickup-sync.ts" ]; then
+            echo "scripts/q1-clickup-sync.ts não existe neste repositório."
+            echo "Este workflow está declarado como NÃO IMPLEMENTADO."
+            echo "Implemente o script ou remova este arquivo."
+            exit 1
           fi
-          
-          # Se existir um script local de integração do Q1 Agent Stack, execute-o:
-          if [ -f "scripts/q1-clickup-sync.ts" ]; then
-            npx tsx scripts/q1-clickup-sync.ts
-          else
-            echo "Nenhum script customizado encontrado. Sincronização passiva concluída."
-          fi
+          echo "Script encontrado. Reintroduza a instalação de dependências e os secrets necessários antes de executá-lo."
+          exit 1
