@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import {
   SkillManifestSchema,
@@ -139,10 +139,10 @@ describe("SkillRegistrySchema", () => {
   });
 
   it("parses the committed skills/registry.json with unique ids", () => {
-    const raw = readFileSync(
-      join(process.cwd(), "skills", "registry.json"),
-      "utf8",
-    );
+    const candidatePath = join(process.cwd(), "skills", "registry.json");
+    const fallbackPath = join(process.cwd(), ".agents", "skills", "registry.json");
+    const registryPath = existsSync(candidatePath) ? candidatePath : fallbackPath;
+    const raw = readFileSync(registryPath, "utf8");
     const registry = parseSkillRegistry(JSON.parse(raw));
     assert.ok(registry.skills.length >= 32, "Registry should have at least 32 skills");
     const ids = registry.skills.map((skill) => skill.id);
