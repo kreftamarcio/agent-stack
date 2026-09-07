@@ -89,14 +89,12 @@ When using ClickUp's AI (Brain), these same rules apply:
 - Instead: reference the specific task ID and acceptance criteria
 - Ask Brain to verify against the task's checklist, not general knowledge
 
-## Verification
 
-- [ ] Goal is explicitly pinned at start of every iteration
-- [ ] State written to external store (not just conversation)
-- [ ] Active recall performed every 5 tool calls
-- [ ] No-progress detected and handled (different approach or escalation)
-- [ ] Checkpoint saved before complex operations
-- [ ] ClickUp work-log updated with progress
+
+## Validação da skill
+1. Objetivo fixado explicitamente no início de cada iteração sem desvio contextual.
+2. Estado externalizado em store auditável com hash de integridade SHA-256.
+3. Recall ativo executado a cada 5 chamadas de ferramenta mantendo integridade das invariantes.
 
 
 ## Quando usar (Triggers de Ativação)

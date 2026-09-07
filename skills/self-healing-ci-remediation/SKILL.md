@@ -28,6 +28,13 @@ export const ASTCorrectionPayloadSchema = z.object({
 ```
 
 
+
+## Validação da skill
+1. Parsing de log de CI identifica tipo de erro, arquivo afetado e linha da falha.
+2. Geração determinística de micro-patch corrige regressão mantendo contratos de I/O.
+3. Circuit breaker de remediação aborta processo após 3 falhas consecutivas de build.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de self-healing-ci-remediation.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

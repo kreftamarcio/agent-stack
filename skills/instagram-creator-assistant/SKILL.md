@@ -26,3 +26,8 @@ Use this skill when the user wants to publish or schedule content to Instagram.
 ## Contrato & Invariantes de Segurança
 - Contrato de Publicação: respeito ao teto de 24h e limite da Meta API.
 - Invariante de Integridade: mídias validadas previamente por hash e URL HTTPS pública.
+
+## Validação da skill
+1. Validação de proporção de tela e formatos de mídia suportados (1:1, 4:5, 9:16).
+2. Limitação rigorosa de hashtags ao teto da API da Meta (máximo 30 tags).
+3. Verificação de limites de agendamento prévio antes da programação do post.
