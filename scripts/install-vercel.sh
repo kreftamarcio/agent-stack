@@ -2,7 +2,7 @@
 # ─────────────────────────────────────────────────────────────────────
 # q1-agent-stack
 # Copyright (C) 2026 Marcio Krefta Fontella <kreftamarcio1@gmail.com>
-# Licensed under AGPL-3.0. See LICENSE file in the project root.
+# Licensed under MIT. See LICENSE file in the project root.
 # https://github.com/kreftamarcio/q1-agent-stack
 # ─────────────────────────────────────────────────────────────────────
 # ============================================================
