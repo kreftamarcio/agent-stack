@@ -3,7 +3,7 @@
 > **Memória Canônica e Permanente do Q1 Agent Stack**
 > Carregada automaticamente por Antigravity IDE, Claude Code, Gemini CLI e ClickUp Brain.
 > Última sincronização total: **2026-09-06T06:48:00Z**
-> Commit de referência na `main`: `15bf99c` | GitLab MR !20 (Merged)
+> Commit de referência: não reconferido nesta revisão. A referência anterior (`15bf99c` / GitLab MR !20) não corresponde ao histórico atual.
 
 ---
 
@@ -11,8 +11,8 @@
 
 O Q1 Agent Stack opera sob o princípio da **Fonte Única de Verdade Canônica**:
 - **Canônico:**
-  - `skills/`: 46 skills indexadas (incluindo as 4 skills do Instagram promovidas: `instagram-analytics-advisor`, `instagram-creator-assistant`, `instagram-messaging-handler`, `instagram-moderation-sentinel`).
-  - `agents/`: 8 personas completas (incluindo `phd-ai-software-engineer.md`).
+  - `skills/`: 59 skills indexadas (incluindo as 4 skills do Instagram promovidas: `instagram-analytics-advisor`, `instagram-creator-assistant`, `instagram-messaging-handler`, `instagram-moderation-sentinel`).
+  - `.agents/personas/`: personas do stack (incluindo `phd-ai-software-engineer.md`). O diretório `agents/` na raiz foi removido.
   - `skills/registry.json`: Registro central com validação Zod estrita (`SkillRegistrySchema`).
 - **Espelho Antigravity IDE:**
   - `.agents/skills/` ⟵ Espelho exato de `skills/` (`diff -rq`: 0 diferenças).
@@ -57,7 +57,7 @@ Definidos em `skills/frontier-agent-operating-principles/SKILL.md` e `universal-
 
 ## 4. Benchmark Golden & Evidências de Autenticação
 
-- **Suíte de Testes:** 31/31 testes aprovados (`npm test`, 5 suítes).
+- **Suíte de Testes:** número não reconferido nesta revisão — rode `npm test` para o valor atual. A contagem anterior (31/31 em 5 suítes) está desatualizada.
 - **Compilação de Tipos:** `npm run typecheck` (`tsc --noEmit`) aprovado com 0 erros.
 - **Segurança de Dependências:** `npm audit --audit-level=high` com 0 vulnerabilidades.
 - **Varredura de Segredos:** Zero credenciais reais expostas no repositório.

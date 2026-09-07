@@ -46,7 +46,7 @@ async function main() {
   // 3. Execução da Bateria Honesta de Runtime
   run("npx tsx scripts/execute_skill_validation_battery.ts", "3/6 Bateria de Runtime & Registry Honesto");
 
-  // 4. Conferência dos 5 Gates Estáticos (100% das 47 skills)
+  // 4. Conferência dos 5 Gates Estáticos (todas as skills do registry)
   run("npx tsx scripts/validate_and_authenticate_all_skills_5x.ts", "4/6 Conferência dos 5 Gates Estáticos");
 
   // 5. Sincronização da infraestrutura IDE .agents/
