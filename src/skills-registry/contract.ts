@@ -14,6 +14,13 @@ export const SKILL_PATH_PATTERN = /^(?:skills|packages)\/.*\/SKILL\.md$/;
 const ISO_UTC_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z$/;
 const SEMVER_PATTERN = /^\d+\.\d+\.\d+$/;
 
+/**
+ * Acima deste numero, um unico lastRun identico ao milissegundo compartilhado
+ * por skills validadas e assinatura de escrita em lote, nao de N baterias
+ * adversariais independentes.
+ */
+export const BATCH_STAMP_THRESHOLD = 3;
+
 export const SkillDomainSchema = z.enum([
   "agents",
   "rag",
@@ -125,6 +132,41 @@ export const SkillRegistrySchema = z
       }
       seen.add(skill.id);
     });
+
+    // Evidencia nao pode ser posterior ao arquivo que a declara.
+    const generatedAtMs = Date.parse(registry.generatedAt);
+    registry.skills.forEach((skill, index) => {
+      const { lastRun } = skill.validation;
+      if (lastRun === null) return;
+      const lastRunMs = Date.parse(lastRun);
+      if (
+        Number.isFinite(generatedAtMs) &&
+        Number.isFinite(lastRunMs) &&
+        lastRunMs > generatedAtMs
+      ) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["skills", index, "validation", "lastRun"],
+          message: `lastRun (${lastRun}) is later than generatedAt (${registry.generatedAt}); a generated registry cannot contain runs executed after it was written`,
+        });
+      }
+    });
+
+    // Carimbo em lote: baterias independentes nao terminam no mesmo milissegundo.
+    const validatedRuns = registry.skills
+      .filter((skill) => skill.status === "validated")
+      .map((skill) => skill.validation.lastRun)
+      .filter((run): run is string => run !== null);
+    if (
+      validatedRuns.length >= BATCH_STAMP_THRESHOLD &&
+      new Set(validatedRuns).size === 1
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["skills"],
+        message: `${validatedRuns.length} validated skills share a single identical lastRun (${validatedRuns[0]}); independent adversarial batteries do not finish at the same millisecond`,
+      });
+    }
   });
 
 export type SkillManifest = z.infer<typeof SkillManifestSchema>;
