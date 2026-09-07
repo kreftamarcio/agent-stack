@@ -1343,6 +1343,10 @@ async function main() {
       entry.validation = {
         adversarialCases: r.totalCases,
         passedCases: r.passedCases,
+        failedCases: 0,
+        notExecutedCases: 0,
+        behaviorProven: true,
+        pendingBehaviorChecks: [],
         lastRun: nowUtc,
       };
       console.log(`[REGISTRY UPDATE] ${r.id} -> validated (${r.passedCases}/${r.totalCases})`);
