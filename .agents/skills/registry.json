@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-07T00:56:26.002Z",
+  "generatedAt": "2026-09-07T01:32:54.625Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
@@ -865,6 +865,54 @@
       "modules": []
     },
     {
+      "id": "llm-cost-engineering",
+      "name": "LLM Cost Engineering",
+      "domain": "context",
+      "path": "skills/llm-cost-engineering/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 4,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:39:00.635Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "llm-observability-tracing",
+      "name": "LLM Observability & Tracing",
+      "domain": "quality",
+      "path": "skills/llm-observability-tracing/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 4,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:39:00.635Z"
+      },
+      "modules": []
+    },
+    {
       "id": "loop-graph-architecture",
       "name": "Loop Graph Architecture",
       "domain": "agents",
@@ -975,6 +1023,30 @@
         "failedCases": 0,
         "notExecutedCases": 0,
         "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T00:39:00.635Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "pii-guard-lgpd",
+      "name": "PII Guard LGPD",
+      "domain": "security",
+      "path": "skills/pii-guard-lgpd/SKILL.md",
+      "status": "structurally-verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "scope": "structural+runtime-hook",
+        "totalCases": 4,
+        "passedCases": 4,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": false,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-07T00:39:00.635Z"
       },
