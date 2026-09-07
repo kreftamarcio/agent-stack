@@ -162,12 +162,12 @@ Todo MR e todo push na `main` executam o pipeline definido em `.gitlab-ci.yml` (
 ---
 
 ## 📜 Documentos de Governança
-- `DEVELOPMENT.md`: Regras de desenvolvimento e padrões de código.
-- `MONOREPO_ARCHITECTURE.md`: Detalhamento técnico da arquitetura.
-- `LOOP_HARNESS_GRAFOS.md`: Guia de arquitetura de grafos e loops.
-- `PACKAGES_MANIFEST.md`: Lista completa dos 80 módulos e seus metadados.
-- `skills/registry.json`: Registro canônico e machine-readable das 42 skills.
-- `SECURITY.md`: Política de divulgação responsável de vulnerabilidades.
+- [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md): Regras de desenvolvimento e padrões de código.
+- [`docs/MONOREPO_ARCHITECTURE.md`](docs/MONOREPO_ARCHITECTURE.md): Detalhamento técnico da arquitetura.
+- [`docs/LOOP_HARNESS_GRAFOS.md`](docs/LOOP_HARNESS_GRAFOS.md): Guia de arquitetura de grafos e loops.
+- [`docs/PACKAGES_MANIFEST.md`](docs/PACKAGES_MANIFEST.md): Lista completa dos 80 módulos e seus metadados.
+- [`skills/registry.json`](skills/registry.json): Registro canônico e machine-readable das 55 skills.
+- [`SECURITY.md`](SECURITY.md): Política de divulgação responsável de vulnerabilidades.
 
 ---
 Desenvolvido por **Marcio Krefta** — Q1 Digital
