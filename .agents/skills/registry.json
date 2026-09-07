@@ -21,7 +21,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -44,7 +44,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -67,7 +67,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -90,7 +90,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -113,7 +113,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -136,7 +136,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -159,7 +159,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -182,7 +182,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "claude.md",
@@ -209,7 +209,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -232,7 +232,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -255,7 +255,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -278,7 +278,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "adversarial-benchmarks.md",
@@ -313,7 +313,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -336,7 +336,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -359,7 +359,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -382,7 +382,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -405,7 +405,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -428,7 +428,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -454,7 +454,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -477,7 +477,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -500,7 +500,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -523,7 +523,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -546,7 +546,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -569,7 +569,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -592,7 +592,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -633,7 +633,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -656,7 +656,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -682,7 +682,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -705,7 +705,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -728,7 +728,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -751,7 +751,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -774,7 +774,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -797,7 +797,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -820,7 +820,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -843,7 +843,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -866,7 +866,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -889,7 +889,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -912,7 +912,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -935,7 +935,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -958,7 +958,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -981,7 +981,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1004,7 +1004,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1027,7 +1027,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1050,7 +1050,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1073,7 +1073,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1096,7 +1096,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1119,7 +1119,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1142,7 +1142,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1165,7 +1165,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1188,7 +1188,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": [
         "modules/territorio.md",
@@ -1216,7 +1216,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1239,7 +1239,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1262,7 +1262,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1285,7 +1285,7 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     },
@@ -1308,7 +1308,76 @@
         "notExecutedCases": 0,
         "behaviorProven": true,
         "pendingBehaviorChecks": [],
-        "lastRun": "2026-09-07T14:37:21.626Z"
+        "lastRun": "2026-09-07T14:40:48.112Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "kernel-de-confianca",
+      "name": "Kernel de Confiança",
+      "domain": "security",
+      "path": "skills/kernel-de-confianca/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T14:40:48.112Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "inventario-ai-bom",
+      "name": "Inventário AI-BOM",
+      "domain": "security",
+      "path": "skills/inventario-ai-bom/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T14:40:48.112Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "triagem-ice-rice",
+      "name": "Triagem ICE RICE",
+      "domain": "quality",
+      "path": "skills/triagem-ice-rice/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-07T14:40:48.112Z"
       },
       "modules": []
     }

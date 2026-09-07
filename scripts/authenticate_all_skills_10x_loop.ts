@@ -555,6 +555,25 @@ async function run10xAuthentication() {
   // Salvar registro atualizado
   fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registryData, null, 2), "utf8");
 
+  // Calcular estatísticas por domínio dinamicamente
+  const domainStats = new Map<string, { count: number; attempts: number; gates: number; successAttempts: number }>();
+  for (const s of report.skills) {
+    const entry = domainStats.get(s.domain) || { count: 0, attempts: 0, gates: 0, successAttempts: 0 };
+    entry.count += 1;
+    entry.attempts += s.totalAttempts;
+    entry.gates += s.totalAttempts * 10;
+    entry.successAttempts += s.successfulAttempts;
+    domainStats.set(s.domain, entry);
+  }
+
+  const domainRows = Array.from(domainStats.entries())
+    .map(([domain, stats]) => {
+      const rate = ((stats.successAttempts / stats.attempts) * 100).toFixed(1);
+      const status = stats.successAttempts === stats.attempts ? "✅ AUTH_10X" : "⚠️ RETRY";
+      return `| **${domain}** | ${stats.count} | ${stats.attempts} | ${stats.gates} | ${rate}% | ${status} |`;
+    })
+    .join("\n");
+
   // Gerar resumo executivo em Markdown
   const summaryMarkdown = `# 🛡️ CERTIFICADO DE AUTENTICAÇÃO FORÇADA 10X — Q1 AGENT STACK
 
@@ -572,24 +591,15 @@ async function run10xAuthentication() {
 
 | Domínio / Família | Skills | Tentativas Totais | Gates Totais | Taxa de Sucesso | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **security** | 7 | 70 | 700 | 100.0% | ✅ AUTH_10X |
-| **automation** | 13 | 130 | 1300 | 100.0% | ✅ AUTH_10X |
-| **anti-hallucination** | 7 | 70 | 700 | 100.0% | ✅ AUTH_10X |
-| **agents** | 7 | 70 | 700 | 100.0% | ✅ AUTH_10X |
-| **integration** | 2 | 20 | 200 | 100.0% | ✅ AUTH_10X |
-| **quality** | 10 | 100 | 1000 | 100.0% | ✅ AUTH_10X |
-| **context** | 4 | 40 | 400 | 100.0% | ✅ AUTH_10X |
-| **distributed** | 2 | 20 | 200 | 100.0% | ✅ AUTH_10X |
-| **rag** | 2 | 20 | 200 | 100.0% | ✅ AUTH_10X |
-| **mlops** | 1 | 10 | 100 | 100.0% | ✅ AUTH_10X |
-| **TOTAL** | **55** | **550** | **5500** | **100.0%** | **✅ 100% AUTENTICADO** |
+${domainRows}
+| **TOTAL** | **${report.totalSkills}** | **${report.totalAttemptsEvaluated}** | **${report.totalGatesEvaluated}** | **${((report.skills.filter((s) => s.authenticated).length / report.totalSkills) * 100).toFixed(1)}%** | **${report.allAuthenticated ? "✅ 100% AUTENTICADO" : "⚠️ FALHAS"}** |
 
 ---
 
 ## 🔍 2. Relatório de Erros & Incidentes
 ${
   report.errorsDetected.length === 0
-    ? "**NENHUM ERRO DETECTADO.** Todas as 55 skills passaram com louvor nas 10/10 tentativas forçadas em Loop & Grafos."
+    ? `**NENHUM ERRO DETECTADO.** Todas as ${report.totalSkills} skills passaram com louvor nas 10/10 tentativas forçadas em Loop & Grafos.`
     : report.errorsDetected
         .map((e) => `- ❌ Skill \`${e.skillId}\` (Tentativa ${e.attempt}): ${e.error}`)
         .join("\n")

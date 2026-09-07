@@ -240,9 +240,11 @@ else
 fi
 
 # Teste de deriva de 2ª geração
+HASH_GEN1=$(find .agents/ -type f -exec sha256sum {} + | sort | sha256sum)
 node scripts/sync-skills-antigravity.mjs >/dev/null 2>&1
-if git diff --exit-code .agents/ >/dev/null 2>&1; then
-  log_pass "Teste de Deriva de 2ª Geração: PASS (idempotência perfeita)."
+HASH_GEN2=$(find .agents/ -type f -exec sha256sum {} + | sort | sha256sum)
+if [ "$HASH_GEN1" = "$HASH_GEN2" ]; then
+  log_pass "Teste de Deriva de 2ª Geração: PASS (idempotência perfeita comprovada)."
 else
   log_fail "Falha no teste de deriva: saídas diferem entre gerações consecutivas."
 fi
