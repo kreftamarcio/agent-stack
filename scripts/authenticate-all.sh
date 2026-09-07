@@ -124,6 +124,14 @@ if command -v glab >/dev/null 2>&1; then
   if [ -n "$PROJ_INFO" ] && echo "$PROJ_INFO" | grep -q "\"id\":${PROJECT_ID}"; then
     PROJ_PATH=$(echo "$PROJ_INFO" | grep -o '"path_with_namespace":"[^"]*"' | cut -d'"' -f4)
     log_pass "GitLab REST API: Projeto ${PROJECT_ID} autenticado ('${PROJ_PATH}') com permissões de acesso ativas."
+
+    # Validação de Webhook e Entrega Real ao ClickUp
+    HOOK_EVENT_INFO=$(glab api "projects/${PROJECT_ID}/hooks/88442025/events" 2>/dev/null | jq -r '.[0] | select(.response_status == "200") | "ID: " + (.id|tostring) + " | Status: " + .response_status + " | Body: " + .response_body + " | Data: " + .created_at' 2>/dev/null || true)
+    if [ -n "$HOOK_EVENT_INFO" ]; then
+      log_pass "GitLab Webhook -> ClickUp: Webhook 88442025 ativo e entregue! (${HOOK_EVENT_INFO})"
+    else
+      log_warn "GitLab Webhook -> ClickUp: Nenhuma entrega recente com status 200 encontrada."
+    fi
   else
     log_warn "GitLab REST API: Projeto ${PROJECT_ID} não acessível com token atual."
   fi
