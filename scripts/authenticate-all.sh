@@ -12,6 +12,11 @@
 #             7. Quality Gate (Typecheck, 60/60 Testes, Audit Security)
 # ==============================================================================
 set -uo pipefail
+# Auto-navegação para a raiz do repositório (funciona a partir de qualquer pasta)
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
+cd "${REPO_ROOT}" || { echo "Erro ao navegar para ${REPO_ROOT}"; exit 1; }
+
 
 readonly BOLD='\033[1m'
 readonly GREEN='\033[32m'
