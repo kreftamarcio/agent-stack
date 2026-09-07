@@ -9,6 +9,6 @@ description: Apuração jornalística rigorosa de fontes primárias, detecção 
 Executar a validação primária de fatos contidos em matérias jornalísticas e classificar a publicação no canal correto (EARNED, SHARED, OWNED, etc.).
 
 ## 2. Invariantes
-1. Fonte primária obrigatória (\`primarySourceVerified: true\` apenas com URL ou documento auditado).
-2. Marcação explícita de incerteza (\`comprovado\`, \`forte-evidência\`, \`plausível\`, \`especulativo\`).
+1. Fonte primária obrigatória (`primarySourceVerified: true` apenas com URL ou documento auditado).
+2. Marcação explícita de incerteza (`comprovado`, `forte-evidência`, `plausível`, `especulativo`).
 3. Rejeição de press-releases maquiados como mídia espontânea sem validação independente.
