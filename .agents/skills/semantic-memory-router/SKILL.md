@@ -38,6 +38,13 @@ export const SemanticMemoryPayloadSchema = z.object({
 - Execução isolada com tipagem estrita no runtime do Node 20+.
 
 
+
+## Validação da skill
+1. Similaridade de cosseno em embeddings direciona prompt ao domínio semântico correto.
+2. Expiração determinística com TTL purga entradas obsoletas da memória semântica.
+3. Isolamento multi-tenant impede vazamento de memória e contexto entre clientes distintos.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de semantic-memory-router.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

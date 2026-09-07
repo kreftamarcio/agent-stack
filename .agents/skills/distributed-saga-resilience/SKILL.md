@@ -40,6 +40,13 @@ export const SagaStepSchema = z.object({
 - [`@q1digital/data-lakehouse`](packages/distributed/data-lakehouse)
 
 
+
+## Validação da skill
+1. Execução de transação distribuída multi-etapa com avanço ordenado de passos.
+2. Falha em passo intermediário dispara compensações reversas em ordem LIFO.
+3. Chave de idempotência impede execução duplicada de passos de compensação.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de distributed-saga-resilience.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

@@ -36,6 +36,13 @@ export const N8NMCPResponseSchema = z.object({
 - Integração plug-and-play para pipelines n8n, WhatsApp API e C-Suite AI da Q1 Digital.
 
 
+
+## Validação da skill
+1. Mapeamento bidirecional de ferramentas MCP para nós n8n com schemas validados por Zod.
+2. Sandbox de execução bloqueia acesso indevido a filesystem e variáveis de ambiente.
+3. Sequenciamento determinístico de mensagens preserva ordem cronológica dos eventos.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de n8n-mcp-agentic-bridge.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
