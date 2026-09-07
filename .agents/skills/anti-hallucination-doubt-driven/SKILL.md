@@ -91,17 +91,12 @@ When doubt cycle reveals actionable issues:
 - Loop >3 cycles without escalating
 - Skip doubt under time pressure on high-stakes code
 
-## Verification
-
-- [ ] Every non-trivial decision was named as a CLAIM
-- [ ] Reviewer received ARTIFACT + CONTRACT only (not CLAIM)
-- [ ] Reviewer prompt was adversarial ("find issues")
-- [ ] Findings classified using precedence order
-- [ ] Stop condition met (trivial / 3 cycles / user override)
-- [ ] Actionable findings fixed
-- [ ] Trade-offs documented in ClickUp decision-log
-
 
 ## Regras e Contratos de Segurança (Safety & Contracts)
 - Toda entrada e saída deve respeitar contratos tipados estritos (Zod/TypeScript).
 - Política fail-closed: erros determinísticos cancelam o pipeline sem retry desgovernado.
+
+## Validação da skill
+1. Decisão não-trivial formulada obrigatoriamente como CLAIM tipado.
+2. Revisão adversarial avaliando apenas ARTIFACT + CONTRACT em modo cego (sem viés de confirmação).
+3. Condição de parada rigorosa atingida em no máximo 3 ciclos ou trivialidade comprovada.

@@ -47,6 +47,13 @@ export const N8NExecutionResultSchema = z.object({
 - Compatível nativamente com instâncias n8n auto-hospedadas e Vercel Serverless.
 
 
+
+## Validação da skill
+1. Validação estrutural de nós de workflow assegura schemas de entrada e saída válidos.
+2. Detecção de loops infinitos interrompe fluxos cíclicos sem condição de parada.
+3. Tratamento de falhas captura nós com erro e despacha payload de remediação.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de n8n-deterministic-workflow-guard.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.

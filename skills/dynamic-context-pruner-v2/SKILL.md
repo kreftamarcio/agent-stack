@@ -41,3 +41,8 @@ export const ContextPruneResultSchema = z.object({
 ## 4. Triggers de Ativação & Roteamento Específico
 - **Gatilho de Ativação:** Sessões longas em que a contagem de tokens do turno ultrapassa 40.000 tokens ou quando múltiplos testes com outputs volumosos são acionados.
 - **Roteamento:** Invocado pelo `SemanticRouter` no pipeline de pré-processamento de prompts.
+
+## Validação da skill
+1. Poda semântica guiada por atenção reduz tokens preservando invariantes críticas.
+2. Defesa anti-compactação impede perda de agulha em palheiro em janelas extensas.
+3. Tamanho do contexto ajustado estritamente dentro do orçamento de tokens estipulado.

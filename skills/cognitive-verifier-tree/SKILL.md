@@ -48,3 +48,8 @@ export const CognitiveVerifierTreeResultSchema = z.object({
 ## 4. Triggers de Ativação & Roteamento Específico
 - **Gatilho de Ativação:** Tarefas envolvendo provas matemáticas, refatorações críticas de arquitetura de banco de dados, resolução de race conditions e síntese de algoritmos sensíveis.
 - **Roteamento:** Invocado sob demanda pelo `SemanticRouter` quando o intent for classificado como `deep_reasoning_verification`.
+
+## Validação da skill
+1. Exploração de árvore de pensamento com âncoras formais de prova passo a passo.
+2. Poda de ramos com confiança inferior ao limiar mínimo determinístico.
+3. Exploração de contraexemplos forçando refinamento ou refutação da hipótese.

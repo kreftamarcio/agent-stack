@@ -20,6 +20,13 @@ Gerencia publicação, métricas analíticas e interações no Instagram em 100%
 - [`@q1digital/instaantigravity`](packages/plugins/instaantigravity)
 
 
+
+## Validação da skill
+1. Detecção de expiração de token da Meta Graph API com renovação graciosa.
+2. Cumprimento estrito dos limites diários de publicação e ações da API Meta.
+3. Validação zero-trust em mídias e legendas antes de envio para a API oficial.
+
+
 ## Quando usar (Triggers de Ativação)
 - Ative esta skill quando a tarefa envolver orquestração, auditoria ou governança de instaantigravity-automation-engine.
 - Utilize em fluxos de execução autônoma onde garantias determinísticas e fail-closed forem obrigatórias.
