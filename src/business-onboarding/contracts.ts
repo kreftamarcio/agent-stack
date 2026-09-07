@@ -61,6 +61,7 @@ export const BusinessProfileInputSchema = z
     hasSanitaryLicense: z.boolean().default(false),
     technicalResponsibleName: z.string().optional(),
     technicalResponsibleRegistry: z.string().optional(),
+    googleSearchConsoleVerified: z.boolean().default(false),
   })
   .strict();
 export type BusinessProfileInput = z.infer<typeof BusinessProfileInputSchema>;
@@ -114,7 +115,7 @@ export const GoogleSubmissionPayloadSchema = z
       radiusKm: z.number(),
     }),
     labels: z.array(z.string()),
-    verificationMethodTarget: z.enum(["SMS", "PHONE_CALL", "VIDEO_RECORDING", "EMAIL"]),
+    verificationMethodTarget: z.enum(["SMS", "PHONE_CALL", "VIDEO_RECORDING", "EMAIL", "SEARCH_CONSOLE_INSTANT"]),
   })
   .strict();
 export type GoogleSubmissionPayload = z.infer<typeof GoogleSubmissionPayloadSchema>;
