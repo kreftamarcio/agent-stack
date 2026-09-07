@@ -40,3 +40,7 @@ export * from "./brain/skills-bridge.js";
 export * from "./brain/adapters.js";
 export * from "./brain/engine.js";
 export * from "./brain/canonical-audit.js";
+export * from "./master/contracts.js";
+export * from "./governance/contracts.js";
+export * from "./tacoclip/contracts.js";
+
