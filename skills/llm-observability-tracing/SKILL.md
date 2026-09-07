@@ -1,3 +1,8 @@
+---
+name: llm-observability-tracing
+description: Observabilidade e tracing detalhado para sistemas de agentes e LLM com IDs de correlação, métricas e auditoria.
+---
+
 # LLM Observability & Tracing
 
 > Observabilidade específica para sistemas com LLM/agentes: sem trace, todo debug é arqueologia. Complementa `agent-telemetry` (pacote) e os golden signals do `global-engineering-canon`, com as dimensões que só existem em sistemas estocásticos.
@@ -33,3 +38,8 @@ contrato_saida:
   sinais: {latencia_p95_ms, abstencao_pct, retry_pct}
   replayavel: <bool>
 ```
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa exigir auditoria de spans, rastreamento de execuções de agentes ou telemetria de LLMs.
+- Utilize sempre que for necessário registrar IDs de trace e avaliar latência, tokens consumidos ou taxas de retry.
+

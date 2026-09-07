@@ -1,3 +1,8 @@
+---
+name: pii-guard-lgpd
+description: Firewall de privacidade e governança de dados pessoais sob a LGPD para sistemas autônomos com LLM.
+---
+
 # PII Guard LGPD
 
 > Proteção de dados pessoais em sistemas com LLM sob a **LGPD** (Lei 13.709/2018, publicada e verificável). Skill que falta em 99% dos stacks de agente e é obrigatória para operar com dados brasileiros. Complementa `preflight-de-seguranca` e `tool-use-guardrails`.
@@ -25,3 +30,8 @@ contrato_saida:
   mapa_reversao: <externo | n/a>
   base_legal: <declarada | pendente>
 ```
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa manipular dados pessoais identificáveis (PII), CPFs, nomes, e-mails ou registros sob a LGPD.
+- Utilize antes de enviar qualquer payload externo para modelos de linguagem a fim de garantir pseudonimização.
+

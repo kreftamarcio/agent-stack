@@ -12,3 +12,8 @@ Sintetizar o material apurado em briefings executivos e estruturados, aplicando 
 1. Todo briefing possui `briefingId`, data, sumário e lista de decisões editoriais.
 2. Respeito estrito aos guardrails (`maxAttempts <= 3`, `timeoutMs`, `evidenceRequired: true`).
 3. Formato conciso sem enrolação, com links diretos e citações fidedignas.
+
+## 3. Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa demandar edição executiva, síntese jornalística e montagem de briefings diários.
+- Gatilho canônico para curadoria e hierarquização de matérias apuradas.
+

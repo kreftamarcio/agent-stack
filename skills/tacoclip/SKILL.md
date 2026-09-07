@@ -5,8 +5,8 @@ description: Motor de inteligência editorial e clipping de mídia automatizado 
 
 # Q1 Skill: TACOCLIP Master Engine (v0.1.0)
 
-## 1. Acionamento Positivo & Negativo
-- **Acionamento Positivo:**
+## 1. Quando usar (Triggers de Ativação Positivo & Negativo)
+- **Gatilho de Acionamento Positivo (Quando invocar):**
   - `taskType`: `monitor_mentions` ou `locate_publications`.
   - Payloads com `clippingBriefing: true` ou `tacoclip: true`.
   - Classificação de canais de mídia (`EARNED`, `SHARED`, `OWNED`, `AGENDA`, `BROADCAST`, `RELATED`, `UNMEASURED`).

@@ -18,3 +18,8 @@ Medir empiricamente se as menções coletadas são reais, se os canais foram atr
    - **Denominador zero:** resulta em `N/A`, nunca em 100%.
    - **Publicação:** sempre acompanhada da cobertura de resposta e das limitações do corpus avaliado.
 3. Relatório com distribuição transparente de todos os canais de mídia.
+
+## 3. Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa exigir avaliação empírica, cálculo de métricas de precisão ou benchmark de fidelidade.
+- Gatilho canônico para auditoria de grounding factual e medição de taxa livre de alucinações.
+
