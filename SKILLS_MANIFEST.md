@@ -52,6 +52,8 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`distributed-rate-mesh`](skills/distributed-rate-mesh/SKILL.md) | Malha distribuída de controle de taxa e proteção contra rate limits. | `agent-rate-controller`, `rate-limiter-pro` |
 | [`eval-harness-golden`](skills/eval-harness-golden/SKILL.md) | Harness de avaliação com datasets golden versionados e scores reprodutíveis. | `rag-benchmark-suite`, `agent-evaluator` |
 | [`llm-as-judge-calibrated`](skills/llm-as-judge-calibrated/SKILL.md) | Avaliação calibrada com LLM-as-a-judge para alinhamento sem viés de posição. | `agent-evaluator`, `model-monitor` |
+| [`llm-cost-engineering`](skills/llm-cost-engineering/SKILL.md) | Engenharia de custo para sistemas com LLM: prompt caching, poda de contexto, batching e budget com corte. | `brain-ensemble-maximizer`, `context-window-engineering` |
+| [`llm-observability-tracing`](skills/llm-observability-tracing/SKILL.md) | Observabilidade e tracing específico para LLM: trace_id, replayabilidade, span-level tracking e custo por tarefa. | `agent-telemetry`, `agent-replay` |
 
 ### 5. 🔒 Segurança, DevSecOps & Automação
 | Skill | Descrição / Diretriz | Pacotes Relacionados |
@@ -59,6 +61,7 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 | [`agent-supply-chain-security`](skills/agent-supply-chain-security/SKILL.md) | Firewall de ferramentas MCP, audit chain imutável e testes de estresse. | `agent-supply-chain-firewall`, `audit-chain` |
 | [`preflight-de-seguranca`](skills/preflight-de-seguranca/SKILL.md) | Modelagem STRIDE, gates fail-closed, isolamento de fronteiras de confiança. | `agent-supply-chain-firewall` |
 | [`code-review-estrito`](skills/code-review-estrito/SKILL.md) | Revisão técnica estrita de invariantes, concorrência, tipos e segurança. | `git-native-agent-state` |
+| [`pii-guard-lgpd`](skills/pii-guard-lgpd/SKILL.md) | Proteção e minimização de dados pessoais sob a LGPD (Lei 13.709/2018), pseudonimização determinística e mapa reverso seguro. | `preflight-de-seguranca`, `tool-use-guardrails` |
 | [`prompt-injection-defense`](skills/prompt-injection-defense/SKILL.md) | Defesa em camadas contra jailbreaks, injeção indireta de prompts e vazamento de dados. | `agent-supply-chain-firewall`, `input-sanitizer` |
 | [`tool-use-guardrails`](skills/tool-use-guardrails/SKILL.md) | Guardrails estritos para execução determinística de ferramentas e chamadas de API. | `agent-sandbox`, `agent-runtime` |
 | [`self-healing-ci-remediation`](skills/self-healing-ci-remediation/SKILL.md) | Auto-recuperação e correção autônoma de falhas de pipeline CI/CD. | `github-clickup-auto-healer` |
@@ -88,5 +91,5 @@ Inventário oficial das **Skills de Classe Mundial** integradas ao ecossistema d
 
 ---
 
-**Total de Skills Canônicas:** 42 (12 Validadas, 23 Em Avaliação, 7 Rascunhos)
+**Total de Skills Canônicas:** 55 (35 Validadas com Comportamento Provado, 20 Estruturalmente Verificadas)
 

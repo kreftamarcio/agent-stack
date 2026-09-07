@@ -7,7 +7,7 @@
 #             2. GitLab (SSH, CLI, REST API, Duo)
 #             3. GitHub (Remote & Conectividade)
 #             4. ClickUp Brain (API & Tarefa Mestre 86eyu6bvj)
-#             5. Contratos Zod & 52 Skills (0 Órfãs)
+#             5. Contratos Zod & 55 Skills (0 Órfãs)
 #             6. Espelho .agents & Anti-Deriva
 #             7. Quality Gate (Typecheck, 60/60 Testes, Audit Security)
 # ==============================================================================
@@ -179,9 +179,9 @@ else
 fi
 
 # ──────────────────────────────────────────────────────────────────────────────
-# 5. CONTRATOS ZOD & 52 SKILLS (0 ÓRFÃS)
+# 5. CONTRATOS ZOD & 55 SKILLS (0 ÓRFÃS)
 # ──────────────────────────────────────────────────────────────────────────────
-log_header "Autenticação de Contratos Zod & 52 Skills Canônicas"
+log_header "Autenticação de Contratos Zod & 55 Skills Canônicas"
 
 ORPHAN_AUDIT=$(node -e "
   const fs = require('fs');

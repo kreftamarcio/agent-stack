@@ -270,7 +270,7 @@ git ls-remote --heads origin main >/dev/null 2>&1
 # 4. ClickUp Brain
 [ -n "${CLICKUP_API_KEY:-}" ] && curl -sf -H "Authorization: ${CLICKUP_API_KEY}" "https://api.clickup.com/api/v2/task/${CLICKUP_TASK_ID}" >/dev/null
 
-# 5. Contratos Zod & 52 Skills
+# 5. Contratos Zod & 55 Skills
 node -e "
   const fs = require('fs');
   const reg = JSON.parse(fs.readFileSync('./skills/registry.json', 'utf8')).skills.map(s => s.id);
