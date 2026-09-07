@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-09-07T00:35:14.007Z",
+  "timestamp": "2026-09-07T00:39:00.635Z",
   "run": 2,
   "queueCount": 27,
   "aprovadasTotalCount": 27,
@@ -675,7 +675,7 @@
           "description": "Trilha de auditoria imutável registra data, usuário, comentário e motivo da moderação",
           "attempts": 1,
           "status": "PASS",
-          "evidence": "Registro de auditoria emitido com hash SHA-256: 24773bc6b9327f13..."
+          "evidence": "Registro de auditoria emitido com hash SHA-256: 674ee1f4dd293f6b..."
         }
       ]
     },
