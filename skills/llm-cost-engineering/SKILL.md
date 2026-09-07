@@ -1,3 +1,8 @@
+---
+name: llm-cost-engineering
+description: Engenharia de custo para sistemas com LLM, roteamento por tarefa, prompt caching, poda de contexto e orçamento estrito.
+---
+
 # LLM Cost Engineering
 
 > Engenharia de custo para sistemas com LLM: a diferença entre um agente viável e um agente falido é uma casa decimal no custo/tarefa. Operacionaliza o lado econômico do `brain-ensemble-maximizer` e do `context-window-engineering`.
@@ -31,3 +36,8 @@ contrato_saida:
   score_eval: {antes, depois}
   veredicto: <economia_valida | regressao | neutro>
 ```
+
+## Quando usar (Triggers de Ativação)
+- Ative esta skill quando a tarefa envolver otimização de custo, cálculo de budget ou prompt caching de modelos LLM.
+- Utilize em fluxos com chamadas repetitivas onde seja necessário reduzir custos de tokens sem degradar qualidade.
+
