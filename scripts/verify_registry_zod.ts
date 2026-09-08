@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { SkillRegistrySchema } from "../src/skills-registry/contract.js";
+import { SkillRegistrySchema } from "../src/skills-registry/contract.ts";
 
 const raw = JSON.parse(fs.readFileSync("skills/registry.json", "utf8"));
 try {
