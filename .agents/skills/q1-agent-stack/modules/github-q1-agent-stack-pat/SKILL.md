@@ -10,6 +10,10 @@ isPinned: false
 
 # github-q1-agent-stack-pat
 
+## Quando Usar (Triggers de Ativação)
+- Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. Ativação e operação via REST API com fine-grained PAT.
+
+
 Acesso ao repositório privado **kreftamarcio/q1-agent-stack** pela API REST do GitHub usando um **fine-grained Personal Access Token** que o usuário digita no card desta skill — nunca no chat. Existe porque, em 07/09/2026, a integração GitHub nativa do Hyperagent devolvia `404 Not Found` para esse repositório mesmo com o app autorizado; este é o caminho de contorno.
 
 ## Garantias embutidas nos scripts (código, não convenção)

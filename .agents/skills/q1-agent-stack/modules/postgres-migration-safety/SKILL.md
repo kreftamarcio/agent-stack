@@ -5,6 +5,10 @@ description: Review PostgreSQL migrations for locks, rewrites, compatibility, da
 
 # PostgreSQL Migration Safety
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário validar a segurança de migrações DDL no PostgreSQL em produção, prevenindo locks de tabela exclusivos (ACCESS EXCLUSIVE) e downtime.
+
+
 ## Workflow
 
 1. Detect PostgreSQL version, table size, traffic pattern, replication, ORM behavior, transaction wrapper, and application deployment order.

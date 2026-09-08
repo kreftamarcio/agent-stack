@@ -5,6 +5,10 @@ description: Capture reproducible source-to-output lineage, code and schema vers
 
 # Data Lineage and Provenance
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário rastrear e mapear a linhagem de dados, transformações de ponta a ponta, impacto de alterações em tabelas ou auditoria de proveniência de dados.
+
+
 ## Model
 
 When implementing OpenLineage, declare the specification version and use its formal core entities: a Job identified by namespace and name, a Run with a stable run ID, and input/output Datasets identified by namespace and name. Emit lifecycle events supported by that version, including `START` and a terminal `COMPLETE`, `FAIL`, or `ABORT`; use facets for versioned metadata instead of inventing incompatible top-level fields.

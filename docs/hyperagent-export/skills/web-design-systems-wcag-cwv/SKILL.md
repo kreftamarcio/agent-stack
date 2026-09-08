@@ -10,6 +10,10 @@ isPinned: false
 
 # Web Design Systems, WCAG Accessibility Gates & Core Web Vitals Budgets in CI
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário validar design tokens, conformidade de acessibilidade WCAG 2.2 (contraste, foco) e orçamentos de Core Web Vitals (LCP, CLS, INP) em pipelines de CI.
+
+
 ## Overview
 
 This is a reference for enforcing high-end web build quality across three pillars: design system architecture (tokens), accessibility (WCAG 2.2), and performance (Core Web Vitals). Each pillar maps to concrete, automatable checks that can run in CI to prevent regressions.

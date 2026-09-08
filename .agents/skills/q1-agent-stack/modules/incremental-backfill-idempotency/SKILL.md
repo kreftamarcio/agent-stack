@@ -5,6 +5,10 @@ description: Build incremental loads and backfills that resume safely, tolerate 
 
 # Incremental Backfill Idempotency
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário executar backfills incrementais de dados em lote, reprocessamento de partições históricas com garantia estrita de idempotência e zero duplicação.
+
+
 ## Guarantee first
 
 State the source delivery guarantee, transformation behavior, sink commit semantics, and recovery boundary. Idempotency and exactly-once are different claims: exactly-once requires end-to-end support or a design that makes repeated effects converge.

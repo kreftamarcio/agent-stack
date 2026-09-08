@@ -5,6 +5,10 @@ description: Recommend PostgreSQL indexes only from verified workloads, query pl
 
 # PostgreSQL Index Advisor
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário projetar, auditar ou recomendar índices no PostgreSQL (B-Tree, GIN, BRIN, parciais), evitando índices redundantes ou não utilizados.
+
+
 ## Evidence gate
 
 Require the query, PostgreSQL version, table/index definitions, representative cardinality, and a safe plan. Prefer `EXPLAIN (ANALYZE, BUFFERS)` on sanitized staging or a suitable replica; do not execute mutating statements in production for analysis. Request WAL metrics only when the server supports them and they matter. Without evidence, return hypotheses rather than a recommendation.

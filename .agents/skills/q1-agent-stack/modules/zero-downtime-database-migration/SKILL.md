@@ -10,6 +10,10 @@ isPinned: false
 
 # Zero-Downtime Database Migration: Expand and Contract
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário executar migrações de banco de dados com zero-downtime utilizando a estratégia expand-and-contract, dual-write e backfill idempotente em lote.
+
+
 ## Overview
 
 Changing a live database schema without downtime is not about a clever ALTER — it is about **sequencing**. The expand-and-contract methodology splits any destructive change into ordered, individually-reversible phases. Between expand and contract there is a **compatibility window** during which the database carries both the old and new structure, so no single deploy ever has to be atomic. Every phase transition is gated on a **measurable signal**, never on elapsed time. Every phase has a **declared rollback** action.

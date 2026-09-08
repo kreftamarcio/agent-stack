@@ -5,6 +5,10 @@ description: Review Spark SQL and PySpark plans for shuffle, skew, partitioning,
 
 # Spark Performance Review
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário analisar o desempenho de jobs Apache Spark, diagnosticar data skew, otimizar shuffles, broadcast joins e alocação de memória de executores.
+
+
 ## Source and license boundary
 
 Use Apache Spark APIs and documentation under Apache-2.0. Do not reproduce proprietary Databricks documentation or examples; cite vendor pages only when describing optional platform behavior.

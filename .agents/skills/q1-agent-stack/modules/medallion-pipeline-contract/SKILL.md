@@ -5,6 +5,10 @@ description: Design Bronze, Silver, and Gold data layers with explicit trust bou
 
 # Medallion Pipeline Contract
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário estruturar ou auditar pipelines de dados na arquitetura Medalhão (Bronze, Silver, Gold), garantindo contratos formais entre as camadas de refinamento.
+
+
 ## Pattern status
 
 Treat medallion as a recommended data-design pattern, not a universal law. Use it when progressive quality layers improve replayability, governance, reuse, or consumer clarity. A simpler path is valid when its risk, evidence, ownership, and recovery model are documented and tested.
