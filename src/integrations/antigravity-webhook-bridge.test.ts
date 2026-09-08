@@ -123,9 +123,9 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
         object_kind: "push",
         ref: "refs/heads/main",
         project: {
-          id: 86237630,
+          id: 86161811,
           name: "q1-agent-stack",
-          web_url: "https://gitlab.com/q1570030/q1-agent-stack",
+          web_url: "https://gitlab.com/Q1digital/q1-agent-stack",
         },
         commits: [
           {
@@ -140,7 +140,7 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
 
       assert.strictEqual(result.success, true);
       assert.strictEqual(result.action, "CODE_AUDIT");
-      assert.strictEqual(result.projectId, 86237630);
+      assert.strictEqual(result.projectId, 86161811);
       assert.ok(result.message.includes("auditoria"));
     });
 
