@@ -1,6 +1,7 @@
 ---
 name: breakdown-feature-prd
 description: 'Prompt for creating Product Requirements Documents (PRDs) for new features, based on an Epic.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Feature PRD Prompt

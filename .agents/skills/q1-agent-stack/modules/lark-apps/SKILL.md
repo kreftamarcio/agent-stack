@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli apps --help; lark-cli apps +<cmd> --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # apps (v1)

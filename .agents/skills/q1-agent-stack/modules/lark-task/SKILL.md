@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli task --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # task (v2)

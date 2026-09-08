@@ -1,6 +1,7 @@
 ---
 name: conventional-commit
 description: 'Prompt and workflow for generating conventional commit messages using a structured XML format. Guides users to create standardized, descriptive commit messages in line with the Conventional Commits specification, including instructions, examples, and validation.'
+category: "Coding, DevOps & Infra"
 ---
 
 ### Instructions

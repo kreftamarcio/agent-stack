@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-communication-common
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Communication Common (Java)

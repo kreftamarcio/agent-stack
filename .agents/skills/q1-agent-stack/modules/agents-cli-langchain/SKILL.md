@@ -5,6 +5,7 @@ description: >
   evaluating, serving or deploying it — or when guidance mentions ADK, LlmAgent,
   google.adk, adk web, or an ADK runner. This project is LangChain/LangGraph
   scaffolded by agents-cli, so ADK-specific instructions do not apply.
+category: "AI Agents & LLM Engineering"
 ---
 
 # LangChain project (agents-cli)

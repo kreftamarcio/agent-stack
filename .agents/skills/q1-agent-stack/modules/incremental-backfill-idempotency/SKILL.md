@@ -1,6 +1,7 @@
 ---
 name: incremental-backfill-idempotency
 description: Build incremental loads and backfills that resume safely, tolerate duplicates and late changes, and produce repeatable results.
+category: "Coding, DevOps & Infra"
 ---
 
 # Incremental Backfill Idempotency

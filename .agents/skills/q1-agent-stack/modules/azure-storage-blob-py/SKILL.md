@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-storage-blob
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Blob Storage SDK for Python

@@ -1,6 +1,7 @@
 ---
 name: java-refactoring-extract-method
 description: 'Refactoring using Extract Methods in Java Language'
+category: "Coding, DevOps & Infra"
 ---
 
 # Refactoring Java Methods with Extract Method

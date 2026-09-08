@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-drive
         - gws-docs
+category: "Documents & Office"
 ---
 
 # Create a Google Doc from a Template

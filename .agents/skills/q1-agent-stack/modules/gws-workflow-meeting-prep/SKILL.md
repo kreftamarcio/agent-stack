@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +meeting-prep --help"
+category: "Security & Compliance"
 ---
 
 # workflow +meeting-prep

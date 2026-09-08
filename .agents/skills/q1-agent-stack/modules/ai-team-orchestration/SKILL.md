@@ -1,6 +1,7 @@
 ---
 name: ai-team-orchestration
 description: 'Bootstrap and run a lightweight multi-agent development team. Use when starting or adopting a project, planning work, coordinating implementation and optional QA, brainstorming with distinct perspectives, or preserving context across sessions.'
+category: "Evals, Testing & Quality"
 ---
 
 # AI Team Orchestration

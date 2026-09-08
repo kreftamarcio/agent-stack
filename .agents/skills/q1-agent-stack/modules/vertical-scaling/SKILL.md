@@ -1,6 +1,10 @@
 ---
-name: qdrant-vertical-scaling
-description: "Guides Qdrant vertical scaling decisions. Use when someone asks 'how to scale up a node', 'need more RAM', 'upgrade node size', 'vertical scaling', 'resize cluster', 'scale up vs scale out', or when memory/CPU is insufficient on current nodes. Also use when someone wants to avoid the complexity of horizontal scaling."
+name: vertical-scaling
+description: Guides Qdrant vertical scaling decisions. Use when someone asks 'how
+  to scale up a node', 'need more RAM', 'upgrade node size', 'vertical scaling', 'resize
+  cluster', 'scale up vs scale out', or when memory/CPU is insufficient on current
+  nodes. Also use when someone wants to avoid the complexity of horizontal scaling.
+category: Coding, DevOps & Infra
 ---
 
 # What to Do When Qdrant Needs to Scale Vertically

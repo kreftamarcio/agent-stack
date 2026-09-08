@@ -1,6 +1,7 @@
 ---
 name: asana
 description: "Integrate Asana with Clawdbot via the Asana REST API. Use when you need to list/search/create/update Asana tasks/projects/workspaces, or to set up Asana OAuth (authorization code grant) for a personal local-only integration (OOB/manual code paste)."
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

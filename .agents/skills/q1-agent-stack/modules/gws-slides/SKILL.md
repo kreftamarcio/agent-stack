@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws slides --help"
+category: "Security & Compliance"
 ---
 
 # slides (v1)

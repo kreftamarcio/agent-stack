@@ -1,6 +1,7 @@
 ---
 name: github-actions-ci-investigator
 description: Investigador Factual de Falhas de CI/CD via GitHub Actions MCP. Elimina suposições de erros de compilação, testes e typecheck no ClickUp Brain, exigindo a recuperação e citação obrigatória dos logs brutos do runner (get_job_logs) antes de propor qualquer correção.
+category: "Coding, DevOps & Infra"
 ---
 
 # 🛠️ Q1 Skill: GitHub Actions CI Investigator

@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-tasks
+category: "Data, ML & Research"
 ---
 
 # Create a Task List and Add Tasks

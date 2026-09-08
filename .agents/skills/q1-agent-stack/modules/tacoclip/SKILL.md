@@ -1,6 +1,7 @@
 ---
 name: tacoclip
-description: Motor de inteligência editorial e clipping de mídia automatizado: descobre, valida, deduplica, classifica (EARNED, SHARED, OWNED, AGENDA, BROADCAST, RELATED, UNMEASURED) e reporta cobertura pública em escopo temporal e territorial estrito.
+description: "Motor de intelig\u00eancia editorial e clipping de m\u00eddia automatizado: descobre, valida, deduplica, classifica (EARNED, SHARED, OWNED, AGENDA, BROADCAST, RELATED, UNMEASURED) e reporta cobertura p\u00fablica em escopo temporal e territorial estrito."
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: TACOCLIP Master Engine (v1.0.0)

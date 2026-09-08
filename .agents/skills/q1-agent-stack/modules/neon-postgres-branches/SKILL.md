@@ -7,6 +7,7 @@ description: >-
   or branch creation via Neon CLI or Neon MCP. Triggers include "Neon branch",
   "test migrations safely", "branch production data", "schema-only branch",
   "reset branch" and "sensitive data testing".
+category: "Data, ML & Research"
 ---
 
 # Neon Postgres Branching

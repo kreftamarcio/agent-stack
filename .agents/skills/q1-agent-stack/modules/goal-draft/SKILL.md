@@ -7,6 +7,7 @@ allowedTools:
   - read_file
   - glob
   - grep_search
+category: "Coding, DevOps & Infra"
 ---
 
 # /goal-draft — write a Goal the verifier can judge

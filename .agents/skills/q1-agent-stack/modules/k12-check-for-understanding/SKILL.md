@@ -13,6 +13,7 @@ description: >
   which brings its own exit ticket), tier one (k12-lesson-differentiation), or prepare a teacher to
   teach one (k12-lesson-prep).
 license: "Copyright 2026 Anthropic, PBC · Copyright 2026 Learning Commons · SPDX-License-Identifier: Apache-2.0. Complete terms in LICENSE and NOTICE."
+category: "AI Agents & LLM Engineering"
 ---
 
 # K-12 Check for Understanding

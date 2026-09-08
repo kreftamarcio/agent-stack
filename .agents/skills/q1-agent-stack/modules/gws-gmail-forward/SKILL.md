@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +forward --help"
+category: "Security & Compliance"
 ---
 
 # gmail +forward

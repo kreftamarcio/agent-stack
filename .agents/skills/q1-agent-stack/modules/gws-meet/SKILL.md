@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws meet --help"
+category: "Security & Compliance"
 ---
 
 # meet (v2)

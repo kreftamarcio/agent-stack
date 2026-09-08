@@ -4,6 +4,7 @@ description: Framework (OSS). Expo's official example projects - the expo/exampl
 allowed-tools: "Read,Bash(gh api:*),Bash(git clone:*),Bash(npx create-expo:*),Bash(npx degit:*),Bash(bun create:*)"
 version: 1.0.0
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Expo Examples

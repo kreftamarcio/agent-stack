@@ -14,6 +14,7 @@ metadata:
         - gws-calendar
         - gws-gmail
         - gws-chat
+category: "AI Agents & LLM Engineering"
 ---
 
 # Project Manager

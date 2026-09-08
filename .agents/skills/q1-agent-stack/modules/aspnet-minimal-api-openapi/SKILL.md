@@ -1,6 +1,7 @@
 ---
 name: aspnet-minimal-api-openapi
 description: 'Create ASP.NET Minimal API endpoints with proper OpenAPI documentation'
+category: "Coding, DevOps & Infra"
 ---
 
 # ASP.NET Minimal API with OpenAPI

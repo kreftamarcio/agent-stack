@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-sheets
         - gws-calendar
+category: "Documents & Office"
 ---
 
 # Create Google Calendar Events from a Sheet

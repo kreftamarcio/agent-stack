@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws calendar +insert --help"
+category: "Security & Compliance"
 ---
 
 # calendar +insert

@@ -2,6 +2,7 @@
 name: remotion-upgrade
 description: Upgrade Remotion, and related packages
 version: 4.0.522
+category: "Coding, DevOps & Infra"
 ---
 
 # Upgrade Remotion

@@ -1,6 +1,7 @@
 ---
 name: tui-tester
 description: Expert guidance for testing Gemini CLI behavior and visual output using terminal automation.
+category: "Coding, DevOps & Infra"
 ---
 
 # TUI Tester Skill

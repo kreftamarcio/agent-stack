@@ -9,6 +9,7 @@ metadata:
   categories: machine-learning, llm-training, reinforcement-learning
   tags: rlhf, supervised-fine-tuning, dpo, grpo, huggingface, transformers
   documentation: https://huggingface.co/docs/trl/en/clis
+category: "Data, ML & Research"
 ---
 
 # TRL Training Skill

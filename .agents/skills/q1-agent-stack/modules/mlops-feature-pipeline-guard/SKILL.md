@@ -1,6 +1,7 @@
 ---
 name: mlops-feature-pipeline-guard
 description: Governança de Feature Store online/offline com point-in-time correctness, orquestração de DAGs de ML, monitoramento de data drift e roteamento dinâmico de LLMs.
+category: "Data, ML & Research"
 ---
 
 # Q1 Skill: MLOps & Feature Pipeline Guard

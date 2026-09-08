@@ -1,6 +1,7 @@
 ---
 name: minimal-run-and-audit
 description: Rigor Run skill for README-first deep learning repo reproduction. Use when the task is specifically to capture or normalize evidence from the selected smoke test or documented inference or evaluation command and write standardized `repro_outputs/` files, including patch notes when repository files changed. Do not use for training execution, initial repo intake, generic environment setup, paper lookup, target selection, hidden scientific-meaning changes, or end-to-end orchestration by itself.
+category: "AI Agents & LLM Engineering"
 ---
 
 # minimal-run-and-audit

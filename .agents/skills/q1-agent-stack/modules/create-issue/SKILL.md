@@ -8,6 +8,7 @@ allowedTools:
   - write_file
   - glob
   - grep_search
+category: "Documents & Office"
 ---
 
 # Create Issue

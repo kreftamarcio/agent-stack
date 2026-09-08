@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
+category: "AI Agents & LLM Engineering"
 ---
 
 # llms.txt Generator

@@ -12,6 +12,7 @@ metadata:
   version: "1.0.0"
   category: development
   tags: ["turborepo", "monorepo", "build-system", "caching", "ci-cd"]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

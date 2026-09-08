@@ -5,6 +5,7 @@ description: >
   Triggers: "install atk", "update atk", "install agents toolkit", "update agents toolkit",
   "install the toolkit", "setup atk", "get atk", "install atk cli", "install atk extension",
   "install atk vsix", "update the vs code extension", "install latest atk", "upgrade atk"
+category: "Coding, DevOps & Infra"
 ---
 
 # Install ATK

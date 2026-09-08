@@ -1,6 +1,7 @@
 ---
 name: web-perf
 description: Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.
+category: "Coding, DevOps & Infra"
 ---
 
 # Web Performance Audit

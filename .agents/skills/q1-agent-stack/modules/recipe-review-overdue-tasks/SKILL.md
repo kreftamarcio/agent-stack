@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-tasks
+category: "Documents & Office"
 ---
 
 # Review Overdue Tasks

@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
+category: "Design, Frontend & Creative"
 ---
 
 # React Flow Node

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws events +renew --help"
+category: "Security & Compliance"
 ---
 
 # events +renew

@@ -1,6 +1,7 @@
 ---
 name: meeting-prep
 description: "Automated meeting preparation and daily commit summaries. Use when checking Google Calendar for upcoming meetings, generating standup updates from GitHub commits, or sending daily development summaries. Pulls meeting schedules and commit history, then formats verbose developer-friendly updates."
+category: "Design, Frontend & Creative"
 ---
 
 ## Quando Usar (Triggers de Ativação)

@@ -4,6 +4,7 @@ description: End-to-end workflow for implementing a non-trivial qwen-code
   feature. Covers requirements investigation, design, E2E test planning,
   baseline dry-run, implementation, verification, self-audit, code review,
   and iteration.
+category: "Evals, Testing & Quality"
 ---
 
 # Feature Development Workflow

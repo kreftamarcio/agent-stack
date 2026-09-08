@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-appconfiguration
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure App Configuration SDK for Python

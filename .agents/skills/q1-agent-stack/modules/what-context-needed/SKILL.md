@@ -1,6 +1,7 @@
 ---
 name: what-context-needed
 description: 'Ask Copilot what files it needs to see before answering a question'
+category: "Documents & Office"
 ---
 
 # What Context Do You Need?

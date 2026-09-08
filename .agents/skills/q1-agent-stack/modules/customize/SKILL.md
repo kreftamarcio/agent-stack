@@ -1,6 +1,7 @@
 ---
 name: customize
 description: Adapt this C/C++ ASAN vulnerability pipeline to a different vulnerability class, target shape, language, or detection mechanism. Use when the user wants to port, migrate, retarget, customize, or fork the pipeline for something other than C/C++ memory-safety bugs — web apps, smart contracts, deserialization, ML systems, or any other domain.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Customize the vuln-pipeline

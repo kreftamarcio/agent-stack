@@ -6,6 +6,7 @@ description: |
   pages, extracts entities/relations into the graph, and stores raw content for
   evidence retrieval. Knowledge accumulates and cross-references; it is never
   re-derived from scratch.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Mini Context Graph Skill

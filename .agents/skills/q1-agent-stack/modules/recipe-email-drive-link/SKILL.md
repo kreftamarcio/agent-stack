@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-drive
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Email a Google Drive File Link

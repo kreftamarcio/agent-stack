@@ -7,6 +7,7 @@ read_when:
   - Need to download attachment content or metadata
   - Need aggregate statistics or service catalog variables
 metadata: {"clawdbot":{"emoji":"🧾","requires":{"bins":["node"]}}}
+category: "Coding, DevOps & Infra"
 ---
 
 # ServiceNow Table API Read Only

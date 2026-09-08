@@ -2,6 +2,7 @@
 name: morning-email-rollup
 description: Daily morning rollup of important emails and calendar events at 8am with AI-generated summaries
 metadata: {"clawdbot":{"emoji":"📧","requires":{"bins":["gog","gemini","jq","date"]}}}
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

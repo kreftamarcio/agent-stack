@@ -1,6 +1,7 @@
 ---
 name: java-springboot
 description: 'Get best practices for developing applications with Spring Boot.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Spring Boot Best Practices

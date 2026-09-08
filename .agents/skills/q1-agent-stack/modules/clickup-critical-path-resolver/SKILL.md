@@ -1,6 +1,7 @@
 ---
 name: clickup-critical-path-resolver
 description: Detecção de dependências circulares e cálculo determinístico do caminho crítico em grafos de tarefas no ClickUp.
+category: "Documents & Office"
 ---
 
 # ⚡ Q1 Skill: ClickUp Critical Path Resolver

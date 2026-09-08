@@ -18,6 +18,7 @@ references:
   - references/auth-flow.md
   - references/sdk-installation.md
   - references/project-setup.md
+category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build Onboarding

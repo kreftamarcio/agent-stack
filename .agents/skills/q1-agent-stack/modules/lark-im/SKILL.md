@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli im --help"
+category: "Design, Frontend & Creative"
 ---
 
 # im (v1)

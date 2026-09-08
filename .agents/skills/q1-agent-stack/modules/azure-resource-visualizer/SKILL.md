@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.2"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Resource Visualizer - Architecture Diagram Generator

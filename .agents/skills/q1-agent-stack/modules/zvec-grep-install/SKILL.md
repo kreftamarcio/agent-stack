@@ -3,6 +3,7 @@ name: zvec-grep-install
 description: Install zvec-grep (zg) and connect it to Qwen Code.
 disable-model-invocation: true
 user-invocable: true
+category: "Coding, DevOps & Infra"
 ---
 
 # Install zvec-grep

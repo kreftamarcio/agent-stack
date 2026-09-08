@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli wiki --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # wiki (v2)

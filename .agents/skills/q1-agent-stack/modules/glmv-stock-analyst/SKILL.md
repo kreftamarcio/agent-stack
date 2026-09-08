@@ -8,6 +8,7 @@ description: >
   ⚠️ 需要多模态主模型支持（如 glm-5v-turbo），主模型需能读取图片。
 openclaw:
   emoji: "🔮"
+category: "Coding, DevOps & Infra"
 ---
 
 # stock-analyst v3.2

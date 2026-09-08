@@ -3,6 +3,7 @@ name: wrap-up
 description: Close out (or revisit) a Claude Managed Agent build — refresh the overview page, recap every primitive the founder now owns, show the run log and live status, suggest 1–2 tailored next upgrades, and sweep hygiene (sessions archived, key only in .env, no literal dates in deployment kickoffs). Use when the founder says "/wrap-up", "wrap up", "close it out", "where do things stand with my agent", or at the end of a /launch-your-agent build.
 version: 0.2.0
 dependencies: A `./my-agent/` folder from /launch-your-agent. ANTHROPIC_API_KEY in `my-agent/.env` optional — without it the wrap-up is describe-only.
+category: "AI Agents & LLM Engineering"
 ---
 
 <!-- Copyright 2026 Anthropic PBC -->

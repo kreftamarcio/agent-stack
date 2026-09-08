@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
     skills: ["lark-meeting"]
+category: "Coding, DevOps & Infra"
 ---
 
 # Compatibility entry

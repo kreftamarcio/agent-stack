@@ -1,6 +1,7 @@
 ---
 name: deflake
 description: Stabilize a flaky test with a minimal, assertion-preserving fix — never by weakening or deleting the check.
+category: "Evals, Testing & Quality"
 ---
 
 # Deflake a flaky test

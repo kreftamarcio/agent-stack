@@ -1,6 +1,7 @@
 ---
 name: gh-attach
 description: 'Uploads a local file (screenshot, image, PDF, zip, video) to GitHub user-attachments, downloads GitHub user-attachments, and embeds local files in a PR, issue, or comment. Use when asked to "attach a screenshot to the PR", "add an image to the issue", "embed before/after screenshots", "attach this file", or "download this GitHub attachment". Powered by `gh-attach`.'
+category: "Design, Frontend & Creative"
 ---
 
 # gh-attach

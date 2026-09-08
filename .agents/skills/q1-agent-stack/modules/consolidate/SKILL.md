@@ -2,6 +2,7 @@
 name: consolidate
 description: Apply an approved sub-skill grouping by moving user-specified skills into a parent bundle, with timestamped backups of every modified directory.
 disable-model-invocation: true
+category: "Coding, DevOps & Infra"
 ---
 
 # Consolidate sub-skills (`sub-skill.consolidate`)

@@ -1,6 +1,7 @@
 ---
 name: ef-core
 description: 'Get best practices for Entity Framework Core'
+category: "Design, Frontend & Creative"
 ---
 
 # Entity Framework Core Best Practices

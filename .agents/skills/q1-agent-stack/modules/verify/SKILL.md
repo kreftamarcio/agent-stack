@@ -1,6 +1,7 @@
 ---
 name: verify
 description: Verify harness changes end-to-end without docker — drive the real pinned CLI against a header-capturing stub server with the exact env resolve_auth_env() produces.
+category: "Coding, DevOps & Infra"
 ---
 
 # Verifying harness changes on a docker-less host

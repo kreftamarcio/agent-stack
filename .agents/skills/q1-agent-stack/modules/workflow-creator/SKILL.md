@@ -1,6 +1,7 @@
 ---
 name: workflow-creator
 description: Create or update reusable Dynamic Workflow JavaScript files under .qwen/workflows. Use when the user asks to create, save, edit, or reuse a Dynamic Workflow, including requests started from the Web Shell Workflows page.
+category: "Coding, DevOps & Infra"
 ---
 
 # Workflow Creator

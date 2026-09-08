@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli drive --help"
+category: "Documents & Office"
 ---
 
 # drive (v1)

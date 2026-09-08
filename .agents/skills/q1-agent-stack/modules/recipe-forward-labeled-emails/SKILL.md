@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Forward Labeled Gmail Messages

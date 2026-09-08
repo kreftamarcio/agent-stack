@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws tasks --help"
+category: "Security & Compliance"
 ---
 
 # tasks (v1)

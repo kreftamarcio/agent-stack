@@ -1,6 +1,7 @@
 ---
 name: suggest-awesome-github-copilot-agents
 description: 'Suggest relevant GitHub Copilot Custom Agents files from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing custom agents in this repository, and identifying outdated agents that need updates.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Suggest Awesome GitHub Copilot Custom Agents

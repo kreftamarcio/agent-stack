@@ -1,7 +1,8 @@
 ---
 name: derive-client
 description: Reverse-engineer a website's internal API by recording browser traffic into a HAR file, then generate a standalone client or CLI that calls the endpoints directly, with no browser needed after the first recording. Use when asked to "derive a client", "build a CLI for <site>", "reverse engineer this site's API", "record network requests", "turn this site into an API", or when the same site will be automated repeatedly and direct HTTP calls would beat driving the browser every time.
-allowed-tools: Bash(agent-browser:*), Bash(npx agent-browser:*)
+allowed-tools: "Bash(agent-browser:*), Bash(npx agent-browser:*)"
+category: "Coding, DevOps & Infra"
 ---
 
 # Derive an API client from a recorded session

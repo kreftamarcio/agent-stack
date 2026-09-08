@@ -15,8 +15,9 @@ description: >
   ratio change", "vertical to horizontal video", "16:9 from 9:16",
   "TikTok to YouTube", or any explicit ask to extend a video
   spatially beyond its original frame.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Video Outpainting

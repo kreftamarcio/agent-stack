@@ -3,6 +3,7 @@ name: string-reviewer
 description: >
   Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity,
   usefulness, brevity and style.
+category: "Design, Frontend & Creative"
 ---
 
 # String Reviewer

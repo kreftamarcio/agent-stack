@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Label and Archive Gmail Threads

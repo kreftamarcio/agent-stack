@@ -6,6 +6,7 @@ compatibility: Requires Node.js (for npx) or global install of @arizeai/phoenix-
 metadata:
   author: arize-ai
   version: "3.3.0"
+category: "Coding, DevOps & Infra"
 ---
 
 # Phoenix CLI

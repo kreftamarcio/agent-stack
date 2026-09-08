@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.ArizeAIObservabilityEval
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.ArizeAIObservabilityEval

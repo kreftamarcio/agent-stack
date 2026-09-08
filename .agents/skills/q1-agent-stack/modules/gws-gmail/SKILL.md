@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail --help"
+category: "Security & Compliance"
 ---
 
 # gmail (v1)

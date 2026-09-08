@@ -1,6 +1,7 @@
 ---
 name: postgres-index-advisor
 description: Recommend PostgreSQL indexes only from verified workloads, query plans, selectivity, write cost, and existing index evidence.
+category: "Coding, DevOps & Infra"
 ---
 
 # PostgreSQL Index Advisor

@@ -5,6 +5,7 @@ description: |
   Triggers on "生成开源视频", "宣传视频", "oss video", "remotion video".
 metadata:
   version: 1.0.0
+category: "Coding, DevOps & Infra"
 ---
 
 # OSS Styles Skill

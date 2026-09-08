@@ -1,10 +1,13 @@
 ---
-name: qdrant-scaling-data-volume
-description: "Guides Qdrant data volume scaling decisions. Use when someone asks 'data doesn't fit on one node', 'too much data', 'need more storage', 'vertical or horizontal scaling', 'tenant scaling', 'time window rotation', or 'data growth exceeds capacity'."
+name: scaling-data-volume
+description: Guides Qdrant data volume scaling decisions. Use when someone asks 'data
+  doesn't fit on one node', 'too much data', 'need more storage', 'vertical or horizontal
+  scaling', 'tenant scaling', 'time window rotation', or 'data growth exceeds capacity'.
 allowed-tools:
-  - Read
-  - Grep
-  - Glob
+- Read
+- Grep
+- Glob
+category: Data, ML & Research
 ---
 
 # Scaling Data Volume

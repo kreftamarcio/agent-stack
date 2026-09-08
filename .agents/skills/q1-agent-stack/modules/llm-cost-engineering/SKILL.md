@@ -1,6 +1,7 @@
 ---
 name: llm-cost-engineering
 description: Engenharia de custo para sistemas com LLM, roteamento por tarefa, prompt caching, poda de contexto e orçamento estrito.
+category: "AI Agents & LLM Engineering"
 ---
 
 # LLM Cost Engineering

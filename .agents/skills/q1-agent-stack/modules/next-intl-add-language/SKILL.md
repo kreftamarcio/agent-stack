@@ -1,6 +1,7 @@
 ---
 name: next-intl-add-language
 description: 'Add new language to a Next.js + next-intl application'
+category: "Design, Frontend & Creative"
 ---
 
 This is a guide to add a new language to a Next.js project using next-intl for internationalization,

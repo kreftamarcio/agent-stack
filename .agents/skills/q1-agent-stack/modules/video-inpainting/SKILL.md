@@ -17,8 +17,9 @@ description: >
   "video patch", "frame-by-frame edit", "remove watermark from
   video", "remove passing person", or any explicit ask to edit a
   region across video frames.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Video Inpainting

@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-forms
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Create and Share a Google Form

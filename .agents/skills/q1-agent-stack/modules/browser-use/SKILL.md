@@ -1,6 +1,7 @@
 ---
 name: browser-use
 description: Control browser pages using the Playwright MCP server. Use when the user asks to open, inspect, navigate, click, type, test, or automate websites, localhost web apps, browser tabs, forms, and web UI.
+category: "Coding, DevOps & Infra"
 ---
 
 # Browser Use

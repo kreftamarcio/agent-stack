@@ -4,6 +4,7 @@ description: "EAS service (paid). Run and control a user's app on a remote iOS/A
 version: 1.0.0
 license: MIT
 allowed-tools: "Bash(npx *eas-cli@*), Bash(npx *agent-device@*), Bash(npx expo *), Bash(eas *), Bash(expo *), Bash(xcodebuild*), Bash(pod*), Bash(argent *), Bash(ffmpeg*)"
+category: "Coding, DevOps & Infra"
 ---
 
 # EAS Simulator

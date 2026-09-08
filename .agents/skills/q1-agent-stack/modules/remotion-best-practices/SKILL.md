@@ -2,6 +2,7 @@
 name: remotion-best-practices
 description: Router for all Remotion skills
 version: 4.0.522
+category: "Design, Frontend & Creative"
 ---
 
 ## Preserve user changes

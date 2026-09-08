@@ -1,6 +1,7 @@
 ---
 name: power-platform-mcp-connector-suite
 description: 'Generate complete Power Platform custom connector with MCP integration for Copilot Studio - includes schema generation, troubleshooting, and validation'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Power Platform MCP Connector Suite

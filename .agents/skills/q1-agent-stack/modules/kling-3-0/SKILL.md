@@ -12,8 +12,9 @@ description: >
   Triggers on "kling", "kling 3.0", "kling v3", "kling pro",
   "kling 4k", "kling text to video", "kling image to video", or any
   explicit ask to generate or animate with Kling 3.0.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Design, Frontend & Creative"
 ---
 
 # Kling 3.0 - Pro Pack on RunComfy

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws drive --help"
+category: "Security & Compliance"
 ---
 
 # drive (v3)

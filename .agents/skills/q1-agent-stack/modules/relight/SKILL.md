@@ -15,8 +15,9 @@ description: >
   hour", "studio lighting", "rim light", "blue hour", "soft window
   light", "change light direction", "color temperature", or any
   explicit ask to alter how a still is lit.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Relight

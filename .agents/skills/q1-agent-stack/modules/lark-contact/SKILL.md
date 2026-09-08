@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli contact --help"
+category: "Coding, DevOps & Infra"
 ---
 
 ## 选哪个命令

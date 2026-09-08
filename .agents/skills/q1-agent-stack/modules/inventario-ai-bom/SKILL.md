@@ -1,6 +1,7 @@
 ---
 name: inventario-ai-bom
 description: Inventaria e audita sistemas de IA mapeando agentes, modelos, prompts, Skills, dados, memória, ferramentas, permissões, relações de fluxo e severidade de vulnerabilidades via schema AI-BOM.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: Inventário AI-BOM (Artificial Intelligence Bill of Materials)

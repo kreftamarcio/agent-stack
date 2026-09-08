@@ -1,6 +1,7 @@
 ---
 name: github-codespaces-efficiency
 description: 'Audit and improve GitHub Codespaces efficiency. Use this skill when a user wants faster Codespaces startup, lower Codespaces spend, slim devcontainers, right-size machines, tune idle timeout, or scope prebuilds to branches with sustained usage.'
+category: "Product, Growth & Communication"
 ---
 
 # GitHub Codespaces Efficiency

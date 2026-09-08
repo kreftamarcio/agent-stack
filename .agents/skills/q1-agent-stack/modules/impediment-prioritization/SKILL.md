@@ -9,6 +9,7 @@ metadata:
   updated: "2026-04-21"
   framework: value-stream-prioritization
   domain: general
+category: "Evals, Testing & Quality"
 ---
 
 # Impediment Prioritization Skill

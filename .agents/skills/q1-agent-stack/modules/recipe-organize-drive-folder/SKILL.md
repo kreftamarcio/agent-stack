@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Organize Files into Google Drive Folders

@@ -14,6 +14,7 @@ metadata:
         package: just-scrape
         bins: [just-scrape]
     homepage: https://github.com/ScrapeGraphAI/just-scrape
+category: "Coding, DevOps & Infra"
 ---
 
 # just-scrape CLI

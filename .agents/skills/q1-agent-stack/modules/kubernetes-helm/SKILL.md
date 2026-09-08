@@ -16,6 +16,7 @@ metadata:
   version: "1.0.0"
   category: devops
   tags: ["kubernetes", "helm", "containers", "orchestration"]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

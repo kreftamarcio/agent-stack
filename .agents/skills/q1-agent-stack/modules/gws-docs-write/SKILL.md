@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws docs +write --help"
+category: "Security & Compliance"
 ---
 
 # docs +write

@@ -1,6 +1,7 @@
 ---
 name: n8n-mcp-agentic-bridge
-description: High Level Dev Skill: N8N-MCP Agentic Bridge — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+description: "High Level Dev Skill: N8N-MCP Agentic Bridge \u2014 Protocolo can\u00f4nico e formalizado para sistemas multi-agente e automa\u00e7\u00e3o determin\u00edstica."
+category: "Security & Compliance"
 ---
 
 # High Level Dev Skill: N8N-MCP Agentic Bridge

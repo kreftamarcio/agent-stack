@@ -1,6 +1,7 @@
 ---
 name: foundry-hosted-agent-copilotkit
 description: 'Ongoing development guidance for agentic web apps that pair a CopilotKit frontend with Microsoft Agent Framework agents on Azure AI Foundry hosted agents over the AG-UI protocol - add and gate agent tools, wire human-in-the-loop approvals, build generative UI and shared state, debug the event stream, upgrade pre-1.0 packages safely, and deploy hosted agent updates.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Developing with CopilotKit + AG-UI + Azure AI Foundry Hosted Agents

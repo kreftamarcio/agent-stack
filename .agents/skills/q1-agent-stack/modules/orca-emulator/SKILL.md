@@ -8,6 +8,7 @@ description: >-
   use the Android emulator skill; build and install the app with xcodebuild or
   simctl first.
 license: Apache-2.0
+category: "Coding, DevOps & Infra"
 ---
 
 # Orca Emulator

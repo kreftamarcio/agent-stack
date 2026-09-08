@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-contentsafety
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Content Safety SDK for Java

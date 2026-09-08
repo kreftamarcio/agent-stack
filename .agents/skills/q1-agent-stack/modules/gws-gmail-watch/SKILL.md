@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +watch --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # gmail +watch

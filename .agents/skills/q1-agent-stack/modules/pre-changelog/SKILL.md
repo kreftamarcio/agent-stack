@@ -1,6 +1,7 @@
 ---
 name: pre-changelog
 description: Use before merging a kimi-code release PR to preview the user-facing CLI changelog in Chinese. Reads the changelog that changesets pre-generated in the release PR, then reuses sync-changelog's strip / classify / translate logic to render a Chinese preview. Writes no files.
+category: "Coding, DevOps & Infra"
 ---
 
 # Pre-Changelog

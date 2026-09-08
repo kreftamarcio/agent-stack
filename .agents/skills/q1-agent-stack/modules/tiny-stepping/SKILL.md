@@ -1,6 +1,7 @@
 ---
 name: tiny-stepping
 description: Incremental development workflow that makes the smallest meaningful change per step and pauses for feedback, so the direction gets validated early before continuing. Use for careful, iterative implementation with continuous validation.
+category: "Coding, DevOps & Infra"
 ---
 
 # Tiny Stepping

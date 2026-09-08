@@ -6,6 +6,7 @@ authType: api_key
 tags: "[\"metrics\",\"adoption\",\"citations\",\"openalex\",\"npm\",\"pypi\",\"ecosystems\",\"research\"]"
 whenToUse: "When an audit, dossier or comparison requires measured adoption numbers (downloads, dependents) or citation counts from public no-key APIs"
 isPinned: false
+category: "Coding, DevOps & Infra"
 ---
 
 # Public Adoption and Citation Metrics APIs

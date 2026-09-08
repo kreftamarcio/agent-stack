@@ -1,6 +1,7 @@
 ---
 name: test-tui
 description: Guide for testing Codex TUI interactively
+category: "Evals, Testing & Quality"
 ---
 
 You can start and use Codex TUI to verify changes. 

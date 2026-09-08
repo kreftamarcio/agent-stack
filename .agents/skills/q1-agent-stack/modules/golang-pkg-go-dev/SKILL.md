@@ -19,7 +19,8 @@ metadata:
         package: github.com/samber/godig/cmd/godig@latest
         bins: [godig]
     skill-library-version: "0.2.0"
-allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Bash(godig:*) Agent
+allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Bash(godig:*) Agent"
+category: "Coding, DevOps & Infra"
 ---
 
 # golang-pkg-go-dev

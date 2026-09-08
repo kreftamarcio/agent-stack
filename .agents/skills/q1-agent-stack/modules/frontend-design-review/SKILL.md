@@ -11,6 +11,7 @@ acknowledgments: |
   Design review principles and quality pillar framework created by @Quirinevwm (https://github.com/Quirinevwm).
   Creative frontend guidance inspired by Anthropic's frontend-design skill
   (https://github.com/anthropics/skills/tree/main/skills/frontend-design). Licensed under respective terms.
+category: "Design, Frontend & Creative"
 ---
 
 # Frontend Design Review

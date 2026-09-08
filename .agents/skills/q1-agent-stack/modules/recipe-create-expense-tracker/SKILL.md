@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-sheets
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Create a Google Sheets Expense Tracker

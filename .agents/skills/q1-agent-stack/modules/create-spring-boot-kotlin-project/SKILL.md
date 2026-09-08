@@ -1,6 +1,7 @@
 ---
 name: create-spring-boot-kotlin-project
 description: 'Create Spring Boot Kotlin Project Skeleton'
+category: "Coding, DevOps & Infra"
 ---
 
 # Create Spring Boot Kotlin project prompt

@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-sheets
+category: "Documents & Office"
 ---
 
 # Copy a Google Sheet for a New Month

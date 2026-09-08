@@ -1,6 +1,7 @@
 ---
 name: evals-de-prompt-e-rag
 description: Avaliação quantitativa e empírica de prompts, recuperação em RAG, precisão semântica de embeddings, fidelidade ao contexto e conformidade de schemas de saída com orçamentos de tokens.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Evals de Prompt e RAG (Quantitative Prompt & RAG Evaluation)

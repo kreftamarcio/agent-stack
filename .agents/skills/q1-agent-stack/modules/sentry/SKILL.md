@@ -12,6 +12,7 @@ metadata:
   version: "1.0.0"
   category: development
   tags: ["sentry", "error-monitoring", "performance", "observability", "debugging"]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

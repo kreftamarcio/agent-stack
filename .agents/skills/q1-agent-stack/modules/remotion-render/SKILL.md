@@ -2,6 +2,7 @@
 name: remotion-render
 description: Export a Remotion video
 version: 4.0.522
+category: "Design, Frontend & Creative"
 ---
 
 ## General rendering strategy

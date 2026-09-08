@@ -1,6 +1,7 @@
 ---
 name: agentic-compass
 description: Ferramenta de auto-reflexão e planejamento de ações objetivas para agentes autônomos de IA.
+category: "AI Agents & LLM Engineering"
 ---
 
 ## Quando Usar (Triggers de Ativação)

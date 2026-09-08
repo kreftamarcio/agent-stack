@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-security-keyvault-keys
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Key Vault Keys (Java)

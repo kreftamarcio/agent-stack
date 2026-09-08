@@ -1,6 +1,7 @@
 ---
 name: csharp-async
 description: 'Get best practices for C# async programming'
+category: "Coding, DevOps & Infra"
 ---
 
 # C# Async Programming Best Practices

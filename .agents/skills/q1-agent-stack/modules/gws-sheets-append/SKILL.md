@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws sheets +append --help"
+category: "Security & Compliance"
 ---
 
 # sheets +append

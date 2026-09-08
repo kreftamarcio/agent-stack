@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-monitor-ingestion
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Monitor Ingestion SDK for Python

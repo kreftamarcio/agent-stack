@@ -13,6 +13,7 @@ metadata:
         - gws-sheets
         - gws-chat
         - gws-calendar
+category: "AI Agents & LLM Engineering"
 ---
 
 # Customer Support Agent

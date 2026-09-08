@@ -1,6 +1,7 @@
 ---
 name: ci-flaky-patrol
 description: Classify a bounded batch of stale PR CI failures and choose the safest response.
+category: "Coding, DevOps & Infra"
 ---
 
 # CI Failure Patrol

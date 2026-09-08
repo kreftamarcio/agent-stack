@@ -9,6 +9,7 @@ triggers:
   - "start focus"
   - "distraction free"
   - "productivity session"
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

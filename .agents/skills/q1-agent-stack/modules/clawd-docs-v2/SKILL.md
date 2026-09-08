@@ -1,9 +1,10 @@
 ---
 name: clawd-docs-v2
 description: Smart ClawdBot documentation access with local search index, cached snippets, and on-demand fetch. Token-efficient and freshness-aware.
-homepage: https://docs.clawd.bot/
+homepage: "https://docs.clawd.bot/"
 metadata: {"clawdbot":{"emoji":"📚"}}
 version: 2.2.0
+category: "Coding, DevOps & Infra"
 ---
 
 # Clawd-Docs v2.0 - Smart Documentation Access

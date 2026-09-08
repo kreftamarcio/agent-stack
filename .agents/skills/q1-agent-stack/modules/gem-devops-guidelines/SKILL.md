@@ -1,6 +1,7 @@
 ---
 name: gem-devops-guidelines
 description: Design or review infrastructure, deployment, CI/CD, Docker, Kubernetes, health checks, rollback, feature flags, production readiness, and mobile release workflows. Use for DevOps, platform, container, pipeline, or release tasks.
+category: "Coding, DevOps & Infra"
 ---
 
 # DevOps Guidelines

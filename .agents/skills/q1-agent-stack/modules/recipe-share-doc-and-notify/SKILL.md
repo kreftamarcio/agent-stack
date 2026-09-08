@@ -13,6 +13,7 @@ metadata:
         - gws-drive
         - gws-docs
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Share a Google Doc and Notify Collaborators

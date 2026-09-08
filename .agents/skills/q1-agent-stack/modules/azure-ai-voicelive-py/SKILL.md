@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-voicelive
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Voice Live SDK

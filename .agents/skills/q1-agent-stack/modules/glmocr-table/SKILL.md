@@ -14,6 +14,7 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "📊"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/glmocr-table
+category: "Documents & Office"
 ---
 
 # GLM-OCR Table Recognition Skill / GLM-OCR 表格识别技能

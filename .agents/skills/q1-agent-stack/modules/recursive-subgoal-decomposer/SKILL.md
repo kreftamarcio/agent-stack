@@ -1,6 +1,7 @@
 ---
 name: recursive-subgoal-decomposer
 description: Topological DAG decomposition for ultra-deep multi-step reasoning, dynamic dependency graph generation with cycle prevention and resource budgeting.
+category: "Data, ML & Research"
 ---
 
 # Q1 Frontier Skill: Recursive Sub-Goal Decomposer

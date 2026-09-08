@@ -2,6 +2,7 @@
 name: remotion-markup
 description: Content, animation and effects best practices
 version: 4.0.522
+category: "Design, Frontend & Creative"
 ---
 
 This is guidance for writing Remotion React Markup.

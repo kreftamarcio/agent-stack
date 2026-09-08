@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.4.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Enterprise Infra Planner

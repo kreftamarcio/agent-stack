@@ -2,6 +2,7 @@
 name: ai-pdf-builder
 description: Generate professional PDFs from Markdown using Pandoc and LaTeX with AI-powered content generation. Creates whitepapers, term sheets, memos, agreements, SAFEs, NDAs, and more.
 version: 1.1.0
+category: "Documents & Office"
 ---
 
 ## Quando Usar (Triggers de Ativação)

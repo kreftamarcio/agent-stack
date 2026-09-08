@@ -1,6 +1,7 @@
 ---
 name: post-purchase-upsell-flow
 description: Design and implement one-click post-purchase upsells and downsells that raise average order value without hurting the main conversion rate. Use when asked to increase AOV, add an upsell, cross-sell or downsell after checkout, build a one-click upsell flow, monetize the thank-you page, or when someone asks how to make more revenue per customer from the same ad spend.
+category: "Product, Growth & Communication"
 ---
 
 # Post-Purchase Upsell Flow

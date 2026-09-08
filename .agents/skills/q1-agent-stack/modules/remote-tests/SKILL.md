@@ -1,6 +1,7 @@
 ---
 name: remote-tests
 description: Testing against remote executors in integration tests.
+category: "Coding, DevOps & Infra"
 ---
 
 Remote executor tests exercise the app-server/exec-server split to ensure that agent features work

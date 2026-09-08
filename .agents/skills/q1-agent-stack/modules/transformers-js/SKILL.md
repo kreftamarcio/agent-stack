@@ -8,6 +8,7 @@ metadata:
   category: machine-learning
   repository: https://github.com/huggingface/transformers.js
 compatibility: Requires Node.js 18+ (or compatible Bun/Deno runtime) or modern browser with ES modules support. WebGPU requires runtime and hardware support; WASM is the broad fallback. Internet access is needed for downloading models from Hugging Face Hub (optional if using local models).
+category: "Coding, DevOps & Infra"
 ---
 
 # Transformers.js - Machine Learning for JavaScript

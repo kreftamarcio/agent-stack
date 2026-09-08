@@ -10,6 +10,7 @@ allowedTools:
   - glob
   - grep_search
   - ask_user_question
+category: "Evals, Testing & Quality"
 ---
 
 # Extension Creator

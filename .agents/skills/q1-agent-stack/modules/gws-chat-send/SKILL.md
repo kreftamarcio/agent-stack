@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws chat +send --help"
+category: "Security & Compliance"
 ---
 
 # chat +send

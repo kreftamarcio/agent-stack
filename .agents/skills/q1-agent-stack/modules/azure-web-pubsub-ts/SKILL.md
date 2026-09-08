@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/web-pubsub, @azure/web-pubsub-client'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Web PubSub SDKs for TypeScript

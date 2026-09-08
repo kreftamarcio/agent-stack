@@ -14,6 +14,7 @@ description: >-
 metadata:
   author: 'Utkarsh Patrikar'
   author_url: 'https://github.com/utkarsh232005'
+category: "Design, Frontend & Creative"
 ---
 
 # GSAP & Framer Motion — Scroll Animations Skill

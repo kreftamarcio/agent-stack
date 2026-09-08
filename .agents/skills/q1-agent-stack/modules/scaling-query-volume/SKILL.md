@@ -1,6 +1,9 @@
 ---
-name: qdrant-scaling-query-volume
-description: "Guides Qdrant query volume scaling. Use when someone asks 'query returns too many results', 'scroll performance', 'large limit values', 'paginating search results', 'fetching many vectors', or 'high cardinality results'."
+name: scaling-query-volume
+description: Guides Qdrant query volume scaling. Use when someone asks 'query returns
+  too many results', 'scroll performance', 'large limit values', 'paginating search
+  results', 'fetching many vectors', or 'high cardinality results'.
+category: Data, ML & Research
 ---
 
 # Scaling for Query Volume

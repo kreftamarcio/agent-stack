@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-adversarial-11
 description: The 11-shortcut adversarial check before marking any code change as done. Assumes the code is BROKEN until proven otherwise. Run after EVERY implementation pass before commit.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Anti-Hallucination: 11-Shortcut Adversarial Check

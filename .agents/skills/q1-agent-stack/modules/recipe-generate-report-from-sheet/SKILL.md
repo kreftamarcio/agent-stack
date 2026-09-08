@@ -13,6 +13,7 @@ metadata:
         - gws-sheets
         - gws-docs
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Generate a Google Docs Report from Sheet Data

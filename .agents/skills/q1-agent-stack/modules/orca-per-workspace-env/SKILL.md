@@ -7,6 +7,7 @@ description: >-
   fix an `environmentRecipes` entry in `orca.yaml`, scaffold provider lifecycle
   scripts, or resolve an `orca vm recipe doctor` failure. Use `orca-cli` for
   ordinary worktree and workspace creation with no recipe involved.
+category: "Coding, DevOps & Infra"
 ---
 
 # Per-Workspace Environments

@@ -1,6 +1,7 @@
 ---
 name: java-refactoring-remove-parameter
 description: 'Refactoring using Remove Parameter in Java Language'
+category: "Coding, DevOps & Infra"
 ---
 
 # Refactoring Java Methods with Remove Parameter

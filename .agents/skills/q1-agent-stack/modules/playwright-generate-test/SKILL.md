@@ -1,6 +1,7 @@
 ---
 name: playwright-generate-test
 description: 'Generate a Playwright test based on a scenario using Playwright MCP'
+category: "Evals, Testing & Quality"
 ---
 
 # Test Generation with Playwright MCP

@@ -4,6 +4,7 @@ description: >
   Find and label every LLM workflow in the repository so Caveman Cloud groups
   spend by workflow instead of one bucket. Use for "discover workflows" or
   breaking LLM spend down by workflow.
+category: "Coding, DevOps & Infra"
 ---
 
 You are labeling this repository's LLM workflows for Caveman Cloud. A

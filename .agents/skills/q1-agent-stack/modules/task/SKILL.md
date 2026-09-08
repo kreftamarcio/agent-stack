@@ -7,6 +7,7 @@ command-dispatch: tool
 command-tool: tasker_cmd
 command-arg-mode: raw
 metadata: {"clawdbot":{"emoji":"🗂️"}}
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

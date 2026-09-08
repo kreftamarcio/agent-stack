@@ -1,6 +1,7 @@
 ---
 name: ai-prompt-engineering-safety-review
 description: 'Comprehensive AI prompt engineering safety review and improvement prompt. Analyzes prompts for safety, bias, security vulnerabilities, and effectiveness while providing detailed improvement recommendations with extensive frameworks, testing methodologies, and educational content.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # AI Prompt Engineering Safety Review & Improvement

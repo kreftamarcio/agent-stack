@@ -1,6 +1,7 @@
 ---
 name: create-spring-boot-java-project
 description: 'Create Spring Boot Java Project Skeleton'
+category: "Coding, DevOps & Infra"
 ---
 
 # Create Spring Boot Java project prompt

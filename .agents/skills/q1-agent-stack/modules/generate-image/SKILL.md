@@ -9,6 +9,7 @@ license: MIT
 metadata:
   version: "2.1.0"
   providers: "openai, gemini"
+category: "AI Agents & LLM Engineering"
 ---
 
 # Generate Image

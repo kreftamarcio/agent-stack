@@ -3,6 +3,7 @@ name: instagram-creator-assistant
 description: >-
   Expert workflow for drafting, optimizing, and publishing Instagram posts, Reels, and carousels
   using official Meta APIs with tag validation and publishing limit verification.
+category: "Evals, Testing & Quality"
 ---
 
 # Instagram Creator Assistant

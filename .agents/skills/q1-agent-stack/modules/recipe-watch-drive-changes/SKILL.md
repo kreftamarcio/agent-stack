@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-events
+category: "Documents & Office"
 ---
 
 # Watch for Drive Changes

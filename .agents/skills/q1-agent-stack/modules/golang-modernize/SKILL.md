@@ -15,9 +15,10 @@ metadata:
         - go
     install: []
     skill-library-version: "1.27"
-allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch WebSearch AskUserQuestion EnterWorktree ExitWorktree
+allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch WebSearch AskUserQuestion EnterWorktree ExitWorktree"
 paths:
   - "**/*.go"
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- markdownlint-disable ol-prefix -->

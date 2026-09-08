@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/service-bus'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Service Bus SDK for TypeScript

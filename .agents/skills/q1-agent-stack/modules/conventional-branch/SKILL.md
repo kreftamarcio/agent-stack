@@ -1,6 +1,7 @@
 ---
 name: conventional-branch
 description: 'Create Git branches following the Conventional Branch specification (feature/, bugfix/, hotfix/, release/, chore/). Use when creating a new branch, naming a branch, or checking whether a branch name complies with the spec.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Conventional Branch

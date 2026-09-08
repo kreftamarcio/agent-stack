@@ -18,6 +18,7 @@ metadata:
     - e2e
     - browser-testing
     - automation
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

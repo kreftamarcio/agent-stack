@@ -8,6 +8,7 @@ allowedTools:
   - grep_search
   - glob
   - run_shell_command
+category: "Coding, DevOps & Infra"
 ---
 
 # Prepare PR

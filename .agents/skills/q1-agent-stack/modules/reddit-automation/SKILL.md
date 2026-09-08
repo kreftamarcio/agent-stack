@@ -15,8 +15,9 @@ description: >
   on reddit for my product", "reddit community engagement", "reddit lead gen", or
   any ask to turn Reddit threads into genuine, disclosed marketing replies.
 emoji: "👽"
-homepage: https://doany.ai
+homepage: "https://doany.ai"
 license: MIT
+category: "Product, Growth & Communication"
 ---
 
 # 👽 Reddit Automation

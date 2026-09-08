@@ -7,6 +7,7 @@ allowedTools:
   - cron_list
   - cron_delete
   - loop_wakeup
+category: "AI Agents & LLM Engineering"
 ---
 
 # /loop — run a prompt repeatedly

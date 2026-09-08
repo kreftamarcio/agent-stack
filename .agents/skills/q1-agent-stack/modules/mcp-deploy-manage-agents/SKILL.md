@@ -1,6 +1,7 @@
 ---
 name: mcp-deploy-manage-agents
 description: 'Skill converted from mcp-deploy-manage-agents.prompt.md'
+category: "AI Agents & LLM Engineering"
 ---
 
 ````prompt

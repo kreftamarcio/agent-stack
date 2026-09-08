@@ -7,6 +7,7 @@ metadata:
   version: "1.0"
   author: GooseWorks
   source: https://github.com/gooseworks-ai/goose-skills
+category: "Product, Growth & Communication"
 ---
 
 # Competitor Ad Intelligence

@@ -8,6 +8,7 @@ description: >-
   "run code near my database", "AI gateway", "LLM proxy",
   "model routing", or "call an LLM" → AI Gateway; "database", "Postgres", or
   "authentication" → Postgres and Auth.
+category: "Data, ML & Research"
 ---
 
 # Neon

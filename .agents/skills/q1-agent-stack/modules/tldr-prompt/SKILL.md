@@ -1,6 +1,7 @@
 ---
 name: tldr-prompt
 description: 'Create tldr summaries for GitHub Copilot files (prompts, agents, instructions, collections), MCP servers, or documentation from URLs and queries.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # TLDR Prompt

@@ -2,6 +2,7 @@
 name: synonyms
 description: Generate synonyms for words or phrases. Use this skill when the user needs alternative words with similar meanings, wants to expand vocabulary, or seeks varied expressions for writing.
 license: Complete terms in LICENSE.txt
+category: "Coding, DevOps & Infra"
 ---
 
 This skill helps generate synonyms and alternative expressions for given words or phrases. It provides contextually appropriate alternatives to enhance vocabulary and improve writing variety.

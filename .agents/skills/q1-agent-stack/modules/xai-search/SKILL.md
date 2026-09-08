@@ -2,6 +2,7 @@
 name: xai-search
 description: Search X/Twitter and the web in real-time using xAI's Grok API with agentic search tools.
 metadata: {"clawdbot":{"emoji":"🔍"}}
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

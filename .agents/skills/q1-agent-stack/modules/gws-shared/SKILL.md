@@ -8,6 +8,7 @@ metadata:
     requires:
       bins:
         - gws
+category: "Coding, DevOps & Infra"
 ---
 
 # gws — Shared Reference

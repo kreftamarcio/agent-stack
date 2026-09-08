@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-forms
+category: "Documents & Office"
 ---
 
 # Check Form Responses

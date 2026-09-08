@@ -1,6 +1,7 @@
 ---
 name: desktop-brand-builder
 description: Generate a branded Qwen Code desktop package from the Tauri desktop shell using a minimal brandId and logo. Use when the user wants a custom, white-label, or rebranded desktop client, installer, DMG/EXE/AppImage/deb, or one-click brand build on top of packages/desktop-shell.
+category: "Coding, DevOps & Infra"
 ---
 
 # Desktop Brand Builder (Tauri shell)

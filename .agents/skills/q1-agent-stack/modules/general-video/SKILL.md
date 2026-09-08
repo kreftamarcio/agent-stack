@@ -6,6 +6,7 @@ description: >
   montages, static loops, static title cards, footage remixes, and freeform builds. Use
   motion-graphics instead for a short unnarrated motion-first unit, including an animated title.
   Route fresh creation through hyperframes before using this skill.
+category: "Design, Frontend & Creative"
 ---
 
 # General video

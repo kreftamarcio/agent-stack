@@ -1,6 +1,7 @@
 ---
 name: behavioral-evals
 description: Guidance for creating, running, fixing, and promoting behavioral evaluations. Use when verifying agent decision logic, debugging failures, debugging prompt steering, or adding workspace regression tests.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Behavioral Evals

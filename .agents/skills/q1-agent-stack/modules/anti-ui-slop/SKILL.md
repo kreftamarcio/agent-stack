@@ -7,6 +7,7 @@ metadata:
   author: "UIZZE <business@uizze.com>"
   compatibility: "Designed for Claude Code, Codex, Cursor, and GitHub Copilot; works in any agent that can read project files and fetch a URL."
   tags: "ui-design, design-system, design-review, frontend, web-ui, ios-ui"
+category: "Design, Frontend & Creative"
 ---
 
 > **Stop AI coding agents from shipping generic UI.**

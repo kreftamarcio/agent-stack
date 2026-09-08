@@ -9,6 +9,7 @@ description: >-
   worktree, ad hoc PTYs, or Computer Use when Orca state is involved. Use Computer Use only
   for external windows or desktop UI that needs OS-level control, and Playwright or CDP for
   external pages.
+category: "Coding, DevOps & Infra"
 ---
 
 # Orca CLI

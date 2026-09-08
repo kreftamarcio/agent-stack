@@ -8,6 +8,7 @@ description: |
   Use when: creating custom agents, designing agent descriptions for auto-delegation,
   troubleshooting agent memory issues, or building agent pipelines.
 license: MIT
+category: "AI Agents & LLM Engineering"
 ---
 
 ## Quando Usar (Triggers de Ativação)

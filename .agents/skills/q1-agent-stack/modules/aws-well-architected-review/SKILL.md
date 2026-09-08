@@ -1,6 +1,7 @@
 ---
 name: aws-well-architected-review
 description: 'Perform an AWS Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.'
+category: "Coding, DevOps & Infra"
 ---
 
 # AWS Well-Architected Review

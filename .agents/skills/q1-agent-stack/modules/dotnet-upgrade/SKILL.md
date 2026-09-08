@@ -1,6 +1,7 @@
 ---
 name: dotnet-upgrade
 description: 'Ready-to-use prompts for comprehensive .NET framework upgrade analysis and execution'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Project Discovery & Assessment

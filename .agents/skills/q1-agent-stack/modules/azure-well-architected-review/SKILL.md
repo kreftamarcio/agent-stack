@@ -1,6 +1,7 @@
 ---
 name: azure-well-architected-review
 description: 'Perform an Azure Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Well-Architected Review

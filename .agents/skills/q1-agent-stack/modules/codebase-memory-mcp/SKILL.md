@@ -1,6 +1,7 @@
 ---
 name: codebase-memory-mcp
 description: 'Use when exploring unfamiliar code, mapping architecture, finding symbols or relationships, tracing callers, callees, data flow or dependencies, assessing impact, auditing dead or complex code, or handling explicit Codebase Memory requests. Otherwise skip tasks confined to a supplied known file, tiny one-file check, exact literal, configuration value, error string, or non-code text.'
+category: "Data, ML & Research"
 ---
 
 # Codebase Memory MCP

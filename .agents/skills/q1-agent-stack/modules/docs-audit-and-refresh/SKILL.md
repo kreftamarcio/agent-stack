@@ -5,6 +5,7 @@ description: Audit the repository's docs/ content against the current codebase,
   pages. Use when the user asks to review docs coverage, find outdated docs,
   compare docs with the current repo, or fix documentation drift across
   features, settings, tools, or integrations.
+category: "Coding, DevOps & Infra"
 ---
 
 # Docs Audit And Refresh

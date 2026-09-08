@@ -7,6 +7,7 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_security_keyvault_certificates
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Key Vault Certificates library for Rust

@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-people
         - gws-sheets
+category: "Documents & Office"
 ---
 
 # Export Google Contacts to Sheets

@@ -1,6 +1,7 @@
 ---
 name: project-manager
 description: Gestão unificada de projetos, tarefas e quadros kanban no ClickUp e ecossistema de agentes autônomos com sincronização determinística.
+category: "Data, ML & Research"
 ---
 
 ## Quando Usar (Triggers de Ativação)

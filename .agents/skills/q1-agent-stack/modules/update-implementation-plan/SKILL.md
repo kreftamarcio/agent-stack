@@ -1,6 +1,7 @@
 ---
 name: update-implementation-plan
 description: 'Update an existing implementation plan file with new or update requirements to provide new features, refactoring existing code or upgrading packages, design, architecture or infrastructure.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Update Implementation Plan

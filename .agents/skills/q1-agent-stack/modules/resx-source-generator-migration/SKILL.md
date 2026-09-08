@@ -2,6 +2,7 @@
 name: resx-source-generator-migration
 description: 'Migrates a project that uses checked-in .designer.cs files behind .resx to using a source-generator instead'
 disable-model-invocation: true
+category: "Coding, DevOps & Infra"
 ---
 
 Your goal is to migrate the project to use a source-generator for .resx files instead of checked-in .designer.cs files.

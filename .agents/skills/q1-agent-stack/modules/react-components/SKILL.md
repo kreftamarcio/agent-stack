@@ -1,15 +1,15 @@
 ---
-name: stitch::react-components
-description: >-
-  Converts Stitch designs into modular Vite and React components, or syncs/updates
+name: react-components
+description: Converts Stitch designs into modular Vite and React components, or syncs/updates
   existing React components to align with the latest Stitch designs, using system-level
   networking and AST-based validation.
 allowed-tools:
-  - "stitch*:*"
-  - "Bash"
-  - "Read"
-  - "Write"
-  - "web_fetch"
+- stitch*:*
+- Bash
+- Read
+- Write
+- web_fetch
+category: Design, Frontend & Creative
 ---
 
 # Stitch to React Components

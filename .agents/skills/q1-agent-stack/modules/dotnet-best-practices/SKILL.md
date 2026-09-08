@@ -1,6 +1,7 @@
 ---
 name: dotnet-best-practices
 description: 'Ensure .NET/C# code meets best practices for the solution/project.'
+category: "Design, Frontend & Creative"
 ---
 
 # .NET/C# Best Practices

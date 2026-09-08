@@ -4,6 +4,7 @@ description: "Framework (OSS). Build native UI with the @expo/ui package: real S
 version: 1.0.0
 license: MIT
 allowed-tools: "Bash(node *expo-ui/scripts/list-components.js *)"
+category: "Coding, DevOps & Infra"
 ---
 
 # Expo UI (`@expo/ui`)

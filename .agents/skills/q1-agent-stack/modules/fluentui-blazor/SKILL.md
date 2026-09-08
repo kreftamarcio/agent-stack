@@ -8,6 +8,7 @@ description: >
   FluentDialog, FluentToast, FluentNavMenu, FluentTextField, FluentSelect,
   FluentAutocomplete, FluentDesignTheme, or any component prefixed with "Fluent".
   Also use when troubleshooting missing providers, JS interop issues, or theming.
+category: "Design, Frontend & Creative"
 ---
 
 # Fluent UI Blazor — Consumer Usage Guide

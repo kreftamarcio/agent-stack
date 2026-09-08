@@ -1,6 +1,7 @@
 ---
 name: appinsights-instrumentation
 description: 'Instrument a webapp to send useful telemetry data to Azure App Insights'
+category: "Coding, DevOps & Infra"
 ---
 
 # AppInsights instrumentation

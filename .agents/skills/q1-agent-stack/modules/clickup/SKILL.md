@@ -1,6 +1,7 @@
 ---
 name: clickup
 description: Interact with ClickUp project management platform via REST API. Use when working with tasks, spaces, lists, assignees, or any ClickUp workflow automation. Handles pagination, subtasks, and common query patterns. Use for task management, reporting, automation, or any ClickUp-related queries.
+category: "Security & Compliance"
 ---
 
 ## Quando Usar (Triggers de Ativação)

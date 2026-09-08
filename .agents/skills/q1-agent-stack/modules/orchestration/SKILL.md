@@ -13,6 +13,7 @@ description: >-
   such as focus, menus, dialogs, coordinates, or screenshots. Use `orca-cli` for
   Orca's embedded pages and a page-automation tool such as Playwright or CDP for
   external pages.
+category: "Coding, DevOps & Infra"
 ---
 
 # Orca Orchestration

@@ -1,6 +1,7 @@
 ---
 name: distributed-saga-resilience
 description: Padrão Saga distribuído para transações de longa duração em agentes autônomos, lógica de compensação reversível, streaming em tempo real com watermarks e coerência de cache distribuído.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: Distributed Saga & Resilience Engine

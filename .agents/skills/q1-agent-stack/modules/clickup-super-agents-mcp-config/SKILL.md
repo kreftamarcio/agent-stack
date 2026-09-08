@@ -6,6 +6,7 @@ authType: api_key
 tags: "[\"clickup\",\"super-agents\",\"mcp\",\"automations\",\"gitlab-integration\"]"
 whenToUse: "When configuring, porting or troubleshooting a ClickUp Super Agent or Autopilot Agent, connecting an external MCP server to a ClickUp Workspace, or wiring ClickUp Automations to external systems"
 isPinned: false
+category: "Coding, DevOps & Infra"
 ---
 
 # ClickUp Super Agents, Autopilot Agents, MCP Servers & Webhooks
@@ -501,60 +502,11 @@ When a task ID is in an MR, a comment with a link to the ClickUp task is posted 
 ### Manual Task Linking from ClickUp
 
 1. Open a task (must be in a Space linked to a GitLab project).
-2. Click the **GitLab icon** on the right.
-3. Copy suggested branch names / commit messages / task ID from the sidebar.
-4. Click **Add GitLab link** → paste a GitLab URL → click **Add**.
-
-### Creating GitLab Items from ClickUp
-
-From a task in a linked Space, click **Add GitLab link** and choose:
-- Create New GitLab Branch
-- Create New GitLab Merge Request
-- Create New GitLab Issue
-
-Select a project when prompted.
-
-### Updating Task Status from GitLab
-
-Task statuses update automatically when you link a commit, push a commit, or create an MR — as long as a valid ClickUp task ID is included.
-
-### Custom Branch Name Format
-
-Only Workspace owners/admins can set a custom branch naming format. Multiple Workspace connections are allowed.
-
-### GitLab Link Previews
-
-- Pasting a GitLab link mid-sentence → inline preview (hover for details).
-- Pasting on a new line → choose inline, live preview, or regular URL.
-- Works in: task descriptions, comments, Docs, and Chat messages.
-- Change preview type: hover → ellipsis (…) icon.
 
 ---
 
-## Quick Reference: Agent Comparison
+## 📚 Documentação Estendida e Referências
 
-| Feature | Super Agents | Autopilot Agents |
-|---------|-------------|------------------|
-| Scope | Cross-location, Workspace-wide | Single location (Space/Folder/List/Channel) |
-| Creation | AI Hub, natural-language builder or manual | Automations builder in specific location |
-| Triggers | Mention, DM, Assign task, Scheduled, Automated | Task/subtask events, Chat message events, Schedule |
-| Memory | Recent, Preferences, Intelligence | Not configurable (follows instructions) |
-| MCP tools | Yes (add via Skills) | Yes (add via Tools) |
-| Used in Automations | "Launch Super Agent" action | "Do anything with AI" action |
-| Flexibility | High — adapts, refines itself | Moderate — follows defined triggers/conditions |
-| Best for | Complex, cross-team workflows | Focused, location-specific automation |
-
----
-
-## Common Pitfalls
-
-1. **MCP server must have a public URL** — localhost or internal-only servers won't work.
-2. **OAuth redirect URL** — Some MCP providers require registering `https://search.clickup-prod.com/connect/mcp` as the callback before connecting.
-3. **Personal vs Workspace MCP connections** — Adding personal app knowledge to a Super Agent exposes that data to anyone who can interact with the agent. Review privacy implications.
-4. **GitLab group permissions** — Use per-project permissions, not group permissions, or projects may not appear in App Center.
-5. **GitLab task must be in a linked Space** — Automatic linking only works for tasks in Spaces connected to GitLab projects.
-6. **Webhook header values are hidden after saving** — Save them securely elsewhere; you can't view them again.
-7. **Webhook retry window** — Only 1 hour 15 minutes. If your endpoint is down longer, events are lost.
-8. **One location per webhook** — API webhooks support only one location per hierarchy level. The most specific applies.
-9. **Autopilot Agent testing** — Always test on representative data, not real work tasks. Make one change at a time.
-10. **Prompt clarity** — Avoid shorthands, vague language, and negative-first commands. Be explicit and use positive framing.
+> [!NOTE]
+> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
+> - 📖 [](references/reference_guide.md)

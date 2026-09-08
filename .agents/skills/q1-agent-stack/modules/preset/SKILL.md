@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # Deploy Model to Optimal Region

@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: microsoft-agents-hosting-core, microsoft-agents-hosting-aiohttp, microsoft-agents-activity, microsoft-agents-authentication-msal, microsoft-agents-copilotstudio-client
+category: "Coding, DevOps & Infra"
 ---
 
 # Microsoft 365 Agents SDK (Python)

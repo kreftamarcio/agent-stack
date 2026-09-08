@@ -10,8 +10,9 @@ description: >
   Calls `runcomfy run google/nano-banana-2/edit` through the local
   RunComfy CLI. Triggers on "nano banana edit", "edit with nano banana",
   "image edit nano banana", or any explicit ask to edit with this model.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "AI Agents & LLM Engineering"
 ---
 
 # Nano Banana Edit — Pro Pack on RunComfy

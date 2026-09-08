@@ -6,6 +6,7 @@ authType: none
 tags: "[\"web-design\",\"accessibility\",\"performance\",\"design-tokens\",\"ci-gates\"]"
 whenToUse: "When building or reviewing websites/UI for the user, authoring design-system or accessibility skills, or adding automated accessibility and performance budget gates to a pipeline"
 isPinned: false
+category: "Design, Frontend & Creative"
 ---
 
 # Web Design Systems, WCAG Accessibility Gates & Core Web Vitals Budgets in CI

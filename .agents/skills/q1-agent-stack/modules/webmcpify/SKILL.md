@@ -5,6 +5,7 @@ argument-hint: "[inventory|integrate|verify|status|full] [scope notes]"
 license: MIT
 metadata:
   source: https://github.com/TueJon/webmcpify
+category: "AI Agents & LLM Engineering"
 ---
 
 # webmcpify — make any web app agent-ready, verifiably

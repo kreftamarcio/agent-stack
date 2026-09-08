@@ -1,6 +1,7 @@
 ---
 name: spark-performance-review
 description: Review Spark SQL and PySpark plans for shuffle, skew, partitioning, joins, serialization, memory, and measurable cost regressions.
+category: "Data, ML & Research"
 ---
 
 # Spark Performance Review

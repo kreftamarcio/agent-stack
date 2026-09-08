@@ -6,6 +6,7 @@ allowed-tools:
   - Grep
   - Glob
   - Bash
+category: "Coding, DevOps & Infra"
 ---
 
 # Qdrant Clients SDK

@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-classroom
+category: "Documents & Office"
 ---
 
 # Create a Google Classroom Course

@@ -1,6 +1,7 @@
 ---
 name: playwright-automation-fill-in-form
 description: 'Automate filling in a form using Playwright MCP'
+category: "Design, Frontend & Creative"
 ---
 
 # Automating Filling in a Form with Playwright MCP

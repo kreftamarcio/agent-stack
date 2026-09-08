@@ -9,6 +9,7 @@ description: |
   - Generating a compliance report for security review or audit
   - Comparing agent framework security features against the standard
   - Any request like "is my agent OWASP compliant?", "check ASI compliance", or "agentic security audit"
+category: "AI Agents & LLM Engineering"
 ---
 
 # Agent OWASP ASI Compliance Check

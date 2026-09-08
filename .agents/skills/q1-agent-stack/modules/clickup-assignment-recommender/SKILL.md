@@ -1,6 +1,7 @@
 ---
 name: clickup-assignment-recommender
 description: Recomendação determinística de atribuição de tarefas no ClickUp baseada em carga horária (workload) e especialidade técnica.
+category: "Documents & Office"
 ---
 
 # 👥 Q1 Skill: ClickUp Assignment Recommender

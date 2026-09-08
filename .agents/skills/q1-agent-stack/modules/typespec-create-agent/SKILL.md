@@ -1,6 +1,7 @@
 ---
 name: typespec-create-agent
 description: 'Generate a complete TypeSpec declarative agent with instructions, capabilities, and conversation starters for Microsoft 365 Copilot'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Create TypeSpec Declarative Agent

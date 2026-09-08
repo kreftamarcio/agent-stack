@@ -5,6 +5,7 @@ allowed-tools:
   - "StitchMCP"
   - "Read"
   - "Write"
+category: "Design, Frontend & Creative"
 ---
 
 # Stitch Design Taste — Semantic Design System Skill

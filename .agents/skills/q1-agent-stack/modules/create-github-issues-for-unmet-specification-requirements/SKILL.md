@@ -1,6 +1,7 @@
 ---
 name: create-github-issues-for-unmet-specification-requirements
 description: 'Create GitHub Issues for unimplemented requirements from specification files using feature_request.yml template.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Create GitHub Issues for Unmet Specification Requirements

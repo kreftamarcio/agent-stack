@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-anomalydetector
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Anomaly Detector SDK for Java

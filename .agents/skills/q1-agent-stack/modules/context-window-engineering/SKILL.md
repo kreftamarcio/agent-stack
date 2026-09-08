@@ -1,6 +1,7 @@
 ---
 name: context-window-engineering
 description: Context Window Engineering — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Context Window Engineering

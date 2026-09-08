@@ -1,8 +1,9 @@
 ---
 name: openai-tts
 description: Text-to-speech via OpenAI Audio Speech API.
-homepage: https://platform.openai.com/docs/guides/text-to-speech
+homepage: "https://platform.openai.com/docs/guides/text-to-speech"
 metadata: {"clawdbot":{"emoji":"🔊","requires":{"bins":["curl"],"env":["OPENAI_API_KEY"]},"primaryEnv":"OPENAI_API_KEY"}}
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

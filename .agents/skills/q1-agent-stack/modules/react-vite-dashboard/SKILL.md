@@ -7,6 +7,7 @@ allowed-tools:
   - "Write"
   - "Bash"
   - "web_fetch"
+category: "Design, Frontend & Creative"
 ---
 
 # Stitch to React + Vite Dashboard

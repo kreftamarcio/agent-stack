@@ -3,6 +3,7 @@ name: instagram-analytics-advisor
 description: >-
   Auditing and strategic analytics workflow for evaluating Instagram account health,
   post engagement, hashtag efficiency, and competitor benchmarks.
+category: "Data, ML & Research"
 ---
 
 # Instagram Analytics Advisor

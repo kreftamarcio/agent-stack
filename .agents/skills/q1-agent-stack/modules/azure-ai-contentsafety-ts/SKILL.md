@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure-rest/ai-content-safety'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Content Safety REST SDK for TypeScript

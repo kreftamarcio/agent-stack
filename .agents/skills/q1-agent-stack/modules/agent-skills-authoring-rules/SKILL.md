@@ -6,6 +6,7 @@ authType: none
 tags: "[\"skills\",\"skill-md\",\"agent-skills\",\"frontmatter\",\"progressive-disclosure\"]"
 whenToUse: "When authoring, auditing or refactoring SKILL.md files and skill registries for agent skill catalogs"
 isPinned: false
+category: "AI Agents & LLM Engineering"
 ---
 
 # Agent Skills SKILL.md Specification and Authoring Rules

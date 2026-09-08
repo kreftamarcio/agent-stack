@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: prisma
   version: "0.1.0"
+category: "Coding, DevOps & Infra"
 ---
 
 # Prisma MongoDB Upgrade Path

@@ -4,6 +4,7 @@ description: "EAS service (paid). Configure and use EAS Update for over-the-air 
 version: 1.0.0
 license: MIT
 allowed-tools: "Bash(npx expo *), Bash(npx *eas-cli@*), Bash(eas *)"
+category: "Coding, DevOps & Infra"
 ---
 
 # EAS Update

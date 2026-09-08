@@ -1,6 +1,7 @@
 ---
 name: tacoclip-territorio
 description: Delimitação e recorte territorial para o clipping de notícias, mapeando veículos locais, regionais e regras de prioridade geográfica.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: TACOCLIP Território & Recorte Regional

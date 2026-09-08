@@ -1,6 +1,7 @@
 ---
 name: drawio
 description: Generate draw.io diagrams as .drawio files and export to PNG/SVG/PDF with embedded XML
+category: "Coding, DevOps & Infra"
 ---
 
 # Draw.io Diagram Skill

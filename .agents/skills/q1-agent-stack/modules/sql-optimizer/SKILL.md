@@ -12,6 +12,7 @@ metadata:
   version: "1.0.0"
   category: data-ai
   tags: ["sql", "optimization", "database", "performance", "queries"]
+category: "Data, ML & Research"
 ---
 
 ## Quando Usar (Triggers de Ativação)

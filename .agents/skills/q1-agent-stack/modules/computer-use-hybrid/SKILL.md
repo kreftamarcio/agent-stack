@@ -1,6 +1,7 @@
 ---
 name: computer-use-hybrid
 description: Control native macOS, Windows, and Linux desktop apps through the `open-computer-use` MCP server. Use when the user asks to operate local apps with accessibility-tree context plus screenshots, inspect the screen, click UI, type text, press shortcuts, scroll, drag, or interact with OS-level GUI software.
+category: "Coding, DevOps & Infra"
 ---
 
 # Computer Use Hybrid

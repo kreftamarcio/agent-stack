@@ -4,6 +4,7 @@ description: 'Interactive training for the GitHub Copilot CLI. Guided lessons, q
 metadata:
   version: 1.2.0
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Copilot CLI Mastery

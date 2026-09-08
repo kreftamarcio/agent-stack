@@ -3,6 +3,7 @@ name: docs-writer
 description:
   Always use this skill when the task involves writing, reviewing, or editing
   files in the `/docs` directory or any `.md` files in the repository.
+category: "Coding, DevOps & Infra"
 ---
 
 # `docs-writer` skill instructions

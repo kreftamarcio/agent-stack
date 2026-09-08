@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-clickup-brain
 description: Rules for using ClickUp Brain (ClickUp's built-in AI) without hallucinations. Structures prompts to Brain to get accurate, task-grounded responses. Use whenever interacting with ClickUp Brain for task management, summaries, or code generation.
+category: "Data, ML & Research"
 ---
 
 # Anti-Hallucination: ClickUp Brain Protocol

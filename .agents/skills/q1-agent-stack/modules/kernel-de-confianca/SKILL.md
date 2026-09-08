@@ -1,6 +1,7 @@
 ---
 name: kernel-de-confianca
 description: Núcleo de governança agêntica e contenção de risco que exige evidência fática, abstenção calibrada, monitor independente, sandbox, limites estritos e escalonamento humano.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: Kernel de Confiança

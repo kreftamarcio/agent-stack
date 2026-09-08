@@ -14,6 +14,7 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "📐"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/glmocr-formula
+category: "Coding, DevOps & Infra"
 ---
 
 # GLM-OCR Formula Recognition Skill / GLM-OCR 公式识别技能

@@ -1,6 +1,7 @@
 ---
 name: sql-query-review
 description: Review SQL changes against the real schema for correctness, cardinality, null behavior, duplication risk, and measurable performance.
+category: "Data, ML & Research"
 ---
 
 # SQL Query Review

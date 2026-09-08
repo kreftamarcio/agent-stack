@@ -11,8 +11,9 @@ description: >
   RunComfy CLI. Triggers on "gpt image 2", "gpt-image-2", "ChatGPT
   Images 2", "image 2", or any explicit ask to generate or edit with
   this model.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "AI Agents & LLM Engineering"
 ---
 
 # GPT Image 2 — Pro Pack on RunComfy

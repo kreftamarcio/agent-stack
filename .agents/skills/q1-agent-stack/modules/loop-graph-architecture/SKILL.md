@@ -1,6 +1,7 @@
 ---
 name: loop-graph-architecture
 description: Diretrizes estritas de Loop Architecture, arquitetura orientada a grafos acíclicos dirigidos (DAGs), validação de contratos tipados Zod em tempo de execução e resiliência via circuit breakers determinísticos.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: Loop & Graph Architecture Protocol

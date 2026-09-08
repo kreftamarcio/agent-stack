@@ -3,6 +3,7 @@ name: instagram-moderation-sentinel
 description: >-
   Automated moderation runbook to monitor, filter, and bulk-hide spam, offensive comments,
   or harassment on Instagram posts in real-time.
+category: "Documents & Office"
 ---
 
 # Instagram Moderation Sentinel

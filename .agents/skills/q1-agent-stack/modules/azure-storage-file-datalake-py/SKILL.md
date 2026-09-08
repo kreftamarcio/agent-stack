@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-storage-file-datalake
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Data Lake Storage Gen2 SDK for Python

@@ -8,6 +8,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Speech to Text REST API for Short Audio

@@ -9,6 +9,7 @@ metadata:
   openclaw:
     emoji: "🌐"
     homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-pdf-to-web
+category: "Coding, DevOps & Infra"
 ---
 
 # PDF → Academic Project Website Skill

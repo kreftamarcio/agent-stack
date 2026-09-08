@@ -21,6 +21,7 @@ references:
   - references/sdk-installation.md
   - references/auth-and-env.md
   - references/verification.md
+category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build

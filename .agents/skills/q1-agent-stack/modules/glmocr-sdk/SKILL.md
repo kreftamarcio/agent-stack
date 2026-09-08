@@ -14,6 +14,7 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "📄"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/sdk
+category: "Coding, DevOps & Infra"
 ---
 
 # OpenClaw Skill: glmocr

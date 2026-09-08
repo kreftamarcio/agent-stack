@@ -16,6 +16,7 @@ metadata:
     - web-vitals
     - accessibility
     - ci
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

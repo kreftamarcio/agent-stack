@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Create and Configure a Shared Drive

@@ -1,6 +1,7 @@
 ---
 name: convex-sentinel
 description: "Set up Sentinel production error capture in your own Convex deployment."
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/sentinel.json — do not edit by hand. -->

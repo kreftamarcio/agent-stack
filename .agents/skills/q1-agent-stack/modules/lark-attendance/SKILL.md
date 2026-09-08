@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli attendance --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # attendance (v1)

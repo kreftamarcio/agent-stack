@@ -1,6 +1,7 @@
 ---
 name: tacoclip-apuracao
 description: Apuração jornalística rigorosa de fontes primárias, detecção de notas oficiais e classificação nos canais canônicos de mídia.
+category: "Coding, DevOps & Infra"
 ---
 
 # Q1 Skill: TACOCLIP Apuração & Checagem Factual

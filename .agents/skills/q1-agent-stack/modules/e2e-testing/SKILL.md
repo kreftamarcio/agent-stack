@@ -1,6 +1,7 @@
 ---
 name: e2e-testing
 description: Guide for running end-to-end tests of the Qwen Code CLI, including headless mode, MCP server testing, and API traffic inspection. Use this skill whenever you need to verify CLI behavior with real model calls, reproduce user-reported bugs end-to-end, test MCP tool integrations, or inspect raw API request/response payloads. Trigger on mentions of E2E testing, headless testing, MCP tool testing, or reproducing issues.
+category: "Coding, DevOps & Infra"
 ---
 
 # E2E Testing Guide

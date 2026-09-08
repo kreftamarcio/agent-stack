@@ -10,6 +10,7 @@ metadata:
   version: 0.8.4
   pixie-qa-version: ">=0.8.4,<0.9.0"
   pixie-qa-source: https://github.com/yiouli/pixie-qa/
+category: "Evals, Testing & Quality"
 ---
 
 # Eval-Driven Development for Python LLM Applications

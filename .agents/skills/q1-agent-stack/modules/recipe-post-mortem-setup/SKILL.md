@@ -13,6 +13,7 @@ metadata:
         - gws-docs
         - gws-calendar
         - gws-chat
+category: "Documents & Office"
 ---
 
 # Set Up Post-Mortem

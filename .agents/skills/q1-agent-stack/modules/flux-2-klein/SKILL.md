@@ -14,8 +14,9 @@ description: >
   `/4b/`) through the local RunComfy CLI. Triggers on "flux 2 klein",
   "flux-2-klein", "flux klein", "BFL flux 2", or any explicit ask to
   generate with this model.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Flux 2 Klein — Pro Pack on RunComfy

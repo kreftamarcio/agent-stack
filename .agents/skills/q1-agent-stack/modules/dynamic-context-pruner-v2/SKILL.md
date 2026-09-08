@@ -1,6 +1,7 @@
 ---
 name: dynamic-context-pruner-v2
 description: Attention-guided semantic KV-cache pruning, anti-compaction drift defense, and needle-in-haystack loss prevention for million-token context windows.
+category: "Security & Compliance"
 ---
 
 # Q1 Frontier Skill: Dynamic Context Pruner v2

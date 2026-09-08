@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-servicebus
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Service Bus SDK for Python

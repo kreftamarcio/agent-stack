@@ -3,6 +3,7 @@ name: global-engineering-canon
 description: >-
   Curadoria dos cânones de engenharia publicados mais citados do mundo (Google SRE,
   Accelerate/DORA, Ousterhout, Kent Beck TDD) adaptados com rigor ao Q1 Agent Stack.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Global Engineering Canon

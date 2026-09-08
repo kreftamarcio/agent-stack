@@ -6,6 +6,7 @@ metadata:
   requires:
     bins:
       - lark-cli
+category: "Coding, DevOps & Infra"
 ---
 
 # Lark Suite

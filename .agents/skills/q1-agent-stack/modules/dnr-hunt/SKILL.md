@@ -30,6 +30,7 @@ allowed-tools:
   - Bash(python3:*)
   - Bash(curl:*)
   - Bash(kill:*)
+category: "Coding, DevOps & Infra"
 ---
 
 # dnr-hunt

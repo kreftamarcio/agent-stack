@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-calendar
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Share Files with Meeting Attendees

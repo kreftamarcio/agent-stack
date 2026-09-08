@@ -14,6 +14,7 @@ metadata:
   version: "1.0.0"
   category: development
   tags: ["security", "owasp", "vulnerabilities", "audit", "secrets"]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

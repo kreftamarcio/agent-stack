@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-gmail
         - gws-chat
+category: "AI Agents & LLM Engineering"
 ---
 
 # Announce via Gmail and Google Chat

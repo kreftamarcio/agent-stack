@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure-rest/ai-translation-text, @azure-rest/ai-translation-document'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Translation SDKs for TypeScript

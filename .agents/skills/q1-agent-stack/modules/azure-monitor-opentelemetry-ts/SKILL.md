@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/monitor-opentelemetry'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Monitor OpenTelemetry SDK for TypeScript

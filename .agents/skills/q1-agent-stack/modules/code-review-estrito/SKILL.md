@@ -1,6 +1,7 @@
 ---
 name: code-review-estrito
 description: Executa code review rigoroso e estrito focado em invariantes de contratos Zod, tipagem TypeScript, concorrência, segurança e regressão, classificando achados em bloqueador, alto, médio ou sugestão.
+category: "Coding, DevOps & Infra"
 ---
 
 # Code Review Estrito (Strict Engineering & Security Review)

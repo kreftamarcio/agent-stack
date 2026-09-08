@@ -6,6 +6,7 @@ compatibility: 'Cross-platform. The bundled scanner needs Python 3.9+ and no thi
 metadata:
   version: '1.0'
   source: https://github.com/rainmanjam/poka-yoke
+category: "Coding, DevOps & Infra"
 ---
 
 # Poka-Yoke: Make the Mistake Unsayable

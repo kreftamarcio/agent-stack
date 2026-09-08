@@ -1,6 +1,7 @@
 ---
 name: multi-agent-swarm-orchestrator
 description: Protocolo mestre para coordenação de enxames de agentes de IA, consenso descentralizado, leilão de tarefas, handoffs com preservação de contexto, sandboxing de segurança e replay de depuração.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Q1 Skill: Multi-Agent Swarm Orchestrator

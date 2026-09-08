@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/identity'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Identity library for TypeScript

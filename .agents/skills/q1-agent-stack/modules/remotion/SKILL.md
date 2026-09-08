@@ -8,6 +8,7 @@ allowed-tools:
   - "Read"
   - "Write"
   - "web_fetch"
+category: "Coding, DevOps & Infra"
 ---
 
 # Stitch to Remotion Walkthrough Videos

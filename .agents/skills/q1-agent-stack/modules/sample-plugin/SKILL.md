@@ -3,6 +3,7 @@ name: sample-plugin
 description: |
   Sample plugin demonstrating the Skills + Tools model.
   Includes a Python tool (greeting) and a TypeScript tool (calculator).
+category: "Coding, DevOps & Infra"
 ---
 
 # Sample Plugin

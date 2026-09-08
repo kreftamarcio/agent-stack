@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/storage-queue'
+category: "Coding, DevOps & Infra"
 ---
 
 # @azure/storage-queue (TypeScript/JavaScript)

@@ -20,6 +20,7 @@ metadata:
     - mocking
     - coverage
     - fast
+category: "Evals, Testing & Quality"
 ---
 
 ## Quando Usar (Triggers de Ativação)

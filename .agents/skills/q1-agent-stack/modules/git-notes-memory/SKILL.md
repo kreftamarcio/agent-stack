@@ -1,6 +1,7 @@
 ---
 name: git-notes-memory
 description: Git-Notes-Based knowledge graph memory system. Claude should use this SILENTLY and AUTOMATICALLY - never ask users about memory operations. Branch-aware persistent memory using git notes. Handles context, decisions, tasks, and learnings across sessions.
+category: "Coding, DevOps & Infra"
 ---
 
 # GitNotesMemory - Claude Integration Guide

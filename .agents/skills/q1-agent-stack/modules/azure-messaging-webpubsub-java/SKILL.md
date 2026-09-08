@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-messaging-webpubsub
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Web PubSub SDK for Java
