@@ -40,9 +40,13 @@ export const SkillStatusSchema = z.enum([
   "unverified",
   "draft",
   "structurally-verified",
+  "structurally_verified",
   "failing",
   "validated",
   "deprecated",
+  "insufficient",
+  "umbrella",
+  "behavior_proven",
 ]);
 
 export const SkillGuardrailsSchema = z
@@ -56,15 +60,27 @@ export const SkillGuardrailsSchema = z
 
 export const SkillValidationSchema = z
   .object({
+    // Campos legados e de execucao adversarial
     scope: z.string().optional(),
     totalCases: z.number().int().min(0).optional(),
-    passedCases: z.number().int().min(0),
+    passedCases: z.number().int().min(0).optional(),
     failedCases: z.number().int().min(0).optional(),
     notExecutedCases: z.number().int().min(0).optional(),
     adversarialCases: z.number().int().min(0).optional(),
     behaviorProven: z.boolean().optional(),
     pendingBehaviorChecks: z.array(z.string()).optional(),
-    lastRun: z.string().regex(ISO_UTC_PATTERN).nullable(),
+    lastRun: z.string().regex(ISO_UTC_PATTERN).nullable().optional(),
+
+    // Campos de medicao estatica estrutural (static_structural_v1)
+    method: z.string().optional(),
+    score: z.number().int().min(0).optional(),
+    maxScore: z.number().int().min(0).optional(),
+    signals: z.record(z.boolean()).optional(),
+    words: z.number().int().min(0).optional(),
+    executableTestPresent: z.boolean().optional(),
+    behaviorProofMissing: z.string().optional(),
+    note: z.string().optional(),
+    measuredAt: z.string().regex(ISO_UTC_PATTERN).optional(),
   })
   .strict();
 
@@ -81,16 +97,18 @@ export const SkillManifestSchema = z
   })
   .strict()
   .superRefine((manifest, ctx) => {
-    const total =
-      manifest.validation.adversarialCases ??
-      manifest.validation.totalCases ??
-      manifest.validation.passedCases;
-    if (manifest.validation.passedCases > total) {
-      ctx.addIssue({
-        code: "custom",
-        path: ["validation", "passedCases"],
-        message: "passedCases cannot exceed adversarialCases/totalCases",
-      });
+    if (manifest.validation.passedCases !== undefined) {
+      const total =
+        manifest.validation.adversarialCases ??
+        manifest.validation.totalCases ??
+        manifest.validation.passedCases;
+      if (manifest.validation.passedCases > total) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["validation", "passedCases"],
+          message: "passedCases cannot exceed adversarialCases/totalCases",
+        });
+      }
     }
     if (manifest.status === "validated") {
       const advCases =
@@ -101,6 +119,7 @@ export const SkillManifestSchema = z
         (manifest.validation.notExecutedCases ?? 0) === 0 &&
         (manifest.validation.pendingBehaviorChecks ?? []).length === 0 &&
         manifest.validation.lastRun !== null &&
+        manifest.validation.lastRun !== undefined &&
         manifest.validation.behaviorProven === true;
       if (!fullPass) {
         ctx.addIssue({
@@ -113,10 +132,20 @@ export const SkillManifestSchema = z
     }
   });
 
+export const ValidationPolicySchema = z
+  .object({
+    method: z.string(),
+    description: z.string(),
+    statusLadder: z.record(z.string()),
+    knownLimitation: z.string().optional(),
+  })
+  .strict();
+
 export const SkillRegistrySchema = z
   .object({
     version: z.string().regex(SEMVER_PATTERN),
     generatedAt: z.string().regex(ISO_UTC_PATTERN),
+    validationPolicy: ValidationPolicySchema.optional(),
     skills: z.array(SkillManifestSchema).min(1),
   })
   .strict()
@@ -136,18 +165,19 @@ export const SkillRegistrySchema = z
     // Evidencia nao pode ser posterior ao arquivo que a declara.
     const generatedAtMs = Date.parse(registry.generatedAt);
     registry.skills.forEach((skill, index) => {
-      const { lastRun } = skill.validation;
-      if (lastRun === null) return;
-      const lastRunMs = Date.parse(lastRun);
+      const timestamp = skill.validation.lastRun ?? skill.validation.measuredAt;
+      if (!timestamp) return;
+      const tsMs = Date.parse(timestamp);
       if (
         Number.isFinite(generatedAtMs) &&
-        Number.isFinite(lastRunMs) &&
-        lastRunMs > generatedAtMs
+        Number.isFinite(tsMs) &&
+        tsMs > generatedAtMs
       ) {
+        const fieldName = skill.validation.lastRun ? "lastRun" : "measuredAt";
         ctx.addIssue({
           code: "custom",
-          path: ["skills", index, "validation", "lastRun"],
-          message: `lastRun (${lastRun}) is later than generatedAt (${registry.generatedAt}); a generated registry cannot contain runs executed after it was written`,
+          path: ["skills", index, "validation", fieldName],
+          message: `${fieldName} (${timestamp}) is later than generatedAt (${registry.generatedAt}); a generated registry cannot contain runs executed after it was written`,
         });
       }
     });
@@ -156,7 +186,7 @@ export const SkillRegistrySchema = z
     const validatedRuns = registry.skills
       .filter((skill) => skill.status === "validated")
       .map((skill) => skill.validation.lastRun)
-      .filter((run): run is string => run !== null);
+      .filter((run): run is string => run !== null && run !== undefined);
     if (
       validatedRuns.length >= BATCH_STAMP_THRESHOLD &&
       new Set(validatedRuns).size === 1
