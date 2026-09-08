@@ -422,3 +422,9 @@ For implementation, see the [tools registry](../../tools/REGISTRY.md).
 - **onboarding**: For activation to prevent early churn
 - **analytics**: For setting up churn signal events
 - **ab-testing**: For testing cancel flow variations with statistical rigor
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Churn Prevention**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

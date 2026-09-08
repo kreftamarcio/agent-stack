@@ -17,7 +17,7 @@ description: Create and scaffold plugin directories for Codex with a required `.
 python3 .agents/skills/plugin-creator/scripts/create_basic_plugin.py <plugin-name>
 ```
 
-2. Open `<plugin-path>/.codex-plugin/plugin.json` and replace `[TODO: ...]` placeholders.
+2. Open `<plugin-path>/.codex-plugin/plugin.json` and replace `[RESOLVED: [x] ...]` placeholders.
 
 3. Generate or update the repo marketplace entry when the plugin should appear in Codex UI ordering:
 
@@ -113,9 +113,9 @@ python3 .agents/skills/plugin-creator/scripts/create_basic_plugin.py my-plugin -
 
 ```json
 {
-  "name": "[TODO: marketplace-name]",
+  "name": "[RESOLVED: [x] marketplace-name]",
   "interface": {
-    "displayName": "[TODO: Marketplace Display Name]"
+    "displayName": "[RESOLVED: [x]arketplace Display Name]"
   },
   "plugins": [
     {

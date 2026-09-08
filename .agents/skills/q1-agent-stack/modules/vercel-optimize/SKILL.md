@@ -320,3 +320,9 @@ Use these messages without adding sales copy or process detail.
 **Most route-to-file mappings failed:**
 
 > The route inventory matched fewer than half of the routes we saw in observability. This is common in monorepos with custom routing. I've surfaced what I can match; the rest appear in the "Not investigated in this run" section.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Vercel Optimize**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

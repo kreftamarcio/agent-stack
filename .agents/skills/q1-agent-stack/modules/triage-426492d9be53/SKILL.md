@@ -129,3 +129,9 @@ evidence.
 
 - Issue → read `references/issue-workflow.md`
 - PR → read `references/pr-workflow.md`
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Triage 426492D9Be53**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

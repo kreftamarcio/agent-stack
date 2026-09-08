@@ -135,3 +135,9 @@ Prefer [Workers Cache](https://developers.cloudflare.com/workers/cache/) for cac
 
 Cloudflare documentation: <https://developers.cloudflare.com/>
 Cloudflare changelog: <https://developers.cloudflare.com/changelog/>
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Cloudflare**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -171,3 +171,9 @@ Use only 2–3 inter-scene transitions per film and repeat them; the default bou
 | Reserved vectors used as variety                                           | Default to the current; spend them on meaning      |
 | Reaction a few frames after its cause                                      | Same-frame ignition                                |
 | Action jumps straight to result                                            | Schedule stillness-before-climax (0.3–0.75s)       |
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Motion Doctrine**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

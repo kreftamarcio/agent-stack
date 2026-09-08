@@ -64,3 +64,9 @@ any failures locally.
 The underlying scripts automatically filter noise (Git logs, NPM warnings, stack
 trace overhead). The agent should focus on the "Structured Failure Report"
 provided by the tool.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Ci**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

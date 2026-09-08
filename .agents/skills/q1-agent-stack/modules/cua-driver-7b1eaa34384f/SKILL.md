@@ -1079,3 +1079,9 @@ respective companion files.
 
 Platform-specific examples and edge cases (Finder menu navigation,
 Explorer ribbon, GNOME Files) live in the per-OS companion files.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Cua Driver 7B1Eaa34384F**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

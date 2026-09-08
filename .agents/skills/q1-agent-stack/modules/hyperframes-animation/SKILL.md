@@ -82,3 +82,9 @@ Reads every GSAP timeline registered on `window.__timelines`, enumerates tweens,
 - `hyperframes-core` — composition structure, data attributes, sub-compositions, deterministic render contract
 - `hyperframes-creative` — palettes, typography, narration, beat planning (non-animation creative direction)
 - `hyperframes-cli` — `npx hyperframes lint / check / snapshot / preview / render`
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Hyperframes Animation**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

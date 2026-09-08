@@ -89,3 +89,9 @@ Track progress in `upgrade-status.md` inside the workspace root.
 After upgrade is validated, hand off to:
 - `azure-validate` — for thorough post-upgrade validation
 - `azure-deploy` — if the user wants to set up CI/CD for the new app
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Azure Upgrade**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -552,3 +552,9 @@ To add MCP integration to a plugin:
 9. Document MCP integration in plugin README
 
 Focus on stdio for custom/local servers, SSE for hosted services with OAuth.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Mcp Integration 761095638E78**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

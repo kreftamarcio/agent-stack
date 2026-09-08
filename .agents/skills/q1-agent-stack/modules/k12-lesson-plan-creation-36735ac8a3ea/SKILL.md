@@ -260,3 +260,9 @@ keep the artifacts consistent:
 - Styling: `theme` fields (`primary`, `title_size`, `body_size`) apply to every artifact.
   Artifacts use minimal color so they print cleanly in black-and-white; do not set
   per-section or per-phase colors.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **K12 Lesson Plan Creation 36735Ac8A3Ea**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -125,3 +125,9 @@ media-polish scan in the final quality pass; leaving suitable media unchanged is
 a valid result.
 
 Domain skills never take ownership of the end-to-end deliverable. Load only what the active workflow needs.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Hyperframes**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

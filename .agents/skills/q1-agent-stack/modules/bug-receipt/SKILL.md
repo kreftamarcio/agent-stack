@@ -77,3 +77,9 @@ When a JSON artifact is requested, start from [assets/receipt.template.json](ass
 ## Source and license
 
 Originally published at https://github.com/lMysticl/bug-receipt under the MIT License.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Bug Receipt**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

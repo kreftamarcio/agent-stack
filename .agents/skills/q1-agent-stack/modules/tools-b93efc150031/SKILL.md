@@ -1,6 +1,6 @@
 ---
 name: "tools"
-description: ""
+description: Utilitários canônicos de ferramentas e automação para modelos de linguagem e agentes autônomos.
 category: "General / Uncategorized"
 company: "Moonshot (Kimi)"
 tier: official

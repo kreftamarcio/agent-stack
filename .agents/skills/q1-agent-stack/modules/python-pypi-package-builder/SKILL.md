@@ -442,3 +442,9 @@ After understanding decisions and structure:
 9. **Simplify tooling with Ruff** → `references/tooling-ruff.md`
    Ruff-only setup replacing black/isort/flake8, mypy config, pre-commit hooks,
    asyncio_mode=auto (remove @pytest.mark.asyncio), migration guide.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Python Pypi Package Builder**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

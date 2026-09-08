@@ -241,3 +241,9 @@ Common CI/CD use cases for Neon branches:
 - https://neon.com/docs/guides/neon-github-integration.md
 - https://neon.com/docs/ai/neon-mcp-server.md
 - https://neon.com/branching
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Neon Postgres Branches A5Dfafcd9D7A**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

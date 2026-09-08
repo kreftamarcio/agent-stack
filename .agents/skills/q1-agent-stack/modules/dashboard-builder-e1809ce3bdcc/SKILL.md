@@ -450,3 +450,9 @@ export function useLiveData<T>(
 - [QUICKSTART.md](QUICKSTART.md) - Quick start template and initialization guide
 - [DATA_INTEGRATION.md](DATA_INTEGRATION.md) - Detailed data integration steps and examples
 - [ADDITIONAL_COMPONENTS.md](ADDITIONAL_COMPONENTS.md) - Additional components for large screen dashboards
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Dashboard Builder E1809Ce3Bdcc**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

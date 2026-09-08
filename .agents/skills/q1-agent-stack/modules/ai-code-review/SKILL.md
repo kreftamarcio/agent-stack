@@ -1,5 +1,6 @@
 ---
 name: ai-code-review
+description: Revisão automatizada de código para alterações staged no git. Detecta bugs, problemas de segurança e code smells antes do push.
 ---
 
 # Code Reviewer
