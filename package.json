@@ -17,7 +17,10 @@
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all",
     "auto-update": "node scripts/run-autonomous-update.mjs",
-    "validate:webhooks": "npx tsx scripts/validate-clickup-gitlab-webhooks.ts"
+    "validate:webhooks": "npx tsx scripts/validate-clickup-gitlab-webhooks.ts",
+    "auth:github": "node scripts/github-pat/verify-access.mjs",
+    "auth:github:info": "node scripts/github-pat/read.mjs info",
+    "extract:hyperagent": "python3 scripts/extract_hyperagent_folder.py"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
