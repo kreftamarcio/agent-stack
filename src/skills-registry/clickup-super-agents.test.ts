@@ -77,10 +77,10 @@ describe("ClickUp Super Agents & Full Stack Authentication Suite", () => {
     const r2 = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, ".agents", "skills", "registry.json"), "utf8"));
 
     assert.equal(r1.skills.length, r2.skills.length, "Ambos os registries devem ter a mesma quantidade de skills");
-    assert.equal(r1.skills.length, 954, "Total de skills no catálogo unificado deve ser exatamente 954");
+    assert.equal(r1.skills.length, 3763, "Total de skills no catálogo unificado deve ser exatamente 3763");
   });
 
-  it("deve verificar que 100% das 954 skills possuem arquivos POSIX válidos no disco", () => {
+  it("deve verificar que 100% das 3763 skills possuem arquivos POSIX válidos no disco", () => {
     const raw = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, "skills", "registry.json"), "utf8"));
     for (const skill of raw.skills) {
       const fullPath = path.join(REPO_ROOT, skill.path);
