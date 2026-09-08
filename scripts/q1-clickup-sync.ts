@@ -31,7 +31,7 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
-  const config = {
+  const config: Record<string, unknown> = {
     clickupApiKey: apiKey,
     workspaceId: process.env.WORKSPACE_ID || "90182843468",
     listId: process.env.CLICKUP_LIST_ID || "2kzn1z2c",
@@ -40,6 +40,13 @@ async function main(): Promise<void> {
     taskId: process.env.CLICKUP_TASK_ID || "z9c630jzba",
     dryRun: isDryRun,
   };
+
+  if (process.env.MAX_CHUNK_SIZE) {
+    config.maxChunkSize = Number(process.env.MAX_CHUNK_SIZE);
+  }
+  if (process.env.RATE_LIMIT_DELAY_MS) {
+    config.rateLimitDelayMs = Number(process.env.RATE_LIMIT_DELAY_MS);
+  }
 
   console.log(`[q1-clickup-sync] Iniciando sincronização com o ClickUp Brain...`);
   console.log(`[q1-clickup-sync] Workspace: ${config.workspaceId} | List: ${config.listId} | Doc: ${config.docId} | Modo: ${isDryRun ? "DRY-RUN" : "PROD"}`);

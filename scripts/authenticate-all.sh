@@ -162,6 +162,21 @@ else
   log_warn "GitHub ls-remote: requer credencial armazenada ou token para leitura remota."
 fi
 
+if [ -f "scripts/github-pat/verify-access.mjs" ]; then
+  GITHUB_PAT_TOKEN="${GITHUB_TOKEN:-$(gh auth token 2>/dev/null || true)}"
+  if [ -n "$GITHUB_PAT_TOKEN" ]; then
+    PAT_CHECK=$(GITHUB_TOKEN="$GITHUB_PAT_TOKEN" node scripts/github-pat/verify-access.mjs 2>&1 || true)
+    if echo "$PAT_CHECK" | grep -q '"repositorio": "kreftamarcio/q1-agent-stack"'; then
+      REMAINING=$(echo "$PAT_CHECK" | grep '"rate_limit_restante"' | cut -d'"' -f4)
+      log_pass "GitHub PAT REST API autenticada: acesso com push ativo no repositório kreftamarcio/q1-agent-stack (Rate-Limit: ${REMAINING})."
+    else
+      log_warn "GitHub PAT REST API retornou erro: ${PAT_CHECK}"
+    fi
+  else
+    log_warn "GITHUB_TOKEN / gh CLI não configurados para verificação da REST API."
+  fi
+fi
+
 # ──────────────────────────────────────────────────────────────────────────────
 # 4. CLICKUP BRAIN (API & TAREFA MESTRE)
 # ──────────────────────────────────────────────────────────────────────────────
