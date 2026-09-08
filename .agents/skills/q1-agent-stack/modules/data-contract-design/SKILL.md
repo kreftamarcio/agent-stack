@@ -5,6 +5,10 @@ description: Define enforceable dataset contracts covering semantics, schema, ow
 
 # Data Contract Design
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário definir contratos executáveis de dados, compatibilidade de schemas (ODCS), propriedade, frescor e tratamento de falhas em datasets corporativos.
+
+
 ## Contract fields
 
 Declare the contract standard and version when using one. Define identity/version/status, purpose and limitations, owner/team and roles, support channels, authoritative definitions, schema, relationships, quality rules, service levels, infrastructure or servers, consumers, compatibility, privacy, and deprecation policy. Do not label an ad hoc document as ODCS-compliant unless it validates against the selected ODCS version.

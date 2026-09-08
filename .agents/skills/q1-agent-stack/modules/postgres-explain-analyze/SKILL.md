@@ -5,6 +5,10 @@ description: Interpret PostgreSQL execution plans using actual rows, loops, buff
 
 # PostgreSQL EXPLAIN ANALYZE
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário diagnosticar planos de execução lentos no PostgreSQL via EXPLAIN (ANALYZE, BUFFERS), identificando seq scans, gargalos de I/O e memory spills.
+
+
 ## Safety
 
 `EXPLAIN ANALYZE` executes the statement. Do not run it on a production mutating statement merely to inspect a plan. Use `EXPLAIN` without `ANALYZE`, or reproduce the workload with sanitized data in an approved staging or replica environment. A transaction rollback does not neutralize locks, triggers, external effects, runtime load, or sequence consumption.

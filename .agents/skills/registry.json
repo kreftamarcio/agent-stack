@@ -1,13 +1,36 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-09-08T00:36:56.677Z",
+  "generatedAt": "2026-09-08T00:56:19.041Z",
   "skills": [
     {
       "id": "adversarial-redteam-probe",
       "name": "Adversarial Redteam Probe",
       "domain": "security",
       "path": "skills/q1-agent-stack/modules/adversarial-redteam-probe/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.379Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "agent-browser",
+      "name": "Agent Browser",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/agent-browser/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -16,23 +39,23 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 3,
+        "score": 6,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 296,
+        "words": 338,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -41,7 +64,7 @@
       "name": "Agent Skills Authoring Rules",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/agent-skills-authoring-rules/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -49,24 +72,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 5,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": true
-        },
-        "words": 1351,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.479Z"
       },
       "modules": []
     },
@@ -75,7 +87,7 @@
       "name": "Agent Supply Chain Security",
       "domain": "security",
       "path": "skills/q1-agent-stack/modules/agent-supply-chain-security/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -83,24 +95,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 206,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.579Z"
       },
       "modules": []
     },
@@ -109,7 +110,7 @@
       "name": "Agentic Coding Workflow",
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/agentic-coding-workflow/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -117,24 +118,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 4,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": true
-        },
-        "words": 755,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.679Z"
       },
       "modules": []
     },
@@ -143,7 +133,7 @@
       "name": "Anti-Hallucination Adversarial 11",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-adversarial-11/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -151,24 +141,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 549,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.779Z"
       },
       "modules": []
     },
@@ -177,7 +156,7 @@
       "name": "Anti-Hallucination ClickUp Brain",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-clickup-brain/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -185,24 +164,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 894,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.879Z"
       },
       "modules": []
     },
@@ -211,7 +179,7 @@
       "name": "Anti-Hallucination Deterministic Gate",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-deterministic-gate/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -219,24 +187,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 4,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": true
-        },
-        "words": 326,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:24.979Z"
       },
       "modules": []
     },
@@ -245,7 +202,7 @@
       "name": "Anti-Hallucination Doubt Driven",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-doubt-driven/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -253,24 +210,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 499,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.079Z"
       },
       "modules": []
     },
@@ -279,7 +225,7 @@
       "name": "Anti-Hallucination Memory Anchor",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-memory-anchor/SKILL.md",
-      "status": "draft",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -287,24 +233,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 4,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 462,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.179Z"
       },
       "modules": []
     },
@@ -313,7 +248,7 @@
       "name": "Anti-Hallucination Provider Playbook",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-provider-playbook/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -321,24 +256,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 428,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.279Z"
       },
       "modules": [
         "claude.md",
@@ -351,7 +275,7 @@
       "name": "Anti-Hallucination Source Driven",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-source-driven/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -359,24 +283,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 406,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.379Z"
       },
       "modules": []
     },
@@ -385,6 +298,86 @@
       "name": "Anti-Hallucination Structured Output",
       "domain": "anti-hallucination",
       "path": "skills/q1-agent-stack/modules/anti-hallucination-structured-output/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.479Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "better-icons",
+      "name": "Better Icons",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/better-icons/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 470,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "brain-ensemble-maximizer",
+      "name": "Brain Ensemble Maximizer",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/brain-ensemble-maximizer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "brand-guidelines",
+      "name": "Brand Guidelines",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/brand-guidelines/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -399,26 +392,26 @@
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 554,
+        "words": 285,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "brain-ensemble-maximizer",
-      "name": "Brain Ensemble Maximizer",
-      "domain": "agents",
-      "path": "skills/q1-agent-stack/modules/brain-ensemble-maximizer/SKILL.md",
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/canvas-design/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -432,28 +425,28 @@
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 649,
+        "words": 1693,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "clickup-brain-dev-suite",
-      "name": "ClickUp Brain Dev Suite",
-      "domain": "integration",
-      "path": "skills/q1-agent-stack/modules/clickup-brain-dev-suite/SKILL.md",
-      "status": "insufficient",
+      "id": "claude-api",
+      "name": "Claude Api",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/claude-api/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -462,23 +455,46 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 2,
+        "score": 7,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 439,
+        "words": 11563,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "clickup-brain-dev-suite",
+      "name": "ClickUp Brain Dev Suite",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/clickup-brain-dev-suite/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.679Z"
       },
       "modules": [
         "adversarial-benchmarks.md",
@@ -499,6 +515,52 @@
       "name": "ClickUp Super Agents MCP Config",
       "domain": "integration",
       "path": "skills/q1-agent-stack/modules/clickup-super-agents-mcp-config/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.779Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "code-review-estrito",
+      "name": "Code Review Estrito",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/code-review-estrito/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "codebase-design",
+      "name": "Codebase Design",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/codebase-design/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -514,51 +576,17 @@
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": true
-        },
-        "words": 3733,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "code-review-estrito",
-      "name": "Code Review Estrito",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/code-review-estrito/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 318,
+        "words": 806,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -567,7 +595,7 @@
       "name": "Cognitive Verifier Tree",
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/cognitive-verifier-tree/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -575,24 +603,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 336,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:25.979Z"
       },
       "modules": []
     },
@@ -601,7 +618,7 @@
       "name": "Context Window Engineering",
       "domain": "context",
       "path": "skills/q1-agent-stack/modules/context-window-engineering/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -609,24 +626,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 327,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.079Z"
       },
       "modules": []
     },
@@ -635,7 +641,7 @@
       "name": "Cross Model Consensus Judge",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/cross-model-consensus-judge/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -643,24 +649,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 299,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.179Z"
       },
       "modules": []
     },
@@ -669,7 +664,7 @@
       "name": "DAG Orchestrator Loop Gating",
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/dag-orchestrator-loop-gating/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -677,24 +672,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 238,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.279Z"
       },
       "modules": []
     },
@@ -703,7 +687,7 @@
       "name": "Data Contract Design",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/data-contract-design/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -711,24 +695,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 213,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.379Z"
       },
       "modules": []
     },
@@ -737,7 +710,7 @@
       "name": "Data Lineage and Provenance",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/data-lineage-provenance/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -745,24 +718,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 234,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.479Z"
       },
       "modules": []
     },
@@ -771,7 +733,7 @@
       "name": "Data Quality Expectations",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/data-quality-expectations/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -779,24 +741,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": false,
-          "referenciaRecursos": false
-        },
-        "words": 142,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.579Z"
       },
       "modules": []
     },
@@ -805,7 +756,7 @@
       "name": "Decision Algorithms Founders",
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/decision-algorithms-founders/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -813,24 +764,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 463,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.679Z"
       },
       "modules": [
         "adversarial-suite.md",
@@ -842,7 +782,7 @@
       "name": "Delta Lake Table Design",
       "domain": "distributed",
       "path": "skills/q1-agent-stack/modules/delta-lake-table-design/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -850,24 +790,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 269,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.779Z"
       },
       "modules": []
     },
@@ -876,7 +805,30 @@
       "name": "Deterministic Self Healing Loop",
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/deterministic-self-healing-loop/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "diagnosing-bugs",
+      "name": "Diagnosing Bugs",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/diagnosing-bugs/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -885,23 +837,57 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 3,
+        "score": 6,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 294,
+        "words": 1378,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "discernment-nudge",
+      "name": "Discernment Nudge",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/discernment-nudge/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1578,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -910,7 +896,7 @@
       "name": "Distributed Rate Mesh",
       "domain": "distributed",
       "path": "skills/q1-agent-stack/modules/distributed-rate-mesh/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -918,24 +904,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 214,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:26.979Z"
       },
       "modules": []
     },
@@ -944,7 +919,7 @@
       "name": "Distributed Saga Resilience",
       "domain": "distributed",
       "path": "skills/q1-agent-stack/modules/distributed-saga-resilience/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -952,67 +927,22 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 240,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.079Z"
       },
       "modules": []
     },
     {
-      "id": "dynamic-context-pruner-v2",
-      "name": "Dynamic Context Pruner V2",
-      "domain": "context",
-      "path": "skills/q1-agent-stack/modules/dynamic-context-pruner-v2/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 297,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "eval-harness-golden",
-      "name": "Eval Harness Golden",
+      "id": "doc-coauthoring",
+      "name": "Doc Coauthoring",
       "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/eval-harness-golden/SKILL.md",
-      "status": "insufficient",
+      "path": "skills/q1-agent-stack/modules/doc-coauthoring/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -1021,65 +951,31 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 311,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "evals-de-prompt-e-rag",
-      "name": "Evals de Prompt e RAG",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/evals-de-prompt-e-rag/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
+        "score": 6,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 240,
+        "words": 2404,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "extracao-e-auditoria",
-      "name": "Extracao e Auditoria",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/extracao-e-auditoria/SKILL.md",
+      "id": "domain-modeling",
+      "name": "Domain Modeling",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/domain-modeling/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -1095,17 +991,109 @@
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 1854,
+        "words": 465,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "dynamic-context-pruner-v2",
+      "name": "Dynamic Context Pruner V2",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/dynamic-context-pruner-v2/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.179Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "eval-harness-golden",
+      "name": "Eval Harness Golden",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/eval-harness-golden/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.279Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "evals-de-prompt-e-rag",
+      "name": "Evals de Prompt e RAG",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/evals-de-prompt-e-rag/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.379Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "extracao-e-auditoria",
+      "name": "Extracao e Auditoria",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/extracao-e-auditoria/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.479Z"
       },
       "modules": [
         "authenticated-eval-preflight.md",
@@ -1128,81 +1116,10 @@
       ]
     },
     {
-      "id": "formal-verification-state-guard",
-      "name": "Formal Verification State Guard",
-      "domain": "security",
-      "path": "skills/q1-agent-stack/modules/formal-verification-state-guard/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 219,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "frontier-agent-operating-principles",
-      "name": "Frontier Agent Operating Principles",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/frontier-agent-operating-principles/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 1149,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": [
-        "adversarial-suite.md",
-        "universal-operating-prompt.md"
-      ]
-    },
-    {
-      "id": "github-q1-agent-stack-pat",
-      "name": "GitHub Q1 Agent Stack PAT",
+      "id": "fastapi",
+      "name": "Fastapi",
       "domain": "integration",
-      "path": "skills/q1-agent-stack/modules/github-q1-agent-stack-pat/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/fastapi/SKILL.md",
       "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
@@ -1219,330 +1136,24 @@
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": true,
           "limitacoesDeclaradas": true,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 991,
+        "words": 639,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "global-engineering-canon",
-      "name": "Global Engineering Canon",
+      "id": "find-docs",
+      "name": "Find Docs",
       "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/global-engineering-canon/SKILL.md",
-      "status": "draft",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 5,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": true
-        },
-        "words": 713,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "graph-rag-knowledge-mesh",
-      "name": "Graph RAG Knowledge Mesh",
-      "domain": "rag",
-      "path": "skills/q1-agent-stack/modules/graph-rag-knowledge-mesh/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 269,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "incremental-backfill-idempotency",
-      "name": "Incremental Backfill Idempotency",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/incremental-backfill-idempotency/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 237,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "instaantigravity-automation-engine",
-      "name": "InstaAntigravity Automation Engine",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/instaantigravity-automation-engine/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 222,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "instagram-analytics-advisor",
-      "name": "Instagram Analytics Advisor",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/instagram-analytics-advisor/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 152,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "instagram-creator-assistant",
-      "name": "Instagram Creator Assistant",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/instagram-creator-assistant/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 163,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "instagram-messaging-handler",
-      "name": "Instagram Messaging Handler",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/instagram-messaging-handler/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 289,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "instagram-moderation-sentinel",
-      "name": "Instagram Moderation Sentinel",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/instagram-moderation-sentinel/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 152,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "inventario-ai-bom",
-      "name": "Inventário AI-BOM",
-      "domain": "security",
-      "path": "skills/q1-agent-stack/modules/inventario-ai-bom/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 396,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "kernel-de-confianca",
-      "name": "Kernel de Confiança",
-      "domain": "security",
-      "path": "skills/q1-agent-stack/modules/kernel-de-confianca/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/find-docs/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -1557,333 +1168,50 @@
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
           "casoDeRecusa": true,
-          "licencaDeclarada": false,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 772,
+        "words": 979,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "llm-as-judge-calibrated",
-      "name": "LLM-as-Judge Calibrated",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/llm-as-judge-calibrated/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 301,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "llm-cost-engineering",
-      "name": "LLM Cost Engineering",
-      "domain": "context",
-      "path": "skills/q1-agent-stack/modules/llm-cost-engineering/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 381,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "llm-observability-tracing",
-      "name": "LLM Observability & Tracing",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/llm-observability-tracing/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 333,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "loop-graph-architecture",
-      "name": "Loop Graph Architecture",
-      "domain": "agents",
-      "path": "skills/q1-agent-stack/modules/loop-graph-architecture/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 290,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "medallion-pipeline-contract",
-      "name": "Medallion Pipeline Contract",
-      "domain": "distributed",
-      "path": "skills/q1-agent-stack/modules/medallion-pipeline-contract/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 245,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "mlops-feature-pipeline-guard",
-      "name": "MLOps Feature Pipeline Guard",
-      "domain": "mlops",
-      "path": "skills/q1-agent-stack/modules/mlops-feature-pipeline-guard/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 281,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "multi-agent-swarm-orchestrator",
-      "name": "Multi-Agent Swarm Orchestrator",
-      "domain": "agents",
-      "path": "skills/q1-agent-stack/modules/multi-agent-swarm-orchestrator/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 270,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "n8n-deterministic-workflow-guard",
-      "name": "n8n Deterministic Workflow Guard",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/n8n-deterministic-workflow-guard/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 307,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "n8n-mcp-agentic-bridge",
-      "name": "n8n MCP Agentic Bridge",
-      "domain": "integration",
-      "path": "skills/q1-agent-stack/modules/n8n-mcp-agentic-bridge/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 254,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "pii-guard-lgpd",
-      "name": "PII Guard LGPD",
+      "id": "formal-verification-state-guard",
+      "name": "Formal Verification State Guard",
       "domain": "security",
-      "path": "skills/q1-agent-stack/modules/pii-guard-lgpd/SKILL.md",
-      "status": "insufficient",
+      "path": "skills/q1-agent-stack/modules/formal-verification-state-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/frontend-design/SKILL.md",
+      "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -1892,32 +1220,32 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 3,
+        "score": 5,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 333,
+        "words": 1477,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "postgres-explain-analyze",
-      "name": "PostgreSQL Explain Analyze",
+      "id": "frontier-agent-operating-principles",
+      "name": "Frontier Agent Operating Principles",
       "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/postgres-explain-analyze/SKILL.md",
-      "status": "insufficient",
+      "path": "skills/q1-agent-stack/modules/frontier-agent-operating-principles/SKILL.md",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -1925,202 +1253,24 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 258,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.679Z"
       },
-      "modules": []
+      "modules": [
+        "adversarial-suite.md",
+        "universal-operating-prompt.md"
+      ]
     },
     {
-      "id": "postgres-index-advisor",
-      "name": "PostgreSQL Index Advisor",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/postgres-index-advisor/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 212,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "postgres-migration-safety",
-      "name": "PostgreSQL Migration Safety",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/postgres-migration-safety/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": false,
-          "referenciaRecursos": false
-        },
-        "words": 211,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "postgres-schema-design",
-      "name": "PostgreSQL Schema Design",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/postgres-schema-design/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 148,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "preflight-de-seguranca",
-      "name": "Preflight de Seguranca",
+      "id": "git-guardrails-claude-code",
+      "name": "Git Guardrails Claude Code",
       "domain": "security",
-      "path": "skills/q1-agent-stack/modules/preflight-de-seguranca/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 247,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "prompt-injection-defense",
-      "name": "Prompt Injection Defense",
-      "domain": "security",
-      "path": "skills/q1-agent-stack/modules/prompt-injection-defense/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 359,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "public-adoption-citation-metrics-apis",
-      "name": "Public Adoption and Citation Metrics APIs",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/public-adoption-citation-metrics-apis/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/git-guardrails-claude-code/SKILL.md",
       "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
@@ -2136,25 +1286,266 @@
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
+          "limitacoesDeclaradas": true,
           "casoDeRecusa": true,
-          "licencaDeclarada": false,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 2005,
+        "words": 257,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "public-ats-job-board-apis",
-      "name": "Public ATS Job Board APIs",
+      "id": "github-q1-agent-stack-pat",
+      "name": "GitHub Q1 Agent Stack PAT",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/github-q1-agent-stack-pat/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.779Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "global-engineering-canon",
+      "name": "Global Engineering Canon",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/global-engineering-canon/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "graph-rag-knowledge-mesh",
+      "name": "Graph RAG Knowledge Mesh",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/graph-rag-knowledge-mesh/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:27.979Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "graphql",
+      "name": "Graphql",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/graphql/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1127,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "incremental-backfill-idempotency",
+      "name": "Incremental Backfill Idempotency",
       "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/public-ats-job-board-apis/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/incremental-backfill-idempotency/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.079Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "instaantigravity-automation-engine",
+      "name": "InstaAntigravity Automation Engine",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/instaantigravity-automation-engine/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.179Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "instagram-analytics-advisor",
+      "name": "Instagram Analytics Advisor",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/instagram-analytics-advisor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.279Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "instagram-creator-assistant",
+      "name": "Instagram Creator Assistant",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/instagram-creator-assistant/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.379Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "instagram-messaging-handler",
+      "name": "Instagram Messaging Handler",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/instagram-messaging-handler/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.479Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "instagram-moderation-sentinel",
+      "name": "Instagram Moderation Sentinel",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/instagram-moderation-sentinel/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "internal-comms",
+      "name": "Internal Comms",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/internal-comms/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -2170,17 +1561,817 @@
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 1747,
+        "words": 151,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "inventario-ai-bom",
+      "name": "Inventário AI-BOM",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/inventario-ai-bom/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.679Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "karpathy-guidelines",
+      "name": "Karpathy Guidelines",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/karpathy-guidelines/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 336,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "kernel-de-confianca",
+      "name": "Kernel de Confiança",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/kernel-de-confianca/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.779Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "kubernetes-helm",
+      "name": "Kubernetes Helm",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/kubernetes-helm/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 843,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "lighthouse-ci",
+      "name": "Lighthouse Ci",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/lighthouse-ci/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 335,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "llm-as-judge-calibrated",
+      "name": "LLM-as-Judge Calibrated",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/llm-as-judge-calibrated/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "llm-cost-engineering",
+      "name": "LLM Cost Engineering",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/llm-cost-engineering/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:28.979Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "llm-observability-tracing",
+      "name": "LLM Observability & Tracing",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/llm-observability-tracing/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.079Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "loop-graph-architecture",
+      "name": "Loop Graph Architecture",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/loop-graph-architecture/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.179Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "mcp-builder",
+      "name": "Mcp Builder",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/mcp-builder/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1094,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "medallion-pipeline-contract",
+      "name": "Medallion Pipeline Contract",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/medallion-pipeline-contract/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.279Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-feature-pipeline-guard",
+      "name": "MLOps Feature Pipeline Guard",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-feature-pipeline-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.379Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "multi-agent-swarm-orchestrator",
+      "name": "Multi-Agent Swarm Orchestrator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/multi-agent-swarm-orchestrator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.479Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "n8n-deterministic-workflow-guard",
+      "name": "n8n Deterministic Workflow Guard",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/n8n-deterministic-workflow-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "n8n-mcp-agentic-bridge",
+      "name": "n8n MCP Agentic Bridge",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/n8n-mcp-agentic-bridge/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.679Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ontoly-software-graph",
+      "name": "Ontoly Software Graph",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/ontoly-software-graph/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 341,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "pii-guard-lgpd",
+      "name": "PII Guard LGPD",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/pii-guard-lgpd/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.779Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "planning-with-files",
+      "name": "Planning With Files",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/planning-with-files/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 894,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "playwright-testing",
+      "name": "Playwright Testing",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/playwright-testing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1075,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "postgres-explain-analyze",
+      "name": "PostgreSQL Explain Analyze",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/postgres-explain-analyze/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "postgres-index-advisor",
+      "name": "PostgreSQL Index Advisor",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/postgres-index-advisor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:29.979Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "postgres-migration-safety",
+      "name": "PostgreSQL Migration Safety",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/postgres-migration-safety/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.079Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "postgres-schema-design",
+      "name": "PostgreSQL Schema Design",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/postgres-schema-design/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.179Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "preflight-de-seguranca",
+      "name": "Preflight de Seguranca",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/preflight-de-seguranca/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.279Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "prompt-engineering",
+      "name": "Prompt Engineering",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/prompt-engineering/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1107,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "prompt-injection-defense",
+      "name": "Prompt Injection Defense",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/prompt-injection-defense/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.379Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "prototype",
+      "name": "Prototype",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/prototype/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 450,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "public-adoption-citation-metrics-apis",
+      "name": "Public Adoption and Citation Metrics APIs",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/public-adoption-citation-metrics-apis/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.479Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "public-ats-job-board-apis",
+      "name": "Public ATS Job Board APIs",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/public-ats-job-board-apis/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "pydantic",
+      "name": "Pydantic",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/pydantic/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 426,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -2189,7 +2380,7 @@
       "name": "Q1 Agent Stack Master",
       "domain": "agents",
       "path": "skills/q1-agent-stack/SKILL.md",
-      "status": "umbrella",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2197,10 +2388,13 @@
         "humanApprovalForWrites": false
       },
       "validation": {
-        "method": "none",
-        "behaviorProven": false,
-        "note": "Entrada guarda-chuva do catálogo; não corresponde a um módulo em modules/ e não é medida individualmente.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.679Z"
       },
       "modules": [
         "adversarial-redteam-probe",
@@ -2268,7 +2462,7 @@
       "name": "Recursive Subgoal Decomposer",
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/recursive-subgoal-decomposer/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2276,24 +2470,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 307,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.779Z"
       },
       "modules": []
     },
@@ -2302,7 +2485,30 @@
       "name": "Review de Arquitetura",
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/review-de-arquitetura/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "security-audit",
+      "name": "Security Audit",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/security-audit/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2311,23 +2517,23 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 3,
+        "score": 6,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 215,
+        "words": 994,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -2336,7 +2542,7 @@
       "name": "Self-Healing CI Remediation",
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/self-healing-ci-remediation/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2344,24 +2550,13 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 215,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:30.979Z"
       },
       "modules": []
     },
@@ -2370,7 +2565,30 @@
       "name": "Semantic Memory Router",
       "domain": "context",
       "path": "skills/q1-agent-stack/modules/semantic-memory-router/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.079Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/sentry/SKILL.md",
+      "status": "structurally_verified",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2379,23 +2597,57 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 2,
+        "score": 6,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
-          "descricaoDiscriminante": false,
+          "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
           "referenciaRecursos": false
         },
-        "words": 257,
+        "words": 487,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/skill-creator/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 5151,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
@@ -2404,7 +2656,7 @@
       "name": "Spark Performance Review",
       "domain": "distributed",
       "path": "skills/q1-agent-stack/modules/spark-performance-review/SKILL.md",
-      "status": "insufficient",
+      "status": "validated",
       "guardrails": {
         "maxAttempts": 3,
         "timeoutMs": 120000,
@@ -2412,309 +2664,21 @@
         "humanApprovalForWrites": true
       },
       "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 167,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.179Z"
       },
       "modules": []
     },
     {
-      "id": "sql-query-review",
-      "name": "SQL Query Review",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/sql-query-review/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 211,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "tacoclip",
-      "name": "TACOCLIP Master Engine",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/tacoclip/SKILL.md",
-      "status": "draft",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 60000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 4,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": true,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 1009,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": [
-        "modules/territorio.md",
-        "modules/apuracao.md",
-        "modules/editor.md",
-        "modules/avaliacao.md"
-      ]
-    },
-    {
-      "id": "tacoclip-apuracao",
-      "name": "TACOCLIP Apuração & Checagem",
-      "domain": "rag",
-      "path": "skills/q1-agent-stack/modules/tacoclip-apuracao/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 60000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 107,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "tacoclip-editor",
-      "name": "TACOCLIP Edição & Curação",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/tacoclip-editor/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 45000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 97,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "tacoclip-eval",
-      "name": "TACOCLIP Eval & Benchmark",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/tacoclip-eval/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 60000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 197,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "tacoclip-territorio",
-      "name": "TACOCLIP Recorte Territorial",
-      "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/tacoclip-territorio/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 30000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 3,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 103,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "tool-use-guardrails",
-      "name": "Tool-Use Guardrails",
-      "domain": "security",
-      "path": "skills/q1-agent-stack/modules/tool-use-guardrails/SKILL.md",
-      "status": "insufficient",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 120000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": true
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 2,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": false,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 290,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "triagem-ice-rice",
-      "name": "Triagem ICE RICE",
-      "domain": "quality",
-      "path": "skills/q1-agent-stack/modules/triagem-ice-rice/SKILL.md",
-      "status": "draft",
-      "guardrails": {
-        "maxAttempts": 3,
-        "timeoutMs": 60000,
-        "evidenceRequired": true,
-        "humanApprovalForWrites": false
-      },
-      "validation": {
-        "method": "static_structural_v1",
-        "score": 4,
-        "maxScore": 8,
-        "signals": {
-          "frontmatterValido": true,
-          "descricaoDiscriminante": true,
-          "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": true,
-          "licencaDeclarada": false,
-          "estruturaEmSecoes": true,
-          "referenciaRecursos": false
-        },
-        "words": 338,
-        "executableTestPresent": false,
-        "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-07T23:47:26.056Z"
-      },
-      "modules": []
-    },
-    {
-      "id": "web-design-systems-wcag-cwv",
-      "name": "Web Design Systems, WCAG & CWV",
-      "domain": "design",
-      "path": "skills/q1-agent-stack/modules/web-design-systems-wcag-cwv/SKILL.md",
+      "id": "sql-optimizer",
+      "name": "Sql Optimizer",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/sql-optimizer/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -2730,25 +2694,202 @@
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": true,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 2836,
+        "words": 1017,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     },
     {
-      "id": "zero-downtime-database-migration",
-      "name": "Zero-Downtime Database Migration",
+      "id": "sql-query-review",
+      "name": "SQL Query Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/sql-query-review/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.279Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/supabase/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1113,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip",
+      "name": "TACOCLIP Master Engine",
       "domain": "automation",
-      "path": "skills/q1-agent-stack/modules/zero-downtime-database-migration/SKILL.md",
+      "path": "skills/q1-agent-stack/modules/tacoclip/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.379Z"
+      },
+      "modules": [
+        "modules/territorio.md",
+        "modules/apuracao.md",
+        "modules/editor.md",
+        "modules/avaliacao.md"
+      ]
+    },
+    {
+      "id": "tacoclip-apuracao",
+      "name": "TACOCLIP Apuração & Checagem",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/tacoclip-apuracao/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.479Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-editor",
+      "name": "TACOCLIP Edição & Curação",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/tacoclip-editor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 45000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.579Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-eval",
+      "name": "TACOCLIP Eval & Benchmark",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/tacoclip-eval/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.679Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tacoclip-territorio",
+      "name": "TACOCLIP Recorte Territorial",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/tacoclip-territorio/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 30000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.779Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tdd",
+      "name": "Tdd",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/tdd/SKILL.md",
       "status": "draft",
       "guardrails": {
         "maxAttempts": 3,
@@ -2758,23 +2899,353 @@
       },
       "validation": {
         "method": "static_structural_v1",
-        "score": 4,
+        "score": 5,
         "maxScore": 8,
         "signals": {
           "frontmatterValido": true,
           "descricaoDiscriminante": true,
           "procedimentoExecutavel": false,
-          "limitacoesDeclaradas": false,
-          "casoDeRecusa": false,
-          "licencaDeclarada": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
           "estruturaEmSecoes": true,
-          "referenciaRecursos": true
+          "referenciaRecursos": false
         },
-        "words": 2303,
+        "words": 534,
         "executableTestPresent": false,
         "behaviorProven": false,
-        "behaviorProofMissing": "Requer executar a skill contra casos adversariais e medir o resultado. Não executado.",
-        "measuredAt": "2026-09-08T00:36:51.660Z"
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "theme-factory",
+      "name": "Theme Factory",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/theme-factory/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 433,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "tool-use-guardrails",
+      "name": "Tool-Use Guardrails",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/tool-use-guardrails/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.879Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "triagem-ice-rice",
+      "name": "Triagem ICE RICE",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/triagem-ice-rice/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:31.979Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "turborepo",
+      "name": "Turborepo",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/turborepo/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 420,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/vitest/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 540,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "web-artifacts-builder",
+      "name": "Web Artifacts Builder",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/web-artifacts-builder/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 399,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "web-design-systems-wcag-cwv",
+      "name": "Web Design Systems, WCAG & CWV",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/web-design-systems-wcag-cwv/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:32.079Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "web-scraper",
+      "name": "Web Scraper",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/web-scraper/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1013,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/webapp-testing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 466,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "zero-downtime-database-migration",
+      "name": "Zero-Downtime Database Migration",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/zero-downtime-database-migration/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "adversarialCases": 10,
+        "passedCases": 10,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T00:55:32.179Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "zod",
+      "name": "Zod",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/zod/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 545,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-08T00:56:17.022Z"
       },
       "modules": []
     }

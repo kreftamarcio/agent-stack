@@ -5,6 +5,10 @@ description: Design or review PostgreSQL schemas with explicit invariants, const
 
 # PostgreSQL Schema Design
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário modelar schemas relacionais no PostgreSQL, normalização, constraints de integridade, tipos de dados adequados e convenções de nomenclatura.
+
+
 ## Workflow
 
 1. State each entity, owner, lifecycle, natural identity, and business invariant.

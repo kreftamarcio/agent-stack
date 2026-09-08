@@ -5,6 +5,10 @@ description: Review SQL changes against the real schema for correctness, cardina
 
 # SQL Query Review
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário revisar e otimizar queries SQL complexas, garantindo sargability, evitando joins cartesianos e validando concorrência e locks.
+
+
 ## Contract
 
 Detect the database engine and exact version before applying dialect, planner, or diagnostic rules. Read the target schema, constraints, indexes, representative cardinalities, and exact query or migration. Unknown facts stay `UNVERIFIED`.

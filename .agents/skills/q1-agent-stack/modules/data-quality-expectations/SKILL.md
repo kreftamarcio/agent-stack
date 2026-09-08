@@ -5,6 +5,10 @@ description: Turn data quality requirements into executable checks with severity
 
 # Data Quality Expectations
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário definir testes automatizados de qualidade de dados, expectativas estatísticas, validação de integridade referencial ou regras de aceitação de dados.
+
+
 ## Workflow
 
 1. Tie each expectation to a business risk and dataset grain.

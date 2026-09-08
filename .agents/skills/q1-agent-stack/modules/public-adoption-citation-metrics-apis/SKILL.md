@@ -10,6 +10,10 @@ isPinned: false
 
 # Public Adoption and Citation Metrics APIs
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário coletar métricas públicas de adoção e citações em ecossistemas open-source (npm, PyPI, OpenAlex, arXiv, ecosyste.ms) para auditoria e inteligência técnica.
+
+
 ## Overview
 
 Five key-free (or mostly key-free) APIs for measuring open-source adoption and research impact:

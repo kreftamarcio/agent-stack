@@ -10,6 +10,10 @@ isPinned: false
 
 # Public ATS Job Board APIs
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário consultar vagas públicas em sistemas de ATS (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, etc.) via APIs públicas sem autenticação.
+
+
 ## Quick Reference
 
 | Platform | Endpoint | Method | Pagination | Desc in List? | Salary? | Remote? |

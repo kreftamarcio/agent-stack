@@ -5,6 +5,10 @@ description: Design portable Delta Lake tables with explicit keys, schema policy
 
 # Delta Lake Table Design
 
+## Quando Usar (Triggers de Ativação)
+- Use esta skill sempre que for necessário projetar ou otimizar tabelas Delta Lake, definir particionamento, Z-Ordering, compactação e controle de versão temporal (Time Travel).
+
+
 ## Source and license boundary
 
 Use only the exact upstream Delta Lake source, protocol, or example whose license and version were verified for the intended reuse. Apache-2.0 at repository level does not grant rights to unrelated third-party assets. Do not copy Databricks website prose, proprietary examples, UI assets, course content, or restricted materials. Cite external references and write independently when permission is unclear.
