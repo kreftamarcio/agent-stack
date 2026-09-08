@@ -114,4 +114,10 @@ Este documento cataloga todos os módulos, bibliotecas e agentes unificados dent
 |---|---|---|
 | [`instaantigravity`](packages/plugins/instaantigravity) | `@q1digital/instaantigravity` | State-of-the-art Instagram Automation & Growth Suite for Google Antigravity |
 
-**Total de Módulos Mapeados:** 80
+### 📂 `packages/apps/` (1 módulos)
+
+| Pacote | Nome Workspace | Descrição / Papel |
+|---|---|---|
+| [`tacoclip`](packages/apps/tacoclip) | `@q1digital/tacoclip` | TACOCLIP — Plataforma Fullstack de Inteligência Editorial, Clipagem de Mídia e Sistema Multi-Agente |
+
+**Total de Módulos Mapeados:** 81

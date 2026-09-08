@@ -1,0 +1,63 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next / build
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+# next-env.d.ts is generated but safe/useful in repo — tracked
+
+# env & secrets (NUNCA commitar)
+.env
+.env.*
+!.env.example
+
+# vercel / local tooling
+.vercel/
+.turbo/
+.snowflake/
+.v0-trash/
+
+# v0 sandbox internal
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+
+# logs / os
+*.log
+.dev-*.log
+.DS_Store
+Thumbs.db
+*.pem
+
+# zip / dumps
+*.zip
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# test / coverage
+coverage/
+.nyc_output/
+
+.env.local
+
+
+# never commit vercel env dumps
+vercel-env*.env
+.env.vercel.production
+.env.production.local
+
+.vercel
+.env*
+
+.grok/
+API-AUDIT-REPORT.json
+CEO-CRM-SEED.json
+

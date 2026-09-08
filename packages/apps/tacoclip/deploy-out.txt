@@ -1,0 +1,37 @@
+﻿node.exe : Vercel CLI 56.1.0 (Node.js 24.18.0)
+No E:\npm-global\vercel.ps1:24 caractere:5
++     & "node$exe"  "$basedir/node_modules/vercel/dist/vc.js" $args
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Vercel CLI 56.1.0 (Node.js 24.18.0):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+The "--name" option is deprecated (https://vercel.link/name-flag)
+Loading teamsÔÇª
+
+  Directory       ~\tacoclip1\extracted
+
+Searching for existing projectsÔÇª
+
+  Detected Next.js (Build Command: next build, Output Directory: Next.js default)
+
+Ô£ô Created         znfim1t3cs-8136s-projects/tacoclip
+Deploying znfim1t3cs-8136s-projects/tacoclip
+Uploading [--------------------] (0.0B/1.2MB)
+Uploading [=====---------------] (322.6KB/1.2MB)
+Uploading [==========----------] (623.7KB/1.2MB)
+Uploading [===============-----] (930.6KB/1.2MB)
+Uploading [====================] (1.2MB/1.2MB)
+  Inspect         https://vercel.com/znfim1t3cs-8136s-projects/tacoclip/oPh9X8TGRGKjXyNjwVJe4MVvQ3zi
+  Production      https://tacoclip-7hkgjgjnr-znfim1t3cs-8136s-projects.vercel.app
+BuildingÔÇª
+Running build in Washington, D.C., USA (East) ÔÇô iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Previous build caches not available.
+Downloading 199 deployment files...
+Downloading 199 deployment files...
+Running "vercel build"
+Vercel CLI 56.2.0
+Error: Command "pnpm install" exited with 1
+https://tacoclip-7hkgjgjnr-znfim1t3cs-8136s-projects.vercel.app
+
