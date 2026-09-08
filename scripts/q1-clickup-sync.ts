@@ -34,10 +34,10 @@ async function main(): Promise<void> {
   const config: Record<string, unknown> = {
     clickupApiKey: apiKey,
     workspaceId: process.env.WORKSPACE_ID || "90182843468",
-    listId: process.env.CLICKUP_LIST_ID || "2kzn1z2c",
-    docId: process.env.CLICKUP_DOC_ID || "2kzn1z2c-2938",
-    pageId: process.env.CLICKUP_PAGE_ID || "2kzn1z2c-1698",
-    taskId: process.env.CLICKUP_TASK_ID || "z9c630jzba",
+    listId: process.env.CLICKUP_LIST_ID || "1101030000000390",
+    docId: process.env.CLICKUP_DOC_ID || "2kzn1z2c-3358",
+    pageId: process.env.CLICKUP_PAGE_ID || "2kzn1z2c-2218",
+    taskId: process.env.CLICKUP_TASK_ID || "z9c630k3j8",
     dryRun: isDryRun,
   };
 
