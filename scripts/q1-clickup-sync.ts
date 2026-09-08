@@ -1,0 +1,69 @@
+#!/usr/bin/env node
+/**
+ * Q1 Digital — CLI Script de Sincronização do ClickUp Brain & AI Integration
+ *
+ * Executado pelo GitHub Actions (.github/workflows/clickup-brain-integration.yml)
+ * ou manualmente via CLI para sincronizar o ecossistema cognitivo do monorepo
+ * com o ClickUp Brain.
+ *
+ * Uso:
+ *   CLICKUP_API_KEY="pk_xxx" npx tsx scripts/q1-clickup-sync.ts
+ *
+ * Modo Dry-Run:
+ *   DRY_RUN=true CLICKUP_API_KEY="pk_xxx" npx tsx scripts/q1-clickup-sync.ts
+ */
+
+import { ClickUpBrainSyncEngine } from "../src/integrations/clickup-brain-sync.js";
+
+async function main(): Promise<void> {
+  const apiKey = process.env.CLICKUP_API_KEY;
+  const isDryRun =
+    process.env.DRY_RUN === "true" || process.env.DRY_RUN === "1";
+
+  if (!apiKey) {
+    // Se for ambiente de CI em Pull Request sem secrets injetados (forks ou PRs sem secrets)
+    if (process.env.GITHUB_EVENT_NAME === "pull_request") {
+      console.log("::notice::CLICKUP_API_KEY não disponível neste contexto de Pull Request. Sincronização passiva concluída.");
+      process.exit(0);
+    }
+
+    console.error("::error::CLICKUP_API_KEY não configurado no ambiente.");
+    process.exit(1);
+  }
+
+  const config = {
+    clickupApiKey: apiKey,
+    workspaceId: process.env.WORKSPACE_ID || "90182843468",
+    listId: process.env.CLICKUP_LIST_ID || "2kzn1z2c",
+    docId: process.env.CLICKUP_DOC_ID || "2kzn1z2c-2938",
+    pageId: process.env.CLICKUP_PAGE_ID || "2kzn1z2c-1698",
+    taskId: process.env.CLICKUP_TASK_ID || "z9c630jzba",
+    dryRun: isDryRun,
+  };
+
+  console.log(`[q1-clickup-sync] Iniciando sincronização com o ClickUp Brain...`);
+  console.log(`[q1-clickup-sync] Workspace: ${config.workspaceId} | List: ${config.listId} | Doc: ${config.docId} | Modo: ${isDryRun ? "DRY-RUN" : "PROD"}`);
+
+  try {
+    const engine = new ClickUpBrainSyncEngine(config);
+    const result = await engine.executeSync();
+
+    if (!result.success) {
+      console.error(`::error::Falha na sincronização com o ClickUp Brain: ${result.error}`);
+      process.exit(1);
+    }
+
+    console.log(`✅ [q1-clickup-sync] Sincronização concluída com sucesso!`);
+    console.log(`- Skills validadas: ${result.skillsCount}`);
+    console.log(`- Chunks transmitidos: ${result.chunksCount}`);
+    console.log(`- Duração: ${result.durationMs}ms`);
+    console.log(`- Timestamp: ${result.timestamp}`);
+    process.exit(0);
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    console.error(`::error::Erro inesperado durante a execução de q1-clickup-sync: ${message}`);
+    process.exit(1);
+  }
+}
+
+main();
