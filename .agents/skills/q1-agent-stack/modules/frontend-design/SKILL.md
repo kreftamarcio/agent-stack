@@ -4,6 +4,12 @@ description: Guidance for distinctive, intentional visual design when building n
 license: Complete terms in LICENSE.txt
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de guidance for distinctive, intentional visual design when building new ui or reshaping an existing one**
+- **Tarefas relacionadas a frontend design no ecossistema de agentes**
+- **Aplicação prática de frontend design sob arquitetura de ia**
+
 # Frontend Design
 
 Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejected proposals that felt cliché or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take aesthetic risk if justified.

@@ -5,6 +5,12 @@ allowed-tools: Bash(agent-browser:*), Bash(npx agent-browser:*)
 hidden: true
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de browser automation cli for ai agents**
+- **Tarefas relacionadas a agent browser no ecossistema de agentes**
+- **Aplicação prática de agent browser sob arquitetura de ia**
+
 # agent-browser
 
 Fast browser automation CLI for AI agents. Chrome/Chromium via CDP with accessibility-tree snapshots and compact `@eN` element refs.

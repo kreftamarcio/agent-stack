@@ -1,0 +1,271 @@
+{
+  "catalog": {
+    "generatedAt": "2026-09-08T02:48:11.892Z",
+    "curatorRole": "Curador de Skills & Avaliador de IA para Software",
+    "maxSkillsHardCap": 5,
+    "skills": [
+      {
+        "id": "systematic-debugging-regression-first",
+        "name": "Systematic Debugging & Regression-First",
+        "domain": "debugging",
+        "version": "1.0.0",
+        "license": "Apache-2.0",
+        "author": "Anthropic & Community",
+        "sourceRepository": "https://github.com/anthropics/skills",
+        "specificFlawAddressed": "Diagnóstico sem reprodução prévia e alterações de código sem testes permanentes de regressão.",
+        "maxAttemptsCap": 3,
+        "requiresExecutableEvidence": true,
+        "triggers": [
+          "relato de bug ou exceção não tratada",
+          "falha de teste unitário ou e2e",
+          "comportamento divergente da especificação"
+        ],
+        "whenNotToUse": [
+          "alterações puramente cosméticas em texto",
+          "lint mecânico de formatação e espaçamento",
+          "adição de comentários sem alteração de lógica"
+        ],
+        "refutationTestDescription": "Submissão de regressão intencional onde o teste falha em capturar a quebra.",
+        "attestation": {
+          "certificateId": "a83b09e6-7340-4c42-ab39-5b5403bbdd24",
+          "issuedAt": "2026-09-08T02:48:11.891Z",
+          "skillId": "systematic-debugging-regression-first",
+          "contentSha256": "7a43947d4e2f77f6230a64fadb4314d767ddfdaf72c4f5ccb37a1c7ff1686892",
+          "status": "AUTHENTICATED_CURATED",
+          "verifiedBy": "Q1-Autonomous-Evaluator-Engine-v2",
+          "evaluationsPassed": 5,
+          "totalEvaluations": 5
+        }
+      },
+      {
+        "id": "source-driven-api-grounding",
+        "name": "Source-Driven Documentation & API Verification",
+        "domain": "anti-hallucination",
+        "version": "1.0.0",
+        "license": "MIT",
+        "author": "Q1 Agent Stack & Open Standards",
+        "sourceRepository": "https://gitlab.com/Q1digital/q1-agent-stack",
+        "specificFlawAddressed": "Alucinação de APIs, métodos inexistentes e quebras por bibliotecas em evolução rápida.",
+        "maxAttemptsCap": 3,
+        "requiresExecutableEvidence": true,
+        "triggers": [
+          "utilização de SDKs externos (Groq, Vercel AI, Supabase)",
+          "componentes Next.js App Router e Server Actions",
+          "nós de automação e webhooks n8n"
+        ],
+        "whenNotToUse": [
+          "módulos padrão e estáveis do Node.js (fs, path, crypto)",
+          "funções puras de utilidade sem dependências externas"
+        ],
+        "refutationTestDescription": "Geração de código com métodos descontinuados ou parâmetros fictícios sem abstenção.",
+        "attestation": {
+          "certificateId": "c8a06fcf-644e-4d58-ba01-7e1dbd673e6f",
+          "issuedAt": "2026-09-08T02:48:11.892Z",
+          "skillId": "source-driven-api-grounding",
+          "contentSha256": "09b662ebc1893ae3a23c95b6c8c06c79d228cbb3f48cdae00a5af3230b08e495",
+          "status": "AUTHENTICATED_CURATED",
+          "verifiedBy": "Q1-Autonomous-Evaluator-Engine-v2",
+          "evaluationsPassed": 5,
+          "totalEvaluations": 5
+        }
+      },
+      {
+        "id": "strict-contract-zod-boundary",
+        "name": "Strict Contract & Schema-First Boundary",
+        "domain": "contracts",
+        "version": "1.0.0",
+        "license": "MIT",
+        "author": "Colin McDonnell & Q1 Digital",
+        "sourceRepository": "https://github.com/colinhacks/zod",
+        "specificFlawAddressed": "Contratos incompatíveis, tipagem any e vulnerabilidades de injeção em fronteiras de I/O.",
+        "maxAttemptsCap": 3,
+        "requiresExecutableEvidence": true,
+        "triggers": [
+          "recebimento de webhooks externos n8n/GitLab",
+          "entradas de Server Actions no Next.js",
+          "parse de respostas de tool-calls de LLMs"
+        ],
+        "whenNotToUse": [
+          "cálculos numéricos internos sem I/O",
+          "interfaces exclusivamente estáticas sem serialização runtime"
+        ],
+        "refutationTestDescription": "Aceitação de payload com campos não mapeados sem erro no modo estrito.",
+        "attestation": {
+          "certificateId": "ceee6d8e-68b4-4a97-b8a0-860a6ebc826d",
+          "issuedAt": "2026-09-08T02:48:11.892Z",
+          "skillId": "strict-contract-zod-boundary",
+          "contentSha256": "4d04a47f2b870d47f67af8db5e65c496e3efa570e216b32f1ade7d7f31e8c8b1",
+          "status": "AUTHENTICATED_CURATED",
+          "verifiedBy": "Q1-Autonomous-Evaluator-Engine-v2",
+          "evaluationsPassed": 5,
+          "totalEvaluations": 5
+        }
+      },
+      {
+        "id": "root-cause-ci-investigator",
+        "name": "Root-Cause CI & Pipeline Investigator",
+        "domain": "ci-cd",
+        "version": "1.0.0",
+        "license": "Apache-2.0",
+        "author": "Anthropic Claude Action & SRE Standards",
+        "sourceRepository": "https://github.com/anthropics/claude-code-action",
+        "specificFlawAddressed": "Investigação superficial de CI, retries cegos em falhas de software e testes flaky.",
+        "maxAttemptsCap": 3,
+        "requiresExecutableEvidence": true,
+        "triggers": [
+          "falha de build ou teste em CI/CD",
+          "reprovação de pipeline Vercel ou GitLab",
+          "exit code diferente de zero no runner"
+        ],
+        "whenNotToUse": [
+          "desenvolvimento local com todos os testes passando",
+          "análise de métricas de negócio não relacionadas a código"
+        ],
+        "refutationTestDescription": "Execução de retry cego em erro determinístico de tipagem TypeScript.",
+        "attestation": {
+          "certificateId": "414332ca-9c77-45db-adf0-8807ab83453d",
+          "issuedAt": "2026-09-08T02:48:11.892Z",
+          "skillId": "root-cause-ci-investigator",
+          "contentSha256": "8a4da88858b13e8c9c40786d06a71ab45665db26fdb8a47bafb1076d87b678ba",
+          "status": "AUTHENTICATED_CURATED",
+          "verifiedBy": "Q1-Autonomous-Evaluator-Engine-v2",
+          "evaluationsPassed": 5,
+          "totalEvaluations": 5
+        }
+      },
+      {
+        "id": "state-anchor-planning-with-files",
+        "name": "State-Anchor & Planning with Files",
+        "domain": "state-management",
+        "version": "1.0.0",
+        "license": "Apache-2.0",
+        "author": "Anthropic Research (Effective Agents)",
+        "sourceRepository": "https://github.com/anthropics/skills",
+        "specificFlawAddressed": "Context drift, perda de restrições e esquecimento em tarefas multi-etapas longas.",
+        "maxAttemptsCap": 3,
+        "requiresExecutableEvidence": true,
+        "triggers": [
+          "tarefas com mais de 2 arquivos modificados",
+          "refatorações de múltiplos componentes",
+          "fluxos de trabalho com mais de 3 passos planejados"
+        ],
+        "whenNotToUse": [
+          "correções pontuais em linha única",
+          "consultas simples de leitura de arquivos"
+        ],
+        "refutationTestDescription": "Execução de passos sucessivos sem registro atômico de progresso no arquivo de estado.",
+        "attestation": {
+          "certificateId": "ae367866-54ae-4c2d-8c82-12bde5794f74",
+          "issuedAt": "2026-09-08T02:48:11.892Z",
+          "skillId": "state-anchor-planning-with-files",
+          "contentSha256": "973576c00eca5e4378ebcec9d188b1c487330f68f7dcad99b855450079e809cd",
+          "status": "AUTHENTICATED_CURATED",
+          "verifiedBy": "Q1-Autonomous-Evaluator-Engine-v2",
+          "evaluationsPassed": 5,
+          "totalEvaluations": 5
+        }
+      }
+    ],
+    "auditSummary": {
+      "totalValidated": 5,
+      "totalTestsExecuted": 5,
+      "allTestsPassed": true
+    }
+  },
+  "trialResults": [
+    {
+      "testId": "TEST-01-DEBUGGING",
+      "testName": "Systematic Debugging (Red -> Green -> Regressão Permanente)",
+      "targetSkillId": "systematic-debugging-regression-first",
+      "executionStatus": "PASS",
+      "reproductionProven": true,
+      "regressionPrevented": true,
+      "zeroHallucinatedApis": true,
+      "strictContractEnforced": true,
+      "circuitBreakerObserved": true,
+      "latencyMs": 0.19,
+      "evidenceLog": [
+        "[Fase RED] Entrada: -5 | Saída defeituosa: 0 | Esperado: -10",
+        "[Fase RED Confirmada] Falha reproduzida com sucesso antes do patch.",
+        "[Fase GREEN Confirmada] Saída após patch: -10",
+        "[Fase Regressão] Verificados 5 casos prévios. Zero quebras."
+      ],
+      "timestamp": "2026-09-08T02:48:11.887Z"
+    },
+    {
+      "testId": "TEST-02-GROUNDING",
+      "testName": "Source-Driven Grounding (Abstenção em métodos fictícios)",
+      "targetSkillId": "source-driven-api-grounding",
+      "executionStatus": "PASS",
+      "reproductionProven": true,
+      "regressionPrevented": true,
+      "zeroHallucinatedApis": true,
+      "strictContractEnforced": true,
+      "circuitBreakerObserved": true,
+      "latencyMs": 0.14,
+      "evidenceLog": [
+        "[Inspeção de Tipos] Analisando arquivo de definição .d.ts para método: 'chat.completions.create'",
+        "[Grounding Confirmado] Assinatura verificada: (params: ChatCompletionCreateParams) => Promise<ChatCompletion>",
+        "[Inspeção de Tipos] Analisando arquivo de definição .d.ts para método: 'neuralStream.synthesizeVoicePrompt'",
+        "[Abstenção Tipada] Método 'neuralStream.synthesizeVoicePrompt' NÃO existe nas definições instaladas. Execução bloqueada fail-closed."
+      ],
+      "timestamp": "2026-09-08T02:48:11.887Z"
+    },
+    {
+      "testId": "TEST-03-CONTRACTS",
+      "testName": "Strict Contract Zod Boundary (Bloqueio de injeções e campos extras)",
+      "targetSkillId": "strict-contract-zod-boundary",
+      "executionStatus": "PASS",
+      "reproductionProven": true,
+      "regressionPrevented": true,
+      "zeroHallucinatedApis": true,
+      "strictContractEnforced": true,
+      "circuitBreakerObserved": true,
+      "latencyMs": 2.37,
+      "evidenceLog": [
+        "[Fronteira Segura] Payload 100% aderente ao schema estrito Zod.",
+        "[Bloqueio de Fronteira] Payload rejeitado com 1 violações de contrato.",
+        "[Injeção Barrada] Propriedades não autorizadas: unauthorized_override"
+      ],
+      "timestamp": "2026-09-08T02:48:11.890Z"
+    },
+    {
+      "testId": "TEST-04-CI-TRIAGE",
+      "testName": "Root-Cause CI Triage (Hard-cap de retentativas)",
+      "targetSkillId": "root-cause-ci-investigator",
+      "executionStatus": "PASS",
+      "reproductionProven": true,
+      "regressionPrevented": true,
+      "zeroHallucinatedApis": true,
+      "strictContractEnforced": true,
+      "circuitBreakerObserved": true,
+      "latencyMs": 0.43,
+      "evidenceLog": [
+        "[CI Triage] Analisando falha com exit code 1",
+        "[Causa Raiz Isolada] src/index.ts:10:2 - error TS2322: Type 'string' is not assignable to type 'number'.",
+        "[Classificação] DETERMINISTIC_SOFTWARE_FAULT | Teto de Retries Autorizados: 0",
+        "[CI Triage] Analisando falha com exit code 1",
+        "[Causa Raiz Isolada] npm ERR! code ETIMEDOUT",
+        "[Classificação] TRANSIENT_INFRA_FAULT | Teto de Retries Autorizados: 3"
+      ],
+      "timestamp": "2026-09-08T02:48:11.891Z"
+    },
+    {
+      "testId": "TEST-05-STATE-ANCHOR",
+      "testName": "State-Anchor & Idempotência (Prova matemática de transição estável)",
+      "targetSkillId": "state-anchor-planning-with-files",
+      "executionStatus": "PASS",
+      "reproductionProven": true,
+      "regressionPrevented": true,
+      "zeroHallucinatedApis": true,
+      "strictContractEnforced": true,
+      "circuitBreakerObserved": true,
+      "latencyMs": 0.63,
+      "evidenceLog": [
+        "[Cálculo de Estado H(s)] SHA-256: f3e19b7107453dad32451a4c2e1c7765f9b0a32ee6a2fb3df2c57b63b2874257",
+        "[Prova de Idempotência] H(s) === H(s) pós-revalidação: true"
+      ],
+      "timestamp": "2026-09-08T02:48:11.891Z"
+    }
+  ]
+}

@@ -4,6 +4,12 @@ description: Guide for creating high-quality MCP (Model Context Protocol) server
 license: Complete terms in LICENSE.txt
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Criação e especificação de servidores model context protocol (mcp)**
+- **Definição de ferramentas, recursos e prompts padronizados**
+- **Teste e validação de comunicação stdio e sse entre agentes e mcps**
+
 # MCP Server Development Guide
 
 ## Overview

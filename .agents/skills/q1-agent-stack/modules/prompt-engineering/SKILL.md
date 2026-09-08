@@ -20,6 +20,12 @@ metadata:
   agents: [claude-code, openai-codex, gemini-cli, cursor]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Engenharia e calibração de prompts avançados para llms**
+- **Aplicação de técnicas de few-shot, chain-of-thought e grounding**
+- **Otimização de instruções de sistema para agentes autônomos**
+
 # Prompt Engineering
 
 ## Overview

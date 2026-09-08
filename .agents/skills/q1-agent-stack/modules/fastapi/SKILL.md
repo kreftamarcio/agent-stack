@@ -19,6 +19,12 @@ metadata:
     - pydantic
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Criação e consumo de apis rest assíncronas de alta performance**
+- **Definição de rotas, dependências e injeção de contratos tipados**
+- **Estruturação de serviços de backend para sistemas agênticos**
+
 # FastAPI
 
 FastAPI is a Python web framework built on Starlette (ASGI) and Pydantic. It provides automatic request validation, serialization, and interactive API docs at `/docs` (Swagger UI) and `/redoc`.

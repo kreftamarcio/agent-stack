@@ -14,6 +14,12 @@ metadata:
   tags: ["sql", "optimization", "database", "performance", "queries"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Otimização e tuning de consultas sql em bancos relacionais**
+- **Análise de planos de execução (explain analyze) e índices**
+- **Eliminação de gargalos de i/o e consultas lentas em produção**
+
 # SQL Optimizer
 
 ## Overview

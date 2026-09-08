@@ -3,6 +3,12 @@ name: diagnosing-bugs
 description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de diagnosis loop for hard bugs and performance regressions**
+- **Tarefas relacionadas a diagnosing bugs no ecossistema de agentes**
+- **Aplicação prática de diagnosing bugs sob arquitetura de ia**
+
 # Diagnosing Bugs
 
 A discipline for hard bugs. Skip phases only when explicitly justified.

@@ -22,6 +22,11 @@ metadata:
     - resolvers
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a graphql no ecossistema de agentes**
+- **Aplicação prática de graphql sob arquitetura de ia**
+
 # GraphQL
 
 ## Overview

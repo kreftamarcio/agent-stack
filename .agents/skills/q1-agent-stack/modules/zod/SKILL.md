@@ -21,6 +21,12 @@ metadata:
     - forms
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Validação estrita de contratos de entrada e saída (i/o) em tempo de execução**
+- **Criação de schemas tipados para apis, ferramentas e nós de grafos**
+- **Garantia de integridade estrutural e prevenção de dados mal formatados**
+
 # Zod — TypeScript-First Schema Validation
 
 You are an expert in Zod, the TypeScript-first schema declaration and validation library. You help developers define schemas that validate data at runtime AND infer TypeScript types at compile time — eliminating the need to write types and validators separately. Used for API input validation, form validation, environment variables, config files, and any data boundary.

@@ -22,6 +22,12 @@ metadata:
     - baas
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Integração e arquitetura com backend supabase e postgresql**
+- **Configuração de row level security (rls) e políticas de acesso**
+- **Automação de banco em tempo real e edge functions**
+
 # Supabase
 
 ## Overview

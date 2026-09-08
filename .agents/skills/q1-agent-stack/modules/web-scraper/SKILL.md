@@ -16,6 +16,11 @@ metadata:
   tags: ["scraping", "web", "html", "data-extraction", "beautifulsoup", "etl", "bright-data", "pipeline"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a web scraper no ecossistema de agentes**
+- **Aplicação prática de web scraper sob arquitetura de ia**
+
 # Web Scraper
 
 ## Overview
