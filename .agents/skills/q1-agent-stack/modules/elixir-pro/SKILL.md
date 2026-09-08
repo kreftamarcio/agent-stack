@@ -1,0 +1,39 @@
+---
+name: "elixir-pro"
+description: "Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems."
+category: "Evals, Testing & Quality"
+company: "Community"
+tier: aggregator
+score: 52.65
+rank: 3465
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/elixir-pro/SKILL.md"
+---
+
+# elixir-pro
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/elixir-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3465 | **Score:** 52.65/100  
+> **Category:** Evals, Testing & Quality  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (2398 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/elixir-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/elixir-pro/SKILL.md)
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta skill quando houver demandas relacionadas a **elixir-pro** (domínio: quality).
+- Execução de procedimentos técnicos e automações especializadas (Community).
+- Integração com ClickUp Brain sob contratos determinísticos Zod.

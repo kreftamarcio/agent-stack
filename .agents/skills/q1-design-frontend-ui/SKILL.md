@@ -1,13 +1,13 @@
 ---
 name: q1-design-frontend-ui
-description: Hub de design systems, componentes modernos de interface (Tailwind, Shadcn, CSS), micro-animações, Figma e acessibilidade (a11y/WCAG).
+description: Hub de design systems, componentes modernos de interface (Tailwind, Shadcn, CSS), responsividade e acessibilidade (a11y).
 ---
 
-# 🎨 Q1 Frontend, Design Systems & UI/UX Hub
+# 🎨 Q1 Frontend, Design Systems & UI Components
 
 ## 1. Quando usar (Triggers de Ativação)
-- Ative para design de interfaces, criação de componentes UI, estilização moderna, animações e auditoria de acessibilidade.
-- Total de habilidades especializadas indexadas neste Hub: **124 skills**.
+- Ative para design de interfaces, criação de componentes UI, layout responsivo e acessibilidade web.
+- Total de habilidades especializadas indexadas neste Hub: **290 skills**.
 - Execução orientada a contratos Zod, garantindo determinismo, idempotência e ausência de efeitos colaterais.
 
 ## 2. Visão Geral e Arquitetura
@@ -15,14 +15,17 @@ description: Hub de design systems, componentes modernos de interface (Tailwind,
 graph LR
     User([Chamada de Agente]) --> Hub[Q1-DESIGN-FRONTEND-UI]
     Hub --> Router[Roteador Semântico / Intent Matcher]
-    Router --> Catalog[Catálogo de 124 Habilidades]
+    Router --> Catalog[Catálogo de 290 Habilidades]
     Catalog --> Executor[Execução Idempotente com Circuit Breaker <= 3]
 ```
 
-## 3. Catálogo de Habilidades (124 Skills Auditadas e Validadas)
+## 3. Catálogo de Habilidades (290 Skills Auditadas e Validadas)
 
 | ID da Skill | Nome Canônico | Domínio | Status |
 | :--- | :--- | :---: | :---: |
+| `ad-creative` | ad-creative | `design` | `validated` |
+| `ads` | ads | `design` | `validated` |
+| `agent-development` | agent-development | `design` | `validated` |
 | `agent-registry` | agent-registry | `design` | `validated` |
 | `algorithmic-art` | algorithmic-art | `design` | `validated` |
 | `animate` | animate | `design` | `validated` |
@@ -147,6 +150,169 @@ graph LR
 | `web-design-systems-wcag-cwv` | web-design-systems-wcag-cwv | `design` | `validated` |
 | `webapp-testing` | webapp-testing | `design` | `validated` |
 | `write-tui` | write-tui | `design` | `validated` |
+| `20-andruia-niche-intelligence` | 20-andruia-niche-intelligence | `design` | `validated` |
+| `2d-games` | 2d-games | `design` | `validated` |
+| `3d-ui` | 3d-ui | `design` | `validated` |
+| `3d-web-experience` | 3d-web-experience | `design` | `validated` |
+| `ace-step` | ace-step | `design` | `validated` |
+| `ai-avatar-video` | ai-avatar-video | `design` | `validated` |
+| `ai-image-generation` | ai-image-generation | `design` | `validated` |
+| `ai-native-ui` | ai-native-ui | `design` | `validated` |
+| `ai-studio-image` | ai-studio-image | `design` | `validated` |
+| `ai-video-generation` | ai-video-generation | `design` | `validated` |
+| `algolia-search` | algolia-search | `design` | `validated` |
+| `android-jetpack-compose-expert` | android-jetpack-compose-expert | `design` | `validated` |
+| `angular-state-management` | angular-state-management | `design` | `validated` |
+| `angular-ui-patterns` | angular-ui-patterns | `design` | `validated` |
+| `animate-expo` | animate-expo | `design` | `validated` |
+| `animejs-animation` | animejs-animation | `design` | `validated` |
+| `anti-ui-slop` | anti-ui-slop | `design` | `validated` |
+| `antigravity-design-expert` | antigravity-design-expert | `design` | `validated` |
+| `apify-brand-reputation-monitoring` | apify-brand-reputation-monitoring | `design` | `validated` |
+| `apify-ecommerce` | apify-ecommerce | `design` | `validated` |
+| `apify-ultimate-scraper` | apify-ultimate-scraper | `design` | `validated` |
+| `architecture` | architecture | `design` | `validated` |
+| `architecture-patterns` | architecture-patterns | `design` | `validated` |
+| `aria` | aria | `design` | `validated` |
+| `article-illustrations` | article-illustrations | `design` | `validated` |
+| `astro` | astro | `design` | `validated` |
+| `astropy` | astropy | `design` | `validated` |
+| `audio-transcriber` | audio-transcriber | `design` | `validated` |
+| `aurora-ui` | aurora-ui | `design` | `validated` |
+| `automate-this` | automate-this | `design` | `validated` |
+| `avalonia-layout-zafiro` | avalonia-layout-zafiro | `design` | `validated` |
+| `avalonia-viewmodels-zafiro` | avalonia-viewmodels-zafiro | `design` | `validated` |
+| `avalonia-zafiro-development` | avalonia-zafiro-development | `design` | `validated` |
+| `ax-extract-workflow` | ax-extract-workflow | `design` | `validated` |
+| `baseline-ui` | baseline-ui | `design` | `validated` |
+| `bench-read` | bench-read | `design` | `validated` |
+| `bento-ui` | bento-ui | `design` | `validated` |
+| `brain-to-docs` | brain-to-docs | `design` | `validated` |
+| `brand-guidelines-anthropic` | brand-guidelines-anthropic | `design` | `validated` |
+| `brand-guidelines-community` | brand-guidelines-community | `design` | `validated` |
+| `brand-perception-psychologist` | brand-perception-psychologist | `design` | `validated` |
+| `breakdown-feature-implementation` | breakdown-feature-implementation | `design` | `validated` |
+| `browser-extension-builder` | browser-extension-builder | `design` | `validated` |
+| `brutalism` | brutalism | `design` | `validated` |
+| `brutalist-typography` | brutalist-typography | `design` | `validated` |
+| `building-native-ui` | building-native-ui | `design` | `validated` |
+| `canva-automation` | canva-automation | `design` | `validated` |
+| `card-based-design` | card-based-design | `design` | `validated` |
+| `cc-skill-backend-patterns` | cc-skill-backend-patterns | `design` | `validated` |
+| `cc-skill-frontend-patterns` | cc-skill-frontend-patterns | `design` | `validated` |
+| `ckw-design` | ckw-design | `design` | `validated` |
+| `claymorphism` | claymorphism | `design` | `validated` |
+| `cloud-design-patterns` | cloud-design-patterns | `design` | `validated` |
+| `cloud-solution-architect` | cloud-solution-architect | `design` | `validated` |
+| `code-showcase-core-components` | code-showcase-core-components | `design` | `validated` |
+| `code-showcase-react-ui-patterns` | code-showcase-react-ui-patterns | `design` | `validated` |
+| `codebase-to-wordpress-converter` | codebase-to-wordpress-converter | `design` | `validated` |
+| `color-blocking` | color-blocking | `design` | `validated` |
+| `command-center-ui` | command-center-ui | `design` | `validated` |
+| `competitor-ad-intelligence` | competitor-ad-intelligence | `design` | `validated` |
+| `composition-patterns` | vercel-composition-patterns | `design` | `validated` |
+| `conductor-manage` | conductor-manage | `design` | `validated` |
+| `content-creator` | content-creator | `design` | `validated` |
+| `content-management-systems` | content-management-systems | `design` | `validated` |
+| `context-driven-development` | context-driven-development | `design` | `validated` |
+| `controlnet-pose` | controlnet-pose | `design` | `validated` |
+| `convex-auth` | convex-auth | `design` | `validated` |
+| `convex-design` | convex-design | `design` | `validated` |
+| `cosmosdb-datamodeling` | cosmosdb-datamodeling | `design` | `validated` |
+| `cyber-y2k` | cyber-y2k | `design` | `validated` |
+| `cyberpunk-ui` | cyberpunk-ui | `design` | `validated` |
+| `daily-gift` | daily-gift | `design` | `validated` |
+| `dark-mode` | dark-mode | `design` | `validated` |
+| `dashboard-builder` | dashboard-builder | `design` | `validated` |
+| `dashboard-design` | dashboard-design | `design` | `validated` |
+| `data-dense-design` | data-dense-design | `design` | `validated` |
+| `database` | database | `design` | `validated` |
+| `database-architect` | database-architect | `design` | `validated` |
+| `database-design` | database-design | `design` | `validated` |
+| `ddd-context-mapping` | ddd-context-mapping | `design` | `validated` |
+| `ddd-strategic-design` | ddd-strategic-design | `design` | `validated` |
+| `dependency-upgrade` | dependency-upgrade | `design` | `validated` |
+| `design-it` | design-it | `design` | `validated` |
+| `design-orchestration` | design-orchestration | `design` | `validated` |
+| `design-philosophy` | design-philosophy | `design` | `validated` |
+| `design-spatial` | design-spatial | `design` | `validated` |
+| `design-spells` | design-spells | `design` | `validated` |
+| `design-taste-frontend` | design-taste-frontend | `design` | `validated` |
+| `design-thinking` | design-thinking | `design` | `validated` |
+| `design-ux` | design-ux | `design` | `validated` |
+| `deterministic-design` | deterministic-design | `design` | `validated` |
+| `diagram-generator` | diagram-generator | `design` | `validated` |
+| `digital-forensics` | digital-forensics | `design` | `validated` |
+| `docs-architect` | docs-architect | `design` | `validated` |
+| `domain-driven-design` | domain-driven-design | `design` | `validated` |
+| `dotnet-design-pattern-review` | dotnet-design-pattern-review | `design` | `validated` |
+| `draw` | draw | `design` | `validated` |
+| `duotone-design` | duotone-design | `design` | `validated` |
+| `earllm-build` | earllm-build | `design` | `validated` |
+| `editorial-design` | editorial-design | `design` | `validated` |
+| `elevenlabs-music-generation` | elevenlabs-music-generation | `design` | `validated` |
+| `engine-selection` | engine-selection | `design` | `validated` |
+| `event-store-design` | event-store-design | `design` | `validated` |
+| `expo-animation` | expo-animation | `design` | `validated` |
+| `expo-design-system` | expo-design-system | `design` | `validated` |
+| `expo-dom` | expo-dom | `design` | `validated` |
+| `expo-native-ui` | expo-native-ui | `design` | `validated` |
+| `expo-overview` | expo-overview | `design` | `validated` |
+| `expo-router` | expo-router | `design` | `validated` |
+| `expo-tailwind-setup` | expo-tailwind-setup | `design` | `validated` |
+| `expo-ui` | expo-ui | `design` | `validated` |
+| `expo-ui-jetpack-compose` | expo-ui-jetpack-compose | `design` | `validated` |
+| `expo-ui-swift-ui` | expo-ui-swift-ui | `design` | `validated` |
+| `expo-web-to-native` | expo-web-to-native | `design` | `validated` |
+| `face-swap` | face-swap | `design` | `validated` |
+| `fal-audio` | fal-audio | `design` | `validated` |
+| `fal-generate` | fal-generate | `design` | `validated` |
+| `fal-image-edit` | fal-image-edit | `design` | `validated` |
+| `fal-upscale` | fal-upscale | `design` | `validated` |
+| `favicon` | favicon | `design` | `validated` |
+| `figma-automation` | figma-automation | `design` | `validated` |
+| `file-uploads` | file-uploads | `design` | `validated` |
+| `firecrawl-demo-walkthrough` | firecrawl-demo-walkthrough | `design` | `validated` |
+| `firecrawl-website-design-clone` | firecrawl-website-design-clone | `design` | `validated` |
+| `firecrawl-workflows` | firecrawl-workflows | `design` | `validated` |
+| `first-ask` | first-ask | `design` | `validated` |
+| `fixing-accessibility` | fixing-accessibility | `design` | `validated` |
+| `fixing-metadata` | fixing-metadata | `design` | `validated` |
+| `fixing-motion-performance` | fixing-motion-performance | `design` | `validated` |
+| `flat-design` | flat-design | `design` | `validated` |
+| `flat-design-2` | flat-design-2 | `design` | `validated` |
+| `floating-ui` | floating-ui | `design` | `validated` |
+| `fluentui-blazor` | fluentui-blazor | `design` | `validated` |
+| `flutter-expert` | flutter-expert | `design` | `validated` |
+| `flux-2-klein` | flux-2-klein | `design` | `validated` |
+| `flux-kontext` | flux-kontext | `design` | `validated` |
+| `fp-react` | fp-react | `design` | `validated` |
+| `fp-ts-react` | fp-ts-react | `design` | `validated` |
+| `frontend-api-integration-patterns` | frontend-api-integration-patterns | `design` | `validated` |
+| `frontend-architecture` | frontend-architecture | `design` | `validated` |
+| `frontend-data-contracts` | frontend-data-contracts | `design` | `validated` |
+| `frontend-design-review` | frontend-design-review | `design` | `validated` |
+| `frontend-dev-guidelines` | frontend-dev-guidelines | `design` | `validated` |
+| `frontend-developer` | frontend-developer | `design` | `validated` |
+| `frontend-mobile-development-component-scaffold` | frontend-mobile-development-component-scaffold | `design` | `validated` |
+| `frontend-optimistic-mutations` | frontend-optimistic-mutations | `design` | `validated` |
+| `frontend-seo` | frontend-seo | `design` | `validated` |
+| `frontend-slides` | frontend-slides | `design` | `validated` |
+| `frontend-slides-frontend-slides` | frontend-slides-frontend-slides | `design` | `validated` |
+| `frontend-ui-dark-ts` | frontend-ui-dark-ts | `design` | `validated` |
+| `frontend-ui-engineering` | frontend-ui-engineering | `design` | `validated` |
+| `frutiger-aero` | frutiger-aero | `design` | `validated` |
+| `full-stack-orchestration-full-stack-feature` | full-stack-orchestration-full-stack-feature | `design` | `validated` |
+| `game-art` | game-art | `design` | `validated` |
+| `game-audio` | game-audio | `design` | `validated` |
+| `game-design` | game-design | `design` | `validated` |
+| `game-development` | game-development | `design` | `validated` |
+| `game-engine` | game-engine | `design` | `validated` |
+| `generate-nanobanana` | generate-nanobanana | `design` | `validated` |
+| `glassmorphism` | glassmorphism | `design` | `validated` |
+| `glm-image-gen` | glm-image-gen | `design` | `validated` |
+| `glmv-caption` | glmv-caption | `design` | `validated` |
+| `glmv-prd-to-app` | glmv-prd-to-app | `design` | `validated` |
 
 ## 4. Invariantes de Execução
 1. **Contratos Zod Estritos:** Validação de entradas e saídas antes e após a execução.

@@ -1,6 +1,6 @@
 ---
 name: q1-agent-stack
-description: Skill Mestre Centralizadora do Q1 Agent Stack no ClickUp Brain e Antigravity IDE. Orquestra, despacha e unifica o núcleo de 120 habilidades cognitivas críticas: Loop & Grafos (DAG), Anti-Alucinação, Segurança, DevSecOps e ClickUp Super Agents sob contratos estritos Zod.
+description: Skill Mestre Centralizadora do Q1 Agent Stack no ClickUp Brain e Antigravity IDE. Orquestra o núcleo canônico de Loop & Grafos (DAG), Anti-Alucinação, DevSecOps e ClickUp Super Agents sob contratos Zod.
 ---
 
 # 🧠 Q1 Agent Stack — Master Orchestrator Hub
@@ -25,10 +25,7 @@ graph LR
 | :--- | :--- | :---: | :---: |
 | `q1-agent-stack` | Q1 Agent Stack (Master Orchestrator) | `agents` | `validated` |
 | `advanced-evaluation` | advanced-evaluation | `quality` | `validated` |
-| `adversarial-redteam-probe` | adversarial-redteam-probe | `security` | `validated` |
 | `agent-orchestrator` | agent-orchestrator | `agents` | `validated` |
-| `agent-supply-chain-security` | agent-supply-chain-security | `security` | `validated` |
-| `ai-code-review` | ai-code-review | `security` | `validated` |
 | `ai-research-reproduction` | ai-research-reproduction | `mlops` | `validated` |
 | `anti-hallucination-adversarial-11` | anti-hallucination-adversarial-11 | `anti-hallucination` | `validated` |
 | `anti-hallucination-clickup-brain` | anti-hallucination-clickup-brain | `anti-hallucination` | `validated` |
@@ -74,16 +71,12 @@ graph LR
 | `evaluation` | evaluation | `quality` | `validated` |
 | `explore-run` | explore-run | `mlops` | `validated` |
 | `extracao-e-auditoria` | extracao-e-auditoria | `automation` | `validated` |
-| `formal-verification-state-guard` | formal-verification-state-guard | `security` | `validated` |
-| `git-guardrails-claude-code` | git-guardrails-claude-code | `security` | `validated` |
 | `git-notes-memory` | git-notes-memory | `rag` | `validated` |
-| `golang-security` | golang-security | `security` | `validated` |
 | `google-agents-cli-eval` | google-agents-cli-eval | `quality` | `validated` |
 | `google-agents-cli-eval-207e857c9339` | google-agents-cli-eval | `agents` | `validated` |
 | `google-agents-cli-eval-9b45a2f2b98f` | google-agents-cli-eval | `agents` | `validated` |
 | `graph-rag-knowledge-mesh` | graph-rag-knowledge-mesh | `rag` | `validated` |
 | `huggingface-paper-publisher` | huggingface-paper-publisher | `mlops` | `validated` |
-| `inventario-ai-bom` | inventario-ai-bom | `security` | `validated` |
 | `jupyter-notebook` | jupyter-notebook | `mlops` | `validated` |
 | `kernel-de-confianca` | kernel-de-confianca | `security` | `validated` |
 | `loop` | loop | `agents` | `validated` |
@@ -96,53 +89,60 @@ graph LR
 | `multi-agent-patterns` | multi-agent-patterns | `context` | `validated` |
 | `multi-agent-swarm-orchestrator` | multi-agent-swarm-orchestrator | `agents` | `validated` |
 | `notebook` | notebook | `rag` | `validated` |
-| `notebooklm` | notebooklm | `security` | `validated` |
 | `notion` | notion | `distributed` | `validated` |
 | `notion-2` | notion-2 | `distributed` | `validated` |
 | `notion-api` | notion-api | `distributed` | `validated` |
 | `para-second-brain` | para-second-brain | `rag` | `validated` |
-| `path-types` | path-types | `security` | `validated` |
-| `pii-guard-lgpd` | pii-guard-lgpd | `security` | `validated` |
-| `preflight-de-seguranca` | preflight-de-seguranca | `security` | `validated` |
-| `proactive-agent` | proactive-agent | `security` | `validated` |
-| `prompt-injection-defense` | prompt-injection-defense | `security` | `validated` |
 | `pydantic` | pydantic | `mlops` | `validated` |
-| `review` | review | `security` | `validated` |
 | `run-train` | run-train | `mlops` | `validated` |
 | `second-brain` | second-brain | `rag` | `validated` |
 | `security-audit` | security-audit | `security` | `validated` |
-| `security-best-practices` | security-best-practices | `security` | `validated` |
-| `security-threat-model` | security-threat-model | `security` | `validated` |
 | `self-improvement-loops` | self-improvement-loops | `design` | `validated` |
 | `seo-audit` | seo-audit | `context` | `validated` |
 | `spark-performance-review` | spark-performance-review | `distributed` | `validated` |
 | `sql-optimizer` | sql-optimizer | `distributed` | `validated` |
 | `stitch-loop` | stitch-loop | `design` | `validated` |
 | `stitch-loop-d64075bf04b4` | stitch-loop | `agents` | `validated` |
-| `supabase-postgres-best-practices` | supabase-postgres-best-practices | `security` | `validated` |
 | `tacoclip-apuracao` | tacoclip-apuracao | `rag` | `validated` |
 | `tacoclip-eval` | tacoclip-eval | `quality` | `validated` |
-| `threat-model` | threat-model | `security` | `validated` |
-| `tool-use-guardrails` | tool-use-guardrails | `security` | `validated` |
-| `vuln-scan` | vuln-scan | `security` | `validated` |
 | `web-scraper` | web-scraper | `distributed` | `validated` |
-| `wizard` | wizard | `security` | `validated` |
-| `writing-beats` | writing-beats | `security` | `validated` |
-| `writing-shape` | writing-shape | `security` | `validated` |
-| `ab-testing` | ab-testing | `quality` | `validated` |
-| `academy-guide` | academy-guide | `agents` | `validated` |
-| `academy-guide-f983d71b5794` | academy-guide | `agents` | `validated` |
-| `access` | access | `agents` | `validated` |
-| `access-b45d9f9eb148` | access | `agents` | `validated` |
-| `access-d0242d9bda0c` | access | `agents` | `validated` |
-| `access-fb8bc37d3023` | access | `agents` | `validated` |
-| `acquire-codebase-knowledge` | acquire-codebase-knowledge | `quality` | `validated` |
-| `ad-creative` | ad-creative | `design` | `validated` |
-| `adobe-illustrator-scripting` | adobe-illustrator-scripting | `automation` | `validated` |
-| `ads` | ads | `design` | `validated` |
-| `agent-browser` | agent-browser | `quality` | `validated` |
-| `agent-chronicle` | agent-chronicle | `agents` | `validated` |
-| `agent-development` | agent-development | `design` | `validated` |
+| `acceptance-orchestrator` | acceptance-orchestrator | `automation` | `validated` |
+| `accessibility-compliance-accessibility-audit` | accessibility-compliance-accessibility-audit | `security` | `validated` |
+| `accesslint-audit` | accesslint-audit | `security` | `validated` |
+| `agent-evaluation` | agent-evaluation | `quality` | `validated` |
+| `agent-evaluation-reporting` | agent-evaluation-reporting | `quality` | `validated` |
+| `agent-orchestration-multi-agent-optimize` | agent-orchestration-multi-agent-optimize | `agents` | `validated` |
+| `agentic-actions-auditor` | agentic-actions-auditor | `automation` | `validated` |
+| `agentic-eval` | agentic-eval | `quality` | `validated` |
+| `agenttrace-session-audit` | agenttrace-session-audit | `agents` | `validated` |
+| `ai-loop` | ai-loop | `automation` | `validated` |
+| `airflow-dag-patterns` | airflow-dag-patterns | `automation` | `validated` |
+| `analytics-product` | analytics-product | `mlops` | `validated` |
+| `analytics-tracking` | analytics-tracking | `mlops` | `validated` |
+| `analyze-project` | analyze-project | `mlops` | `validated` |
+| `antigravity-skill-orchestrator` | antigravity-skill-orchestrator | `agents` | `validated` |
+| `apify-content-analytics` | apify-content-analytics | `mlops` | `validated` |
+| `arize-dataset` | arize-dataset | `mlops` | `validated` |
+| `arize-evaluator` | arize-evaluator | `quality` | `validated` |
+| `arize-experiment` | arize-experiment | `mlops` | `validated` |
+| `audit-agent-run-evidence` | audit-agent-run-evidence | `agents` | `validated` |
+| `audit-context-building` | audit-context-building | `security` | `validated` |
+| `audit-integrity` | audit-integrity | `agents` | `validated` |
+| `audit-skills` | audit-skills | `security` | `validated` |
+| `aws-security-audit` | aws-security-audit | `automation` | `validated` |
+| `azure-kusto` | azure-kusto | `mlops` | `validated` |
+| `azure-mgmt-arizeaiobservabilityeval-dotnet` | azure-mgmt-arizeaiobservabilityeval-dotnet | `automation` | `validated` |
+| `bigquery-pipeline-audit` | bigquery-pipeline-audit | `automation` | `validated` |
+| `brooks-audit` | brooks-audit | `security` | `validated` |
+| `business-analyst` | business-analyst | `mlops` | `validated` |
+| `cc-skill-clickhouse-io` | cc-skill-clickhouse-io | `mlops` | `validated` |
+| `claude-settings-audit` | claude-settings-audit | `automation` | `validated` |
+| `clickup-automation` | clickup-automation | `agents` | `validated` |
+| `closed-loop-delivery` | closed-loop-delivery | `automation` | `validated` |
+| `cloudflare-security-audit` | cloudflare-security-audit | `security` | `validated` |
+| `code-audit` | code-audit | `security` | `validated` |
+| `codebase-audit-pre-push` | codebase-audit-pre-push | `security` | `validated` |
+| `codebase-cleanup-deps-audit` | codebase-cleanup-deps-audit | `security` | `validated` |
 
 ## 4. Invariantes de Execução
 1. **Contratos Zod Estritos:** Validação de entradas e saídas antes e após a execução.
