@@ -3,7 +3,7 @@
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
 - **Repositório:** https://github.com/kreftamarcio/q1-agent-stack
-- **Espelho GitLab:** https://gitlab.com/q1570030/q1-agent-stack
+- **Espelho GitLab:** https://gitlab.com/Q1digital/q1-agent-stack
 - **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native, ClickUp Integration.
 - **Licença:** MIT — ver [`LICENSE`](LICENSE)
 
