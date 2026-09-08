@@ -26,6 +26,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  repository_dispatch:
+    types: [clickup_webhook, clickup_event, task_created, task_updated]
 
 permissions:
   contents: read

@@ -92,6 +92,40 @@ export const GitLabWebhookPayloadSchema = z.object({
 
 export type GitLabWebhookPayload = z.infer<typeof GitLabWebhookPayloadSchema>;
 
+export const GitHubRepositorySchema = z.object({
+  id: z.number().int(),
+  name: z.string(),
+  full_name: z.string(),
+  html_url: z.string().url(),
+  ssh_url: z.string().optional(),
+  clone_url: z.string().optional(),
+  owner: z.object({
+    login: z.string(),
+    id: z.number().int(),
+  }).passthrough(),
+}).passthrough();
+
+export const GitHubWebhookPayloadSchema = z.object({
+  action: z.string().optional(),
+  ref: z.string().optional(),
+  before: z.string().optional(),
+  after: z.string().optional(),
+  repository: GitHubRepositorySchema,
+  commits: z.array(z.object({
+    id: z.string(),
+    message: z.string(),
+    author: z.object({
+      name: z.string(),
+      email: z.string(),
+    }).passthrough(),
+  }).passthrough()).optional().default([]),
+  pull_request: z.record(z.unknown()).optional(),
+  workflow_run: z.record(z.unknown()).optional(),
+  sender: z.record(z.unknown()).optional(),
+}).passthrough();
+
+export type GitHubWebhookPayload = z.infer<typeof GitHubWebhookPayloadSchema>;
+
 export const AntigravityActionTypeSchema = z.enum([
   "AUTONOMOUS_EXECUTION",
   "TDD_VERIFICATION",
@@ -157,6 +191,28 @@ export function verifyGitLabToken(token: string, expectedToken: string): boolean
   }
 }
 
+/**
+ * Validação de assinatura HMAC-SHA256 do GitHub (header X-Hub-Signature-256)
+ */
+export function verifyGitHubSignature(rawBody: string, signatureHeader: string, secret: string): boolean {
+  if (!signatureHeader || !secret || !rawBody) {
+    return false;
+  }
+  try {
+    const parts = signatureHeader.split("=");
+    const sigHex = parts.length === 2 ? parts[1] : signatureHeader;
+    const expectedHex = createHmac("sha256", secret).update(rawBody, "utf8").digest("hex");
+    const sigBuf = Buffer.from(sigHex, "hex");
+    const expBuf = Buffer.from(expectedHex, "hex");
+    if (sigBuf.length !== expBuf.length) {
+      return false;
+    }
+    return timingSafeEqual(sigBuf, expBuf);
+  } catch {
+    return false;
+  }
+}
+
 // ============================================================================
 // 3. MOTOR DE DISPATCH & AUTOMAÇÃO (AntigravityWebhookBridgeEngine)
 // ============================================================================
@@ -164,6 +220,7 @@ export function verifyGitLabToken(token: string, expectedToken: string): boolean
 export interface BridgeEngineConfig {
   clickupSecret: string;
   gitlabSecret: string;
+  githubSecret?: string;
   maxAttempts?: number;
   onDispatch?: (action: AntigravityActionType, payload: unknown) => Promise<void>;
 }
@@ -319,6 +376,75 @@ export class AntigravityWebhookBridgeEngine {
       evidence: {
         object_kind: payload.object_kind,
         commitsCount: payload.commits.length,
+        ref: payload.ref,
+      },
+    };
+  }
+
+  /**
+   * Processa evento vindo do GitHub
+   */
+  public async handleGitHubEvent(
+    rawBody: string,
+    signatureHeader: string
+  ): Promise<AntigravityDispatchResult> {
+    if (this.config.githubSecret && !verifyGitHubSignature(rawBody, signatureHeader, this.config.githubSecret)) {
+      return {
+        success: false,
+        action: "PASS_THROUGH",
+        dispatchedAt: new Date().toISOString(),
+        message: "Assinatura HMAC-SHA256 do GitHub (X-Hub-Signature-256) inválida ou ausente.",
+      };
+    }
+
+    const json = JSON.parse(rawBody);
+    const parsed = GitHubWebhookPayloadSchema.safeParse(json);
+    if (!parsed.success) {
+      return {
+        success: false,
+        action: "PASS_THROUGH",
+        dispatchedAt: new Date().toISOString(),
+        message: `Payload do GitHub não atende ao contrato: ${parsed.error.message}`,
+      };
+    }
+
+    const payload = parsed.data;
+    const dedupeKey = `github:${payload.repository.id}:${payload.after || payload.action || "dispatch"}:${payload.ref || "root"}`;
+
+    if (this.processedEvents.has(dedupeKey)) {
+      return {
+        success: true,
+        action: "PASS_THROUGH",
+        projectId: payload.repository.id,
+        dispatchedAt: new Date().toISOString(),
+        message: "Evento do GitHub duplicado ignorado com sucesso (idempotência garantida).",
+      };
+    }
+    this.processedEvents.add(dedupeKey);
+
+    let action: AntigravityActionType = "CODE_AUDIT";
+    let message = `Evento recebido do repositório ${payload.repository.full_name}.`;
+
+    if (payload.commits && payload.commits.length > 0) {
+      message = `Push com ${payload.commits.length} commit(s) em ${payload.ref} no repositório ${payload.repository.full_name}. Disparando auditoria e verificação TDD.`;
+    } else if (payload.pull_request) {
+      action = "TDD_VERIFICATION";
+      message = `Pull Request detectado em ${payload.repository.full_name}. Disparando quality gate de testes e integridade.`;
+    }
+
+    if (this.config.onDispatch) {
+      await this.config.onDispatch(action, payload);
+    }
+
+    return {
+      success: true,
+      action,
+      projectId: payload.repository.id,
+      dispatchedAt: new Date().toISOString(),
+      message,
+      evidence: {
+        repo: payload.repository.full_name,
+        commitsCount: payload.commits?.length || 0,
         ref: payload.ref,
       },
     };
