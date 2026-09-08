@@ -20,7 +20,8 @@
     "validate:webhooks": "npx tsx scripts/validate-clickup-gitlab-webhooks.ts",
     "auth:github": "node scripts/github-pat/verify-access.mjs",
     "auth:github:info": "node scripts/github-pat/read.mjs info",
-    "extract:hyperagent": "python3 scripts/extract_hyperagent_folder.py"
+    "extract:hyperagent": "python3 scripts/extract_hyperagent_folder.py",
+    "scrape:skills": "npx tsx scripts/run-extreme-scraper.ts"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
