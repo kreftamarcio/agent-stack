@@ -1,0 +1,207 @@
+{
+  "batch": 1,
+  "generatedAt": "2026-09-07T00:00:00Z",
+  "totalSources": 18,
+  "verdictSummary": {
+    "CANDIDATE": 9,
+    "HOLD_LICENSE": 5,
+    "REFERENCE_ONLY": 3,
+    "REJECT": 0
+  },
+  "candidates": [
+    {
+      "id": "PD-IR-001",
+      "source": "PagerDuty Incident Response Docs",
+      "url": "https://response.pagerduty.com/",
+      "githubRepo": "PagerDuty/incident-response-docs",
+      "maintainer": "PagerDuty",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "Apache-2.0",
+      "licenseEvidenceUrl": "https://response.pagerduty.com/about/",
+      "licenseExcerpt": "This documentation is provided under the Apache License 2.0. You can use and modify this documentation and use it both commercially and for private use.",
+      "suggestedSkillTitle": "Incident Response Runbook (PagerDuty-based)",
+      "suggestedFronts": ["incident_response_slo", "cicd_governance"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "Retain original Apache-2.0 copyright notice and LICENSE reference in skill header. Key adaptable sections: severity definitions (SEV1-SEV4), incident commander/comms lead roles, incident call etiquette, postmortem template."
+    },
+    {
+      "id": "OWASP-CSS-002",
+      "source": "OWASP Cheat Sheet Series",
+      "url": "https://cheatsheetseries.owasp.org/",
+      "githubRepo": "OWASP/CheatSheetSeries",
+      "maintainer": "OWASP",
+      "licenseClass": "SHARE_ALIKE",
+      "licenseSpdx": "CC-BY-SA-4.0",
+      "licenseEvidenceUrl": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/LICENSE.md",
+      "licenseExcerpt": "// SPDX-License-Identifier: CC-BY-SA-4.0 — Creative Commons Attribution-ShareAlike 4.0 International Public License",
+      "suggestedSkillTitle": "Application Security Checklist (OWASP-based)",
+      "suggestedFronts": ["application_agent_security", "api_contracts", "db_migrations_rls"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "ShareAlike clause: adapted content that is distributed must carry CC-BY-SA-4.0. Internal AI skill instructions used within a single organisation are likely not 'distributed' under CC-BY-SA — confirm with legal. High-value cheat sheets: Authentication, SQL Injection Prevention, Input Validation, Secrets Management, Logging."
+    },
+    {
+      "id": "GITLAB-HB-003",
+      "source": "GitLab Handbook",
+      "url": "https://handbook.gitlab.com/",
+      "githubRepo": "gitlab-com/content-sites",
+      "maintainer": "GitLab Inc.",
+      "licenseClass": "SHARE_ALIKE",
+      "licenseSpdx": "CC-BY-SA-4.0",
+      "licenseEvidenceUrl": "https://handbook.gitlab.com/",
+      "licenseExcerpt": "[Footer: 'This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International license' — repo LICENSE file returned 404, classified as INFERENCE]",
+      "suggestedSkillTitle": "Engineering Workflow Checklist (GitLab Handbook-based)",
+      "suggestedFronts": ["code_review_cicd", "incident_response_slo", "product_discovery_ac"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "Same ShareAlike caveat as OWASP. High-value sections: MR review checklist, Definition of Done, CI/CD pipeline governance, incident management roles, product development flow."
+    },
+    {
+      "id": "18F-004",
+      "source": "18F / TTS Guides",
+      "url": "https://guides.18f.gov/",
+      "githubRepo": "18F/guides",
+      "maintainer": "18F / GSA (US Government)",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "CC0-1.0",
+      "licenseEvidenceUrl": "https://raw.githubusercontent.com/18F/guides/main/LICENSE.md",
+      "licenseExcerpt": "As a work of the United States government, this project is in the public domain within the United States of America. Additionally, we waive copyright and related rights in the work worldwide through the CC0 1.0 Universal public domain dedication.",
+      "suggestedSkillTitle": "Federal UX & Accessibility Checklist (18F-based)",
+      "suggestedFronts": ["accessibility_performance", "product_discovery_ac", "api_contracts", "code_review_cicd"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "No attribution required — fully public domain. Key guides: Engineering Practices, De-risking Guide, Accessibility Guide, Content Guide."
+    },
+    {
+      "id": "NIST-005",
+      "source": "NIST AI RMF 1.0 + NIST SP 800-61",
+      "url": "https://airc.nist.gov/RMF",
+      "maintainer": "NIST / US Government",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "US-Government-Works",
+      "licenseEvidenceUrl": "https://csrc.nist.gov/about",
+      "licenseExcerpt": "[US federal government work — 17 U.S.C. §105 excludes from copyright; public domain in the US; NIST policy confirmed via CSRC About page]",
+      "suggestedSkillTitle": "AI Risk Management Checklist (NIST AI RMF-based)",
+      "suggestedFronts": ["rag_prompt_agent_eval", "application_agent_security", "licensing_privacy", "incident_response_slo"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "Freely adaptable in the US. For Brazilian context, public domain status abroad is an inference (17 USC §105 is US-only). AI RMF core functions: GOVERN, MAP, MEASURE, MANAGE. SP 800-61: Preparation, Detection & Analysis, Containment/Eradication/Recovery, Post-Incident Activity."
+    },
+    {
+      "id": "WEBDEV-006",
+      "source": "web.dev (Google) — Learn Performance & Accessibility",
+      "url": "https://web.dev/learn/",
+      "maintainer": "Google LLC",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "CC-BY-4.0",
+      "licenseEvidenceUrl": "https://developers.google.com/terms/site-policies",
+      "licenseExcerpt": "Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License. For details, see our Site Policies.",
+      "suggestedSkillTitle": "Web Performance & Accessibility Checklist (web.dev-based)",
+      "suggestedFronts": ["accessibility_performance"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "Attribute to Google with CC-BY-4.0 notice. Key content: Core Web Vitals (LCP/CLS/FID/INP), critical path optimisation, lazy loading, image formats, WCAG patterns, ARIA guidance."
+    },
+    {
+      "id": "CONVCOM-007",
+      "source": "Conventional Commits 1.0.0",
+      "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "githubRepo": "conventional-commits/conventionalcommits.org",
+      "maintainer": "Conventional Changelog contributors",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "MIT",
+      "licenseEvidenceUrl": "https://github.com/conventional-commits/conventionalcommits.org/blob/master/LICENSE",
+      "licenseExcerpt": "MIT License\n\nCopyright (c) 2018 Conventional Changelog\n\nPermission is hereby granted, free of charge, to any person obtaining a copy",
+      "suggestedSkillTitle": "Commit Message Convention Skill (Conventional Commits-based)",
+      "suggestedFronts": ["code_review_cicd"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "No ShareAlike. Concise spec: type(scope): description footer. Types feat/fix/docs/chore/refactor/test/ci; BREAKING CHANGE footer convention; SemVer mapping."
+    },
+    {
+      "id": "12FACTOR-008",
+      "source": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "githubRepo": "heroku/12factor",
+      "maintainer": "Adam Wiggins / Heroku",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "MIT",
+      "licenseEvidenceUrl": "https://raw.githubusercontent.com/heroku/12factor/master/LICENSE",
+      "licenseExcerpt": "Copyright (c) 2012 Adam Wiggins\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction",
+      "suggestedSkillTitle": "Twelve-Factor App Compliance Checklist",
+      "suggestedFronts": ["api_contracts", "code_review_cicd", "integrations_webhooks"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "MIT — no obligations beyond attribution. 12 factors map to: config-as-env-vars, stateless processes, explicit dependency declaration, disposability, and dev/prod parity — directly applicable to Node.js/Next.js/Supabase/N8N stack."
+    },
+    {
+      "id": "SUPA-009",
+      "source": "Supabase repo (Apache-2.0)",
+      "url": "https://supabase.com/docs",
+      "githubRepo": "supabase/supabase",
+      "maintainer": "Supabase Inc.",
+      "licenseClass": "PERMISSIVE",
+      "licenseSpdx": "Apache-2.0",
+      "licenseEvidenceUrl": "https://raw.githubusercontent.com/supabase/supabase/master/LICENSE",
+      "licenseExcerpt": "Apache License\n Version 2.0, January 2004\n http://www.apache.org/licenses/\n\n TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION",
+      "suggestedSkillTitle": "Supabase RLS & Migration Patterns Skill",
+      "suggestedFronts": ["db_migrations_rls", "api_contracts"],
+      "portability": "TEXT_ONLY",
+      "verdict": "CANDIDATE",
+      "adaptationNotes": "Repo root is Apache-2.0. apps/docs/ subfolder license not separately verified. Adapt RLS policy patterns, migration checklist steps, and auth flow descriptions."
+    }
+  ],
+  "holdLicense": [
+    {
+      "id": "MITRE-010",
+      "source": "MITRE ATLAS",
+      "verdict": "HOLD_LICENSE",
+      "reason": "Cookie-gated page returned no license text; cannot classify."
+    },
+    {
+      "id": "ADR-011",
+      "source": "joelparkerhenderson/architecture-decision-record",
+      "verdict": "HOLD_LICENSE",
+      "reason": "CC BY-NC-SA-4.0 — NC clause prohibits commercial use in a commercial AI product."
+    },
+    {
+      "id": "N8N-012",
+      "source": "n8n-docs",
+      "verdict": "HOLD_LICENSE",
+      "reason": "Apache 2.0 + Commons Clause restricts right to Sell — borderline for commercial AI assistant."
+    },
+    {
+      "id": "WCAG-013",
+      "source": "W3C WCAG 2.2",
+      "verdict": "HOLD_LICENSE",
+      "reason": "W3C Document License restricts modification of normative spec text. Use web.dev CC-BY-4.0 adaptations instead."
+    },
+    {
+      "id": "ASVS-014",
+      "source": "OWASP ASVS",
+      "verdict": "HOLD_LICENSE",
+      "reason": "License file returned 404; OWASP convention suggests CC-BY-SA but unconfirmed — verify before adapting."
+    }
+  ],
+  "referenceOnly": [
+    {
+      "id": "SRE-015",
+      "source": "Google SRE Book / Workbook",
+      "verdict": "REFERENCE_ONLY",
+      "reason": "Expected CC-BY-NC-ND-3.0 — ND prohibits adaptation, NC prohibits commercial use. Confirmed as expected from sre.google standard notices."
+    },
+    {
+      "id": "CLICKUP-016",
+      "source": "ClickUp Help Center",
+      "verdict": "REFERENCE_ONLY",
+      "reason": "Proprietary ToS — reference only. Do not adapt content."
+    },
+    {
+      "id": "LGPD-017",
+      "source": "LGPD (Lei 13.709/2018) — planalto.gov.br",
+      "verdict": "CANDIDATE",
+      "reason": "Brazilian government legislative texts are public domain under Lei 9.610/1998 Art. 8 — classified CANDIDATE but not fetched directly; confirm before use."
+    }
+  ]
+}

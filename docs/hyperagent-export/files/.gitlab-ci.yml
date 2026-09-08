@@ -1,0 +1,24 @@
+stages:
+  - quality
+  - test
+  - security
+
+typecheck:
+  stage: quality
+  script:
+    - npm run typecheck
+
+unit_tests:
+  stage: test
+  script:
+    - npm test
+
+skills_gates:
+  stage: test
+  script:
+    - node --test src/skills-gates/ # valida .agents/skills e registry.json
+
+audit_security:
+  stage: security
+  script:
+    - npm run audit:security
