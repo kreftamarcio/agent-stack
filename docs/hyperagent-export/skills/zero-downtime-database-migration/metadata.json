@@ -1,0 +1,28 @@
+{
+  "name": "Zero-Downtime Database Migration: Expand and Contract with Idempotent Backfill",
+  "slug": "zero-downtime-database-migration",
+  "description": "Expand-and-contract schema migration with idempotent batched backfill, dual-write synchronization, objective phase gates, and declared rollback. Use when: planning or executing zero-downtime database migrations, schema changes on live tables, column renames, type changes, table splits, or moving data between shapes. Enables: safe phased migrations with measurable gates, resumable backfills, parity verification before contract, and rollback per phase.",
+  "authType": "api_key",
+  "credentialSchema": "[{\"name\":\"DATABASE_URL\",\"label\":\"Database Connection URL\",\"type\":\"password\",\"required\":true,\"hint\":\"Set as postgresql://user:pass@host:port/dbname or mysql://user:pass@host:port/dbname\"}]",
+  "whenToUse": "Ao planejar, revisar ou auditar mudança de esquema de banco em projeto do usuário, ou ao propor skill que atenda a lacuna G3",
+  "tags": "[\"database-migration\",\"expand-and-contract\",\"backfill\",\"rollback\",\"zero-downtime\"]",
+  "isPinned": false,
+  "scriptsCount": 3,
+  "scripts": [
+    {
+      "filename": "backfill.py",
+      "bytes": 14666,
+      "sha256": "c2f09c6f9f9cf634993569c6b222f2fe5f74d94dd52302dc52396331cc1798e8"
+    },
+    {
+      "filename": "parity_check.py",
+      "bytes": 9503,
+      "sha256": "805f2c1bf21ee5db3127ef717fd1f94d93469e64e336fd8d67b751e0f1272297"
+    },
+    {
+      "filename": "phase_gate.py",
+      "bytes": 21772,
+      "sha256": "3ac1449728b1466de7234b0d5f49a831735a3aee1bef7c686d7e0c0fb3240d44"
+    }
+  ]
+}
