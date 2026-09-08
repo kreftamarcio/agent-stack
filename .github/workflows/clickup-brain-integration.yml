@@ -44,6 +44,10 @@ jobs:
             exit 1
           fi
           if [ -z "$CLICKUP_API_KEY" ]; then
+            if [ "${{ github.event_name }}" = "pull_request" ]; then
+              echo "::notice::CLICKUP_API_KEY não disponível neste evento de pull_request. Sincronização ignorada."
+              exit 0
+            fi
             echo "::error::CLICKUP_API_KEY não configurado."
             exit 1
           fi
