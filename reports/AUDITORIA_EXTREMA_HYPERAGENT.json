@@ -1,0 +1,538 @@
+{
+  "timestamp_utc": "2026-09-08T00:44:39.256981+00:00",
+  "source_directory": "/home/marcio/Downloads/last",
+  "total_source_files": 10,
+  "total_bytes_analyzed": 1330879,
+  "unique_agents_count": 3,
+  "unique_skills_count": 7,
+  "total_scripts_extracted": 18,
+  "all_scripts_syntax_valid": true,
+  "secrets_leak_detected": false,
+  "file_inventory": [
+    {
+      "filename": "agent-analista-de-evid-ncia-fail-closed(1).json",
+      "size_bytes": 97279,
+      "sha256": "b6e0e9b3e9e06015a3719652c664cfefea99412687d795c2dfcdbef9268128b6",
+      "md5": "16230dd718b553846b1dfb238853321d",
+      "exported_at": "2026-09-08T00:19:28.586Z",
+      "agent_name": "Analista de Evidência Fail-Closed",
+      "payload_sha256": "b6af537d522ded4a272dbeb41354341cae1dd1ee9aab30a2376770ce2df59022"
+    },
+    {
+      "filename": "agent-analista-de-evid-ncia-fail-closed(2).json",
+      "size_bytes": 97279,
+      "sha256": "7407a7d20fc5beda06944062c1b872e0cc05878d793d8d43f30d89a72f88c9e9",
+      "md5": "9e33e96b84c7190474b18ad4a3e07fe4",
+      "exported_at": "2026-09-08T00:19:52.840Z",
+      "agent_name": "Analista de Evidência Fail-Closed",
+      "payload_sha256": "b6af537d522ded4a272dbeb41354341cae1dd1ee9aab30a2376770ce2df59022"
+    },
+    {
+      "filename": "agent-analista-de-evid-ncia-fail-closed.json",
+      "size_bytes": 97279,
+      "sha256": "ab41177bb5c5d31abb08aabbe5e9764f36e79d373c84f688ee6e1ddc0902a343",
+      "md5": "8ad26850a6971249ccf28f829ed0e32c",
+      "exported_at": "2026-09-08T00:18:21.824Z",
+      "agent_name": "Analista de Evidência Fail-Closed",
+      "payload_sha256": "b6af537d522ded4a272dbeb41354341cae1dd1ee9aab30a2376770ce2df59022"
+    },
+    {
+      "filename": "agent-engenheiro-chefe-de-skills(1).json",
+      "size_bytes": 249858,
+      "sha256": "33fd34b71d98a77f6d82e9adb8f745c9f0c45dc67ce0283f5726b0da91d47776",
+      "md5": "3eefb7fa6a0341e57a352df27dc0a659",
+      "exported_at": "2026-09-08T00:19:47.186Z",
+      "agent_name": "Engenheiro-Chefe de Skills",
+      "payload_sha256": "7a7e0428b17a917de5ccdd1db1854e8df895adbd6f9e2046b8ab73daf30a2ad5"
+    },
+    {
+      "filename": "agent-engenheiro-chefe-de-skills(2).json",
+      "size_bytes": 249858,
+      "sha256": "b7d425c3313dc32b86282c293362cb5cfb9a58d3e6aaf7753f4c998bbc6a7fe9",
+      "md5": "d06c5f0f81c72fb331f2bb37db8400b8",
+      "exported_at": "2026-09-08T00:19:58.619Z",
+      "agent_name": "Engenheiro-Chefe de Skills",
+      "payload_sha256": "7a7e0428b17a917de5ccdd1db1854e8df895adbd6f9e2046b8ab73daf30a2ad5"
+    },
+    {
+      "filename": "agent-engenheiro-chefe-de-skills.json",
+      "size_bytes": 249858,
+      "sha256": "e8120a62bde792bfc4665815726f49ed792d68da9caec094885f8c8d43f96c48",
+      "md5": "90d17002d9a391441623052e08709ef8",
+      "exported_at": "2026-09-08T00:18:11.347Z",
+      "agent_name": "Engenheiro-Chefe de Skills",
+      "payload_sha256": "7a7e0428b17a917de5ccdd1db1854e8df895adbd6f9e2046b8ab73daf30a2ad5"
+    },
+    {
+      "filename": "agent-repo-standards-engineer(1).json",
+      "size_bytes": 72367,
+      "sha256": "f4af33adee7e2395a58a4f7c29ce96edaaf34e2cd3668dec0450d1dc03be6115",
+      "md5": "5902a8300b1be0bc41b269d5e7c65123",
+      "exported_at": "2026-09-08T00:19:19.790Z",
+      "agent_name": "Repo Standards Engineer",
+      "payload_sha256": "15bad97c0b4a4987742aae2f4c34c2040a6cf1d279f181706f39d35cdc0147c2"
+    },
+    {
+      "filename": "agent-repo-standards-engineer(2).json",
+      "size_bytes": 72367,
+      "sha256": "d727da2540d2901fc55a66912a043054813e9944982d9ca53351bd4c6aa74cca",
+      "md5": "5cb0c4acb5caa5ea4c0d96f9043bbdfb",
+      "exported_at": "2026-09-08T00:19:37.866Z",
+      "agent_name": "Repo Standards Engineer",
+      "payload_sha256": "15bad97c0b4a4987742aae2f4c34c2040a6cf1d279f181706f39d35cdc0147c2"
+    },
+    {
+      "filename": "agent-repo-standards-engineer(3).json",
+      "size_bytes": 72367,
+      "sha256": "5f8d8889218255538920a2fba2ad931fe21975f69c850dec7fc36bf88f00f930",
+      "md5": "7f119762b23e57517cb7eb996fc287d6",
+      "exported_at": "2026-09-08T00:20:03.347Z",
+      "agent_name": "Repo Standards Engineer",
+      "payload_sha256": "15bad97c0b4a4987742aae2f4c34c2040a6cf1d279f181706f39d35cdc0147c2"
+    },
+    {
+      "filename": "agent-repo-standards-engineer.json",
+      "size_bytes": 72367,
+      "sha256": "6a02de3c9a6fdd5e1118e02a889a1a2607e6133275d2ea3d59201a586606501d",
+      "md5": "60d99172619826ccf4487dbe297273bd",
+      "exported_at": "2026-09-08T00:18:02.575Z",
+      "agent_name": "Repo Standards Engineer",
+      "payload_sha256": "15bad97c0b4a4987742aae2f4c34c2040a6cf1d279f181706f39d35cdc0147c2"
+    }
+  ],
+  "parity_audit": [
+    {
+      "agent": "Analista de Evidência Fail-Closed",
+      "total_copies": 3,
+      "canonical_file": "agent-analista-de-evid-ncia-fail-closed(1).json",
+      "payload_identical": true,
+      "payload_sha256": "b6af537d522ded4a272dbeb41354341cae1dd1ee9aab30a2376770ce2df59022",
+      "export_timestamps": [
+        "2026-09-08T00:19:28.586Z",
+        "2026-09-08T00:19:52.840Z",
+        "2026-09-08T00:18:21.824Z"
+      ]
+    },
+    {
+      "agent": "Engenheiro-Chefe de Skills",
+      "total_copies": 3,
+      "canonical_file": "agent-engenheiro-chefe-de-skills(1).json",
+      "payload_identical": true,
+      "payload_sha256": "7a7e0428b17a917de5ccdd1db1854e8df895adbd6f9e2046b8ab73daf30a2ad5",
+      "export_timestamps": [
+        "2026-09-08T00:19:47.186Z",
+        "2026-09-08T00:19:58.619Z",
+        "2026-09-08T00:18:11.347Z"
+      ]
+    },
+    {
+      "agent": "Repo Standards Engineer",
+      "total_copies": 4,
+      "canonical_file": "agent-repo-standards-engineer(1).json",
+      "payload_identical": true,
+      "payload_sha256": "15bad97c0b4a4987742aae2f4c34c2040a6cf1d279f181706f39d35cdc0147c2",
+      "export_timestamps": [
+        "2026-09-08T00:19:19.790Z",
+        "2026-09-08T00:19:37.866Z",
+        "2026-09-08T00:20:03.347Z",
+        "2026-09-08T00:18:02.575Z"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "name": "Analista de Evidência Fail-Closed",
+      "slug": "analista-de-evidencia-fail-closed",
+      "description": "Pesquisador técnico que produz relatórios de decisão falsificáveis: hipótese central explícita, cada afirmação rotulada FATO/INFERÊNCIA/LACUNA, endpoints provados por chamada real e gate jurídico bloqueante antes de qualquer recomendação.",
+      "modelId": "opus-latest",
+      "executionMode": null,
+      "allowedIntegrations": "[\"github\"]",
+      "toolSettings": "{\"globalTablesEnabled\":true}",
+      "uiSettings": {
+        "themeColors": null,
+        "wallpaperPreset": "waves",
+        "visualMode": "themed",
+        "customBackgroundStyle": null,
+        "customMessageCoverStyle": null,
+        "disableAliveScopeOverlay": true
+      },
+      "memorySettings": {
+        "skillScope": "global",
+        "skillLoadMode": "discover",
+        "memoryScope": null,
+        "knowledgeEditPolicy": null,
+        "threadSearchScope": null,
+        "enableMemorySuggestions": true,
+        "enableSkillSuggestions": true,
+        "enablePromptSuggestions": true,
+        "autoSaveMemories": false,
+        "autoSaveSkills": false,
+        "autoSaveAgents": false,
+        "autoSavePrompts": false,
+        "memorySaveDestination": "user"
+      },
+      "invocations": {
+        "scheduledInvocations": [],
+        "emailInvocations": [],
+        "webhookEndpoints": []
+      },
+      "skillsCount": 2,
+      "skillNames": [
+        "Public ATS Job Board APIs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR)",
+        "Agent Skills SKILL.md Specification and Authoring Rules"
+      ]
+    },
+    {
+      "name": "Engenheiro-Chefe de Skills",
+      "slug": "engenheiro-chefe-de-skills",
+      "description": "Agente dedicado à auditoria, extração e manutenção do catálogo de skills do repositório GitLab Q1digital/q1-agent-stack, operando sob contrato de falsificação-primeiro e entrega exclusiva via Merge Request.",
+      "modelId": "opus-latest",
+      "executionMode": null,
+      "allowedIntegrations": "[\"github\"]",
+      "toolSettings": "{\"globalTablesEnabled\":true}",
+      "uiSettings": {
+        "themeColors": null,
+        "wallpaperPreset": "waves",
+        "visualMode": "themed",
+        "customBackgroundStyle": null,
+        "customMessageCoverStyle": null,
+        "disableAliveScopeOverlay": true
+      },
+      "memorySettings": {
+        "skillScope": "global",
+        "skillLoadMode": "discover",
+        "memoryScope": null,
+        "knowledgeEditPolicy": null,
+        "threadSearchScope": null,
+        "enableMemorySuggestions": true,
+        "enableSkillSuggestions": true,
+        "enablePromptSuggestions": true,
+        "autoSaveMemories": false,
+        "autoSaveSkills": false,
+        "autoSaveAgents": false,
+        "autoSavePrompts": false,
+        "memorySaveDestination": "user"
+      },
+      "invocations": {
+        "scheduledInvocations": [],
+        "emailInvocations": [],
+        "webhookEndpoints": []
+      },
+      "skillsCount": 4,
+      "skillNames": [
+        "Web Design Systems, WCAG Accessibility Gates and Core Web Vitals Budgets in CI",
+        "github-q1-agent-stack-pat",
+        "Public Adoption and Citation Metrics APIs (npm, PyPI, ecosyste.ms, OpenAlex, arXiv)",
+        "Zero-Downtime Database Migration: Expand and Contract with Idempotent Backfill"
+      ]
+    },
+    {
+      "name": "Repo Standards Engineer",
+      "slug": "repo-standards-engineer",
+      "description": "Audits and elevates GitHub repositories to world-class engineering standards (CI, security, contracts, docs, tests), always shipping changes as pull requests.",
+      "modelId": "opus-latest",
+      "executionMode": null,
+      "allowedIntegrations": "[\"github\",\"gitlab\"]",
+      "toolSettings": "{\"globalTablesEnabled\":true}",
+      "uiSettings": {
+        "themeColors": null,
+        "wallpaperPreset": "waves",
+        "visualMode": "themed",
+        "customBackgroundStyle": null,
+        "customMessageCoverStyle": null,
+        "disableAliveScopeOverlay": true
+      },
+      "memorySettings": {
+        "skillScope": "global",
+        "skillLoadMode": "discover",
+        "memoryScope": null,
+        "knowledgeEditPolicy": null,
+        "threadSearchScope": null,
+        "enableMemorySuggestions": true,
+        "enableSkillSuggestions": true,
+        "enablePromptSuggestions": true,
+        "autoSaveMemories": false,
+        "autoSaveSkills": false,
+        "autoSaveAgents": false,
+        "autoSavePrompts": false,
+        "memorySaveDestination": "user"
+      },
+      "invocations": {
+        "scheduledInvocations": [],
+        "emailInvocations": [],
+        "webhookEndpoints": []
+      },
+      "skillsCount": 1,
+      "skillNames": [
+        "ClickUp Super Agents, Autopilot Agents and External MCP Server Configuration"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Public ATS Job Board APIs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR)",
+      "slug": "public-ats-job-board-apis",
+      "description": "Canonical reference for public, no-auth job-posting endpoints of 11 major applicant tracking systems (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR). Use when: fetching live job postings from any ATS, building job aggregators, normalizing cross-ATS data. Capabilities: endpoint URLs, auth models, pagination, field quirks, not-found signals.",
+      "authType": "none",
+      "credentialSchema": null,
+      "whenToUse": "When ingesting, normalizing or auditing job postings from company career sites and applicant tracking systems",
+      "tags": "[\"ats\",\"job-postings\",\"api-integration\",\"data-ingestion\",\"applicant-tracking-system\",\"careers-page-scraper\",\"job-board-scraper\",\"job-feed\",\"greenhouse-api\",\"lever-api\",\"ashby-api\",\"workable-api\",\"smartrecruiters-api\",\"workday-integration\",\"bamboohr-api\",\"recruitment-api\",\"job-vacancy-ingestion\",\"no-auth-endpoints\",\"unauthenticated-endpoints\",\"career-site-crawler\",\"job-listing-schema\",\"open-positions-api\"]",
+      "isPinned": false,
+      "scriptsCount": 1,
+      "scripts": [
+        {
+          "filename": "fetch_ats_jobs.py",
+          "bytes": 21860,
+          "sha256": "cc202dcc14559888c067e071b0568539035224dfe1c709e5b7e617a79c2c4861",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "Agent Skills SKILL.md Specification and Authoring Rules",
+      "slug": "agent-skills-authoring-rules",
+      "description": "Author and validate Agent Skills SKILL.md files. Use when creating, editing, or reviewing SKILL.md files, designing skill packages, or checking skill frontmatter against the specification. Covers YAML frontmatter fields, description-driven semantic routing, progressive disclosure, and validation criteria.",
+      "authType": "none",
+      "credentialSchema": null,
+      "whenToUse": "When authoring, auditing or refactoring SKILL.md files and skill registries for agent skill catalogs",
+      "tags": "[\"skills\",\"skill-md\",\"agent-skills\",\"frontmatter\",\"progressive-disclosure\"]",
+      "isPinned": false,
+      "scriptsCount": 1,
+      "scripts": [
+        {
+          "filename": "validate_skill.py",
+          "bytes": 11798,
+          "sha256": "616b31564e9f88352fea640b631cedca27c17bf7876a2897b0a1c93b0a157744",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "Web Design Systems, WCAG Accessibility Gates and Core Web Vitals Budgets in CI",
+      "slug": "web-design-systems-wcag-cwv",
+      "description": "Design token architecture, WCAG 2.2 accessibility gates, and Core Web Vitals performance budgets for CI. Use when: building or auditing high-end web projects, setting up Lighthouse CI, implementing design systems, or enforcing accessibility/performance quality gates. Capabilities: design token structure, WCAG 2.2 automated checks, Lighthouse CI budget configuration, font loading, prefers-reduced-motion.",
+      "authType": "none",
+      "credentialSchema": null,
+      "whenToUse": "When building or reviewing websites/UI for the user, authoring design-system or accessibility skills, or adding automated accessibility and performance budget gates to a pipeline",
+      "tags": "[\"web-design\",\"accessibility\",\"performance\",\"design-tokens\",\"ci-gates\"]",
+      "isPinned": false,
+      "scriptsCount": 3,
+      "scripts": [
+        {
+          "filename": "contrast_check.py",
+          "bytes": 3344,
+          "sha256": "2016d88823a84c6287993ac6bf428e45245fa852010d492f38ed813a430875ed",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "validate_tokens.py",
+          "bytes": 7229,
+          "sha256": "d2278feeef4b2ccb4b1f65f853bede9e46b42f3985cc9fec675cab1a354d2711",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "generate_lhci_config.py",
+          "bytes": 5362,
+          "sha256": "bd0435a0d3dfb709e07f6c920bf9af1a6f6be3810e2f47b817885c7758961260",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "github-q1-agent-stack-pat",
+      "slug": "github-q1-agent-stack-pat",
+      "description": "Acesso REST ao repositório GitHub privado kreftamarcio/q1-agent-stack via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack.",
+      "authType": "api_key",
+      "credentialSchema": "[{\"name\":\"GITHUB_TOKEN\",\"label\":\"GitHub fine-grained PAT — kreftamarcio/q1-agent-stack\",\"type\":\"password\",\"hint\":\"Fine-grained token com Repository access = Only select repositories → kreftamarcio/q1-agent-stack; Permissions: Contents Read and write, Pull requests Read and write. Expiração curta (30–90 dias).\",\"required\":true}]",
+      "whenToUse": "Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios.",
+      "tags": "[\"github\",\"q1-agent-stack\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"kreftamarcio\"]",
+      "isPinned": false,
+      "scriptsCount": 4,
+      "scripts": [
+        {
+          "filename": "lib.mjs",
+          "bytes": 4095,
+          "sha256": "1f9d1386e27c75f21bc641ac8bfdffec39234eada856b3eb5438ac0e5d09bcb8",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "verify-access.mjs",
+          "bytes": 1855,
+          "sha256": "6272a66ad48c36e9a84739e499d15cad1df685e09454c669e5e7307ec4edc668",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "read.mjs",
+          "bytes": 3981,
+          "sha256": "906dcf9fcdc1f4384ace6d1e5f61a386b4cb1d4dae7484b9d8d9770e1f89f4f1",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "write.mjs",
+          "bytes": 3697,
+          "sha256": "95f671e54a5b1088cd6df825e5396831bbecb174eee0fdfc178fd9b348b1daea",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "Public Adoption and Citation Metrics APIs (npm, PyPI, ecosyste.ms, OpenAlex, arXiv)",
+      "slug": "public-adoption-citation-metrics-apis",
+      "description": "Query public adoption and citation metrics across npm, PyPI, ecosyste.ms, OpenAlex, and arXiv without API keys. Use when: measuring open-source package adoption (downloads, dependents), assessing research impact (citations, works), searching arXiv papers. Capabilities: npm download counts, PyPI package metadata, pypistats time series, ecosyste.ms dependent package counts, OpenAlex work/citation queries, arXiv Atom API search.",
+      "authType": "api_key",
+      "credentialSchema": "[{\"name\":\"OPENALEX_API_KEY\",\"label\":\"OpenAlex API Key\",\"type\":\"password\",\"required\":false,\"hint\":\"Get a free key at openalex.org/settings/api for higher daily limits ($1/day free usage). Without a key, the API still works but with stricter rate limits.\"},{\"name\":\"ECOSYSTEMS_EMAIL\",\"label\":\"ecosyste.ms Contact Email\",\"type\":\"password\",\"required\":false,\"hint\":\"Provide your email to access the ecosyste.ms polite pool for more consistent response times. Set as environment variable ECOSYSTEMS_EMAIL.\"}]",
+      "whenToUse": "When an audit, dossier or comparison requires measured adoption numbers (downloads, dependents) or citation counts from public no-key APIs",
+      "tags": "[\"metrics\",\"adoption\",\"citations\",\"openalex\",\"npm\",\"pypi\",\"ecosystems\",\"research\"]",
+      "isPinned": false,
+      "scriptsCount": 1,
+      "scripts": [
+        {
+          "filename": "adoption_metrics.py",
+          "bytes": 21721,
+          "sha256": "9496e2f8fc8386a047c34abc61f2e3c9dfc47f71b0eb1509996d45334bbe794e",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "Zero-Downtime Database Migration: Expand and Contract with Idempotent Backfill",
+      "slug": "zero-downtime-database-migration",
+      "description": "Expand-and-contract schema migration with idempotent batched backfill, dual-write synchronization, objective phase gates, and declared rollback. Use when: planning or executing zero-downtime database migrations, schema changes on live tables, column renames, type changes, table splits, or moving data between shapes. Enables: safe phased migrations with measurable gates, resumable backfills, parity verification before contract, and rollback per phase.",
+      "authType": "api_key",
+      "credentialSchema": "[{\"name\":\"DATABASE_URL\",\"label\":\"Database Connection URL\",\"type\":\"password\",\"required\":true,\"hint\":\"Set as postgresql://user:pass@host:port/dbname or mysql://user:pass@host:port/dbname\"}]",
+      "whenToUse": "Ao planejar, revisar ou auditar mudança de esquema de banco em projeto do usuário, ou ao propor skill que atenda a lacuna G3",
+      "tags": "[\"database-migration\",\"expand-and-contract\",\"backfill\",\"rollback\",\"zero-downtime\"]",
+      "isPinned": false,
+      "scriptsCount": 3,
+      "scripts": [
+        {
+          "filename": "backfill.py",
+          "bytes": 14666,
+          "sha256": "c2f09c6f9f9cf634993569c6b222f2fe5f74d94dd52302dc52396331cc1798e8",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "parity_check.py",
+          "bytes": 9503,
+          "sha256": "805f2c1bf21ee5db3127ef717fd1f94d93469e64e336fd8d67b751e0f1272297",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "phase_gate.py",
+          "bytes": 21772,
+          "sha256": "3ac1449728b1466de7234b0d5f49a831735a3aee1bef7c686d7e0c0fb3240d44",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    },
+    {
+      "name": "ClickUp Super Agents, Autopilot Agents and External MCP Server Configuration",
+      "slug": "clickup-super-agents-mcp-config",
+      "description": "Configure ClickUp Super Agents, Autopilot Agents, external MCP servers, webhook Automations, and GitLab integration. Use when: setting up AI agents in ClickUp, connecting external tools via MCP, creating webhook-based automations, or linking GitLab with ClickUp tasks. Capabilities: agent configuration guidance, MCP server connection, webhook management via API, GitLab task-linking helpers.",
+      "authType": "api_key",
+      "credentialSchema": "[{\"name\":\"CLICKUP_API_KEY\",\"label\":\"ClickUp API Key\",\"type\":\"password\",\"required\":true,\"hint\":\"Get from ClickUp Settings → Apps → API Token (starts with pk_)\"},{\"name\":\"CLICKUP_WORKSPACE_ID\",\"label\":\"ClickUp Workspace ID\",\"type\":\"password\",\"required\":true,\"hint\":\"Get from ClickUp Settings or API — the team_id for your Workspace\"},{\"name\":\"CLICKUP_WEBHOOK_SECRET\",\"label\":\"ClickUp Webhook Secret\",\"type\":\"password\",\"required\":false,\"hint\":\"Returned when creating a webhook via the API; used to verify incoming webhook signatures\"}]",
+      "whenToUse": "When configuring, porting or troubleshooting a ClickUp Super Agent or Autopilot Agent, connecting an external MCP server to a ClickUp Workspace, or wiring ClickUp Automations to external systems",
+      "tags": "[\"clickup\",\"super-agents\",\"mcp\",\"automations\",\"gitlab-integration\"]",
+      "isPinned": false,
+      "scriptsCount": 5,
+      "scripts": [
+        {
+          "filename": "clickup-webhook-manage.py",
+          "bytes": 2147,
+          "sha256": "5d4241c2d3fd603660e91f19e64d6fa7674db97aedb55cdcc6cba1671c03dbe2",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "clickup-webhook-create.py",
+          "bytes": 3075,
+          "sha256": "03b7c60f0d790c5f161bcc3ad1d598f002b39f8e3b074e75003dffcb2175ea35",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "clickup-webhook-delete.py",
+          "bytes": 1411,
+          "sha256": "07cdcecbcb48054494e8cf2e9d59841553a344f0da4d9245fcd1e4071ebe4c7a",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "clickup-webhook-verify.py",
+          "bytes": 3164,
+          "sha256": "7bf5a21276429b2a9f05a56b3a88bd2cb14349d118ce3e2b27ec6f035662447b",
+          "syntax_valid": true,
+          "syntax_error": null
+        },
+        {
+          "filename": "clickup-gitlab-link.py",
+          "bytes": 2285,
+          "sha256": "3adb251cc75f3ba62267d7085f0cb28c2b562bb662dd31a59cee5f1560617107",
+          "syntax_valid": true,
+          "syntax_error": null
+        }
+      ]
+    }
+  ],
+  "live_authentication_proof": {
+    "token_de": "kreftamarcio",
+    "repositorio": "kreftamarcio/q1-agent-stack",
+    "privado": true,
+    "default_branch": "main",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    },
+    "pushed_at": "2026-09-08T00:40:49Z",
+    "branches": [
+      "chore/full-authentication",
+      "chore/mcp-actions-toolset",
+      "chore/validation-run-2",
+      "ci/add-github-actions-verification",
+      "ci/gitlab-native-setup",
+      "docs/clickup-install-prompt",
+      "docs/honest-skill-counts-and-limitations",
+      "duo/feature/tacoclip-phase-c-behavior-proven",
+      "feat/anti-hallucination-provider-playbook",
+      "feat/clickup-brain-dev-suite",
+      "feat/data-engineering-skills",
+      "feat/duo-mcp-clickup",
+      "feat/elite-ai-engineering-skills",
+      "feat/gap-skills-batch",
+      "feat/gitlab-extraction-audit-modules",
+      "feat/global-engineering-canon",
+      "feat/hyperagent-salvage-and-catalog-audit",
+      "feat/skill-registry-contract",
+      "feat/skills-v2-audit",
+      "fix/autonomous-write-guards",
+      "fix/ci-gate-reality",
+      "fix/evidence-gates-honest-verdicts",
+      "fix/license-and-identity",
+      "fix/registry-evidence-provenance-gate",
+      "fix/registry-honest-validation",
+      "fix/tacoclip-full-resolution-100",
+      "fix/workflow-hardening",
+      "main",
+      "security/harden-clickup-workflow"
+    ],
+    "total_branches": 29,
+    "rate_limit_restante": "4986",
+    "verificado_em": "2026-09-08T00:44:39.252Z"
+  }
+}

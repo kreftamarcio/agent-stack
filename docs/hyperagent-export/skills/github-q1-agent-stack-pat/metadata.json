@@ -12,22 +12,30 @@
     {
       "filename": "lib.mjs",
       "bytes": 4095,
-      "sha256": "1f9d1386e27c75f21bc641ac8bfdffec39234eada856b3eb5438ac0e5d09bcb8"
+      "sha256": "1f9d1386e27c75f21bc641ac8bfdffec39234eada856b3eb5438ac0e5d09bcb8",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "verify-access.mjs",
       "bytes": 1855,
-      "sha256": "6272a66ad48c36e9a84739e499d15cad1df685e09454c669e5e7307ec4edc668"
+      "sha256": "6272a66ad48c36e9a84739e499d15cad1df685e09454c669e5e7307ec4edc668",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "read.mjs",
       "bytes": 3981,
-      "sha256": "906dcf9fcdc1f4384ace6d1e5f61a386b4cb1d4dae7484b9d8d9770e1f89f4f1"
+      "sha256": "906dcf9fcdc1f4384ace6d1e5f61a386b4cb1d4dae7484b9d8d9770e1f89f4f1",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "write.mjs",
       "bytes": 3697,
-      "sha256": "95f671e54a5b1088cd6df825e5396831bbecb174eee0fdfc178fd9b348b1daea"
+      "sha256": "95f671e54a5b1088cd6df825e5396831bbecb174eee0fdfc178fd9b348b1daea",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }

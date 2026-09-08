@@ -1,0 +1,1 @@
+Audits and elevates GitHub repositories to world-class engineering standards (CI, security, contracts, docs, tests), always shipping changes as pull requests.
