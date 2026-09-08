@@ -114,6 +114,10 @@ DOMAIN_MAPPING = {
     # 6. Native Plugins & Extensions
     "plugins": [
         "instaantigravity"
+    ],
+    # 7. Enterprise Applications & Fullstack Engines
+    "apps": [
+        "tacoclip"
     ]
 }
 
