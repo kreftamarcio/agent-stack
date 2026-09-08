@@ -1,7 +1,47 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-08T05:52:30Z",
+  "generatedAt": "2026-09-08T18:52:55Z",
   "skills": [
+    {
+      "id": "q1-whatsapp-os",
+      "name": "Q1 WhatsApp OS — Sistema Operacional Conversacional (GitLab Enterprise)",
+      "domain": "integration",
+      "path": "skills/q1-whatsapp-os/SKILL.md",
+      "status": "validated",
+      "source": "gitlab:q1570030/q1-whatsapp-os",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "adversarial_v2",
+        "totalCases": 199,
+        "passedCases": 199,
+        "failedCases": 0,
+        "notExecutedCases": 0,
+        "adversarialCases": 50,
+        "behaviorProven": true,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-08T18:52:55Z",
+        "measuredAt": "2026-09-08T18:52:55Z",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "frontmatter": true,
+          "triggers": true,
+          "actions": true
+        },
+        "words": 480
+      },
+      "modules": [
+        "multi-brand-orchestrator",
+        "finite-state-machine",
+        "meta-cloud-api",
+        "sha256-forensic-audit"
+      ]
+    },
     {
       "id": "q1-agent-stack",
       "name": "Q1 Agent Stack (Master Orchestrator)",
