@@ -12,7 +12,9 @@
     {
       "filename": "fetch_ats_jobs.py",
       "bytes": 21860,
-      "sha256": "cc202dcc14559888c067e071b0568539035224dfe1c709e5b7e617a79c2c4861"
+      "sha256": "cc202dcc14559888c067e071b0568539035224dfe1c709e5b7e617a79c2c4861",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }

@@ -12,17 +12,23 @@
     {
       "filename": "contrast_check.py",
       "bytes": 3344,
-      "sha256": "2016d88823a84c6287993ac6bf428e45245fa852010d492f38ed813a430875ed"
+      "sha256": "2016d88823a84c6287993ac6bf428e45245fa852010d492f38ed813a430875ed",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "validate_tokens.py",
       "bytes": 7229,
-      "sha256": "d2278feeef4b2ccb4b1f65f853bede9e46b42f3985cc9fec675cab1a354d2711"
+      "sha256": "d2278feeef4b2ccb4b1f65f853bede9e46b42f3985cc9fec675cab1a354d2711",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "generate_lhci_config.py",
       "bytes": 5362,
-      "sha256": "bd0435a0d3dfb709e07f6c920bf9af1a6f6be3810e2f47b817885c7758961260"
+      "sha256": "bd0435a0d3dfb709e07f6c920bf9af1a6f6be3810e2f47b817885c7758961260",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }

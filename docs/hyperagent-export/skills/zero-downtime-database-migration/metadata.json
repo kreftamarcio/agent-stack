@@ -12,17 +12,23 @@
     {
       "filename": "backfill.py",
       "bytes": 14666,
-      "sha256": "c2f09c6f9f9cf634993569c6b222f2fe5f74d94dd52302dc52396331cc1798e8"
+      "sha256": "c2f09c6f9f9cf634993569c6b222f2fe5f74d94dd52302dc52396331cc1798e8",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "parity_check.py",
       "bytes": 9503,
-      "sha256": "805f2c1bf21ee5db3127ef717fd1f94d93469e64e336fd8d67b751e0f1272297"
+      "sha256": "805f2c1bf21ee5db3127ef717fd1f94d93469e64e336fd8d67b751e0f1272297",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "phase_gate.py",
       "bytes": 21772,
-      "sha256": "3ac1449728b1466de7234b0d5f49a831735a3aee1bef7c686d7e0c0fb3240d44"
+      "sha256": "3ac1449728b1466de7234b0d5f49a831735a3aee1bef7c686d7e0c0fb3240d44",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }

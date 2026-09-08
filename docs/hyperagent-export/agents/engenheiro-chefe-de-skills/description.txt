@@ -1,0 +1,1 @@
+Agente dedicado à auditoria, extração e manutenção do catálogo de skills do repositório GitLab Q1digital/q1-agent-stack, operando sob contrato de falsificação-primeiro e entrega exclusiva via Merge Request.

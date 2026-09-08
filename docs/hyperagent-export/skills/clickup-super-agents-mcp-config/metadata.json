@@ -12,27 +12,37 @@
     {
       "filename": "clickup-webhook-manage.py",
       "bytes": 2147,
-      "sha256": "5d4241c2d3fd603660e91f19e64d6fa7674db97aedb55cdcc6cba1671c03dbe2"
+      "sha256": "5d4241c2d3fd603660e91f19e64d6fa7674db97aedb55cdcc6cba1671c03dbe2",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "clickup-webhook-create.py",
       "bytes": 3075,
-      "sha256": "03b7c60f0d790c5f161bcc3ad1d598f002b39f8e3b074e75003dffcb2175ea35"
+      "sha256": "03b7c60f0d790c5f161bcc3ad1d598f002b39f8e3b074e75003dffcb2175ea35",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "clickup-webhook-delete.py",
       "bytes": 1411,
-      "sha256": "07cdcecbcb48054494e8cf2e9d59841553a344f0da4d9245fcd1e4071ebe4c7a"
+      "sha256": "07cdcecbcb48054494e8cf2e9d59841553a344f0da4d9245fcd1e4071ebe4c7a",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "clickup-webhook-verify.py",
       "bytes": 3164,
-      "sha256": "7bf5a21276429b2a9f05a56b3a88bd2cb14349d118ce3e2b27ec6f035662447b"
+      "sha256": "7bf5a21276429b2a9f05a56b3a88bd2cb14349d118ce3e2b27ec6f035662447b",
+      "syntax_valid": true,
+      "syntax_error": null
     },
     {
       "filename": "clickup-gitlab-link.py",
       "bytes": 2285,
-      "sha256": "3adb251cc75f3ba62267d7085f0cb28c2b562bb662dd31a59cee5f1560617107"
+      "sha256": "3adb251cc75f3ba62267d7085f0cb28c2b562bb662dd31a59cee5f1560617107",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }

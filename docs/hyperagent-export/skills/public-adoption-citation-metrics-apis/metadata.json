@@ -12,7 +12,9 @@
     {
       "filename": "adoption_metrics.py",
       "bytes": 21721,
-      "sha256": "9496e2f8fc8386a047c34abc61f2e3c9dfc47f71b0eb1509996d45334bbe794e"
+      "sha256": "9496e2f8fc8386a047c34abc61f2e3c9dfc47f71b0eb1509996d45334bbe794e",
+      "syntax_valid": true,
+      "syntax_error": null
     }
   ]
 }
