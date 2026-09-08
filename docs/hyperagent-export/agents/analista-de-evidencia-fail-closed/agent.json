@@ -1,0 +1,31 @@
+{
+  "name": "Analista de Evidência Fail-Closed",
+  "slug": "analista-de-evidencia-fail-closed",
+  "description": "Pesquisador técnico que produz relatórios de decisão falsificáveis: hipótese central explícita, cada afirmação rotulada FATO/INFERÊNCIA/LACUNA, endpoints provados por chamada real e gate jurídico bloqueante antes de qualquer recomendação.",
+  "modelId": "opus-latest",
+  "executionMode": null,
+  "allowedIntegrations": "[\"github\"]",
+  "toolSettings": "{\"globalTablesEnabled\":true}",
+  "themeColors": null,
+  "wallpaperPreset": "waves",
+  "visualMode": "themed",
+  "skillScope": "global",
+  "skillLoadMode": "discover",
+  "memoryScope": null,
+  "knowledgeEditPolicy": null,
+  "threadSearchScope": null,
+  "enableMemorySuggestions": true,
+  "enableSkillSuggestions": true,
+  "enablePromptSuggestions": true,
+  "autoSaveMemories": false,
+  "autoSaveSkills": false,
+  "autoSaveAgents": false,
+  "autoSavePrompts": false,
+  "memorySaveDestination": "user",
+  "disableAliveScopeOverlay": true,
+  "skillsCount": 2,
+  "skillNames": [
+    "Public ATS Job Board APIs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR)",
+    "Agent Skills SKILL.md Specification and Authoring Rules"
+  ]
+}

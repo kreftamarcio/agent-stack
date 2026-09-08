@@ -1,4 +1,78 @@
-# Hyperagent Export Summary
+# Hyperagent Export & Authentication Hub — Q1 Agent Stack
+
+Este diretório centraliza os artefatos resgatados e extraídos do Hyperagent para o repositório `kreftamarcio/q1-agent-stack`: threads conversacionais, personas de agentes autônomos, catálogo de skills e a suíte de scripts executáveis de autenticação via REST API do GitHub.
+
+---
+
+## 🔐 Suíte Canônica de Autenticação GitHub PAT (`scripts/github-pat/`)
+
+Resgatada da skill `github-q1-agent-stack-pat`, esta suíte implementa um cliente REST autônomo, sem dependências externas (Node.js nativo >= 20), com travas de alvo estritas em código:
+
+- **Trava de Alvo:** Opera exclusivamente em `kreftamarcio/q1-agent-stack`. Qualquer outro alvo aborta com código de saída `2`.
+- **Proteção de Branch:** Recusa escrita direta em `main`, `master` e na `default_branch` da API.
+- **Fail-Closed de CI:** Recusa mensagens de commit contendo marcadores como `[skip ci]`, `[ci skip]`, `[no ci]`.
+- **Prevenção de Escrita Cega:** Exige verificação prévia de SHA atual do arquivo antes de submeter PUT.
+- **Segurança de Segredos:** Nunca imprime o token nem cabeçalhos em logs ou saídas de erro.
+
+### Comandos Disponíveis no `package.json`
+```bash
+# 1. Provar acesso, ler branches, permissões e saldo de rate-limit
+GITHUB_TOKEN="$(gh auth token)" npm run auth:github
+
+# 2. Inspecionar informações estruturais do repositório
+GITHUB_TOKEN="$(gh auth token)" npm run auth:github:info
+
+# 3. Re-executar extração idempotente de artefatos
+npm run extract:hyperagent
+```
+
+---
+
+## 🤖 Agentes Extraídos (`docs/hyperagent-export/agents/`)
+
+| Agente | Slug | Modelo Padrão | Skills Associadas | Destino |
+|---|---|---|:---:|---|
+| **Analista de Evidência Fail-Closed** | `analista-de-evidencia-fail-closed` | `opus-latest` | 2 | [`agents/analista-de-evidencia-fail-closed/`](./agents/analista-de-evidencia-fail-closed/) |
+| **Engenheiro-Chefe de Skills** | `engenheiro-chefe-de-skills` | `opus-latest` | 4 | [`agents/engenheiro-chefe-de-skills/`](./agents/engenheiro-chefe-de-skills/) |
+| **Repo Standards Engineer** | `repo-standards-engineer` | `opus-latest` | 1 | [`agents/repo-standards-engineer/`](./agents/repo-standards-engineer/) |
+
+Cada diretório de agente contém:
+1. `agent.json`: Configurações de modelo, UI, escopo de memória, integrações permitidas e metadados.
+2. `system-prompt.md`: Prompt de sistema completo do agente.
+3. `persona.md`: Definição da persona agêntica, regras operacionais e catálogo de skills vinculadas.
+
+---
+
+## 🛠️ Catálogo de Skills & Scripts Extraídos (`docs/hyperagent-export/skills/`)
+
+Total: **7 Skills Únicas** e **18 Scripts Executáveis** extraídos diretamente do payload:
+
+1. **`github-q1-agent-stack-pat`** (Autenticação API REST GitHub):
+   - Local: [`skills/github-q1-agent-stack-pat/`](./skills/github-q1-agent-stack-pat/)
+   - Scripts: `lib.mjs`, `verify-access.mjs`, `read.mjs`, `write.mjs`
+   - Espelhado em: `scripts/github-pat/`
+2. **`public-ats-job-board-apis`** (APIs de Vagas Públicas sem Auth):
+   - Local: [`skills/public-ats-job-board-apis/`](./skills/public-ats-job-board-apis/)
+   - Script: `fetch_ats_jobs.py` (Greenhouse, Lever, Ashby, Workable, etc.)
+3. **`agent-skills-authoring-rules`** (Validação Canônica de SKILL.md):
+   - Local: [`skills/agent-skills-authoring-rules/`](./skills/agent-skills-authoring-rules/)
+   - Script: `validate_skill.py`
+4. **`web-design-systems-wcag-cwv`** (Design Tokens, WCAG 2.2 e CWV Budgets):
+   - Local: [`skills/web-design-systems-wcag-cwv/`](./skills/web-design-systems-wcag-cwv/)
+   - Scripts: `contrast_check.py`, `validate_tokens.py`, `generate_lhci_config.py`
+5. **`public-adoption-citation-metrics-apis`** (Métricas de Adoção npm/PyPI/arXiv):
+   - Local: [`skills/public-adoption-citation-metrics-apis/`](./skills/public-adoption-citation-metrics-apis/)
+   - Script: `adoption_metrics.py`
+6. **`zero-downtime-database-migration`** (Migrações Zero-Downtime Expand & Contract):
+   - Local: [`skills/zero-downtime-database-migration/`](./skills/zero-downtime-database-migration/)
+   - Scripts: `backfill.py`, `parity_check.py`, `phase_gate.py`
+7. **`clickup-super-agents-mcp-config`** (Configuração de Super Agents e Webhooks):
+   - Local: [`skills/clickup-super-agents-mcp-config/`](./skills/clickup-super-agents-mcp-config/)
+   - Scripts: `clickup-webhook-manage.py`, `clickup-webhook-create.py`, `clickup-webhook-delete.py`, `clickup-webhook-verify.py`, `clickup-gitlab-link.py`
+
+---
+
+## 🗄️ Histórico de Threads Salvas (`docs/hyperagent-export/threads/`)
 
 ## Thread 
 - **Mensagens:** 28
@@ -34,4 +108,3 @@
 - **Mensagens:** 16
 - **Início:** "ache para mim os códigos ativos do hyperagent para pay as you go que está dando 500 a 1000 dólares para cadastrar o cart..."
 - **Arquivos:** [](./threads/cmt3p5xcc00sg06ademd35fji.md) | [](./threads/cmt3p5xcc00sg06ademd35fji.json)
-

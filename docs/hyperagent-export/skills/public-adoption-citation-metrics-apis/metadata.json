@@ -1,0 +1,18 @@
+{
+  "name": "Public Adoption and Citation Metrics APIs (npm, PyPI, ecosyste.ms, OpenAlex, arXiv)",
+  "slug": "public-adoption-citation-metrics-apis",
+  "description": "Query public adoption and citation metrics across npm, PyPI, ecosyste.ms, OpenAlex, and arXiv without API keys. Use when: measuring open-source package adoption (downloads, dependents), assessing research impact (citations, works), searching arXiv papers. Capabilities: npm download counts, PyPI package metadata, pypistats time series, ecosyste.ms dependent package counts, OpenAlex work/citation queries, arXiv Atom API search.",
+  "authType": "api_key",
+  "credentialSchema": "[{\"name\":\"OPENALEX_API_KEY\",\"label\":\"OpenAlex API Key\",\"type\":\"password\",\"required\":false,\"hint\":\"Get a free key at openalex.org/settings/api for higher daily limits ($1/day free usage). Without a key, the API still works but with stricter rate limits.\"},{\"name\":\"ECOSYSTEMS_EMAIL\",\"label\":\"ecosyste.ms Contact Email\",\"type\":\"password\",\"required\":false,\"hint\":\"Provide your email to access the ecosyste.ms polite pool for more consistent response times. Set as environment variable ECOSYSTEMS_EMAIL.\"}]",
+  "whenToUse": "When an audit, dossier or comparison requires measured adoption numbers (downloads, dependents) or citation counts from public no-key APIs",
+  "tags": "[\"metrics\",\"adoption\",\"citations\",\"openalex\",\"npm\",\"pypi\",\"ecosystems\",\"research\"]",
+  "isPinned": false,
+  "scriptsCount": 1,
+  "scripts": [
+    {
+      "filename": "adoption_metrics.py",
+      "bytes": 21721,
+      "sha256": "9496e2f8fc8386a047c34abc61f2e3c9dfc47f71b0eb1509996d45334bbe794e"
+    }
+  ]
+}
