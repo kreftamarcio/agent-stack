@@ -1,0 +1,18 @@
+{
+  "name": "Agent Skills SKILL.md Specification and Authoring Rules",
+  "slug": "agent-skills-authoring-rules",
+  "description": "Author and validate Agent Skills SKILL.md files. Use when creating, editing, or reviewing SKILL.md files, designing skill packages, or checking skill frontmatter against the specification. Covers YAML frontmatter fields, description-driven semantic routing, progressive disclosure, and validation criteria.",
+  "authType": "none",
+  "credentialSchema": null,
+  "whenToUse": "When authoring, auditing or refactoring SKILL.md files and skill registries for agent skill catalogs",
+  "tags": "[\"skills\",\"skill-md\",\"agent-skills\",\"frontmatter\",\"progressive-disclosure\"]",
+  "isPinned": false,
+  "scriptsCount": 1,
+  "scripts": [
+    {
+      "filename": "validate_skill.py",
+      "bytes": 11798,
+      "sha256": "616b31564e9f88352fea640b631cedca27c17bf7876a2897b0a1c93b0a157744"
+    }
+  ]
+}

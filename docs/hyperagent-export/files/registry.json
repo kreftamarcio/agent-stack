@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-09-07T20:00:00.000Z",
+  "skills": [
+    {
+      "id": "q1-agent-stack",
+      "name": "Q1 Agent Stack Master",
+      "path": "skills/q1-agent-stack/SKILL.md",
+      "status": "validated",
+      "validation": {
+        "lastRun": "2026-09-07T19:30:00.000Z",
+        "evidence": ".agents/skills/q1-agent-stack/modules/alpha-gate/alpha-gate.test.mjs"
+      }
+    },
+    {
+      "id": "alpha-gate",
+      "name": "Alpha Gate",
+      "path": ".agents/skills/q1-agent-stack/modules/alpha-gate/SKILL.md",
+      "status": "validated",
+      "validation": {
+        "lastRun": "2026-09-07T19:30:00.000Z",
+        "evidence": ".agents/skills/q1-agent-stack/modules/alpha-gate/alpha-gate.test.mjs"
+      }
+    },
+    {
+      "id": "beta-probe",
+      "name": "Beta Probe",
+      "path": ".agents/skills/q1-agent-stack/modules/beta-probe/SKILL.md",
+      "status": "validated",
+      "validation": {
+        "lastRun": "2026-09-07T19:31:00.000Z",
+        "evidence": ".agents/skills/q1-agent-stack/modules/beta-probe/beta-probe.test.mjs"
+      }
+    }
+  ]
+}

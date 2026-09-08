@@ -1,0 +1,18 @@
+{
+  "name": "Public ATS Job Board APIs (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR)",
+  "slug": "public-ats-job-board-apis",
+  "description": "Canonical reference for public, no-auth job-posting endpoints of 11 major applicant tracking systems (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, Breezy, Teamtailor, Workday, BambooHR). Use when: fetching live job postings from any ATS, building job aggregators, normalizing cross-ATS data. Capabilities: endpoint URLs, auth models, pagination, field quirks, not-found signals.",
+  "authType": "none",
+  "credentialSchema": null,
+  "whenToUse": "When ingesting, normalizing or auditing job postings from company career sites and applicant tracking systems",
+  "tags": "[\"ats\",\"job-postings\",\"api-integration\",\"data-ingestion\",\"applicant-tracking-system\",\"careers-page-scraper\",\"job-board-scraper\",\"job-feed\",\"greenhouse-api\",\"lever-api\",\"ashby-api\",\"workable-api\",\"smartrecruiters-api\",\"workday-integration\",\"bamboohr-api\",\"recruitment-api\",\"job-vacancy-ingestion\",\"no-auth-endpoints\",\"unauthenticated-endpoints\",\"career-site-crawler\",\"job-listing-schema\",\"open-positions-api\"]",
+  "isPinned": false,
+  "scriptsCount": 1,
+  "scripts": [
+    {
+      "filename": "fetch_ats_jobs.py",
+      "bytes": 21860,
+      "sha256": "cc202dcc14559888c067e071b0568539035224dfe1c709e5b7e617a79c2c4861"
+    }
+  ]
+}
