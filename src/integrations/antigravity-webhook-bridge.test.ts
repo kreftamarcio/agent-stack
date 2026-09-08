@@ -5,15 +5,18 @@ import {
   AntigravityWebhookBridgeEngine,
   verifyClickUpSignature,
   verifyGitLabToken,
+  verifyGitHubSignature,
 } from "./antigravity-webhook-bridge.js";
 
 describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
   const CLICKUP_SECRET = "KT5CPRWRTBX6IS6Z1B0XQQ6228GJUJFQD4KN56NFZ7CH11PUKCRCI4Q4I3XHK31Q";
   const GITLAB_SECRET = "q1_agent_stack_gitlab_secret_2026";
+  const GITHUB_SECRET = "43FNM5QZ5UO693AA0K81SU9KOPWLHGZUPUC0RY1SUETE0EF88168I4Z7X5OVF473";
 
   const engine = new AntigravityWebhookBridgeEngine({
     clickupSecret: CLICKUP_SECRET,
     gitlabSecret: GITLAB_SECRET,
+    githubSecret: GITHUB_SECRET,
   });
 
   describe("Criptografia e Validação de Assinaturas", () => {
@@ -152,6 +155,83 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
       const result = await engine.handleGitLabEvent(JSON.stringify(payload), "bad_token");
       assert.strictEqual(result.success, false);
       assert.ok(result.message.includes("inválido"));
+    });
+  });
+
+  describe("Processamento de Eventos GitHub", () => {
+    test("deve validar assinatura HMAC-SHA256 (header X-Hub-Signature-256)", () => {
+      const raw = JSON.stringify({ action: "push" });
+      const hash = createHmac("sha256", GITHUB_SECRET).update(raw, "utf8").digest("hex");
+      assert.strictEqual(verifyGitHubSignature(raw, `sha256=${hash}`, GITHUB_SECRET), true);
+      assert.strictEqual(verifyGitHubSignature(raw, "sha256=invalid", GITHUB_SECRET), false);
+    });
+
+    test("deve processar push em kreftamarcio/q1-agent-stack e acionar CODE_AUDIT", async () => {
+      const payload = {
+        ref: "refs/heads/main",
+        after: "a6ef645d25149640ba2780eb9bd825979cac82e2",
+        repository: {
+          id: 1026453327,
+          name: "q1-agent-stack",
+          full_name: "kreftamarcio/q1-agent-stack",
+          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
+          owner: { login: "kreftamarcio", id: 40522582 },
+        },
+        commits: [
+          {
+            id: "a6ef645",
+            message: "fix(canonical): bind webhooks, docs and tests strictly to Q1digital/q1-agent-stack",
+            author: { name: "Marcio Krefta", email: "marcio@localhost" },
+          },
+        ],
+      };
+      const rawBody = JSON.stringify(payload);
+      const hash = createHmac("sha256", GITHUB_SECRET).update(rawBody, "utf8").digest("hex");
+      const result = await engine.handleGitHubEvent(rawBody, `sha256=${hash}`);
+
+      assert.strictEqual(result.success, true);
+      assert.strictEqual(result.action, "CODE_AUDIT");
+      assert.strictEqual(result.projectId, 1026453327);
+      assert.ok(result.message.includes("kreftamarcio/q1-agent-stack"));
+    });
+
+    test("deve processar pull_request em kreftamarcio/q1-agent-stack e acionar TDD_VERIFICATION", async () => {
+      const payload = {
+        action: "opened",
+        repository: {
+          id: 1026453327,
+          name: "q1-agent-stack",
+          full_name: "kreftamarcio/q1-agent-stack",
+          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
+          owner: { login: "kreftamarcio", id: 40522582 },
+        },
+        pull_request: {
+          number: 42,
+          title: "feat: add clickup webhook bridge",
+        },
+      };
+      const rawBody = JSON.stringify(payload);
+      const hash = createHmac("sha256", GITHUB_SECRET).update(rawBody, "utf8").digest("hex");
+      const result = await engine.handleGitHubEvent(rawBody, `sha256=${hash}`);
+
+      assert.strictEqual(result.success, true);
+      assert.strictEqual(result.action, "TDD_VERIFICATION");
+      assert.ok(result.message.includes("Pull Request"));
+    });
+
+    test("deve rejeitar evento do GitHub com assinatura inválida", async () => {
+      const payload = {
+        repository: {
+          id: 1026453327,
+          name: "q1",
+          full_name: "kreftamarcio/q1-agent-stack",
+          html_url: "https://github.com",
+          owner: { login: "kreftamarcio", id: 1 },
+        },
+      };
+      const result = await engine.handleGitHubEvent(JSON.stringify(payload), "sha256=bad_sig");
+      assert.strictEqual(result.success, false);
+      assert.ok(result.message.includes("inválida"));
     });
   });
 });
