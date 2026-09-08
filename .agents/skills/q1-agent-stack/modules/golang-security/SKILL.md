@@ -189,3 +189,9 @@ See `samber/cc-skills-golang@golang-database`, `samber/cc-skills-golang@golang-s
 - [gosec Security Linter](https://github.com/securego/gosec)
 - [govulncheck](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck)
 - [OWASP Go Secure Coding Practices](https://owasp.org/www-project-go-secure-coding-practices-guide/)
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Golang Security**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

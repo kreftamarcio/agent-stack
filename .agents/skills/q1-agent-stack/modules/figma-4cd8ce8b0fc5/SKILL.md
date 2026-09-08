@@ -40,3 +40,9 @@ These rules define how to translate Figma inputs into code for this project and 
 ## References
 - `references/figma-mcp-config.md` — setup, verification, troubleshooting, and link-based usage reminders.
 - `references/figma-tools-and-prompts.md` — tool catalog and prompt patterns for selecting frameworks/components and fetching metadata.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Figma 4Cd8Ce8B0Fc5**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -452,3 +452,9 @@ Ideas to A/B test with expected outcomes
 - **cro**: For the page context around popups
 - **emails**: For what happens after popup conversion
 - **ab-testing**: For testing popup variations
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Popups**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

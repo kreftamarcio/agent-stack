@@ -159,3 +159,9 @@ rm *.heapsnapshot  # if no longer needed
 
 See `examples/react-reconciler-performance-measure-leak.md` for the ink 7
 upgrade leak that caused ~143 MB retention from `PerformanceMeasure` objects.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Memory Leak Debug**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

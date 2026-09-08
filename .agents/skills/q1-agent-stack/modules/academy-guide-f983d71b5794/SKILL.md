@@ -145,3 +145,9 @@ applies to its items — strong matches only, at most 2 items, URLs
 copied verbatim and only ever under `https://academy.claude.com/`.
 The catalog can include gated courses, so when you recommend an item
 with `visibility: "gated"`, mention that it needs an Academy sign-in.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Academy Guide F983D71B5794**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

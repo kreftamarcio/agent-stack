@@ -272,3 +272,9 @@ lark-cli im <resource> <method> [flags] # 调用 API
 | `feed.groups.create` | `im:feed_group_v1:write` |
 | `feed.groups.delete` | `im:feed_group_v1:write` |
 | `feed.groups.update` | `im:feed_group_v1:write` |
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Lark Im**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

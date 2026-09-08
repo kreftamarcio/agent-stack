@@ -926,3 +926,9 @@ central claim from being tested — say why.
 - **Fail loud.** If the environment breaks (build missing, worktree broken),
   write `inconclusive` with the exact error rather than improvising a partial
   verdict that looks complete.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Verify Pr 210E8A45B547**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

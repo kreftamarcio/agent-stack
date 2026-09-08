@@ -265,3 +265,9 @@ message mentions the sheets, use their group names with the association noted on
 
 The skill is complete when the teacher has confirmed they are satisfied with all four Word
 documents (5c).
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **K12 Lesson Differentiation 7B31F4Ccadfb**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

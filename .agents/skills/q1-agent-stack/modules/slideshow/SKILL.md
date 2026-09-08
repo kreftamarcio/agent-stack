@@ -527,3 +527,9 @@ The slideshow lint rule checks:
 - No two main-line slides overlap in time.
 
 Fix all violations before previewing. A composition that fails lint will not parse correctly in the player.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Slideshow**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -76,3 +76,9 @@ git clone git@github.com:heimanba/oss-video-skill.git
 - **技术栈**: Remotion + React + TypeScript + Tailwind CSS
 - **功能**: 自动获取 GitHub 仓库数据，生成带动画的开源项目宣传视频
 - **内部 SKILL 路径**: `{WORKSPACE_DIR}/oss-video-skill/.qoder/skills/oss-video/SKILL.md`
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Oss Styles 9659Ab1A1B24**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

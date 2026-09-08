@@ -135,3 +135,9 @@ Troubleshooting quick hits (401s, agent-create 400s, jq vs control chars, hung s
 - `references/mock-connectors.md` — how to mock a connector that can't be wired yet (outbox / custom-tool patterns) + schemas for typical endpoints
 - `references/overview-template.html` + `references/overview.css` — the agent-overview page to imitate. Copy the CSS once; Write the HTML once at the end of the interview; after that Edit the changed slots only (after launch, after each iteration, at close)
 - `references/build-sheet.example.json` — the build sheet shape
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Launch Your Agent E0C1Ae9B5C7B**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

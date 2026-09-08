@@ -1,5 +1,6 @@
 ---
 name: project-manager
+description: Gestão unificada de projetos, tarefas e quadros kanban no ClickUp e ecossistema de agentes autônomos com sincronização determinística.
 ---
 
 ## Quando Usar (Triggers de Ativação)
@@ -13,7 +14,7 @@ Ative esta habilidade quando houver:
 Gestiona el sistema de proyectos interno basado en JSON. Permite crear tareas, moverlas por el tablero Kanban y sincronizar con Apple Reminders.
 
 ## Ubicación de Datos
-Base de datos: `/Users/fz1/clawd/data/pm/projects.json`
+Base de datos: `data/pm/projects.json`
 
 ## Comandos (Mental Model)
 

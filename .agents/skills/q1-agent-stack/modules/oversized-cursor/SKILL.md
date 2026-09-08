@@ -135,3 +135,9 @@ tl.to(cursorB, { left: "22%", top: "45%", duration: 0.6, ease: "power2.out" }, 0
 - [ ] every click causes something, same-frame
 - [ ] drifts aside during beats it doesn't own; zero idle wobble
 - [ ] exits physically (off-frame or cut-the-curve handoff) — no fade-in-place
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Oversized Cursor**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

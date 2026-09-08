@@ -1016,3 +1016,9 @@ point at real call sites) and a sample of FALSE_POSITIVE rejects (the
   agent-spawn limits; tune up if your runtime allows.
 - **No network**, deliberately. CVE-database enrichment and upstream-fix
   checks would help ranking but break the air-gapped-review property.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Triage**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

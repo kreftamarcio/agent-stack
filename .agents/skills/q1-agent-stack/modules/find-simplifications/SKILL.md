@@ -365,3 +365,9 @@ object each, with an `id`, `status`, `consumers`, and `evidence` field),
 `report.md`, and the run's ledger-append text, and let the caller do every
 network write. Agents in that mode have no GitHub credentials and must not
 push, comment, or open PRs.
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Find Simplifications**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

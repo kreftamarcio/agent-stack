@@ -103,3 +103,9 @@ Replace "think" with alternatives like "consider," "believe," or "evaluate."
 See `references/prompt-snippets.md` for the full text of each snippet to add.
 
 See `references/effort.md` for configuring the effort parameter (only if user requests it).
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Claude Opus 4 5 Migration**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

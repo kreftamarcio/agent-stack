@@ -558,8 +558,10 @@ async function run10xAuthentication() {
   const reportPath = path.join(REPORTS_DIR, "AUTHENTICATION_10X_REPORT.json");
   fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), "utf8");
 
-  // Salvar registro atualizado
+  // Salvar registro atualizado nos dois locais canonicos
   fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registryData, null, 2), "utf8");
+  const AGENTS_REGISTRY_FILE = path.join(REPO_ROOT, ".agents", "skills", "registry.json");
+  fs.writeFileSync(AGENTS_REGISTRY_FILE, JSON.stringify(registryData, null, 2), "utf8");
 
   // Calcular estatísticas por domínio dinamicamente
   const domainStats = new Map<string, { count: number; attempts: number; gates: number; successAttempts: number }>();

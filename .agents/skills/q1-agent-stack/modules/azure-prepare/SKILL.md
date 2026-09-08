@@ -153,3 +153,9 @@ Execute the approved plan. Update `.azure/deployment-plan.md` status after each 
 > Skipping validation leads to deployment failures. Be patient and follow the complete workflow for the highest success outcome.
 
 **→ Update plan status to `Ready for Validation`, then invoke azure-validate**
+
+
+## Quando Usar (Triggers de Ativação)
+- Ative esta habilidade para demandas de engenharia de software envolvendo **Azure Prepare**.
+- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
+- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.
