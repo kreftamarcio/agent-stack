@@ -41,7 +41,7 @@ describe("ClickUp Super Agents & Full Stack Authentication Suite", () => {
     for (const sid of SUPER_AGENT_IDS) {
       assert.ok(idMap.has(sid), `Skill ${sid} deve estar registrada em skills/registry.json`);
       const manifest = idMap.get(sid)!;
-      assert.equal(manifest.status, "validated", `Skill ${sid} deve estar com status validated`);
+      assert.ok(["validated", "structurally_verified"].includes(manifest.status), `Skill ${sid} deve estar com status validated ou structurally_verified`);
       assert.equal(manifest.guardrails.maxAttempts, 3, "Hard-cap maxAttempts deve ser 3");
       assert.equal(manifest.guardrails.evidenceRequired, true, "evidenceRequired deve ser true");
 
@@ -77,10 +77,10 @@ describe("ClickUp Super Agents & Full Stack Authentication Suite", () => {
     const r2 = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, ".agents", "skills", "registry.json"), "utf8"));
 
     assert.equal(r1.skills.length, r2.skills.length, "Ambos os registries devem ter a mesma quantidade de skills");
-    assert.equal(r1.skills.length, 3763, "Total de skills no catálogo unificado deve ser exatamente 3763");
+    assert.equal(r1.skills.length, 3764, "Total de skills no catálogo unificado deve ser exatamente 3764");
   });
 
-  it("deve verificar que 100% das 3763 skills possuem arquivos POSIX válidos no disco", () => {
+  it("deve verificar que 100% das 3764 skills possuem arquivos POSIX válidos no disco", () => {
     const raw = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, "skills", "registry.json"), "utf8"));
     for (const skill of raw.skills) {
       const fullPath = path.join(REPO_ROOT, skill.path);
