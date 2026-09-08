@@ -16,7 +16,7 @@ describe("ClickUp Brain Sync — Schemas & Contratos", () => {
     assert.equal(config.clickupApiKey, "pk_test_12345");
     assert.equal(config.workspaceId, "90182843468");
     assert.equal(config.listId, "1101030000000390");
-    assert.equal(config.maxChunkSize, 7500);
+    assert.equal(config.maxChunkSize, 30000);
     assert.equal(config.dryRun, false);
   });
 
