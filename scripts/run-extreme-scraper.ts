@@ -75,13 +75,68 @@ const GLOBAL_TARGETS: TargetRepoConfig[] = [
       "pydantic",
       "fastapi",
       "supabase",
-      "turborepo",
       "zod",
       "security-audit",
       "prompt-engineering",
       "web-scraper",
       "sql-optimizer",
       "git-guardrails-claude-code",
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────────────
+  // 🏆 COMPOSIO (Anthropic ecosystem) — paths verified via GitHub API
+  // Pattern: {id}/SKILL.md at repo root (not inside /skills/ subdir)
+  // ─────────────────────────────────────────────────────────────────────
+  {
+    repo: "ComposioHQ/awesome-claude-skills",
+    branch: "master",
+    subpathPattern: (id) => `${id}/SKILL.md`,
+    skills: [
+      "changelog-generator",
+      "competitive-ads-extractor",
+      "content-research-writer",
+      "developer-growth-analysis",
+      "domain-name-brainstormer",
+      "file-organizer",
+      "image-enhancer",
+      "invoice-organizer",
+      "langsmith-fetch",
+      "lead-research-assistant",
+      "meeting-insights-analyzer",
+      "skill-share",
+      "tailored-resume-generator",
+      "twitter-algorithm-optimizer",
+      "artifacts-builder",
+      "connect-apps",
+      "connect",
+    ],
+  },
+  // ─────────────────────────────────────────────────────────────────────
+  // 🧠 CONTEXT ENGINEERING — OpenAI/Kimi/Grok context engineering patterns
+  // Verified via GitHub API: skills/{id}/SKILL.md
+  // ─────────────────────────────────────────────────────────────────────
+  {
+    repo: "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    branch: "main",
+    subpathPattern: (id) => `skills/${id}/SKILL.md`,
+    skills: [
+      "advanced-evaluation",
+      "bdi-mental-states",
+      "context-compression",
+      "context-degradation",
+      "context-fundamentals",
+      "context-optimization",
+      "evaluation",
+      "filesystem-context",
+      "harness-engineering",
+      "hosted-agents",
+      "latent-briefing",
+      "long-horizon-prompting",
+      "memory-systems",
+      "multi-agent-patterns",
+      "project-development",
+      "self-improvement-loops",
+      "tool-design",
     ],
   },
 ];

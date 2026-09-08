@@ -18,6 +18,12 @@ metadata:
     - serialization
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Modelagem de dados tipados e validação em python**
+- **Construção de contratos de agentes e esquemas de configuração**
+- **Serialização determinística e parsing robusto de payloads**
+
 # Pydantic
 
 ## Overview

@@ -4,6 +4,12 @@ description: Suite of tools for creating elaborate, multi-component claude.ai HT
 license: Complete terms in LICENSE.txt
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de suite of tools for creating elaborate, multi-component claude**
+- **Tarefas relacionadas a web artifacts builder no ecossistema de agentes**
+- **Aplicação prática de web artifacts builder sob arquitetura de ia**
+
 # Web Artifacts Builder
 
 To build powerful frontend claude.ai artifacts, follow these steps:

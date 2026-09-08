@@ -3,6 +3,12 @@ name: tdd
 description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Ciclo de desenvolvimento orientado a testes (red-green-refactor)**
+- **Escrita de testes unitários e de integração antes do código de produção**
+- **Garantia de regressão zero e cobertura determinística**
+
 # Test-Driven Development
 
 TDD is the red → green loop. This skill is the reference that makes that loop produce tests worth keeping: what a good test is, where tests go, the anti-patterns, and the rules of the loop. Every section applies on every cycle: consult them before and during the loop, not after.

@@ -14,6 +14,11 @@ metadata:
   tags: ["turborepo", "monorepo", "build-system", "caching", "ci-cd"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a turborepo no ecossistema de agentes**
+- **Aplicação prática de turborepo sob arquitetura de ia**
+
 # Turborepo
 
 ## Overview

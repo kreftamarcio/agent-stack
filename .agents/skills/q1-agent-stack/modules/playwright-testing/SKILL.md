@@ -20,6 +20,12 @@ metadata:
     - automation
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Testes end-to-end (e2e) e automação de navegadores headless**
+- **Validação de fluxos de usuário, interfaces web e integrações completas**
+- **Auditoria de acessibilidade e regressão visual automatizada**
+
 # Playwright Testing
 
 ## Overview

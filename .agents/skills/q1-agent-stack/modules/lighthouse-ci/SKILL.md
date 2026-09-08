@@ -18,6 +18,11 @@ metadata:
     - ci
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a lighthouse ci no ecossistema de agentes**
+- **Aplicação prática de lighthouse ci sob arquitetura de ia**
+
 # Lighthouse CI
 
 ## Overview

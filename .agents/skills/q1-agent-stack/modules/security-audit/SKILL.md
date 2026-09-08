@@ -16,6 +16,12 @@ metadata:
   tags: ["security", "owasp", "vulnerabilities", "audit", "secrets"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Auditoria de segurança estática e modelagem de ameaças (stride)**
+- **Detecção de vulnerabilidades, injeções e vazamento de segredos**
+- **Revisão de dependências e superfícies de ataque em software**
+
 # Security Audit
 
 ## Overview

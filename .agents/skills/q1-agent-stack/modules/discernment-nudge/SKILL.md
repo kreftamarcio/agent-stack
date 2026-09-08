@@ -19,6 +19,11 @@ description: >
 license: Complete terms in LICENSE.txt
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a discernment nudge no ecossistema de agentes**
+- **Aplicação prática de discernment nudge sob arquitetura de ia**
+
 # Discernment nudge
 
 ## Why this exists

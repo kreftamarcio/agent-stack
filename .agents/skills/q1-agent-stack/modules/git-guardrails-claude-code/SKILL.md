@@ -16,6 +16,11 @@ metadata:
   agents: [claude-code]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a git guardrails claude code no ecossistema de agentes**
+- **Aplicação prática de git guardrails claude code sob arquitetura de ia**
+
 # Setup Git Guardrails
 
 Sets up a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them.

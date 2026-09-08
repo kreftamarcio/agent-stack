@@ -3,6 +3,12 @@ name: prototype
 description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de build a throwaway prototype to answer a design question**
+- **Tarefas relacionadas a prototype no ecossistema de agentes**
+- **Aplicação prática de prototype sob arquitetura de ia**
+
 # Prototype
 
 A prototype is **throwaway code that answers a question**. The question decides the shape.

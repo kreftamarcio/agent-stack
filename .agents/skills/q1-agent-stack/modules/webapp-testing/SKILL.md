@@ -4,6 +4,12 @@ description: Toolkit for interacting with and testing local web applications usi
 license: Complete terms in LICENSE.txt
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de toolkit for interacting with and testing local web applications using playwright**
+- **Tarefas relacionadas a webapp testing no ecossistema de agentes**
+- **Aplicação prática de webapp testing sob arquitetura de ia**
+
 # Web Application Testing
 
 To test local web applications, write native Python Playwright scripts.

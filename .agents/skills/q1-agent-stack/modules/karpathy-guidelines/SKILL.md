@@ -4,6 +4,12 @@ description: Behavioral guidelines to reduce common LLM coding mistakes. Use whe
 license: MIT
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Necessidade de behavioral guidelines to reduce common llm coding mistakes**
+- **Tarefas relacionadas a karpathy guidelines no ecossistema de agentes**
+- **Aplicação prática de karpathy guidelines sob arquitetura de ia**
+
 # Karpathy Guidelines
 
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.

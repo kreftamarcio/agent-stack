@@ -18,6 +18,11 @@ metadata:
   tags: ["kubernetes", "helm", "containers", "orchestration"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a kubernetes helm no ecossistema de agentes**
+- **Aplicação prática de kubernetes helm sob arquitetura de ia**
+
 # Kubernetes & Helm
 
 ## Overview

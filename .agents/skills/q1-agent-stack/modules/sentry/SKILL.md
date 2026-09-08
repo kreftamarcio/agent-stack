@@ -14,6 +14,11 @@ metadata:
   tags: ["sentry", "error-monitoring", "performance", "observability", "debugging"]
 ---
 
+## Quando Usar (Triggers de Ativação)
+Ative esta habilidade quando houver:
+- **Tarefas relacionadas a sentry no ecossistema de agentes**
+- **Aplicação prática de sentry sob arquitetura de ia**
+
 # Sentry
 
 ## Overview
