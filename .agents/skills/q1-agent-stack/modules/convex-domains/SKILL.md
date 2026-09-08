@@ -1,6 +1,7 @@
 ---
 name: convex-domains
 description: "Point a domain you already own at your Convex app (DNS records, custom-domain attach, auth-origin rebind)."
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/domains.json — do not edit by hand. -->

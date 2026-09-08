@@ -19,6 +19,7 @@ metadata:
     - type-inference
     - parsing
     - forms
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws modelarmor +sanitize-response --help"
+category: "Security & Compliance"
 ---
 
 # modelarmor +sanitize-response

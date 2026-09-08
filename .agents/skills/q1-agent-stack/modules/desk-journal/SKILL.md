@@ -1,6 +1,7 @@
 ---
 name: desk-journal
 description: 'Write, append, or read desk journal entries. The journal is persistent memory — what survives session boundaries. A good entry has: what was done, current state, next step.'
+category: "Documents & Office"
 ---
 
 # Desk Journal

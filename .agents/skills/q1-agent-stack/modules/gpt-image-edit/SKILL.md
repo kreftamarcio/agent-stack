@@ -13,8 +13,9 @@ description: >
   `runcomfy run openai/gpt-image-2/edit` through the local RunComfy CLI.
   Triggers on "gpt image edit", "gpt-image-edit", "chatgpt image edit",
   "edit with gpt image 2", or any explicit ask to edit with this model.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "AI Agents & LLM Engineering"
 ---
 
 # GPT Image Edit — Pro Pack on RunComfy

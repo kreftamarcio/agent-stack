@@ -16,6 +16,7 @@ metadata:
     - python
     - data
     - serialization
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

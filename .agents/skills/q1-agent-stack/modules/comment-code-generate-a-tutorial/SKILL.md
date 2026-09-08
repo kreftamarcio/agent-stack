@@ -1,6 +1,7 @@
 ---
 name: comment-code-generate-a-tutorial
 description: 'Transform this Python script into a polished, beginner-friendly project by refactoring the code, adding clear instructional comments, and generating a complete markdown tutorial.'
+category: "Coding, DevOps & Infra"
 ---
 
 Transform this Python script into a polished, beginner-friendly project by refactoring the code, adding clear instructional comments, and generating a complete markdown tutorial.

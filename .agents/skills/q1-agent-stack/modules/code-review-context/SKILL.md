@@ -1,6 +1,7 @@
 ---
 name: code-review-context
 description: Model visible context
+category: "AI Agents & LLM Engineering"
 ---
 
 Codex maintains a context (history of messages) that is sent to the model in inference requests.

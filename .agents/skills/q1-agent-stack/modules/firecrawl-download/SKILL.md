@@ -5,6 +5,7 @@ description: |
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)
+category: "Coding, DevOps & Infra"
 ---
 
 # firecrawl download (invoked as `firecrawl x download`)

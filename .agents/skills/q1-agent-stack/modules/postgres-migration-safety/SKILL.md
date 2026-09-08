@@ -1,6 +1,7 @@
 ---
 name: postgres-migration-safety
 description: Review PostgreSQL migrations for locks, rewrites, compatibility, data loss, rollout sequencing, and tested recovery before deployment.
+category: "Data, ML & Research"
 ---
 
 # PostgreSQL Migration Safety

@@ -1,6 +1,7 @@
 ---
 name: clickup-sprint-executive-report-writer
 description: Geração automatizada de relatórios executivos de encerramento de sprint, métricas de vazão (cycle time) e DORA no ClickUp.
+category: "Documents & Office"
 ---
 
 # 📊 Q1 Skill: ClickUp Sprint Executive Report Writer

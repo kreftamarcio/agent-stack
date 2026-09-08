@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws admin-reports --help"
+category: "Security & Compliance"
 ---
 
 # admin-reports (reports_v1)

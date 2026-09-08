@@ -1,6 +1,7 @@
 ---
 name: data-lineage-provenance
 description: Capture reproducible source-to-output lineage, code and schema versions, run identity, and evidence for every published dataset.
+category: "Data, ML & Research"
 ---
 
 # Data Lineage and Provenance

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws script --help"
+category: "Security & Compliance"
 ---
 
 # script (v1)

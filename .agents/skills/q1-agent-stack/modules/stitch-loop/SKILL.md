@@ -7,6 +7,7 @@ allowed-tools:
   - "Read"
   - "Write"
   - "Bash"
+category: "Coding, DevOps & Infra"
 ---
 
 # Stitch Build Loop

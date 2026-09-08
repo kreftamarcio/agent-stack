@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws events +subscribe --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # events +subscribe

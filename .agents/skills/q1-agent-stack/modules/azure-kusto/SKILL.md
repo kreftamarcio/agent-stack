@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
+category: "Data, ML & Research"
 ---
 
 # Azure Data Explorer (Kusto) Query & Analytics

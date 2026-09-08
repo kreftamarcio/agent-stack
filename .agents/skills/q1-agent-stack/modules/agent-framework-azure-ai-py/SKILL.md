@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: agent-framework-azure-ai
+category: "Coding, DevOps & Infra"
 ---
 
 # Agent Framework Azure Hosted Agents

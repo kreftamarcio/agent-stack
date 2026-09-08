@@ -20,6 +20,7 @@ metadata:
     - authentication
     - realtime
     - baas
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

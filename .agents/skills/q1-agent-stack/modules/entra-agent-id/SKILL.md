@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.1.1"
+category: "Security & Compliance"
 ---
 
 # Microsoft Entra Agent ID

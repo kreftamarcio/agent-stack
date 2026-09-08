@@ -14,6 +14,7 @@ metadata:
         - gws-chat
         - gws-drive
         - gws-sheets
+category: "AI Agents & LLM Engineering"
 ---
 
 # Team Lead

@@ -14,6 +14,7 @@ description: |
   one-off clips without narration, or editing a finished video.
 argument-hint: "[topic or source files] [duration] [language] [aspect ratio]"
 allowed-tools: Bash
+category: "Coding, DevOps & Infra"
 ---
 
 # Higgsfield Video Explainer

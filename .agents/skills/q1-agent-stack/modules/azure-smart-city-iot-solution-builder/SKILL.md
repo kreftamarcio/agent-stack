@@ -1,6 +1,7 @@
 ---
 name: azure-smart-city-iot-solution-builder
 description: 'Design and plan end-to-end Azure IoT and Smart City solutions: requirements, architecture, security, operations, cost, and a phased delivery plan with concrete implementation artifacts.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Smart City IoT Solution Builder

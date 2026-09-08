@@ -1,7 +1,8 @@
 ---
 name: webmcp-gen
 description: Build and validate experimental WebMCP tools for an existing web page. Use when an agent needs to expose a site's real workflows as page tools, create webmcp.init.js, define deterministic checks, or compare WebMCP with accessibility-tree automation.
-allowed-tools: Bash(agent-browser:*)
+allowed-tools: "Bash(agent-browser:*)"
+category: "Coding, DevOps & Infra"
 ---
 
 # Generate and validate page WebMCP tools

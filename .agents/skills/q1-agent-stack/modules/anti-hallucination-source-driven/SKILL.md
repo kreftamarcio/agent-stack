@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-source-driven
 description: Forces the agent to fetch and cite official documentation before writing any framework-specific code. Use ALWAYS when implementing with Next.js, React, n8n, Supabase, Prisma, or any library. Prevents invented APIs and deprecated patterns.
+category: "Coding, DevOps & Infra"
 ---
 
 # Anti-Hallucination: Source-Driven Implementation

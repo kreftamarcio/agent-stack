@@ -14,6 +14,7 @@ allowed-tools:
   - Grep
   - Task
   - AskUserQuestion
+category: "AI Agents & LLM Engineering"
 ---
 
 # /quickstart

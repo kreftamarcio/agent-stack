@@ -1,6 +1,7 @@
 ---
 name: update-markdown-file-index
 description: 'Update a markdown file section with an index/table of files from a specified folder.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Update Markdown File Index

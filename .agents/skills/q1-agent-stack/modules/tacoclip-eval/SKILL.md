@@ -1,6 +1,7 @@
 ---
 name: tacoclip-eval
 description: Avaliação contínua de fidelidade, medição de taxa livre de alucinações e benchmark de qualidade do clipping de mídia.
+category: "Evals, Testing & Quality"
 ---
 
 # Q1 Skill: TACOCLIP Eval & Benchmark de Integridade

@@ -2,6 +2,7 @@
 name: remotion-saas
 description: Build an app with Remotion
 version: 4.0.522
+category: "Coding, DevOps & Infra"
 ---
 
 One can build apps with Remotion.  

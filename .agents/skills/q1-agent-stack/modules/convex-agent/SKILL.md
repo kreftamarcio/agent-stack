@@ -1,6 +1,7 @@
 ---
 name: convex-agent
 description: "Add an AI agent / RAG backend (@convex-dev/agent) to the Convex app."
+category: "AI Agents & LLM Engineering"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/agent.json — do not edit by hand. -->

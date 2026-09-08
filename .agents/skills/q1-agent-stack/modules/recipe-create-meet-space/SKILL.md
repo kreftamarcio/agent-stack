@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-meet
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Create a Google Meet Conference

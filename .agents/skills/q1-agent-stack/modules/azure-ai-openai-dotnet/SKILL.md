@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.AI.OpenAI
+category: "AI Agents & LLM Engineering"
 ---
 
 # Azure.AI.OpenAI (.NET)

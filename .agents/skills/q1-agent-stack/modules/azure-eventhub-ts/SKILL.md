@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/event-hubs'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Hubs SDK for TypeScript

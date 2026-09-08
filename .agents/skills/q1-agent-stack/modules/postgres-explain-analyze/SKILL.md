@@ -1,6 +1,7 @@
 ---
 name: postgres-explain-analyze
 description: Interpret PostgreSQL execution plans using actual rows, loops, buffers, spills, estimates, and workload context without guessing.
+category: "Data, ML & Research"
 ---
 
 # PostgreSQL EXPLAIN ANALYZE

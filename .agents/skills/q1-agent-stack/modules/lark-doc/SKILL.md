@@ -6,6 +6,7 @@ metadata:
     bins: ["lark-cli"]
     skills: ["lark-shared"]
   cliHelp: "lark-cli docs --help;lark-cli mindnotes --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # docs

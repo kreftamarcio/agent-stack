@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli calendar --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # calendar (v4)

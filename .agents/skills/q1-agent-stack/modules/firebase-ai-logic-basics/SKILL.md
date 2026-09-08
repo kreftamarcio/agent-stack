@@ -4,6 +4,7 @@ description: Official skill for integrating Firebase AI Logic (Gemini API) into 
 version: 1.0.1
 metadata:
   category: AiAndMachineLearning
+category: "AI Agents & LLM Engineering"
 ---
 
 # Firebase AI Logic Basics

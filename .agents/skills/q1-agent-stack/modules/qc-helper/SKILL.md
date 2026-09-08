@@ -8,6 +8,7 @@ allowedTools:
   - grep_search
   - glob
   - read_many_files
+category: "Documents & Office"
 ---
 
 # Qwen Code Helper

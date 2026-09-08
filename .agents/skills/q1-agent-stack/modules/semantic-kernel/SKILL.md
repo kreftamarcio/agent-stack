@@ -1,6 +1,7 @@
 ---
 name: semantic-kernel
 description: 'Create, update, refactor, explain, or review Semantic Kernel solutions using shared guidance plus language-specific references for .NET and Python.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Semantic Kernel

@@ -17,6 +17,7 @@ metadata:
     - rest
     - openapi
     - pydantic
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

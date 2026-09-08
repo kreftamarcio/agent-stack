@@ -1,6 +1,7 @@
 ---
 name: path-types
 description: Choose Rust types for operating system paths across the Codex repository. Use when defining new path-bearing types or explicitly migrating existing ones.
+category: "Coding, DevOps & Infra"
 ---
 
 # Path Types

@@ -1,6 +1,7 @@
 ---
 name: clickup-project-intake-decomposition
 description: Decomposição hierárquica e topológica de briefings e projetos em épicos, tarefas atômicas e critérios de aceitação no ClickUp.
+category: "Documents & Office"
 ---
 
 # 🏗️ Q1 Skill: ClickUp Project Intake & Decomposition

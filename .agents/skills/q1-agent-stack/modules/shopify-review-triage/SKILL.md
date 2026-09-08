@@ -7,6 +7,7 @@ metadata:
   version: '1.0'
   author: 'Shopify App Review Brief - independent, not affiliated with or endorsed by Shopify Inc.'
   source: https://alfredtech2026.github.io/shopify-app-review-brief/guides/shopify-app-review-triage.html
+category: "Product, Growth & Communication"
 ---
 
 # Shopify review triage - public low-star reviews to a P0-P3 brief

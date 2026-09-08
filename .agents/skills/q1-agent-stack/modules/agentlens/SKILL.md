@@ -5,6 +5,7 @@ metadata:
   short-description: Codebase navigation with agentlens
   author: agentlens
   version: "1.0"
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

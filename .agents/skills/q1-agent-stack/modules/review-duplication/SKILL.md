@@ -1,6 +1,7 @@
 ---
 name: review-duplication
 description: Use this skill during code reviews to proactively investigate the codebase for duplicated functionality, reinvented wheels, or failure to reuse existing project best practices and shared utilities.
+category: "Data, ML & Research"
 ---
 
 # Review Duplication

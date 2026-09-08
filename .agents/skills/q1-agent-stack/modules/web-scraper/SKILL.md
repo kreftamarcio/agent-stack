@@ -14,6 +14,7 @@ metadata:
   version: "1.0.0"
   category: automation
   tags: ["scraping", "web", "html", "data-extraction", "beautifulsoup", "etl", "bright-data", "pipeline"]
+category: "Data, ML & Research"
 ---
 
 ## Quando Usar (Triggers de Ativação)

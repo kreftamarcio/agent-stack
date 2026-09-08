@@ -3,6 +3,7 @@ name: expo-dev-client
 description: Framework (OSS). Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.
 version: 1.1.0
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 Use EAS Build to create development clients for testing native code changes on physical devices. Use this for creating custom Expo Go clients for testing branches of your app.

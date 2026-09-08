@@ -13,6 +13,7 @@ metadata:
         - gws-docs
         - gws-sheets
         - gws-gmail
+category: "Data, ML & Research"
 ---
 
 # Researcher

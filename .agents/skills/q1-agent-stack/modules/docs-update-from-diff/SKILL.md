@@ -5,6 +5,7 @@ description: Review local code changes with git diff and update the official
   uncommitted work, sync docs with local changes, update docs after a feature or
   refactor, or when phrases like "git diff", "local changes", "update docs", or
   "official docs" appear.
+category: "Coding, DevOps & Infra"
 ---
 
 # Docs Update From Diff

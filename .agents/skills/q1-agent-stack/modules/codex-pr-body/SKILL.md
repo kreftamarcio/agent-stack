@@ -1,6 +1,7 @@
 ---
 name: codex-pr-body
 description: Update the title and body of one or more pull requests.
+category: "Coding, DevOps & Infra"
 ---
 
 ## Determining the PR(s)

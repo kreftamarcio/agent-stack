@@ -1,6 +1,11 @@
 ---
-name: qdrant-search-quality-diagnosis
-description: "Diagnoses Qdrant search quality issues. Use when someone reports 'results are bad', 'wrong results', 'not relevant results', 'missing matches', 'recall is low', 'approximate search worse than exact', 'which embedding model', or 'quality dropped after quantization'. Also use when search quality degrades without obvious changes."
+name: diagnosis
+description: Diagnoses Qdrant search quality issues. Use when someone reports 'results
+  are bad', 'wrong results', 'not relevant results', 'missing matches', 'recall is
+  low', 'approximate search worse than exact', 'which embedding model', or 'quality
+  dropped after quantization'. Also use when search quality degrades without obvious
+  changes.
+category: Evals, Testing & Quality
 ---
 
 # How to Diagnose Bad Search Quality

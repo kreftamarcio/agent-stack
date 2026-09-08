@@ -5,6 +5,7 @@ description: >
   and a syllabus, and wants to prepare for an exam. Extracts key definitions,
   points, keywords, diagrams, exam-ready sentences, and practice questions
   strictly from the provided material.
+category: "Evals, Testing & Quality"
 ---
 
 # exam-ready

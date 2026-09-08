@@ -6,6 +6,7 @@ authType: none
 tags: "[\"ats\",\"job-postings\",\"api-integration\",\"data-ingestion\",\"applicant-tracking-system\",\"careers-page-scraper\",\"job-board-scraper\",\"job-feed\",\"greenhouse-api\",\"lever-api\",\"ashby-api\",\"workable-api\",\"smartrecruiters-api\",\"workday-integration\",\"bamboohr-api\",\"recruitment-api\",\"job-vacancy-ingestion\",\"no-auth-endpoints\",\"unauthenticated-endpoints\",\"career-site-crawler\",\"job-listing-schema\",\"open-positions-api\"]"
 whenToUse: "When ingesting, normalizing or auditing job postings from company career sites and applicant tracking systems"
 isPinned: false
+category: "Security & Compliance"
 ---
 
 # Public ATS Job Board APIs

@@ -18,6 +18,7 @@ metadata:
     - "Use chain-of-thought prompting for complex reasoning tasks"
     - "Create ReAct agents that reason and act in a loop"
   agents: [claude-code, openai-codex, gemini-cli, cursor]
+category: "AI Agents & LLM Engineering"
 ---
 
 ## Quando Usar (Triggers de Ativação)

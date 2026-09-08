@@ -1,6 +1,7 @@
 ---
 name: csharp-tunit
 description: 'Get best practices for TUnit unit testing, including data-driven tests'
+category: "Coding, DevOps & Infra"
 ---
 
 # TUnit Best Practices

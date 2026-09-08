@@ -1,6 +1,7 @@
 ---
 name: linkedin-inbox
 description: LinkedIn inbox management with scheduled scanning, auto-draft responses following user's communication style, and approval workflows. Use when monitoring LinkedIn messages, drafting replies, managing inbox during off-hours, or setting up morning ping summaries of LinkedIn activity.
+category: "Design, Frontend & Creative"
 ---
 
 ## Quando Usar (Triggers de Ativação)

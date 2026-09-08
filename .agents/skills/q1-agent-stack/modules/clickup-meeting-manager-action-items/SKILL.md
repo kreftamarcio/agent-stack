@@ -1,6 +1,7 @@
 ---
 name: clickup-meeting-manager-action-items
 description: Extração estruturada de itens de ação, donos e prazos a partir de notas de reuniões, Docs e ClickUp Clips.
+category: "Documents & Office"
 ---
 
 # 🎙️ Q1 Skill: ClickUp Meeting Manager & Action Items Extractor

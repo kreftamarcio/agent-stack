@@ -9,6 +9,7 @@ description: >-
   dependency vulnerability scanning in AI coding agents via the GitHub MCP Server, this skill
   references the Advanced Security plugin (`advanced-security@copilot-plugins`). Use this skill
   when an agent needs to scan dependencies for known vulnerabilities before committing.
+category: "Security & Compliance"
 ---
 
 # Dependabot Configuration & Management

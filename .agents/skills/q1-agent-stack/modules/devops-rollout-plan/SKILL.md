@@ -1,6 +1,7 @@
 ---
 name: devops-rollout-plan
 description: 'Generate comprehensive rollout plans with preflight checks, step-by-step deployment, verification signals, rollback procedures, and communication plans for infrastructure and application changes'
+category: "Coding, DevOps & Infra"
 ---
 
 # DevOps Rollout Plan Generator

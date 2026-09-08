@@ -4,6 +4,7 @@ description: >-
   Subagente conversacional dedicado ao atendimento automatizado de DMs do Instagram.
   Gerencia leitura de mensagens, responde respeitando a janela de 24 horas da Meta
   e aplica escalonamento humano para situações críticas.
+category: "Product, Growth & Communication"
 ---
 
 # Instagram Messaging Handler

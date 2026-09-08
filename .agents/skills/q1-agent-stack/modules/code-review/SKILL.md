@@ -1,6 +1,7 @@
 ---
 name: code-review
 description: Run a final code review on a pull request
+category: "AI Agents & LLM Engineering"
 ---
 
 Use subagents to review code using all code-review-* skills other than this orchestrator. One subagent per skill. Pass full skill path to subagents. Use xhigh reasoning.

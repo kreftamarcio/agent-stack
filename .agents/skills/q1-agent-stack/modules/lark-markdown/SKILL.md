@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli markdown --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # markdown (v1)

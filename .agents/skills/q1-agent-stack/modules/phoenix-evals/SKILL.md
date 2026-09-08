@@ -7,6 +7,7 @@ metadata:
   author: oss@arize.com
   version: "1.0.0"
   languages: "Python, TypeScript"
+category: "Coding, DevOps & Infra"
 ---
 
 # Phoenix Evals

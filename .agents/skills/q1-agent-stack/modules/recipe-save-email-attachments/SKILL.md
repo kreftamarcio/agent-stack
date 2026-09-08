@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-gmail
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Save Gmail Attachments to Google Drive

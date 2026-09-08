@@ -4,6 +4,7 @@ description:
   A specialized skill for Gemini CLI that provides high-performance, fail-fast
   monitoring of GitHub Actions workflows and automated local verification of CI
   failures. It handles run discovery automatically—simply provide the branch name.
+category: "Evals, Testing & Quality"
 ---
 
 # CI Replicate & Status

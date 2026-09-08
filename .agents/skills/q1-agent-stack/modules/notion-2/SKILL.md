@@ -1,7 +1,7 @@
 ---
 name: notion-2
 description: Work with Notion pages and databases via the official Notion API.
-homepage: https://developers.notion.com
+homepage: "https://developers.notion.com"
 metadata:
   clawdbot:
     emoji: 🧠
@@ -12,6 +12,7 @@ metadata:
       - id: node
         kind: note
         label: "Requires notion-cli (Node.js) or notion-cli-py (Python). See docs below."
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

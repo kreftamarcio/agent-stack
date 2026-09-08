@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +reply-all --help"
+category: "Security & Compliance"
 ---
 
 # gmail +reply-all

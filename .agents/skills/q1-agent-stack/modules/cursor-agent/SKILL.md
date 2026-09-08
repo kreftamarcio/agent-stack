@@ -3,6 +3,7 @@ name: cursor-agent
 version: 2.1.0
 description: A comprehensive skill for using the Cursor CLI agent for various software engineering tasks (updated for 2026 features, includes tmux automation guide).
 author: Pushpinder Pal Singh
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

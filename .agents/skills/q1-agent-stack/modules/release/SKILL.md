@@ -1,6 +1,7 @@
 ---
 name: release
 description: Execute the release workflow for Kimi Code CLI packages.
+category: "Coding, DevOps & Infra"
 ---
 
 Release process for Kimi Code CLI packages. Tags are pushed without a `v` prefix and follow one of these patterns (matched by `.github/workflows/release-*.yml`):

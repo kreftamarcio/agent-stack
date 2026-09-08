@@ -7,6 +7,7 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_messaging_eventhubs
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Hubs library for Rust

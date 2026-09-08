@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "2.5.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Compute Skill

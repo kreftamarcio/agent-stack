@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.3.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Cost Management Skill

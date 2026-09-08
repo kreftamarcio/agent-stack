@@ -1,8 +1,13 @@
 ---
-name: firebase-data-connect
-description: Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations, writing authorized queries and mutations, configuring real-time data updates, or generating type-safe SDKs. Use when you need a relational database with Firebase, or when the user mentions SQL Connect or Data Connect.
+name: firebase-data-connect-basics
+description: Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends
+  with PostgreSQL securely. Use when designing schemas with tables and relations,
+  writing authorized queries and mutations, configuring real-time data updates, or
+  generating type-safe SDKs. Use when you need a relational database with Firebase,
+  or when the user mentions SQL Connect or Data Connect.
 metadata:
   category: Databases
+category: Data, ML & Research
 ---
 
 # Firebase SQL Connect

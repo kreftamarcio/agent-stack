@@ -4,6 +4,7 @@ description: "EAS service (paid). Check the health of published EAS Update: cras
 version: 1.0.0
 license: MIT
 allowed-tools: "Bash(eas *)"
+category: "Coding, DevOps & Infra"
 ---
 
 # EAS Update Insights

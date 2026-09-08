@@ -1,6 +1,7 @@
 ---
 name: clickup-missing-info-notifier
 description: Auditoria de Definition of Ready (DoR) e notificação automatizada de campos e contextos ausentes em tarefas no ClickUp Brain.
+category: "Documents & Office"
 ---
 
 # 🛡️ Q1 Skill: ClickUp Missing Info Notifier

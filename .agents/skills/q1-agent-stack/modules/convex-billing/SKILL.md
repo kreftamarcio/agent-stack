@@ -1,6 +1,7 @@
 ---
 name: convex-billing
 description: "Add Stripe billing/payments to the Convex app via @convex-dev/stripe (checkout + webhook + gating)."
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/billing.json — do not edit by hand. -->

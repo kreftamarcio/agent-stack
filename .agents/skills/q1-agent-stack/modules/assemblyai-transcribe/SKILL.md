@@ -1,9 +1,10 @@
 ---
 name: assemblyai-transcribe
 description: Transcribe audio/video with AssemblyAI (local upload or URL), plus subtitles + paragraph/sentence exports.
-homepage: https://www.assemblyai.com/docs
+homepage: "https://www.assemblyai.com/docs"
 user-invocable: true
 metadata: {"clawdbot":{"skillKey":"assemblyai","emoji":"🎙️","requires":{"bins":["node"],"env":["ASSEMBLYAI_API_KEY"]},"primaryEnv":"ASSEMBLYAI_API_KEY"}}
+category: "Design, Frontend & Creative"
 ---
 
 # AssemblyAI transcription + exports

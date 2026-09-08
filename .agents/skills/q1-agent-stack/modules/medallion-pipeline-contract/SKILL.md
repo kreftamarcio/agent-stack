@@ -1,6 +1,7 @@
 ---
 name: medallion-pipeline-contract
 description: Design Bronze, Silver, and Gold data layers with explicit trust boundaries, replayability, quality gates, and consumer contracts.
+category: "Design, Frontend & Creative"
 ---
 
 # Medallion Pipeline Contract

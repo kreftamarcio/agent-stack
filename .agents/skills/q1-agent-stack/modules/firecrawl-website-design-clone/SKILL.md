@@ -11,6 +11,7 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests when the workflow runs through the CLI or API.
     required: true
+category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Website Design Clone

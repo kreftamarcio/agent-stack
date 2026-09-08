@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-ml
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Machine Learning SDK v2 for Python

@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-provider-playbook
 description: Anti-Hallucination Provider Playbook — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Anti-Hallucination Provider Playbook

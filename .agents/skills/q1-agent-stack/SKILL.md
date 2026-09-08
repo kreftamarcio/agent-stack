@@ -36,7 +36,7 @@ graph LR
 | `anti-hallucination-source-driven` | anti-hallucination-source-driven | `anti-hallucination` | `validated` |
 | `anti-hallucination-structured-output` | anti-hallucination-structured-output | `anti-hallucination` | `validated` |
 | `behavioral-evals` | behavioral-evals | `quality` | `validated` |
-| `behavioral-evals-b8d69e8c11bd` | behavioral-evals | `agents` | `validated` |
+| `n8n-deterministic-workflow-guard` | n8n-deterministic-workflow-guard | `automation` | `validated` |
 | `better-notion` | better-notion | `distributed` | `validated` |
 | `clickup` | clickup | `integration` | `validated` |
 | `clickup-assignment-recommender` | ClickUp Assignment Recommender | `automation` | `validated` |
@@ -63,7 +63,7 @@ graph LR
 | `distributed-rate-mesh` | distributed-rate-mesh | `distributed` | `validated` |
 | `distributed-saga-resilience` | distributed-saga-resilience | `distributed` | `validated` |
 | `docs-audit-and-refresh` | docs-audit-and-refresh | `security` | `validated` |
-| `docs-audit-and-refresh-917da348264c` | docs-audit-and-refresh | `agents` | `validated` |
+| `formal-verification-state-guard` | formal-verification-state-guard | `security` | `validated` |
 | `domain-modeling` | domain-modeling | `mlops` | `validated` |
 | `env-and-assets-bootstrap` | env-and-assets-bootstrap | `mlops` | `validated` |
 | `eval-harness-golden` | eval-harness-golden | `quality` | `validated` |
@@ -73,14 +73,14 @@ graph LR
 | `extracao-e-auditoria` | extracao-e-auditoria | `automation` | `validated` |
 | `git-notes-memory` | git-notes-memory | `rag` | `validated` |
 | `google-agents-cli-eval` | google-agents-cli-eval | `quality` | `validated` |
-| `google-agents-cli-eval-207e857c9339` | google-agents-cli-eval | `agents` | `validated` |
-| `google-agents-cli-eval-9b45a2f2b98f` | google-agents-cli-eval | `agents` | `validated` |
+| `self-healing-ci-remediation` | self-healing-ci-remediation | `automation` | `validated` |
+| `subagent-driven-development` | subagent-driven-development | `agents` | `validated` |
 | `graph-rag-knowledge-mesh` | graph-rag-knowledge-mesh | `rag` | `validated` |
 | `huggingface-paper-publisher` | huggingface-paper-publisher | `mlops` | `validated` |
 | `jupyter-notebook` | jupyter-notebook | `mlops` | `validated` |
 | `kernel-de-confianca` | kernel-de-confianca | `security` | `validated` |
 | `loop` | loop | `agents` | `validated` |
-| `loop-ccd6b7eaba38` | loop | `agents` | `validated` |
+| `playwright-interactive` | playwright-interactive | `quality` | `validated` |
 | `loop-graph-architecture` | loop-graph-architecture | `agents` | `validated` |
 | `loop-me` | loop-me | `automation` | `validated` |
 | `medallion-pipeline-contract` | medallion-pipeline-contract | `distributed` | `validated` |
@@ -102,7 +102,7 @@ graph LR
 | `spark-performance-review` | spark-performance-review | `distributed` | `validated` |
 | `sql-optimizer` | sql-optimizer | `distributed` | `validated` |
 | `stitch-loop` | stitch-loop | `design` | `validated` |
-| `stitch-loop-d64075bf04b4` | stitch-loop | `agents` | `validated` |
+| `prompt-engineering` | prompt-engineering | `agents` | `validated` |
 | `tacoclip-apuracao` | tacoclip-apuracao | `rag` | `validated` |
 | `tacoclip-eval` | tacoclip-eval | `quality` | `validated` |
 | `web-scraper` | web-scraper | `distributed` | `validated` |

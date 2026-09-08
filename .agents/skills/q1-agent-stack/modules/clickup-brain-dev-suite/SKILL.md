@@ -1,6 +1,7 @@
 ---
 name: clickup-brain-dev-suite
 description: ClickUp Brain Dev Suite — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # ClickUp Brain Dev Suite

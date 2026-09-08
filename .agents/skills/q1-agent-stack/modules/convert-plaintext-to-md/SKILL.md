@@ -1,6 +1,7 @@
 ---
 name: convert-plaintext-to-md
 description: 'Convert a text-based document to markdown following instructions from prompt, or if a documented option is passed, follow the instructions for that option.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Convert Plaintext Documentation to Markdown

@@ -1,6 +1,7 @@
 ---
 name: gen-rust
 description: Sync Rust implementation with Python changes (exclude UI/login) by reviewing recent changes, mapping modules, porting logic, and updating tests.
+category: "Coding, DevOps & Infra"
 ---
 
 # gen-rust

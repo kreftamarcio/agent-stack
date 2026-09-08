@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.Messaging.ServiceBus
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.Messaging.ServiceBus (.NET)

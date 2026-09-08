@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.ApiCenter
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.ApiCenter (.NET)

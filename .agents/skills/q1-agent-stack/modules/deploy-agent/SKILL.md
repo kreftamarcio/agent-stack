@@ -6,6 +6,7 @@ metadata:
     emoji: "🚀"
     requires:
       bins: ["gh", "wrangler", "git"]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

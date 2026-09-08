@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws events --help"
+category: "Security & Compliance"
 ---
 
 # events (v1)

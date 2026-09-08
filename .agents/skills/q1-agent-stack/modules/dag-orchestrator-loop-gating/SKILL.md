@@ -1,6 +1,7 @@
 ---
 name: dag-orchestrator-loop-gating
-description: Ultra Hard Dev Skill: Formal DAG Orchestrator & Loop Gating — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+description: "Ultra Hard Dev Skill: Formal DAG Orchestrator & Loop Gating \u2014 Protocolo can\u00f4nico e formalizado para sistemas multi-agente e automa\u00e7\u00e3o determin\u00edstica."
+category: "Coding, DevOps & Infra"
 ---
 
 # Ultra Hard Dev Skill: Formal DAG Orchestrator & Loop Gating

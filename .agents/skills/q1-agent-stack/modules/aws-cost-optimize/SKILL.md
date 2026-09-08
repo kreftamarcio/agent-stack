@@ -1,6 +1,7 @@
 ---
 name: aws-cost-optimize
 description: 'Analyze AWS resources used in the app (IaC files and/or resources in a target account/region) and optimize costs - creating GitHub issues for identified optimizations.'
+category: "Coding, DevOps & Infra"
 ---
 
 # AWS Cost Optimize

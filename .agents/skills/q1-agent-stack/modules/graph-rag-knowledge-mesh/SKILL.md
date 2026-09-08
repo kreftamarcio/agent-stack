@@ -1,6 +1,7 @@
 ---
 name: graph-rag-knowledge-mesh
 description: Arquitetura de RAG estruturado em grafos, busca híbrida (Dense + Sparse + BM25), reranking cross-encoder, chunking adaptativo e detecção rigorosa de alucinações.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Q1 Skill: Graph RAG & Knowledge Mesh

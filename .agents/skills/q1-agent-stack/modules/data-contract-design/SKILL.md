@@ -1,6 +1,7 @@
 ---
 name: data-contract-design
 description: Define enforceable dataset contracts covering semantics, schema, ownership, quality, freshness, privacy, compatibility, and failure handling.
+category: "Data, ML & Research"
 ---
 
 # Data Contract Design

@@ -1,6 +1,7 @@
 ---
 name: typescript-mcp-server-generator
 description: 'Generate a complete MCP server project in TypeScript using the MCP TypeScript SDK v2 (@modelcontextprotocol/server) with tools, resources, and proper configuration'
+category: "Coding, DevOps & Infra"
 ---
 
 # Generate TypeScript MCP Server

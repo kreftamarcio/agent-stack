@@ -22,6 +22,7 @@ description: |
   higgsfield-game-generation), or TTS.
 argument-hint: "[prompt-or-analysis-request] [--model <name>] [--image|--video <path-or-id>]"
 allowed-tools: Bash
+category: "Design, Frontend & Creative"
 ---
 
 # Higgsfield Generate

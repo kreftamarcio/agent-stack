@@ -17,8 +17,9 @@ description: >
   "create codex pet", "make codex pet", "hatch codex pet", "/hatch
   image", "desktop pet codex", "codex pets", "spritesheet.webp", or any
   explicit ask to build a custom pet for OpenAI Codex.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # Codex Pet — Pro Pack on RunComfy

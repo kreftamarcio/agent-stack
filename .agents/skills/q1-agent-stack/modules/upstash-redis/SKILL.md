@@ -13,6 +13,7 @@ license: MIT
 compatibility: "@upstash/redis 1.x, @upstash/ratelimit 2.x, Node.js 18+ or any runtime with global fetch"
 metadata:
   author: Upstash
+category: "Security & Compliance"
 ---
 
 # Upstash Redis Skill

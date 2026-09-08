@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws keep --help"
+category: "Security & Compliance"
 ---
 
 # keep (v1)

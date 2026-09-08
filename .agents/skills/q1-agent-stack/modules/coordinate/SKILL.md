@@ -3,6 +3,7 @@ name: coordinate
 description: Coordinate a small team of Qwen Code teammates with enforced read-only workers, an optional worktree-pinned writer, shared tasks, peer messages, and existing Agent View tabs. Invoke explicitly with /coordinate.
 argument-hint: '<goal>'
 disable-model-invocation: true
+category: "Coding, DevOps & Infra"
 ---
 
 # Coordinate Qwen Code Teammates

@@ -11,6 +11,7 @@ allowedTools:
   - write_file
   - run_shell_command
   - ask_user_question
+category: "Coding, DevOps & Infra"
 ---
 
 # /batch - Parallel Batch Operations

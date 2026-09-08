@@ -1,6 +1,7 @@
 ---
 name: x-twitter-scraper
 description: 'Build GitHub Copilot workflows with Xquik X API SDKs, REST endpoints, hosted Apify Actor runs, MCP tools, TweetClaw OpenClaw plugin installs, signed webhooks, tweet search, user lookup, follower exports, media actions, and agent automation.'
+category: "Coding, DevOps & Infra"
 ---
 
 # X Twitter Scraper

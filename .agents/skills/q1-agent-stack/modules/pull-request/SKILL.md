@@ -2,6 +2,7 @@
 name: pull-request
 description: Create and submit a GitHub Pull Request.
 type: flow
+category: "Coding, DevOps & Infra"
 ---
 
 ```mermaid

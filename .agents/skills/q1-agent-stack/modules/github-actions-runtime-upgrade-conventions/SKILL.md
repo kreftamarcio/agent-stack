@@ -1,6 +1,7 @@
 ---
 name: github-actions-runtime-upgrade-conventions
 description: 'Upgrade GitHub Actions to supported runtimes by selecting safe action versions, preserving workflow behavior, and validating post-upgrade execution.'
+category: "Documents & Office"
 ---
 
 # GitHub Actions Runtime Upgrade Conventions

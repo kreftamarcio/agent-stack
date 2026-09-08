@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure-rest/ai-document-intelligence'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Document Intelligence REST SDK for TypeScript

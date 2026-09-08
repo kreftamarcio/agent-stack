@@ -1,6 +1,7 @@
 ---
 name: centos-linux-triage
 description: 'Triage and resolve CentOS issues using RHEL-compatible tooling, SELinux-aware practices, and firewalld.'
+category: "Coding, DevOps & Infra"
 ---
 
 # CentOS Linux Triage

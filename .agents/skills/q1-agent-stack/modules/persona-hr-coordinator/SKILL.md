@@ -13,6 +13,7 @@ metadata:
         - gws-calendar
         - gws-drive
         - gws-chat
+category: "AI Agents & LLM Engineering"
 ---
 
 # HR Coordinator

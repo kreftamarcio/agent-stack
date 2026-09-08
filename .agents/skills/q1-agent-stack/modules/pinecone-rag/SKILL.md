@@ -13,6 +13,7 @@ description: >
   or pure keyword search with no semantic component.
 license: Apache-2.0
 compatibility: "pinecone>=6.0.0, Python 3.10+"
+category: "Coding, DevOps & Infra"
 ---
 
 # Pinecone RAG Skill

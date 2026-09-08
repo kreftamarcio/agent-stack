@@ -1,6 +1,7 @@
 ---
 name: clickup-deadline-tracker-sla
 description: Varredura ativa e preditiva de prazos de entrega e escalonamento determinístico de violações de SLA no ClickUp.
+category: "Documents & Office"
 ---
 
 # ⏱️ Q1 Skill: ClickUp Deadline Tracker & SLA Escalator

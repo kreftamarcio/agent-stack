@@ -1,6 +1,7 @@
 ---
 name: gen-changesets
 description: Use when generating changesets in the kimi-code repository — deciding whether to write one, which package to list, the bump level, the wording, and the confirmation workflow.
+category: "Coding, DevOps & Infra"
 ---
 
 # Generate Changesets

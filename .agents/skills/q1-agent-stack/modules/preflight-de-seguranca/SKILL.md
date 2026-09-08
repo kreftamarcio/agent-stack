@@ -1,6 +1,7 @@
 ---
 name: preflight-de-seguranca
 description: Executa modelagem de ameaças (STRIDE), análise de fronteiras de confiança, inspeção de privilégios mínimos e validação fail-closed antes da execução de pipelines ou publicação de artefatos.
+category: "Security & Compliance"
 ---
 
 # Preflight de Segurança (Zero-Trust Security & Threat Modeling Gate)

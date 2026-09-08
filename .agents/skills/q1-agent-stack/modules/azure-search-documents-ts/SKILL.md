@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/search-documents'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Search SDK for TypeScript

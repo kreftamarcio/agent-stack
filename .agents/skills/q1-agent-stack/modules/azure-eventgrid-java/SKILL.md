@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-messaging-eventgrid
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Grid SDK for Java

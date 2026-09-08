@@ -1,6 +1,7 @@
 ---
 name: frontier-agent-operating-principles
 description: Frontier Agent Operating Principles — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # SKILL: frontier-agent-operating-principles

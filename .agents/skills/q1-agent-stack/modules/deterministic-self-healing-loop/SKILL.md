@@ -1,6 +1,7 @@
 ---
 name: deterministic-self-healing-loop
 description: Automated replayable runtime telemetry with AST-level mutation rollback, micro-patching under strict 3-attempt circuit breakers.
+category: "Evals, Testing & Quality"
 ---
 
 # Q1 Frontier Skill: Deterministic Self-Healing Loop

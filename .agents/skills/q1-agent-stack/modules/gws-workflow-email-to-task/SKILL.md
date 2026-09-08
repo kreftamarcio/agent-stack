@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +email-to-task --help"
+category: "Security & Compliance"
 ---
 
 # workflow +email-to-task

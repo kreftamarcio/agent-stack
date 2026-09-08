@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +send --help"
+category: "Security & Compliance"
 ---
 
 # gmail +send

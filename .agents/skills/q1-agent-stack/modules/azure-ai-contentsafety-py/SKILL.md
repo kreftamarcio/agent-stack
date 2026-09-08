@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-contentsafety
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Content Safety SDK for Python

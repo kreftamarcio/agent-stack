@@ -2,6 +2,7 @@
 name: remotion-studio
 description: Preview a Remotion video
 version: 4.0.522
+category: "Coding, DevOps & Infra"
 ---
 
 Execute the following command:

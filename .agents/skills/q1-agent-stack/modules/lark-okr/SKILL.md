@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: [ "lark-cli" ]
   cliHelp: "lark-cli okr --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # okr (v2)

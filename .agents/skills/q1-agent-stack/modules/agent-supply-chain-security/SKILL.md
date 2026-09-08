@@ -1,6 +1,7 @@
 ---
 name: agent-supply-chain-security
 description: Firewall de segurança para supply-chain de IA, verificação de ferramentas MCP, logs de auditoria criptográfica imutáveis e benchmark de robustez adversarial.
+category: "Security & Compliance"
 ---
 
 # Q1 Skill: Agent Supply-Chain Security & Audit Guard

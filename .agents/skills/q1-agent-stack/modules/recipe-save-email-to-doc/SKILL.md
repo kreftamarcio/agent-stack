@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-gmail
         - gws-docs
+category: "Documents & Office"
 ---
 
 # Save a Gmail Message to Google Docs

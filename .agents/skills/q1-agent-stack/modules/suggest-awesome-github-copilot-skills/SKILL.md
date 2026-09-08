@@ -1,6 +1,7 @@
 ---
 name: suggest-awesome-github-copilot-skills
 description: 'Suggest relevant GitHub Copilot skills from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing skills in this repository, and identifying outdated skills that need updates.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Suggest Awesome GitHub Copilot Skills

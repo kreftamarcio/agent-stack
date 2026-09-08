@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-deterministic-gate
 description: The final gate before any "done", commit, PR, or deploy. No LLM judgment substitutes deterministic verification - typecheck, tests, lint, and build must pass, or the failure must be reported verbatim. Use ALWAYS as the last layer, after all other anti-hallucination skills.
+category: "Evals, Testing & Quality"
 ---
 
 # Anti-Hallucination: Deterministic Gate (Layer 7)

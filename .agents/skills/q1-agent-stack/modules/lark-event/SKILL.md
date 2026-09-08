@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli event --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # Lark Events

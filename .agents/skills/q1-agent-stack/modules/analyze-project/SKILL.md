@@ -1,6 +1,7 @@
 ---
 name: analyze-project
 description: Rigor Analyze / Rigor Audit read-only skill for deep learning research repositories. Use when the user wants to read and understand a repository, inspect model structure and training or inference entrypoints, review configs and insertion points, or flag suspicious implementation patterns without modifying code or running heavy jobs. Do not use for active command execution, broad refactoring, speculative code adaptation, or automatic bug fixing.
+category: "AI Agents & LLM Engineering"
 ---
 
 # analyze-project

@@ -3,6 +3,7 @@ name: sub-skill
 description: Discover and reorganize the skill inventory into hierarchical sub-skill bundles. Use when the user asks to review, group, or consolidate skills into a parent bundle.
 disable-model-invocation: true
 has-sub-skill: true
+category: "Coding, DevOps & Infra"
 ---
 
 # Sub-skill

@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/keyvault-secrets'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Key Vault Secrets SDK for TypeScript

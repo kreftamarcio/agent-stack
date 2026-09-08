@@ -11,8 +11,9 @@ description: >
   the local RunComfy CLI. Triggers on "happyhorse", "happy horse",
   "happyhorse 1.0", "happyhorse video", or any explicit ask to generate
   video with this model.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # HappyHorse 1.0 — Pro Pack on RunComfy

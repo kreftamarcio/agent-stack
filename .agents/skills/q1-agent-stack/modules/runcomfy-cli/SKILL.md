@@ -17,8 +17,9 @@ description: >
   (ai-image-generation, ai-video-generation, image-edit, video-edit,
   face-swap, lipsync, image-to-video, image-inpainting, image-outpainting,
   video-extend, controlnet-pose, relight) all dispatch through this CLI.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # RunComfy CLI

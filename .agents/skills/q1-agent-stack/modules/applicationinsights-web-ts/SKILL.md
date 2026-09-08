@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: "@microsoft/applicationinsights-web"
+category: "Coding, DevOps & Infra"
 ---
 
 # Application Insights JavaScript SDK (Web) for TypeScript

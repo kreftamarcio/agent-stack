@@ -1,6 +1,7 @@
 ---
 name: azure-resource-health-diagnose
 description: 'Analyze Azure resource health, diagnose issues from logs and telemetry, and create a remediation plan for identified problems.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Resource Health & Issue Diagnosis

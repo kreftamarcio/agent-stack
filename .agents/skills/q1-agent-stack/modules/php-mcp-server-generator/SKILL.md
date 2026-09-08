@@ -1,6 +1,7 @@
 ---
 name: php-mcp-server-generator
 description: 'Generate a complete PHP Model Context Protocol server project with tools, resources, prompts, and tests using the official PHP SDK'
+category: "Coding, DevOps & Infra"
 ---
 
 # PHP MCP Server Generator

@@ -1,6 +1,7 @@
 ---
 name: mkdocs-translations
 description: 'Generate a language translation for a mkdocs documentation stack.'
+category: "Coding, DevOps & Infra"
 ---
 
 # MkDocs AI Translator

@@ -1,6 +1,7 @@
 ---
 name: typespec-create-api-plugin
 description: 'Generate a TypeSpec API plugin with REST operations, authentication, and Adaptive Cards for Microsoft 365 Copilot'
+category: "Coding, DevOps & Infra"
 ---
 
 # Create TypeSpec API Plugin

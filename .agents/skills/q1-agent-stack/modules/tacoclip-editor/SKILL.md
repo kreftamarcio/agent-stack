@@ -1,6 +1,7 @@
 ---
 name: tacoclip-editor
 description: Curadoria editorial, síntese jornalística, hierarquização de pautas e elaboração de briefings executivos diários.
+category: "Data, ML & Research"
 ---
 
 # Q1 Skill: TACOCLIP Edição & Curação Editorial

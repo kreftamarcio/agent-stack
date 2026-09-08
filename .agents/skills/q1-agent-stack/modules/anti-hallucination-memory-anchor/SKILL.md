@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-memory-anchor
 description: Prevents context drift and goal forgetting during long agent sessions. Pins the current goal, externalizes state, forces re-read every N steps. Use for ANY task that takes more than 10 tool calls.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Anti-Hallucination: Memory Anchoring

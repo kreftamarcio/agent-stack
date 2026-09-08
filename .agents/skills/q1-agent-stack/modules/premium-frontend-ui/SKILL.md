@@ -4,6 +4,7 @@ description: 'A comprehensive guide for GitHub Copilot to craft immersive, high-
 metadata:
   author: 'Utkarsh Patrikar'
   author_url: 'https://github.com/utkarsh232005'
+category: "Design, Frontend & Creative"
 ---
 
 # Immersive Frontend UI Craftsmanship

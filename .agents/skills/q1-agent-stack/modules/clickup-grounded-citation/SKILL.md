@@ -1,6 +1,7 @@
 ---
 name: clickup-grounded-citation
 description: Protocolo de Grounding e Citação Obrigatória de Fontes no ClickUp Brain. Elimina afirmações sem suporte fático sobre tarefas, status, datas e decisões no workspace, exigindo citação literal com TaskID/DocID e classificação rigorosa de FATO, INFERÊNCIA e LACUNA.
+category: "Documents & Office"
 ---
 
 # 🛡️ Q1 Skill: ClickUp Grounded Citation

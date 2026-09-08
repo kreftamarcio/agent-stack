@@ -1,6 +1,7 @@
 ---
 name: convex-cost
 description: "Preview Convex spend — rank functions by bytes/documents-read × call-volume from insights, project each cost driver's growth curve, name the cheapest fix; confirm-cost for paid actions."
+category: "Data, ML & Research"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-cost.json — do not edit by hand. -->

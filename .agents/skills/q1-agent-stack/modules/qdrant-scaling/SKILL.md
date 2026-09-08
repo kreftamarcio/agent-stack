@@ -5,6 +5,7 @@ allowed-tools:
   - Read
   - Grep
   - Glob
+category: "Data, ML & Research"
 ---
 
 # Qdrant Scaling

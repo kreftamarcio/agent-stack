@@ -1,6 +1,7 @@
 ---
 name: review-and-refactor
 description: 'Review and refactor code in your project according to defined instructions'
+category: "Coding, DevOps & Infra"
 ---
 
 ## Role

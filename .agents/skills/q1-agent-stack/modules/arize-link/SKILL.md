@@ -4,6 +4,7 @@ description: Generates deep links to the Arize UI for traces, spans, sessions, d
 metadata:
   author: arize
   version: "1.0"
+category: "Data, ML & Research"
 ---
 
 # Arize Link

@@ -8,6 +8,7 @@ description: >-
   accessibility tree, and logcat. For an iOS simulator use the iOS emulator
   skill; build the APK with Gradle first.
 license: Apache-2.0
+category: "Coding, DevOps & Infra"
 ---
 
 # Orca Emulator (Android)

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws drive +upload --help"
+category: "Security & Compliance"
 ---
 
 # drive +upload

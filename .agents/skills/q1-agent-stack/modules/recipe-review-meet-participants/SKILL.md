@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-meet
+category: "Documents & Office"
 ---
 
 # Review Google Meet Attendance

@@ -1,6 +1,7 @@
 ---
 name: delta-lake-table-design
 description: Design portable Delta Lake tables with explicit keys, schema policy, merge semantics, partitioning evidence, maintenance, and recovery tests.
+category: "Design, Frontend & Creative"
 ---
 
 # Delta Lake Table Design

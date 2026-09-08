@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow --help"
+category: "Security & Compliance"
 ---
 
 # workflow (v1)

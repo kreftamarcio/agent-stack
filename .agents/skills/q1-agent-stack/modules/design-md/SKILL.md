@@ -6,6 +6,7 @@ allowed-tools:
   - "Read"
   - "Write"
   - "web_fetch"
+category: "Coding, DevOps & Infra"
 ---
 
 # Stitch DESIGN.md Skill

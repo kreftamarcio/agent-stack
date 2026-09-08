@@ -20,6 +20,7 @@ metadata:
     - apollo
     - schema
     - resolvers
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

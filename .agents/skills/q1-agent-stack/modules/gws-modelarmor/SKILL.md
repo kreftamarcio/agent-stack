@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws modelarmor --help"
+category: "Security & Compliance"
 ---
 
 # modelarmor (v1)

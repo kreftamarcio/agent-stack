@@ -5,6 +5,7 @@ description: >-
 compatibility: This skill is best used with the Firebase CLI, but does not require it. Firebase CLI can be accessed through `npx -y firebase-tools@latest`.
 metadata:
   category: Databases
+category: "Coding, DevOps & Infra"
 ---
 
 # Cloud Firestore Database and Operations

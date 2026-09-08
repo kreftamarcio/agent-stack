@@ -1,6 +1,7 @@
 ---
 name: cross-model-consensus-judge
 description: Multi-model calibrated jury (Opus 5 / Fable 5.1 / Astra 6 synthesis) using Elo-ranked confidence scoring and pairwise debate arbiter to eliminate single-model hallucinations.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Q1 Frontier Skill: Cross-Model Consensus Judge

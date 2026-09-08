@@ -5,6 +5,7 @@ metadata:
   author: arize
   version: "1.0"
 compatibility: Requires the ax CLI and a configured Arize profile.
+category: "Data, ML & Research"
 ---
 
 # Arize Dataset Skill

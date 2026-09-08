@@ -1,6 +1,7 @@
 ---
 name: mcp-release-qa
 description: 'Verify an MCP server before release by exercising a real protocol session, comparing runtime capabilities with source and documentation, testing failure paths, and recording reproducible evidence. Use when shipping or reviewing an MCP server, tool, resource, prompt, catalog, or install path.'
+category: "Coding, DevOps & Infra"
 ---
 
 # MCP Release QA

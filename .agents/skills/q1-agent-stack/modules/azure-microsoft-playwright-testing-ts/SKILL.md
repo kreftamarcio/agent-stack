@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/playwright'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Playwright Workspaces SDK for TypeScript

@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-identity
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Identity library for Java

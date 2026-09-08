@@ -1,6 +1,7 @@
 ---
 name: continual-learning
 description: Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructure for agents.
+category: "Coding, DevOps & Infra"
 ---
 
 # Continual Learning for AI Coding Agents

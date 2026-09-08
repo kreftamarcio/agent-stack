@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-storage-blob
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Storage Blob SDK for Java

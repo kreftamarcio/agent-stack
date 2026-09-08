@@ -4,6 +4,7 @@ description: Use this skill when the user needs to transform business requiremen
 license: MIT
 metadata:
   author: Tim Hanewich
+category: "Coding, DevOps & Infra"
 ---
 
 # Power Platform Architect Skill

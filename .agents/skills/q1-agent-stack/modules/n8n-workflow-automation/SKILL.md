@@ -1,6 +1,7 @@
 ---
 name: n8n-workflow-automation
 description: Designs and outputs n8n workflow JSON with robust triggers, idempotency, error handling, logging, retries, and human-in-the-loop review queues. Use when you need an auditable automation that won’t silently fail.
+category: "Coding, DevOps & Infra"
 ---
 
 # n8n workflow automation with retries, logging, and review queues

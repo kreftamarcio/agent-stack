@@ -1,6 +1,7 @@
 ---
 name: project-management-skills
 description: A governed project management OS for OpenClaw that applies to user requests involving planning, coordination, memory, or potential conflicts, supports optional project creation with sub-agents, and emphasizes memory-first continuity and high-clarity prompting.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Project Management Skills

@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.1.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # Python on Azure App Service — Code Deploy

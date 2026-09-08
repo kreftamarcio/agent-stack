@@ -16,8 +16,9 @@ description: >
   track", "ElevenLabs Music", "soundtrack", "jingle", "theme music",
   "royalty-free music", "compose", or any explicit ask to generate
   music or a song from a text description.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Coding, DevOps & Infra"
 ---
 
 # ElevenLabs AI Music Generation — Pro Pack on RunComfy

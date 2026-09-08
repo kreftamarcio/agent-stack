@@ -1,6 +1,7 @@
 ---
 name: extracao-e-auditoria
 description: Executa extração estruturada, auditoria técnica, autenticação de evidências, correção terminológica e análise de GitHub e GitLab em Desenvolvimento de Software com IA sob o padrão canônico do ClickUp Brain.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Extração e Auditoria (ClickUp Brain Canonical Skill)

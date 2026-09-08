@@ -1,6 +1,7 @@
 ---
 name: decision-algorithms-founders
 description: Algoritmos de decisão dos fundadores (Elon Musk 5-Step Elimination Algorithm & Sam Altman Compounding Principles) para design de produto, arquitetura de software e governança agêntica.
+category: "Design, Frontend & Creative"
 ---
 
 # Decision Algorithms — Founders (Musk × Altman)

@@ -1,6 +1,7 @@
 ---
 name: clickup-brain-security-gatekeeper
 description: Guardas de menor privilégio, filtragem de dados sensíveis (PII/Tokens) e auditoria criptográfica de acessos ao ClickUp Brain.
+category: "Security & Compliance"
 ---
 
 # 🔒 Q1 Skill: ClickUp Brain Security Gatekeeper

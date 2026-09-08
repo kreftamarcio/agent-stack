@@ -5,6 +5,7 @@ allowed-tools:
   - Read
   - Grep
   - Glob
+category: "Coding, DevOps & Infra"
 ---
 
 # Qdrant Monitoring

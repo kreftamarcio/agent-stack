@@ -11,6 +11,7 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "✍️"
     homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-doc-based-writing
+category: "Documents & Office"
 ---
 
 # GLM-V Document-Based Writing Skill

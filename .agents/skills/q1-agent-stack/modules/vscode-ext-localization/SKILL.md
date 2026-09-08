@@ -1,6 +1,7 @@
 ---
 name: vscode-ext-localization
 description: 'Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices'
+category: "Coding, DevOps & Infra"
 ---
 
 # VS Code extension localization

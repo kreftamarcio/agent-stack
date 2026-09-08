@@ -1,6 +1,7 @@
 ---
-name: code-breaking-changes
+name: code-review-breaking-changes
 description: Breaking changes
+category: Coding, DevOps & Infra
 ---
 
 Search for breaking changes in external integration surfaces:

@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-sheets
+category: "Documents & Office"
 ---
 
 # Compare Two Google Sheets Tabs

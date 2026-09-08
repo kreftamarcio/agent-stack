@@ -3,6 +3,7 @@ name: docs-changelog
 description: >-
   Generates and formats changelog files for a new release based on provided
   version and raw changelog data.
+category: "Coding, DevOps & Infra"
 ---
 
 # Procedure: Updating Changelog for New Releases

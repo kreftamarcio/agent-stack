@@ -1,6 +1,7 @@
 ---
 name: gen-specs-as-issues
 description: 'This workflow guides you through a systematic approach to identify missing features, prioritize them, and create detailed specifications for implementation.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Product Manager Assistant: Feature Identification and Specification

@@ -1,6 +1,7 @@
 ---
 name: create-tldr-page
 description: 'Create a tldr page from documentation URLs and command examples, requiring both URL and command name.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Create TLDR Page

@@ -13,6 +13,7 @@ metadata:
         - gws-calendar
         - gws-sheets
         - gws-drive
+category: "Product, Growth & Communication"
 ---
 
 # Sales Operations

@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-docs
         - gws-gmail
+category: "Documents & Office"
 ---
 
 # Draft a Gmail Message from a Google Doc

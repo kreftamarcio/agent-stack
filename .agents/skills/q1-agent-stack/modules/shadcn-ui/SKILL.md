@@ -8,6 +8,7 @@ allowed-tools:
   - "Write"
   - "Bash"
   - "web_fetch"
+category: "Design, Frontend & Creative"
 ---
 
 # shadcn/ui Component Integration

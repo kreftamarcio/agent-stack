@@ -1,6 +1,7 @@
 ---
 name: bench-read
 description: 'Read artifacts from the shared bench — the workspace where desks leave findings, verdicts, and work products for each other and the operator.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Bench Read

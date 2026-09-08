@@ -1,6 +1,7 @@
 ---
 name: postgres-schema-design
 description: Design or review PostgreSQL schemas with explicit invariants, constraints, ownership, lifecycle, and evidence-based normalization decisions.
+category: "Design, Frontend & Creative"
 ---
 
 # PostgreSQL Schema Design

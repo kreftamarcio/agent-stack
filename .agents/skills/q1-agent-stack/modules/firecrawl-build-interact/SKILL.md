@@ -14,6 +14,7 @@ inputs:
   - name: FIRECRAWL_API_URL
     description: Optional base URL for self-hosted Firecrawl deployments.
     required: false
+category: "Data, ML & Research"
 ---
 
 # Firecrawl Build Interact

@@ -1,6 +1,7 @@
 ---
 name: llm-observability-tracing
 description: Observabilidade e tracing detalhado para sistemas de agentes e LLM com IDs de correlação, métricas e auditoria.
+category: "AI Agents & LLM Engineering"
 ---
 
 # LLM Observability & Tracing

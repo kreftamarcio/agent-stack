@@ -1,6 +1,7 @@
 ---
 name: llm-as-judge-calibrated
 description: LLM-as-Judge Calibrated — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # LLM-as-Judge Calibrated

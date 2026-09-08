@@ -6,6 +6,7 @@ compatibility: 'JavaScript or TypeScript frontend project using Vue 3, Nuxt 3/4,
 metadata:
   source: https://github.com/Simon-He95/markstream-vue
   documentation: https://markstream.simonhe.me/
+category: "Design, Frontend & Creative"
 ---
 
 # Markstream Install

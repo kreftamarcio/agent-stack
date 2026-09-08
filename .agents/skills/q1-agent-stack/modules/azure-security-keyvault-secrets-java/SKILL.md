@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-security-keyvault-secrets
+category: "Security & Compliance"
 ---
 
 # Azure Key Vault Secrets (Java)

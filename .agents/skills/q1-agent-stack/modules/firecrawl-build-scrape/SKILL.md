@@ -16,6 +16,7 @@ inputs:
     required: false
 references:
   - references/freshness-and-liveness.md
+category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build Scrape

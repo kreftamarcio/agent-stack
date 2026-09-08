@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Share a Google Drive Folder with a Team

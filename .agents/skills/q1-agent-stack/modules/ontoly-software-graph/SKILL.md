@@ -1,6 +1,7 @@
 ---
 name: ontoly-software-graph
 description: Use Ontoly's deterministic Software Graph and MCP capabilities for repository architecture, request tracing, dependency analysis, configuration lookup, and impact analysis before falling back to source search.
+category: "Evals, Testing & Quality"
 ---
 
 # Ontoly Software Graph

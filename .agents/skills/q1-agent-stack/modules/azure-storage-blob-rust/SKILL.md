@@ -7,6 +7,7 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_storage_blob
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Blob Storage library for Rust

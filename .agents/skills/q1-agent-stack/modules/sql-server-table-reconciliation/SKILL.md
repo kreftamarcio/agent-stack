@@ -1,6 +1,7 @@
 ---
 name: sql-server-table-reconciliation
 description: "Use when: comparing SQL Server tables across instances, data migration validation, ETL verification, row mismatch detection, schema drift, reconciliation report, production vs staging comparison. Uses mssql-python driver with Apache Arrow for fast columnar data transfer and comparison."
+category: "Data, ML & Research"
 ---
 
 # SQL Server Table Reconciliation

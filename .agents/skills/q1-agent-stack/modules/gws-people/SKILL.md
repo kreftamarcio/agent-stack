@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws people --help"
+category: "Security & Compliance"
 ---
 
 # people (v1)

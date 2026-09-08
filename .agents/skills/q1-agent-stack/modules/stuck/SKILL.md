@@ -5,6 +5,7 @@ argument-hint: '[PID or symptom]'
 allowedTools:
   - run_shell_command
   - read_file
+category: "Coding, DevOps & Infra"
 ---
 
 # /stuck — diagnose frozen/slow Qwen Code sessions

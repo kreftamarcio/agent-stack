@@ -1,6 +1,7 @@
 ---
 name: clickup-duplicate-detector
 description: Identificação semântica e resolução determinística de tarefas redundantes no ClickUp Brain antes de consumirem tempo da equipe.
+category: "Documents & Office"
 ---
 
 # 🤖 Q1 Skill: ClickUp Duplicate Detector

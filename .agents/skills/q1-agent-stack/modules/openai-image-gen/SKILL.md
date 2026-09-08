@@ -1,6 +1,7 @@
 ---
 name: openai-image-gen
 description: Batch-generate images via OpenAI Images API. Random prompt sampler + `index.html` gallery.
+category: "AI Agents & LLM Engineering"
 ---
 
 ## Quando Usar (Triggers de Ativação)

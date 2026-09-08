@@ -14,6 +14,7 @@ metadata:
     - "Add a PreToolUse hook to block dangerous git operations project-wide or globally"
     - "Set up git safety guardrails in Claude Code settings"
   agents: [claude-code]
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

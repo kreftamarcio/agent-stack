@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-sheets
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Log Deal Update to Sheet

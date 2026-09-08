@@ -13,6 +13,7 @@ inputs:
     required: true
 references:
   - references/workflow-authoring.md
+category: "Product, Growth & Communication"
 ---
 
 # Firecrawl Workflows

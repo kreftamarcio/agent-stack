@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-vision-imageanalysis
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Vision Image Analysis SDK for Java

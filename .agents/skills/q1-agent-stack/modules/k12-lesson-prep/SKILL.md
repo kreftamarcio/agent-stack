@@ -10,6 +10,7 @@ description: >
   and not for single-fact lookups a sentence would answer ("what standard is this?", "how long is
   this lesson?").
 license: "Copyright 2026 Anthropic, PBC · Copyright 2026 Learning Commons · SPDX-License-Identifier: Apache-2.0. Complete terms in LICENSE and NOTICE."
+category: "AI Agents & LLM Engineering"
 ---
 
 # K-12 Lesson Preparation

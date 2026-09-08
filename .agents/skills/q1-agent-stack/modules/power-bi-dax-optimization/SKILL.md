@@ -1,6 +1,7 @@
 ---
 name: power-bi-dax-optimization
 description: 'Comprehensive Power BI DAX formula optimization prompt for improving performance, readability, and maintainability of DAX calculations.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Power BI DAX Formula Optimizer

@@ -1,6 +1,7 @@
 ---
 name: migrate-to-codex
 description: Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.
+category: "Documents & Office"
 ---
 
 # Migrate to Codex

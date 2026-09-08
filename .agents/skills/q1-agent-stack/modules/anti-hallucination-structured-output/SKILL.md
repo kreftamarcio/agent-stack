@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-structured-output
 description: Forces validation of every output before it reaches the user or codebase. Every claim must be verifiable, every code must compile, every path must exist. Use for ALL outputs that will be executed or acted upon.
+category: "Coding, DevOps & Infra"
 ---
 
 # Anti-Hallucination: Structured Output Validation

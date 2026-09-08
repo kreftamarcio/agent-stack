@@ -12,6 +12,7 @@ metadata:
       skills:
         - gws-sheets
         - gws-drive
+category: "Documents & Office"
 ---
 
 # Export a Google Sheet as CSV

@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +weekly-digest --help"
+category: "Security & Compliance"
 ---
 
 # workflow +weekly-digest

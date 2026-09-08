@@ -8,6 +8,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-messaging-webpubsubservice
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Web PubSub Service SDK for Python

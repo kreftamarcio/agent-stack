@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.Security.KeyVault.Keys
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.Security.KeyVault.Keys (.NET)

@@ -1,6 +1,7 @@
 ---
 name: contract-boundary-guard
 description: Guardião de Contratos e Fronteiras de I/O em TypeScript, Zod, Next.js e n8n. Impõe o protocolo Expand & Contract para evolução segura de schemas sem quebras silenciosas, exigindo validação de consumidores e planos explícitos de migração.
+category: "Coding, DevOps & Infra"
 ---
 
 # 🛡️ Q1 Skill: Contract Boundary Guard

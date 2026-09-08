@@ -1,6 +1,7 @@
 ---
 name: adversarial-redteam-probe
 description: Autonomous real-time prompt-injection, multi-turn cognitive jailbreak fuzzer, and boundary evasion probe with automated circuit breakers and payload sanitizers.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Q1 Frontier Skill: Adversarial Red-Team Probe

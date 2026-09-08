@@ -1,6 +1,7 @@
 ---
 name: repo-story-time
 description: 'Generate a comprehensive repository summary and narrative story from commit history'
+category: "Data, ML & Research"
 ---
 
 ## Role

@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-calendar
+category: "Documents & Office"
 ---
 
 # Find Free Time Across Calendars

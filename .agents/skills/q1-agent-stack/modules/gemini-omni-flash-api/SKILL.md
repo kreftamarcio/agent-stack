@@ -1,6 +1,7 @@
 ---
 name: gemini-omni-flash-api
 description: Use this skill for generative video editing, text-to-video, image-referenced video generation, first-frame-to-video, first-and-last-frame transitions, and video extensions using Gemini Omni 1.1 Flash (gemini-omni-1.1-flash) via the official google-genai SDK. Includes workflows for pre-processing/optimizing high-resolution or long source videos with ffmpeg, stripping audio for full sound regeneration, and handling turn-by-turn video editing and parallel execution.
+category: "Design, Frontend & Creative"
 ---
 
 # Gemini Omni Flash Skill
@@ -400,51 +401,11 @@ For simple cases where media roles are clear from the prompt, you can bind image
 
 * **`<FIRST_FRAME>`**: use the image as the starting frame of the video, for example: `<FIRST_FRAME> a woman is walking`
 * **`<LAST_FRAME>`**: use the image as the final frame of the video to transition to. Must be used with `<FIRST_FRAME>`, for example: `<FIRST_FRAME> <LAST_FRAME> a woman is walking`
-* **`<IMAGE_REF_N>`**: use the image as a reference, for example: `in the style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (combines style reference from the first image and subject reference from the second image). Image references start from 0.
-* **`<VIDEO_REF_N>`**: use the video as a character or object reference, for example: `the person in <VIDEO_REF_0> is playing the violin`. Video references also start from 0.
+
+---
+
+## 📚 Documentação Estendida e Referências
 
 > [!NOTE]
-> **Reference Video Guidelines**:
-> * **Duration**: Ideal reference videos are **~3 seconds**, though longer videos are fine. Use `prep_video.py --duration 3` if you want to trim longer source files down to reference length.
-> * **Quantity**: Up to **3 reference videos** is ideal, though more can also be used.
-
-The following is an example with 6 reference images:
-
-```
-[0-3s] A studio fashion sequence. Starting with woman <IMAGE_REF_0>, she is holding <IMAGE_REF_1>
-[3-6s] Then we see the man <IMAGE_REF_2> holding <IMAGE_REF_3>
-[6-10s] And finally another woman <IMAGE_REF_4> who is holding <IMAGE_REF_5> while walking.
-```
-
-#### Declaring sources and references
-
-For more complex cases with multiple media inputs and multiple roles, you can use explicit prefix tags paired with natural language instructions. You should declare these sources and references at the start of your prompt.
-
-  * `[# Sources <FIRST_FRAME>@Image1]` will use the first image as the starting frame.
-  * `[# Sources <FIRST_FRAME>@Image1 <LAST_FRAME>@Image2]` will use the first image as the starting frame and the second image as the final frame.
-  * `[# Sources <FIRST_FRAME>@Image1 <LAST_FRAME>@Image1]` will use the first image as both the first frame and the last frame, creating a video that loops.
-  * `[# Sources <FIRST_FRAME>@Image1] [# References <IMAGE_REF_0>@Image2]` will use the first image as the starting frame and the second image as a reference.
-  * `[# Sources <VIDEO_0>@Video1]` will use the video as the primary source video to edit or modify.
-  * `[# Sources <PREVIOUS_VIDEO>@Video1]` will use the video from the previous turn to extend.
-  * `[# References <IMAGE_REF_0>@Image1]` will use the first image as a reference.
-  * `[# References <IMAGE_REF_1>@Image2]` will use the second image as a reference.
-  * `[# References <IMAGE_REF_0>@Image1 <IMAGE_REF_1>@Image2]` will use both images as references.
-  * `[# References <VIDEO_REF_0>@Video1]` will use the first video as a reference.
-  * `[# References <IMAGE_REF_0>@Image1 <VIDEO_REF_0>@Video1]` will use both an image and a video as a reference.
-
-Add guiding instructions at the end of your prompt:
-
-  * For a starting frame: `"Use this image as the starting frame."`
-  * For a looping video via start and end frames: `"Use this image as the first frame and the last frame."`
-  * For reference images: `"Use the given image(s) as references for video generation. The images should not be used as literal initial frames."`
-  * For reference videos: `"Use the given video(s) as references. Do not use them as a source for video editing."`
-
-Some examples of prompts with source and reference declarations:
-
-```
-[# Sources <FIRST_FRAME>@Image1] [# References <IMAGE_REF_0>@Image2] a woman <IMAGE_REF_0> is walking. Use Image1 as the starting frame. Use Image2 as a reference for the video generation.
-```
-
-```
-[# References <IMAGE_REF_0>@Image1 <VIDEO_REF_0>@Video1] The woman in <VIDEO_REF_0> is playing the violin shown in <IMAGE_REF_0>. Use Video1 as a character reference and Image1 as an object reference.
-```
+> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
+> - 📖 [](references/reference_guide.md)

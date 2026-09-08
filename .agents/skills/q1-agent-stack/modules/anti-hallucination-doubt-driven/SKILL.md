@@ -1,6 +1,7 @@
 ---
 name: anti-hallucination-doubt-driven
 description: Subjects every non-trivial decision to a fresh-context adversarial review. The reviewer is biased to DISPROVE, not approve. Use when correctness matters more than speed, in unfamiliar code, or when stakes are high.
+category: "Coding, DevOps & Infra"
 ---
 
 # Anti-Hallucination: Doubt-Driven Development

@@ -5,6 +5,7 @@ description: "日程待办摘要：编排 calendar +agenda 和 task +get-my-task
 metadata:
   requires:
     bins: ["lark-cli"]
+category: "Coding, DevOps & Infra"
 ---
 
 # 日程待办摘要工作流

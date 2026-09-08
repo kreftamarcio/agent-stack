@@ -1,6 +1,7 @@
 ---
 name: cloudflare-one-migrations
 description: Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.
+category: "Security & Compliance"
 ---
 
 # Cloudflare One Migrations

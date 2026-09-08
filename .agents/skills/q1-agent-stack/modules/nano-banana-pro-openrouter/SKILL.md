@@ -9,6 +9,7 @@ metadata:
     env:
       - OPENROUTER_API_KEY
   primaryEnv: OPENROUTER_API_KEY
+category: "AI Agents & LLM Engineering"
 ---
 
 

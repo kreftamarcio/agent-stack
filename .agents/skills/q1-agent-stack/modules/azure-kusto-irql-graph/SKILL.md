@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
+category: "Coding, DevOps & Infra"
 ---
 
 # IRQL Graph Functions -- Query Results to Visualization

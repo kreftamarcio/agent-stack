@@ -2,6 +2,7 @@
 name: para-second-brain
 version: 2.0.1
 description: Organize your agent's knowledge using PARA (Projects, Areas, Resources, Archive) — then make it ALL searchable. The symlink trick enables full semantic search across your entire knowledge base, not just MEMORY.md. Includes session transcript indexing and memory flush protocol. Your agent finally has a real second brain.
+category: "AI Agents & LLM Engineering"
 ---
 
 # PARA Second Brain

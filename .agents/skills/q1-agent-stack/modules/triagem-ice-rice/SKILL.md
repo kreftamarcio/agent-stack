@@ -1,6 +1,7 @@
 ---
 name: triagem-ice-rice
 description: Metodologia formal de priorização de backlog e decisões de produto/engenharia via pontuação quantitativa normalizada ICE (Impact, Confidence, Ease) e RICE (Reach, Impact, Confidence, Effort).
+category: "Product, Growth & Communication"
 ---
 
 # Q1 Skill: Triagem ICE RICE

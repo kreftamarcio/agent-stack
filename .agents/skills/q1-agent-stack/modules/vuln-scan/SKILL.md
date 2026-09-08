@@ -21,6 +21,7 @@ allowed-tools:
   - Bash(wc:*)
   - Bash(head:*)
   - Bash(file:*)
+category: "Security & Compliance"
 ---
 
 # /vuln-scan

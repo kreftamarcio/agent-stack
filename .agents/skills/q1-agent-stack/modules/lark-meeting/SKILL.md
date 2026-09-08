@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli vc --help;lark-cli minutes --help;lark-cli note --help"
+category: "Security & Compliance"
 ---
 
 # lark-meeting

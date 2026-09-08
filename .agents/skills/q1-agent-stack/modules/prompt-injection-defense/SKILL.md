@@ -1,6 +1,7 @@
 ---
 name: prompt-injection-defense
 description: Prompt Injection Defense — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Prompt Injection Defense

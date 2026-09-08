@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws modelarmor +create-template --help"
+category: "Coding, DevOps & Infra"
 ---
 
 # modelarmor +create-template

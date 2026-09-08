@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws sheets +read --help"
+category: "Security & Compliance"
 ---
 
 # sheets +read

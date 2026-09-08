@@ -8,6 +8,7 @@ description: |
   - Verifying auth, session, rate-limiting, and input-validation controls on a network-exposed server
   - Reviewing MCP client code that handles untrusted server responses and session IDs
   - Requests like "review this MCP server for security" or "is my MCP server implementation secure?"
+category: "Coding, DevOps & Infra"
 ---
 
 # MCP Implementation Security Review

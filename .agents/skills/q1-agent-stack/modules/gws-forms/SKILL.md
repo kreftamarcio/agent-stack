@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws forms --help"
+category: "Security & Compliance"
 ---
 
 # forms (v1)

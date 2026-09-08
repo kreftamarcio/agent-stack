@@ -14,8 +14,9 @@ description: >
   through the local RunComfy CLI. Triggers on "video edit", "edit
   video", "restyle video", "swap video background", "motion control",
   "outfit swap video", or any explicit ask to transform a video.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Design, Frontend & Creative"
 ---
 
 # Video Edit — Pro Pack on RunComfy

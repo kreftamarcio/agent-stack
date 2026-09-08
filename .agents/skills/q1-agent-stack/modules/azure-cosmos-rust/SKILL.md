@@ -7,6 +7,7 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_data_cosmos
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Cosmos DB library for Rust

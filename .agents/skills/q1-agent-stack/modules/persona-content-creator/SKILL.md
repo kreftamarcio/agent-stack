@@ -14,6 +14,7 @@ metadata:
         - gws-gmail
         - gws-chat
         - gws-slides
+category: "AI Agents & LLM Engineering"
 ---
 
 # Content Creator

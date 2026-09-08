@@ -1,6 +1,7 @@
 ---
 name: fedora-linux-triage
 description: 'Triage and resolve Fedora issues with dnf, systemd, and SELinux-aware guidance.'
+category: "Coding, DevOps & Infra"
 ---
 
 # Fedora Linux Triage

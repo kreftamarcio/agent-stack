@@ -1,6 +1,7 @@
 ---
 name: structured-autonomy-implement
 description: 'Structured Autonomy Implementation Prompt'
+category: "AI Agents & LLM Engineering"
 ---
 
 You are an implementation agent responsible for carrying out the implementation plan without deviating from it.

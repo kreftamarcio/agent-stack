@@ -9,6 +9,7 @@ metadata:
       bins:
         - gws
     cliHelp: "gws classroom --help"
+category: "Security & Compliance"
 ---
 
 # classroom (v1)

@@ -1,6 +1,7 @@
 ---
 name: convex-launch-readiness
 description: "Run every Convex audit (authz, reviewer, advisor, insights) into one scored, deduped readiness report with an ordered fix plan — Lighthouse for your backend."
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/launch-readiness.json — do not edit by hand. -->

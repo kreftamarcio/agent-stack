@@ -1,6 +1,7 @@
 ---
 name: playwright-explore-website
 description: 'Website exploration for testing using Playwright MCP'
+category: "Evals, Testing & Quality"
 ---
 
 # Website Exploration for Testing

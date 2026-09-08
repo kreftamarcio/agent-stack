@@ -1,6 +1,7 @@
 ---
-name: template-skill
+name: template
 description: Replace with description of the skill and when Claude should use it.
+category: AI Agents & LLM Engineering
 ---
 
 # Insert instructions below

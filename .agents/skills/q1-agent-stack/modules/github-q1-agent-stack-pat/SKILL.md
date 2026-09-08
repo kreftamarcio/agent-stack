@@ -6,6 +6,7 @@ authType: api_key
 tags: "[\"github\",\"q1-agent-stack\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"kreftamarcio\"]"
 whenToUse: "Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios."
 isPinned: false
+category: "AI Agents & LLM Engineering"
 ---
 
 # github-q1-agent-stack-pat

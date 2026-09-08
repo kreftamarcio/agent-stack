@@ -5,6 +5,7 @@ allowed-tools:
   - "Read"
   - "Write"
   - "web_fetch"
+category: "Coding, DevOps & Infra"
 ---
 
 # Stitch SITE.md Skill

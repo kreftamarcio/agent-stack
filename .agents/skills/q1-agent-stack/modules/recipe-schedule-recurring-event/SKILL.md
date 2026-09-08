@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-calendar
+category: "Documents & Office"
 ---
 
 # Schedule a Recurring Meeting

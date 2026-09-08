@@ -2,6 +2,7 @@
 name: better-notion
 description: Full CRUD for Notion pages, databases, and blocks. Create, read, update, delete, search, and query.
 metadata: {"clawdbot":{"emoji":"📝"}}
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

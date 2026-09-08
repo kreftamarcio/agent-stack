@@ -1,6 +1,7 @@
 ---
 name: clickup-customer-update-email-drafter
 description: Consolidação quinzenal de entregas técnicas e redação assistida de comunicados executivos de progresso para clientes.
+category: "Product, Growth & Communication"
 ---
 
 # ✉️ Q1 Skill: ClickUp Customer Update Email Drafter

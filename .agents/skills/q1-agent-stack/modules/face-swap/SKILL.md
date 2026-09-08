@@ -17,8 +17,9 @@ description: >
   star X", "replace the actor in this video", "swap the character in
   the photo", "deepfake video", "ReActor alternative", or any explicit
   ask to substitute one identity for another.
-homepage: https://www.runcomfy.com
+homepage: "https://www.runcomfy.com"
 license: MIT
+category: "Design, Frontend & Creative"
 ---
 
 # Face Swap

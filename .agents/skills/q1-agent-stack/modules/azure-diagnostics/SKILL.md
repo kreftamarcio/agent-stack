@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.6"
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure Diagnostics

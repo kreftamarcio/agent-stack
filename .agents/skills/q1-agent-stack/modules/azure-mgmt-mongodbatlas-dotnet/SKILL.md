@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.MongoDBAtlas
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.MongoDBAtlas SDK

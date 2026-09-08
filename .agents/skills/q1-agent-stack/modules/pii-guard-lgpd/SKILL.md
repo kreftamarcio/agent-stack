@@ -1,6 +1,7 @@
 ---
 name: pii-guard-lgpd
 description: Firewall de privacidade e governança de dados pessoais sob a LGPD para sistemas autônomos com LLM.
+category: "Security & Compliance"
 ---
 
 # PII Guard LGPD

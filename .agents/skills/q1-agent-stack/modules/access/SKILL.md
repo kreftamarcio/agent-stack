@@ -7,6 +7,7 @@ allowed-tools:
   - Write
   - Bash(ls *)
   - Bash(mkdir *)
+category: "Coding, DevOps & Infra"
 ---
 
 # /discord:access — Discord Channel Access Management

@@ -6,6 +6,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/ai-projects'
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Projects SDK for TypeScript

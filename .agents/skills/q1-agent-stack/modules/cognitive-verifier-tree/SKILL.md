@@ -1,6 +1,7 @@
 ---
 name: cognitive-verifier-tree
 description: Neuro-symbolic Tree-of-Thought (ToT) verification with Monte Carlo Tree Search (MCTS) self-consistency, step-level formal proof anchors, and counterexample exploration.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Q1 Frontier Skill: Cognitive Verifier Tree (Neuro-Symbolic MCTS)

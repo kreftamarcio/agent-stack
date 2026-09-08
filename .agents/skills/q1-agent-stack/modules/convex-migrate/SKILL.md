@@ -1,6 +1,7 @@
 ---
 name: convex-migrate
 description: "Migrate schema + backfill data on a deployed Convex app using @convex-dev/migrations."
+category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/migrate.json — do not edit by hand. -->

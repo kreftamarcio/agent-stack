@@ -12,6 +12,7 @@ metadata:
         - gws-gmail
         - gws-drive
         - gws-calendar
+category: "Security & Compliance"
 ---
 
 # IT Administrator

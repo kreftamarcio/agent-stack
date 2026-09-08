@@ -1,6 +1,7 @@
 ---
 name: agentic-coding-workflow
 description: Agentic Coding Workflow — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Agentic Coding Workflow

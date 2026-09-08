@@ -1,6 +1,7 @@
 ---
 name: data-quality-expectations
 description: Turn data quality requirements into executable checks with severity, quarantine, observability, and fail-closed publication decisions.
+category: "Data, ML & Research"
 ---
 
 # Data Quality Expectations

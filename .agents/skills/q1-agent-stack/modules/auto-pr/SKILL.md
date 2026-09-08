@@ -1,6 +1,7 @@
 ---
 name: auto-pr
 description: Automated PR submission assistant, including code review, documentation generation, and PR creation
+category: "Coding, DevOps & Infra"
 ---
 
 # Auto PR - Automated PR Submission Assistant

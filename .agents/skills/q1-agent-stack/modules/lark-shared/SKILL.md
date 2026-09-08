@@ -5,6 +5,7 @@ description: "Use for lark-cli setup/auth tasks: auth login/status/logout, user 
 metadata:
   requires:
     bins: ["lark-cli"]
+category: "Coding, DevOps & Infra"
 ---
 
 # lark-cli 共享规则

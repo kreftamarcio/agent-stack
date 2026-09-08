@@ -7,6 +7,7 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.Playwright
+category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.Playwright (.NET)

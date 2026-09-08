@@ -9,6 +9,7 @@ allowedTools:
   - write_file
   - edit
   - glob
+category: "Coding, DevOps & Infra"
 ---
 
 # Simplify Recent Changes

@@ -1,6 +1,7 @@
 ---
 name: get-focus-mode
 description: Get the current macOS Focus mode
+category: "Coding, DevOps & Infra"
 ---
 
 ## Quando Usar (Triggers de Ativação)

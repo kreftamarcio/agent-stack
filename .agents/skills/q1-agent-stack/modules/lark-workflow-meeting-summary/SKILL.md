@@ -6,6 +6,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
     skills: ["lark-meeting"]
+category: "Coding, DevOps & Infra"
 ---
 
 # 会议纪要汇总工作流

@@ -7,6 +7,7 @@ description: |
   specialized agent expertise, (2) user asks about available agents, (3) starting complex 
   workflows that historically used agents. This skill reduces context window usage by ~95% 
   compared to loading all agents upfront.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Agent Registry

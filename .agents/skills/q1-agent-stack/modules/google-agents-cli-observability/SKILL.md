@@ -18,6 +18,7 @@ metadata:
     bins:
       - agents-cli
     install: "uv tool install google-agents-cli"
+category: "Coding, DevOps & Infra"
 ---
 
 # Observability Guide

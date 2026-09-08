@@ -1,6 +1,7 @@
 ---
 name: review-de-arquitetura
 description: Análise estrutural e arquitetural de grafos de agentes, decomposição de serviços, contratos de interface, topologia de estado, resiliência a falhas e desacoplamento de dependências.
+category: "Data, ML & Research"
 ---
 
 # Review de Arquitetura (Agentic Graph & Architecture Review)

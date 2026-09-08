@@ -12,6 +12,7 @@ metadata:
     emoji: "🎯"
     source: https://github.com/zai-org/GLM-skills/tree/main/skills/glm-master-skill
     homepage: https://github.com/zai-org/GLM-skills/tree/main/skills/glm-master-skill
+category: "Coding, DevOps & Infra"
 ---
 
 # GLM Master Skill (Guide Only) / GLM 技能总览（仅指南）

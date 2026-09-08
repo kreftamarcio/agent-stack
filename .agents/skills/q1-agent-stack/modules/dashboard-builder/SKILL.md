@@ -1,6 +1,7 @@
 ---
 name: dashboard-builder
 description: Build full-stack dashboard applications using React/Next.js + shadcn/ui + Tailwind CSS + Recharts + Express with customizable data sources. Use when creating data visualization dashboards, business intelligence interfaces, monitoring systems, KPI displays, analytics platforms, or any project requiring data visualization with modern UI components and dynamic effects.
+category: "Design, Frontend & Creative"
 ---
 
 # Dashboard Builder

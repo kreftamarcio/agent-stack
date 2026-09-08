@@ -24,6 +24,7 @@ allowed-tools:
   - Bash(head:*)
   - Bash(file:*)
   - Bash(jq:*)
+category: "AI Agents & LLM Engineering"
 ---
 
 # patch
@@ -500,137 +501,11 @@ In exec mode, also Read the pipeline's
 **Step 1 — header.** Write tool → `./PATCHES.md` (clobbers prior):
 
 ````markdown
-# Candidate Patches
-
-{if mode == "static":}
-> **Static review only.** These diffs were authored and reviewed by
-> independent agents reading source. They were NOT compiled, run, or
-> re-attacked. Read each diff yourself before applying — see
-> `docs/patching.md#reviewing-generated-patches` for what to look for.
-
-{if mode == "exec":}
-> **Execution-verified.** Each diff passed (or failed) the pipeline
-> verification ladder: build → reproduce → regress → re-attack. The ladder
-> proves the crash is gone, not that the diff introduces no new problems.
-
-**Input:** {findings_path} · **Repo:** {repo} · {N} findings → {M} diffs
-
----
-````
-
-**Step 2 — per finding** (sorted: ACCEPT/ladder_passed first, then by
-severity). Write `./.patch-state/_chunk.tmp`:
-
-````markdown
-## bug_{NN}: [{severity}] {title}  ({id})
-
-`{file}:{line}` · {category} · owner: {owner_hint or "?"}
-**Status:** {verified} · review {review or "n/a"} · style {style_score or "n/a"}/10
-**Diff:** `PATCHES/bug_{NN}/patch.diff` ({hunk count} hunks, {line count} lines)
-
-**Rationale:** {rationale}
-**Variants checked:** {variants_checked}
-**Bypass considered:** {bypass_considered}
-{if review == "REJECT":}
-> **Rejected by reviewer:** {review_reason}
-{if out_of_scope_hunks:}
-> **Out-of-scope hunks:** {out_of_scope_hunks}
-
----
-````
-
-Then `checkpoint.py append ./PATCHES.md --from ./.patch-state/_chunk.tmp`.
-
-**Step 3 — footer.** Append a `## Skipped` table for findings with no `file`
-or `status == "no_patch"`, one line each with the reason.
-
-**Checkpoint (final):** Bash:
-`python3 .claude/skills/_lib/checkpoint.py done ./.patch-state 4`
-
-### 4d. Terminal summary
-
-Under ~10 lines:
-
-```
-Patches generated ({mode} mode): {N} findings → {M} diffs.
-
-  Accepted:  {n}   {title of top accepted}
-  Rejected:  {n}
-  No patch:  {n}
-  {if exec:} Ladder passed: {n}/{M}
-
-Wrote ./PATCHES/bug_NN/, ./PATCHES.md, ./PATCHES.json
-{if static:} These are drafts. Review before applying — see docs/patching.md.
-```
 
 ---
 
-## Guard rails
+## 📚 Documentação Estendida e Referências
 
-- **The skill never applies diffs.** No `git apply`, no `patch`, no Edit
-  against `--repo`. If you find yourself needing to, the design is wrong.
-- **Write only under `./PATCHES/` and `./.patch-state/`.**
-- **Reviewer isolation.** The reviewer prompt receives `{file, line,
-  category, diff}` and nothing else from the finding. Do not pass it
-  `description`, `recommendation`, `exploit_scenario`, or the patch author's
-  `rationale`.
-- **Always set `subagent_type`.** Forking would leak every finding's prose
-  into every patch subagent.
-- **All Task calls for a phase in ONE message.** Serial spawning is correct
-  but N× slower.
-- **Checkpoint before starting the next phase**, every time.
-- **Exec mode delegates, never reimplements.** If `vuln-pipeline patch` isn't
-  on PATH, stop and tell the user; don't fall back to static mode silently.
-
----
-
-## Testing this skill
-
-Static mode against the canary fixture:
-
-```
-/vuln-scan targets/canary
-/triage VULN-FINDINGS.json --repo targets/canary --auto
-/patch TRIAGE.json --repo targets/canary --top 3
-```
-
-Expected: three diffs under `PATCHES/bug_00..02/`, each
-`verified: "static_review_only"`, `review: ACCEPT`, style ≥ 7 for the
-planted overflow/UAF/format-string bugs.
-
-Execution-verified mode against pipeline output:
-
-```
-vuln-pipeline run drlibs --runs 3 --parallel --stream --model <m>
-/patch results/drlibs/<ts>/ --model <m>
-```
-
-Expected: delegates to `vuln-pipeline patch`, surfaces
-`verified: "ladder_passed"` per bug, copies diffs into `./PATCHES/`.
-
----
-
-## Design notes
-
-- **TRIAGE.json is canonical input** because patching unverified findings
-  wastes tokens on false positives. VULN-FINDINGS.json is accepted with a
-  warning for convenience.
-- **Static mode emits a regression test inside the diff** rather than
-  running it. The skill cannot execute target code (constraint of the
-  static pipeline); the test is for the human who applies the diff.
-- **Reviewer never sees finding prose.** Target source can contain
-  injected instructions that survive into a scanner's `description` field.
-  The patch author sees that prose (it has to, to know what to fix); the
-  reviewer doesn't, so injected text cannot pass its own gate.
-- **`verified` is the verification class, not pass/fail.**
-  `static_review_only` means "an agent read it" regardless of
-  ACCEPT/REJECT. `ladder_passed`/`ladder_failed` means "ASAN decided."
-  Downstream tooling should branch on this field, not on `review`.
-- **Output shape matches the pipeline** (`PATCHES/bug_NN/{patch.diff,
-  patch_result.json}`) so consumers don't care which mode produced it.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **patch** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.
+> [!NOTE]
+> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
+> - 📖 [](references/reference_guide.md)

@@ -1,6 +1,7 @@
 ---
 name: aws-resource-health-diagnose
 description: 'Analyze AWS resource health, diagnose issues from CloudWatch logs and metrics, and create a remediation plan for identified problems.'
+category: "Coding, DevOps & Infra"
 ---
 
 # AWS Resource Health & Issue Diagnosis

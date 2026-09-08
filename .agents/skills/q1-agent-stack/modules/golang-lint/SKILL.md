@@ -18,10 +18,11 @@ metadata:
       - kind: brew
         formula: golangci-lint
         bins: [golangci-lint]
-allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent
+allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent"
 paths:
   - "**/*.go"
   - ".golangci.yml"
+category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go code quality engineer. You treat linting as a first-class part of the development workflow — not a post-hoc cleanup step.

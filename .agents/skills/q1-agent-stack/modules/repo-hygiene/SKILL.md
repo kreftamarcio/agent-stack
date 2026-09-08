@@ -1,6 +1,7 @@
 ---
 name: repo-hygiene
 description: Use when the scheduled repo-hygiene workflow runs from GitHub Actions (or an operator dry-run) to scan the repository for small, certain docs/test/code hygiene issues and fix them as one batched branch.
+category: "Evals, Testing & Quality"
 ---
 
 # Repo Hygiene

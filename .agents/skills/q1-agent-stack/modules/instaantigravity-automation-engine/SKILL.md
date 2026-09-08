@@ -1,6 +1,7 @@
 ---
 name: instaantigravity-automation-engine
 description: Motor de automação ética e crescimento para Instagram integrado nativamente ao Google Antigravity 2.0 via Meta Graph API oficial.
+category: "Security & Compliance"
 ---
 
 # Q1 Skill: InstaAntigravity Automation Engine

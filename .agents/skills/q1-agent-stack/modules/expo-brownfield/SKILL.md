@@ -1,6 +1,7 @@
 ---
 name: expo-brownfield
 description: Framework (OSS). Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or adding Expo to an existing Kotlin/Swift project. Covers both the isolated approach and the integrated approach.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Expo Brownfield

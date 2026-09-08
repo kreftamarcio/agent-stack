@@ -1,6 +1,7 @@
 ---
 name: tool-use-guardrails
 description: Tool-Use Guardrails — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "Coding, DevOps & Infra"
 ---
 
 # Tool-Use Guardrails

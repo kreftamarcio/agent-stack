@@ -1,6 +1,7 @@
 ---
 name: brain-ensemble-maximizer
 description: Brain Ensemble Maximizer — Protocolo canônico e formalizado para sistemas multi-agente e automação determinística.
+category: "AI Agents & LLM Engineering"
 ---
 
 # Brain Ensemble Maximizer

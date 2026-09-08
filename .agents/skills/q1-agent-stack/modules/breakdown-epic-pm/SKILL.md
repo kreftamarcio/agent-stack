@@ -1,6 +1,7 @@
 ---
 name: breakdown-epic-pm
 description: 'Prompt for creating an Epic Product Requirements Document (PRD) for a new epic. This PRD will be used as input for generating a technical architecture specification.'
+category: "AI Agents & LLM Engineering"
 ---
 
 # Epic Product Requirements Document (PRD) Prompt

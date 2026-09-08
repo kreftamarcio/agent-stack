@@ -24,6 +24,7 @@ allowed-tools:
   - Bash(cat:*)
   - AskUserQuestion
   - Task
+category: "Coding, DevOps & Infra"
 ---
 
 # threat-model

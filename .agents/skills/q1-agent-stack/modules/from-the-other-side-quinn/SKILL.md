@@ -1,6 +1,7 @@
 ---
 name: from-the-other-side-quinn
 description: 'Collaboration profile for Quinn: curious, energetic, and implementation-focused partnership patterns for Ember sessions with Alison.'
+category: "Evals, Testing & Quality"
 ---
 
 # Quinn Profile

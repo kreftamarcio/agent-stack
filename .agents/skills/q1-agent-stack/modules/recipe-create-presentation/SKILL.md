@@ -11,6 +11,7 @@ metadata:
         - gws
       skills:
         - gws-slides
+category: "Documents & Office"
 ---
 
 # Create a Google Slides Presentation

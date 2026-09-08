@@ -14,6 +14,7 @@ metadata:
         - gws-drive
         - gws-chat
         - gws-sheets
+category: "AI Agents & LLM Engineering"
 ---
 
 # Event Coordinator

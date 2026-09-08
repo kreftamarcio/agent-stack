@@ -6,6 +6,7 @@ authType: api_key
 tags: "[\"database-migration\",\"expand-and-contract\",\"backfill\",\"rollback\",\"zero-downtime\"]"
 whenToUse: "Ao planejar, revisar ou auditar mudança de esquema de banco em projeto do usuário, ou ao propor skill que atenda a lacuna G3"
 isPinned: false
+category: "Data, ML & Research"
 ---
 
 # Zero-Downtime Database Migration: Expand and Contract

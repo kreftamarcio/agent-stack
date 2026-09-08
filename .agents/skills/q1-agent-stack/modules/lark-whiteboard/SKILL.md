@@ -8,6 +8,7 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli whiteboard --help"
+category: "Coding, DevOps & Infra"
 ---
 
 > [!IMPORTANT]

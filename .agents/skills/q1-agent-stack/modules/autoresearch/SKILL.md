@@ -6,6 +6,7 @@ compatibility: Requires git. The project must be a git repository. Requires term
 metadata:
   author: luiscantero
   inspired-by: https://github.com/karpathy/autoresearch
+category: "Coding, DevOps & Infra"
 ---
 
 # Autoresearch: Autonomous Iterative Experimentation

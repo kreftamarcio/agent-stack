@@ -1,6 +1,7 @@
 ---
 name: gen-changelog
 description: Generate changelog entries for code changes.
+category: "Coding, DevOps & Infra"
 ---
 
 Generate changelog entries for changes on the current branch relative to `main`, then sync to the docs site.

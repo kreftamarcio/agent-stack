@@ -5,6 +5,7 @@ user-invocable: true
 allowed-tools:
   - Read
   - Bash(ls *)
+category: "Coding, DevOps & Infra"
 ---
 
 # /imessage:configure — iMessage Channel Setup

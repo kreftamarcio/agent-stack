@@ -1,6 +1,7 @@
 ---
 name: notion-api
 description: Generic Notion API CLI (Node) for search, querying data sources (databases), and creating pages. Configure with NOTION_KEY (or ~/.config/notion/api_key).
+category: "Security & Compliance"
 ---
 
 ## Quando Usar (Triggers de Ativação)
