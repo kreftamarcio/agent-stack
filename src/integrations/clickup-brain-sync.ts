@@ -169,6 +169,15 @@ export class ClickUpBrainSyncEngine {
       }
       content += `\n---\n\n`;
 
+      content += `## ⚡ CALIBRAÇÃO DEFINITIVA: CLAUDE OPUS 5, GPT-6 ASTRA & GEMINI 3.8 FLASH\n\n`;
+      content += `> Documento de Calibração Canônica: [Doc 2kzn1z2c-3278 / Page 2kzn1z2c-2198](https://app.clickup.com/90182843468/docs/2kzn1z2c-3278/2kzn1z2c-2198)\n\n`;
+      content += `| Modelo | Invocação | Task Canônica | Foco Operacional |\n`;
+      content += `|---|---|---|---|\n`;
+      content += `| **Claude Opus 5** | \`/opus5-calibrate\` | [\`z9c630k3qk\`](https://app.clickup.com/t/z9c630k3qk) | Mitigação de over-verification, runner factual, ancoragem POSIX |\n`;
+      content += `| **GPT-6 Astra** | \`/astra-calibrate\` | [\`z9c630k3qm\`](https://app.clickup.com/t/z9c630k3qm) | Lógica explícita, delimitação XML, reasoning causal de limites |\n`;
+      content += `| **Gemini 3.8 Flash** | \`/flash-calibrate\` | [\`z9c630k3qn\`](https://app.clickup.com/t/z9c630k3qn) | Few-shot idêntico, alta velocidade multimodal, esquemas Zod estritos |\n\n`;
+      content += `---\n\n`;
+
       content += `## 🤖 SUPER AGENTS & INTEGRAÇÕES ATIVAS\n\n`;
       content += `| ID | Nome | Domínio | Status |\n|---|---|---|---|\n`;
 
