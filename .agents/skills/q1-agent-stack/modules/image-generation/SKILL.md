@@ -1,11 +1,24 @@
 ---
-name: image-generation
-description: Image generation skill based on Alibaba Cloud DashScope, supporting the creation of high-quality hand-drawn or standard images from user descriptions.
-version: 1.0.0
-license: MIT
-category: "Coding, DevOps & Infra"
+name: "image-generation"
+description: "Image generation skill based on Alibaba Cloud DashScope, supporting the creation of high-quality hand-drawn or standard images from user descriptions."
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# image-generation
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Image Generation Skill
 
 This skill allows agents to automatically generate high-quality images (defaulting to hand-drawn style) based on user intent.
@@ -57,9 +70,3 @@ After the script completes, it will generate the following files in the current 
 ```bash
 node skills/image-generate/scripts/generate_image.js "A detailed hand-drawn architectural diagram of an AI coding assistant, showing the interaction between the user, the IDE, and the LLM, technical sketch style, clean lines, white background."
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **image-generation-29868142b0ae** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo qwen-code-examples.
-- Consulta a padrões canônicos de implementação e boas práticas.

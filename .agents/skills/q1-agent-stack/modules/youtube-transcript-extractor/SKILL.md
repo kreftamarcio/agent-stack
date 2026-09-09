@@ -1,10 +1,24 @@
 ---
-name: youtube-transcript-extractor
-description: Extracts timestamped transcripts from YouTube videos for translation,
-  summarization, and content creation.
-category: Coding, DevOps & Infra
+name: "YouTube Transcript Extractor"
+description: "Extracts timestamped transcripts from YouTube videos for translation, summarization, and content creation."
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# YouTube Transcript Extractor
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # YouTube Transcript Extractor
 
 ## What You Get
@@ -49,9 +63,3 @@ python skills/youtube-transcript-extractor/scripts/get_youtube_transcript.py "ht
 ## Step 4: Convert Transcript to Reader-Friendly Markdown
 
 Output `youtube_transcript_{video_id}.md`. Note: Ensure the content is not altered or truncated.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **youtube-transcript-extractor-3e0f360553cd** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo qwen-code-examples.
-- Consulta a padrões canônicos de implementação e boas práticas.

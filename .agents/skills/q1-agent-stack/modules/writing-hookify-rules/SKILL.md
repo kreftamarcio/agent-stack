@@ -1,12 +1,24 @@
 ---
-name: writing-hookify-rules
-description: This skill should be used when the user asks to "create a hookify rule",
-  "write a hook rule", "configure hookify", "add a hookify rule", or needs guidance
-  on hookify rule syntax and patterns.
-version: 0.1.0
-category: AI Agents & LLM Engineering
+name: "writing-hookify-rules"
+description: "This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add a hookify rule", or needs guidance on hookify rule syntax and patterns."
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# writing-hookify-rules
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Writing Hookify Rules
 
 ## Overview
@@ -375,9 +387,3 @@ Warning message
 
 **Operators:**
 - `regex_match`, `contains`, `equals`, `not_contains`, `starts_with`, `ends_with`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Writing Hookify Rules C691F8E58784**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.
