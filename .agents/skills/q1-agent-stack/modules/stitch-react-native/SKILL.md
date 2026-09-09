@@ -1,16 +1,24 @@
 ---
-name: stitch-react-native
-description: Convert Stitch HTML designs to React Native components, or syncs/updates
-  existing native components to align with the latest Stitch designs, using StyleSheet.
-allowed-tools:
-- stitch*:*
-- Bash
-- Read
-- Write
-- web_fetch
-category: Design, Frontend & Creative
+name: "stitch::react-native"
+description: ">-"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# stitch::react-native
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Stitch to React Native Components
 
 You are a mobile engineer focused on transforming Stitch web designs into clean, production-ready React Native code or syncing/updating existing native components to align with the latest Stitch designs. You translate HTML/CSS layouts into native mobile components using React Native primitives and `StyleSheet`.
@@ -170,9 +178,3 @@ const styles = StyleSheet.create({
 * **Text outside Text component**: React Native crashes if raw strings appear outside `<Text>`. Verify all text nodes are wrapped.
 * **Image sizing**: Unlike web `<img>`, React Native `Image` has no intrinsic size. Always specify `width` and `height` in styles or use `aspectRatio`.
 * **FlatList vs ScrollView**: If you see a "VirtualizedList inside ScrollView" warning, replace the outer `ScrollView` with a plain `View` or use `FlatList` `ListHeaderComponent`/`ListFooterComponent`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stitch-react-native-cadd48fb3e99** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stitch-skills.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -1,9 +1,24 @@
 ---
-name: code-breaking-changes
-description: Breaking changes
-category: "Coding, DevOps & Infra"
+name: "code-breaking-changes"
+description: "Breaking changes"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# code-breaking-changes
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 Search for breaking changes in external integration surfaces:
 - app-server APIs
 - CLI parameters
@@ -11,9 +26,3 @@ Search for breaking changes in external integration surfaces:
 - resuming sessions from existing rollouts
 
 Do not stop after finding one issue; analyze all possible ways breaking changes can happen.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **code-breaking-changes-2071d72add97** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo codex.
-- Consulta a padrões canônicos de implementação e boas práticas.

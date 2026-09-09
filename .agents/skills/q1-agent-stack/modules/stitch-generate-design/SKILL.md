@@ -1,18 +1,24 @@
 ---
-name: stitch-generate-design
-description: Generate new screens from text prompts or images, edit existing screens
-  with prompts and design system tokens, and generate design variants using Stitch
-  MCP. Includes prompt enhancement pipeline, design mappings, professional UI/UX terminology,
-  design tokens and theme system capabilities.
-allowed-tools:
-- stitch*:*
-- Bash
-- Read
-- Write
-- web_fetch
-category: Design, Frontend & Creative
+name: "stitch::generate-design"
+description: ">-"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# stitch::generate-design
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Generate Design
 
 Create new design screens from text descriptions, images, or mockups, edit
@@ -337,9 +343,3 @@ Download the variant HTML and screenshot urls from `outputComponents` to the
   understands best.
 - [Enhanced Prompt Example](examples/enhanced-prompt.md) — Before/after prompt
   enhancement.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stitch-generate-design-0e43c265889b** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stitch-skills.
-- Consulta a padrões canônicos de implementação e boas práticas.

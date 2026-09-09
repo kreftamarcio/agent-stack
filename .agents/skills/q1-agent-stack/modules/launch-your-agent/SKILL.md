@@ -1,11 +1,24 @@
 ---
-name: launch-your-agent
-description: "Help a technical founder build whatever they want on Claude Managed Agents \u2014 an internal worker, a piece of their product, a customer-facing agent. Find out what they want to build, scope a v0, launch it in their account, grade it, iterate, and (if it should run on a clock) put it on a scheduled deployment, with everything bigger laid out as v1/v2. Use when a founder says \"launch my agent\", \"/launch-your-agent\", \"build me a managed agent\", or wants to build something on CMA. Keywords: managed agents, CMA, founder, launch, scheduled deployment, outcome rubric."
-version: 0.3.0
-dependencies: ANTHROPIC_API_KEY (their own account) from the launch step onward. `ant` CLI optional — curl forms included for everything.
-category: "AI Agents & LLM Engineering"
+name: "launch-your-agent"
+description: "Help a technical founder build whatever they want on Claude Managed Agents — an internal worker, a piece of their product, a customer-facing agent. Find out what they want to build, scope a v0, launch it in their account, grade it, iterate,"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# launch-your-agent
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 <!-- Copyright 2026 Anthropic PBC -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
@@ -81,10 +94,58 @@ Get the nod via AskUserQuestion (looks right / tweak something), then emit the f
 
 The brief, the files, and the overview page tell the same story — same emojis, same plain names — and to the founder this is "the plan" or "your agent's folder", never "the build kit".
 
+## Phase 2 — Stage, then launch
+
+**Stage everything first — no waiting.** Before the key is even mentioned: validate every JSON payload parses, write `LAUNCH.md` and the launch sequence, syntax-check the scripts, create `.gitignore`. The launch sequence is **step-by-step and resumable**: one API call per step, each step reads `IDS.env` first and skips objects that already exist, and appends new IDs immediately. Parse API responses with `python3 -c "import json,sys; ..."` (`strict=False`), not `jq` — session payloads embed the system prompt with control characters that break jq.
+
+**Then the one ask — make the key step as close to zero-effort as possible:**
+1. First check whether `ANTHROPIC_API_KEY` is already available in the shell environment (`echo ${ANTHROPIC_API_KEY:+set}`). If it is, skip the ask entirely — copy it into `my-agent/.env` (chmod 600) yourself without ever printing it, and just confirm which workspace the key belongs to.
+2. Otherwise, pre-create `my-agent/.env` yourself **with the Write tool** (content: a single `ANTHROPIC_API_KEY=` placeholder line — a Bash `> .env` redirect is typically permission-blocked by the harness), then `chmod 600` it, and give them one small table (step · where · what to do): create the key at platform.claude.com → API keys (**note which workspace** — the Console only shows that workspace's agents/deployments), then either paste it into the file (show the **absolute path** — their terminal's working directory isn't yours; offer `open -t "<abs path>/.env"` on macOS or `$EDITOR`) or `export ANTHROPIC_API_KEY=…` in their own terminal and tell you it's set — whichever is quicker for them. The key never goes into the chat.
+3. One sentence that a launch runs in their real account and costs cents per run; the `max_iterations: 3` bound caps each run. No narration of what comes after — just go when the key lands.
+
+Launch (each call's exact shape: `references/cma-api.md`), sourcing `.env`:
+model pick (`GET /v1/models`, newest Opus-class by default; Sonnet when speed/cost matters more for the use case) → environment → agent → **save AGENT_ID, AGENT_VERSION, ENV_ID to `IDS.env`** → session → kickoff with the **outcome event** (task from `first_prompt.txt`, rubric from `outcome.md`, `max_iterations: 3`).
+
+Mark the launch checkpoint in the standard scannable form, one line per primitive (`✅ 📦 environment env_…` / `✅ 🤖 agent agent_… (v1, model)` / `✅ ▶️ run started sesn_…`), and give them the Console link for their workspace (platform.claude.com → Claude Managed Agents → Sessions) so they can watch it live there too. From the moment the model is picked, use the **full model slug** (e.g. `claude-opus-4-8`) everywhere it appears — checkpoints, the overview page, the recap — never just "Opus-class".
+
+Watch it together: stream or poll, narrating tool calls. Run the first poll iteration in the foreground and confirm it parses before backgrounding the loop — a silently-failing poller wastes ten minutes. On duration, only say what you can stand behind ("usually a few minutes — I'll tell you the moment it finishes") rather than quoting a number you haven't verified. While it cooks: Edit `agent-overview.html` in place — swap the `statepill` to live ("● Launched"), fill the top-bar stat cells (model slug + live IDs as Console deep links), append the new row to the run-log `<tbody>` — flesh out NEXT-DIRECTIONS, seed the memory store if planned.
+
+## Phase 3 — Grade, iterate, eval
+
+When the run finishes:
+1. Read the **grader's verdict first** (`outcome_evaluations[].result` + explanation) — that moment lands.
+2. Fetch the outputs (Files API, `scope_id=$SESSION_ID`) and grade them together against `outcome.md` *and* the known-good answer for eval case 1. Present the grading as a table (criterion | verdict | evidence), and read the output yourself — don't just relay the grader.
+3. Decide the next move with AskUserQuestion (sharpen and re-run, move to scheduling, or both), then change **one thing**:
+   - Sharper rubric → edit `outcome.md`, new session, re-kickoff (no version bump).
+   - Instructions / tool / skill change → agent update (same ID, pass current `version`, bump it after).
+   - Tighter task → edit `first_prompt.txt`, re-kickoff.
+4. Once a version passes, fire the held-back eval cases against it (`evals/run-evals.sh`: one session per case, same pinned agent version, collect verdicts + usage into `evals/results-v<N>.json`) — kick them off as background tasks in parallel and keep talking while they run. An imperfect first run is the expected outcome — the iteration is the skill they're learning.
+5. **No golden set?** Save the verified output of the winning run as `evals/case-01/expected.md` now — that's the regression baseline for the next agent version.
+
+## Phase 4 — Make it run without them
+
+- **Recurring task →** create the **scheduled deployment** (cron + timezone + the kickoff as `initial_events`, plus any vault/memory resources) — but only when the agent's job actually repeats on a clock; don't schedule a one-off or event-driven agent just to have a finale. **Before sending it, re-read the kickoff for literal dates** — the deployment fires every run with the same `initial_events`, so the task text must say "today" / "as of this run", never a hard-coded date. Read back `upcoming_runs_at` to confirm, then trigger a **manual run** (explicit `-X POST`) so they see it fire before trusting the cron. Save DEPLOYMENT_ID and give them the Console deployments link for the key's workspace.
+- **Event-driven →** show the one curl their backend needs (create session + kickoff, or `deployments/:id/run`); it goes in NEXT-DIRECTIONS with their trigger named.
+- **On-demand →** `LAUNCH.md` already is the interface; make sure it re-runs cleanly from a fresh terminal.
+
+Close out by finalizing `NEXT-DIRECTIONS.md` (every deferred item as *what / why / how*, slotted into v1, v2, …, including "re-run `evals/` before promoting any new agent version to the deployment"), then **invoke the `/wrap-up` skill** — it owns the closing checklist: refresh and open the overview page, the primitives recap table, the run log, 1–2 extensions tailored to their use case, and the hygiene sweep (sessions archived, key only in `.env`, no literal dates in the deployment, eval case 1 saved). When the founder says "wrap up" / "close it out" at any later point, the same skill applies.
+
 ---
 
-## 📚 Documentação Estendida e Referências
+## Fallbacks (move down one rung after two failures on a step; tell them in one sentence)
 
-> [!NOTE]
-> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
-> - 📖 [](references/reference_guide.md)
+1. Re-check the call against the live public docs; fix, retry once.
+2. Same step in the Console UI (their account).
+3. Drop to the closest archetype config (`references/examples-bank.md`) — known-good shapes.
+4. CMA unreachable entirely → build the same design as a local Claude Code workflow + CLAUDE.md so they still leave with a working assistant; `LAUNCH.md` becomes Next direction #1. Say honestly that this rung isn't a managed agent.
+
+Troubleshooting quick hits (401s, agent-create 400s, jq vs control chars, hung streams, `requires_action`, version conflicts, "can't see it in the Console"): bottom of `references/cma-api.md`.
+
+## References
+
+- `references/interview.md` — the interview → primitive mapping, defaults, build-kit contents, end-to-end sequencing
+- `references/cma-api.md` — verified curl/`ant` shapes for every call this skill makes
+- `references/examples-bank.md` — archetypes to offer, official cookbooks to lift patterns from, production proof points
+- `references/mock-connectors.md` — how to mock a connector that can't be wired yet (outbox / custom-tool patterns) + schemas for typical endpoints
+- `references/overview-template.html` + `references/overview.css` — the agent-overview page to imitate. Copy the CSS once; Write the HTML once at the end of the interview; after that Edit the changed slots only (after launch, after each iteration, at close)
+- `references/build-sheet.example.json` — the build sheet shape

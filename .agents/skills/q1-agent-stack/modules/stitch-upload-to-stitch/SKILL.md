@@ -1,18 +1,24 @@
 ---
-name: stitch-upload-to-stitch
-description: Upload local assets (images, mockups, extracted HTML, design markdown)
-  to a Stitch project. ALWAYS use this skill when you need to upload visual assets,
-  HTML pages, or design docs to Stitch, particularly when direct MCP tool calls fail
-  or truncate due to base64 token limits.
-allowed-tools:
-- stitch*:*
-- Bash
-- Read
-- Write
-- web_fetch
-category: Coding, DevOps & Infra
+name: "stitch::upload-to-stitch"
+description: ">-"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# stitch::upload-to-stitch
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Upload-to-Stitch
 
 Upload local assets (images, mockups, HTML, and markdown files) to a Stitch project using the
@@ -99,9 +105,3 @@ The script auto-detects MIME type from the file extension.
 - `--api-url`: Optional. Base URL of the Stitch API. Defaults to `https://stitch.googleapis.com`.
 - `--title`: Optional. Title for the uploaded screen. When uploading extracted HTML from a web app, set this to the **route path** of the page (e.g., `'/dashboard'`, `'/settings/profile'`, `'/inbox'`) so that the screen name/title in Stitch clearly identifies the route.
 - `--generated-by`: Optional. Specify how the uploaded file was generated (e.g., 'stitch::extract-static-html' skill, 'Claude Code', 'Codex', 'Gemini' etc.).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stitch-upload-to-stitch-d2b5c5546889** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stitch-skills.
-- Consulta a padrões canônicos de implementação e boas práticas.

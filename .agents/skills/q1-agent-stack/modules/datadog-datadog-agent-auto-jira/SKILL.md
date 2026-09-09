@@ -1,0 +1,35 @@
+---
+name: "auto-jira"
+description: "Autonomously work on Jira backlog tickets, creating PRs and shepherding them to merge"
+category: "Documents, Automation & Office"
+score: 9.4
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
+---
+
+# auto-jira
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
+# auto-jira
+
+## Descrição
+Autonomously work on Jira backlog tickets, creating PRs and shepherding them to merge
+
+## Metadados & Governança
+- **Projeto de Origem:** `/datadog/datadog-agent`
+- **Trust Score:** `9.4`
+- **Benchmark Score:** `100`
+- **Consultas Relacionadas:** `autonomous`
+
+## Instruções de Uso
+Esta skill foi validada e indexada no repositório canônico a partir do catálogo Context7.
+Para execução determinística, utilize os contratos de I/O tipados e guardrails definidos no ecossistema.

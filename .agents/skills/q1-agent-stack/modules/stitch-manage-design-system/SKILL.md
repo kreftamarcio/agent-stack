@@ -1,16 +1,24 @@
 ---
-name: stitch-manage-design-system
-description: Manage design systems in Stitch using MCP tools. Includes retrieval of
-  assets, creating/updating design systems in Stitch, and applying them to screens.
-allowed-tools:
-- stitch*:*
-- Bash
-- Read
-- Write
-- web_fetch
-category: Coding, DevOps & Infra
+name: "stitch::manage-design-system"
+description: ">-"
+category: "Documents, Automation & Office"
+score: 80.0
+rank: 9999
+version: "1.0.0"
+author: "Q1 Agent Stack & Ecosystem"
 ---
 
+# stitch::manage-design-system
+
+## Quando Usar / Triggers de Ativação
+Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+
+## Contratos Zod & Circuit Breakers
+- maxAttempts: 3
+- timeoutMs: 120000
+- evidenceRequired: true
+
+## Descrição e Fluxo Operacional
 # Design-System
 
 Create a "source of truth" for your project's design language to ensure
@@ -130,9 +138,3 @@ See [reference/tool-schema.md](reference/tool-schema.md) for the full
 ## 💡 Best Practices
 
 Refer to the `design-md` skill (in the `stitch-utilities` plugin) for best practices on describing design elements.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stitch-manage-design-system-936227e56fc3** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stitch-skills.
-- Consulta a padrões canônicos de implementação e boas práticas.
