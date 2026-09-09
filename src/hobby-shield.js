@@ -61,6 +61,26 @@ const THREAT_SIGNATURES = {
 export function enforceHobbyShield(req, res) {
   const now = Date.now();
 
+  const userAgent = String(req.headers['user-agent'] || '');
+  const urlPath = String(req.url || '');
+  const method = String(req.method || 'GET').toUpperCase();
+
+  // 0. Bypass de Alta Prioridade para Automações Conectadas (ClickUp & GitHub)
+  const isAutomationPath = /^\/(api\/)?(webhook|master-webhook|clickup-webhook|skills-catalog|skills-extractor|skills-runner|health|shield-audit)(\/|\?|$)/i.test(urlPath);
+  const hasAutomationSignals = Boolean(
+    req.headers['x-clickup-token'] ||
+    req.headers['x-clickup-signature'] ||
+    req.headers['x-github-delivery'] ||
+    req.headers['x-github-event'] ||
+    req.headers['authorization'] ||
+    /[?&](automation_id|token=pk_|challenge=clickup)/i.test(urlPath)
+  );
+
+  if (isAutomationPath || hasAutomationSignals) {
+    applySecurityHeaders(res, null);
+    return true;
+  }
+
   // 1. Extração Segura do IP do Cliente
   const forwardedFor = req.headers['x-forwarded-for'];
   const clientIp = forwardedFor ? forwardedFor.split(',')[0].trim() : (req.socket?.remoteAddress || '127.0.0.1');
@@ -86,10 +106,6 @@ export function enforceHobbyShield(req, res) {
       ipBlacklistJail.delete(clientIp);
     }
   }
-
-  const userAgent = String(req.headers['user-agent'] || '');
-  const urlPath = String(req.url || '');
-  const method = String(req.method || 'GET').toUpperCase();
 
   // 3. Inspeção Heurística de Scanners e Ferramentas Ofensivas (WAF Signature Match)
   for (const scannerRegex of THREAT_SIGNATURES.scanners) {
