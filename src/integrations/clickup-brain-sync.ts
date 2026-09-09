@@ -178,17 +178,20 @@ export class ClickUpBrainSyncEngine {
       content += `| **Gemini 3.8 Flash** | \`/flash-calibrate\` | [\`z9c630k3qn\`](https://app.clickup.com/t/z9c630k3qn) | Few-shot idêntico, alta velocidade multimodal, esquemas Zod estritos |\n\n`;
       content += `---\n\n`;
 
-      content += `## 🤖 SUPER AGENTS & INTEGRAÇÕES ATIVAS\n\n`;
-      content += `| ID | Nome | Domínio | Status |\n|---|---|---|---|\n`;
-
-      // Inclui skills representativas e Super Agents principais
-      const coreSkills = (reg.skills || []).slice(0, 150);
-      for (const s of coreSkills) {
-        content += `| \`${s.id}\` | ${s.name} | ${s.domain} | \`${s.status}\` |\n`;
+      // Catálogo Completo de Todas as Skills por Domínio
+      const skillsByDomain: Record<string, typeof reg.skills> = {};
+      for (const s of reg.skills || []) {
+        const dom = s.domain || "other";
+        if (!skillsByDomain[dom]) skillsByDomain[dom] = [];
+        skillsByDomain[dom].push(s);
       }
 
-      if (total > 150) {
-        content += `\n> *...e mais ${total - 150} skills indexadas no repositório canônico GitLab / GitHub.*\n`;
+      for (const [dom, list] of Object.entries(skillsByDomain).sort((a, b) => b[1].length - a[1].length)) {
+        content += `\n### 🌐 Domínio: ${dom.toUpperCase()} (${list.length} Habilidades)\n\n`;
+        content += `| ID da Skill | Nome Canônico | Status |\n|---|---|---|\n`;
+        for (const s of list) {
+          content += `| \`${s.id}\` | ${s.name} | \`${s.status || "verified"}\` |\n`;
+        }
       }
       content += `\n---\n`;
     }
