@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:langchain",
+  "name": "langchain",
+  "slug": "langchain",
+  "full_slug": "context7_verified__langchain",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "LangChain LLM application framework with chains, agents, RAG, and memory for building AI-powered applications",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/bobmatnyc_claude-mpm-skills__langchain-framework/SKILL.md",
+  "relative_path": "context7_skills/bobmatnyc_claude-mpm-skills__langchain-framework/SKILL.md",
+  "size_bytes": 23037,
+  "word_count": 2196,
+  "has_frontmatter": true,
+  "tags": []
+}

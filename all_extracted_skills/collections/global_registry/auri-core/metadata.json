@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:auri-core",
+  "name": "auri-core",
+  "slug": "auri-core",
+  "full_slug": "global_registry__auri-core",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.0,
+  "description": "Auri: assistente de voz inteligente (Alexa + Claude claude-opus-4-20250805). Visao do produto, persona Vitoria Neural, stack AWS, modelo Free/Pro/Business/Enterprise, roadmap 4 fases, GTM, north star WAC e analise compet",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1966_d861461bc4b9_auri-core/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1966_d861461bc4b9_auri-core/SKILL.md",
+  "size_bytes": 1521,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

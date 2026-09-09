@@ -1,0 +1,14 @@
+{
+  "name": "release-process",
+  "description": "Step-by-step release checklist for Squad \u2014 prevents v0.8.22 and v0.9.4-style disasters",
+  "url": "https://raw.githubusercontent.com/bradygaster/squad/refs/heads/dev/.copilot/skills/release-process/SKILL.md",
+  "project": "/bradygaster/squad",
+  "verified": true,
+  "versionCommitSha": "4b36064",
+  "benchmarkScore": 98,
+  "relevance": 21.823902130126953,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "v0"
+  ]
+}

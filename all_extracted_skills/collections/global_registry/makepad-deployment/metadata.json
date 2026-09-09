@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-deployment",
+  "name": "makepad-deployment",
+  "slug": "makepad-deployment",
+  "full_slug": "global_registry__makepad-deployment",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 54.21,
+  "description": "CRITICAL: Use for Makepad packaging and deployment. Triggers on:\\ndeploy, package, APK, IPA, \\u6253\\u5305, \\u90e8\\u7f72,\\ncargo-packager, cargo-makepad, WASM, Android, iOS,\\ndistribution, installer, .deb, .dmg, .nsis,\\nG",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2659_5063cd2d5889_makepad-deployment/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2659_5063cd2d5889_makepad-deployment/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

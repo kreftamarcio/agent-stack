@@ -1,0 +1,15 @@
+{
+  "name": "python-patterns",
+  "description": "Python-specific design patterns and best practices including protocols, dataclasses, context managers, decorators, async/await, type hints, and package organization. Use when working with Python code to apply Pythonic patterns.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.kiro/skills/python-patterns/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "866d9eb",
+  "benchmarkScore": 82,
+  "installCount": 55,
+  "relevance": 52.506038665771484,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "python"
+  ]
+}

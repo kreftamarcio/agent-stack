@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:matplotlib",
+  "name": "matplotlib",
+  "slug": "matplotlib",
+  "full_slug": "global_registry__matplotlib",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6334_d020d73470d8_matplotlib/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6334_d020d73470d8_matplotlib/SKILL.md",
+  "size_bytes": 1511,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

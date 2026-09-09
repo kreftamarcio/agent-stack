@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cc-skill-backend-patterns",
+  "name": "cc-skill-backend-patterns",
+  "slug": "cc-skill-backend-patterns",
+  "full_slug": "global_registry__cc-skill-backend-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.83,
+  "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4970_5870927958f3_cc-skill-backend-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4970_5870927958f3_cc-skill-backend-patterns/SKILL.md",
+  "size_bytes": 1575,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

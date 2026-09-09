@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unit-test-vue-pinia",
+  "name": "unit-test-vue-pinia",
+  "slug": "unit-test-vue-pinia",
+  "full_slug": "global_registry__unit-test-vue-pinia",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "testing",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Write and review unit tests for Vue 3 + TypeScript + Vitest + Pinia codebases. Use when creating or updating tests for components, composables, and stores; mocking Pinia with createTestingPinia; applying Vue Test Utils p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0616_910007f093a7_unit-test-vue-pinia/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0616_910007f093a7_unit-test-vue-pinia/SKILL.md",
+  "size_bytes": 7108,
+  "word_count": 968,
+  "has_frontmatter": true,
+  "tags": []
+}

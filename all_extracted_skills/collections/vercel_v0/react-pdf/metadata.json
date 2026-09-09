@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:react-pdf",
+  "name": "react-pdf",
+  "slug": "react-pdf",
+  "full_slug": "vercel_v0__react-pdf",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "React PDF renderer for json-render. Use when generating PDF documents from JSON specs, working with @json-render/react-pdf, or rendering specs to PDF buffers/streams/files.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/vercel-labs_json-render__react-pdf/SKILL.md",
+  "relative_path": "vercel_v0_skills/vercel-labs_json-render__react-pdf/SKILL.md",
+  "size_bytes": 3827,
+  "word_count": 506,
+  "has_frontmatter": true,
+  "tags": []
+}

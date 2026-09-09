@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vibrant-maximalism",
+  "name": "vibrant-maximalism",
+  "slug": "vibrant-maximalism",
+  "full_slug": "global_registry__vibrant-maximalism",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Vibrant Maximalism. Trigger when user wants rich colors, dense layouts, extreme sensory input, and \\\"more is more\\\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7171_f62a4018e44e_vibrant-maximalism/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7171_f62a4018e44e_vibrant-maximalism/SKILL.md",
+  "size_bytes": 1590,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

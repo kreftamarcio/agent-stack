@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dbos-typescript",
+  "name": "dbos-typescript",
+  "slug": "dbos-typescript",
+  "full_slug": "global_registry__dbos-typescript",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.02,
+  "description": "Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. Use when adding DBOS to existing TypeScript code, creating workflows and steps, or using queues for concurrency control.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4581_b5696b8f21d2_dbos-typescript/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4581_b5696b8f21d2_dbos-typescript/SKILL.md",
+  "size_bytes": 1685,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

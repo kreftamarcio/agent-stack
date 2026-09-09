@@ -1,0 +1,15 @@
+{
+  "name": "git-cleanup",
+  "description": "Clean up local git branches and remotes accumulated from PR reviews. Use when the user asks to clean branches, remove stale remotes, or tidy up the local git state.",
+  "url": "https://raw.githubusercontent.com/alibaba/page-agent/refs/heads/main/.agents/skills/git-cleanup/SKILL.md",
+  "project": "/alibaba/page-agent",
+  "verified": true,
+  "versionCommitSha": "f68c73c",
+  "benchmarkScore": 72,
+  "installCount": 3,
+  "relevance": 55.42072296142578,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "git"
+  ]
+}

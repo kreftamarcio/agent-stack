@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:command-development",
+  "name": "Command Development",
+  "slug": "command-development",
+  "full_slug": "global_registry__command-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.57,
+  "description": "This skill should be used when the user asks to \"create a slash command\", \"add a command\", \"write a custom command\", \"define command arguments\", \"use command frontmatter\", \"organize commands\", \"create command with file r",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0132_3faa1ed55a9e_Command_Development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0132_3faa1ed55a9e_Command_Development/SKILL.md",
+  "size_bytes": 18941,
+  "word_count": 2426,
+  "has_frontmatter": true,
+  "tags": []
+}

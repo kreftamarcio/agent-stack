@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-design-system",
+  "description": "Skill for creating and managing a Design System using Tailwind CSS and shadcn/ui. Use when defining design tokens, setting up theming with CSS variables, building a consistent UI component library, initializing a design system configuration, or wrapping shadcn/ui components into design system primitives.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/tailwind-design-system/SKILL.md",
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "verified": true,
+  "versionCommitSha": "a02e282",
+  "benchmarkScore": 80,
+  "installCount": 60,
+  "relevance": 56.95207977294922,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

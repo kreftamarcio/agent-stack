@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sql-optimization-patterns",
+  "name": "sql-optimization-patterns",
+  "slug": "sql-optimization-patterns",
+  "full_slug": "global_registry__sql-optimization-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.55,
+  "description": "Diagnose slow SQL with query plans, preserve query results, and verify indexing or query changes against representative data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8000_253dba692001_sql-optimization-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8000_253dba692001_sql-optimization-patterns/SKILL.md",
+  "size_bytes": 1525,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

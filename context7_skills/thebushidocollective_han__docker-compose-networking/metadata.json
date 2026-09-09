@@ -1,0 +1,15 @@
+{
+  "name": "docker-compose-networking",
+  "description": "Use when configuring networks and service communication in Docker Compose including bridge networks, overlay networks, service discovery, and inter-service communication.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/docker-compose/skills/docker-compose-networking/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 98,
+  "project": "/thebushidocollective/han",
+  "installCount": 17,
+  "relevance": 58.07732391357422,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

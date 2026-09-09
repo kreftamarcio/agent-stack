@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unity-ai-game-creator",
+  "name": "unity-ai-game-creator",
+  "slug": "unity-ai-game-creator",
+  "full_slug": "global_registry__unity-ai-game-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development procedures using Unity 6+ and modern AI tools.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7126_4a8b0de68b91_unity-ai-game-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7126_4a8b0de68b91_unity-ai-game-creator/SKILL.md",
+  "size_bytes": 1693,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

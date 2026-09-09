@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:concise-planning",
+  "name": "concise-planning",
+  "slug": "concise-planning",
+  "full_slug": "global_registry__concise-planning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.3,
+  "description": "Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8110_ca335a1c1a56_concise-planning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8110_ca335a1c1a56_concise-planning/SKILL.md",
+  "size_bytes": 1466,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

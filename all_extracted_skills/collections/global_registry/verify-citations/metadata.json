@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:verify-citations",
+  "name": "verify-citations",
+  "slug": "verify-citations",
+  "full_slug": "global_registry__verify-citations",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.68,
+  "description": "Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations, or validate evidence in research reports, tender responses",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7515_e6c34f8f1a86_verify-citations/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7515_e6c34f8f1a86_verify-citations/SKILL.md",
+  "size_bytes": 1778,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

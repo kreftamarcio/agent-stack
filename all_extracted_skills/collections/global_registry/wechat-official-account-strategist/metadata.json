@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wechat-official-account-strategist",
+  "name": "wechat-official-account-strategist",
+  "slug": "wechat-official-account-strategist",
+  "full_slug": "global_registry__wechat-official-account-strategist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.12,
+  "description": "Grow WeChat Official Accounts (\\u5fae\\u4fe1\\u516c\\u4f17\\u53f7) with high-conversion content strategy, title formulas, article architecture, and Mini-Program integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7287_86c816802a81_wechat-official-account-strategist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7287_86c816802a81_wechat-official-account-strategist/SKILL.md",
+  "size_bytes": 1703,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

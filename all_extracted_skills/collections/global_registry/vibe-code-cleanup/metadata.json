@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vibe-code-cleanup",
+  "name": "vibe-code-cleanup",
+  "slug": "vibe-code-cleanup",
+  "full_slug": "global_registry__vibe-code-cleanup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.). Removes dead imports, unused files, and broken references without breaking routes or APIs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3061_4035d6ca1559_vibe-code-cleanup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3061_4035d6ca1559_vibe-code-cleanup/SKILL.md",
+  "size_bytes": 1490,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

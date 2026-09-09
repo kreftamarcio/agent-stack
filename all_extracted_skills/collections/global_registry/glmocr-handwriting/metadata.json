@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmocr-handwriting",
+  "name": "glmocr-handwriting",
+  "slug": "glmocr-handwriting",
+  "full_slug": "global_registry__glmocr-handwriting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Official skill for recognizing handwritten text from images using ZhiPu GLM-OCR API. Supports various handwriting styles, languages, and mixed handwritten/printed content. Use this skill when the user wants to read handw",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0977_3f0b686e5737_glmocr-handwriting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0977_3f0b686e5737_glmocr-handwriting/SKILL.md",
+  "size_bytes": 7327,
+  "word_count": 833,
+  "has_frontmatter": true,
+  "tags": []
+}

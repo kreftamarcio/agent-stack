@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mcp-create-adaptive-cards",
+  "name": "mcp-create-adaptive-cards",
+  "slug": "mcp-create-adaptive-cards",
+  "full_slug": "global_registry__mcp-create-adaptive-cards",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Skill converted from mcp-create-adaptive-cards.prompt.md",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0829_f9c589a5503f_mcp-create-adaptive-cards/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0829_f9c589a5503f_mcp-create-adaptive-cards/SKILL.md",
+  "size_bytes": 12541,
+  "word_count": 1221,
+  "has_frontmatter": true,
+  "tags": []
+}

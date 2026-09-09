@@ -1,0 +1,16 @@
+{
+  "name": "tdd",
+  "description": "Generate tests, analyze coverage, and run TDD workflows. Usage: /tdd <generate|coverage|validate> [options]",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/.gemini/skills/tdd/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8902ba7",
+  "benchmarkScore": 72,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 73.82752227783203,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 3549
+}

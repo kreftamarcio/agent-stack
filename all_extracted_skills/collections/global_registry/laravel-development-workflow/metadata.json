@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:laravel-development-workflow",
+  "name": "laravel-development-workflow",
+  "slug": "laravel-development-workflow",
+  "full_slug": "global_registry__laravel-development-workflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6224_3b300600defd_laravel-development-workflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6224_3b300600defd_laravel-development-workflow/SKILL.md",
+  "size_bytes": 1631,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

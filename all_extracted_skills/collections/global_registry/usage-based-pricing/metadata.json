@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:usage-based-pricing",
+  "name": "usage-based-pricing",
+  "slug": "usage-based-pricing",
+  "full_slug": "global_registry__usage-based-pricing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.99,
+  "description": "Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billing, developer pricing, pricing page, cost calculator, pay as you go, pricing tran",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1741_247027fc92ff_usage-based-pricing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1741_247027fc92ff_usage-based-pricing/SKILL.md",
+  "size_bytes": 1672,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

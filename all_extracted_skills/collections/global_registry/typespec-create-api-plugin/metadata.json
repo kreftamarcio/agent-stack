@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:typespec-create-api-plugin",
+  "name": "typespec-create-api-plugin",
+  "slug": "typespec-create-api-plugin",
+  "full_slug": "global_registry__typespec-create-api-plugin",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.06,
+  "description": "Generate a TypeSpec API plugin with REST operations, authentication, and Adaptive Cards for Microsoft 365 Copilot",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0958_824b782a312d_typespec-create-api-plugin/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0958_824b782a312d_typespec-create-api-plugin/SKILL.md",
+  "size_bytes": 4050,
+  "word_count": 449,
+  "has_frontmatter": true,
+  "tags": []
+}

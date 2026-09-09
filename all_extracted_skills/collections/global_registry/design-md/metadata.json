@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:design-md",
+  "name": "design-md",
+  "slug": "design-md",
+  "full_slug": "global_registry__design-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2409_a1679f66af1e_design-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2409_a1679f66af1e_design-md/SKILL.md",
+  "size_bytes": 1236,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

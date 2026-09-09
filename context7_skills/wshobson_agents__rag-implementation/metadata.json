@@ -1,0 +1,15 @@
+{
+  "name": "rag-implementation",
+  "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with external knowledge bases.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
+  "verified": true,
+  "installCount": 147,
+  "project": "/wshobson/agents",
+  "versionCommitSha": "47a5dbc",
+  "benchmarkScore": 84,
+  "relevance": 67.61683654785156,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "rag"
+  ]
+}

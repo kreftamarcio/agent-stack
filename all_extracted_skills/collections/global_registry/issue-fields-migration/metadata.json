@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:issue-fields-migration",
+  "name": "issue-fields-migration",
+  "slug": "issue-fields-migration",
+  "full_slug": "global_registry__issue-fields-migration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Bulk-migrate metadata to GitHub issue fields from two sources: repo labels (e.g. priority labels to a Priority field) and Project V2 fields. Use when users say \"migrate my labels to issue fields\", \"migrate project fields",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0581_3ecd80aa94b2_issue-fields-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0581_3ecd80aa94b2_issue-fields-migration/SKILL.md",
+  "size_bytes": 24309,
+  "word_count": 3573,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-styling",
+  "name": "ui-styling",
+  "slug": "ui-styling",
+  "full_slug": "global_registry__ui-styling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 36.28,
+  "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3742_7c47aef41885_ui-styling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3742_7c47aef41885_ui-styling/SKILL.md",
+  "size_bytes": 10628,
+  "word_count": 1235,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "git-helper",
+  "description": "Provides git workflow assistance, branch management, and commit message optimization",
+  "url": "https://raw.githubusercontent.com/joshuadavidthomas/opencode-agent-skills/refs/heads/main/.opencode/skills/git-helper/SKILL.md",
+  "project": "/joshuadavidthomas/opencode-agent-skills",
+  "verified": true,
+  "versionCommitSha": "3b9ec67",
+  "benchmarkScore": 100,
+  "installCount": 5,
+  "relevance": 58.35374450683594,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "git"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-pro",
+  "name": "golang-pro",
+  "slug": "golang-pro",
+  "full_slug": "global_registry__golang-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6054_d4025a6ee308_golang-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6054_d4025a6ee308_golang-pro/SKILL.md",
+  "size_bytes": 1462,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

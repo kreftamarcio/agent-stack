@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:survey-generator",
+  "name": "survey-generator",
+  "slug": "survey-generator",
+  "full_slug": "global_registry__survey-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.21,
+  "description": "Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1920_d709d2c2aef1_survey-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1920_d709d2c2aef1_survey-generator/SKILL.md",
+  "size_bytes": 1407,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

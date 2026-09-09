@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:site-md",
+  "name": "site-md",
+  "slug": "site-md",
+  "full_slug": "global_registry__site-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.73,
+  "description": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0369_431d24f08216_site-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0369_431d24f08216_site-md/SKILL.md",
+  "size_bytes": 3133,
+  "word_count": 461,
+  "has_frontmatter": true,
+  "tags": []
+}

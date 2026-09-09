@@ -1,0 +1,15 @@
+{
+  "name": "huggingface-community-evals",
+  "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
+  "url": "https://raw.githubusercontent.com/huggingface/skills/refs/heads/main/skills/huggingface-community-evals/SKILL.md",
+  "project": "/huggingface/skills",
+  "verified": true,
+  "versionCommitSha": "386571e",
+  "benchmarkScore": 78,
+  "installCount": 2,
+  "relevance": 57.2567024230957,
+  "trustScore": 9,
+  "matched_queries": [
+    "eval"
+  ]
+}

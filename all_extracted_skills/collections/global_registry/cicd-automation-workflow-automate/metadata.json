@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cicd-automation-workflow-automate",
+  "name": "cicd-automation-workflow-automate",
+  "slug": "cicd-automation-workflow-automate",
+  "full_slug": "global_registry__cicd-automation-workflow-automate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.67,
+  "description": "You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design and implement automation that reduces manual work, improves c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7949_e57c93bcf9e3_cicd-automation-workflow-automate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7949_e57c93bcf9e3_cicd-automation-workflow-automate/SKILL.md",
+  "size_bytes": 1921,
+  "word_count": 181,
+  "has_frontmatter": true,
+  "tags": []
+}

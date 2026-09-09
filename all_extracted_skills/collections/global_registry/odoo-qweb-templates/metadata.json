@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-qweb-templates",
+  "name": "odoo-qweb-templates",
+  "slug": "odoo-qweb-templates",
+  "full_slug": "global_registry__odoo-qweb-templates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.68,
+  "description": "Expert in Odoo QWeb templating for PDF reports, email templates, and website pages. Covers t-if, t-foreach, t-field, and report actions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7512_09a1571c08c3_odoo-qweb-templates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7512_09a1571c08c3_odoo-qweb-templates/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:distributed-debugging-debug-trace",
+  "name": "distributed-debugging-debug-trace",
+  "slug": "distributed-debugging-debug-trace",
+  "full_slug": "global_registry__distributed-debugging-debug-trace",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.43,
+  "description": "You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement tracing solutions, and establish troubleshoo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3513_ace43b85235b_distributed-debugging-debug-trace/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3513_ace43b85235b_distributed-debugging-debug-trace/SKILL.md",
+  "size_bytes": 1763,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

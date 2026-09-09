@@ -1,0 +1,15 @@
+{
+  "name": "workflow",
+  "description": "Manage GitHub Actions workflows using gh CLI. Use to check CI status, view run logs, analyze failures, and rerun workflows.",
+  "url": "https://raw.githubusercontent.com/johnlindquist/claude/refs/heads/main/skills/workflow/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8261c0b",
+  "benchmarkScore": 72,
+  "installCount": 6,
+  "project": "/johnlindquist/claude",
+  "relevance": 55.91848373413086,
+  "trustScore": 9,
+  "matched_queries": [
+    "workflow"
+  ]
+}

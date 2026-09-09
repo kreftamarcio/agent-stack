@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-audit-grep-patterns",
+  "name": "react-audit-grep-patterns",
+  "slug": "react-audit-grep-patterns",
+  "full_slug": "global_registry__react-audit-grep-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 68.66,
+  "description": "Provides the complete, verified grep scan command library for auditing React codebases before a React 18.3.1 or React 19 upgrade. Use this skill whenever running a migration audit - for both the react18-auditor and react",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0712_9b3a519b7fb2_react-audit-grep-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0712_9b3a519b7fb2_react-audit-grep-patterns/SKILL.md",
+  "size_bytes": 1845,
+  "word_count": 253,
+  "has_frontmatter": true,
+  "tags": []
+}

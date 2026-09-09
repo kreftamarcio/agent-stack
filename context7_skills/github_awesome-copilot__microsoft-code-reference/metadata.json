@@ -1,0 +1,15 @@
+{
+  "name": "microsoft-code-reference",
+  "description": "Look up Microsoft API references, find working code samples, and verify SDK code is correct. Use when working with Azure SDKs, .NET libraries, or Microsoft APIs\u2014to find the right method, check parameters, get working examples, or troubleshoot errors. Catches hallucinated methods, wrong signatures, and deprecated patterns by querying official docs.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/microsoft-code-reference/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "822d040",
+  "benchmarkScore": 100,
+  "installCount": 2,
+  "relevance": 17.634065628051758,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

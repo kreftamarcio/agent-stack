@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-smart-city-iot-solution-builder",
+  "name": "azure-smart-city-iot-solution-builder",
+  "slug": "azure-smart-city-iot-solution-builder",
+  "full_slug": "global_registry__azure-smart-city-iot-solution-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Design and plan end-to-end Azure IoT and Smart City solutions: requirements, architecture, security, operations, cost, and a phased delivery plan with concrete implementation artifacts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0553_84da18c74ae4_azure-smart-city-iot-solution-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0553_84da18c74ae4_azure-smart-city-iot-solution-builder/SKILL.md",
+  "size_bytes": 5436,
+  "word_count": 737,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-flow-node-ts",
+  "name": "react-flow-node-ts",
+  "slug": "react-flow-node-ts",
+  "full_slug": "global_registry__react-flow-node-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.48,
+  "description": "Create React Flow node components following established patterns with proper TypeScript types and store integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8038_02b8ff476ba6_react-flow-node-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8038_02b8ff476ba6_react-flow-node-ts/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

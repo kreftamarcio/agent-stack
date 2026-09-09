@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:performance-engineer",
+  "name": "performance-engineer",
+  "slug": "performance-engineer",
+  "full_slug": "global_registry__performance-engineer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert performance engineer specializing in modern observability,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6546_8a6d1d852a30_performance-engineer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6546_8a6d1d852a30_performance-engineer/SKILL.md",
+  "size_bytes": 1413,
+  "word_count": 121,
+  "has_frontmatter": true,
+  "tags": []
+}

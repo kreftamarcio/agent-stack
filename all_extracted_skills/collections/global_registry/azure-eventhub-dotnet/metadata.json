@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-eventhub-dotnet",
+  "name": "azure-eventhub-dotnet",
+  "slug": "azure-eventhub-dotnet",
+  "full_slug": "global_registry__azure-eventhub-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure Event Hubs SDK for .NET.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2183_5b95728b3e42_azure-eventhub-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2183_5b95728b3e42_azure-eventhub-dotnet/SKILL.md",
+  "size_bytes": 1193,
+  "word_count": 119,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "react-native",
+  "description": "React Native mobile patterns, platform-specific code",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/react-native/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 72,
+  "installCount": 188,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 53.029014587402344,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 707
+}

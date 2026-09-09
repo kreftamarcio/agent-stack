@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:pricing",
+  "name": "pricing",
+  "slug": "pricing",
+  "full_slug": "top500_curated__pricing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.24,
+  "description": "When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'free trial,' 'packaging,' 'price increase,' 'value metric,' '",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/211_pricing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/211_pricing/SKILL.md",
+  "size_bytes": 13253,
+  "word_count": 2002,
+  "has_frontmatter": true,
+  "tags": []
+}

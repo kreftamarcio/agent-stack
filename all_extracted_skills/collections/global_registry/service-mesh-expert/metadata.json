@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:service-mesh-expert",
+  "name": "service-mesh-expert",
+  "slug": "service-mesh-expert",
+  "full_slug": "global_registry__service-mesh-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.81,
+  "description": "Expert service mesh architect specializing in Istio, Linkerd, and cloud-native networking patterns. Masters traffic management, security policies, observability integration, and multi-cluster mesh con",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7887_5743cf0ed232_service-mesh-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7887_5743cf0ed232_service-mesh-expert/SKILL.md",
+  "size_bytes": 1644,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-database-setup",
+  "name": "prisma-database-setup",
+  "slug": "prisma-database-setup",
+  "full_slug": "global_registry__prisma-database-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.41,
+  "description": "Guides for configuring Prisma with different database providers (PostgreSQL, MySQL, SQLite, MongoDB, etc.). Use when setting up a new project, changing databases, or troubleshooting connection issues. Triggers on \"config",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1335_bcb3fe8778db_prisma-database-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1335_bcb3fe8778db_prisma-database-setup/SKILL.md",
+  "size_bytes": 5834,
+  "word_count": 800,
+  "has_frontmatter": true,
+  "tags": []
+}

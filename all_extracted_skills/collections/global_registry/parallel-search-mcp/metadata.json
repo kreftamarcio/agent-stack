@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:parallel-search-mcp",
+  "name": "parallel-search-mcp",
+  "slug": "parallel-search-mcp",
+  "full_slug": "global_registry__parallel-search-mcp",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2766_e7a18e68235b_parallel-search-mcp/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2766_e7a18e68235b_parallel-search-mcp/SKILL.md",
+  "size_bytes": 1478,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

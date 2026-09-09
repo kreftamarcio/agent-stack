@@ -1,0 +1,14 @@
+{
+  "name": "docker-management",
+  "description": "Manage Docker containers, images, volumes, networks, and Compose stacks \u2014 lifecycle ops, debugging, cleanup, and Dockerfile optimization.",
+  "url": "https://raw.githubusercontent.com/raphaelmansuy/edgecrab/refs/heads/main/optional-skills/devops/docker-management/SKILL.md",
+  "project": "/raphaelmansuy/edgecrab",
+  "verified": true,
+  "versionCommitSha": "f50ead8",
+  "benchmarkScore": 82,
+  "relevance": 64.32646942138672,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "docker"
+  ]
+}

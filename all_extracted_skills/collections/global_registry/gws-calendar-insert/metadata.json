@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-calendar-insert",
+  "name": "gws-calendar-insert",
+  "slug": "gws-calendar-insert",
+  "full_slug": "global_registry__gws-calendar-insert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.08,
+  "description": "Google Calendar: Create a new event.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0466_9b7b503ea083_gws-calendar-insert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0466_9b7b503ea083_gws-calendar-insert/SKILL.md",
+  "size_bytes": 1793,
+  "word_count": 266,
+  "has_frontmatter": true,
+  "tags": []
+}

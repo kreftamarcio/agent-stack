@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-nuxt",
+  "name": "markstream-nuxt",
+  "slug": "markstream-nuxt",
+  "full_slug": "global_registry__markstream-nuxt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.68,
+  "description": "Integrate markstream-vue into Nuxt 3 or 4 with SSR-safe client boundaries, renderer modes, explicit CSS, and browser-only optional peers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7945_3d4f340600ca_markstream-nuxt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7945_3d4f340600ca_markstream-nuxt/SKILL.md",
+  "size_bytes": 1501,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

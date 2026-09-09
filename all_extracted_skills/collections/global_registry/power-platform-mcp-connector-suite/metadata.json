@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:power-platform-mcp-connector-suite",
+  "name": "power-platform-mcp-connector-suite",
+  "slug": "power-platform-mcp-connector-suite",
+  "full_slug": "global_registry__power-platform-mcp-connector-suite",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate complete Power Platform custom connector with MCP integration for Copilot Studio - includes schema generation, troubleshooting, and validation",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0852_14630bd043c7_power-platform-mcp-connector-suite/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0852_14630bd043c7_power-platform-mcp-connector-suite/SKILL.md",
+  "size_bytes": 6383,
+  "word_count": 869,
+  "has_frontmatter": true,
+  "tags": []
+}

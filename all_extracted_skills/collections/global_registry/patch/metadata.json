@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:patch",
+  "name": "patch",
+  "slug": "patch",
+  "full_slug": "global_registry__patch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Generate candidate fixes for verified security findings. Consumes",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0445_6f2ebbe05536_patch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0445_6f2ebbe05536_patch/SKILL.md",
+  "size_bytes": 25564,
+  "word_count": 3236,
+  "has_frontmatter": true,
+  "tags": []
+}

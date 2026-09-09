@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:autofix",
+  "name": "autofix",
+  "slug": "autofix",
+  "full_slug": "global_registry__autofix",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.15,
+  "description": "Review and repair current local changes until they converge, or run Qwen Code Autofix issue and review workflows from GitHub Actions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0091_5c4c2c46b955_autofix/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0091_5c4c2c46b955_autofix/SKILL.md",
+  "size_bytes": 35346,
+  "word_count": 5223,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bigquery-pipeline-audit",
+  "name": "bigquery-pipeline-audit",
+  "slug": "bigquery-pipeline-audit",
+  "full_slug": "global_registry__bigquery-pipeline-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 67.85,
+  "description": "Audits Python + BigQuery pipelines for cost safety, idempotency, and production readiness. Returns a structured report with exact patch locations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0765_d6f77926fdf0_bigquery-pipeline-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0765_d6f77926fdf0_bigquery-pipeline-audit/SKILL.md",
+  "size_bytes": 5003,
+  "word_count": 793,
+  "has_frontmatter": true,
+  "tags": []
+}

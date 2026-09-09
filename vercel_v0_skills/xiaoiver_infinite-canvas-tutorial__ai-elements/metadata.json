@@ -1,0 +1,14 @@
+{
+  "name": "ai-elements",
+  "description": "Create new AI chat interface components for the ai-elements library following established composable patterns, shadcn/ui integration, and Vercel AI SDK conventions. Use when creating new components in packages/elements/src or when the user asks to add a new component to ai-elements.",
+  "url": "https://raw.githubusercontent.com/xiaoiver/infinite-canvas-tutorial/refs/heads/master/.cursor/skills/ai-elements/SKILL.md",
+  "project": "/xiaoiver/infinite-canvas-tutorial",
+  "verified": true,
+  "versionCommitSha": "4fbfb04",
+  "benchmarkScore": 72,
+  "relevance": 84.03506469726562,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "ai-sdk"
+  ]
+}

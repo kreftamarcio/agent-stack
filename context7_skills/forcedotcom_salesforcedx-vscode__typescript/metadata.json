@@ -1,0 +1,15 @@
+{
+  "name": "typescript",
+  "description": "TypeScript coding standards and conventions including file naming rules",
+  "url": "https://raw.githubusercontent.com/forcedotcom/salesforcedx-vscode/refs/heads/develop/.claude/skills/typescript/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "1e3a3df",
+  "benchmarkScore": 72,
+  "project": "/forcedotcom/salesforcedx-vscode",
+  "installCount": 21,
+  "relevance": 68.96759033203125,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "typescript"
+  ]
+}

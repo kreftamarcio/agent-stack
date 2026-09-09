@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:plugin-creator",
+  "name": "plugin-creator",
+  "slug": "plugin-creator",
+  "full_slug": "global_registry__plugin-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 89.23,
+  "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default. Use when Codex needs to c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0018_ee9fb48ddbc2_plugin-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0018_ee9fb48ddbc2_plugin-creator/SKILL.md",
+  "size_bytes": 11467,
+  "word_count": 1451,
+  "has_frontmatter": true,
+  "tags": []
+}

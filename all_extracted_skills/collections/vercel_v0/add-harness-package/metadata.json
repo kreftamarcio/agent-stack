@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:add-harness-package",
+  "name": "add-harness-package",
+  "slug": "add-harness-package",
+  "full_slug": "vercel_v0__add-harness-package",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Guide for adding new AI SDK harness packages. Use when creating a new @ai-sdk/harness-<name> package that adapts a coding-agent runtime to HarnessV1.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/add-harness-package/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/add-harness-package/SKILL.md",
+  "size_bytes": 12250,
+  "word_count": 1637,
+  "has_frontmatter": true,
+  "tags": []
+}

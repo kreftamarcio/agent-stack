@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vercel-sandbox",
+  "name": "vercel-sandbox",
+  "slug": "vercel-sandbox",
+  "full_slug": "global_registry__vercel-sandbox",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.02,
+  "description": "Run agent-browser + Chrome inside Vercel Sandbox microVMs for browser automation from any Vercel-deployed app. Use when the user needs browser automation in a Vercel app (Next.js, SvelteKit, Nuxt, Remix, Astro, etc.), wa",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0740_1e4c4b052e59_vercel-sandbox/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0740_1e4c4b052e59_vercel-sandbox/SKILL.md",
+  "size_bytes": 7722,
+  "word_count": 958,
+  "has_frontmatter": true,
+  "tags": []
+}

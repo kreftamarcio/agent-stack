@@ -1,0 +1,14 @@
+{
+  "name": "autonomous-delivery-pipeline",
+  "description": "Full autonomous execution from idea to working code",
+  "url": "https://raw.githubusercontent.com/yeaight7/agent-powerups/refs/heads/main/plugins/software-engineering/skills/autonomous-delivery-pipeline/SKILL.md",
+  "project": "/yeaight7/agent-powerups",
+  "verified": false,
+  "versionCommitSha": "ec046d1",
+  "benchmarkScore": 100,
+  "relevance": 66.70159149169922,
+  "trustScore": 7.2,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

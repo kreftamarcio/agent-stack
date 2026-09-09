@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:risk-metrics-calculation",
+  "name": "risk-metrics-calculation",
+  "slug": "risk-metrics-calculation",
+  "full_slug": "global_registry__risk-metrics-calculation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.96,
+  "description": "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3612_5069eac90868_risk-metrics-calculation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3612_5069eac90868_risk-metrics-calculation/SKILL.md",
+  "size_bytes": 1530,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

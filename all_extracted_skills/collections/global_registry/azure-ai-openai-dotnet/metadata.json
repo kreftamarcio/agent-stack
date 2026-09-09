@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-openai-dotnet",
+  "name": "azure-ai-openai-dotnet",
+  "slug": "azure-ai-openai-dotnet",
+  "full_slug": "global_registry__azure-ai-openai-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2153_621bffd6fcf3_azure-ai-openai-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2153_621bffd6fcf3_azure-ai-openai-dotnet/SKILL.md",
+  "size_bytes": 1481,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-projects-java",
+  "name": "azure-ai-projects-java",
+  "slug": "azure-ai-projects-java",
+  "full_slug": "global_registry__azure-ai-projects-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.79,
+  "description": "Azure AI Projects SDK for Java. High-level SDK for Azure AI Foundry project management including connections, datasets, indexes, and evaluations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7456_feba6a081706_azure-ai-projects-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7456_feba6a081706_azure-ai-projects-java/SKILL.md",
+  "size_bytes": 1578,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

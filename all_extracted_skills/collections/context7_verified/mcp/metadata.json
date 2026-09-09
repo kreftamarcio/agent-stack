@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:mcp",
+  "name": "mcp",
+  "slug": "mcp",
+  "full_slug": "context7_verified__mcp",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "MCP Apps integration for json-render. Use when building MCP servers that render interactive UIs in Claude, ChatGPT, Cursor, or VS Code, or when integrating json-render with the Model Context Protocol.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/vercel-labs_json-render__mcp/SKILL.md",
+  "relative_path": "context7_skills/vercel-labs_json-render__mcp/SKILL.md",
+  "size_bytes": 3528,
+  "word_count": 426,
+  "has_frontmatter": true,
+  "tags": []
+}

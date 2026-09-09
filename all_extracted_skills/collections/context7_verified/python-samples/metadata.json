@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:python-samples",
+  "name": "python-samples",
+  "slug": "python-samples",
+  "full_slug": "context7_verified__python-samples",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Guidelines for creating and modifying sample code in the Agent Framework Python codebase. Use this when writing new samples or updating existing ones.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/microsoft_agent-framework__python-samples/SKILL.md",
+  "relative_path": "context7_skills/microsoft_agent-framework__python-samples/SKILL.md",
+  "size_bytes": 911,
+  "word_count": 118,
+  "has_frontmatter": true,
+  "tags": []
+}

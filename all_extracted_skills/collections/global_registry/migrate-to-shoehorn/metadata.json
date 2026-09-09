@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:migrate-to-shoehorn",
+  "name": "migrate-to-shoehorn",
+  "slug": "migrate-to-shoehorn",
+  "full_slug": "global_registry__migrate-to-shoehorn",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.7,
+  "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0253_e16b73260d0a_migrate-to-shoehorn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0253_e16b73260d0a_migrate-to-shoehorn/SKILL.md",
+  "size_bytes": 2795,
+  "word_count": 415,
+  "has_frontmatter": true,
+  "tags": []
+}

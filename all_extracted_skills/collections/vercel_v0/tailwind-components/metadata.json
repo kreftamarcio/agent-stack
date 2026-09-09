@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:tailwind-components",
+  "name": "tailwind-components",
+  "slug": "tailwind-components",
+  "full_slug": "vercel_v0__tailwind-components",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Use when building reusable component patterns with Tailwind CSS. Covers component extraction, @apply directive, and composable design patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/thebushidocollective_han__tailwind-components/SKILL.md",
+  "relative_path": "vercel_v0_skills/thebushidocollective_han__tailwind-components/SKILL.md",
+  "size_bytes": 14079,
+  "word_count": 1479,
+  "has_frontmatter": true,
+  "tags": []
+}

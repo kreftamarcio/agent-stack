@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:dnr-respond",
+  "name": "dnr-respond",
+  "slug": "dnr-respond",
+  "full_slug": "official_providers__dnr-respond",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Incident response workup for a lead in hand — an alert, an IOC,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/dnr-respond_4739f8d3cd24/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/dnr-respond_4739f8d3cd24/SKILL.md",
+  "size_bytes": 13276,
+  "word_count": 1957,
+  "has_frontmatter": true,
+  "tags": []
+}

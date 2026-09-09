@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-validate",
+  "name": "azure-validate",
+  "slug": "azure-validate",
+  "full_slug": "top500_curated__azure-validate",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.61,
+  "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/482_azure-validate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/482_azure-validate/SKILL.md",
+  "size_bytes": 3601,
+  "word_count": 458,
+  "has_frontmatter": true,
+  "tags": []
+}

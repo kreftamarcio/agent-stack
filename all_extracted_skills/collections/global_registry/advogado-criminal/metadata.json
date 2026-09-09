@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:advogado-criminal",
+  "name": "advogado-criminal",
+  "slug": "advogado-criminal",
+  "full_slug": "global_registry__advogado-criminal",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.17,
+  "description": "Advogado criminalista especializado em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4776_9f3d63c43eab_advogado-criminal/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4776_9f3d63c43eab_advogado-criminal/SKILL.md",
+  "size_bytes": 1596,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

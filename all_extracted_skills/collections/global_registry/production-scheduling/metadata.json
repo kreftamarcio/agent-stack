@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:production-scheduling",
+  "name": "production-scheduling",
+  "slug": "production-scheduling",
+  "full_slug": "global_registry__production-scheduling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimisation, and bottleneck resolution in discrete and batch manufacturing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4308_0293d66af879_production-scheduling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4308_0293d66af879_production-scheduling/SKILL.md",
+  "size_bytes": 1603,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

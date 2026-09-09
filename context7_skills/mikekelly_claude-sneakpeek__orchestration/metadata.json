@@ -1,0 +1,15 @@
+{
+  "name": "orchestration",
+  "description": "MANDATORY - You must load this skill before doing anything else. This defines how you operate.",
+  "url": "https://raw.githubusercontent.com/mikekelly/claude-sneakpeek/refs/heads/main/src/skills/orchestration/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "9e0ea6b",
+  "benchmarkScore": 83,
+  "installCount": 2,
+  "project": "/mikekelly/claude-sneakpeek",
+  "relevance": 57.6928596496582,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "orchestrator"
+  ]
+}

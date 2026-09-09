@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:upstash-redis",
+  "name": "upstash-redis",
+  "slug": "upstash-redis",
+  "full_slug": "global_registry__upstash-redis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without connection pooling.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3047_d4d89c1d76db_upstash-redis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3047_d4d89c1d76db_upstash-redis/SKILL.md",
+  "size_bytes": 1392,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

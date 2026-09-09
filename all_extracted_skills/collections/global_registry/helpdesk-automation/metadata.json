@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:helpdesk-automation",
+  "name": "helpdesk-automation",
+  "slug": "helpdesk-automation",
+  "full_slug": "global_registry__helpdesk-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, and configure custom fields. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6084_dc655e3fd975_helpdesk-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6084_dc655e3fd975_helpdesk-automation/SKILL.md",
+  "size_bytes": 1628,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

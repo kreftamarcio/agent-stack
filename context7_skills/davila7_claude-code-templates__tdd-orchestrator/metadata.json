@@ -1,0 +1,16 @@
+{
+  "name": "tdd-orchestrator",
+  "description": "Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/tdd-orchestrator/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 79,
+  "installCount": 1,
+  "relevance": 61.102664947509766,
+  "trustScore": 10,
+  "matched_queries": [
+    "orchestrator",
+    "tdd"
+  ]
+}

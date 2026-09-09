@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-save-email-to-doc",
+  "name": "recipe-save-email-to-doc",
+  "slug": "recipe-save-email-to-doc",
+  "full_slug": "global_registry__recipe-save-email-to-doc",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 64.91,
+  "description": "Save a Gmail message body into a Google Doc for archival or reference.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1269_3da3e328e389_recipe-save-email-to-doc/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1269_3da3e328e389_recipe-save-email-to-doc/SKILL.md",
+  "size_bytes": 1019,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

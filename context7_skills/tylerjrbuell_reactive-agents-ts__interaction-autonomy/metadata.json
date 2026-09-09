@@ -1,0 +1,14 @@
+{
+  "name": "interaction-autonomy",
+  "description": "Configure one of 5 human-agent interaction modes (autonomous through interrogative) and implement mode-switching, approval gates, and collaborative workflows.",
+  "url": "https://raw.githubusercontent.com/tylerjrbuell/reactive-agents-ts/refs/heads/main/apps/docs/skills/interaction-autonomy/SKILL.md",
+  "project": "/tylerjrbuell/reactive-agents-ts",
+  "verified": true,
+  "versionCommitSha": "a95c860",
+  "benchmarkScore": 98,
+  "relevance": 23.14072036743164,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

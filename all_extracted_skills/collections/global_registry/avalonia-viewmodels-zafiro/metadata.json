@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:avalonia-viewmodels-zafiro",
+  "name": "avalonia-viewmodels-zafiro",
+  "slug": "avalonia-viewmodels-zafiro",
+  "full_slug": "global_registry__avalonia-viewmodels-zafiro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.44,
+  "description": "Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8049_73039ca806ef_avalonia-viewmodels-zafiro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8049_73039ca806ef_avalonia-viewmodels-zafiro/SKILL.md",
+  "size_bytes": 1497,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

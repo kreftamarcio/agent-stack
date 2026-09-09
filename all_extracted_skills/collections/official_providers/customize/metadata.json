@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:customize",
+  "name": "customize",
+  "slug": "customize",
+  "full_slug": "official_providers__customize",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Adapt this C/C++ ASAN vulnerability pipeline to a different vulnerability class, target shape, language, or detection mechanism. Use when the user wants to port, migrate, retarget, customize, or fork the pipeline for som",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/customize_0f2a7c9fa341/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/customize_0f2a7c9fa341/SKILL.md",
+  "size_bytes": 12654,
+  "word_count": 1764,
+  "has_frontmatter": true,
+  "tags": []
+}

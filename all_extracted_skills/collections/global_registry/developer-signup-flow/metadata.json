@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:developer-signup-flow",
+  "name": "developer-signup-flow",
+  "slug": "developer-signup-flow",
+  "full_slug": "global_registry__developer-signup-flow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding personalization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5777_ddc4fdc847f0_developer-signup-flow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5777_ddc4fdc847f0_developer-signup-flow/SKILL.md",
+  "size_bytes": 1558,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

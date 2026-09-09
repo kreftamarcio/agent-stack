@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-ssr",
+  "description": "Integrate Turnstile with Next.js, handle SSR, hydration, and App Router. Activate when building Next.js applications with App Router or Pages Router, or when encountering SSR-related errors.",
+  "url": "https://raw.githubusercontent.com/marsidev/react-turnstile/refs/heads/main/packages/lib/skills/nextjs-ssr/SKILL.md",
+  "project": "/marsidev/react-turnstile",
+  "verified": true,
+  "versionCommitSha": "bd0769e",
+  "benchmarkScore": 96,
+  "installCount": 3,
+  "relevance": 51.00368881225586,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "laravel-prompts",
+  "description": "Laravel Prompts - Beautiful and user-friendly forms for command-line applications with browser-like features including placeholder text and validation",
+  "url": "https://raw.githubusercontent.com/rawveg/skillsforge-marketplace/refs/heads/main/laravel-prompts/SKILL.md",
+  "verified": true,
+  "installCount": 48,
+  "project": "/rawveg/skillsforge-marketplace",
+  "versionCommitSha": "386340b",
+  "benchmarkScore": 96,
+  "relevance": 59.322303771972656,
+  "trustScore": 9,
+  "matched_queries": [
+    "prompt"
+  ]
+}

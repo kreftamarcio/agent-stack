@@ -1,0 +1,262 @@
+[
+  {
+    "company": "Individual (obra)",
+    "owner": "obra",
+    "repo": "superpowers",
+    "official": false,
+    "default_branch": "main",
+    "stars": 282851,
+    "pushed_at": "2026-09-04T23:04:36Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "skills/",
+      "skills/coding/",
+      "skills/research/"
+    ],
+    "evidence_url": "https://github.com/obra/superpowers",
+    "notes": "Agentic skills framework & software dev methodology; highest-starred skill repo on GitHub; community-led"
+  },
+  {
+    "company": "Individual (Matt Pocock)",
+    "owner": "mattpocock",
+    "repo": "skills",
+    "official": false,
+    "default_branch": "main",
+    "stars": 256129,
+    "pushed_at": "2026-09-04T08:45:43Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "grill-me/",
+      "tdd/",
+      "handoff/",
+      "triage/",
+      "prototype/",
+      "improve-codebase-architecture/",
+      "frontend-design/",
+      "code-review/"
+    ],
+    "evidence_url": "https://github.com/mattpocock/skills",
+    "notes": "#1 source on skills.sh leaderboard by # of top skills (53 in top 600); TypeScript educator"
+  },
+  {
+    "company": "Anthropic",
+    "owner": "anthropics",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 175042,
+    "pushed_at": "2026-09-03T16:37:14Z",
+    "license": null,
+    "skill_dirs": [
+      "frontend-design/",
+      "backend/",
+      "testing/",
+      "documentation/"
+    ],
+    "evidence_url": "https://github.com/anthropics/skills",
+    "notes": "Official Anthropic public Agent Skills repo; no license stated; 18 skills in top 600 leaderboard"
+  },
+  {
+    "company": "Individual (pbakaus)",
+    "owner": "pbakaus",
+    "repo": "impeccable",
+    "official": false,
+    "default_branch": "main",
+    "stars": 66355,
+    "pushed_at": "2026-09-08T01:48:30Z",
+    "license": "Apache-2.0",
+    "skill_dirs": [
+      "skills/"
+    ],
+    "evidence_url": "https://github.com/pbakaus/impeccable",
+    "notes": "Design language / skills for AI agents; 22 skills in top 600 leaderboard"
+  },
+  {
+    "company": "Individual (coreyhaines31)",
+    "owner": "coreyhaines31",
+    "repo": "marketingskills",
+    "official": false,
+    "default_branch": "main",
+    "stars": 48163,
+    "pushed_at": "2026-09-05T04:48:10Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "cro/",
+      "copywriting/",
+      "seo/",
+      "analytics/",
+      "growth/"
+    ],
+    "evidence_url": "https://github.com/coreyhaines31/marketingskills",
+    "notes": "Marketing skills collection; #1 source by skill count (61) in top 600 leaderboard; CRO, SEO, analytics"
+  },
+  {
+    "company": "HeyGen",
+    "owner": "heygen-com",
+    "repo": "hyperframes",
+    "official": true,
+    "default_branch": "main",
+    "stars": 46042,
+    "pushed_at": "2026-09-08T01:28:01Z",
+    "license": "Apache-2.0",
+    "skill_dirs": [
+      "skills/"
+    ],
+    "evidence_url": "https://github.com/heygen-com/hyperframes",
+    "notes": "HTML-to-video rendering framework built for AI agents; 38 skills in top 600 leaderboard"
+  },
+  {
+    "company": "Vercel Labs",
+    "owner": "vercel-labs",
+    "repo": "agent-browser",
+    "official": true,
+    "default_branch": "main",
+    "stars": 42105,
+    "pushed_at": "2026-09-08T00:25:37Z",
+    "license": "Apache-2.0",
+    "skill_dirs": [
+      "agent-browser/"
+    ],
+    "evidence_url": "https://github.com/vercel-labs/agent-browser",
+    "notes": "Browser automation CLI for AI agents; #7 on all-time leaderboard (806K installs); agent tool not a skills collection per se"
+  },
+  {
+    "company": "GitHub",
+    "owner": "github",
+    "repo": "awesome-copilot",
+    "official": true,
+    "default_branch": "main",
+    "stars": 38738,
+    "pushed_at": "2026-09-08T01:09:39Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "skills/",
+      "instructions/",
+      "agents/",
+      "configurations/"
+    ],
+    "evidence_url": "https://github.com/github/awesome-copilot",
+    "notes": "Community-contributed Copilot instructions, agents, skills; curated by GitHub; includes skills subdirectory"
+  },
+  {
+    "company": "Vercel Labs",
+    "owner": "vercel-labs",
+    "repo": "agent-skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 30943,
+    "pushed_at": "2026-08-28T13:36:31Z",
+    "license": null,
+    "skill_dirs": [
+      "vercel-react-best-practices/",
+      "nextjs/",
+      "deployment/",
+      "ai-sdk/"
+    ],
+    "evidence_url": "https://github.com/vercel-labs/agent-skills",
+    "notes": "Vercel official agent skill collection; homepage is skills.sh/vercel-labs/agent-skills; 'vercel-react-best-practices' #12 on leaderboard"
+  },
+  {
+    "company": "Vercel",
+    "owner": "vercel-labs",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 30624,
+    "pushed_at": "2026-09-06T22:47:52Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "find-skills/"
+    ],
+    "evidence_url": "https://github.com/vercel-labs/skills",
+    "notes": "The open agent skills CLI tool (npx skills); the GitHub link in skills.sh footer; 'find-skills' is #1 on leaderboard (3.3M installs)"
+  },
+  {
+    "company": "OpenAI",
+    "owner": "openai",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 26053,
+    "pushed_at": "2026-07-14T16:47:46Z",
+    "license": null,
+    "skill_dirs": [
+      "codex/",
+      "coding/",
+      "research/"
+    ],
+    "evidence_url": "https://github.com/openai/skills",
+    "notes": "Official OpenAI Skills Catalog for Codex; no license stated"
+  },
+  {
+    "company": "Hugging Face",
+    "owner": "huggingface",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 11023,
+    "pushed_at": "2026-09-03T10:03:18Z",
+    "license": "Apache-2.0",
+    "skill_dirs": [
+      "hub/",
+      "inference/",
+      "datasets/",
+      "spaces/"
+    ],
+    "evidence_url": "https://github.com/huggingface/skills",
+    "notes": "Give agents the power of the Hugging Face ecosystem; Python-based; Apache-2.0"
+  },
+  {
+    "company": "Remotion",
+    "owner": "remotion-dev",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 4502,
+    "pushed_at": "2026-09-07T09:39:00Z",
+    "license": null,
+    "skill_dirs": [
+      "remotion/",
+      "video/",
+      "lambda/"
+    ],
+    "evidence_url": "https://github.com/remotion-dev/skills",
+    "notes": "Remotion video rendering skills for agents; 12 skills in top 600 leaderboard; no license"
+  },
+  {
+    "company": "Microsoft",
+    "owner": "microsoft",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 2999,
+    "pushed_at": "2026-09-07T11:05:11Z",
+    "license": "MIT",
+    "skill_dirs": [
+      "skills/",
+      "mcp/",
+      "agents/"
+    ],
+    "evidence_url": "https://github.com/microsoft/skills",
+    "notes": "Skills, MCP servers, Custom Agents and Agents.md for AI SDKs; TypeScript; topics: agent-skills, azure, mcp"
+  },
+  {
+    "company": "Cloudflare",
+    "owner": "cloudflare",
+    "repo": "skills",
+    "official": true,
+    "default_branch": "main",
+    "stars": 2798,
+    "pushed_at": "2026-09-06T12:14:38Z",
+    "license": "Apache-2.0",
+    "skill_dirs": [
+      "workers/",
+      "pages/",
+      "r2/",
+      "d1/",
+      "ai/"
+    ],
+    "evidence_url": "https://github.com/cloudflare/skills",
+    "notes": "Skills for teaching agents how to build on Cloudflare; Apache-2.0"
+  }
+]

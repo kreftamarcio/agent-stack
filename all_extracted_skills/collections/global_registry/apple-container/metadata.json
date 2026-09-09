@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apple-container",
+  "name": "apple-container",
+  "slug": "apple-container",
+  "full_slug": "global_registry__apple-container",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS using Apple's open-source container CLI, no Docker daemon required.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1549_5029ca188e80_apple-container/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1549_5029ca188e80_apple-container/SKILL.md",
+  "size_bytes": 1454,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

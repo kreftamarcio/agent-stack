@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-feedback-form",
+  "name": "recipe-create-feedback-form",
+  "slug": "recipe-create-feedback-form",
+  "full_slug": "global_registry__recipe-create-feedback-form",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.76,
+  "description": "Create a Google Form for feedback and share it via Gmail.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1300_fa071a785cf4_recipe-create-feedback-form/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1300_fa071a785cf4_recipe-create-feedback-form/SKILL.md",
+  "size_bytes": 826,
+  "word_count": 111,
+  "has_frontmatter": true,
+  "tags": []
+}

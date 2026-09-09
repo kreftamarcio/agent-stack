@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:xlsx",
+  "name": "xlsx",
+  "slug": "xlsx",
+  "full_slug": "top500_curated__xlsx",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 94.66,
+  "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/006_xlsx/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/006_xlsx/SKILL.md",
+  "size_bytes": 8598,
+  "word_count": 1312,
+  "has_frontmatter": true,
+  "tags": []
+}

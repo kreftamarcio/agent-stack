@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hugging-face-vision-trainer",
+  "name": "hugging-face-vision-trainer",
+  "slug": "hugging-face-vision-trainer",
+  "full_slug": "global_registry__hugging-face-vision-trainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.07,
+  "description": "Train object detection, image classification, and SAM or SAM2 segmentation models locally or on Hugging Face Jobs, with dataset validation and results saved to the Hub.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1471_095266503fc7_hugging-face-vision-trainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1471_095266503fc7_hugging-face-vision-trainer/SKILL.md",
+  "size_bytes": 1521,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

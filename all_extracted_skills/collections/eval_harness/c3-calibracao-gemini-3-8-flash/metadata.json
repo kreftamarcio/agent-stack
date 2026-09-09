@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:c3-calibracao-gemini-3-8-flash",
+  "name": "C3-calibracao-gemini-3-8-flash",
+  "slug": "c3-calibracao-gemini-3-8-flash",
+  "full_slug": "eval_harness__c3-calibracao-gemini-3-8-flash",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "**Quando usar:** voc\\u00ea selecionou **Gemini (3.8 Flash)** no seletor do Brain. Invoque por /slash e declare o modelo \\u2014 a Skill n\\u00e3o detecta qua",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/c3-calibracao-gemini-3-8-flash/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/c3-calibracao-gemini-3-8-flash/SKILL.md",
+  "size_bytes": 4691,
+  "word_count": 672,
+  "has_frontmatter": true,
+  "tags": []
+}

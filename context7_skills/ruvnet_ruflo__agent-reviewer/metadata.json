@@ -1,0 +1,15 @@
+{
+  "name": "agent-reviewer",
+  "description": "Agent skill for reviewer - invoke with $agent-reviewer",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/.agents/skills/agent-reviewer/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b65f27e",
+  "benchmarkScore": 87,
+  "installCount": 3,
+  "relevance": 44.13082504272461,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "agent"
+  ]
+}

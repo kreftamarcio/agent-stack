@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-datasets",
+  "name": "huggingface-datasets",
+  "slug": "huggingface-datasets",
+  "full_slug": "global_registry__huggingface-datasets",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.25,
+  "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1216_9b74780120de_huggingface-datasets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1216_9b74780120de_huggingface-datasets/SKILL.md",
+  "size_bytes": 4670,
+  "word_count": 514,
+  "has_frontmatter": true,
+  "tags": []
+}

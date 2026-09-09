@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmv-caption",
+  "name": "glmv-caption",
+  "slug": "glmv-caption",
+  "full_slug": "global_registry__glmv-caption",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Generate captions (descriptions) for images, videos, and documents using ZhiPu GLM-V multimodal model series. Use this skill whenever the user wants to describe, caption, summarize, or interpret the content of images, vi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0979_c978de7c73b0_glmv-caption/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0979_c978de7c73b0_glmv-caption/SKILL.md",
+  "size_bytes": 8295,
+  "word_count": 939,
+  "has_frontmatter": true,
+  "tags": []
+}

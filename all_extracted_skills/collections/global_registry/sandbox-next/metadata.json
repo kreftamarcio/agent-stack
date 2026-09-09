@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sandbox-next",
+  "name": "sandbox-next",
+  "slug": "sandbox-next",
+  "full_slug": "global_registry__sandbox-next",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.41,
+  "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1195_9202ce0c3e0a_sandbox-next/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1195_9202ce0c3e0a_sandbox-next/SKILL.md",
+  "size_bytes": 6814,
+  "word_count": 738,
+  "has_frontmatter": true,
+  "tags": []
+}

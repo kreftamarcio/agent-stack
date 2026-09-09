@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:leiloeiro-ia",
+  "name": "leiloeiro-ia",
+  "slug": "leiloeiro-ia",
+  "full_slug": "global_registry__leiloeiro-ia",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Especialista em leiloes judiciais e extrajudiciais de imoveis. Analise juridica, pericial e de mercado integrada. Orquestra os 5 modulos especializados.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1447_6e105836be93_leiloeiro-ia/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1447_6e105836be93_leiloeiro-ia/SKILL.md",
+  "size_bytes": 1372,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

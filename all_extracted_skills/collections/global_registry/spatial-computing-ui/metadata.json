@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:spatial-computing-ui",
+  "name": "spatial-computing-ui",
+  "slug": "spatial-computing-ui",
+  "full_slug": "global_registry__spatial-computing-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Spatial Computing UI. Trigger when user wants floating elements, environmental awareness, and Apple Vision Pro style.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6930_64046b75ea3c_spatial-computing-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6930_64046b75ea3c_spatial-computing-ui/SKILL.md",
+  "size_bytes": 1606,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

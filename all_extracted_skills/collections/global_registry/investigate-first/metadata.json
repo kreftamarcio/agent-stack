@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:investigate-first",
+  "name": "investigate-first",
+  "slug": "investigate-first",
+  "full_slug": "global_registry__investigate-first",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.21,
+  "description": "Diagnose ambiguous failures before editing. Use for unknown causes, intermittent behavior, performance regressions, or investigations needing evidence-ranked hypotheses.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0945_f03aa176081d_investigate-first/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0945_f03aa176081d_investigate-first/SKILL.md",
+  "size_bytes": 688,
+  "word_count": 92,
+  "has_frontmatter": true,
+  "tags": []
+}

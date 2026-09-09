@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:emil-design-eng",
+  "name": "emil-design-eng",
+  "slug": "emil-design-eng",
+  "full_slug": "global_registry__emil-design-eng",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.04,
+  "description": "Use when designing or reviewing polished product UI with Emil Kowalski-inspired animation, interaction, and component craft guidance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1958_84c664b6388f_emil-design-eng/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1958_84c664b6388f_emil-design-eng/SKILL.md",
+  "size_bytes": 1385,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:analytics",
+  "name": "analytics",
+  "slug": "analytics",
+  "full_slug": "global_registry__analytics",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "When the user wants to set up, improve, or audit analytics tracking and measurement.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4012_7ba47a2ce356_analytics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4012_7ba47a2ce356_analytics/SKILL.md",
+  "size_bytes": 1414,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

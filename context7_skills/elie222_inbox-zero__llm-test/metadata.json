@@ -1,0 +1,14 @@
+{
+  "name": "llm-test",
+  "description": "Guidelines for writing tests for LLM-related functionality",
+  "url": "https://raw.githubusercontent.com/elie222/inbox-zero/refs/heads/main/.claude/skills/llm-test/SKILL.md",
+  "project": "/elie222/inbox-zero",
+  "verified": true,
+  "versionCommitSha": "2bbba84",
+  "benchmarkScore": 98,
+  "relevance": 62.01399612426758,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "llm"
+  ]
+}

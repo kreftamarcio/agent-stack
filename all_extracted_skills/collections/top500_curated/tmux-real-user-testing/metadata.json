@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:tmux-real-user-testing",
+  "name": "tmux-real-user-testing",
+  "slug": "tmux-real-user-testing",
+  "full_slug": "top500_curated__tmux-real-user-testing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.15,
+  "description": "This skill should be used when the user asks to \"用 tmux 做真实测试\", \"保存 tmux 日志\", \"像真实用户一样测试 Qwen\", \"生成可复查的 TUI 测试报告\", \"测试 slash command 交互\", or requests a tmux-based real user E2E run with complete readable logs. It guides ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/096_tmux-real-user-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/096_tmux-real-user-testing/SKILL.md",
+  "size_bytes": 9111,
+  "word_count": 1324,
+  "has_frontmatter": true,
+  "tags": []
+}

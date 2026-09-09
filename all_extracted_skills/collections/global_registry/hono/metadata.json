@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hono",
+  "name": "hono",
+  "slug": "hono",
+  "full_slug": "global_registry__hono",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build ultra-fast web APIs and full-stack apps with Hono \\u2014 runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6099_6b646ca3356e_hono/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6099_6b646ca3356e_hono/SKILL.md",
+  "size_bytes": 1446,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

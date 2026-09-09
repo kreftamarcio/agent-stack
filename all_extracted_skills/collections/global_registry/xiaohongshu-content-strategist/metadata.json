@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:xiaohongshu-content-strategist",
+  "name": "xiaohongshu-content-strategist",
+  "slug": "xiaohongshu-content-strategist",
+  "full_slug": "global_registry__xiaohongshu-content-strategist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.1,
+  "description": "Create viral Xiaohongshu (\\u5c0f\\u7ea2\\u4e66) content with platform-native strategy, save-rate optimization, trending formats, and search SEO for China's #1 lifestyle platform.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7302_e24c2b1f9ec6_xiaohongshu-content-strategist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7302_e24c2b1f9ec6_xiaohongshu-content-strategist/SKILL.md",
+  "size_bytes": 1669,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

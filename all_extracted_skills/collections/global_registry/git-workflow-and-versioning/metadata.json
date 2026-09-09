@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-workflow-and-versioning",
+  "name": "git-workflow-and-versioning",
+  "slug": "git-workflow-and-versioning",
+  "full_slug": "global_registry__git-workflow-and-versioning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2533_808326349e9d_git-workflow-and-versioning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2533_808326349e9d_git-workflow-and-versioning/SKILL.md",
+  "size_bytes": 1558,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

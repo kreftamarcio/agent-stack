@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-shared",
+  "name": "lark-shared",
+  "slug": "lark-shared",
+  "full_slug": "global_registry__lark-shared",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.25,
+  "description": "Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing scopes, revoking authorization, or handling _notice JSON.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0302_7dff82ef6d94_lark-shared/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0302_7dff82ef6d94_lark-shared/SKILL.md",
+  "size_bytes": 4282,
+  "word_count": 214,
+  "has_frontmatter": true,
+  "tags": []
+}

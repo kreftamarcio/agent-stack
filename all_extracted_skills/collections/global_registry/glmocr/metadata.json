@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmocr",
+  "name": "glmocr",
+  "slug": "glmocr",
+  "full_slug": "global_registry__glmocr",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.15,
+  "description": "Extract text from images using GLM-OCR API. Supports images and PDFs with high accuracy OCR, table recognition, formula extraction, and handwriting recognition. Use this skill whenever the user wants to extract text from",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0694_04855e033ec4_glmocr/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0694_04855e033ec4_glmocr/SKILL.md",
+  "size_bytes": 4246,
+  "word_count": 569,
+  "has_frontmatter": true,
+  "tags": []
+}

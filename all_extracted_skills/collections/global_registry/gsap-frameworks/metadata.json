@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gsap-frameworks",
+  "name": "gsap-frameworks",
+  "slug": "gsap-frameworks",
+  "full_slug": "global_registry__gsap-frameworks",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.66,
+  "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelt",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0630_7f636919e70a_gsap-frameworks/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0630_7f636919e70a_gsap-frameworks/SKILL.md",
+  "size_bytes": 10621,
+  "word_count": 1366,
+  "has_frontmatter": true,
+  "tags": []
+}

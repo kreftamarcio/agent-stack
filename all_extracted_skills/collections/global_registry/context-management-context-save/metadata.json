@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-management-context-save",
+  "name": "context-management-context-save",
+  "slug": "context-management-context-save",
+  "full_slug": "global_registry__context-management-context-save",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.13,
+  "description": "Use when working with context management context save",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3112_53ef1f102d43_context-management-context-save/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3112_53ef1f102d43_context-management-context-save/SKILL.md",
+  "size_bytes": 1306,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

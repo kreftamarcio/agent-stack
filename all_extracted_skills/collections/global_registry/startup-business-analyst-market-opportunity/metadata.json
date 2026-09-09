@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:startup-business-analyst-market-opportunity",
+  "name": "startup-business-analyst-market-opportunity",
+  "slug": "startup-business-analyst-market-opportunity",
+  "full_slug": "global_registry__startup-business-analyst-market-opportunity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate comprehensive market opportunity analysis with TAM/SAM/SOM\\ncalculations",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6962_7914eecd3de2_startup-business-analyst-market-opportunity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6962_7914eecd3de2_startup-business-analyst-market-opportunity/SKILL.md",
+  "size_bytes": 1595,
+  "word_count": 122,
+  "has_frontmatter": true,
+  "tags": []
+}

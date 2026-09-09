@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:new-app",
+  "name": "new-app",
+  "slug": "new-app",
+  "full_slug": "official_providers__new-app",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Workflow for creating new applications from scratch. Covers requirements gathering, tech stack selection, scaffolding, implementation, and delivery of a functional prototype.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/new-app_ce71a96e0d56/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/new-app_ce71a96e0d56/SKILL.md",
+  "size_bytes": 4543,
+  "word_count": 625,
+  "has_frontmatter": true,
+  "tags": []
+}

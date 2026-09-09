@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-aigateway",
+  "name": "azure-aigateway",
+  "slug": "azure-aigateway",
+  "full_slug": "top500_curated__azure-aigateway",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.49,
+  "description": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI model governance, MCP rate limiting, jailbreak detection, add ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/439_azure-aigateway/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/439_azure-aigateway/SKILL.md",
+  "size_bytes": 5029,
+  "word_count": 573,
+  "has_frontmatter": true,
+  "tags": []
+}

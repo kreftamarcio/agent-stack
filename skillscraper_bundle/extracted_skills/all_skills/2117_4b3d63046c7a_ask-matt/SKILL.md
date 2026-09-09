@@ -1,0 +1,34 @@
+---
+name: "ask-matt"
+description: "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 54.21
+rank: 2117
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ask-matt/SKILL.md"
+license: "MIT"
+---
+
+# ask-matt
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ask-matt/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2117 | **Score:** 54.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `high`  
+
+## Description
+Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (5423 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/ask-matt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ask-matt/SKILL.md)

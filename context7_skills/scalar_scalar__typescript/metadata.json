@@ -1,0 +1,15 @@
+{
+  "name": "typescript",
+  "description": "Write clear, predictable TypeScript and Vue TypeScript code with strong typing, maintainability, and consistent documentation conventions.",
+  "url": "https://raw.githubusercontent.com/scalar/scalar/refs/heads/main/.agents/skills/typescript/SKILL.md",
+  "project": "/scalar/scalar",
+  "verified": true,
+  "versionCommitSha": "5220557",
+  "benchmarkScore": 82,
+  "installCount": 6,
+  "relevance": 67.3798599243164,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "typescript"
+  ]
+}

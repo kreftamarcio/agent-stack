@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-binary-and-data",
+  "name": "n8n-binary-and-data",
+  "slug": "n8n-binary-and-data",
+  "full_slug": "global_registry__n8n-binary-and-data",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Handle n8n files and binary data across uploads, downloads, transforms, multimodal inputs, agent tools, and chat surfaces.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4257_418be20d746e_n8n-binary-and-data/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4257_418be20d746e_n8n-binary-and-data/SKILL.md",
+  "size_bytes": 1520,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

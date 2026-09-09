@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:transcribe",
+  "name": "transcribe",
+  "slug": "transcribe",
+  "full_slug": "global_registry__transcribe",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.78,
+  "description": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0109_ce640b8d1790_transcribe/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0109_ce640b8d1790_transcribe/SKILL.md",
+  "size_bytes": 2834,
+  "word_count": 370,
+  "has_frontmatter": true,
+  "tags": []
+}

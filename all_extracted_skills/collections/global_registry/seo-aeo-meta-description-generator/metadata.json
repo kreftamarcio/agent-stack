@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-aeo-meta-description-generator",
+  "name": "seo-aeo-meta-description-generator",
+  "slug": "seo-aeo-meta-description-generator",
+  "full_slug": "global_registry__seo-aeo-meta-description-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.09,
+  "description": "Writes 3 title tag variants and 3 meta description variants per page with SERP preview, OG tags, and Twitter Card tags. Activate when the user wants to write meta tags, title tags, or social sharing tags for any page.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3132_609d4a70bae5_seo-aeo-meta-description-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3132_609d4a70bae5_seo-aeo-meta-description-generator/SKILL.md",
+  "size_bytes": 1662,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-gmail-reply-all",
+  "name": "gws-gmail-reply-all",
+  "slug": "gws-gmail-reply-all",
+  "full_slug": "global_registry__gws-gmail-reply-all",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.29,
+  "description": "Gmail: Reply-all to a message (handles threading automatically).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1031_23afeea3143f_gws-gmail-reply-all/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1031_23afeea3143f_gws-gmail-reply-all/SKILL.md",
+  "size_bytes": 2991,
+  "word_count": 466,
+  "has_frontmatter": true,
+  "tags": []
+}

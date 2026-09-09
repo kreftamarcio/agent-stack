@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:python-anti-patterns",
+  "name": "python-anti-patterns",
+  "slug": "python-anti-patterns",
+  "full_slug": "context7_verified__python-anti-patterns",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/wshobson_agents__python-anti-patterns/SKILL.md",
+  "relative_path": "context7_skills/wshobson_agents__python-anti-patterns/SKILL.md",
+  "size_bytes": 8161,
+  "word_count": 1066,
+  "has_frontmatter": true,
+  "tags": []
+}

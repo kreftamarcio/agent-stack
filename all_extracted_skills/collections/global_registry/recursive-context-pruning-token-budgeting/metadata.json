@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recursive-context-pruning-token-budgeting",
+  "name": "recursive-context-pruning-token-budgeting",
+  "slug": "recursive-context-pruning-token-budgeting",
+  "full_slug": "global_registry__recursive-context-pruning-token-budgeting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.99,
+  "description": "Optimizes AI agent performance by pruning redundant context, managing token usage, and enforcing ultra-concise, direct-to-value responses.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3162_0b034209ccc5_recursive-context-pruning-token-budgeting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3162_0b034209ccc5_recursive-context-pruning-token-budgeting/SKILL.md",
+  "size_bytes": 1536,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

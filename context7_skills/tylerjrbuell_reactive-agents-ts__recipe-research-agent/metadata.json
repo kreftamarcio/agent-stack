@@ -1,0 +1,14 @@
+{
+  "name": "recipe-research-agent",
+  "description": "Full recipe for a web research agent with memory, semantic search, hallucination verification, and source-cited synthesis.",
+  "url": "https://raw.githubusercontent.com/tylerjrbuell/reactive-agents-ts/refs/heads/main/apps/docs/skills/recipe-research-agent/SKILL.md",
+  "project": "/tylerjrbuell/reactive-agents-ts",
+  "verified": true,
+  "versionCommitSha": "a95c860",
+  "benchmarkScore": 100,
+  "relevance": 23.09911346435547,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

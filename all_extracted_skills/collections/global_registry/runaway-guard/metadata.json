@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:runaway-guard",
+  "name": "runaway-guard",
+  "slug": "runaway-guard",
+  "full_slug": "global_registry__runaway-guard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 54.21,
+  "description": "Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and space. Forces a written per-run $-cap, per-day $-cap, max-iterations bound, concurrency limit, and a ma",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2870_be7203b1b6e5_runaway-guard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2870_be7203b1b6e5_runaway-guard/SKILL.md",
+  "size_bytes": 1679,
+  "word_count": 193,
+  "has_frontmatter": true,
+  "tags": []
+}

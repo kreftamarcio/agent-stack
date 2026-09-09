@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:generate-custom-instructions-from-codebase",
+  "name": "generate-custom-instructions-from-codebase",
+  "slug": "generate-custom-instructions-from-codebase",
+  "full_slug": "global_registry__generate-custom-instructions-from-codebase",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Migration and code evolution instructions generator for GitHub Copilot. Analyzes differences between two project versions (branches, commits, or releases) to create precise instructions allowing Copilot to maintain consi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0803_99c67a08f4c3_generate-custom-instructions-from-codebase/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0803_99c67a08f4c3_generate-custom-instructions-from-codebase/SKILL.md",
+  "size_bytes": 8670,
+  "word_count": 1025,
+  "has_frontmatter": true,
+  "tags": []
+}

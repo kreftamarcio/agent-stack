@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:command-development",
+  "name": "command-development",
+  "slug": "command-development",
+  "full_slug": "top500_curated__command-development",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "This skill should be used when the user asks to \"create a slash command\", \"add a command\", \"write a custom command\", \"define command arguments\", \"use command frontmatter\", \"organize commands\", \"create command with file r",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/082_command-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/082_command-development/SKILL.md",
+  "size_bytes": 19233,
+  "word_count": 2461,
+  "has_frontmatter": true,
+  "tags": []
+}

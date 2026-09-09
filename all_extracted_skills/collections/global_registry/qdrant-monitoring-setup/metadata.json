@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-monitoring-setup",
+  "name": "qdrant-monitoring-setup",
+  "slug": "qdrant-monitoring-setup",
+  "full_slug": "global_registry__qdrant-monitoring-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.93,
+  "description": "Guides Qdrant monitoring setup including Prometheus scraping, health probes, Hybrid Cloud metrics, alerting, and log centralization. Use when someone asks 'how to set up monitoring', 'Prometheus config', 'Grafana dashboa",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1264_5af30766d67f_qdrant-monitoring-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1264_5af30766d67f_qdrant-monitoring-setup/SKILL.md",
+  "size_bytes": 3418,
+  "word_count": 406,
+  "has_frontmatter": true,
+  "tags": []
+}

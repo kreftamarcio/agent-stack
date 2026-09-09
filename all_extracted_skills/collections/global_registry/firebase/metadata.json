@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase",
+  "name": "firebase",
+  "slug": "firebase",
+  "full_slug": "global_registry__firebase",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.69,
+  "description": "Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. But the ease of setup hides real complexity. Security rules are your last line of defense, and they're often wrong.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1855_604f5663913e_firebase/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1855_604f5663913e_firebase/SKILL.md",
+  "size_bytes": 1475,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "rag-engineer",
+  "description": "Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM applications. Use when: building RAG, vector search, embeddings, semantic search, document retrieval.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/rag-engineer/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 100,
+  "installCount": 1,
+  "relevance": 66.17151641845703,
+  "trustScore": 10,
+  "matched_queries": [
+    "rag"
+  ]
+}

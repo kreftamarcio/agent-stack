@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bash-scripting",
+  "name": "bash-scripting",
+  "slug": "bash-scripting",
+  "full_slug": "global_registry__bash-scripting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.79,
+  "description": "Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and testing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7459_b69a364c0804_bash-scripting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7459_b69a364c0804_bash-scripting/SKILL.md",
+  "size_bytes": 1454,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

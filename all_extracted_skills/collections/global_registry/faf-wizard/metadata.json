@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:faf-wizard",
+  "name": "faf-wizard",
+  "slug": "faf-wizard",
+  "full_slug": "global_registry__faf-wizard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Done-for-you .faf generator. One-click AI context for any project - new, legacy, or famous. Auto-detects stack, scores readiness, works everywhere.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2476_798b062ce62f_faf-wizard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2476_798b062ce62f_faf-wizard/SKILL.md",
+  "size_bytes": 1358,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

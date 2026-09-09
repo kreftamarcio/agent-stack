@@ -1,0 +1,107 @@
+{
+ "id": "e421c07056d1",
+ "company": "scrapegraphai",
+ "tier": "registry",
+ "official": false,
+ "owner": "scrapegraphai",
+ "repo": "just-scrape",
+ "repo_full": "scrapegraphai/just-scrape",
+ "branch": "main",
+ "skill_path": "skills/just-scrape/SKILL.md",
+ "skill_dir": "skills/just-scrape",
+ "dir_name": "just-scrape",
+ "url": "https://github.com/scrapegraphai/just-scrape/blob/main/skills/just-scrape/SKILL.md",
+ "name": "just-scrape",
+ "description": "Search, scrape, crawl, extract structured data, and monitor web pages via the ScrapeGraph AI CLI. Use when the user asks to search the web, scrape a webpage, grab content from a URL, extract JSON from a site, crawl documentation or site sections, monitor a page for changes, inspect request history, check ScrapeGraph credits, or validate API setup.",
+ "license": "MIT",
+ "compatibility": "Requires the just-scrape CLI (`npm install -g just-scrape`). Requires `SGAI_API_KEY` for ScrapeGraph AI requests.",
+ "allowed_tools": "Bash",
+ "metadata": {
+  "openclaw": {
+   "requires": {
+    "bins": [
+     "just-scrape"
+    ]
+   },
+   "install": [
+    {
+     "kind": "node",
+     "package": "just-scrape",
+     "bins": [
+      "just-scrape"
+     ]
+    }
+   ],
+   "homepage": "https://github.com/ScrapeGraphAI/just-scrape"
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": false,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 0,
+ "n_files": 1,
+ "total_bytes": 12117,
+ "body_words": 1512,
+ "n_headings": 19,
+ "n_code_blocks": 16,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Documents & Office",
+  "Design, Frontend & Creative"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 5,
+ "repo_stars": 56,
+ "repo_forks": 10,
+ "repo_pushed_at": "2026-09-07T20:14:21Z",
+ "repo_pushed_days_ago": 0,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "CLI for AI-powered web scraping, structured data extraction, web search, multi-page crawling, and scheduled   page-change monitoring  powered by the ScrapeGraph AI API. Turn any URL into markdown, HTML, screenshots,  links, images, summaries, or brand assets; pull structured JSON with a prompt + schema; watch pages on a cron  with webhook alert",
+ "meta_source": "api.github.com",
+ "registry_installs": 244957,
+ "registry_weekly_installs": 108,
+ "registry_installs_24h": null,
+ "registry_rank": 214,
+ "registry_official_badge": false,
+ "content_sha1": "58a09ee846049bd3",
+ "body_sha1": "f93a8bad514bf304",
+ "body_chars": 10943,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 63.34,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 8.36,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 3,
+  "adoption": 8.98
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 1342
+}

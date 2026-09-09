@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "description": "Perform a structured code review of changes, checking for correctness, style, tests, and potential issues.",
+  "url": "https://raw.githubusercontent.com/langchain-ai/deepagents/refs/heads/main/examples/deploy-coding-agent/skills/code-review/SKILL.md",
+  "project": "/langchain-ai/deepagents",
+  "verified": true,
+  "versionCommitSha": "01dc60e",
+  "benchmarkScore": 100,
+  "installCount": 3,
+  "relevance": 258.4740295410156,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "code-review"
+  ]
+}

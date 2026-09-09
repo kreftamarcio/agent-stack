@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:local-legal-seo-audit",
+  "name": "local-legal-seo-audit",
+  "slug": "local-legal-seo-audit",
+  "full_slug": "global_registry__local-legal-seo-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice/location pages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6257_03504b62905e_local-legal-seo-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6257_03504b62905e_local-legal-seo-audit/SKILL.md",
+  "size_bytes": 1638,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

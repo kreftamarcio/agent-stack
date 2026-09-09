@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-resource-visualizer",
+  "name": "azure-resource-visualizer",
+  "slug": "azure-resource-visualizer",
+  "full_slug": "global_registry__azure-resource-visualizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.85,
+  "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. Use this skill when the user asks for a diagram of their Azure resources or help i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0702_5374937d3393_azure-resource-visualizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0702_5374937d3393_azure-resource-visualizer/SKILL.md",
+  "size_bytes": 9772,
+  "word_count": 1297,
+  "has_frontmatter": true,
+  "tags": []
+}

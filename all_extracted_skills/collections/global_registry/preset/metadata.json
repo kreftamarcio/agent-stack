@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:preset",
+  "name": "preset",
+  "slug": "preset",
+  "full_slug": "global_registry__preset",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 48.69,
+  "description": "Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region first and shows alternatives if needed. USE FOR: quick deployment, opti",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3678_53d7d6a3ea51_preset/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3678_53d7d6a3ea51_preset/SKILL.md",
+  "size_bytes": 4935,
+  "word_count": 683,
+  "has_frontmatter": true,
+  "tags": []
+}

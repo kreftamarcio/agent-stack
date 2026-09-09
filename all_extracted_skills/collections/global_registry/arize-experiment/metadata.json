@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:arize-experiment",
+  "name": "arize-experiment",
+  "slug": "arize-experiment",
+  "full_slug": "global_registry__arize-experiment",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Creates, runs, and analyzes Arize experiments for evaluating and comparing model performance. Covers experiment CRUD, exporting runs, comparing results, and evaluation workflows using the ax CLI. Use when the user mentio",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0545_06dc183b98c6_arize-experiment/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0545_06dc183b98c6_arize-experiment/SKILL.md",
+  "size_bytes": 18631,
+  "word_count": 2645,
+  "has_frontmatter": true,
+  "tags": []
+}

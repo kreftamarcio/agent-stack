@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:maximalism",
+  "name": "maximalism",
+  "slug": "maximalism",
+  "full_slug": "global_registry__maximalism",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Controlled Maximalism. Trigger when user wants lots of elements, dense content, but a highly curated and artistic presentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6338_235c7d14fc80_maximalism/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6338_235c7d14fc80_maximalism/SKILL.md",
+  "size_bytes": 1593,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

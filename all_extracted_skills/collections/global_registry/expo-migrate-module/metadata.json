@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-migrate-module",
+  "name": "expo-migrate-module",
+  "slug": "expo-migrate-module",
+  "full_slug": "global_registry__expo-migrate-module",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use whe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1232_ff94f0d0b473_expo-migrate-module/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1232_ff94f0d0b473_expo-migrate-module/SKILL.md",
+  "size_bytes": 7686,
+  "word_count": 1144,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sql-server-table-reconciliation",
+  "name": "sql-server-table-reconciliation",
+  "slug": "sql-server-table-reconciliation",
+  "full_slug": "global_registry__sql-server-table-reconciliation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Use when: comparing SQL Server tables across instances, data migration validation, ETL verification, row mismatch detection, schema drift, reconciliation report, production vs staging comparison. Uses mssql-python driver",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0613_7b4c3d47fc62_sql-server-table-reconciliation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0613_7b4c3d47fc62_sql-server-table-reconciliation/SKILL.md",
+  "size_bytes": 5811,
+  "word_count": 797,
+  "has_frontmatter": true,
+  "tags": []
+}

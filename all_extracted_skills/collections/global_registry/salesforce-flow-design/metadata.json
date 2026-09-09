@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:salesforce-flow-design",
+  "name": "salesforce-flow-design",
+  "slug": "salesforce-flow-design",
+  "full_slug": "global_registry__salesforce-flow-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Salesforce Flow architecture decisions, flow type selection, bulk safety validation, and fault handling standards. Use this skill when designing or reviewing Record-Triggered, Screen, Autolaunched, Scheduled, or Platform",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0869_d05feda3914d_salesforce-flow-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0869_d05feda3914d_salesforce-flow-design/SKILL.md",
+  "size_bytes": 7055,
+  "word_count": 1145,
+  "has_frontmatter": true,
+  "tags": []
+}

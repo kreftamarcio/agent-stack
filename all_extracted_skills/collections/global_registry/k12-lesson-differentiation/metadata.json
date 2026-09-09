@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:k12-lesson-differentiation",
+  "name": "k12-lesson-differentiation",
+  "slug": "k12-lesson-differentiation",
+  "full_slug": "global_registry__k12-lesson-differentiation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.8,
+  "description": "Adapts an existing K-12 lesson (math, ELA, science, or social studies) for students at different proficiency levels (below / at / above grade level). Load this skill BEFORE asking the teacher any clarifying question abou",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0318_7b31f4ccadfb_k12-lesson-differentiation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0318_7b31f4ccadfb_k12-lesson-differentiation/SKILL.md",
+  "size_bytes": 15892,
+  "word_count": 2448,
+  "has_frontmatter": true,
+  "tags": []
+}

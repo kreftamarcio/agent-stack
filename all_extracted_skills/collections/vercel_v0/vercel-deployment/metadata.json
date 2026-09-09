@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-deployment",
+  "name": "vercel-deployment",
+  "slug": "vercel-deployment",
+  "full_slug": "vercel_v0__vercel-deployment",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 10.0,
+  "description": "Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/davila7_claude-code-templates__vercel-deployment/SKILL.md",
+  "relative_path": "vercel_v0_skills/davila7_claude-code-templates__vercel-deployment/SKILL.md",
+  "size_bytes": 2144,
+  "word_count": 319,
+  "has_frontmatter": true,
+  "tags": []
+}

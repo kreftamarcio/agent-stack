@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:copilot-pr-autopilot",
+  "name": "copilot-pr-autopilot",
+  "slug": "copilot-pr-autopilot",
+  "full_slug": "top500_curated__copilot-pr-autopilot",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": "Copilot left 14 review comments on your PR — half are nits. Hours of fix → reply → resolve → re-request, and each round lands MORE comments. This skill runs loop engineering: auto-triggers Copilot Code Review via GraphQL",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/389_copilot-pr-autopilot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/389_copilot-pr-autopilot/SKILL.md",
+  "size_bytes": 13882,
+  "word_count": 1743,
+  "has_frontmatter": true,
+  "tags": []
+}

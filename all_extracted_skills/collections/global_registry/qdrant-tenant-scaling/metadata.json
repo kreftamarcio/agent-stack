@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-tenant-scaling",
+  "name": "qdrant-tenant-scaling",
+  "slug": "qdrant-tenant-scaling",
+  "full_slug": "global_registry__qdrant-tenant-scaling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.63,
+  "description": "Guides Qdrant multi-tenant scaling. Use when someone asks 'how to scale tenants', 'one collection per tenant?', 'tenant isolation', 'dedicated shards', or reports tenant performance issues. Also use when multi-tenant wor",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1318_f00075868f88_qdrant-tenant-scaling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1318_f00075868f88_qdrant-tenant-scaling/SKILL.md",
+  "size_bytes": 2745,
+  "word_count": 341,
+  "has_frontmatter": true,
+  "tags": []
+}

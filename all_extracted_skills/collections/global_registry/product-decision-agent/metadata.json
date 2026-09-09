@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:product-decision-agent",
+  "name": "product-decision-agent",
+  "slug": "product-decision-agent",
+  "full_slug": "global_registry__product-decision-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 58.69,
+  "description": "\\u4e2d\\u6587\\u4ea7\\u54c1\\u51b3\\u7b56 Agent\\u3002\\u7528\\u4e8e\\u9700\\u6c42\\u4f18\\u5148\\u7ea7\\u3001Roadmap\\u3001\\u589e\\u957f\\u3001\\u7559\\u5b58\\u3001\\u8fd0\\u8425\\u3001\\u6570\\u636e\\u5f02\\u5e38\\u3001A/B Test\\u3001\\u9879\\u76ee\\",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1487_64af8206257f_product-decision-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1487_64af8206257f_product-decision-agent/SKILL.md",
+  "size_bytes": 2051,
+  "word_count": 115,
+  "has_frontmatter": true,
+  "tags": []
+}

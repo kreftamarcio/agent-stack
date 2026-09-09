@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:notion-template-business",
+  "name": "notion-template-business",
+  "slug": "notion-template-business",
+  "full_slug": "global_registry__notion-template-business",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.37,
+  "description": "Expert in building and selling Notion templates as a business - not just making templates, but building a sustainable digital product business. Covers template design, pricing, marketplaces, marketing, and scaling to rea",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4716_e9e95626b2ed_notion-template-business/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4716_e9e95626b2ed_notion-template-business/SKILL.md",
+  "size_bytes": 1732,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

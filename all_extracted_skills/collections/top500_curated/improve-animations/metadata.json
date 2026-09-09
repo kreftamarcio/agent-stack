@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:improve-animations",
+  "name": "improve-animations",
+  "slug": "improve-animations",
+  "full_slug": "top500_curated__improve-animations",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.15,
+  "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/357_improve-animations/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/357_improve-animations/SKILL.md",
+  "size_bytes": 7915,
+  "word_count": 1206,
+  "has_frontmatter": true,
+  "tags": []
+}

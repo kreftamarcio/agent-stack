@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase-data-connect",
+  "name": "firebase-data-connect",
+  "slug": "firebase-data-connect",
+  "full_slug": "global_registry__firebase-data-connect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Databases",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.16,
+  "description": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations, writing authorized queries and mutations, configuring real-time",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0735_dc17bf9b3778_firebase-data-connect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0735_dc17bf9b3778_firebase-data-connect/SKILL.md",
+  "size_bytes": 9466,
+  "word_count": 972,
+  "has_frontmatter": true,
+  "tags": []
+}

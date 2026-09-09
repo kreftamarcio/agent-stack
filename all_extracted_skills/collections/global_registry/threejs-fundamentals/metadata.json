@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-fundamentals",
+  "name": "threejs-fundamentals",
+  "slug": "threejs-fundamentals",
+  "full_slug": "global_registry__threejs-fundamentals",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.91,
+  "description": "Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies, or working with transforms.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4918_d16dc2d16125_threejs-fundamentals/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4918_d16dc2d16125_threejs-fundamentals/SKILL.md",
+  "size_bytes": 1698,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

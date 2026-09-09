@@ -1,0 +1,15 @@
+{
+  "name": "react-performance",
+  "description": "Use when React performance optimization including memoization, lazy loading, and virtualization. Use when optimizing React applications.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/frameworks/react/skills/react-performance/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "6b54e4f",
+  "benchmarkScore": 80,
+  "installCount": 57,
+  "project": "/thebushidocollective/han",
+  "relevance": 52.090965270996094,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "react"
+  ]
+}

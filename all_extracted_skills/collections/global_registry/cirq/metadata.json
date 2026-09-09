@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cirq",
+  "name": "cirq",
+  "slug": "cirq",
+  "full_slug": "global_registry__cirq",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5534_7bc0db52ee0c_cirq/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5534_7bc0db52ee0c_cirq/SKILL.md",
+  "size_bytes": 1469,
+  "word_count": 148,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:grill-with-docs",
+  "name": "grill-with-docs",
+  "slug": "grill-with-docs",
+  "full_slug": "global_registry__grill-with-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 77.99,
+  "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0279_c1e1ebb60ba3_grill-with-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0279_c1e1ebb60ba3_grill-with-docs/SKILL.md",
+  "size_bytes": 247,
+  "word_count": 35,
+  "has_frontmatter": true,
+  "tags": []
+}

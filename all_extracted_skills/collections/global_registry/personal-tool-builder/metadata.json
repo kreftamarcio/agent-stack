@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:personal-tool-builder",
+  "name": "personal-tool-builder",
+  "slug": "personal-tool-builder",
+  "full_slug": "global_registry__personal-tool-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.43,
+  "description": "Expert in building custom tools that solve your own problems first. The best products often start as personal tools - scratch your own itch, build for yourself, then discover others have the same itch.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4522_fe91caf1abbb_personal-tool-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4522_fe91caf1abbb_personal-tool-builder/SKILL.md",
+  "size_bytes": 1659,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

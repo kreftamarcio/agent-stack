@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:from-the-other-side-wiggins",
+  "name": "from-the-other-side-wiggins",
+  "slug": "from-the-other-side-wiggins",
+  "full_slug": "global_registry__from-the-other-side-wiggins",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.45,
+  "description": "Narrative and synthesis profile for Wiggins: framing, explanation, and audience-aware communication patterns for Ember sessions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0928_3d69c2eacdef_from-the-other-side-wiggins/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0928_3d69c2eacdef_from-the-other-side-wiggins/SKILL.md",
+  "size_bytes": 3921,
+  "word_count": 586,
+  "has_frontmatter": true,
+  "tags": []
+}

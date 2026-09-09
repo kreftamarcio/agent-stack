@@ -1,0 +1,16 @@
+{
+  "name": "atmos-workflows",
+  "description": "Workflow automation: multi-step workflows, Go template support, cross-component orchestration",
+  "url": "https://raw.githubusercontent.com/cloudposse/atmos/refs/heads/main/agent-skills/skills/atmos-workflows/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8e95b5b",
+  "benchmarkScore": 80,
+  "project": "/cloudposse/atmos",
+  "relevance": 49.656490325927734,
+  "trustScore": 10,
+  "matched_queries": [
+    "workflow"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 5206
+}

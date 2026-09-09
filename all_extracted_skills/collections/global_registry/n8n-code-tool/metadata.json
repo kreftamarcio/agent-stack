@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-code-tool",
+  "name": "n8n-code-tool",
+  "slug": "n8n-code-tool",
+  "full_slug": "global_registry__n8n-code-tool",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4259_a01cc124440c_n8n-code-tool/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4259_a01cc124440c_n8n-code-tool/SKILL.md",
+  "size_bytes": 1498,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

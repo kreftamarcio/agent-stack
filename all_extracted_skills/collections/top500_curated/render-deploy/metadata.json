@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:render-deploy",
+  "name": "render-deploy",
+  "slug": "render-deploy",
+  "full_slug": "top500_curated__render-deploy",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 80.03,
+  "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/158_render-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/158_render-deploy/SKILL.md",
+  "size_bytes": 17582,
+  "word_count": 2443,
+  "has_frontmatter": true,
+  "tags": []
+}

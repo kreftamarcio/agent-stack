@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:customer-research",
+  "name": "customer-research",
+  "slug": "customer-research",
+  "full_slug": "top500_curated__customer-research",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.56,
+  "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/189_customer-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/189_customer-research/SKILL.md",
+  "size_bytes": 14878,
+  "word_count": 2253,
+  "has_frontmatter": true,
+  "tags": []
+}

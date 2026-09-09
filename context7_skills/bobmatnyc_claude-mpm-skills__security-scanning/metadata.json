@@ -1,0 +1,17 @@
+{
+  "name": "security-scanning",
+  "description": "CI security scanning: secrets, deps, SAST, triage, expiring exceptions",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/universal/security/security-scanning/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "c07ed30",
+  "benchmarkScore": 90,
+  "installCount": 5,
+  "relevance": 53.200828552246094,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 765
+}

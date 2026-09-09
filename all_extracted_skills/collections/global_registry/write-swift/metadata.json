@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:write-swift",
+  "name": "write-swift",
+  "slug": "write-swift",
+  "full_slug": "global_registry__write-swift",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.7,
+  "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API desig",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0911_4907f8946bf0_write-swift/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0911_4907f8946bf0_write-swift/SKILL.md",
+  "size_bytes": 42184,
+  "word_count": 6008,
+  "has_frontmatter": true,
+  "tags": []
+}

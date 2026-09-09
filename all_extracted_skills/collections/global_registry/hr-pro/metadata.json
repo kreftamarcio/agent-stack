@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hr-pro",
+  "name": "hr-pro",
+  "slug": "hr-pro",
+  "full_slug": "global_registry__hr-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6104_db9b0f44b3a5_hr-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6104_db9b0f44b3a5_hr-pro/SKILL.md",
+  "size_bytes": 1464,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:agent-tui",
+  "name": "agent-tui",
+  "slug": "agent-tui",
+  "full_slug": "official_providers__agent-tui",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.95,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/gemini-cli/agent-tui_14331413a21f/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/gemini-cli/agent-tui_14331413a21f/SKILL.md",
+  "size_bytes": 13070,
+  "word_count": 1891,
+  "has_frontmatter": true,
+  "tags": []
+}

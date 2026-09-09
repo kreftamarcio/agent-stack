@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mmx-cli",
+  "name": "mmx-cli",
+  "slug": "mmx-cli",
+  "full_slug": "global_registry__mmx-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, perform web search, or manage MiniMax API resources from ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6372_3813cb11c68a_mmx-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6372_3813cb11c68a_mmx-cli/SKILL.md",
+  "size_bytes": 1674,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

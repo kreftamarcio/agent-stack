@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:rag-implementation",
+  "name": "rag-implementation",
+  "slug": "rag-implementation",
+  "full_slug": "context7_verified__rag-implementation",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use when implementing knowledge-grounded AI, building document Q&A systems, or integrating LLMs with exte",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/wshobson_agents__rag-implementation/SKILL.md",
+  "relative_path": "context7_skills/wshobson_agents__rag-implementation/SKILL.md",
+  "size_bytes": 4555,
+  "word_count": 506,
+  "has_frontmatter": true,
+  "tags": []
+}

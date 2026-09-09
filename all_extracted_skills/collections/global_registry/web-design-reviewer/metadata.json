@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web-design-reviewer",
+  "name": "web-design-reviewer",
+  "slug": "web-design-reviewer",
+  "full_slug": "global_registry__web-design-reviewer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 70.85,
+  "description": "This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like \"review website design\", \"check the UI\", \"fix the layout\", \"find design problems\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0618_585c43a9ae24_web-design-reviewer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0618_585c43a9ae24_web-design-reviewer/SKILL.md",
+  "size_bytes": 10657,
+  "word_count": 1580,
+  "has_frontmatter": true,
+  "tags": []
+}

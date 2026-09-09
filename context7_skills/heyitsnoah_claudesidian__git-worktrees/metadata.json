@@ -1,0 +1,15 @@
+{
+  "name": "git-worktrees",
+  "description": "Work with git worktrees for isolated parallel development. Use when starting feature work in isolation, when need separate workspace without branch switching, or when cleaning up worktrees after PR merge.",
+  "url": "https://raw.githubusercontent.com/heyitsnoah/claudesidian/refs/heads/main/.agents/skills/git-worktrees/SKILL.md",
+  "project": "/heyitsnoah/claudesidian",
+  "verified": true,
+  "versionCommitSha": "b301c6a",
+  "benchmarkScore": 100,
+  "installCount": 4,
+  "relevance": 55.3900032043457,
+  "trustScore": 9,
+  "matched_queries": [
+    "git"
+  ]
+}

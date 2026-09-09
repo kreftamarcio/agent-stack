@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:development",
+  "name": "development",
+  "slug": "development",
+  "full_slug": "global_registry__development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5780_25813675ad60_development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5780_25813675ad60_development/SKILL.md",
+  "size_bytes": 1526,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

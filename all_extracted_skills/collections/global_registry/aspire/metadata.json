@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aspire",
+  "name": "aspire",
+  "slug": "aspire",
+  "full_slug": "global_registry__aspire",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Aspire skill covering the Aspire CLI, AppHost orchestration, service discovery, integrations, MCP server, VS Code extension, Dev Containers, GitHub Codespaces, templates, dashboard, and deployment. Use when the user asks",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0549_eba08e28b828_aspire/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0549_eba08e28b828_aspire/SKILL.md",
+  "size_bytes": 9365,
+  "word_count": 1224,
+  "has_frontmatter": true,
+  "tags": []
+}

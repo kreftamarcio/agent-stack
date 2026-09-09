@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:on-call-handoff-patterns",
+  "name": "on-call-handoff-patterns",
+  "slug": "on-call-handoff-patterns",
+  "full_slug": "global_registry__on-call-handoff-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident response across shifts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2750_411add9023f3_on-call-handoff-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2750_411add9023f3_on-call-handoff-patterns/SKILL.md",
+  "size_bytes": 1419,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

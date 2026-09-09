@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:yaml",
+  "name": "yaml",
+  "slug": "yaml",
+  "full_slug": "vercel_v0__yaml",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "YAML wire format for json-render with streaming parser, prompt generation, and AI SDK transform. Use when working with @json-render/yaml, YAML-based spec streaming, yaml-spec/yaml-edit fences, or YAML prompt generation.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/yaml/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/yaml/SKILL.md",
+  "size_bytes": 4609,
+  "word_count": 594,
+  "has_frontmatter": true,
+  "tags": []
+}

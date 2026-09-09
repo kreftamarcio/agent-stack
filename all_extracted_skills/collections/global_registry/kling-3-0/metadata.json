@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:kling-3-0",
+  "name": "kling-3-0",
+  "slug": "kling-3-0",
+  "full_slug": "global_registry__kling-3-0",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 34.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3764_0c7897117610_kling-3-0/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3764_0c7897117610_kling-3-0/SKILL.md",
+  "size_bytes": 15818,
+  "word_count": 2331,
+  "has_frontmatter": true,
+  "tags": []
+}

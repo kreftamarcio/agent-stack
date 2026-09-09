@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:salesforce-apex-quality",
+  "name": "salesforce-apex-quality",
+  "slug": "salesforce-apex-quality",
+  "full_slug": "global_registry__salesforce-apex-quality",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Apex code quality guardrails for Salesforce development. Enforces bulk-safety rules (no SOQL/DML in loops), sharing model requirements, CRUD/FLS security, SOQL injection prevention, PNB test coverage (Positive / Negative",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0867_b54d883209b1_salesforce-apex-quality/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0867_b54d883209b1_salesforce-apex-quality/SKILL.md",
+  "size_bytes": 7338,
+  "word_count": 1079,
+  "has_frontmatter": true,
+  "tags": []
+}

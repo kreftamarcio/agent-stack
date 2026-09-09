@@ -1,0 +1,16 @@
+{
+  "name": "rag-analysis",
+  "description": "Computational analysis of the knowledge base via code execution in a sandboxed Python interpreter. Use for questions requiring counting, aggregation, statistics, data traversal, comparison across documents, or any task best answered by writing Python code. Examples: \"how many pages?\", \"compare table 3 across documents\", \"calculate average word count\", \"extract all email addresses\".",
+  "url": "https://raw.githubusercontent.com/ggozad/haiku.rag/refs/heads/main/haiku_rag_slim/haiku/rag/skills/rag-analysis/SKILL.md",
+  "project": "/ggozad/haiku.rag",
+  "verified": true,
+  "versionCommitSha": "49274ab",
+  "benchmarkScore": 97,
+  "relevance": 54.29508590698242,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "rag"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1359
+}

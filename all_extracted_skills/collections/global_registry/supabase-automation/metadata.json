@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:supabase-automation",
+  "name": "supabase-automation",
+  "slug": "supabase-automation",
+  "full_slug": "global_registry__supabase-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Supabase database queries, table management, project administration, storage, edge functions, and SQL execution via Rube MCP (Composio). Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6987_45e086ec4ada_supabase-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6987_45e086ec4ada_supabase-automation/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

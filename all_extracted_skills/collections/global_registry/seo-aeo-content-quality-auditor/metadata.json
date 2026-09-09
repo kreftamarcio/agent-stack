@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-aeo-content-quality-auditor",
+  "name": "seo-aeo-content-quality-auditor",
+  "slug": "seo-aeo-content-quality-auditor",
+  "full_slug": "global_registry__seo-aeo-content-quality-auditor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.15,
+  "description": "Audits content for SEO and AEO performance with scored reports, severity-ranked fix lists, and projected scores after fixes. Activate when the user wants to audit, review, or score content for SEO or AEO compliance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7262_8aa95e736860_seo-aeo-content-quality-auditor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7262_8aa95e736860_seo-aeo-content-quality-auditor/SKILL.md",
+  "size_bytes": 1764,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

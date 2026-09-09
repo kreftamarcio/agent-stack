@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:quant-analyst",
+  "name": "quant-analyst",
+  "slug": "quant-analyst",
+  "full_slug": "global_registry__quant-analyst",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.51,
+  "description": "Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3489_809e9c94efe3_quant-analyst/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3489_809e9c94efe3_quant-analyst/SKILL.md",
+  "size_bytes": 1384,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

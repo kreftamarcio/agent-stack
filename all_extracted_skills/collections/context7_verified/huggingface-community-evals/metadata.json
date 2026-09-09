@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:huggingface-community-evals",
+  "name": "huggingface-community-evals",
+  "slug": "huggingface-community-evals",
+  "full_slug": "context7_verified__huggingface-community-evals",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestrati",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/huggingface_skills__huggingface-community-evals/SKILL.md",
+  "relative_path": "context7_skills/huggingface_skills__huggingface-community-evals/SKILL.md",
+  "size_bytes": 6552,
+  "word_count": 929,
+  "has_frontmatter": true,
+  "tags": []
+}

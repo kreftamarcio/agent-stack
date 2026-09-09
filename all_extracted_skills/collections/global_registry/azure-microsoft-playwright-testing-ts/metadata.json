@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-microsoft-playwright-testing-ts",
+  "name": "azure-microsoft-playwright-testing-ts",
+  "slug": "azure-microsoft-playwright-testing-ts",
+  "full_slug": "global_registry__azure-microsoft-playwright-testing-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "Run Playwright tests at scale using Azure Playwright Workspaces (formerly Microsoft Playwright Testing). Use when scaling browser tests across cloud-hosted browsers, integrating with CI/CD pipelines, or publishing test r",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1373_adaa2578c968_azure-microsoft-playwright-testing-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1373_adaa2578c968_azure-microsoft-playwright-testing-ts/SKILL.md",
+  "size_bytes": 8806,
+  "word_count": 854,
+  "has_frontmatter": true,
+  "tags": []
+}

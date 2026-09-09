@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:isometric-design",
+  "name": "isometric-design",
+  "slug": "isometric-design",
+  "full_slug": "global_registry__isometric-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Isometric Design. Trigger when user wants angled 3D appearances without vanishing points, often used for technical illustrations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6172_5e4d6b7a5c2c_isometric-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6172_5e4d6b7a5c2c_isometric-design/SKILL.md",
+  "size_bytes": 1633,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-spring-boot-kotlin-project",
+  "name": "create-spring-boot-kotlin-project",
+  "slug": "create-spring-boot-kotlin-project",
+  "full_slug": "global_registry__create-spring-boot-kotlin-project",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.57,
+  "description": "Create Spring Boot Kotlin Project Skeleton",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0920_c12e4e96c612_create-spring-boot-kotlin-project/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0920_c12e4e96c612_create-spring-boot-kotlin-project/SKILL.md",
+  "size_bytes": 4180,
+  "word_count": 435,
+  "has_frontmatter": true,
+  "tags": []
+}

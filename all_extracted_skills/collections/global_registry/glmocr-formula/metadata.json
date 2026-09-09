@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmocr-formula",
+  "name": "glmocr-formula",
+  "slug": "glmocr-formula",
+  "full_slug": "global_registry__glmocr-formula",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Official skill for recognizing and extracting mathematical formulas from images and PDFs into LaTeX format using ZhiPu GLM-OCR API. Supports complex equations, inline formulas, and formula blocks. Use this skill when the",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0976_00d9de1e958c_glmocr-formula/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0976_00d9de1e958c_glmocr-formula/SKILL.md",
+  "size_bytes": 9528,
+  "word_count": 1070,
+  "has_frontmatter": true,
+  "tags": []
+}

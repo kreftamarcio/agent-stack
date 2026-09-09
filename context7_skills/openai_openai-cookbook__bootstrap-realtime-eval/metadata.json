@@ -1,0 +1,15 @@
+{
+  "name": "bootstrap-realtime-eval",
+  "description": "Bootstrap a new realtime eval folder inside this cookbook repo by choosing the right harness from examples/evals/realtime_evals, scaffolding prompt/tools/data files, generating a useful README, and validating it with smoke, full eval, and test runs. Use when a user wants to start a new crawl, walk, or run realtime eval in this repository.",
+  "url": "https://raw.githubusercontent.com/openai/openai-cookbook/refs/heads/main/examples/evals/realtime_evals/skills/bootstrap-realtime-eval/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "288f8d3",
+  "benchmarkScore": 95,
+  "project": "/openai/openai-cookbook",
+  "installCount": 2,
+  "relevance": 55.93940353393555,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "eval"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:patch",
+  "name": "patch",
+  "slug": "patch",
+  "full_slug": "top500_curated__patch",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Generate candidate fixes for verified security findings. Consumes",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/445_patch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/445_patch/SKILL.md",
+  "size_bytes": 25564,
+  "word_count": 3236,
+  "has_frontmatter": true,
+  "tags": []
+}

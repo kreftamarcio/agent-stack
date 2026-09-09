@@ -1,0 +1,14 @@
+{
+  "name": "upgrade-evals",
+  "description": "Systematic error analysis on real AI traces. Read traces, judge pass/fail, let failure categories emerge from data, compute failure rates, decide what to fix. Use when you have 50+ test cases or are seeing production failures. Do NOT use when you have fewer than 20 test cases (use /start-evals first).",
+  "url": "https://raw.githubusercontent.com/breethomas/bette-think/refs/heads/main/plugins/pm-thought-partner/skills/upgrade-evals/SKILL.md",
+  "project": "/breethomas/bette-think",
+  "verified": false,
+  "versionCommitSha": "6b7491b",
+  "benchmarkScore": 95,
+  "relevance": 58.85113525390625,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "eval"
+  ]
+}

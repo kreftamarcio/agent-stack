@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:review",
+  "name": "review",
+  "slug": "review",
+  "full_slug": "top500_curated__review",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 75.28,
+  "description": "Analyze the available skill set and recommend candidate groups that could be consolidated into sub-skill bundles. Read-only — proposes a plan, does not move files.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/381_review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/381_review/SKILL.md",
+  "size_bytes": 2774,
+  "word_count": 400,
+  "has_frontmatter": true,
+  "tags": []
+}

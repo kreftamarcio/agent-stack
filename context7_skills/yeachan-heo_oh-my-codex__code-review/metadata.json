@@ -1,0 +1,17 @@
+{
+  "name": "code-review",
+  "description": "Run a comprehensive code review",
+  "url": "https://raw.githubusercontent.com/yeachan-heo/oh-my-codex/refs/heads/main/skills/code-review/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "0bf1832",
+  "benchmarkScore": 88,
+  "project": "/yeachan-heo/oh-my-codex",
+  "installCount": 24,
+  "relevance": 267.6239929199219,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 6589
+}

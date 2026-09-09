@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:vercel-optimize",
+  "name": "vercel-optimize",
+  "slug": "vercel-optimize",
+  "full_slug": "top500_curated__vercel-optimize",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.42,
+  "description": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/450_vercel-optimize/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/450_vercel-optimize/SKILL.md",
+  "size_bytes": 17311,
+  "word_count": 2130,
+  "has_frontmatter": true,
+  "tags": []
+}

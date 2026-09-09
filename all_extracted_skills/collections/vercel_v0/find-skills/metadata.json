@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:find-skills",
+  "name": "find-skills",
+  "slug": "find-skills",
+  "full_slug": "vercel_v0__find-skills",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used w",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/find-skills/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/find-skills/SKILL.md",
+  "size_bytes": 5472,
+  "word_count": 846,
+  "has_frontmatter": true,
+  "tags": []
+}

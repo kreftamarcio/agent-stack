@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-agent",
+  "name": "convex-agent",
+  "slug": "convex-agent",
+  "full_slug": "global_registry__convex-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.56,
+  "description": "Add an AI agent / RAG backend (@convex-dev/agent) to the Convex app.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3483_28c411ed81b9_convex-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3483_28c411ed81b9_convex-agent/SKILL.md",
+  "size_bytes": 1721,
+  "word_count": 267,
+  "has_frontmatter": true,
+  "tags": []
+}

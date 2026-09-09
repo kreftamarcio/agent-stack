@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gh-address-comments",
+  "name": "gh-address-comments",
+  "slug": "gh-address-comments",
+  "full_slug": "global_registry__gh-address-comments",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.83,
+  "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0283_a137eabadc01_gh-address-comments/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0283_a137eabadc01_gh-address-comments/SKILL.md",
+  "size_bytes": 1278,
+  "word_count": 205,
+  "has_frontmatter": true,
+  "tags": []
+}

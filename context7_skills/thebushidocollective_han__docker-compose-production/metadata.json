@@ -1,0 +1,15 @@
+{
+  "name": "docker-compose-production",
+  "description": "Use when deploying Docker Compose applications to production including security hardening, resource management, health checks, logging, monitoring, and high-availability patterns.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/docker-compose/skills/docker-compose-production/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 77,
+  "project": "/thebushidocollective/han",
+  "installCount": 20,
+  "relevance": 58.1409912109375,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

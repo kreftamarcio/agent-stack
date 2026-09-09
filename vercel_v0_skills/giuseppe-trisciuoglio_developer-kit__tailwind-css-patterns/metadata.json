@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-css-patterns",
+  "description": "Provides comprehensive Tailwind CSS utility-first styling patterns including responsive design, layout utilities, flexbox, grid, spacing, typography, colors, and modern CSS best practices. Use when styling React/Vue/Svelte components, building responsive layouts, implementing design systems, or optimizing CSS workflow.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/tailwind-css-patterns/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a02e282",
+  "benchmarkScore": 72,
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "installCount": 973,
+  "relevance": 58.540287017822266,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

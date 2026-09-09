@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:workshop-create",
+  "name": "workshop-create",
+  "slug": "workshop-create",
+  "full_slug": "global_registry__workshop-create",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create a new workshop or use an existing directory as one. Handles two paths: (A) use an existing local directory the operator points at, or (B) create a new private GitHub repo in the signed-in account. Never creates a ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0898_c0e91e8adbbd_workshop-create/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0898_c0e91e8adbbd_workshop-create/SKILL.md",
+  "size_bytes": 4843,
+  "word_count": 787,
+  "has_frontmatter": true,
+  "tags": []
+}

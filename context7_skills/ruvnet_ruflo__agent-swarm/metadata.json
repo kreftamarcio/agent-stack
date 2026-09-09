@@ -1,0 +1,14 @@
+{
+  "name": "agent-swarm",
+  "description": "Agent skill for swarm - invoke with $agent-swarm",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/.agents/skills/agent-swarm/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b65f27e",
+  "benchmarkScore": 95,
+  "relevance": 43.908973693847656,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "agent"
+  ]
+}

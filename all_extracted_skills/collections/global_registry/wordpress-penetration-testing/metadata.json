@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wordpress-penetration-testing",
+  "name": "wordpress-penetration-testing",
+  "slug": "wordpress-penetration-testing",
+  "full_slug": "global_registry__wordpress-penetration-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.79,
+  "description": "Assess WordPress installations for common vulnerabilities and WordPress 7.0 attack surfaces.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4619_53f0e61c083d_wordpress-penetration-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4619_53f0e61c083d_wordpress-penetration-testing/SKILL.md",
+  "size_bytes": 1487,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-resource-lookup",
+  "name": "azure-resource-lookup",
+  "slug": "azure-resource-lookup",
+  "full_slug": "top500_curated__azure-resource-lookup",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.63,
+  "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \\\"list the websites in my subscription\\\", \\\"list my web apps\\\", \\\"show my app services\\\", \\\"list virtual machines\\\", \\\"li",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/436_azure-resource-lookup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/436_azure-resource-lookup/SKILL.md",
+  "size_bytes": 5526,
+  "word_count": 850,
+  "has_frontmatter": true,
+  "tags": []
+}

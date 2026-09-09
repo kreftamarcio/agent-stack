@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-vue2",
+  "name": "markstream-vue2",
+  "slug": "markstream-vue2",
+  "full_slug": "global_registry__markstream-vue2",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.5,
+  "description": "Integrate markstream-vue2 into Vue 2.6 or 2.7 with correct Composition API decisions, CSS, streaming state, optional peers, and scoped overrides.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8014_19e529f32196_markstream-vue2/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8014_19e529f32196_markstream-vue2/SKILL.md",
+  "size_bytes": 1551,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-router",
+  "name": "expo-router",
+  "slug": "expo-router",
+  "full_slug": "global_registry__expo-router",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1235_34d05175835d_expo-router/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1235_34d05175835d_expo-router/SKILL.md",
+  "size_bytes": 6866,
+  "word_count": 806,
+  "has_frontmatter": true,
+  "tags": []
+}

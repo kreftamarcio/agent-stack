@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monte-carlo-push-ingestion",
+  "name": "monte-carlo-push-ingestion",
+  "slug": "monte-carlo-push-ingestion",
+  "full_slug": "global_registry__monte-carlo-push-ingestion",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Expert guide for pushing metadata, lineage, and query logs to Monte Carlo from any data warehouse.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3869_d1e7c968f01c_monte-carlo-push-ingestion/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3869_d1e7c968f01c_monte-carlo-push-ingestion/SKILL.md",
+  "size_bytes": 1512,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-event-action",
+  "name": "makepad-event-action",
+  "slug": "makepad-event-action",
+  "full_slug": "global_registry__makepad-event-action",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Makepad event and action handling. Triggers on:\\nmakepad event, makepad action, Event enum, ActionTrait, handle_event,\\nMouseDown, KeyDown, TouchUpdate, Hit, FingerDown, post_action,\\nmakepad \\u4e8b\\u4e",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6311_7d319f51d90f_makepad-event-action/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6311_7d319f51d90f_makepad-event-action/SKILL.md",
+  "size_bytes": 1789,
+  "word_count": 162,
+  "has_frontmatter": true,
+  "tags": []
+}

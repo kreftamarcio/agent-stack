@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:basecamp-automation",
+  "name": "basecamp-automation",
+  "slug": "basecamp-automation",
+  "full_slug": "global_registry__basecamp-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5414_e1f65aea9c27_basecamp-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5414_e1f65aea9c27_basecamp-automation/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web3-testing",
+  "name": "web3-testing",
+  "slug": "web3-testing",
+  "full_slug": "global_registry__web3-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7184_29bc040c0550_web3-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7184_29bc040c0550_web3-testing/SKILL.md",
+  "size_bytes": 1467,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

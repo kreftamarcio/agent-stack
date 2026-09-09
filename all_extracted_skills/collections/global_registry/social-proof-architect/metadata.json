@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:social-proof-architect",
+  "name": "social-proof-architect",
+  "slug": "social-proof-architect",
+  "full_slug": "global_registry__social-proof-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "One sentence - what this skill does and when to invoke it",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6922_cac061f92518_social-proof-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6922_cac061f92518_social-proof-architect/SKILL.md",
+  "size_bytes": 1378,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

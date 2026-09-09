@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sendblue-notify",
+  "name": "sendblue-notify",
+  "slug": "sendblue-notify",
+  "full_slug": "global_registry__sendblue-notify",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Text the user's phone when a long-running task, agent turn, or scheduled job finishes \\u2014 via @sendblue/cli for outbound, optionally wired to a Claude Code Stop hook for automatic fire.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2897_09e6a4cd69b7_sendblue-notify/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2897_09e6a4cd69b7_sendblue-notify/SKILL.md",
+  "size_bytes": 1504,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

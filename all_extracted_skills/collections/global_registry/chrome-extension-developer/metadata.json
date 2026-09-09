@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:chrome-extension-developer",
+  "name": "chrome-extension-developer",
+  "slug": "chrome-extension-developer",
+  "full_slug": "global_registry__chrome-extension-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.25,
+  "description": "Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context communication.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3325_9170bacc206b_chrome-extension-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3325_9170bacc206b_chrome-extension-developer/SKILL.md",
+  "size_bytes": 1478,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

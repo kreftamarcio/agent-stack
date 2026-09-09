@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:twilio-communications",
+  "name": "twilio-communications",
+  "slug": "twilio-communications",
+  "full_slug": "global_registry__twilio-communications",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.22,
+  "description": "Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA). Covers the full spectrum from simple notifications to complex IVR systems and multi-channel authen",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4764_e4a6e7c5304e_twilio-communications/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4764_e4a6e7c5304e_twilio-communications/SKILL.md",
+  "size_bytes": 1751,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

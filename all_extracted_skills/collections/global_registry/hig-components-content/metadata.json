@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hig-components-content",
+  "name": "hig-components-content",
+  "slug": "hig-components-content",
+  "full_slug": "global_registry__hig-components-content",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Apple Human Interface Guidelines for content display components.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1611_fc229a8b35e0_hig-components-content/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1611_fc229a8b35e0_hig-components-content/SKILL.md",
+  "size_bytes": 1277,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

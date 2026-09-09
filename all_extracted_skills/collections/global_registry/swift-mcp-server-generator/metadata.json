@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swift-mcp-server-generator",
+  "name": "swift-mcp-server-generator",
+  "slug": "swift-mcp-server-generator",
+  "full_slug": "global_registry__swift-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate a complete Model Context Protocol server project in Swift using the official MCP Swift SDK package.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0881_3891901ae59b_swift-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0881_3891901ae59b_swift-mcp-server-generator/SKILL.md",
+  "size_bytes": 17652,
+  "word_count": 1544,
+  "has_frontmatter": true,
+  "tags": []
+}

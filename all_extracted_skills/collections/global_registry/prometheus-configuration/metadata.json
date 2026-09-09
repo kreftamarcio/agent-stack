@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prometheus-configuration",
+  "name": "prometheus-configuration",
+  "slug": "prometheus-configuration",
+  "full_slug": "global_registry__prometheus-configuration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2814_7ac8c9548709_prometheus-configuration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2814_7ac8c9548709_prometheus-configuration/SKILL.md",
+  "size_bytes": 1345,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

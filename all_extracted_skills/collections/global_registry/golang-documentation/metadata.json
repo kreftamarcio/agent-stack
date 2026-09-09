@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-documentation",
+  "name": "golang-documentation",
+  "slug": "golang-documentation",
+  "full_slug": "global_registry__golang-documentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 66.69,
+  "description": "Comprehensive documentation guide for Golang projects, covering godoc comments, README, CONTRIBUTING, CHANGELOG, Go Playground, Example tests, API docs, and llms.txt. Use when writing or reviewing doc comments, documenta",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0992_a68a23965bac_golang-documentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0992_a68a23965bac_golang-documentation/SKILL.md",
+  "size_bytes": 13979,
+  "word_count": 1785,
+  "has_frontmatter": true,
+  "tags": []
+}

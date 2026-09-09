@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-organize-drive-folder",
+  "name": "recipe-organize-drive-folder",
+  "slug": "recipe-organize-drive-folder",
+  "full_slug": "global_registry__recipe-organize-drive-folder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.87,
+  "description": "Create a Google Drive folder structure and move files into the right locations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1277_f0cd0d08f135_recipe-organize-drive-folder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1277_f0cd0d08f135_recipe-organize-drive-folder/SKILL.md",
+  "size_bytes": 1073,
+  "word_count": 126,
+  "has_frontmatter": true,
+  "tags": []
+}

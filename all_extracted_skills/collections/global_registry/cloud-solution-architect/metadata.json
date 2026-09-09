@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cloud-solution-architect",
+  "name": "cloud-solution-architect",
+  "slug": "cloud-solution-architect",
+  "full_slug": "global_registry__cloud-solution-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1171_7b418b2993f3_cloud-solution-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1171_7b418b2993f3_cloud-solution-architect/SKILL.md",
+  "size_bytes": 17482,
+  "word_count": 2453,
+  "has_frontmatter": true,
+  "tags": []
+}

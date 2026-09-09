@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:aif-grounded",
+  "name": "aif-grounded",
+  "slug": "aif-grounded",
+  "full_slug": "context7_verified__aif-grounded",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.8,
+  "description": "Reliability gate for answers. Forces evidence-based reasoning, explicit uncertainty, and “insufficient information” instead of guesses. Use when user says “be 100% sure”, “no hallucinations”, “only if verified”, “grounde",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/lee-to_ai-factory__aif-grounded/SKILL.md",
+  "relative_path": "context7_skills/lee-to_ai-factory__aif-grounded/SKILL.md",
+  "size_bytes": 5384,
+  "word_count": 780,
+  "has_frontmatter": true,
+  "tags": []
+}

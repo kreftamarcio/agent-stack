@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-keyword-strategist",
+  "name": "seo-keyword-strategist",
+  "slug": "seo-keyword-strategist",
+  "full_slug": "global_registry__seo-keyword-strategist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.03,
+  "description": "Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based on the topic. Prevents over-optimization. Use PROACTIVELY for content optimization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7777_86fc95b4f109_seo-keyword-strategist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7777_86fc95b4f109_seo-keyword-strategist/SKILL.md",
+  "size_bytes": 1703,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

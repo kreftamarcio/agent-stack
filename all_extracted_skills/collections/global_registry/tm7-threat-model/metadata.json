@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tm7-threat-model",
+  "name": "tm7-threat-model",
+  "slug": "tm7-threat-model",
+  "full_slug": "global_registry__tm7-threat-model",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.85,
+  "description": "Creates valid Microsoft Threat Modeling Tool (.tm7) files compatible with the Microsoft Threat Modeling Tool v7.3+. Use this skill whenever asked to create, generate, or modify a .tm7 threat model file, or when performin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0708_95ace9b43a41_tm7-threat-model/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0708_95ace9b43a41_tm7-threat-model/SKILL.md",
+  "size_bytes": 14975,
+  "word_count": 1490,
+  "has_frontmatter": true,
+  "tags": []
+}

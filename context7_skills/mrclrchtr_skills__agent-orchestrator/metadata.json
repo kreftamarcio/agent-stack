@@ -1,0 +1,16 @@
+{
+  "name": "agent-orchestrator",
+  "description": "Orchestrate complex work via a phase-gated multi-agent loop (audit → design → implement → review → validate → deliver). Use when you need to split work into subsystems, run independent audits, reconcile findings into a confirmed issue list, delegate fixes in clusters, enforce PASS/FAIL review gates, and drive an end-to-end validated delivery. Do not use for small, single-file tasks.",
+  "url": "https://raw.githubusercontent.com/mrclrchtr/skills/refs/heads/main/skills/agent-orchestrator/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "ca2afc1",
+  "benchmarkScore": 100,
+  "project": "/mrclrchtr/skills",
+  "relevance": 57.28205490112305,
+  "trustScore": 8.3,
+  "matched_queries": [
+    "orchestrator"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1609
+}

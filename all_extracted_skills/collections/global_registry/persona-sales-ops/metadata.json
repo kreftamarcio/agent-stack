@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:persona-sales-ops",
+  "name": "persona-sales-ops",
+  "slug": "persona-sales-ops",
+  "full_slug": "global_registry__persona-sales-ops",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "persona",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.06,
+  "description": "Manage sales workflows — track deals, schedule calls, client comms.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1249_0a77d0fa4146_persona-sales-ops/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1249_0a77d0fa4146_persona-sales-ops/SKILL.md",
+  "size_bytes": 1302,
+  "word_count": 172,
+  "has_frontmatter": true,
+  "tags": []
+}

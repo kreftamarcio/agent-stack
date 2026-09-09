@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:debugging-and-error-recovery",
+  "name": "debugging-and-error-recovery",
+  "slug": "debugging-and-error-recovery",
+  "full_slug": "global_registry__debugging-and-error-recovery",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the roo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2397_2fa87257b9c2_debugging-and-error-recovery/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2397_2fa87257b9c2_debugging-and-error-recovery/SKILL.md",
+  "size_bytes": 1692,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

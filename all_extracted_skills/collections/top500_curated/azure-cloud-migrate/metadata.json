@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-cloud-migrate",
+  "name": "azure-cloud-migrate",
+  "slug": "azure-cloud-migrate",
+  "full_slug": "top500_curated__azure-cloud-migrate",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.11,
+  "description": "Assess and migrate cross-cloud workloads to Azure with reports and code conversion. Supports Lambda→Functions, Beanstalk/Heroku/App Engine→App Service, Fargate/Kubernetes/Cloud Run/Spring Boot→Container Apps. WHEN: migra",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/465_azure-cloud-migrate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/465_azure-cloud-migrate/SKILL.md",
+  "size_bytes": 4355,
+  "word_count": 416,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-examples",
+  "name": "expo-examples",
+  "slug": "expo-examples",
+  "full_slug": "global_registry__expo-examples",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a thir",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1231_8ad073e4df8d_expo-examples/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1231_8ad073e4df8d_expo-examples/SKILL.md",
+  "size_bytes": 6744,
+  "word_count": 938,
+  "has_frontmatter": true,
+  "tags": []
+}

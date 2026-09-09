@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:react-start",
+  "name": "react-start",
+  "slug": "react-start",
+  "full_slug": "context7_verified__react-start",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.0,
+  "description": "React bindings for TanStack Start: createStart, StartClient, StartServer, React-specific imports, re-exports from @tanstack/react-router, full project setup with React, useServerFn hook.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tanstack_router__react-start/SKILL.md",
+  "relative_path": "context7_skills/tanstack_router__react-start/SKILL.md",
+  "size_bytes": 951,
+  "word_count": 112,
+  "has_frontmatter": true,
+  "tags": []
+}

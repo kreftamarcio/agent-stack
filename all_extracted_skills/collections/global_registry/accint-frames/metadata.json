@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:accint-frames",
+  "name": "accint-frames",
+  "slug": "accint-frames",
+  "full_slug": "global_registry__accint-frames",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.28,
+  "description": "Drain acc's deliberation queue \\u2014 open/waiting brain_frames checkpointed by headless runs \\u2014 via acc_act(runtime=\\\"continue\\\").",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3543_afab6eacdb53_accint-frames/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3543_afab6eacdb53_accint-frames/SKILL.md",
+  "size_bytes": 1366,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

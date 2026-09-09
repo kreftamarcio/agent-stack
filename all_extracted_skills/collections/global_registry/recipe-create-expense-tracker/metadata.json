@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-expense-tracker",
+  "name": "recipe-create-expense-tracker",
+  "slug": "recipe-create-expense-tracker",
+  "full_slug": "global_registry__recipe-create-expense-tracker",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.91,
+  "description": "Set up a Google Sheets spreadsheet for tracking expenses with headers and initial entries.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1268_5de187dc886f_recipe-create-expense-tracker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1268_5de187dc886f_recipe-create-expense-tracker/SKILL.md",
+  "size_bytes": 1171,
+  "word_count": 136,
+  "has_frontmatter": true,
+  "tags": []
+}

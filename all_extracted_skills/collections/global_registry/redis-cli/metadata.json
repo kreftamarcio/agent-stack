@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:redis-cli",
+  "name": "redis-cli",
+  "slug": "redis-cli",
+  "full_slug": "global_registry__redis-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving querying, inspecting, debugging, or managing Redis from the comman",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4326_7160fd56a1f1_redis-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4326_7160fd56a1f1_redis-cli/SKILL.md",
+  "size_bytes": 1662,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

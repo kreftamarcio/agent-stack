@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bdistill-knowledge-extraction",
+  "name": "bdistill-knowledge-extraction",
+  "slug": "bdistill-knowledge-extraction",
+  "full_slug": "global_registry__bdistill-knowledge-extraction",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.34,
+  "description": "Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3309_fd93e081c6df_bdistill-knowledge-extraction/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3309_fd93e081c6df_bdistill-knowledge-extraction/SKILL.md",
+  "size_bytes": 1438,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

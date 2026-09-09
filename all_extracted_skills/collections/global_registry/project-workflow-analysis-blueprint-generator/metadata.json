@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:project-workflow-analysis-blueprint-generator",
+  "name": "project-workflow-analysis-blueprint-generator",
+  "slug": "project-workflow-analysis-blueprint-generator",
+  "full_slug": "global_registry__project-workflow-analysis-blueprint-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Comprehensive technology-agnostic prompt generator for documenting end-to-end application workflows. Automatically detects project architecture patterns, technology stacks, and data flow patterns to generate detailed imp",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0855_9503a5afa362_project-workflow-analysis-blueprint-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0855_9503a5afa362_project-workflow-analysis-blueprint-generator/SKILL.md",
+  "size_bytes": 10879,
+  "word_count": 1367,
+  "has_frontmatter": true,
+  "tags": []
+}

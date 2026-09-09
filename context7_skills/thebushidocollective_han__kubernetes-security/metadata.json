@@ -1,0 +1,17 @@
+{
+  "name": "kubernetes-security",
+  "description": "Use when implementing Kubernetes security best practices including RBAC, pod security policies, and network policies.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/kubernetes/skills/kubernetes-security/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 72,
+  "project": "/thebushidocollective/han",
+  "installCount": 9,
+  "relevance": 52.508460998535156,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 857
+}

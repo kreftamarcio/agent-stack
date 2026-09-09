@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mobile-reverse",
+  "name": "mobile-reverse",
+  "slug": "mobile-reverse",
+  "full_slug": "global_registry__mobile-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection), SSL-pinning and jailbreak/root-detection bypass, per OWASP MASTG.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4249_2aa38cd0e45f_mobile-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4249_2aa38cd0e45f_mobile-reverse/SKILL.md",
+  "size_bytes": 1634,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

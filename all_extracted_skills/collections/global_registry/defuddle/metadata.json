@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:defuddle",
+  "name": "defuddle",
+  "slug": "defuddle",
+  "full_slug": "global_registry__defuddle",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.82,
+  "description": "Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to save tokens. Use instead of WebFetch when the user provides a URL to read or analyze, for online documentation, article",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0969_bb4d668f63e2_defuddle/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0969_bb4d668f63e2_defuddle/SKILL.md",
+  "size_bytes": 1123,
+  "word_count": 184,
+  "has_frontmatter": true,
+  "tags": []
+}

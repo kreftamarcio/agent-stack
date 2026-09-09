@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:publish-to-pages",
+  "name": "publish-to-pages",
+  "slug": "publish-to-pages",
+  "full_slug": "global_registry__publish-to-pages",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Publish presentations and web content to GitHub Pages. Converts PPTX, PDF, HTML, or Google Slides to a live GitHub Pages URL. Handles repo creation, file conversion, Pages enablement, and returns the live URL. Use when t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0601_c0a20d63413a_publish-to-pages/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0601_c0a20d63413a_publish-to-pages/SKILL.md",
+  "size_bytes": 4540,
+  "word_count": 647,
+  "has_frontmatter": true,
+  "tags": []
+}

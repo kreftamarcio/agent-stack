@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pubmed-database",
+  "name": "pubmed-database",
+  "slug": "pubmed-database",
+  "full_slug": "global_registry__pubmed-database",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython (Bio.Entrez). Use this for direct HTTP/REST work or custom A",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6654_c15c33a60d4a_pubmed-database/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6654_c15c33a60d4a_pubmed-database/SKILL.md",
+  "size_bytes": 1746,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

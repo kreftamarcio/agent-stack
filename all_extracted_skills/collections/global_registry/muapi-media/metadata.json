@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:muapi-media",
+  "name": "muapi-media",
+  "slug": "muapi-media",
+  "full_slug": "global_registry__muapi-media",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, polling, and output downloads.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2709_902c96d3c631_muapi-media/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2709_902c96d3c631_muapi-media/SKILL.md",
+  "size_bytes": 1331,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

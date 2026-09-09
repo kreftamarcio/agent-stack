@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:learn",
+  "name": "learn",
+  "slug": "learn",
+  "full_slug": "global_registry__learn",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercises. Use when the user asks to learn, understand, practice, drill, review, study, or ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6231_294e00e8a31c_learn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6231_294e00e8a31c_learn/SKILL.md",
+  "size_bytes": 1681,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

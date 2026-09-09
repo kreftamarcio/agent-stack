@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dogfood",
+  "name": "dogfood",
+  "slug": "dogfood",
+  "full_slug": "global_registry__dogfood",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.02,
+  "description": "Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to \"dogfood\", \"QA\", \"exploratory test\", \"find issues\", \"bug hunt\", \"test this app/site/platform\", or review th",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0504_4a0af2e65dac_dogfood/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0504_4a0af2e65dac_dogfood/SKILL.md",
+  "size_bytes": 10605,
+  "word_count": 1519,
+  "has_frontmatter": true,
+  "tags": []
+}

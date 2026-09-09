@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:reverse-engineer",
+  "name": "reverse-engineer",
+  "slug": "reverse-engineer",
+  "full_slug": "global_registry__reverse-engineer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6729_9bc186480e2a_reverse-engineer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6729_9bc186480e2a_reverse-engineer/SKILL.md",
+  "size_bytes": 1604,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

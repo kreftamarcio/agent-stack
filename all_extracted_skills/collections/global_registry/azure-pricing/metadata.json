@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-pricing",
+  "name": "azure-pricing",
+  "slug": "azure-pricing",
+  "full_slug": "global_registry__azure-pricing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Fetches real-time Azure retail pricing using the Azure Retail Prices API (prices.azure.com) and estimates Copilot Studio agent credit consumption. Use when the user asks about the cost of any Azure service, wants to comp",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0552_d5c4fd637137_azure-pricing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0552_d5c4fd637137_azure-pricing/SKILL.md",
+  "size_bytes": 9494,
+  "word_count": 1291,
+  "has_frontmatter": true,
+  "tags": []
+}

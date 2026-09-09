@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agentation",
+  "name": "agentation",
+  "slug": "agentation",
+  "full_slug": "context7_verified__agentation",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.7,
+  "description": "Add Agentation visual feedback toolbar to a Next.js project",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/benjitaylor_agentation__agentation/SKILL.md",
+  "relative_path": "context7_skills/benjitaylor_agentation__agentation/SKILL.md",
+  "size_bytes": 2294,
+  "word_count": 324,
+  "has_frontmatter": true,
+  "tags": []
+}

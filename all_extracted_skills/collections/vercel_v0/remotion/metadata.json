@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:remotion",
+  "name": "remotion",
+  "slug": "remotion",
+  "full_slug": "vercel_v0__remotion",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Remotion renderer for json-render that turns JSON timeline specs into videos. Use when working with @json-render/remotion, building video compositions from JSON, creating video catalogs, or rendering AI-generated video t",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/remotion/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/remotion/SKILL.md",
+  "size_bytes": 3064,
+  "word_count": 369,
+  "has_frontmatter": true,
+  "tags": []
+}

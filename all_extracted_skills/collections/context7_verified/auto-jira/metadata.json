@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:auto-jira",
+  "name": "auto-jira",
+  "slug": "auto-jira",
+  "full_slug": "context7_verified__auto-jira",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Autonomously work on Jira backlog tickets, creating PRs and shepherding them to merge",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/datadog_datadog-agent__auto-jira/SKILL.md",
+  "relative_path": "context7_skills/datadog_datadog-agent__auto-jira/SKILL.md",
+  "size_bytes": 773,
+  "word_count": 98,
+  "has_frontmatter": true,
+  "tags": []
+}

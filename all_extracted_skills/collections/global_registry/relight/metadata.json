@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:relight",
+  "name": "relight",
+  "slug": "relight",
+  "full_slug": "global_registry__relight",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.08,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1814_e07c8bf637c8_relight/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1814_e07c8bf637c8_relight/SKILL.md",
+  "size_bytes": 10160,
+  "word_count": 1222,
+  "has_frontmatter": true,
+  "tags": []
+}

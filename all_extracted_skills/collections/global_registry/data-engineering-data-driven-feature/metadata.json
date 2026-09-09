@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:data-engineering-data-driven-feature",
+  "name": "data-engineering-data-driven-feature",
+  "slug": "data-engineering-data-driven-feature",
+  "full_slug": "global_registry__data-engineering-data-driven-feature",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build features guided by data insights, A/B testing, and continuous measurement using specialized agents for analysis, implementation, and experimentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5705_464679e7dde9_data-engineering-data-driven-feature/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5705_464679e7dde9_data-engineering-data-driven-feature/SKILL.md",
+  "size_bytes": 1693,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

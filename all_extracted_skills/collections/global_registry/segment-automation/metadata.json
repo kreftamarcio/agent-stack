@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:segment-automation",
+  "name": "segment-automation",
+  "slug": "segment-automation",
+  "full_slug": "global_registry__segment-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page views, aliases, batch operations. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6816_afe92ce4a369_segment-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6816_afe92ce4a369_segment-automation/SKILL.md",
+  "size_bytes": 1630,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

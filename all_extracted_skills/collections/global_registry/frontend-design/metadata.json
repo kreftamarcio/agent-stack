@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-design",
+  "name": "frontend-design",
+  "slug": "frontend-design",
+  "full_slug": "global_registry__frontend-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.7,
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1310_71646f79134b_frontend-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1310_71646f79134b_frontend-design/SKILL.md",
+  "size_bytes": 9390,
+  "word_count": 1516,
+  "has_frontmatter": true,
+  "tags": []
+}

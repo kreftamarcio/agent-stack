@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ab-testing",
+  "name": "ab-testing",
+  "slug": "ab-testing",
+  "full_slug": "global_registry__ab-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3994_29642f1e9cde_ab-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3994_29642f1e9cde_ab-testing/SKILL.md",
+  "size_bytes": 1446,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

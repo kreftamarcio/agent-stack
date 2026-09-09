@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-developer-index",
+  "name": "firecrawl-developer-index",
+  "slug": "firecrawl-developer-index",
+  "full_slug": "global_registry__firecrawl-developer-index",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 44.32,
+  "description": "Search issues, merged pull requests, READMEs, and documentation. Use when the question is how a library or API behaves, what an error means, or whether a bug was fixed; prefer this over a general web page.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3690_efce72e4fb22_firecrawl-developer-index/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3690_efce72e4fb22_firecrawl-developer-index/SKILL.md",
+  "size_bytes": 7650,
+  "word_count": 1192,
+  "has_frontmatter": true,
+  "tags": []
+}

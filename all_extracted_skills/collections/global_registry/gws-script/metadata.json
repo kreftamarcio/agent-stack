@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-script",
+  "name": "gws-script",
+  "slug": "gws-script",
+  "full_slug": "global_registry__gws-script",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.66,
+  "description": "Manage Google Apps Script projects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1092_d883539fd4bc_gws-script/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1092_d883539fd4bc_gws-script/SKILL.md",
+  "size_bytes": 2033,
+  "word_count": 305,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:adobe-illustrator-scripting",
+  "name": "adobe-illustrator-scripting",
+  "slug": "adobe-illustrator-scripting",
+  "full_slug": "top500_curated__adobe-illustrator-scripting",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Write, debug, and optimize Adobe Illustrator automation scripts using ExtendScript (JavaScript/JSX). Use when creating or modifying scripts that manipulate documents, layers, paths, text frames, colors, symbols, artboard",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/419_adobe-illustrator-scripting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/419_adobe-illustrator-scripting/SKILL.md",
+  "size_bytes": 35264,
+  "word_count": 4395,
+  "has_frontmatter": true,
+  "tags": []
+}

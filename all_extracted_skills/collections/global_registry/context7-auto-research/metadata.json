@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context7-auto-research",
+  "name": "context7-auto-research",
+  "slug": "context7-auto-research",
+  "full_slug": "global_registry__context7-auto-research",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.11,
+  "description": "Automatically fetch latest library/framework documentation for Claude Code via Context7 API. Use when you need up-to-date documentation for libraries and frameworks or asking about React, Next.js, Prisma, or any other po",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8183_1731ad9f0eb7_context7-auto-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8183_1731ad9f0eb7_context7-auto-research/SKILL.md",
+  "size_bytes": 1728,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

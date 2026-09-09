@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-setup",
+  "name": "ui-setup",
+  "slug": "ui-setup",
+  "full_slug": "global_registry__ui-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Interactive setup wizard \\u2014 guides you step-by-step to configure the design system for your project",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7113_6e5f95411ebc_ui-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7113_6e5f95411ebc_ui-setup/SKILL.md",
+  "size_bytes": 1404,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

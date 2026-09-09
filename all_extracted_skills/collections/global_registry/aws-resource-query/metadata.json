@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-resource-query",
+  "name": "aws-resource-query",
+  "slug": "aws-resource-query",
+  "full_slug": "global_registry__aws-resource-query",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Query AWS resources using natural language. Covers EC2, S3, RDS, Lambda, ECS, EKS, Secrets Manager, IAM, VPC, networking, messaging, and more. Strictly read-only — no writes, deletes, or mutations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0759_094f9ae0e4ec_aws-resource-query/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0759_094f9ae0e4ec_aws-resource-query/SKILL.md",
+  "size_bytes": 22097,
+  "word_count": 2204,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:logic-fix-all",
+  "name": "logic-fix-all",
+  "slug": "logic-fix-all",
+  "full_slug": "global_registry__logic-fix-all",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Autonomous repository-wide audit-and-fix pipeline: health \\u2192 review \\u2192 locate/explain \\u2192 fix \\u2192 diff-verify \\u2192 iterate until clean. Starts with a mandatory consent prompt (token-intensive); after cons",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6260_20abd66b9a88_logic-fix-all/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6260_20abd66b9a88_logic-fix-all/SKILL.md",
+  "size_bytes": 1707,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

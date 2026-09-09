@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cross-platform-contract-propagation-audit",
+  "name": "cross-platform-contract-propagation-audit",
+  "slug": "cross-platform-contract-propagation-audit",
+  "full_slug": "global_registry__cross-platform-contract-propagation-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clients, analytics, and tests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5667_ede2b87b961b_cross-platform-contract-propagation-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5667_ede2b87b961b_cross-platform-contract-propagation-audit/SKILL.md",
+  "size_bytes": 1694,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-vue2-cli",
+  "name": "markstream-vue2-cli",
+  "slug": "markstream-vue2-cli",
+  "full_slug": "global_registry__markstream-vue2-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.46,
+  "description": "Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative code-block defaults.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8043_19ad731ed7b1_markstream-vue2-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8043_19ad731ed7b1_markstream-vue2-cli/SKILL.md",
+  "size_bytes": 1533,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

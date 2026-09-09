@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:docs-writer",
+  "name": "docs-writer",
+  "slug": "docs-writer",
+  "full_slug": "official_providers__docs-writer",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 84.95,
+  "description": "Always use this skill when the task involves writing, reviewing, or editing files in the `/docs` directory or any `.md` files in the repository.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/gemini-cli/docs-writer_9cbbe706b21a/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/gemini-cli/docs-writer_9cbbe706b21a/SKILL.md",
+  "size_bytes": 8790,
+  "word_count": 1269,
+  "has_frontmatter": true,
+  "tags": []
+}

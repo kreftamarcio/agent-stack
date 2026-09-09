@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:idea-os",
+  "name": "idea-os",
+  "slug": "idea-os",
+  "full_slug": "global_registry__idea-os",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Five-phase pipeline (triage \\u2192 clarify \\u2192 research \\u2192 PRD \\u2192 plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, and a phased executi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6129_0d94f55e4f04_idea-os/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6129_0d94f55e4f04_idea-os/SKILL.md",
+  "size_bytes": 1747,
+  "word_count": 193,
+  "has_frontmatter": true,
+  "tags": []
+}

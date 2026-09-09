@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:writing-for-agents",
+  "name": "writing-for-agents",
+  "slug": "writing-for-agents",
+  "full_slug": "global_registry__writing-for-agents",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.9,
+  "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0163_5fb0a9dc273d_writing-for-agents/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0163_5fb0a9dc273d_writing-for-agents/SKILL.md",
+  "size_bytes": 10886,
+  "word_count": 1777,
+  "has_frontmatter": true,
+  "tags": []
+}

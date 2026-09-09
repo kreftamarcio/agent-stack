@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:google-agents-cli-adk-code",
+  "name": "google-agents-cli-adk-code",
+  "slug": "google-agents-cli-adk-code",
+  "full_slug": "official_providers__google-agents-cli-adk-code",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 46.81,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/agents-cli/google-agents-cli-adk-code_300ff70f0c27/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/agents-cli/google-agents-cli-adk-code_300ff70f0c27/SKILL.md",
+  "size_bytes": 3937,
+  "word_count": 526,
+  "has_frontmatter": true,
+  "tags": []
+}

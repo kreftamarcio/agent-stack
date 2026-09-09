@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:agent-development",
+  "name": "Agent Development",
+  "slug": "agent-development",
+  "full_slug": "official_providers__agent-development",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.57,
+  "description": "This skill should be used when the user asks to \"create an agent\", \"add an agent\", \"write a subagent\", \"agent frontmatter\", \"when to use description\", \"agent examples\", \"agent tools\", \"agent colors\", \"autonomous agent\", ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/claude-code/Agent_Development_357638e658f4/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/claude-code/Agent_Development_357638e658f4/SKILL.md",
+  "size_bytes": 10430,
+  "word_count": 1440,
+  "has_frontmatter": true,
+  "tags": []
+}

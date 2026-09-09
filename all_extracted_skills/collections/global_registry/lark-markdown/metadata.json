@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-markdown",
+  "name": "lark-markdown",
+  "slug": "lark-markdown",
+  "full_slug": "global_registry__lark-markdown",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.52,
+  "description": "飞书 Markdown：查看、创建、上传、编辑和比较飞书中的原生 Markdown 文件。当用户要操作飞书 Markdown 文件，或比较其远端版本及本地草稿时使用。纯本地 Markdown 文件操作不触发本 skill。不负责将 Markdown 导入为飞书在线文档，也不负责文件搜索、权限、评论、移动、删除等云空间管理操作。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0292_5cbd242ab19d_lark-markdown/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0292_5cbd242ab19d_lark-markdown/SKILL.md",
+  "size_bytes": 4973,
+  "word_count": 365,
+  "has_frontmatter": true,
+  "tags": []
+}

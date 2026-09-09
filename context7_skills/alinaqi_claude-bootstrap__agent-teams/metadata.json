@@ -1,0 +1,15 @@
+{
+  "name": "agent-teams",
+  "description": "Claude Code Agent Teams - default team-based development with strict TDD pipeline enforcement",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/agent-teams/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "347dcef",
+  "benchmarkScore": 97,
+  "project": "/alinaqi/claude-bootstrap",
+  "installCount": 51,
+  "relevance": 44.58468246459961,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "agent"
+  ]
+}

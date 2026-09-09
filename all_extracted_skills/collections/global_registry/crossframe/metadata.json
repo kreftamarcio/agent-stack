@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:crossframe",
+  "name": "crossframe",
+  "slug": "crossframe",
+  "full_slug": "global_registry__crossframe",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 58.21,
+  "description": "Use when the user explicitly invokes CrossFrame or \\u8de8\\u5c3a\\u5ea6\\u7ed3\\u6784\\u8bca\\u65ad for Chinese-canonical structural diagnosis of complex relationships, organizations, institutions, public disputes, or long-ter",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1495_6071b3795e1a_crossframe/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1495_6071b3795e1a_crossframe/SKILL.md",
+  "size_bytes": 1534,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

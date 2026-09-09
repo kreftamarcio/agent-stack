@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:routerbase-model-gateway",
+  "name": "routerbase-model-gateway",
+  "slug": "routerbase-model-gateway",
+  "full_slug": "global_registry__routerbase-model-gateway",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6757_ac2a11b6b9bc_routerbase-model-gateway/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6757_ac2a11b6b9bc_routerbase-model-gateway/SKILL.md",
+  "size_bytes": 1585,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

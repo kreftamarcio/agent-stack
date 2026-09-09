@@ -1,0 +1,9 @@
+{
+  "name": "cpo-pr-review-toolkit",
+  "slug": "cpo-pr-review-toolkit",
+  "origin": "q1eval_sources",
+  "source_file": "cpo-pr-review-toolkit.md",
+  "description": "Comprehensive PR review using specialized agents",
+  "size_bytes": 4997,
+  "tier": "eval"
+}

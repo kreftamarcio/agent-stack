@@ -1,0 +1,15 @@
+{
+  "name": "git-workflow",
+  "description": "IdeaVim git workflow conventions covering commits, branches, PRs, and CI. Use when creating commits, managing branches, creating pull requests, reviewing git history, or any git-related activity in the IdeaVim project.",
+  "url": "https://raw.githubusercontent.com/jetbrains/ideavim/refs/heads/master/.claude/skills/git-workflow/SKILL.md",
+  "project": "/jetbrains/ideavim",
+  "verified": true,
+  "versionCommitSha": "9bef9a2",
+  "benchmarkScore": 94,
+  "installCount": 4,
+  "relevance": 55.2828254699707,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "git"
+  ]
+}

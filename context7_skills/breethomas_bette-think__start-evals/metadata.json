@@ -1,0 +1,14 @@
+{
+  "name": "start-evals",
+  "description": "Start AI evals without overengineering. Create your first 20 test cases in a spreadsheet using PM-Friendly Evals approach.",
+  "url": "https://raw.githubusercontent.com/breethomas/bette-think/refs/heads/main/plugins/bette-think/skills/start-evals/SKILL.md",
+  "project": "/breethomas/bette-think",
+  "verified": false,
+  "versionCommitSha": "1b25733",
+  "benchmarkScore": 100,
+  "relevance": 63.15765380859375,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "eval"
+  ]
+}

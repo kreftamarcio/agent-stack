@@ -1,0 +1,15 @@
+{
+  "name": "notebooklm",
+  "description": "Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation, library management, persistent auth. Drastically reduced hallucinations through document-only responses.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/productivity/notebooklm/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 70,
+  "installCount": 1,
+  "relevance": 19.669361114501953,
+  "trustScore": 10,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

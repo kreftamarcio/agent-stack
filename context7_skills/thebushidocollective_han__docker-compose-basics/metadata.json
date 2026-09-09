@@ -1,0 +1,15 @@
+{
+  "name": "docker-compose-basics",
+  "description": "Use when defining and running multi-container Docker applications with Docker Compose YAML configuration.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/docker-compose/skills/docker-compose-basics/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 100,
+  "installCount": 26,
+  "project": "/thebushidocollective/han",
+  "relevance": 59.49375534057617,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

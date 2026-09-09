@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-projects-dotnet",
+  "name": "azure-ai-projects-dotnet",
+  "slug": "azure-ai-projects-dotnet",
+  "full_slug": "global_registry__azure-ai-projects-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections, datasets, deployments, evaluations, and indexes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2154_0b5e5d19e105_azure-ai-projects-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2154_0b5e5d19e105_azure-ai-projects-dotnet/SKILL.md",
+  "size_bytes": 1477,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:godot-4-migration",
+  "name": "godot-4-migration",
+  "slug": "godot-4-migration",
+  "full_slug": "global_registry__godot-4-migration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.27,
+  "description": "Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and exports.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7657_873f702264a8_godot-4-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7657_873f702264a8_godot-4-migration/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

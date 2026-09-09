@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:secret-scanning",
+  "name": "secret-scanning",
+  "slug": "secret-scanning",
+  "full_slug": "global_registry__secret-scanning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Guide for configuring and managing GitHub secret scanning, push protection, custom patterns, and secret alert remediation. For pre-commit secret scanning in AI coding agents via the GitHub MCP Server, this skill referenc",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0608_e326c07b0d1e_secret-scanning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0608_e326c07b0d1e_secret-scanning/SKILL.md",
+  "size_bytes": 9626,
+  "word_count": 1364,
+  "has_frontmatter": true,
+  "tags": []
+}

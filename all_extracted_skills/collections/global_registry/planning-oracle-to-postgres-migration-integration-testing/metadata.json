@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:planning-oracle-to-postgres-migration-integration-testing",
+  "name": "planning-oracle-to-postgres-migration-integration-testing",
+  "slug": "planning-oracle-to-postgres-migration-integration-testing",
+  "full_slug": "global_registry__planning-oracle-to-postgres-migration-integration-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.27,
+  "description": "Creates an integration testing plan for .NET data access artifacts during Oracle-to-PostgreSQL database migrations. Analyzes a single project to identify repositories, DAOs, and service layers that interact with the data",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1032_96ead78a2464_planning-oracle-to-postgres-migration-integration-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1032_96ead78a2464_planning-oracle-to-postgres-migration-integration-testing/SKILL.md",
+  "size_bytes": 2685,
+  "word_count": 359,
+  "has_frontmatter": true,
+  "tags": []
+}

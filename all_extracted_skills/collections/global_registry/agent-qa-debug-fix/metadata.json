@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-qa-debug-fix",
+  "name": "agent-qa-debug-fix",
+  "slug": "agent-qa-debug-fix",
+  "full_slug": "global_registry__agent-qa-debug-fix",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.69,
+  "description": "Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure defects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3238_8414eb770b25_agent-qa-debug-fix/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3238_8414eb770b25_agent-qa-debug-fix/SKILL.md",
+  "size_bytes": 1438,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

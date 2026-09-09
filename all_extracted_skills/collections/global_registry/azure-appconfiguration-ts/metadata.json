@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-appconfiguration-ts",
+  "name": "azure-appconfiguration-ts",
+  "slug": "azure-appconfiguration-ts",
+  "full_slug": "global_registry__azure-appconfiguration-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Centralized configuration management with feature flags and dynamic refresh.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5259_19379e31eb7c_azure-appconfiguration-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5259_19379e31eb7c_azure-appconfiguration-ts/SKILL.md",
+  "size_bytes": 1460,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

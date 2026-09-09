@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linkedin-post-formatter",
+  "name": "linkedin-post-formatter",
+  "slug": "linkedin-post-formatter",
+  "full_slug": "global_registry__linkedin-post-formatter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Format and draft compelling LinkedIn posts using Unicode bold/italic styling, visual separators, structured sections, and engagement-optimized patterns. USE FOR: draft LinkedIn post, format text for LinkedIn, create soci",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0584_623b1a5ba5c6_linkedin-post-formatter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0584_623b1a5ba5c6_linkedin-post-formatter/SKILL.md",
+  "size_bytes": 6089,
+  "word_count": 808,
+  "has_frontmatter": true,
+  "tags": []
+}

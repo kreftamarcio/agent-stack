@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:entra-agent-user",
+  "name": "entra-agent-user",
+  "slug": "entra-agent-user",
+  "full_slug": "global_registry__entra-agent-user",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create Agent Users in Microsoft Entra ID from Agent Identities, enabling AI agents to act as digital workers with user identity capabilities in Microsoft 365 and Azure environments.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0795_714aad94d9b1_entra-agent-user/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0795_714aad94d9b1_entra-agent-user/SKILL.md",
+  "size_bytes": 9306,
+  "word_count": 1079,
+  "has_frontmatter": true,
+  "tags": []
+}

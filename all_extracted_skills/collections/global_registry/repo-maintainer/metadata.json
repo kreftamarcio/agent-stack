@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:repo-maintainer",
+  "name": "repo-maintainer",
+  "slug": "repo-maintainer",
+  "full_slug": "global_registry__repo-maintainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Git state, and code-quality signals. Use for repository maintenance, cleanup, health checks, or pre-release hardening.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6721_70738cee8710_repo-maintainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6721_70738cee8710_repo-maintainer/SKILL.md",
+  "size_bytes": 1653,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

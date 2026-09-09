@@ -1,0 +1,16 @@
+{
+  "name": "vercel-ai",
+  "description": "Vercel AI platform guidance covering AI SDK, AI Gateway, Vercel Agent, and MCP. Use when building AI-powered or agentic workloads on Vercel.",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/platforms/deployment/vercel-ai/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 62,
+  "installCount": 4,
+  "relevance": 58.738529205322266,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "vercel",
+    "ai-sdk"
+  ]
+}

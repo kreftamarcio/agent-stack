@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mcp-deploy-manage-agents",
+  "name": "mcp-deploy-manage-agents",
+  "slug": "mcp-deploy-manage-agents",
+  "full_slug": "global_registry__mcp-deploy-manage-agents",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 67.85,
+  "description": "Skill converted from mcp-deploy-manage-agents.prompt.md",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0831_d259d997a84b_mcp-deploy-manage-agents/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0831_d259d997a84b_mcp-deploy-manage-agents/SKILL.md",
+  "size_bytes": 9883,
+  "word_count": 1390,
+  "has_frontmatter": true,
+  "tags": []
+}

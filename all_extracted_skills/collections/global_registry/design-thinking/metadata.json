@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:design-thinking",
+  "name": "design-thinking",
+  "slug": "design-thinking",
+  "full_slug": "global_registry__design-thinking",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cross-domain lens from cinema, architecture, marketing, UX, automotive, industrial desi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5762_49c7e9b0da9b_design-thinking/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5762_49c7e9b0da9b_design-thinking/SKILL.md",
+  "size_bytes": 1691,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

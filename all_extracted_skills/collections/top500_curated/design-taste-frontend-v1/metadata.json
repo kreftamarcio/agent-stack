@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:design-taste-frontend-v1",
+  "name": "design-taste-frontend-v1",
+  "slug": "design-taste-frontend-v1",
+  "full_slug": "top500_curated__design-taste-frontend-v1",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.39,
+  "description": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/344_design-taste-frontend-v1/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/344_design-taste-frontend-v1/SKILL.md",
+  "size_bytes": 21195,
+  "word_count": 2937,
+  "has_frontmatter": true,
+  "tags": []
+}

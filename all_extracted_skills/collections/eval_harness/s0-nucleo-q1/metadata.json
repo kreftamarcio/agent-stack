@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:s0-nucleo-q1",
+  "name": "S0-nucleo-q1",
+  "slug": "s0-nucleo-q1",
+  "full_slug": "eval_harness__s0-nucleo-q1",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "**Quando usar:** sempre; instalada para uso autom\\u00e1tico. **N\\u00e3o usar** como substituta das Skills especializadas: ela roteia para elas.",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/s0-nucleo-q1/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/s0-nucleo-q1/SKILL.md",
+  "size_bytes": 4761,
+  "word_count": 654,
+  "has_frontmatter": true,
+  "tags": []
+}

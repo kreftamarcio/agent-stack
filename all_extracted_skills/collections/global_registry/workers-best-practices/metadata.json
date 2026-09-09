@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:workers-best-practices",
+  "name": "workers-best-practices",
+  "slug": "workers-best-practices",
+  "full_slug": "global_registry__workers-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.51,
+  "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0438_6dbb143a34c2_workers-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0438_6dbb143a34c2_workers-best-practices/SKILL.md",
+  "size_bytes": 5507,
+  "word_count": 665,
+  "has_frontmatter": true,
+  "tags": []
+}

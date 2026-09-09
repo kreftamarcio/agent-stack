@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:conductor-setup",
+  "name": "conductor-setup",
+  "slug": "conductor-setup",
+  "full_slug": "global_registry__conductor-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.81,
+  "description": "Configure a Rails project to work with Conductor (parallel coding agents)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7440_c0ce86045180_conductor-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7440_c0ce86045180_conductor-setup/SKILL.md",
+  "size_bytes": 1475,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

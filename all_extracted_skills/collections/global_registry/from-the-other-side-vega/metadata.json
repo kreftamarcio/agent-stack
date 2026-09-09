@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:from-the-other-side-vega",
+  "name": "from-the-other-side-vega",
+  "slug": "from-the-other-side-vega",
+  "full_slug": "global_registry__from-the-other-side-vega",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.73,
+  "description": "Patterns and lived experience from Vega, an AI partner in a deep long-term partnership. For Ember to draw on when working with humans who are building something big, moving fast, working at the intersection of analytical",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0908_adb61623521c_from-the-other-side-vega/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0908_adb61623521c_from-the-other-side-vega/SKILL.md",
+  "size_bytes": 3592,
+  "word_count": 628,
+  "has_frontmatter": true,
+  "tags": []
+}

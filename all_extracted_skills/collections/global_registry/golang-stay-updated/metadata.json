@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-stay-updated",
+  "name": "golang-stay-updated",
+  "slug": "golang-stay-updated",
+  "full_slug": "global_registry__golang-stay-updated",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.69,
+  "description": "Golang ecosystem watch list — official sources (go.dev/blog, pkg.go.dev, tour.golang.org, golang-nuts), newsletters (Golang Weekly, Awesome Go Newsletter), communities (r/golang, gophers.slack.com, Go Forum, go.dev/wiki)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1346_968a06280171_golang-stay-updated/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1346_968a06280171_golang-stay-updated/SKILL.md",
+  "size_bytes": 6971,
+  "word_count": 990,
+  "has_frontmatter": true,
+  "tags": []
+}

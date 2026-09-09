@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:rig",
+  "name": "rig",
+  "slug": "rig",
+  "full_slug": "context7_verified__rig",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.2,
+  "description": "Build LLM-powered applications with Rig, the Rust AI framework. Use when creating agents, RAG pipelines, tool-calling workflows, structured extraction, or streaming completions. Covers all providers with a unified API.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/0xplaygrounds_rig__rig/SKILL.md",
+  "relative_path": "context7_skills/0xplaygrounds_rig__rig/SKILL.md",
+  "size_bytes": 1003,
+  "word_count": 130,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:neon-object-storage",
+  "name": "neon-object-storage",
+  "slug": "neon-object-storage",
+  "full_slug": "global_registry__neon-object-storage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "S3-compatible object storage that branches with your Neon project, so files and the database stay in sync across every branch.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2721_78a8975ede08_neon-object-storage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2721_78a8975ede08_neon-object-storage/SKILL.md",
+  "size_bytes": 1395,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

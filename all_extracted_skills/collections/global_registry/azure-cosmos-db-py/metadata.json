@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-cosmos-db-py",
+  "name": "azure-cosmos-db-py",
+  "slug": "azure-cosmos-db-py",
+  "full_slug": "global_registry__azure-cosmos-db-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.56,
+  "description": "Build Azure Cosmos DB NoSQL services with Python/FastAPI following production-grade patterns. Use when implementing database client setup with dual auth (DefaultAzureCredential + emulator), service layer classes with CRU",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1008_8e85531d2adc_azure-cosmos-db-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1008_8e85531d2adc_azure-cosmos-db-py/SKILL.md",
+  "size_bytes": 11894,
+  "word_count": 1130,
+  "has_frontmatter": true,
+  "tags": []
+}

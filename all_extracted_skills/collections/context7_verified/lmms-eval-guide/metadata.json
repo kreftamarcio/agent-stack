@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:lmms-eval-guide",
+  "name": "lmms-eval-guide",
+  "slug": "lmms-eval-guide",
+  "full_slug": "context7_verified__lmms-eval-guide",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.1,
+  "description": "Guides AI coding agents through the lmms-eval codebase - a unified evaluation framework for Large Multimodal Models (LMMs). Use when integrating new models, adding evaluation tasks/benchmarks, running YAML config-driven ",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/evolvinglmms-lab_lmms-eval__lmms-eval-guide/SKILL.md",
+  "relative_path": "context7_skills/evolvinglmms-lab_lmms-eval__lmms-eval-guide/SKILL.md",
+  "size_bytes": 11037,
+  "word_count": 1387,
+  "has_frontmatter": true,
+  "tags": []
+}

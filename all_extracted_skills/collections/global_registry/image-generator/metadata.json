@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:image-generator",
+  "name": "image-generator",
+  "slug": "image-generator",
+  "full_slug": "global_registry__image-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4207_c2b126aae6d0_image-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4207_c2b126aae6d0_image-generator/SKILL.md",
+  "size_bytes": 1817,
+  "word_count": 188,
+  "has_frontmatter": true,
+  "tags": []
+}

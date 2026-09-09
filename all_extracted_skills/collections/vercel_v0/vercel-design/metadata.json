@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-design",
+  "name": "vercel-design",
+  "slug": "vercel-design",
+  "full_slug": "vercel_v0__vercel-design",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Vercel 设计指南 - 构建高质量 Web 应用的最佳实践，包含现代 UI/UX 原则、性能优化和无障碍标准。",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/dwsy_agent__vercel-design/SKILL.md",
+  "relative_path": "vercel_v0_skills/dwsy_agent__vercel-design/SKILL.md",
+  "size_bytes": 13319,
+  "word_count": 876,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convert-word-to-md",
+  "name": "convert-word-to-md",
+  "slug": "convert-word-to-md",
+  "full_slug": "global_registry__convert-word-to-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Converts Word (.docx) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. Use this skill whenever the user shares, references, or asks about a .docx file — even ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0425_0cc7a3dbafe5_convert-word-to-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0425_0cc7a3dbafe5_convert-word-to-md/SKILL.md",
+  "size_bytes": 6386,
+  "word_count": 951,
+  "has_frontmatter": true,
+  "tags": []
+}

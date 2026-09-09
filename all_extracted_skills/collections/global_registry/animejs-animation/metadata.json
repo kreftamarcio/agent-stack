@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:animejs-animation",
+  "name": "animejs-animation",
+  "slug": "animejs-animation",
+  "full_slug": "global_registry__animejs-animation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.91,
+  "description": "Advanced JavaScript animation library skill for creating complex, high-performance web animations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3401_16076f4f9f4c_animejs-animation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3401_16076f4f9f4c_animejs-animation/SKILL.md",
+  "size_bytes": 1312,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "git-expert",
+  "description": "Git operations expert for branching, rebasing, conflicts, and workflows",
+  "url": "https://raw.githubusercontent.com/rightnow-ai/openfang/refs/heads/main/crates/openfang-skills/bundled/git-expert/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "5692c96",
+  "benchmarkScore": 94,
+  "project": "/rightnow-ai/openfang",
+  "installCount": 9,
+  "relevance": 55.02388000488281,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "git"
+  ]
+}

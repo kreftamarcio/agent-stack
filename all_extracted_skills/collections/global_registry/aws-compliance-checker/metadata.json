@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-compliance-checker",
+  "name": "aws-compliance-checker",
+  "slug": "aws-compliance-checker",
+  "full_slug": "global_registry__aws-compliance-checker",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.04,
+  "description": "Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4844_a0be99f3f965_aws-compliance-checker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4844_a0be99f3f965_aws-compliance-checker/SKILL.md",
+  "size_bytes": 1483,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

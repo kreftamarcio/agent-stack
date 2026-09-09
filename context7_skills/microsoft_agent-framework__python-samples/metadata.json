@@ -1,0 +1,17 @@
+{
+  "name": "python-samples",
+  "description": "Guidelines for creating and modifying sample code in the Agent Framework Python codebase. Use this when writing new samples or updating existing ones.",
+  "url": "https://raw.githubusercontent.com/microsoft/agent-framework/refs/heads/main/python/.github/skills/python-samples/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "f48c451",
+  "benchmarkScore": 82,
+  "installCount": 34,
+  "project": "/microsoft/agent-framework",
+  "relevance": 53.014549255371094,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 911
+}

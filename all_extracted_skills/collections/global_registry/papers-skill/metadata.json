@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:papers-skill",
+  "name": "papers-skill",
+  "slug": "papers-skill",
+  "full_slug": "global_registry__papers-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1664_bb0321edf3a9_papers-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1664_bb0321edf3a9_papers-skill/SKILL.md",
+  "size_bytes": 1446,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

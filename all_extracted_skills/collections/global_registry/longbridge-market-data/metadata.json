@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:longbridge-market-data",
+  "name": "longbridge-market-data",
+  "slug": "longbridge-market-data",
+  "full_slug": "global_registry__longbridge-market-data",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Real-time quotes, K-line charts, order book, trade ticks, intraday capital flow, market sentiment temperature, trading session schedule, security lists, exchange rates, and IPO calendar for HK/US/A-share/SG via Longbridg",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6268_bc33d7220095_longbridge-market-data/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6268_bc33d7220095_longbridge-market-data/SKILL.md",
+  "size_bytes": 1843,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

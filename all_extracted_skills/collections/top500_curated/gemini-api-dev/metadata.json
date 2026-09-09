@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gemini-api-dev",
+  "name": "gemini-api-dev",
+  "slug": "gemini-api-dev",
+  "full_slug": "top500_curated__gemini-api-dev",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.15,
+  "description": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, streaming responses, background research tasks, function call",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/273_gemini-api-dev/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/273_gemini-api-dev/SKILL.md",
+  "size_bytes": 19158,
+  "word_count": 1899,
+  "has_frontmatter": true,
+  "tags": []
+}

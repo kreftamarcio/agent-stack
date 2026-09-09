@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:breakdown-feature-prd",
+  "name": "breakdown-feature-prd",
+  "slug": "breakdown-feature-prd",
+  "full_slug": "global_registry__breakdown-feature-prd",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.67,
+  "description": "Prompt for creating Product Requirements Documents (PRDs) for new features, based on an Epic.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0998_f0637cc949f5_breakdown-feature-prd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0998_f0637cc949f5_breakdown-feature-prd/SKILL.md",
+  "size_bytes": 2479,
+  "word_count": 389,
+  "has_frontmatter": true,
+  "tags": []
+}

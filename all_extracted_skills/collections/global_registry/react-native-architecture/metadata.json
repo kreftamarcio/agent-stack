@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-native-architecture",
+  "name": "react-native-architecture",
+  "slug": "react-native-architecture",
+  "full_slug": "global_registry__react-native-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.05,
+  "description": "Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8234_6b6a6ee6bb8d_react-native-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8234_6b6a6ee6bb8d_react-native-architecture/SKILL.md",
+  "size_bytes": 1633,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

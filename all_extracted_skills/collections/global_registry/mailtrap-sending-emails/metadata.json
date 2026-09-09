@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mailtrap-sending-emails",
+  "name": "mailtrap-sending-emails",
+  "slug": "mailtrap-sending-emails",
+  "full_slug": "global_registry__mailtrap-sending-emails",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Configure or troubleshoot Mailtrap live email sending with Email API, SMTP, transactional streams, bulk streams, or batches.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2653_c5c6ecd68b51_mailtrap-sending-emails/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2653_c5c6ecd68b51_mailtrap-sending-emails/SKILL.md",
+  "size_bytes": 1391,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

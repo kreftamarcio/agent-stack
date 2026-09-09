@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-image-gen",
+  "name": "seo-image-gen",
+  "slug": "seo-image-gen",
+  "full_slug": "global_registry__seo-image-gen",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate SEO-focused images such as OG cards, hero images, schema assets, product visuals, and infographics. Use when image generation is part of an SEO workflow or content publishing task.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6859_5d334a9efcbd_seo-image-gen/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6859_5d334a9efcbd_seo-image-gen/SKILL.md",
+  "size_bytes": 1691,
+  "word_count": 172,
+  "has_frontmatter": true,
+  "tags": []
+}

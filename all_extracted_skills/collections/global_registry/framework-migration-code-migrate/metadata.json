@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:framework-migration-code-migrate",
+  "name": "framework-migration-code-migrate",
+  "slug": "framework-migration-code-migrate",
+  "full_slug": "global_registry__framework-migration-code-migrate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.63,
+  "description": "You are a code migration expert specializing in transitioning codebases between frameworks, languages, versions, and platforms. Generate comprehensive migration plans, automated migration scripts, and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7971_ed9189db4dce_framework-migration-code-migrate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7971_ed9189db4dce_framework-migration-code-migrate/SKILL.md",
+  "size_bytes": 1727,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

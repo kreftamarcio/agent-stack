@@ -1,0 +1,15 @@
+{
+  "name": "prompt-engineering",
+  "description": "Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/prompt-engineering/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 78,
+  "installCount": 6,
+  "relevance": 58.81675720214844,
+  "trustScore": 10,
+  "matched_queries": [
+    "prompt"
+  ]
+}

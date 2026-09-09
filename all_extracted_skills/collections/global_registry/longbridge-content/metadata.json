@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:longbridge-content",
+  "name": "longbridge-content",
+  "slug": "longbridge-content",
+  "full_slug": "global_registry__longbridge-content",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.32,
+  "description": "Latest news articles, regulatory filings, community discussion topics for listed stocks, and SEC EDGAR filing analysis (10-K/10-Q/8-K/proxy/Form 4) via Longbridge.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3315_185518cb6b0c_longbridge-content/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3315_185518cb6b0c_longbridge-content/SKILL.md",
+  "size_bytes": 1455,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

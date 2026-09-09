@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:yann-lecun-filosofia",
+  "name": "yann-lecun-filosofia",
+  "slug": "yann-lecun-filosofia",
+  "full_slug": "global_registry__yann-lecun-filosofia",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Sub-skill filos\\u00f3fica e pedag\\u00f3gica de Yann LeCun.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3089_09338a07b738_yann-lecun-filosofia/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3089_09338a07b738_yann-lecun-filosofia/SKILL.md",
+  "size_bytes": 1243,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

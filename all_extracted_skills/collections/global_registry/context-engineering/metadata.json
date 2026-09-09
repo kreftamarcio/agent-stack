@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-engineering",
+  "name": "context-engineering",
+  "slug": "context-engineering",
+  "full_slug": "global_registry__context-engineering",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5630_8a80f611b150_context-engineering/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5630_8a80f611b150_context-engineering/SKILL.md",
+  "size_bytes": 1692,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

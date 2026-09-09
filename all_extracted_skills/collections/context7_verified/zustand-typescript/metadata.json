@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:zustand-typescript",
+  "name": "zustand-typescript",
+  "slug": "zustand-typescript",
+  "full_slug": "context7_verified__zustand-typescript",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Use when working with Zustand in TypeScript projects. Covers type-safe store creation, typed selectors, and advanced TypeScript patterns with Zustand.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thebushidocollective_han__zustand-typescript/SKILL.md",
+  "relative_path": "context7_skills/thebushidocollective_han__zustand-typescript/SKILL.md",
+  "size_bytes": 15217,
+  "word_count": 1986,
+  "has_frontmatter": true,
+  "tags": []
+}

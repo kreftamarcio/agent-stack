@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scarcity-urgency-psychologist",
+  "name": "scarcity-urgency-psychologist",
+  "slug": "scarcity-urgency-psychologist",
+  "full_slug": "global_registry__scarcity-urgency-psychologist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "One sentence - what this skill does and when to invoke it",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6796_335de04e3515_scarcity-urgency-psychologist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6796_335de04e3515_scarcity-urgency-psychologist/SKILL.md",
+  "size_bytes": 1426,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

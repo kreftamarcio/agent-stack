@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:office-productivity",
+  "name": "office-productivity",
+  "slug": "office-productivity",
+  "full_slug": "global_registry__office-productivity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.98,
+  "description": "Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integration with LibreOffice and Microsoft Office formats.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7379_91a61a8bcd45_office-productivity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7379_91a61a8bcd45_office-productivity/SKILL.md",
+  "size_bytes": 1570,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

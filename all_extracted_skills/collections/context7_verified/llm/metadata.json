@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:llm",
+  "name": "llm",
+  "slug": "llm",
+  "full_slug": "context7_verified__llm",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.7,
+  "description": "Guidelines for implementing LLM (Language Model) functionality in the application",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/elie222_inbox-zero__llm/SKILL.md",
+  "relative_path": "context7_skills/elie222_inbox-zero__llm/SKILL.md",
+  "size_bytes": 4668,
+  "word_count": 583,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mvvm-toolkit-di",
+  "name": "mvvm-toolkit-di",
+  "slug": "mvvm-toolkit-di",
+  "full_slug": "global_registry__mvvm-toolkit-di",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Wire CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection. Covers the .NET Generic Host composition root, constructor injection, service lifetimes (Singleton / Transient / Scoped), IMessenger re",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0591_ac2a4d55d4d2_mvvm-toolkit-di/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0591_ac2a4d55d4d2_mvvm-toolkit-di/SKILL.md",
+  "size_bytes": 9367,
+  "word_count": 995,
+  "has_frontmatter": true,
+  "tags": []
+}

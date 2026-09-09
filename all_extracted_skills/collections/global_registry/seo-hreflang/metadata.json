@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-hreflang",
+  "name": "seo-hreflang",
+  "slug": "seo-hreflang",
+  "full_slug": "global_registry__seo-hreflang",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says \\\"hreflang\\\", \\\"i18n SEO\\\", \\",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6857_5a132c1a02d8_seo-hreflang/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6857_5a132c1a02d8_seo-hreflang/SKILL.md",
+  "size_bytes": 1867,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

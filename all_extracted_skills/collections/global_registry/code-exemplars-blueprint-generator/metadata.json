@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-exemplars-blueprint-generator",
+  "name": "code-exemplars-blueprint-generator",
+  "slug": "code-exemplars-blueprint-generator",
+  "full_slug": "global_registry__code-exemplars-blueprint-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Technology-agnostic prompt generator that creates customizable AI prompts for scanning codebases and identifying high-quality code exemplars. Supports multiple programming languages (.NET, Java, JavaScript, TypeScript, R",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0769_4715409065fa_code-exemplars-blueprint-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0769_4715409065fa_code-exemplars-blueprint-generator/SKILL.md",
+  "size_bytes": 6710,
+  "word_count": 838,
+  "has_frontmatter": true,
+  "tags": []
+}

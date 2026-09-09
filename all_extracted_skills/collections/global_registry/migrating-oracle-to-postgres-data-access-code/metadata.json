@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:migrating-oracle-to-postgres-data-access-code",
+  "name": "migrating-oracle-to-postgres-data-access-code",
+  "slug": "migrating-oracle-to-postgres-data-access-code",
+  "full_slug": "global_registry__migrating-oracle-to-postgres-data-access-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Migrates .NET/C# data access code from Oracle to PostgreSQL (Npgsql). Replaces Oracle NuGet packages, rewrites OracleConnection/OracleCommand/OracleDataReader usage, fixes DbType mappings, updates stored procedure invoca",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0838_88856620c79e_migrating-oracle-to-postgres-data-access-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0838_88856620c79e_migrating-oracle-to-postgres-data-access-code/SKILL.md",
+  "size_bytes": 8089,
+  "word_count": 1060,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-benchmark",
+  "name": "golang-benchmark",
+  "slug": "golang-benchmark",
+  "full_slug": "global_registry__golang-benchmark",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang benchmarking, profiling, and performance measurement. Use when writing, running, or comparing Go benchmarks, profiling hot paths with pprof, interpreting CPU/memory/trace profiles, analyzing results with benchstat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1058_e14bc9ec18ce_golang-benchmark/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1058_e14bc9ec18ce_golang-benchmark/SKILL.md",
+  "size_bytes": 13809,
+  "word_count": 1727,
+  "has_frontmatter": true,
+  "tags": []
+}

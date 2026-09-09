@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hatch-pet",
+  "name": "hatch-pet",
+  "slug": "hatch-pet",
+  "full_slug": "global_registry__hatch-pet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a l",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0102_f33d3a3d7717_hatch-pet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0102_f33d3a3d7717_hatch-pet/SKILL.md",
+  "size_bytes": 37296,
+  "word_count": 5028,
+  "has_frontmatter": true,
+  "tags": []
+}

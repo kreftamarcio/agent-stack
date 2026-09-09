@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-shared-drive",
+  "name": "recipe-create-shared-drive",
+  "slug": "recipe-create-shared-drive",
+  "full_slug": "global_registry__recipe-create-shared-drive",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.77,
+  "description": "Create a Google Shared Drive and add members with appropriate roles.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1297_273408cdcfe3_recipe-create-shared-drive/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1297_273408cdcfe3_recipe-create-shared-drive/SKILL.md",
+  "size_bytes": 913,
+  "word_count": 109,
+  "has_frontmatter": true,
+  "tags": []
+}

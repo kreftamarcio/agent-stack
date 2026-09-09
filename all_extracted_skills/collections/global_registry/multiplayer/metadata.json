@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:multiplayer",
+  "name": "multiplayer",
+  "slug": "multiplayer",
+  "full_slug": "global_registry__multiplayer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.81,
+  "description": "Multiplayer game development principles. Architecture, networking, synchronization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7885_6c120eb098dd_multiplayer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7885_6c120eb098dd_multiplayer/SKILL.md",
+  "size_bytes": 1428,
+  "word_count": 119,
+  "has_frontmatter": true,
+  "tags": []
+}

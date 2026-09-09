@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-cosmos-py",
+  "name": "azure-cosmos-py",
+  "slug": "azure-cosmos-py",
+  "full_slug": "global_registry__azure-cosmos-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2177_01efe198cec5_azure-cosmos-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2177_01efe198cec5_azure-cosmos-py/SKILL.md",
+  "size_bytes": 1332,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

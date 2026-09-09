@@ -1,0 +1,17 @@
+{
+  "name": "react",
+  "description": "React patterns with destructured props, compiler optimization, Effects, and Tailwind v4 syntax. ALWAYS use when using React.",
+  "url": "https://raw.githubusercontent.com/udecode/better-convex/refs/heads/main/.codex/skills/react/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "54eeb6d",
+  "benchmarkScore": 90,
+  "installCount": 23,
+  "project": "/udecode/better-convex",
+  "relevance": 54.61368942260742,
+  "trustScore": 8.5,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 831
+}

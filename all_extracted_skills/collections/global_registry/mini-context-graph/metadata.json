@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mini-context-graph",
+  "name": "mini-context-graph",
+  "slug": "mini-context-graph",
+  "full_slug": "global_registry__mini-context-graph",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0427_9b5c14ca2581_mini-context-graph/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0427_9b5c14ca2581_mini-context-graph/SKILL.md",
+  "size_bytes": 8167,
+  "word_count": 1117,
+  "has_frontmatter": true,
+  "tags": []
+}

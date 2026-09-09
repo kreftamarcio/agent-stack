@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "clickup": {
+      "disabledTools": [
+        "clickup_delete_task",
+        "clickup_merge_document"
+      ],
+      "serverUrl": "https://mcp.clickup.com/mcp",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwia2lkIjoiMSJ9..GyxzIdlWAd0i7dJT.Qc6LKN2GiagXoZYBHac-ocj_cKIc7OUKBKsVc0HJUgSZyl6sfpZZJ1LQJkOrVoVtYJ294nENu0LOsOPWPHGEeYe47RskXmJzRnkYA6lj1kYEw3VnHkq0Ze1s48yo9zOVHkUwwVDl5lMJDCXAJPW6BeUOaETSwpcq4DwshkKXZbk1F-yGGLG0MReH_UBfH09eQXhcoiKFZUKQivO4pBWuN1sttDFPobRfo9ERR0-Lhy93ffWBjv4UzUdtzsj-03Cqy8mLOSnNEH9ocKWO1OYqKe-FXWlqk5T8M-Cb_xKGyhqhLjPW_sYh8DDvjBM3in3d-hFHzEGlCBUiuHk0GKXH-uAUohUBF6bt8CyBryo.8PXCcB4i7nAG9LxnIGswiQ"
+      },
+      "disabled": false
+    },
+    "hyperagent": {
+      "serverUrl": "https://hyperagent.com/api/mcp"
+    }
+  }
+}

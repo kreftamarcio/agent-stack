@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-degradation",
+  "name": "context-degradation",
+  "slug": "context-degradation",
+  "full_slug": "global_registry__context-degradation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Language models exhibit predictable degradation patterns as context length increases. Understanding these patterns is essential for diagnosing failures and designing resilient systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5627_b90113cb0421_context-degradation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5627_b90113cb0421_context-degradation/SKILL.md",
+  "size_bytes": 1621,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

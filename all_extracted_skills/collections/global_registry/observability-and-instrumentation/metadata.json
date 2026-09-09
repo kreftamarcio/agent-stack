@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:observability-and-instrumentation",
+  "name": "observability-and-instrumentation",
+  "slug": "observability-and-instrumentation",
+  "full_slug": "global_registry__observability-and-instrumentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4268_b24819f38641_observability-and-instrumentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4268_b24819f38641_observability-and-instrumentation/SKILL.md",
+  "size_bytes": 1814,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

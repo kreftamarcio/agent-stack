@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:soft-pastel",
+  "name": "soft-pastel",
+  "slug": "soft-pastel",
+  "full_slug": "global_registry__soft-pastel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for Soft Pastel Design. Trigger when user wants gentle colors, calming UI, baby/lifestyle branding, or low-contrast aesthetics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2946_635c3f8c122e_soft-pastel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2946_635c3f8c122e_soft-pastel/SKILL.md",
+  "size_bytes": 1440,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

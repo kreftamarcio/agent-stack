@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hig-technologies",
+  "name": "hig-technologies",
+  "slug": "hig-technologies",
+  "full_slug": "global_registry__hig-technologies",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information not already covered.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1619_59d2f8900e13_hig-technologies/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1619_59d2f8900e13_hig-technologies/SKILL.md",
+  "size_bytes": 1372,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

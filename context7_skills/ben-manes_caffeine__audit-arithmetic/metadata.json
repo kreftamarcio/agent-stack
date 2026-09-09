@@ -1,0 +1,16 @@
+{
+  "name": "audit-arithmetic",
+  "description": "Audit for arithmetic and boundary bugs (overflow, off-by-one, drift)",
+  "url": "https://raw.githubusercontent.com/ben-manes/caffeine/refs/heads/master/.claude/skills/audit-arithmetic/SKILL.md",
+  "project": "/ben-manes/caffeine",
+  "verified": true,
+  "versionCommitSha": "fbadda6",
+  "benchmarkScore": 72,
+  "relevance": 52.513797760009766,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 735
+}

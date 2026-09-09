@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-local-models",
+  "name": "huggingface-local-models",
+  "slug": "huggingface-local-models",
+  "full_slug": "global_registry__huggingface-local-models",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local servin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4193_aa44668c6b97_huggingface-local-models/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4193_aa44668c6b97_huggingface-local-models/SKILL.md",
+  "size_bytes": 1739,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

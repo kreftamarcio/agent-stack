@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:haskell-pro",
+  "name": "haskell-pro",
+  "slug": "haskell-pro",
+  "full_slug": "global_registry__haskell-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.89,
+  "description": "Expert Haskell engineer specializing in advanced type systems, pure",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3414_32c203bd8a50_haskell-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3414_32c203bd8a50_haskell-pro/SKILL.md",
+  "size_bytes": 1216,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

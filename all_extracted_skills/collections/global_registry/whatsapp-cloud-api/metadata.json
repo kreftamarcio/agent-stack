@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:whatsapp-cloud-api",
+  "name": "whatsapp-cloud-api",
+  "slug": "whatsapp-cloud-api",
+  "full_slug": "global_registry__whatsapp-cloud-api",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 61.21,
+  "description": "Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, automacao de atendimento. Boilerplates Node.js e Python.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1422_37b258361e33_whatsapp-cloud-api/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1422_37b258361e33_whatsapp-cloud-api/SKILL.md",
+  "size_bytes": 1417,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

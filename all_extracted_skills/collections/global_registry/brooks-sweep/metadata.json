@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brooks-sweep",
+  "name": "brooks-sweep",
+  "slug": "brooks-sweep",
+  "full_slug": "global_registry__brooks-sweep",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.85,
+  "description": "Full-sweep mode: runs a unified analysis across all quality dimensions \\u2014 code decay, architecture, tech debt, and test quality \\u2014 then applies fixes directly to the codebase. Safe changes are auto-applied; risky",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7870_c46e0700517e_brooks-sweep/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7870_c46e0700517e_brooks-sweep/SKILL.md",
+  "size_bytes": 1764,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

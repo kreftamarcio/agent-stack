@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-components",
+  "description": "Use when building reusable component patterns with Tailwind CSS. Covers component extraction, @apply directive, and composable design patterns.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-components/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 88,
+  "installCount": 266,
+  "project": "/thebushidocollective/han",
+  "relevance": 67.31881713867188,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agenttrace-session-audit",
+  "name": "agenttrace-session-audit",
+  "slug": "agenttrace-session-audit",
+  "full_slug": "global_registry__agenttrace-session-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and CI gates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2069_50d607cffbc5_agenttrace-session-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2069_50d607cffbc5_agenttrace-session-audit/SKILL.md",
+  "size_bytes": 1425,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

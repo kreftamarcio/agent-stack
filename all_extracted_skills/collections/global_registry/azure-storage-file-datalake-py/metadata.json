@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-file-datalake-py",
+  "name": "azure-storage-file-datalake-py",
+  "slug": "azure-storage-file-datalake-py",
+  "full_slug": "global_registry__azure-storage-file-datalake-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1167_b334f4a3dc7a_azure-storage-file-datalake-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1167_b334f4a3dc7a_azure-storage-file-datalake-py/SKILL.md",
+  "size_bytes": 8175,
+  "word_count": 806,
+  "has_frontmatter": true,
+  "tags": []
+}

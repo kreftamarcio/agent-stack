@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gh-image",
+  "name": "gh-image",
+  "slug": "gh-image",
+  "full_slug": "global_registry__gh-image",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.17,
+  "description": "Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to a PR, issue, or comment, or to embed before/after images in a README.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3105_a7c762572d3b_gh-image/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3105_a7c762572d3b_gh-image/SKILL.md",
+  "size_bytes": 1441,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

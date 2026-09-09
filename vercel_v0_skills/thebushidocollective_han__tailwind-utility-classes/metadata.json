@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-utility-classes",
+  "description": "Use when working with Tailwind CSS utility classes for layout, spacing, typography, colors, and visual effects. Covers utility-first CSS patterns and class composition.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-utility-classes/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 100,
+  "installCount": 854,
+  "project": "/thebushidocollective/han",
+  "relevance": 60.474849700927734,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

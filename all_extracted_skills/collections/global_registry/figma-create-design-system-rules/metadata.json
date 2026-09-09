@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-create-design-system-rules",
+  "name": "figma-create-design-system-rules",
+  "slug": "figma-create-design-system-rules",
+  "full_slug": "global_registry__figma-create-design-system-rules",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.03,
+  "description": "Generates custom design system rules for the user's codebase. Use when user says \"create design system rules\", \"generate rules for my project\", \"set up design rules\", \"customize design system guidelines\", or wants to est",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0068_93d99f947a37_figma-create-design-system-rules/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0068_93d99f947a37_figma-create-design-system-rules/SKILL.md",
+  "size_bytes": 18221,
+  "word_count": 2548,
+  "has_frontmatter": true,
+  "tags": []
+}

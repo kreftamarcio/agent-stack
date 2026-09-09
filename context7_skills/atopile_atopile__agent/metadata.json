@@ -1,0 +1,15 @@
+{
+  "name": "agent",
+  "description": "Core runtime behavior for the atopile sidebar agent: identity, persistence model, execution rules, and tool recipes.",
+  "url": "https://raw.githubusercontent.com/atopile/atopile/refs/heads/main/.claude/skills/agent/SKILL.md",
+  "project": "/atopile/atopile",
+  "verified": false,
+  "versionCommitSha": "3152f45",
+  "benchmarkScore": 72,
+  "installCount": 3,
+  "relevance": 45.05086135864258,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "agent"
+  ]
+}

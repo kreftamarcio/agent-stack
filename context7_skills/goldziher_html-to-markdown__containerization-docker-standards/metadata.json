@@ -1,0 +1,16 @@
+{
+  "name": "containerization-docker-standards",
+  "description": "Instructions for containerization docker standards.",
+  "url": "https://raw.githubusercontent.com/goldziher/html-to-markdown/refs/heads/main/.codex/skills/containerization-docker-standards/SKILL.md",
+  "project": "/goldziher/html-to-markdown",
+  "verified": true,
+  "versionCommitSha": "462d02f",
+  "benchmarkScore": 73,
+  "relevance": 60.59713363647461,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "docker"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 753
+}

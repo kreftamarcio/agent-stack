@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:supabase-postgres-best-practices",
+  "name": "supabase-postgres-best-practices",
+  "slug": "supabase-postgres-best-practices",
+  "full_slug": "global_registry__supabase-postgres-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.7,
+  "description": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4648_ae1355e84e0b_supabase-postgres-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4648_ae1355e84e0b_supabase-postgres-best-practices/SKILL.md",
+  "size_bytes": 1702,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:crossframe-essay",
+  "name": "crossframe-essay",
+  "slug": "crossframe-essay",
+  "full_slug": "global_registry__crossframe-essay",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.21,
+  "description": "Use when explicit CrossFrame work needs a Chinese critical insight essay, commentary, concept essay, public piece, or structure-to-article draft after diagnosis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3938_350628e2adee_crossframe-essay/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3938_350628e2adee_crossframe-essay/SKILL.md",
+  "size_bytes": 1587,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:resx-source-generator-migration",
+  "name": "resx-source-generator-migration",
+  "slug": "resx-source-generator-migration",
+  "full_slug": "global_registry__resx-source-generator-migration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Migrates a project that uses checked-in .designer.cs files behind .resx to using a source-generator instead",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0862_e59ee8d4ac2e_resx-source-generator-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0862_e59ee8d4ac2e_resx-source-generator-migration/SKILL.md",
+  "size_bytes": 8882,
+  "word_count": 1140,
+  "has_frontmatter": true,
+  "tags": []
+}

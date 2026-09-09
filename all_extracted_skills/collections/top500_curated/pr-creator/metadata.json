@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:pr-creator",
+  "name": "pr-creator",
+  "slug": "pr-creator",
+  "full_slug": "top500_curated__pr-creator",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.41,
+  "description": "Use this skill when asked to create a pull request (PR). It ensures all PRs follow the repository's established templates and standards.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/116_pr-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/116_pr-creator/SKILL.md",
+  "size_bytes": 3700,
+  "word_count": 518,
+  "has_frontmatter": true,
+  "tags": []
+}

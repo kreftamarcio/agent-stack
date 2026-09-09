@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:performance-optimizer",
+  "name": "performance-optimizer",
+  "slug": "performance-optimizer",
+  "full_slug": "global_registry__performance-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2774_05fc8fc87600_performance-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2774_05fc8fc87600_performance-optimizer/SKILL.md",
+  "size_bytes": 1370,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

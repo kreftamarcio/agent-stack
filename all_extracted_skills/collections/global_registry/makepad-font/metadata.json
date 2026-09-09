@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-font",
+  "name": "makepad-font",
+  "slug": "makepad-font",
+  "full_slug": "global_registry__makepad-font",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Makepad font and text rendering. Triggers on:\\nmakepad font, makepad text, makepad glyph, makepad typography,\\nfont atlas, text layout, font family, font size, text shaping,\\nmakepad \\u5b57\\u4f53, makep",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6313_6ed799f6a916_makepad-font/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6313_6ed799f6a916_makepad-font/SKILL.md",
+  "size_bytes": 1733,
+  "word_count": 176,
+  "has_frontmatter": true,
+  "tags": []
+}

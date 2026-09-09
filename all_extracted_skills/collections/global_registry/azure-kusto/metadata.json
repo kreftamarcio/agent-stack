@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kusto",
+  "name": "azure-kusto",
+  "slug": "azure-kusto",
+  "full_slug": "global_registry__azure-kusto",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.66,
+  "description": "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database queries, Azure Data Explorer, ADX clusters, log analytics, tim",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0631_c9f769d9eaa0_azure-kusto/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0631_c9f769d9eaa0_azure-kusto/SKILL.md",
+  "size_bytes": 8603,
+  "word_count": 1234,
+  "has_frontmatter": true,
+  "tags": []
+}

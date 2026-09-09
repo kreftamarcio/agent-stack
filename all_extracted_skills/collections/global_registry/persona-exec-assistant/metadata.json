@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:persona-exec-assistant",
+  "name": "persona-exec-assistant",
+  "slug": "persona-exec-assistant",
+  "full_slug": "global_registry__persona-exec-assistant",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "persona",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.12,
+  "description": "Manage an executive's schedule, inbox, and communications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1245_bbec01ae462f_persona-exec-assistant/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1245_bbec01ae462f_persona-exec-assistant/SKILL.md",
+  "size_bytes": 1408,
+  "word_count": 190,
+  "has_frontmatter": true,
+  "tags": []
+}

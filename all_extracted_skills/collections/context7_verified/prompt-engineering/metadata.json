@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:prompt-engineering",
+  "name": "prompt-engineering",
+  "slug": "prompt-engineering",
+  "full_slug": "context7_verified__prompt-engineering",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/davila7_claude-code-templates__prompt-engineering/SKILL.md",
+  "relative_path": "context7_skills/davila7_claude-code-templates__prompt-engineering/SKILL.md",
+  "size_bytes": 5659,
+  "word_count": 769,
+  "has_frontmatter": true,
+  "tags": []
+}

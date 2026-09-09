@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:attribution",
+  "name": "attribution",
+  "slug": "attribution",
+  "full_slug": "global_registry__attribution",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.3,
+  "description": "When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting numbers across tools. Also use when the user mentions \"attribu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0521_50fe0b034bfa_attribution/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0521_50fe0b034bfa_attribution/SKILL.md",
+  "size_bytes": 20912,
+  "word_count": 3093,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nuget-manager",
+  "name": "nuget-manager",
+  "slug": "nuget-manager",
+  "full_slug": "global_registry__nuget-manager",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.95,
+  "description": "Manage NuGet packages in .NET projects/solutions. Use this skill when adding, removing, or updating NuGet package versions. It enforces using `dotnet` CLI for package management and provides strict procedures for direct ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0963_633641742c59_nuget-manager/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0963_633641742c59_nuget-manager/SKILL.md",
+  "size_bytes": 3418,
+  "word_count": 440,
+  "has_frontmatter": true,
+  "tags": []
+}

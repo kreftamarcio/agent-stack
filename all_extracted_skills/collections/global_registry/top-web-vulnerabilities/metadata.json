@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:top-web-vulnerabilities",
+  "name": "top-web-vulnerabilities",
+  "slug": "top-web-vulnerabilities",
+  "full_slug": "global_registry__top-web-vulnerabilities",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.69,
+  "description": "Provide a comprehensive, structured reference for the 100 most critical web application vulnerabilities organized by category. This skill enables systematic vulnerability identification, impact assessment, and remediatio",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4654_bc59c49c73e5_top-web-vulnerabilities/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4654_bc59c49c73e5_top-web-vulnerabilities/SKILL.md",
+  "size_bytes": 1867,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

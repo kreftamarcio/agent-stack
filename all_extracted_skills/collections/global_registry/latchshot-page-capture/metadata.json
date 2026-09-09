@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:latchshot-page-capture",
+  "name": "latchshot-page-capture",
+  "slug": "latchshot-page-capture",
+  "full_slug": "global_registry__latchshot-page-capture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Use this skill when a user needs a screenshot, website thumbnail, full-page capture, or PDF of a public HTTP(S) webpage saved as a local artifact through Latchshot, including report, QA, archive, and social-preview workf",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0582_e6387c56b445_latchshot-page-capture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0582_e6387c56b445_latchshot-page-capture/SKILL.md",
+  "size_bytes": 5133,
+  "word_count": 712,
+  "has_frontmatter": true,
+  "tags": []
+}

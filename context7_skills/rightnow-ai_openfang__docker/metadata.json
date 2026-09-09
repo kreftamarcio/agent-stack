@@ -1,0 +1,15 @@
+{
+  "name": "docker",
+  "description": "Docker expert for containers, Compose, Dockerfiles, and debugging",
+  "url": "https://raw.githubusercontent.com/rightnow-ai/openfang/refs/heads/main/crates/openfang-skills/bundled/docker/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "5692c96",
+  "benchmarkScore": 72,
+  "installCount": 23,
+  "project": "/rightnow-ai/openfang",
+  "relevance": 72.18643951416016,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "docker"
+  ]
+}

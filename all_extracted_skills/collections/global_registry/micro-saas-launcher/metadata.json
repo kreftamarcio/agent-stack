@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:micro-saas-launcher",
+  "name": "micro-saas-launcher",
+  "slug": "micro-saas-launcher",
+  "full_slug": "global_registry__micro-saas-launcher",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.39,
+  "description": "Expert in launching small, focused SaaS products fast - the indie hacker approach to building profitable software. Covers idea validation, MVP development, pricing, launch strategies, and growing to sustainable revenue. ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1892_c6a557583306_micro-saas-launcher/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1892_c6a557583306_micro-saas-launcher/SKILL.md",
+  "size_bytes": 1628,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

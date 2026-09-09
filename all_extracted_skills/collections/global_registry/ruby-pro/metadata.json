@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ruby-pro",
+  "name": "ruby-pro",
+  "slug": "ruby-pro",
+  "full_slug": "global_registry__ruby-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.52,
+  "description": "Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8005_e7f47595e722_ruby-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8005_e7f47595e722_ruby-pro/SKILL.md",
+  "size_bytes": 1538,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

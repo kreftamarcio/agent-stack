@@ -1,0 +1,15 @@
+{
+  "name": "boost-prompt",
+  "description": "Interactive prompt refinement workflow: interrogates scope, deliverables, constraints; copies final markdown to clipboard; never writes code. Requires the Joyride extension.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/boost-prompt/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "caab1f6",
+  "benchmarkScore": 99,
+  "installCount": 4,
+  "relevance": 59.332176208496094,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "prompt"
+  ]
+}

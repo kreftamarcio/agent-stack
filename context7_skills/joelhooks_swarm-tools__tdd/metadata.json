@@ -1,0 +1,16 @@
+{
+  "name": "tdd",
+  "description": "Test-Driven Development workflow with RED-GREEN-REFACTOR, lore from Kent Beck, Michael Feathers, and Ousterhout's counterpoint",
+  "url": "https://raw.githubusercontent.com/joelhooks/swarm-tools/refs/heads/main/.opencode/skill/tdd/SKILL.md",
+  "project": "/joelhooks/swarm-tools",
+  "verified": true,
+  "versionCommitSha": "4041e90",
+  "benchmarkScore": 72,
+  "relevance": 57.966552734375,
+  "trustScore": 10,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 3549
+}

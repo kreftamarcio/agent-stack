@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:marketing-loops",
+  "name": "marketing-loops",
+  "slug": "marketing-loops",
+  "full_slug": "global_registry__marketing-loops",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.3,
+  "description": "When the user wants to set up a recurring, self-running marketing workflow — a repeatable loop an AI agent runs on a cadence (weekly, daily, on a trigger) rather than a one-off task. Also use when the user mentions 'mark",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0525_5e3cc3b15101_marketing-loops/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0525_5e3cc3b15101_marketing-loops/SKILL.md",
+  "size_bytes": 9044,
+  "word_count": 1406,
+  "has_frontmatter": true,
+  "tags": []
+}

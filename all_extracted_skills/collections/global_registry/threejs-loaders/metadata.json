@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-loaders",
+  "name": "threejs-loaders",
+  "slug": "threejs-loaders",
+  "full_slug": "global_registry__threejs-loaders",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.9,
+  "description": "Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1999_499fea77028b_threejs-loaders/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1999_499fea77028b_threejs-loaders/SKILL.md",
+  "size_bytes": 1415,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

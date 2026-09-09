@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-agent-development",
+  "name": "ai-agent-development",
+  "slug": "ai-agent-development",
+  "full_slug": "global_registry__ai-agent-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.61,
+  "description": "AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7537_a4c6c32cc65d_ai-agent-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7537_a4c6c32cc65d_ai-agent-development/SKILL.md",
+  "size_bytes": 1556,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

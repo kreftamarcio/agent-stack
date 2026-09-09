@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ci-flaky-patrol",
+  "name": "ci-flaky-patrol",
+  "slug": "ci-flaky-patrol",
+  "full_slug": "top500_curated__ci-flaky-patrol",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.36,
+  "description": "Classify a bounded batch of stale PR CI failures and choose the safest response.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/269_ci-flaky-patrol/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/269_ci-flaky-patrol/SKILL.md",
+  "size_bytes": 3232,
+  "word_count": 452,
+  "has_frontmatter": true,
+  "tags": []
+}

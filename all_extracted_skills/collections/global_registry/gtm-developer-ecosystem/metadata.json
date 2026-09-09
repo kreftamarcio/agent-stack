@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-developer-ecosystem",
+  "name": "gtm-developer-ecosystem",
+  "slug": "gtm-developer-ecosystem",
+  "full_slug": "global_registry__gtm-developer-ecosystem",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Build and scale developer-led adoption through ecosystem programs. Use when deciding open vs curated ecosystems, building developer programs, scaling platform adoption, or designing student program pipelines.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0810_18e714c9ce23_gtm-developer-ecosystem/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0810_18e714c9ce23_gtm-developer-ecosystem/SKILL.md",
+  "size_bytes": 9307,
+  "word_count": 1286,
+  "has_frontmatter": true,
+  "tags": []
+}

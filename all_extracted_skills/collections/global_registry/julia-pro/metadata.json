@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:julia-pro",
+  "name": "julia-pro",
+  "slug": "julia-pro",
+  "full_slug": "global_registry__julia-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6195_739d554cd2cd_julia-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6195_739d554cd2cd_julia-pro/SKILL.md",
+  "size_bytes": 1420,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

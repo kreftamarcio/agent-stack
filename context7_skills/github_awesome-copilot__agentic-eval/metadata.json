@@ -1,0 +1,15 @@
+{
+  "name": "agentic-eval",
+  "description": "Patterns and techniques for evaluating and improving AI agent outputs. Use this skill when: - Implementing self-critique and reflection loops - Building evaluator-optimizer pipelines for quality-critical generation - Creating test-driven code refinement workflows - Designing rubric-based or LLM-as-judge evaluation systems - Adding iterative improvement to agent outputs (code, reports, analysis) - Measuring and improving agent response quality",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/agentic-eval/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "3d00ec4",
+  "benchmarkScore": 78,
+  "installCount": 2,
+  "relevance": 53.225196838378906,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "eval"
+  ]
+}

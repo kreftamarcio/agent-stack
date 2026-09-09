@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:structured-autonomy-implement",
+  "name": "structured-autonomy-implement",
+  "slug": "structured-autonomy-implement",
+  "full_slug": "global_registry__structured-autonomy-implement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.65,
+  "description": "Structured Autonomy Implementation Prompt",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1093_4f0a03628ef8_structured-autonomy-implement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1093_4f0a03628ef8_structured-autonomy-implement/SKILL.md",
+  "size_bytes": 1086,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

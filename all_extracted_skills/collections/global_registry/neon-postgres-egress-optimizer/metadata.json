@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:neon-postgres-egress-optimizer",
+  "name": "neon-postgres-egress-optimizer",
+  "slug": "neon-postgres-egress-optimizer",
+  "full_slug": "global_registry__neon-postgres-egress-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Diagnose and fix excessive Postgres egress (network data transfer) in a codebase.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6438_b35c431dffff_neon-postgres-egress-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6438_b35c431dffff_neon-postgres-egress-optimizer/SKILL.md",
+  "size_bytes": 1516,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

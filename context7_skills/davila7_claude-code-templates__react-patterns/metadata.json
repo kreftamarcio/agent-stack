@@ -1,0 +1,17 @@
+{
+  "name": "react-patterns",
+  "description": "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/react-patterns/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 86,
+  "installCount": 7,
+  "relevance": 51.98060989379883,
+  "trustScore": 10,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 3796
+}

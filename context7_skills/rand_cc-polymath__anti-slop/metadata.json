@@ -1,0 +1,15 @@
+{
+  "name": "anti-slop",
+  "description": "Comprehensive toolkit for detecting and eliminating \"AI slop\" - generic, low-quality AI-generated patterns in natural language, code, and design. Use when reviewing or improving content quality, preventing generic AI patterns, cleaning up existing content, or enforcing quality standards in writing, code, or design work.",
+  "url": "https://raw.githubusercontent.com/rand/cc-polymath/refs/heads/main/skills/anti-slop/SKILL.md",
+  "installCount": 3,
+  "verified": true,
+  "project": "/rand/cc-polymath",
+  "versionCommitSha": "befc299",
+  "benchmarkScore": 97,
+  "relevance": 50.6844482421875,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

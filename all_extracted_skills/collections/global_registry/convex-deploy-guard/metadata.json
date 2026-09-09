@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-deploy-guard",
+  "name": "convex-deploy-guard",
+  "slug": "convex-deploy-guard",
+  "full_slug": "global_registry__convex-deploy-guard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 53.87,
+  "description": "Classify + announce the target Convex deployment before any deployment-affecting command; fresh explicit consent for prod actions; session read-only mode.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3190_086d1fa43e2d_convex-deploy-guard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3190_086d1fa43e2d_convex-deploy-guard/SKILL.md",
+  "size_bytes": 3564,
+  "word_count": 525,
+  "has_frontmatter": true,
+  "tags": []
+}

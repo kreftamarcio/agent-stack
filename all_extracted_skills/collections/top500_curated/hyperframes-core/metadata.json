@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:hyperframes-core",
+  "name": "hyperframes-core",
+  "slug": "hyperframes-core",
+  "full_slug": "top500_curated__hyperframes-core",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.51,
+  "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, det",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/060_hyperframes-core/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/060_hyperframes-core/SKILL.md",
+  "size_bytes": 13066,
+  "word_count": 1526,
+  "has_frontmatter": true,
+  "tags": []
+}

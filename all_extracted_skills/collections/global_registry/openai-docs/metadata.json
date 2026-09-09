@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:openai-docs",
+  "name": "openai-docs",
+  "slug": "openai-docs",
+  "full_slug": "global_registry__openai-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 83.03,
+  "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0071_6d97898c893c_openai-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0071_6d97898c893c_openai-docs/SKILL.md",
+  "size_bytes": 18747,
+  "word_count": 2617,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:airflow-dag-patterns",
+  "name": "airflow-dag-patterns",
+  "slug": "airflow-dag-patterns",
+  "full_slug": "global_registry__airflow-dag-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.22,
+  "description": "Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3552_9b8d7770f7f8_airflow-dag-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3552_9b8d7770f7f8_airflow-dag-patterns/SKILL.md",
+  "size_bytes": 1507,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

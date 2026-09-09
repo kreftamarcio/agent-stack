@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:blueprint",
+  "name": "blueprint",
+  "slug": "blueprint",
+  "full_slug": "global_registry__blueprint",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.85,
+  "description": "Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief \\u2014 a fresh agent in a new session can pick up any step without reading p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7426_17c325386187_blueprint/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7426_17c325386187_blueprint/SKILL.md",
+  "size_bytes": 1669,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

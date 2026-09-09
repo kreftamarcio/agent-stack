@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:protect-mcp-governance",
+  "name": "protect-mcp-governance",
+  "slug": "protect-mcp-governance",
+  "full_slug": "global_registry__protect-mcp-governance",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Agent governance skill for MCP tool calls \\u2014 Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6653_369bd41efa12_protect-mcp-governance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6653_369bd41efa12_protect-mcp-governance/SKILL.md",
+  "size_bytes": 1533,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

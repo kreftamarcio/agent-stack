@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:comfyui-gateway",
+  "name": "comfyui-gateway",
+  "slug": "comfyui-gateway",
+  "full_slug": "global_registry__comfyui-gateway",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and image delivery (URL + base64).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4083_e4097631e37d_comfyui-gateway/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4083_e4097631e37d_comfyui-gateway/SKILL.md",
+  "size_bytes": 1513,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

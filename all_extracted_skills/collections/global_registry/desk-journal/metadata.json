@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:desk-journal",
+  "name": "desk-journal",
+  "slug": "desk-journal",
+  "full_slug": "global_registry__desk-journal",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.68,
+  "description": "Write, append, or read desk journal entries. The journal is persistent memory — what survives session boundaries. A good entry has: what was done, current state, next step.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0996_c63d569a87db_desk-journal/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0996_c63d569a87db_desk-journal/SKILL.md",
+  "size_bytes": 2453,
+  "word_count": 417,
+  "has_frontmatter": true,
+  "tags": []
+}

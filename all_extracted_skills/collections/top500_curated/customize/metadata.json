@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:customize",
+  "name": "customize",
+  "slug": "customize",
+  "full_slug": "top500_curated__customize",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Adapt this C/C++ ASAN vulnerability pipeline to a different vulnerability class, target shape, language, or detection mechanism. Use when the user wants to port, migrate, retarget, customize, or fork the pipeline for som",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/442_customize/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/442_customize/SKILL.md",
+  "size_bytes": 12654,
+  "word_count": 1764,
+  "has_frontmatter": true,
+  "tags": []
+}

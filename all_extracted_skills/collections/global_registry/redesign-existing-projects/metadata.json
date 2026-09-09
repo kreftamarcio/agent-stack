@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:redesign-existing-projects",
+  "name": "redesign-existing-projects",
+  "slug": "redesign-existing-projects",
+  "full_slug": "global_registry__redesign-existing-projects",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.68,
+  "description": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0324_1f39373d7538_redesign-existing-projects/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0324_1f39373d7538_redesign-existing-projects/SKILL.md",
+  "size_bytes": 15060,
+  "word_count": 2210,
+  "has_frontmatter": true,
+  "tags": []
+}

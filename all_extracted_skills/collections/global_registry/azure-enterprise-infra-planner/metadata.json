@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-enterprise-infra-planner",
+  "name": "azure-enterprise-infra-planner",
+  "slug": "azure-enterprise-infra-planner",
+  "full_slug": "global_registry__azure-enterprise-infra-planner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 50.56,
+  "description": "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3654_1f325355947e_azure-enterprise-infra-planner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3654_1f325355947e_azure-enterprise-infra-planner/SKILL.md",
+  "size_bytes": 6339,
+  "word_count": 802,
+  "has_frontmatter": true,
+  "tags": []
+}

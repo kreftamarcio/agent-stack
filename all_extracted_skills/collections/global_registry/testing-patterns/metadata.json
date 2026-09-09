@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:testing-patterns",
+  "name": "testing-patterns",
+  "slug": "testing-patterns",
+  "full_slug": "global_registry__testing-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7054_936460f6be10_testing-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7054_936460f6be10_testing-patterns/SKILL.md",
+  "size_bytes": 1582,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

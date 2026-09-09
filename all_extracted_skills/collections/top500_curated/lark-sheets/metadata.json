@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-sheets",
+  "name": "lark-sheets",
+  "slug": "lark-sheets",
+  "full_slug": "top500_curated__lark-sheets",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.55,
+  "description": "飞书电子表格：创建和操作电子表格。支持创建表格、管理工作表与行列结构（增删/合并/调整尺寸/隐藏/冻结）、读写单元格（值/公式/样式/批注/单元格图片）、查找替换、多操作批量更新，以及图表、透视表、条件格式、筛选器、迷你图、浮动图片等对象的创建与维护。当用户需要创建电子表格、管理工作表、批量读写或编辑数据、统计汇总与可视化、表格美化、公式计算（含 Excel 公式迁移）、金融/财务建模（DCF、三张表、预算、Sensitivity 等）",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/112_lark-sheets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/112_lark-sheets/SKILL.md",
+  "size_bytes": 46245,
+  "word_count": 2413,
+  "has_frontmatter": true,
+  "tags": []
+}

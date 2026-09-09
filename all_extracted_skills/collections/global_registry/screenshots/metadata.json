@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:screenshots",
+  "name": "screenshots",
+  "slug": "screenshots",
+  "full_slug": "global_registry__screenshots",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate marketing screenshots of your app using Playwright. Use when the user wants to create screenshots for Product Hunt, social media, landing pages, or documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6806_1b8b66cd66fa_screenshots/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6806_1b8b66cd66fa_screenshots/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

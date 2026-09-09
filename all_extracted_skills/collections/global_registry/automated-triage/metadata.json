@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:automated-triage",
+  "name": "automated-triage",
+  "slug": "automated-triage",
+  "full_slug": "global_registry__automated-triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Triage Monte Carlo alerts interactively or build an automated workflow. Fetch, score, and troubleshoot alerts using MCP tools now, or design a reusable workflow that runs on a schedule.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2127_47ca62105993_automated-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2127_47ca62105993_automated-triage/SKILL.md",
+  "size_bytes": 1503,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

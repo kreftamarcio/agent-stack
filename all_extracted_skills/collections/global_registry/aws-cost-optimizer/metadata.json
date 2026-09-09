@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-cost-optimizer",
+  "name": "aws-cost-optimizer",
+  "slug": "aws-cost-optimizer",
+  "full_slug": "global_registry__aws-cost-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Comprehensive AWS cost analysis and optimization recommendations using AWS CLI and Cost Explorer",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5188_70000bfbc826_aws-cost-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5188_70000bfbc826_aws-cost-optimizer/SKILL.md",
+  "size_bytes": 1430,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

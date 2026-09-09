@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:not-a-vibe-coder",
+  "name": "not-a-vibe-coder",
+  "slug": "not-a-vibe-coder",
+  "full_slug": "global_registry__not-a-vibe-coder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing codebases.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6463_d514f77e9703_not-a-vibe-coder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6463_d514f77e9703_not-a-vibe-coder/SKILL.md",
+  "size_bytes": 1484,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:autonomous-agent-harness",
+  "name": "autonomous-agent-harness",
+  "slug": "autonomous-agent-harness",
+  "full_slug": "context7_verified__autonomous-agent-harness",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Claude Codeを永続的なメモリ、スケジュール済み操作、コンピュータ使用、タスクキューイングを備えた完全自動エージェントシステムに変換します。スタンドアロンエージェントフレームワーク（Hermes、AutoGPT）を、Claude Codeのネイティブcrons、dispatch、MCPツール、メモリを活用して置き換えます。ユーザーが継続的な自動操作、スケジュール済みタスク、または自己指令エージェントループを望む場合に使用します。",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/affaan-m_everything-claude-code__autonomous-agent-harness/SKILL.md",
+  "relative_path": "context7_skills/affaan-m_everything-claude-code__autonomous-agent-harness/SKILL.md",
+  "size_bytes": 7077,
+  "word_count": 240,
+  "has_frontmatter": true,
+  "tags": []
+}

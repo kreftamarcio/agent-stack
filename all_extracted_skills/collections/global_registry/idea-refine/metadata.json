@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:idea-refine",
+  "name": "idea-refine",
+  "slug": "idea-refine",
+  "full_slug": "global_registry__idea-refine",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4204_a3d664f9e3c6_idea-refine/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4204_a3d664f9e3c6_idea-refine/SKILL.md",
+  "size_bytes": 1776,
+  "word_count": 193,
+  "has_frontmatter": true,
+  "tags": []
+}

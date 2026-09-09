@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-audit",
+  "name": "seo-audit",
+  "slug": "seo-audit",
+  "full_slug": "global_registry__seo-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Diagnose and audit SEO issues affecting crawlability, indexation, rankings, and organic performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6839_ba93662648f0_seo-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6839_ba93662648f0_seo-audit/SKILL.md",
+  "size_bytes": 1471,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

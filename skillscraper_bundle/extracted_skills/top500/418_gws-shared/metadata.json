@@ -1,0 +1,96 @@
+{
+ "id": "f1f0dec7e27a",
+ "company": "googleworkspace",
+ "tier": "registry",
+ "official": false,
+ "owner": "googleworkspace",
+ "repo": "cli",
+ "repo_full": "googleworkspace/cli",
+ "branch": "main",
+ "skill_path": "skills/gws-shared/SKILL.md",
+ "skill_dir": "skills/gws-shared",
+ "dir_name": "gws-shared",
+ "url": "https://github.com/googleworkspace/cli/blob/main/skills/gws-shared/SKILL.md",
+ "name": "gws-shared",
+ "description": "gws CLI: Shared patterns for authentication, global flags, and output formatting.",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "version": "0.22.5",
+  "openclaw": {
+   "category": "productivity",
+   "requires": {
+    "bins": [
+     "gws"
+    ]
+   }
+  }
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": false,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 0,
+ "n_files": 1,
+ "total_bytes": 2668,
+ "body_words": 314,
+ "n_headings": 11,
+ "n_code_blocks": 2,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Security & Compliance",
+  "Documents & Office"
+ ],
+ "ai_engineer_relevance": "medium",
+ "ai_keyword_hits": 2,
+ "repo_stars": 30773,
+ "repo_forks": 1803,
+ "repo_pushed_at": "2026-09-05T17:07:06Z",
+ "repo_pushed_days_ago": 2,
+ "repo_license": "Apache-2.0",
+ "repo_archived": null,
+ "repo_description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills.",
+ "meta_source": "ungh.cc",
+ "registry_installs": 59282,
+ "registry_weekly_installs": 27812,
+ "registry_installs_24h": null,
+ "registry_rank": 442,
+ "registry_official_badge": true,
+ "content_sha1": "149e272b0b8e6dc3",
+ "body_sha1": "02708a472bf45587",
+ "body_chars": 2397,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 73.89,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 21.37,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 1.57,
+  "adoption": 7.95
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 418
+}

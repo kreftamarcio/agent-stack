@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:e2e-testing",
+  "name": "e2e-testing",
+  "slug": "e2e-testing",
+  "full_slug": "top500_curated__e2e-testing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 85.15,
+  "description": "Guide for running end-to-end tests of the Qwen Code CLI, including headless mode, MCP server testing, and API traffic inspection. Use this skill whenever you need to verify CLI behavior with real model calls, reproduce u",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/040_e2e-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/040_e2e-testing/SKILL.md",
+  "size_bytes": 8354,
+  "word_count": 1166,
+  "has_frontmatter": true,
+  "tags": []
+}

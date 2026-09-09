@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scroll-experience",
+  "name": "scroll-experience",
+  "slug": "scroll-experience",
+  "full_slug": "global_registry__scroll-experience",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.42,
+  "description": "Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. Like NY Times interactives, Apple product pages, and award-winning",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1889_9c7c4dd6cb57_scroll-experience/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1889_9c7c4dd6cb57_scroll-experience/SKILL.md",
+  "size_bytes": 1590,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

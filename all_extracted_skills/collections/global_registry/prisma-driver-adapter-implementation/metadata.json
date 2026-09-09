@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-driver-adapter-implementation",
+  "name": "prisma-driver-adapter-implementation",
+  "slug": "prisma-driver-adapter-implementation",
+  "full_slug": "global_registry__prisma-driver-adapter-implementation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.38,
+  "description": "Required reference for Prisma ORM 7 SQL driver adapter work. Use when implementing or modifying adapters, adding database drivers, or touching SqlDriverAdapter, Transaction, savepoint, result mapping, or DriverAdapterErr",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1431_6350cda16562_prisma-driver-adapter-implementation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1431_6350cda16562_prisma-driver-adapter-implementation/SKILL.md",
+  "size_bytes": 11399,
+  "word_count": 1279,
+  "has_frontmatter": true,
+  "tags": []
+}

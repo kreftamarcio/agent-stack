@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:card-based-design",
+  "name": "card-based-design",
+  "slug": "card-based-design",
+  "full_slug": "global_registry__card-based-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Card-Based Design. Trigger when user wants information cards, Pinterest-style layouts, and bite-sized content containers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5515_732a4219777a_card-based-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5515_732a4219777a_card-based-design/SKILL.md",
+  "size_bytes": 1626,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

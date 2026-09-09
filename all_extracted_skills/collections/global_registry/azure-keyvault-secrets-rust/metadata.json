@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-keyvault-secrets-rust",
+  "name": "azure-keyvault-secrets-rust",
+  "slug": "azure-keyvault-secrets-rust",
+  "full_slug": "global_registry__azure-keyvault-secrets-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.2,
+  "description": "Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API keys. Triggers: \\\"keyvault secrets rust\\\", \\\"SecretClient rust\\\", \\\"get secret rust\\\", \\\"set secret rust\\\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7681_62a43142d238_azure-keyvault-secrets-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7681_62a43142d238_azure-keyvault-secrets-rust/SKILL.md",
+  "size_bytes": 1718,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

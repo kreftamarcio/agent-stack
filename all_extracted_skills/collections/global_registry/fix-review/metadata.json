@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fix-review",
+  "name": "fix-review",
+  "slug": "fix-review",
+  "full_slug": "global_registry__fix-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 52.66,
+  "description": "Verify fix commits address audit findings without new bugs",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3462_2005708953d2_fix-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3462_2005708953d2_fix-review/SKILL.md",
+  "size_bytes": 1180,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

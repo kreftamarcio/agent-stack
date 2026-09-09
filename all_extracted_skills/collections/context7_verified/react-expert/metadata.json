@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:react-expert",
+  "name": "react-expert",
+  "slug": "react-expert",
+  "full_slug": "context7_verified__react-expert",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Use when researching React APIs or concepts for documentation. Use when you need authoritative usage examples, caveats, warnings, or errors for a React feature.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/reactjs_react-dev__react-expert/SKILL.md",
+  "relative_path": "context7_skills/reactjs_react-dev__react-expert/SKILL.md",
+  "size_bytes": 10903,
+  "word_count": 1594,
+  "has_frontmatter": true,
+  "tags": []
+}

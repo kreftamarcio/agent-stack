@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:project-skill-audit",
+  "name": "project-skill-audit",
+  "slug": "project-skill-audit",
+  "full_slug": "global_registry__project-skill-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Audit a project and recommend the highest-value skills to add or update.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2813_71cd703809fe_project-skill-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2813_71cd703809fe_project-skill-audit/SKILL.md",
+  "size_bytes": 1272,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

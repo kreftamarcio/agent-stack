@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-workflow-standup-report",
+  "name": "lark-workflow-standup-report",
+  "slug": "lark-workflow-standup-report",
+  "full_slug": "global_registry__lark-workflow-standup-report",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.52,
+  "description": "日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的安排。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0406_a0ea7b9ead13_lark-workflow-standup-report/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0406_a0ea7b9ead13_lark-workflow-standup-report/SKILL.md",
+  "size_bytes": 4626,
+  "word_count": 351,
+  "has_frontmatter": true,
+  "tags": []
+}

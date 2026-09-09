@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brand-guidelines-anthropic",
+  "name": "brand-guidelines-anthropic",
+  "slug": "brand-guidelines-anthropic",
+  "full_slug": "global_registry__brand-guidelines-anthropic",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.51,
+  "description": "To access Anthropic's official brand identity and style resources, use this skill.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3280_07a73bfa1503_brand-guidelines-anthropic/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3280_07a73bfa1503_brand-guidelines-anthropic/SKILL.md",
+  "size_bytes": 1335,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

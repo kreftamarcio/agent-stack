@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:spark-optimization",
+  "name": "spark-optimization",
+  "slug": "spark-optimization",
+  "full_slug": "global_registry__spark-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6927_d5b3346a10d5_spark-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6927_d5b3346a10d5_spark-optimization/SKILL.md",
+  "size_bytes": 1643,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

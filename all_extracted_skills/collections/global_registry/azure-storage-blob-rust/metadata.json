@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-blob-rust",
+  "name": "azure-storage-blob-rust",
+  "slug": "azure-storage-blob-rust",
+  "full_slug": "global_registry__azure-storage-blob-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.09,
+  "description": "Azure Blob Storage SDK for Rust. Use for uploading, downloading, and managing blobs and containers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7743_3523a3a12fb3_azure-storage-blob-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7743_3523a3a12fb3_azure-storage-blob-rust/SKILL.md",
+  "size_bytes": 1466,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:gitops-workflow",
+  "name": "gitops-workflow",
+  "slug": "gitops-workflow",
+  "full_slug": "context7_verified__gitops-workflow",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous reconciliation. Use when implementing GitOps practices, automating Kubernetes deployments, or setting up d",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/wshobson_agents__gitops-workflow/SKILL.md",
+  "relative_path": "context7_skills/wshobson_agents__gitops-workflow/SKILL.md",
+  "size_bytes": 5929,
+  "word_count": 684,
+  "has_frontmatter": true,
+  "tags": []
+}

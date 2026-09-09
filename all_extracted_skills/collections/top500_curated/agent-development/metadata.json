@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:agent-development",
+  "name": "Agent Development",
+  "slug": "agent-development",
+  "full_slug": "top500_curated__agent-development",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.57,
+  "description": "This skill should be used when the user asks to \"create an agent\", \"add an agent\", \"write a subagent\", \"agent frontmatter\", \"when to use description\", \"agent examples\", \"agent tools\", \"agent colors\", \"autonomous agent\", ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/057_Agent_Development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/057_Agent_Development/SKILL.md",
+  "size_bytes": 10430,
+  "word_count": 1440,
+  "has_frontmatter": true,
+  "tags": []
+}

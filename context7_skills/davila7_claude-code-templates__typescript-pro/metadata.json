@@ -1,0 +1,15 @@
+{
+  "name": "typescript-pro",
+  "description": "Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/typescript-pro/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 93,
+  "installCount": 1,
+  "relevance": 58.23080062866211,
+  "trustScore": 10,
+  "matched_queries": [
+    "typescript"
+  ]
+}

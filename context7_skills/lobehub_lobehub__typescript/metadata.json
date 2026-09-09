@@ -1,0 +1,15 @@
+{
+  "name": "typescript",
+  "description": "TypeScript code style and type-safety guide for LobeHub. Read before writing or editing any `.ts` / `.tsx` / `.mts` \u2014 covers `interface` vs `type`, `Record<PropertyKey, unknown>` over `any`/`object`, `as const satisfies`, `@ts-expect-error` over `@ts-ignore`, `import type` (`separate-type-imports`), `async`/`await` + `Promise.all`, `for\u2026of` over indexed `for`, and the no-silent-`.catch(() => fallback)` rule. Also use when reviewing type quality, deciding module augmentation (`declare module`) over `namespace`, or designing extensible types (e.g. `PipelineContext.metadata`). Triggers on any TypeScript file edit, 'fix the type', 'why is this `any`', 'should this be interface or type', 'eslint type-import', 'ts-expect-error'.",
+  "url": "https://raw.githubusercontent.com/lobehub/lobehub/refs/heads/canary/.agents/skills/typescript/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "83b2a00",
+  "benchmarkScore": 72,
+  "installCount": 27,
+  "project": "/lobehub/lobehub",
+  "relevance": 62.51454162597656,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "typescript"
+  ]
+}

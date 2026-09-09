@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brooks-lint",
+  "name": "brooks-lint",
+  "slug": "brooks-lint",
+  "full_slug": "global_registry__brooks-lint",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5461_ebd44c16cb04_brooks-lint/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5461_ebd44c16cb04_brooks-lint/SKILL.md",
+  "size_bytes": 1475,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

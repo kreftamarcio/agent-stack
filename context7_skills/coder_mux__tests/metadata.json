@@ -1,0 +1,16 @@
+{
+  "name": "tests",
+  "description": "Testing doctrine, commands, and test layout conventions",
+  "url": "https://raw.githubusercontent.com/coder/mux/refs/heads/main/.mux/skills/tests/SKILL.md",
+  "project": "/coder/mux",
+  "verified": true,
+  "versionCommitSha": "b6d0a60",
+  "benchmarkScore": 72,
+  "relevance": 46.34206008911133,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 673
+}

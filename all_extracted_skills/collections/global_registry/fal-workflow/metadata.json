@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fal-workflow",
+  "name": "fal-workflow",
+  "slug": "fal-workflow",
+  "full_slug": "global_registry__fal-workflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.86,
+  "description": "Generate workflow JSON files for chaining AI models",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8330_c98209509e28_fal-workflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8330_c98209509e28_fal-workflow/SKILL.md",
+  "size_bytes": 1336,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

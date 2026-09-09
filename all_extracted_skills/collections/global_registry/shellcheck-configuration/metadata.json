@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:shellcheck-configuration",
+  "name": "shellcheck-configuration",
+  "slug": "shellcheck-configuration",
+  "full_slug": "global_registry__shellcheck-configuration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6879_0084e64b25d2_shellcheck-configuration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6879_0084e64b25d2_shellcheck-configuration/SKILL.md",
+  "size_bytes": 1633,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

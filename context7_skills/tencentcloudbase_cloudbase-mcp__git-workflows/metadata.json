@@ -1,0 +1,15 @@
+{
+  "name": "git-workflows",
+  "description": "Reusable git delivery workflows derived from local slash commands (commit, push, PR, release notes, and GitHub Actions failure triage with worktree-based fixes).",
+  "url": "https://raw.githubusercontent.com/tencentcloudbase/cloudbase-mcp/refs/heads/main/skills/git-workflows/SKILL.md",
+  "project": "/tencentcloudbase/cloudbase-mcp",
+  "verified": true,
+  "versionCommitSha": "b2bda87",
+  "benchmarkScore": 72,
+  "installCount": 4,
+  "relevance": 56.22274398803711,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "git"
+  ]
+}

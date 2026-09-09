@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-pr-workflows-pr-enhance",
+  "name": "git-pr-workflows-pr-enhance",
+  "slug": "git-pr-workflows-pr-enhance",
+  "full_slug": "global_registry__git-pr-workflows-pr-enhance",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.67,
+  "description": "You are a PR optimization expert specializing in creating high-quality pull requests that facilitate efficient code reviews. Generate comprehensive PR descriptions, automate review processes, and ensu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3460_799495de67f6_git-pr-workflows-pr-enhance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3460_799495de67f6_git-pr-workflows-pr-enhance/SKILL.md",
+  "size_bytes": 1569,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

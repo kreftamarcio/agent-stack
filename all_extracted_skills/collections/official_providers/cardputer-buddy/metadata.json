@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:cardputer-buddy",
+  "name": "cardputer-buddy",
+  "slug": "cardputer-buddy",
+  "full_slug": "official_providers__cardputer-buddy",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.7,
+  "description": "Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisioned via m5-onboard. Use when the user wants to add a new app, push a single changed .py without re-flas",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/cardputer-buddy_19ff48b9203e/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/cardputer-buddy_19ff48b9203e/SKILL.md",
+  "size_bytes": 1887,
+  "word_count": 247,
+  "has_frontmatter": true,
+  "tags": []
+}

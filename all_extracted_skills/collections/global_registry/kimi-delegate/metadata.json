@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:kimi-delegate",
+  "name": "kimi-delegate",
+  "slug": "kimi-delegate",
+  "full_slug": "global_registry__kimi-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4221_884b3cae6caa_kimi-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4221_884b3cae6caa_kimi-delegate/SKILL.md",
+  "size_bytes": 1552,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

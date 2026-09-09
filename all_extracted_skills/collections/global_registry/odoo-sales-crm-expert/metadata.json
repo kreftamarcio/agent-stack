@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-sales-crm-expert",
+  "name": "odoo-sales-crm-expert",
+  "slug": "odoo-sales-crm-expert",
+  "full_slug": "global_registry__odoo-sales-crm-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.99,
+  "description": "Expert guide for Odoo Sales and CRM: pipeline stages, quotation templates, pricelists, sales teams, lead scoring, and forecasting.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7371_92519024b273_odoo-sales-crm-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7371_92519024b273_odoo-sales-crm-expert/SKILL.md",
+  "size_bytes": 1562,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

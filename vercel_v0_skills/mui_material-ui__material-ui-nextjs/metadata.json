@@ -1,0 +1,15 @@
+{
+  "name": "material-ui-nextjs",
+  "description": "Integrates Material\u00a0UI with Next.js App and Pages routers using @mui/material-nextjs, Emotion cache providers, next/font, CSS layers with Tailwind/CSS\u00a0Modules, Link component prop patterns, CSS theme variables SSR notes, and App Router useSearchParams + Suspense. Use when setting up or debugging MUI in a Next.js app.",
+  "url": "https://raw.githubusercontent.com/mui/material-ui/refs/heads/master/skills/material-ui-nextjs/SKILL.md",
+  "project": "/mui/material-ui",
+  "verified": false,
+  "versionCommitSha": "91a3c34",
+  "benchmarkScore": 100,
+  "installCount": 4,
+  "relevance": 54.11577224731445,
+  "trustScore": 8,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-settings-audit",
+  "name": "claude-settings-audit",
+  "slug": "claude-settings-audit",
+  "full_slug": "global_registry__claude-settings-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only bash commands to allow. Detects tech stack",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2305_7afe7c920f92_claude-settings-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2305_7afe7c920f92_claude-settings-audit/SKILL.md",
+  "size_bytes": 1647,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

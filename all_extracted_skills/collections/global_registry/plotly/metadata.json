@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:plotly",
+  "name": "plotly",
+  "slug": "plotly",
+  "full_slug": "global_registry__plotly",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scienti",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6573_355beccc2c78_plotly/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6573_355beccc2c78_plotly/SKILL.md",
+  "size_bytes": 1659,
+  "word_count": 168,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linkedin-automation",
+  "name": "linkedin-automation",
+  "slug": "linkedin-automation",
+  "full_slug": "global_registry__linkedin-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uploads. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6240_15a27609244c_linkedin-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6240_15a27609244c_linkedin-automation/SKILL.md",
+  "size_bytes": 1588,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

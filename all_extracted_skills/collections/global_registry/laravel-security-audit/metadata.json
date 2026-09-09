@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:laravel-security-audit",
+  "name": "laravel-security-audit",
+  "slug": "laravel-security-audit",
+  "full_slug": "global_registry__laravel-security-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.02,
+  "description": "Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and insecure practices using OWASP standards and Laravel security best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7342_122b45c93ba5_laravel-security-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7342_122b45c93ba5_laravel-security-audit/SKILL.md",
+  "size_bytes": 1642,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

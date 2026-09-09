@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vexor-cli",
+  "name": "vexor-cli",
+  "slug": "vexor-cli",
+  "full_slug": "global_registry__vexor-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.41,
+  "description": "Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or large repo, or when the file location is unclear. Prefer this over manual browsing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3300_1a2a3f1debf5_vexor-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3300_1a2a3f1debf5_vexor-cli/SKILL.md",
+  "size_bytes": 1466,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

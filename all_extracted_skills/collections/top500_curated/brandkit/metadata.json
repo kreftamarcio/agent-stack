@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:brandkit",
+  "name": "brandkit",
+  "slug": "brandkit",
+  "full_slug": "top500_curated__brandkit",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.55,
+  "description": "Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/256_brandkit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/256_brandkit/SKILL.md",
+  "size_bytes": 15992,
+  "word_count": 2600,
+  "has_frontmatter": true,
+  "tags": []
+}

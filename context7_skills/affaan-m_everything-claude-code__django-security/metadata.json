@@ -1,0 +1,15 @@
+{
+  "name": "django-security",
+  "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.kiro/skills/django-security/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "4ad5756",
+  "benchmarkScore": 72,
+  "installCount": 16,
+  "relevance": 52.461612701416016,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "security"
+  ]
+}

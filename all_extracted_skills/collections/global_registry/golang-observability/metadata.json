@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-observability",
+  "name": "golang-observability",
+  "slug": "golang-observability",
+  "full_slug": "global_registry__golang-observability",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang everyday observability — the always-on signals in production. Covers structured logging with slog, Prometheus metrics, OpenTelemetry distributed tracing, continuous profiling with pprof/Pyroscope, server-side RUM ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1071_29aa21f1ea7e_golang-observability/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1071_29aa21f1ea7e_golang-observability/SKILL.md",
+  "size_bytes": 13943,
+  "word_count": 1759,
+  "has_frontmatter": true,
+  "tags": []
+}

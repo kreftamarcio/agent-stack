@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-task-list",
+  "name": "recipe-create-task-list",
+  "slug": "recipe-create-task-list",
+  "full_slug": "global_registry__recipe-create-task-list",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.85,
+  "description": "Set up a new Google Tasks list with initial tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1283_a11e7175b358_recipe-create-task-list/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1283_a11e7175b358_recipe-create-task-list/SKILL.md",
+  "size_bytes": 941,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-sentinel",
+  "name": "skill-sentinel",
+  "slug": "skill-sentinel",
+  "full_slug": "global_registry__skill-sentinel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de saude.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3887_d408b62d1bec_skill-sentinel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3887_d408b62d1bec_skill-sentinel/SKILL.md",
+  "size_bytes": 1496,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

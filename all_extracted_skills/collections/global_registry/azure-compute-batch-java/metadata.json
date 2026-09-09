@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-compute-batch-java",
+  "name": "azure-compute-batch-java",
+  "slug": "azure-compute-batch-java",
+  "full_slug": "global_registry__azure-compute-batch-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure Batch SDK for Java. Run large-scale parallel and HPC batch jobs with pools, jobs, tasks, and compute nodes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2173_f81e2a0ca741_azure-compute-batch-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2173_f81e2a0ca741_azure-compute-batch-java/SKILL.md",
+  "size_bytes": 1377,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

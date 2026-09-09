@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qiskit",
+  "name": "qiskit",
+  "slug": "qiskit",
+  "full_slug": "global_registry__qiskit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Qiskit is the world's most popular open-source quantum computing framework with 13M+ downloads. Build quantum circuits, optimize for hardware, execute on simulators or real quantum computers, and analyze results. Support",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6675_df31038946c0_qiskit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6675_df31038946c0_qiskit/SKILL.md",
+  "size_bytes": 1790,
+  "word_count": 192,
+  "has_frontmatter": true,
+  "tags": []
+}

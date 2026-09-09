@@ -1,0 +1,15 @@
+{
+  "name": "anti-reversing-techniques",
+  "description": "Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. Use this skill when analyzing malware evasion techniques, when implementing anti-debugging protections for CTF challenges, when reverse engineering packed binaries, or when building security research tools that need to detect virtualized environments.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md",
+  "verified": true,
+  "installCount": 58,
+  "project": "/wshobson/agents",
+  "versionCommitSha": "e341bb4",
+  "benchmarkScore": 72,
+  "relevance": 54.51628875732422,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

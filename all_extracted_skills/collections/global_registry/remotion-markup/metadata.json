@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-markup",
+  "name": "remotion-markup",
+  "slug": "remotion-markup",
+  "full_slug": "global_registry__remotion-markup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.47,
+  "description": "Content, animation and effects best practices",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0486_1bdbe7d250d9_remotion-markup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0486_1bdbe7d250d9_remotion-markup/SKILL.md",
+  "size_bytes": 10945,
+  "word_count": 1354,
+  "has_frontmatter": true,
+  "tags": []
+}

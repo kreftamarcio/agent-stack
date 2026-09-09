@@ -1,0 +1,34 @@
+---
+name: "applicationinsights-web-ts"
+description: "Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web)."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 54.21
+rank: 2109
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/applicationinsights-web-ts/SKILL.md"
+license: "MIT"
+---
+
+# applicationinsights-web-ts
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/applicationinsights-web-ts/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2109 | **Score:** 54.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web).
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (22227 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/applicationinsights-web-ts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/applicationinsights-web-ts/SKILL.md)

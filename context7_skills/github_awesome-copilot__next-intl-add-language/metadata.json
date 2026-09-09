@@ -1,0 +1,15 @@
+{
+  "name": "next-intl-add-language",
+  "description": "Add new language to a Next.js + next-intl application",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/next-intl-add-language/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "caab1f6",
+  "benchmarkScore": 95,
+  "installCount": 15,
+  "relevance": 123.52973937988281,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "next.js"
+  ]
+}

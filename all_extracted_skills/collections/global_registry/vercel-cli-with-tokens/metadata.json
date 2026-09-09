@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vercel-cli-with-tokens",
+  "name": "vercel-cli-with-tokens",
+  "slug": "vercel-cli-with-tokens",
+  "full_slug": "global_registry__vercel-cli-with-tokens",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login \\u2014 e.g. \\\"deploy to vercel\\\", \\\"set up vercel\\\", \\\"add environ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3059_c6aced366478_vercel-cli-with-tokens/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3059_c6aced366478_vercel-cli-with-tokens/SKILL.md",
+  "size_bytes": 1622,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

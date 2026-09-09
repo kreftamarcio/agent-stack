@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:review-animations",
+  "name": "review-animations",
+  "slug": "review-animations",
+  "full_slug": "top500_curated__review-animations",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 76.3,
+  "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/346_review-animations/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/346_review-animations/SKILL.md",
+  "size_bytes": 8108,
+  "word_count": 1120,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recsys-pipeline-architect",
+  "name": "recsys-pipeline-architect",
+  "slug": "recsys-pipeline-architect",
+  "full_slug": "global_registry__recsys-pipeline-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Designs composable recommendation, ranking, and feed pipelines using the six-stage Source\\u2192Hydrator\\u2192Filter\\u2192Scorer\\u2192Selector\\u2192SideEffect framework",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6706_f6ebf518b757_recsys-pipeline-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6706_f6ebf518b757_recsys-pipeline-architect/SKILL.md",
+  "size_bytes": 1612,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

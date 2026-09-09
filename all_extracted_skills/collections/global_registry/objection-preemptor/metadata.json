@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:objection-preemptor",
+  "name": "objection-preemptor",
+  "slug": "objection-preemptor",
+  "full_slug": "global_registry__objection-preemptor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "One sentence - what this skill does and when to invoke it",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2740_73b8076504a7_objection-preemptor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2740_73b8076504a7_objection-preemptor/SKILL.md",
+  "size_bytes": 1242,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

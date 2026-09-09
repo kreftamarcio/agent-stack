@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:application-performance-performance-optimization",
+  "name": "application-performance-performance-optimization",
+  "slug": "application-performance-performance-optimization",
+  "full_slug": "global_registry__application-performance-performance-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5141_0ef9ae44b14d_application-performance-performance-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5141_0ef9ae44b14d_application-performance-performance-optimization/SKILL.md",
+  "size_bytes": 1763,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

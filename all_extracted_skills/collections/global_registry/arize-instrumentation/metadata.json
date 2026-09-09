@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:arize-instrumentation",
+  "name": "arize-instrumentation",
+  "slug": "arize-instrumentation",
+  "full_slug": "global_registry__arize-instrumentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Adds Arize AX tracing to an LLM application for the first time. Follows a two-phase agent-assisted flow to analyze the codebase then implement instrumentation after user confirmation. Use when the user wants to instrumen",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0546_c54a46673c2b_arize-instrumentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0546_c54a46673c2b_arize-instrumentation/SKILL.md",
+  "size_bytes": 24934,
+  "word_count": 2855,
+  "has_frontmatter": true,
+  "tags": []
+}

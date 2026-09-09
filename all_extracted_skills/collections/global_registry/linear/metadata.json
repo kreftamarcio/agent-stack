@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linear",
+  "name": "linear",
+  "slug": "linear",
+  "full_slug": "global_registry__linear",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.03,
+  "description": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0309_2a98b950c78a_linear/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0309_2a98b950c78a_linear/SKILL.md",
+  "size_bytes": 4952,
+  "word_count": 699,
+  "has_frontmatter": true,
+  "tags": []
+}

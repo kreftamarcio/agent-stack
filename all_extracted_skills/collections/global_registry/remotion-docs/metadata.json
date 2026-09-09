@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-docs",
+  "name": "remotion-docs",
+  "slug": "remotion-docs",
+  "full_slug": "global_registry__remotion-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 70.26,
+  "description": "Search Remotion documentation",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0649_ea8a9f6f23a1_remotion-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0649_ea8a9f6f23a1_remotion-docs/SKILL.md",
+  "size_bytes": 1340,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

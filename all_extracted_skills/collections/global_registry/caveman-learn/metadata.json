@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:caveman-learn",
+  "name": "caveman-learn",
+  "slug": "caveman-learn",
+  "full_slug": "global_registry__caveman-learn",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.89,
+  "description": "Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when asked to lower an agent's token cost, what caveman has saved,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0666_cb03798a3e96_caveman-learn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0666_cb03798a3e96_caveman-learn/SKILL.md",
+  "size_bytes": 9205,
+  "word_count": 1515,
+  "has_frontmatter": true,
+  "tags": []
+}

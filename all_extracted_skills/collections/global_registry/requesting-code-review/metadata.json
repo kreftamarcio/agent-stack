@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:requesting-code-review",
+  "name": "requesting-code-review",
+  "slug": "requesting-code-review",
+  "full_slug": "global_registry__requesting-code-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 53.18,
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3345_7496f6baaacf_requesting-code-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3345_7496f6baaacf_requesting-code-review/SKILL.md",
+  "size_bytes": 1350,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

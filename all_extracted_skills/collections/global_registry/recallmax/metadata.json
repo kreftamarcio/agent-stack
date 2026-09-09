@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recallmax",
+  "name": "recallmax",
+  "slug": "recallmax",
+  "full_slug": "global_registry__recallmax",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.11,
+  "description": "FREE \\u2014 God-tier long-context memory for AI agents. Injects 500K-1M clean tokens, auto-summarizes with tone/intent preservation, compresses 14-turn history into 800 tokens.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3357_0b4f478083ee_recallmax/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3357_0b4f478083ee_recallmax/SKILL.md",
+  "size_bytes": 1417,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,33 @@
+---
+name: "obsidian-cli"
+description: "Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and themes from the command line."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 53.59
+rank: 3263
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/obsidian-cli/SKILL.md"
+---
+
+# obsidian-cli
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/obsidian-cli/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3263 | **Score:** 53.59/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and themes from the command line.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (3517 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/obsidian-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/obsidian-cli/SKILL.md)

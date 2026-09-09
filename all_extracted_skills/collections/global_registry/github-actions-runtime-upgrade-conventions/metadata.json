@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-actions-runtime-upgrade-conventions",
+  "name": "github-actions-runtime-upgrade-conventions",
+  "slug": "github-actions-runtime-upgrade-conventions",
+  "full_slug": "global_registry__github-actions-runtime-upgrade-conventions",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.73,
+  "description": "Upgrade GitHub Actions to supported runtimes by selecting safe action versions, preserving workflow behavior, and validating post-upgrade execution.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0988_260d214bb182_github-actions-runtime-upgrade-conventions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0988_260d214bb182_github-actions-runtime-upgrade-conventions/SKILL.md",
+  "size_bytes": 2887,
+  "word_count": 405,
+  "has_frontmatter": true,
+  "tags": []
+}

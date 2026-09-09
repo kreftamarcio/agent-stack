@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:quality-playbook",
+  "name": "quality-playbook",
+  "slug": "quality-playbook",
+  "full_slug": "eval_harness__quality-playbook",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Run a complete quality engineering audit on any codebase. Derives behavioral requirements from the code, generates spec-traced functional tests, runs a three-pass code review with regression tests, executes a multi-model",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/copilot-quality-playbook/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/copilot-quality-playbook/SKILL.md",
+  "size_bytes": 294426,
+  "word_count": 41795,
+  "has_frontmatter": true,
+  "tags": []
+}

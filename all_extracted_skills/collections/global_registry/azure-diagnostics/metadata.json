@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-diagnostics",
+  "name": "azure-diagnostics",
+  "slug": "azure-diagnostics",
+  "full_slug": "global_registry__azure-diagnostics",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 36.66,
+  "description": "Debug Azure production issues on Azure using AppLens, Azure Monitor, resource health, and safe triage. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubl",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3738_3bc47edabd11_azure-diagnostics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3738_3bc47edabd11_azure-diagnostics/SKILL.md",
+  "size_bytes": 6371,
+  "word_count": 793,
+  "has_frontmatter": true,
+  "tags": []
+}

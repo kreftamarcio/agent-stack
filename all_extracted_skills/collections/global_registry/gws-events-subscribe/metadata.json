@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-events-subscribe",
+  "name": "gws-events-subscribe",
+  "slug": "gws-events-subscribe",
+  "full_slug": "global_registry__gws-events-subscribe",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.47,
+  "description": "Google Workspace Events: Subscribe to Workspace events and stream them as NDJSON.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1184_0a7942e55cbc_gws-events-subscribe/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1184_0a7942e55cbc_gws-events-subscribe/SKILL.md",
+  "size_bytes": 2077,
+  "word_count": 298,
+  "has_frontmatter": true,
+  "tags": []
+}

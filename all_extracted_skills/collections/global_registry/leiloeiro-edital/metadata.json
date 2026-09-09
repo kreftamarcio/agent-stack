@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:leiloeiro-edital",
+  "name": "leiloeiro-edital",
+  "slug": "leiloeiro-edital",
+  "full_slug": "global_registry__leiloeiro-edital",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.18,
+  "description": "Analise e auditoria de editais de leilao judicial e extrajudicial. Riscos ocultos, clausulas perigosas, debitos, ocupante e classificacao da oportunidade.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3966_c403fc8b36e9_leiloeiro-edital/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3966_c403fc8b36e9_leiloeiro-edital/SKILL.md",
+  "size_bytes": 1530,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

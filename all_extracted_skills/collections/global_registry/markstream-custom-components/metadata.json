@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-custom-components",
+  "name": "markstream-custom-components",
+  "slug": "markstream-custom-components",
+  "full_slug": "global_registry__markstream-custom-components",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.77,
+  "description": "Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angular using scoped or renderer-local mappings.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4623_ba6c1031ab93_markstream-custom-components/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4623_ba6c1031ab93_markstream-custom-components/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

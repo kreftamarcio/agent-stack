@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agents",
+  "name": "agents",
+  "slug": "agents",
+  "full_slug": "context7_verified__agents",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.7,
+  "description": "Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/calesthio_openmontage__agents/SKILL.md",
+  "relative_path": "context7_skills/calesthio_openmontage__agents/SKILL.md",
+  "size_bytes": 10129,
+  "word_count": 1008,
+  "has_frontmatter": true,
+  "tags": []
+}

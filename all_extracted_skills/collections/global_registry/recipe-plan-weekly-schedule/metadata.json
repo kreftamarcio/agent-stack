@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-plan-weekly-schedule",
+  "name": "recipe-plan-weekly-schedule",
+  "slug": "recipe-plan-weekly-schedule",
+  "full_slug": "global_registry__recipe-plan-weekly-schedule",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.86,
+  "description": "Review your Google Calendar week, identify gaps, and add events to fill them.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1280_df0105b60008_recipe-plan-weekly-schedule/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1280_df0105b60008_recipe-plan-weekly-schedule/SKILL.md",
+  "size_bytes": 926,
+  "word_count": 115,
+  "has_frontmatter": true,
+  "tags": []
+}

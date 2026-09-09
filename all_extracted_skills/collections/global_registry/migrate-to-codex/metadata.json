@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:migrate-to-codex",
+  "name": "migrate-to-codex",
+  "slug": "migrate-to-codex",
+  "full_slug": "global_registry__migrate-to-codex",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0103_bcfe8455e0c7_migrate-to-codex/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0103_bcfe8455e0c7_migrate-to-codex/SKILL.md",
+  "size_bytes": 7939,
+  "word_count": 1080,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:deployment-procedures",
+  "name": "deployment-procedures",
+  "slug": "deployment-procedures",
+  "full_slug": "global_registry__deployment-procedures",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 14.21,
+  "description": "Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5749_dbcdb0c3070d_deployment-procedures/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5749_dbcdb0c3070d_deployment-procedures/SKILL.md",
+  "size_bytes": 1584,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

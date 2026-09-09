@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apple-notes-search",
+  "name": "apple-notes-search",
+  "slug": "apple-notes-search",
+  "full_slug": "global_registry__apple-notes-search",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server. Use when the user wants to find, recall, or synthesize something from their notes, or surface non-obvio",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2107_932a285642c8_apple-notes-search/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2107_932a285642c8_apple-notes-search/SKILL.md",
+  "size_bytes": 1663,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

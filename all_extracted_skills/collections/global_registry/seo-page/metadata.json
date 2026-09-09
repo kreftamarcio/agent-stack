@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-page",
+  "name": "seo-page",
+  "slug": "seo-page",
+  "full_slug": "global_registry__seo-page",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.71,
+  "description": "Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says \\\"analyze this page\\\", \\\"check page SEO\\\", or provides a single URL for r",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7499_4f41e6e08465_seo-page/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7499_4f41e6e08465_seo-page/SKILL.md",
+  "size_bytes": 1724,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

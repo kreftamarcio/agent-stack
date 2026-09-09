@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-identity-dotnet",
+  "name": "azure-identity-dotnet",
+  "slug": "azure-identity-dotnet",
+  "full_slug": "global_registry__azure-identity-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure Identity SDK for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and developer credentials.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2187_50332b3cff0e_azure-identity-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2187_50332b3cff0e_azure-identity-dotnet/SKILL.md",
+  "size_bytes": 1524,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

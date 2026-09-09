@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-competitive-intel",
+  "name": "firecrawl-competitive-intel",
+  "slug": "firecrawl-competitive-intel",
+  "full_slug": "global_registry__firecrawl-competitive-intel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.73,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3226_cfe54ced5892_firecrawl-competitive-intel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3226_cfe54ced5892_firecrawl-competitive-intel/SKILL.md",
+  "size_bytes": 2413,
+  "word_count": 301,
+  "has_frontmatter": true,
+  "tags": []
+}

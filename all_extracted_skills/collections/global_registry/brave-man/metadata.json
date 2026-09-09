@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brave-man",
+  "name": "brave-man",
+  "slug": "brave-man",
+  "full_slug": "global_registry__brave-man",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Runs a structured clarifying interview for new project requests before building. Instead of writing code, it outputs a fully specified prompt.md for a fresh agent session to execute, preventing expensive mistakes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5451_6e7ed6f88ea2_brave-man/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5451_6e7ed6f88ea2_brave-man/SKILL.md",
+  "size_bytes": 1619,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

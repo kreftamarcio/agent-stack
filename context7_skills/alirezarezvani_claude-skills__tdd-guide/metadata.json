@@ -1,0 +1,17 @@
+{
+  "name": "tdd-guide",
+  "description": "Test-driven development skill for writing unit tests, generating test fixtures and mocks, analyzing coverage gaps, and guiding red-green-refactor workflows across Jest, Pytest, JUnit, Vitest, and Mocha. Use when the user asks to write tests, improve test coverage, practice TDD, generate mocks or stubs, or mentions testing frameworks like Jest, pytest, or JUnit.",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/engineering-team/tdd-guide/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "e201f34",
+  "benchmarkScore": 72,
+  "installCount": 78,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 61.1434211730957,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1327
+}

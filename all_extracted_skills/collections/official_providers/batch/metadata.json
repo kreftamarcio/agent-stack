@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:batch",
+  "name": "batch",
+  "slug": "batch",
+  "full_slug": "official_providers__batch",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Execute batch operations on multiple files in parallel. Automatically discovers files, splits into chunks, and processes with parallel worker agents. Use `/batch` followed by operation and file pattern.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/batch_734f2a522de6/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/batch_734f2a522de6/SKILL.md",
+  "size_bytes": 8954,
+  "word_count": 1404,
+  "has_frontmatter": true,
+  "tags": []
+}

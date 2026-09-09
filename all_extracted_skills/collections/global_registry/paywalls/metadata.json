@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:paywalls",
+  "name": "paywalls",
+  "slug": "paywalls",
+  "full_slug": "global_registry__paywalls",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.17,
+  "description": "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions \"paywall,\" \"upgrade screen,\" \"upgrade modal,\" \"upsell,\" \"feature gate,\" \"conver",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0222_2c27f95bc3e4_paywalls/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0222_2c27f95bc3e4_paywalls/SKILL.md",
+  "size_bytes": 5799,
+  "word_count": 904,
+  "has_frontmatter": true,
+  "tags": []
+}

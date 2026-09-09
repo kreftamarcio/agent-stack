@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wcag-audit-patterns",
+  "name": "wcag-audit-patterns",
+  "slug": "wcag-audit-patterns",
+  "full_slug": "global_registry__wcag-audit-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 12.26,
+  "description": "Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8130_48941157d6a1_wcag-audit-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8130_48941157d6a1_wcag-audit-patterns/SKILL.md",
+  "size_bytes": 1465,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:radare2",
+  "name": "radare2",
+  "slug": "radare2",
+  "full_slug": "global_registry__radare2",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, and lightweight patching (r2/rabin2/rasm2/radiff2) without a GUI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1683_5382ffaee518_radare2/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1683_5382ffaee518_radare2/SKILL.md",
+  "size_bytes": 1384,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

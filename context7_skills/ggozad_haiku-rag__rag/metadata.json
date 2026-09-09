@@ -1,0 +1,17 @@
+{
+  "name": "rag",
+  "description": "Search, retrieve and analyze documents using RAG (Retrieval Augmented Generation).",
+  "url": "https://raw.githubusercontent.com/ggozad/haiku.rag/refs/heads/main/haiku_rag_slim/haiku/rag/skills/rag/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "49274ab",
+  "benchmarkScore": 72,
+  "project": "/ggozad/haiku.rag",
+  "installCount": 2,
+  "relevance": 79.74232482910156,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "rag"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 729
+}

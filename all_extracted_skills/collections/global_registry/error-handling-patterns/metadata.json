@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:error-handling-patterns",
+  "name": "error-handling-patterns",
+  "slug": "error-handling-patterns",
+  "full_slug": "global_registry__error-handling-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.07,
+  "description": "Build resilient applications with robust error handling strategies that gracefully handle failures and provide excellent debugging experiences.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3582_9ef53226f7fc_error-handling-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3582_9ef53226f7fc_error-handling-patterns/SKILL.md",
+  "size_bytes": 1431,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

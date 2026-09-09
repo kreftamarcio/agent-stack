@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codex-subagent",
+  "name": "codex-subagent",
+  "slug": "codex-subagent",
+  "full_slug": "global_registry__codex-subagent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2330_863decf9b963_codex-subagent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2330_863decf9b963_codex-subagent/SKILL.md",
+  "size_bytes": 1295,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent",
+  "name": "agent",
+  "slug": "agent",
+  "full_slug": "context7_verified__agent",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.2,
+  "description": "Core runtime behavior for the atopile sidebar agent: identity, persistence model, execution rules, and tool recipes.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/atopile_atopile__agent/SKILL.md",
+  "relative_path": "context7_skills/atopile_atopile__agent/SKILL.md",
+  "size_bytes": 16798,
+  "word_count": 2384,
+  "has_frontmatter": true,
+  "tags": []
+}

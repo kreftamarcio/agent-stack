@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bats-testing-patterns",
+  "name": "bats-testing-patterns",
+  "slug": "bats-testing-patterns",
+  "full_slug": "global_registry__bats-testing-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.16,
+  "description": "Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3558_1c14e251c336_bats-testing-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3558_1c14e251c336_bats-testing-patterns/SKILL.md",
+  "size_bytes": 1535,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

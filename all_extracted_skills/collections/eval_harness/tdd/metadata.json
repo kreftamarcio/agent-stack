@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:tdd",
+  "name": "tdd",
+  "slug": "tdd",
+  "full_slug": "eval_harness__tdd",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/mattpocock-tdd/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/mattpocock-tdd/SKILL.md",
+  "size_bytes": 3549,
+  "word_count": 559,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lsp-setup",
+  "name": "lsp-setup",
+  "slug": "lsp-setup",
+  "full_slug": "global_registry__lsp-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.51,
+  "description": "Enable code intelligence (go-to-definition, find-references, hover, type info) for any programming language by installing and configuring an LSP server for Copilot CLI. Detects the OS, installs the right server, and gene",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0637_6462891da559_lsp-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0637_6462891da559_lsp-setup/SKILL.md",
+  "size_bytes": 4003,
+  "word_count": 580,
+  "has_frontmatter": true,
+  "tags": []
+}

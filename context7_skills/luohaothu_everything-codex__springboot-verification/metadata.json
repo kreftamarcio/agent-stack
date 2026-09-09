@@ -1,0 +1,17 @@
+{
+  "name": "springboot-verification",
+  "description": "Verification loop for Spring Boot projects: build, static analysis, tests with coverage, security scans, and diff review before release or PR.",
+  "url": "https://raw.githubusercontent.com/luohaothu/everything-codex/refs/heads/main/skills/springboot-verification/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "9f42dc0",
+  "benchmarkScore": 72,
+  "project": "/luohaothu/everything-codex",
+  "installCount": 1,
+  "relevance": 57.45362091064453,
+  "trustScore": 7.7,
+  "matched_queries": [
+    "verification"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2015
+}

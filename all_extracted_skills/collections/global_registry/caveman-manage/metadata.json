@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:caveman-manage",
+  "name": "caveman-manage",
+  "slug": "caveman-manage",
+  "full_slug": "global_registry__caveman-manage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.47,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0684_02783837a87e_caveman-manage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0684_02783837a87e_caveman-manage/SKILL.md",
+  "size_bytes": 3916,
+  "word_count": 549,
+  "has_frontmatter": true,
+  "tags": []
+}

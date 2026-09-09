@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-post-mortem-setup",
+  "name": "recipe-post-mortem-setup",
+  "slug": "recipe-post-mortem-setup",
+  "full_slug": "global_registry__recipe-post-mortem-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.89,
+  "description": "Create a Google Docs post-mortem, schedule a Google Calendar review, and notify via Chat.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1273_e67fff0822e2_recipe-post-mortem-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1273_e67fff0822e2_recipe-post-mortem-setup/SKILL.md",
+  "size_bytes": 1025,
+  "word_count": 121,
+  "has_frontmatter": true,
+  "tags": []
+}

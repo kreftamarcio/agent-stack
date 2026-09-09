@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:talking-head-recut",
+  "name": "talking-head-recut",
+  "slug": "talking-head-recut",
+  "full_slug": "global_registry__talking-head-recut",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.88,
+  "description": "Package an existing talking-head / interview / podcast video with timed, designed GRAPHIC OVERLAY cards — kinetic titles, lower-thirds, data callouts, quotes, side panels, picture-in-picture — synced to the transcript, o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0122_f9bf35ff661d_talking-head-recut/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0122_f9bf35ff661d_talking-head-recut/SKILL.md",
+  "size_bytes": 65330,
+  "word_count": 8045,
+  "has_frontmatter": true,
+  "tags": []
+}

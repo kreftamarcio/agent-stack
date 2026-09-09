@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:workflow-creator",
+  "name": "workflow-creator",
+  "slug": "workflow-creator",
+  "full_slug": "top500_curated__workflow-creator",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.22,
+  "description": "Create or update reusable Dynamic Workflow JavaScript files under .qwen/workflows. Use when the user asks to create, save, edit, or reuse a Dynamic Workflow, including requests started from the Web Shell Workflows page.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/272_workflow-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/272_workflow-creator/SKILL.md",
+  "size_bytes": 3015,
+  "word_count": 461,
+  "has_frontmatter": true,
+  "tags": []
+}

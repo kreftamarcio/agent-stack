@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:build-evidence-map",
+  "name": "build-evidence-map",
+  "slug": "build-evidence-map",
+  "full_slug": "top500_curated__build-evidence-map",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Build an auditable evidence map for a contested technical choice, research synthesis, proposal review, or consequential decision. Use when Copilot must preserve supporting, contradicting, qualifying, and missing evidence",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/421_build-evidence-map/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/421_build-evidence-map/SKILL.md",
+  "size_bytes": 5080,
+  "word_count": 701,
+  "has_frontmatter": true,
+  "tags": []
+}

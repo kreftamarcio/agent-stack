@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:audit-skills",
+  "name": "audit-skills",
+  "slug": "audit-skills",
+  "full_slug": "global_registry__audit-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payloads across Windows, macOS, Linux/Unix, and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2124_2b33d9dd993e_audit-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2124_2b33d9dd993e_audit-skills/SKILL.md",
+  "size_bytes": 1560,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

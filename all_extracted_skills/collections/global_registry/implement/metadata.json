@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:implement",
+  "name": "implement",
+  "slug": "implement",
+  "full_slug": "global_registry__implement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.78,
+  "description": "Implement a piece of work based on a spec or set of tickets.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0285_f5c1c2a57784_implement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0285_f5c1c2a57784_implement/SKILL.md",
+  "size_bytes": 433,
+  "word_count": 70,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-automation",
+  "name": "github-automation",
+  "slug": "github-automation",
+  "full_slug": "global_registry__github-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Operate GitHub issues, pull requests, branches, checks, workflows, and permissions through Rube MCP. Use when GitHub work must be queried or changed programmatically with repository-policy safeguards.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6037_cf3ae7965e44_github-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6037_cf3ae7965e44_github-automation/SKILL.md",
+  "size_bytes": 1690,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

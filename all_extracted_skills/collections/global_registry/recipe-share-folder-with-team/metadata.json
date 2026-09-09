@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-share-folder-with-team",
+  "name": "recipe-share-folder-with-team",
+  "slug": "recipe-share-folder-with-team",
+  "full_slug": "global_registry__recipe-share-folder-with-team",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.9,
+  "description": "Share a Google Drive folder and all its contents with a list of collaborators.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1271_cb589a414390_recipe-share-folder-with-team/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1271_cb589a414390_recipe-share-folder-with-team/SKILL.md",
+  "size_bytes": 1111,
+  "word_count": 136,
+  "has_frontmatter": true,
+  "tags": []
+}

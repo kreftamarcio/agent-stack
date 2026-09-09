@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-compliance",
+  "name": "azure-compliance",
+  "slug": "azure-compliance",
+  "full_slug": "global_registry__azure-compliance",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.22,
+  "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, sec",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0461_42622511f150_azure-compliance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0461_42622511f150_azure-compliance/SKILL.md",
+  "size_bytes": 4738,
+  "word_count": 605,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:wizard",
+  "name": "wizard",
+  "slug": "wizard",
+  "full_slug": "top500_curated__wizard",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.18,
+  "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or runn",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/144_wizard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/144_wizard/SKILL.md",
+  "size_bytes": 4123,
+  "word_count": 673,
+  "has_frontmatter": true,
+  "tags": []
+}

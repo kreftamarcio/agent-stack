@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:animate",
+  "name": "animate",
+  "slug": "animate",
+  "full_slug": "global_registry__animate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.7,
+  "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupt",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0370_76d43b8b1f95_animate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0370_76d43b8b1f95_animate/SKILL.md",
+  "size_bytes": 11575,
+  "word_count": 1811,
+  "has_frontmatter": true,
+  "tags": []
+}

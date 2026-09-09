@@ -1,0 +1,17 @@
+{
+  "name": "llm-patterns",
+  "description": "AI-first application patterns, LLM testing, prompt management",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/llm-patterns/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 78,
+  "installCount": 21,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 62.89860534667969,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "llm"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 721
+}

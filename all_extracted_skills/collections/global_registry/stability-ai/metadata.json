@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:stability-ai",
+  "name": "stability-ai",
+  "slug": "stability-ai",
+  "full_slug": "global_registry__stability-ai",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1462_5de2f9f5e2b6_stability-ai/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1462_5de2f9f5e2b6_stability-ai/SKILL.md",
+  "size_bytes": 1391,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

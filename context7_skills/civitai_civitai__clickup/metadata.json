@@ -1,0 +1,15 @@
+{
+  "name": "clickup",
+  "description": "Interact with ClickUp tasks and documents - get task details, view comments, create and manage tasks, create and edit docs. Use when working with ClickUp task/doc URLs or IDs.",
+  "url": "https://raw.githubusercontent.com/civitai/civitai/refs/heads/main/.claude/skills/clickup/SKILL.md",
+  "project": "/civitai/civitai",
+  "verified": false,
+  "versionCommitSha": "8618e28",
+  "benchmarkScore": 92,
+  "installCount": 1,
+  "relevance": 98.52693939208984,
+  "trustScore": 7.4,
+  "matched_queries": [
+    "clickup"
+  ]
+}

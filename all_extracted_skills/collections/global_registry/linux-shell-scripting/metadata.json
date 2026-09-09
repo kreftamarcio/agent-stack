@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linux-shell-scripting",
+  "name": "linux-shell-scripting",
+  "slug": "linux-shell-scripting",
+  "full_slug": "global_registry__linux-shell-scripting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.88,
+  "description": "Provide production-ready shell script templates for common Linux system administration tasks including backups, monitoring, user management, log analysis, and automation. These scripts serve as building blocks for securi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4939_a8fa6ccb6435_linux-shell-scripting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4939_a8fa6ccb6435_linux-shell-scripting/SKILL.md",
+  "size_bytes": 1827,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

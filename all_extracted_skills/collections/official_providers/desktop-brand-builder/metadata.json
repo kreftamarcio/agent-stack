@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:desktop-brand-builder",
+  "name": "desktop-brand-builder",
+  "slug": "desktop-brand-builder",
+  "full_slug": "official_providers__desktop-brand-builder",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.15,
+  "description": "Generate a branded Qwen Code desktop package from the Tauri desktop shell using a minimal brandId and logo. Use when the user wants a custom, white-label, or rebranded desktop client, installer, DMG/EXE/AppImage/deb, or ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/desktop-brand-builder_bad8993d3039/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/desktop-brand-builder_bad8993d3039/SKILL.md",
+  "size_bytes": 8543,
+  "word_count": 1109,
+  "has_frontmatter": true,
+  "tags": []
+}

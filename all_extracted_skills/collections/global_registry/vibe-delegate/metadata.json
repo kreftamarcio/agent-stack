@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vibe-delegate",
+  "name": "vibe-delegate",
+  "slug": "vibe-delegate",
+  "full_slug": "global_registry__vibe-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1714_4d86b3e33853_vibe-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1714_4d86b3e33853_vibe-delegate/SKILL.md",
+  "size_bytes": 1434,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

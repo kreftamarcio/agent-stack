@@ -1,0 +1,14 @@
+{
+  "name": "audit",
+  "description": "Systematic code quality audit. Report only \u2014 never fix.",
+  "url": "https://raw.githubusercontent.com/haalfi/remote-store/refs/heads/master/.claude/skills/audit/SKILL.md",
+  "project": "/haalfi/remote-store",
+  "verified": true,
+  "versionCommitSha": "0f392e3",
+  "benchmarkScore": 72,
+  "relevance": 59.95920181274414,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "audit"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:comprehensive-review-full-review",
+  "name": "comprehensive-review-full-review",
+  "slug": "comprehensive-review-full-review",
+  "full_slug": "global_registry__comprehensive-review-full-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Use when working with comprehensive review full review",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5609_dc9dca91b601_comprehensive-review-full-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5609_dc9dca91b601_comprehensive-review-full-review/SKILL.md",
+  "size_bytes": 1427,
+  "word_count": 121,
+  "has_frontmatter": true,
+  "tags": []
+}

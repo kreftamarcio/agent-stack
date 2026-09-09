@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:eyeball",
+  "name": "eyeball",
+  "slug": "eyeball",
+  "full_slug": "global_registry__eyeball",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Document analysis with inline source screenshots. When you ask Copilot to analyze a document, Eyeball generates a Word doc where every factual claim includes a highlighted screenshot from the source material so you can v",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0797_5fb88684dde3_eyeball/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0797_5fb88684dde3_eyeball/SKILL.md",
+  "size_bytes": 6547,
+  "word_count": 968,
+  "has_frontmatter": true,
+  "tags": []
+}

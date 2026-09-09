@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mesh-memory",
+  "name": "mesh-memory",
+  "slug": "mesh-memory",
+  "full_slug": "global_registry__mesh-memory",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessions by meaning, not keyword. Postgres + pgvector with auto-tagging.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6349_8ac521e229a1_mesh-memory/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6349_8ac521e229a1_mesh-memory/SKILL.md",
+  "size_bytes": 1572,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

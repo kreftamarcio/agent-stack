@@ -1,0 +1,15 @@
+{
+  "name": "clojure-eval",
+  "description": "Evaluate Clojure code via nREPL using clj-nrepl-eval. Use this when you need to test code, check if edited files compile, verify function behavior, or interact with a running REPL session.",
+  "url": "https://raw.githubusercontent.com/bhauman/clojure-mcp-light/refs/heads/main/skills/clojure-eval/SKILL.md",
+  "project": "/bhauman/clojure-mcp-light",
+  "verified": true,
+  "versionCommitSha": "a10ed5c",
+  "benchmarkScore": 98,
+  "installCount": 1,
+  "relevance": 63.838233947753906,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "eval"
+  ]
+}

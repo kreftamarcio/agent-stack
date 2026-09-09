@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-basics",
+  "name": "makepad-basics",
+  "slug": "makepad-basics",
+  "full_slug": "global_registry__makepad-basics",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.09,
+  "description": "CRITICAL: Use for Makepad getting started and app structure. Triggers on:\\nmakepad, makepad getting started, makepad tutorial, live_design!, app_main!,\\nmakepad project setup, makepad hello world, \\\"how to create makepad",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3130_ea3344f0b976_makepad-basics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3130_ea3344f0b976_makepad-basics/SKILL.md",
+  "size_bytes": 1739,
+  "word_count": 182,
+  "has_frontmatter": true,
+  "tags": []
+}

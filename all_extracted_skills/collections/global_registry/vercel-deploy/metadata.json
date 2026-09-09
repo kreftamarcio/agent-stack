@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vercel-deploy",
+  "name": "vercel-deploy",
+  "slug": "vercel-deploy",
+  "full_slug": "global_registry__vercel-deploy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 78.75,
+  "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0252_aa4a9f681bba_vercel-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0252_aa4a9f681bba_vercel-deploy/SKILL.md",
+  "size_bytes": 2653,
+  "word_count": 380,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:junit-5-skill",
+  "name": "junit-5-skill",
+  "slug": "junit-5-skill",
+  "full_slug": "global_registry__junit-5-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking with Mockito, and nested tests. Use when user mentions \\\"JUnit\\\", \\\"JUnit 5\\\", \\\"@Te",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6196_f53327fbeb17_junit-5-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6196_f53327fbeb17_junit-5-skill/SKILL.md",
+  "size_bytes": 1801,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

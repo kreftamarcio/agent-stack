@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:salesforce-component-standards",
+  "name": "salesforce-component-standards",
+  "slug": "salesforce-component-standards",
+  "full_slug": "global_registry__salesforce-component-standards",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Quality standards for Salesforce Lightning Web Components (LWC), Aura components, and Visualforce pages. Covers SLDS 2 compliance, accessibility (WCAG 2.1 AA), data access pattern selection, component communication rules",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0868_6b01160aa475_salesforce-component-standards/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0868_6b01160aa475_salesforce-component-standards/SKILL.md",
+  "size_bytes": 9866,
+  "word_count": 1461,
+  "has_frontmatter": true,
+  "tags": []
+}

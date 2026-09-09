@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:documentation-writer",
+  "name": "documentation-writer",
+  "slug": "documentation-writer",
+  "full_slug": "global_registry__documentation-writer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 66.6,
+  "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1005_6b1e802281e9_documentation-writer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1005_6b1e802281e9_documentation-writer/SKILL.md",
+  "size_bytes": 2748,
+  "word_count": 378,
+  "has_frontmatter": true,
+  "tags": []
+}

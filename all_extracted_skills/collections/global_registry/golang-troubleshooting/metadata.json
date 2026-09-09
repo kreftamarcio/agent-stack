@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-troubleshooting",
+  "name": "golang-troubleshooting",
+  "slug": "golang-troubleshooting",
+  "full_slug": "global_registry__golang-troubleshooting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Troubleshoot Golang programs systematically - find and fix the root cause. Use when encountering bugs, crashes, deadlocks, races, or unexpected behavior in Go code. Covers debugging methodology, common Go pitfalls, test-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1087_7c353fe56a2a_golang-troubleshooting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1087_7c353fe56a2a_golang-troubleshooting/SKILL.md",
+  "size_bytes": 13312,
+  "word_count": 1734,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:voice-ai-engine-development",
+  "name": "voice-ai-engine-development",
+  "slug": "voice-ai-engine-development",
+  "full_slug": "global_registry__voice-ai-engine-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.97,
+  "description": "Build real-time conversational AI voice engines using async worker pipelines, streaming transcription, LLM agents, and TTS synthesis with interrupt handling and multi-provider support",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4594_9cb907ac324b_voice-ai-engine-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4594_9cb907ac324b_voice-ai-engine-development/SKILL.md",
+  "size_bytes": 1687,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

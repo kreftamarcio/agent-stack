@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:workiq-copilot",
+  "name": "workiq-copilot",
+  "slug": "workiq-copilot",
+  "full_slug": "global_registry__workiq-copilot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Guides the Copilot CLI on how to use the WorkIQ CLI/MCP server to query Microsoft 365 Copilot data (emails, meetings, docs, Teams, people) for live context, summaries, and recommendations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0897_6e58a810d11a_workiq-copilot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0897_6e58a810d11a_workiq-copilot/SKILL.md",
+  "size_bytes": 5539,
+  "word_count": 748,
+  "has_frontmatter": true,
+  "tags": []
+}

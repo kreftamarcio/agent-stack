@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seaborn",
+  "name": "seaborn",
+  "slug": "seaborn",
+  "full_slug": "global_registry__seaborn",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.89,
+  "description": "Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-pa",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4936_5f94753bec50_seaborn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4936_5f94753bec50_seaborn/SKILL.md",
+  "size_bytes": 1699,
+  "word_count": 168,
+  "has_frontmatter": true,
+  "tags": []
+}

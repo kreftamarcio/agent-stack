@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-seo-audit",
+  "name": "firecrawl-seo-audit",
+  "slug": "firecrawl-seo-audit",
+  "full_slug": "global_registry__firecrawl-seo-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 53.93,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3177_43a26a262912_firecrawl-seo-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3177_43a26a262912_firecrawl-seo-audit/SKILL.md",
+  "size_bytes": 2591,
+  "word_count": 344,
+  "has_frontmatter": true,
+  "tags": []
+}

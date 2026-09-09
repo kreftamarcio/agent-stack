@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:project-orchestration",
+  "name": "project-orchestration",
+  "slug": "project-orchestration",
+  "full_slug": "context7_verified__project-orchestration",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "orchestration",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.1,
+  "description": "Orchestrate multi-agent workflows for feature development using planning agents, context handoff, and stage management",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/darrenhinde_openagentscontrol__project-orchestration/SKILL.md",
+  "relative_path": "context7_skills/darrenhinde_openagentscontrol__project-orchestration/SKILL.md",
+  "size_bytes": 10967,
+  "word_count": 1225,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-resource-health-diagnose",
+  "name": "aws-resource-health-diagnose",
+  "slug": "aws-resource-health-diagnose",
+  "full_slug": "global_registry__aws-resource-health-diagnose",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Analyze AWS resource health, diagnose issues from CloudWatch logs and metrics, and create a remediation plan for identified problems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0758_dc76f5792b24_aws-resource-health-diagnose/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0758_dc76f5792b24_aws-resource-health-diagnose/SKILL.md",
+  "size_bytes": 7014,
+  "word_count": 871,
+  "has_frontmatter": true,
+  "tags": []
+}

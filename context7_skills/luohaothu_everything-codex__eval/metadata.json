@@ -1,0 +1,15 @@
+{
+  "name": "eval",
+  "description": "Formal evaluation framework implementing eval-driven development (EDD). Define evals before coding, run continuously, track pass@k metrics.",
+  "url": "https://raw.githubusercontent.com/luohaothu/everything-codex/refs/heads/main/skills/eval/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "978a3fb",
+  "benchmarkScore": 96,
+  "project": "/luohaothu/everything-codex",
+  "installCount": 1,
+  "relevance": 72.65999603271484,
+  "trustScore": 7.7,
+  "matched_queries": [
+    "eval"
+  ]
+}

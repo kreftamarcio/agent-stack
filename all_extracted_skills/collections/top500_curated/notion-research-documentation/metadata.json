@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:notion-research-documentation",
+  "name": "notion-research-documentation",
+  "slug": "notion-research-documentation",
+  "full_slug": "top500_curated__notion-research-documentation",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 79.24,
+  "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/212_notion-research-documentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/212_notion-research-documentation/SKILL.md",
+  "size_bytes": 3404,
+  "word_count": 456,
+  "has_frontmatter": true,
+  "tags": []
+}

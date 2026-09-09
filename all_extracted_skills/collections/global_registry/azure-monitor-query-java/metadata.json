@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-monitor-query-java",
+  "name": "azure-monitor-query-java",
+  "slug": "azure-monitor-query-java",
+  "full_slug": "global_registry__azure-monitor-query-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Monitor Query SDK for Java. Execute Kusto queries against Log Analytics workspaces and query metrics from Azure resources.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5349_564f1ce4e45d_azure-monitor-query-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5349_564f1ce4e45d_azure-monitor-query-java/SKILL.md",
+  "size_bytes": 1531,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

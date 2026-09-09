@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:loop",
+  "name": "loop",
+  "slug": "loop",
+  "full_slug": "context7_verified__loop",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.9,
+  "description": "Start an autonomous experiment loop with user-selected interval (10min, 1h, daily, weekly, monthly). Uses CronCreate for scheduling. Use when the user runs /ar:loop or asks to run an autoresearch experiment continuously ",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/alirezarezvani_claude-skills__loop/SKILL.md",
+  "relative_path": "context7_skills/alirezarezvani_claude-skills__loop/SKILL.md",
+  "size_bytes": 4222,
+  "word_count": 595,
+  "has_frontmatter": true,
+  "tags": []
+}

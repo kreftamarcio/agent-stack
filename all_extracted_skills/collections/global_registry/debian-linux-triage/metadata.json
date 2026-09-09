@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:debian-linux-triage",
+  "name": "debian-linux-triage",
+  "slug": "debian-linux-triage",
+  "full_slug": "global_registry__debian-linux-triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.37,
+  "description": "Triage and resolve Debian Linux issues with apt, systemd, and AppArmor-aware guidance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1197_e0fad64a268e_debian-linux-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1197_e0fad64a268e_debian-linux-triage/SKILL.md",
+  "size_bytes": 961,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "nuxthub",
+  "description": "Use when building NuxtHub v0.10.6 applications - provides database (Drizzle ORM with sqlite/postgresql/mysql), KV storage, blob storage, and cache APIs. Covers configuration, schema definition, migrations, multi-cloud deployment (Cloudflare, Vercel), and the new hub:db, hub:kv, hub:blob virtual module imports.",
+  "url": "https://raw.githubusercontent.com/onmax/nuxt-skills/refs/heads/main/skills/nuxthub/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "9b5f595",
+  "benchmarkScore": 98,
+  "project": "/onmax/nuxt-skills",
+  "installCount": 26,
+  "relevance": 18.026872634887695,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "v0"
+  ]
+}

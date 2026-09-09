@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:build-mcp-server",
+  "name": "build-mcp-server",
+  "slug": "build-mcp-server",
+  "full_slug": "top500_curated__build-mcp-server",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "This skill should be used when the user asks to \"build an MCP server\", \"create an MCP\", \"make an MCP integration\", \"wrap an API for Claude\", \"expose tools to Claude\", \"make an MCP app\", or discusses building something wi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/078_build-mcp-server/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/078_build-mcp-server/SKILL.md",
+  "size_bytes": 12084,
+  "word_count": 1807,
+  "has_frontmatter": true,
+  "tags": []
+}

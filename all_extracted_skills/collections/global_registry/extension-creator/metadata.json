@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:extension-creator",
+  "name": "extension-creator",
+  "slug": "extension-creator",
+  "full_slug": "global_registry__extension-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Create, scaffold, customize, validate, and locally test Qwen Code extensions. Use when the user wants a new Qwen Code extension, needs help choosing an extension template, wants to add QWEN.md context, commands, skills, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0228_66c1811e60b5_extension-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0228_66c1811e60b5_extension-creator/SKILL.md",
+  "size_bytes": 20070,
+  "word_count": 2845,
+  "has_frontmatter": true,
+  "tags": []
+}

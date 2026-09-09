@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:python-development-python-scaffold",
+  "name": "python-development-python-scaffold",
+  "slug": "python-development-python-scaffold",
+  "full_slug": "global_registry__python-development-python-scaffold",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI, Django), type hint",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2823_e5710b4f8878_python-development-python-scaffold/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2823_e5710b4f8878_python-development-python-scaffold/SKILL.md",
+  "size_bytes": 1610,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:review",
+  "name": "review",
+  "slug": "review",
+  "full_slug": "context7_verified__review",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.9,
+  "description": "Autonomous PR review — reads diff, cross-references knowledge base, posts inline comments, and leaves an overall verdict.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/microsoft_powerplatform-build-tools__review/SKILL.md",
+  "relative_path": "context7_skills/microsoft_powerplatform-build-tools__review/SKILL.md",
+  "size_bytes": 9046,
+  "word_count": 1330,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-actions-templates",
+  "name": "github-actions-templates",
+  "slug": "github-actions-templates",
+  "full_slug": "global_registry__github-actions-templates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.22,
+  "description": "Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4536_af189d678e3e_github-actions-templates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4536_af189d678e3e_github-actions-templates/SKILL.md",
+  "size_bytes": 1502,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

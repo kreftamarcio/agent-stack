@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:find-matching-tenders",
+  "name": "find-matching-tenders",
+  "slug": "find-matching-tenders",
+  "full_slug": "global_registry__find-matching-tenders",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.6,
+  "description": "Find open AU/NZ government tenders matching what a company does, ranked by fit with why and gap analysis. Use when the user asks to find tenders, bid opportunities, government contracts, or RFPs for their business (or a ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3258_d12cb61c1045_find-matching-tenders/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3258_d12cb61c1045_find-matching-tenders/SKILL.md",
+  "size_bytes": 1612,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

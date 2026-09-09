@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:clojure-eval",
+  "name": "clojure-eval",
+  "slug": "clojure-eval",
+  "full_slug": "context7_verified__clojure-eval",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.2,
+  "description": "Evaluate Clojure code via nREPL using clj-nrepl-eval. Use this when you need to test code, check if edited files compile, verify function behavior, or interact with a running REPL session.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/bhauman_clojure-mcp-light__clojure-eval/SKILL.md",
+  "relative_path": "context7_skills/bhauman_clojure-mcp-light__clojure-eval/SKILL.md",
+  "size_bytes": 5619,
+  "word_count": 828,
+  "has_frontmatter": true,
+  "tags": []
+}

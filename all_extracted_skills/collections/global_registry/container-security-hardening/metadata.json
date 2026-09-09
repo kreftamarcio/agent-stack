@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:container-security-hardening",
+  "name": "container-security-hardening",
+  "slug": "container-security-hardening",
+  "full_slug": "global_registry__container-security-hardening",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.57,
+  "description": "Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/signing, seccomp/AppArmor, and Kubernetes pod security controls. Use for Dockerfile security reviews, con",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1765_a6b4676839f9_container-security-hardening/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1765_a6b4676839f9_container-security-hardening/SKILL.md",
+  "size_bytes": 1757,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-data-contracts",
+  "name": "frontend-data-contracts",
+  "slug": "frontend-data-contracts",
+  "full_slug": "global_registry__frontend-data-contracts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "A portable, framework-agnostic discipline for type safety at the network edge of any React or React Native app.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5968_60120a3c3950_frontend-data-contracts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5968_60120a3c3950_frontend-data-contracts/SKILL.md",
+  "size_bytes": 1516,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

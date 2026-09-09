@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-scaling-data-volume",
+  "name": "qdrant-scaling-data-volume",
+  "slug": "qdrant-scaling-data-volume",
+  "full_slug": "global_registry__qdrant-scaling-data-volume",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.12,
+  "description": "Guides Qdrant data volume scaling decisions. Use when someone asks 'data doesn't fit on one node', 'too much data', 'need more storage', 'vertical or horizontal scaling', 'tenant scaling', 'time window rotation', or 'dat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1324_9c0fa85f77f4_qdrant-scaling-data-volume/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1324_9c0fa85f77f4_qdrant-scaling-data-volume/SKILL.md",
+  "size_bytes": 1941,
+  "word_count": 285,
+  "has_frontmatter": true,
+  "tags": []
+}

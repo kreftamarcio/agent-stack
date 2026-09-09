@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:extension-creator",
+  "name": "extension-creator",
+  "slug": "extension-creator",
+  "full_slug": "top500_curated__extension-creator",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Create, scaffold, customize, validate, and locally test Qwen Code extensions. Use when the user wants a new Qwen Code extension, needs help choosing an extension template, wants to add QWEN.md context, commands, skills, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/228_extension-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/228_extension-creator/SKILL.md",
+  "size_bytes": 20070,
+  "word_count": 2845,
+  "has_frontmatter": true,
+  "tags": []
+}

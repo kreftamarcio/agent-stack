@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react19-test-patterns",
+  "name": "react19-test-patterns",
+  "slug": "react19-test-patterns",
+  "full_slug": "global_registry__react19-test-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.68,
+  "description": "Provides before/after patterns for migrating test files to React 19 compatibility, including act() imports, Simulate removal, and StrictMode call count changes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0997_b175ed1a42b3_react19-test-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0997_b175ed1a42b3_react19-test-patterns/SKILL.md",
+  "size_bytes": 3167,
+  "word_count": 422,
+  "has_frontmatter": true,
+  "tags": []
+}

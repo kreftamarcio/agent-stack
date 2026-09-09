@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:systematic-debugging",
+  "name": "systematic-debugging",
+  "slug": "systematic-debugging",
+  "full_slug": "eval_harness__systematic-debugging",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/superpowers-systematic-debugging/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/superpowers-systematic-debugging/SKILL.md",
+  "size_bytes": 9465,
+  "word_count": 1440,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:scaffold-exercises",
+  "name": "scaffold-exercises",
+  "slug": "scaffold-exercises",
+  "full_slug": "top500_curated__scaffold-exercises",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.63,
+  "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/182_scaffold-exercises/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/182_scaffold-exercises/SKILL.md",
+  "size_bytes": 3589,
+  "word_count": 442,
+  "has_frontmatter": true,
+  "tags": []
+}

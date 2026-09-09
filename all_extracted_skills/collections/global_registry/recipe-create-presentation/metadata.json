@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-presentation",
+  "name": "recipe-create-presentation",
+  "slug": "recipe-create-presentation",
+  "full_slug": "global_registry__recipe-create-presentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.7,
+  "description": "Create a new Google Slides presentation and add initial slides.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1312_f8a0043019f6_recipe-create-presentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1312_f8a0043019f6_recipe-create-presentation/SKILL.md",
+  "size_bytes": 801,
+  "word_count": 97,
+  "has_frontmatter": true,
+  "tags": []
+}

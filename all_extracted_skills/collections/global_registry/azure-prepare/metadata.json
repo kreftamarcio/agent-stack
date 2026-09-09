@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-prepare",
+  "name": "azure-prepare",
+  "slug": "azure-prepare",
+  "full_slug": "global_registry__azure-prepare",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.66,
+  "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0434_488ca086972e_azure-prepare/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0434_488ca086972e_azure-prepare/SKILL.md",
+  "size_bytes": 12696,
+  "word_count": 1722,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-cli",
+  "name": "golang-cli",
+  "slug": "golang-cli",
+  "full_slug": "global_registry__golang-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.69,
+  "description": "Golang CLI application development. Use when building, modifying, or reviewing a Go CLI tool — especially for command structure, flag handling, configuration layering, version embedding, exit codes, I/O patterns, signal ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1331_b0605aa7ed76_golang-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1331_b0605aa7ed76_golang-cli/SKILL.md",
+  "size_bytes": 10244,
+  "word_count": 1278,
+  "has_frontmatter": true,
+  "tags": []
+}

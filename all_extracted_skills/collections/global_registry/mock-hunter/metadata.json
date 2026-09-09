@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mock-hunter",
+  "name": "mock-hunter",
+  "slug": "mock-hunter",
+  "full_slug": "global_registry__mock-hunter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoints. Outputs a markdown report with REAL/MOCK/LLM/HARDCODED/",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2695_35ee6fd75b5c_mock-hunter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2695_35ee6fd75b5c_mock-hunter/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:delegate-setup",
+  "name": "delegate-setup",
+  "slug": "delegate-setup",
+  "full_slug": "global_registry__delegate-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Configure approved delegation lanes across installed implementer CLIs, including optional model and effort choices, then write global or project config only after explicit user approval.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1580_cfb0a752cc1c_delegate-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1580_cfb0a752cc1c_delegate-setup/SKILL.md",
+  "size_bytes": 1591,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

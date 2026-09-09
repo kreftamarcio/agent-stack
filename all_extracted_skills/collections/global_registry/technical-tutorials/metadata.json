@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:technical-tutorials",
+  "name": "technical-tutorials",
+  "slug": "technical-tutorials",
+  "full_slug": "global_registry__technical-tutorials",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.79,
+  "description": "When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. Trigger phrases include \\\"tutorial,\\\" \\\"quickstart,\\\" \\\"getting started guide,\\\" \\\"walkthrough,\\\" \\\"step by step,\\\" \\\"how",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4617_e480a6f62bf2_technical-tutorials/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4617_e480a6f62bf2_technical-tutorials/SKILL.md",
+  "size_bytes": 1792,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

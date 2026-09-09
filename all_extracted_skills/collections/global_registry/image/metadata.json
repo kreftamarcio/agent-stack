@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:image",
+  "name": "image",
+  "slug": "image",
+  "full_slug": "global_registry__image",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.33,
+  "description": "When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, listing visuals, or brand assets. Also use when the user mentions 'AI imag",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0201_c6fd26b21f2b_image/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0201_c6fd26b21f2b_image/SKILL.md",
+  "size_bytes": 15798,
+  "word_count": 2359,
+  "has_frontmatter": true,
+  "tags": []
+}

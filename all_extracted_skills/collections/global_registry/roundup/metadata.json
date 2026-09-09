@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:roundup",
+  "name": "roundup",
+  "slug": "roundup",
+  "full_slug": "global_registry__roundup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate personalized status briefings on demand. Pulls from your configured data sources (GitHub, email, Teams, Slack, and more), synthesizes across them, and drafts updates in your own communication style for any audie",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0863_49ebd415a91a_roundup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0863_49ebd415a91a_roundup/SKILL.md",
+  "size_bytes": 10361,
+  "word_count": 1675,
+  "has_frontmatter": true,
+  "tags": []
+}

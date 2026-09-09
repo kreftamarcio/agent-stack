@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:appdeploy",
+  "name": "appdeploy",
+  "slug": "appdeploy",
+  "full_slug": "global_registry__appdeploy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 54.21,
+  "description": "Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website or web app and wants a public URL. Uses HTTP API via curl.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2105_dd3466559c5c_appdeploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2105_dd3466559c5c_appdeploy/SKILL.md",
+  "size_bytes": 1408,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

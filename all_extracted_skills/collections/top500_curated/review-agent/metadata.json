@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:review-agent",
+  "name": "review-agent",
+  "slug": "review-agent",
+  "full_slug": "top500_curated__review-agent",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 81.13,
+  "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review inst",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/117_review-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/117_review-agent/SKILL.md",
+  "size_bytes": 2661,
+  "word_count": 418,
+  "has_frontmatter": true,
+  "tags": []
+}

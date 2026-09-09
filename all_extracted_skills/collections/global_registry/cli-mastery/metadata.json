@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cli-mastery",
+  "name": "cli-mastery",
+  "slug": "cli-mastery",
+  "full_slug": "global_registry__cli-mastery",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.08,
+  "description": "Interactive training for the GitHub Copilot CLI. Guided lessons, quizzes, scenario challenges, and a full reference covering slash commands, shortcuts, modes, agents, skills, MCP, and configuration. Say \"cliexpert\" to st",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0695_bf59f3685368_cli-mastery/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0695_bf59f3685368_cli-mastery/SKILL.md",
+  "size_bytes": 2070,
+  "word_count": 285,
+  "has_frontmatter": true,
+  "tags": []
+}

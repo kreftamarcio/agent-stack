@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-agents-cli-observability",
+  "name": "google-agents-cli-observability",
+  "slug": "google-agents-cli-observability",
+  "full_slug": "global_registry__google-agents-cli-observability",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 87.6,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0025_4d26ba8ea004_google-agents-cli-observability/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0025_4d26ba8ea004_google-agents-cli-observability/SKILL.md",
+  "size_bytes": 11352,
+  "word_count": 1440,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "jest-typescript",
+  "description": "Jest with TypeScript - Industry standard testing framework with 70% market share, mature ecosystem, React Testing Library integration",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/typescript/testing/jest/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 82,
+  "installCount": 10,
+  "relevance": 59.10441970825195,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 25851
+}

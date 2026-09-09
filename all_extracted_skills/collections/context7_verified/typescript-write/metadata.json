@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:typescript-write",
+  "name": "typescript-write",
+  "slug": "typescript-write",
+  "full_slug": "context7_verified__typescript-write",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Write TypeScript and JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TypeScript/JavaScript code.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/metabase_metabase__typescript-write/SKILL.md",
+  "relative_path": "context7_skills/metabase_metabase__typescript-write/SKILL.md",
+  "size_bytes": 7202,
+  "word_count": 1066,
+  "has_frontmatter": true,
+  "tags": []
+}

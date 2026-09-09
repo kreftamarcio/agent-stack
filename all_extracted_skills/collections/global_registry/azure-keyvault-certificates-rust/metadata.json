@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-keyvault-certificates-rust",
+  "name": "azure-keyvault-certificates-rust",
+  "slug": "azure-keyvault-certificates-rust",
+  "full_slug": "global_registry__azure-keyvault-certificates-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.48,
+  "description": "Azure Key Vault Certificates SDK for Rust. Use for creating, importing, and managing certificates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7586_49df2f9248d0_azure-keyvault-certificates-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7586_49df2f9248d0_azure-keyvault-certificates-rust/SKILL.md",
+  "size_bytes": 1546,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

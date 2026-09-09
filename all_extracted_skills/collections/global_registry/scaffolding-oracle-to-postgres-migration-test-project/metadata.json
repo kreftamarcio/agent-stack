@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scaffolding-oracle-to-postgres-migration-test-project",
+  "name": "scaffolding-oracle-to-postgres-migration-test-project",
+  "slug": "scaffolding-oracle-to-postgres-migration-test-project",
+  "full_slug": "global_registry__scaffolding-oracle-to-postgres-migration-test-project",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.54,
+  "description": "Scaffolds an xUnit integration test project targeting Oracle in .NET solutions. Creates the test project, transaction-rollback base class, and seed data manager. Use only during Phase 3, before writing Oracle baseline in",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1013_abef5f3a7849_scaffolding-oracle-to-postgres-migration-test-project/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1013_abef5f3a7849_scaffolding-oracle-to-postgres-migration-test-project/SKILL.md",
+  "size_bytes": 2762,
+  "word_count": 431,
+  "has_frontmatter": true,
+  "tags": []
+}

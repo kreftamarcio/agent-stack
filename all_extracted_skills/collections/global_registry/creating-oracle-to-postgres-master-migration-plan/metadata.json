@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:creating-oracle-to-postgres-master-migration-plan",
+  "name": "creating-oracle-to-postgres-master-migration-plan",
+  "slug": "creating-oracle-to-postgres-master-migration-plan",
+  "full_slug": "global_registry__creating-oracle-to-postgres-master-migration-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.78,
+  "description": "Discovers all projects in a .NET solution, classifies each for Oracle-to-PostgreSQL migration eligibility, and produces a persistent master migration plan. Use when starting a multi-project Oracle-to-PostgreSQL migration",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0971_e5154b548f4f_creating-oracle-to-postgres-master-migration-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0971_e5154b548f4f_creating-oracle-to-postgres-master-migration-plan/SKILL.md",
+  "size_bytes": 3457,
+  "word_count": 482,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-slides-frontend-slides",
+  "name": "frontend-slides-frontend-slides",
+  "slug": "frontend-slides-frontend-slides",
+  "full_slug": "global_registry__frontend-slides-frontend-slides",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2515_c0423ab98d33_frontend-slides-frontend-slides/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2515_c0423ab98d33_frontend-slides-frontend-slides/SKILL.md",
+  "size_bytes": 1636,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

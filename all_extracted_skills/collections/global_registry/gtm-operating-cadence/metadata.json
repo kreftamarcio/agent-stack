@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-operating-cadence",
+  "name": "gtm-operating-cadence",
+  "slug": "gtm-operating-cadence",
+  "full_slug": "global_registry__gtm-operating-cadence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Design meeting rhythms, metric reporting, quarterly planning, and decision-making velocity for scaling companies. Use when decisions are slow, planning is broken, the company is growing but alignment is worse, or leaders",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0813_e1f06e3aff55_gtm-operating-cadence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0813_e1f06e3aff55_gtm-operating-cadence/SKILL.md",
+  "size_bytes": 16147,
+  "word_count": 2387,
+  "has_frontmatter": true,
+  "tags": []
+}

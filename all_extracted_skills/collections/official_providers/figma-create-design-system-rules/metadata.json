@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:figma-create-design-system-rules",
+  "name": "figma-create-design-system-rules",
+  "slug": "figma-create-design-system-rules",
+  "full_slug": "official_providers__figma-create-design-system-rules",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.03,
+  "description": "Generates custom design system rules for the user's codebase. Use when user says \"create design system rules\", \"generate rules for my project\", \"set up design rules\", \"customize design system guidelines\", or wants to est",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/skills/figma-create-design-system-rules_93d99f947a37/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/skills/figma-create-design-system-rules_93d99f947a37/SKILL.md",
+  "size_bytes": 18221,
+  "word_count": 2548,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cc-skill-continuous-learning",
+  "name": "cc-skill-continuous-learning",
+  "slug": "cc-skill-continuous-learning",
+  "full_slug": "global_registry__cc-skill-continuous-learning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capture reusable lessons; does not automatically extract or save memories.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5521_a68cb66e4c74_cc-skill-continuous-learning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5521_a68cb66e4c74_cc-skill-continuous-learning/SKILL.md",
+  "size_bytes": 1730,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

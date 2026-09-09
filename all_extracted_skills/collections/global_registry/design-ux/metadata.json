@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:design-ux",
+  "name": "design-ux",
+  "slug": "design-ux",
+  "full_slug": "global_registry__design-ux",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "UX / usability audit \\u2014 heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI \\\"feels off\\\", \\\"sucks to use\\\", is hard to learn, needs an instruction wall, or before shipping an",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5763_7e4be0e7d0cc_design-ux/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5763_7e4be0e7d0cc_design-ux/SKILL.md",
+  "size_bytes": 1726,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

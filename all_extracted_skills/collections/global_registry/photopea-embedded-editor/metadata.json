@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:photopea-embedded-editor",
+  "name": "photopea-embedded-editor",
+  "slug": "photopea-embedded-editor",
+  "full_slug": "global_registry__photopea-embedded-editor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and the full Photoshop-compatible API.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4289_77429493761a_photopea-embedded-editor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4289_77429493761a_photopea-embedded-editor/SKILL.md",
+  "size_bytes": 1642,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

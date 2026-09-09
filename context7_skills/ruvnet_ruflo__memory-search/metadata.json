@@ -1,0 +1,14 @@
+{
+  "name": "memory-search",
+  "description": "SOTA semantic search \u2014 hybrid (sparse+dense), Graph RAG multi-hop, MMR diversity reranking, recency weighting",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-rag-memory/skills/memory-search/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "d663581",
+  "benchmarkScore": 95,
+  "relevance": 19.139846801757812,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "rag"
+  ]
+}

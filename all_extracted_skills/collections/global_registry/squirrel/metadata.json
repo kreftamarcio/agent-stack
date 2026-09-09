@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:squirrel",
+  "name": "squirrel",
+  "slug": "squirrel",
+  "full_slug": "global_registry__squirrel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.75,
+  "description": "Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts its 8-phase pipeline.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3223_2a0a919f784a_squirrel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3223_2a0a919f784a_squirrel/SKILL.md",
+  "size_bytes": 1398,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

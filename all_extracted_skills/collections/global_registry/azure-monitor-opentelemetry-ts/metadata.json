@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-monitor-opentelemetry-ts",
+  "name": "azure-monitor-opentelemetry-ts",
+  "slug": "azure-monitor-opentelemetry-ts",
+  "full_slug": "global_registry__azure-monitor-opentelemetry-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Auto-instrument Node.js applications with distributed tracing, metrics, and logs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5347_f19d001a487d_azure-monitor-opentelemetry-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5347_f19d001a487d_azure-monitor-opentelemetry-ts/SKILL.md",
+  "size_bytes": 1500,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

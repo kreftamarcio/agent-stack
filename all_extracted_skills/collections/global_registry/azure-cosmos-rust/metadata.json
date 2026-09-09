@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-cosmos-rust",
+  "name": "azure-cosmos-rust",
+  "slug": "azure-cosmos-rust",
+  "full_slug": "global_registry__azure-cosmos-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1356_f50cdc06e3dd_azure-cosmos-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1356_f50cdc06e3dd_azure-cosmos-rust/SKILL.md",
+  "size_bytes": 6571,
+  "word_count": 705,
+  "has_frontmatter": true,
+  "tags": []
+}

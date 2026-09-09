@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gemini-api-integration",
+  "name": "gemini-api-integration",
+  "slug": "gemini-api-integration",
+  "full_slug": "global_registry__gemini-api-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when integrating Google Gemini API into projects. Covers model selection, multimodal inputs, streaming, function calling, and production best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6014_40f43c176be4_gemini-api-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6014_40f43c176be4_gemini-api-integration/SKILL.md",
+  "size_bytes": 1610,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

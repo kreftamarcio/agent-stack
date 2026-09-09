@@ -1,0 +1,15 @@
+{
+  "name": "shadcn",
+  "description": "Manages shadcn components and projects \u2014 adding, searching, fixing, debugging, styling, and composing UI. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", or \"switch to --preset\".",
+  "url": "https://raw.githubusercontent.com/shadcn-ui/ui/refs/heads/main/skills/shadcn/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "7c63c46",
+  "benchmarkScore": 72,
+  "installCount": 200,
+  "project": "/shadcn-ui/ui",
+  "relevance": 74.98573303222656,
+  "trustScore": 10,
+  "matched_queries": [
+    "shadcn"
+  ]
+}

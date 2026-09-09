@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:string-reviewer",
+  "name": "string-reviewer",
+  "slug": "string-reviewer",
+  "full_slug": "global_registry__string-reviewer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 84.74,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0045_85aa52a9210d_string-reviewer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0045_85aa52a9210d_string-reviewer/SKILL.md",
+  "size_bytes": 4215,
+  "word_count": 592,
+  "has_frontmatter": true,
+  "tags": []
+}

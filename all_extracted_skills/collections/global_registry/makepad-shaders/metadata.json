@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-shaders",
+  "name": "makepad-shaders",
+  "slug": "makepad-shaders",
+  "full_slug": "global_registry__makepad-shaders",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Makepad shader system. Triggers on:\\nmakepad shader, makepad draw_bg, Sdf2d, makepad pixel,\\nmakepad glsl, makepad sdf, draw_quad, makepad gpu,\\nmakepad \\u7740\\u8272\\u5668, makepad shader \\u8bed\\u6cd5, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6315_250fe68b0c26_makepad-shaders/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6315_250fe68b0c26_makepad-shaders/SKILL.md",
+  "size_bytes": 1676,
+  "word_count": 162,
+  "has_frontmatter": true,
+  "tags": []
+}

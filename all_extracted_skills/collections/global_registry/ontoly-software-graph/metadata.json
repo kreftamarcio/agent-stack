@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ontoly-software-graph",
+  "name": "ontoly-software-graph",
+  "slug": "ontoly-software-graph",
+  "full_slug": "global_registry__ontoly-software-graph",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and dependency analysis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6508_729cc65d5c60_ontoly-software-graph/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6508_729cc65d5c60_ontoly-software-graph/SKILL.md",
+  "size_bytes": 1589,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:git-workflow",
+  "name": "git-workflow",
+  "slug": "git-workflow",
+  "full_slug": "context7_verified__git-workflow",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "Essential Git patterns for effective version control, eliminating redundant Git guidance per agent.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/bobmatnyc_claude-mpm-skills__git-workflow/SKILL.md",
+  "relative_path": "context7_skills/bobmatnyc_claude-mpm-skills__git-workflow/SKILL.md",
+  "size_bytes": 7910,
+  "word_count": 1230,
+  "has_frontmatter": true,
+  "tags": []
+}

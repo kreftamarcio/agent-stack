@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-ts-pragmatic",
+  "name": "fp-ts-pragmatic",
+  "slug": "fp-ts-pragmatic",
+  "full_slug": "global_registry__fp-ts-pragmatic",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.44,
+  "description": "A practical, jargon-free guide to fp-ts functional programming - the 80/20 approach that gets results without the academic overhead. Use when writing TypeScript with fp-ts library.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1772_8cd093ac595c_fp-ts-pragmatic/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1772_8cd093ac595c_fp-ts-pragmatic/SKILL.md",
+  "size_bytes": 1457,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}
