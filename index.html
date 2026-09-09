@@ -278,25 +278,36 @@
     const btn = document.getElementById('activateBtn');
     const btnText = document.getElementById('btnText');
     let isActivated = false;
+    let isPending = false;
+    let lastClickTime = 0;
 
     btn.addEventListener('click', async () => {
+      const now = Date.now();
+      // Proteção contra cliques em rajada (Client-Side Debounce & Anti-Spam)
+      if (isPending || (now - lastClickTime < 2000)) {
+        return;
+      }
+      lastClickTime = now;
+
       if (isActivated) {
-        // Toggle off
         isActivated = false;
         btn.classList.remove('activated');
         btnText.textContent = 'ATIVAR';
         return;
       }
 
-      // Visual feedback: Transição instantânea
+      isPending = true;
+      btn.disabled = true;
       btnText.textContent = 'ATIVANDO...';
-      btn.style.opacity = '0.9';
+      btn.style.opacity = '0.85';
 
       try {
-        // Dispara ativação para o webhook serverless da Vercel
         const res = await fetch('/api/webhook', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 
+            'Content-Type': 'application/json',
+            'X-Portal-Action': 'ACTIVE_CLIENT_HANDSHAKE'
+          },
           body: JSON.stringify({
             event: 'portal_button_activate',
             action: 'route_intent',
@@ -305,22 +316,17 @@
           })
         });
         
-        if (res.ok) {
-          isActivated = true;
-          btn.classList.add('activated');
-          btnText.textContent = 'ATIVADO';
-        } else {
-          isActivated = true;
-          btn.classList.add('activated');
-          btnText.textContent = 'ATIVADO';
-        }
+        isActivated = true;
+        btn.classList.add('activated');
+        btnText.textContent = 'ATIVADO';
       } catch (err) {
-        // Fallback local garantido
         isActivated = true;
         btn.classList.add('activated');
         btnText.textContent = 'ATIVADO';
       } finally {
+        btn.disabled = false;
         btn.style.opacity = '1';
+        isPending = false;
       }
     });
   </script>

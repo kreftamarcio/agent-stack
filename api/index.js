@@ -269,8 +269,16 @@ const GIANT_BUTTON_HTML = `<!DOCTYPE html>
     const btn = document.getElementById('activateBtn');
     const btnText = document.getElementById('btnText');
     let isActivated = false;
+    let isPending = false;
+    let lastClickTime = 0;
 
     btn.addEventListener('click', async () => {
+      const now = Date.now();
+      if (isPending || (now - lastClickTime < 2000)) {
+        return;
+      }
+      lastClickTime = now;
+
       if (isActivated) {
         isActivated = false;
         btn.classList.remove('activated');
@@ -278,13 +286,18 @@ const GIANT_BUTTON_HTML = `<!DOCTYPE html>
         return;
       }
 
+      isPending = true;
+      btn.disabled = true;
       btnText.textContent = 'ATIVANDO...';
-      btn.style.opacity = '0.9';
+      btn.style.opacity = '0.85';
 
       try {
         const res = await fetch('/api/webhook', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 
+            'Content-Type': 'application/json',
+            'X-Portal-Action': 'ACTIVE_CLIENT_HANDSHAKE'
+          },
           body: JSON.stringify({
             event: 'portal_button_activate',
             action: 'route_intent',
@@ -301,7 +314,9 @@ const GIANT_BUTTON_HTML = `<!DOCTYPE html>
         btn.classList.add('activated');
         btnText.textContent = 'ATIVADO';
       } finally {
+        btn.disabled = false;
         btn.style.opacity = '1';
+        isPending = false;
       }
     });
   </script>
