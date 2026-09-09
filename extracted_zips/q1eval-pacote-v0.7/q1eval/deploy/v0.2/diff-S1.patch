@@ -1,0 +1,10 @@
+--- S1 v0.1
++++ S1 v0.2
+@@ -1 +1 @@
+-# Q1 Grounding no Workspace (v0.1)
++# Q1 Grounding no Workspace (v0.2)
+@@ -14,0 +15 @@
++9. **Revisão adversarial antes de entregar:** procure citação fabricada, número preciso sem fonte, confusão de data/versão, generalização sem qualificador. Classifique cada afirmação material: VERIFICADA (fonte aberta e trecho citado) · PLAUSÍVEL (coerente, sem fonte aberta) · NÃO VERIFICADA · CONTESTADA (fontes divergem) · RISCO DE FABRICAÇÃO (detalhe específico sem nenhuma fonte). CONTESTADA ou RISCO → destaque na primeira linha da resposta.
+@@ -26 +27 @@
+-Consolida `anti-hallucination-clickup-brain` R1–R6 e templates (Q1), `extracao-e-auditoria` §Fluxo (Fato/Inferência/Lacuna; preservar conflito) e `anti-hallucination-memory-anchor` (objetivo fixado; no-progress) + Anthropic reduce-hallucinations (citação literal primeiro; verificar afirmação por citação; retrair sem suporte). Removidos: referências a `clickup-agent` CLI, Antigravity, blocos Zod/SHA-256/fail-closed, "Validação da skill" sem mecanismo.
++Consolida `anti-hallucination-clickup-brain` R1–R6 e templates (Q1), `extracao-e-auditoria` §Fluxo (Fato/Inferência/Lacuna; preservar conflito) e `anti-hallucination-memory-anchor` (objetivo fixado; no-progress) + Anthropic reduce-hallucinations (citação literal primeiro; verificar afirmação por citação; retrair sem suporte). v0.2: + `doublecheck` de github/awesome-copilot (MIT, commit f95f1b4c: revisão adversarial e escala de classificação de afirmações). Removidos: referências a `clickup-agent` CLI, Antigravity, blocos Zod/SHA-256/fail-closed, "Validação da skill" sem mecanismo.

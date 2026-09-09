@@ -1,0 +1,1235 @@
+{
+ "version": "0.4",
+ "generatedAt": "2026-09-08T20:32:39.346691",
+ "entries": [
+  {
+   "id": "cpo-feature-dev",
+   "name": "Feature Dev (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Fluxo de desenvolvimento em 7 fases: descoberta, exploração, perguntas obrigatórias ('DO NOT SKIP'), arquitetura com aprovação, implementação só após aprovação ('DO NOT START WITHOUT USER APPROVAL'), revisão, resumo. No Brain: fases 1/3/4/7 como disciplina textual; fases 2/6 (subagentes) e git caem.",
+   "bodyLines": 126,
+   "contentSha256": "652e5d6264fd253fcb70c2f84de986a88d77109a02410aacd90230a6ab4bf557",
+   "familyIds": [
+    3,
+    4
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/feature-dev/commands/feature-dev.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [
+    "subagentes code-explorer/code-architect/code-reviewer",
+    "git",
+    "TodoWrite"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Parcial no Brain. Mecanismo distinto dos adotados: gate de perguntas antes de arquitetura e aprovação humana antes de implementar. Candidata a reforçar o passo 2 de S0 em tarefas complexas."
+  },
+  {
+   "id": "cpo-claude-md-improver",
+   "name": "CLAUDE.md Improver (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Audita arquivos de memória/instrução com 6 critérios ponderados e emite relatório de qualidade (nota A–F) ANTES de qualquer edição; adições mínimas; aplica só com aprovação. No Brain: aplicável para auditar o texto das próprias Skills e do núcleo; Bash find e Edit direto caem.",
+   "bodyLines": 180,
+   "contentSha256": "b06c7420be08ca1c7f6d75f7f4709fdb787624a2d363e2f8052216d8c780f85b",
+   "familyIds": [
+    4,
+    5
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/claude-md-management/skills/claude-md-improver/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin) — licença herdada do LICENSE do plugin; frontmatter sem campo license"
+    }
+   ],
+   "removedDependencies": [
+    "Bash find",
+    "Edit direto"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Parcial. Útil como sub-procedimento de P1 (auditoria de Skills existentes com relatório antes de editar). Não redundante com S0–S4."
+  },
+  {
+   "id": "cpo-revise-claude-md",
+   "name": "Revise CLAUDE.md (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Reflexão pós-sessão: o que faltou para o agente ser efetivo (comandos, padrões, armadilhas); rascunha adições concisas; mostra diff com justificativa; aplica só com aprovação. No Brain: transplantável como rotina de encerramento; find/Edit caem.",
+   "bodyLines": 55,
+   "contentSha256": "d59ffd7ef2b793bdfda0efbeed6bb948cb9a455d1fe6cccb54fe4585788c68e9",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/claude-md-management/commands/revise-claude-md.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [
+    "Bash find",
+    "Edit direto"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Complementa a linha de S0 'erro repetido pela 2ª vez → proponha registrar a regra'. Candidata a melhoria de S0, não Skill nova."
+  },
+  {
+   "id": "cpo-code-review",
+   "name": "Code Review (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Revisão automática de PR com 5 agentes paralelos e filtro de confiança 0–100 (posta só ≥80). Requer gh CLI, git e subagentes.",
+   "bodyLines": 93,
+   "contentSha256": "7d5a0bc9a41babad32a387152f9680316997bc4ad376928827d670b1760cc890",
+   "familyIds": [
+    4,
+    9
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/code-review/commands/code-review.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain por dependência (gh CLI, git, subagentes). Candidata para Antigravity/Claude Code. Mecanismo aproveitável como texto: score de confiança por achado e limiar de publicação."
+  },
+  {
+   "id": "cpo-pr-review-toolkit",
+   "name": "PR Review Toolkit (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Orquestra 6 agentes de revisão (code-reviewer, silent-failure-hunter, comment-analyzer, pr-test-analyzer, type-design-analyzer, code-simplifier) sobre git diff local; agrega Critical → Important → Suggestions → Strengths.",
+   "bodyLines": 190,
+   "contentSha256": "5e70c17293a044e1bf9d092c80b5da8b4fd5802ebb07dc53993dec4ba7ce2fc4",
+   "familyIds": [
+    4,
+    9
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/pr-review-toolkit/commands/review-pr.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain por dependência (git diff local, subagentes). Candidata para Antigravity. A taxonomia de agentes (silent-failure-hunter etc.) pode virar checklist em S4."
+  },
+  {
+   "id": "cpo-security-guidance",
+   "name": "Security Guidance (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Três camadas de revisão de segurança via hooks Python no Claude Code: regex em Edit/Write, revisão LLM do diff ao fim do turno, revisão agêntica pré-commit.",
+   "bodyLines": 117,
+   "contentSha256": "8e9f9ed1f43a2b877de1040a0a5181a80deed95417a919eee55efc58bd5f48eb",
+   "familyIds": [
+    2
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/security-guidance/README.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain: opera inteiramente via hooks do Claude Code CLI. Evidência de avaliação: só teste interno informal ('a few percentage points'). Candidata para Claude Code."
+  },
+  {
+   "id": "cpo-commit",
+   "name": "Commit Commands (claude-plugins-official)",
+   "version": "0.1.0",
+   "description": "Comandos git de rotina (commit, commit-push-pr, clean_gone) com contexto injetado de git status/diff/log.",
+   "bodyLines": 18,
+   "contentSha256": "d1acbc2bf0c50164f48d6bda872de6a343cd9390954ce903c3431c3119e7f8c4",
+   "familyIds": [
+    9
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/commit-commands/commands/commit.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85cce038",
+     "attribution": "Apache-2.0 © Anthropic (claude-plugins-official; LICENSE por plugin)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain (git/gh). Sem mecanismo transferível às falhas-alvo."
+  },
+  {
+   "id": "anthropic-frontend-design",
+   "name": "Frontend Design (anthropics/skills)",
+   "version": "0.1.0",
+   "description": "Disciplina de design de UI: tokens compactos (4–6 cores, tipografia com papéis, wireframe ASCII), revisão contra 5 defaults genéricos de IA, build fiel ao plano, autocrítica ('remova um acessório'), acessibilidade. 100% textual.",
+   "bodyLines": 72,
+   "contentSha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "41bbe19d",
+     "attribution": "Apache-2.0 © Anthropic (anthropics/skills; LICENSE.txt na pasta; frontmatter 'Complete terms in LICENSE.txt')"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "Transplantável. Fora das 9 famílias do Stack; útil quando o Brain gera páginas/UI. Baixa prioridade para as falhas-alvo."
+  },
+  {
+   "id": "anthropic-doc-coauthoring",
+   "name": "Doc Co-authoring (anthropics/skills)",
+   "version": "0.1.0",
+   "description": "Coautoria de documentos em 3 estágios (contexto → refinamento por seção → teste com leitor sem contexto). Textual.",
+   "bodyLines": 376,
+   "contentSha256": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": false,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/doc-coauthoring/SKILL.md",
+     "license": "Unknown",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "41bbe19d"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA por licença não determinável no arquivo: sem LICENSE.txt na pasta (404), sem campo license no frontmatter, sem LICENSE na raiz; README diz 'many skills ... Apache 2.0' sem nomear esta. Pedir esclarecimento à Anthropic ou não usar."
+  },
+  {
+   "id": "vercel-react-best-practices",
+   "name": "React Best Practices (vercel-labs/agent-skills)",
+   "version": "0.1.0",
+   "description": "70 regras React/Next.js em 8 categorias priorizadas por impacto (waterfalls, bundle, server, client, re-render, JS perf). Textual; detalhes em rules/ e AGENTS.md.",
+   "bodyLines": 150,
+   "contentSha256": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355",
+   "familyIds": [
+    4,
+    5
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/react-best-practices/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "063bee94",
+     "attribution": "MIT © Vercel — declarado no frontmatter do SKILL.md; o repositório NÃO tem arquivo LICENSE (cobertura só por arquivo)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "Transplantável; relevância alta para Next.js/React. No Brain, anexar rules/ como Files da Skill. Uso principal: revisão de código colado/diff e orientação no Antigravity."
+  },
+  {
+   "id": "vercel-composition-patterns",
+   "name": "Composition Patterns (vercel-labs/agent-skills)",
+   "version": "0.1.0",
+   "description": "Refatoração de componentes React: evitar proliferação de boolean props, compound components, lifting state, variantes explícitas; seção React 19 marcada. Textual.",
+   "bodyLines": 90,
+   "contentSha256": "e38e0eaa609316b10423a9a138ed95e35099accd3f735585295c8a8f165c28a3",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/composition-patterns/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "063bee94",
+     "attribution": "MIT © Vercel — declarado no frontmatter; repositório sem LICENSE"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "Transplantável; relevância alta. Mesma ressalva de licença por arquivo."
+  },
+  {
+   "id": "vercel-web-design-guidelines",
+   "name": "Web Design Guidelines (vercel-labs/agent-skills)",
+   "version": "0.1.0",
+   "description": "Auditoria de UI/UX contra guidelines da Vercel buscadas por rede a cada revisão.",
+   "bodyLines": 40,
+   "contentSha256": "f4647ca866a3accf763777f83e7682954f0187cd6bea7eea0399796652414e8f",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": false,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/web-design-guidelines/SKILL.md",
+     "license": "Unknown",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "063bee94"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA por licença: sem campo license no frontmatter e repositório sem LICENSE. Observação: a busca das guidelines seria viável no Brain via 'Load web pages'."
+  },
+  {
+   "id": "vercel-optimize",
+   "name": "Vercel Optimize (vercel-labs/agent-skills)",
+   "version": "0.1.0",
+   "description": "Auditoria de custo/performance de projetos Vercel via scripts Node e Vercel CLI com métricas de produção.",
+   "bodyLines": 323,
+   "contentSha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+   "familyIds": [
+    6
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/main/skills/vercel-optimize/SKILL.md",
+     "license": "Unknown",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "063bee94"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA por licença (nenhuma) e dependência (Vercel CLI v53+, Node 20+, scripts, Observability Plus)."
+  },
+  {
+   "id": "codex-code-review",
+   "name": "Code Review orchestrator (openai/codex)",
+   "version": "0.1.0",
+   "description": "Orquestrador: um subagente por skill code-review-*, consolida todos os achados com file:path:line; não posta no GitHub salvo pedido.",
+   "bodyLines": 15,
+   "contentSha256": "9446d3939a620b337685a393b4fdc3b456c5d330e920615cc530342355131e2a",
+   "familyIds": [
+    4,
+    9
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": false,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/openai/codex/main/.codex/skills/code-review/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "c7f81afc",
+     "attribution": "Apache-2.0 © OpenAI (openai/codex; LICENSE do repositório)"
+    }
+   ],
+   "removedDependencies": [
+    "subagentes",
+    "GitHub labels"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Não selecionada: valor incremental baixo (lógica de dispatch já coberta por S4 + P1). 15 linhas."
+  },
+  {
+   "id": "codex-code-breaking-changes",
+   "name": "Code Breaking Changes (openai/codex)",
+   "version": "0.1.0",
+   "description": "Procura breaking changes nas 4 superfícies do Codex (app-server APIs, CLI, config, retomada de sessão); não para no primeiro achado.",
+   "bodyLines": 13,
+   "contentSha256": "9981e74df2e84183905b6254154d06231b29f9394cb2ec47243e34a095f85031",
+   "familyIds": [
+    4,
+    9
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": false,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/openai/codex/main/.codex/skills/code-review-breaking-changes/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "c7f81afc",
+     "attribution": "Apache-2.0 © OpenAI (openai/codex)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "Não selecionada: específica ao Codex (13 linhas); a regra 'não pare no primeiro achado' já está em S4 (checklist) e nos padrões técnicos de contrato do usuário."
+  },
+  {
+   "id": "gemini-behavioral-evals",
+   "name": "Behavioral Evals (gemini-cli)",
+   "version": "0.1.0",
+   "description": "Árvore de decisão para criar/corrigir/promover evals comportamentais (USUALLY_PASSES → ALWAYS_PASSES) com TestRig/AppRig e Vitest.",
+   "bodyLines": 57,
+   "contentSha256": "c1ab849bb3b197b9133ec7b2e749f01d14d7b5c85f0a1c47c23a9a1d13c8fde8",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/.gemini/skills/behavioral-evals/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "85aca163",
+     "attribution": "Apache-2.0 © Google (google-gemini/gemini-cli)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain por dependência (TestRig/AppRig, Vitest, CI). Defeito de origem: link hardcoded file:///Users/abhipatel/... Ideia aproveitável em P1: política de promoção de casos."
+  },
+  {
+   "id": "qwen-review",
+   "name": "Review (qwen-code bundled)",
+   "version": "0.1.0",
+   "description": "Pipeline multi-agente de revisão de PR com níveis de esforço e topologias; exige worktree via 'qwen review fetch-pr', gh CLI, build e testes. 1.178 linhas.",
+   "bodyLines": 1178,
+   "contentSha256": "1daa2bbebd41e39219c01f1f04fc304f7b20d55ef7c20e1fa6b7b225d8aa1e33",
+   "familyIds": [
+    4,
+    9
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": false,
+    "C": false,
+    "D": true,
+    "E": false,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/core/src/skills/bundled/review/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "73af2800",
+     "attribution": "Apache-2.0 © Alibaba/QwenLM (qwen-code)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain por dependência e tamanho (1.178 linhas > limite oficial de 500). Evidência de avaliação: 'experiment evidence' interno, não publicado."
+  },
+  {
+   "id": "qwen-stuck",
+   "name": "Stuck (qwen-code bundled)",
+   "version": "0.1.0",
+   "description": "Diagnóstico de sessões Qwen Code travadas via ps/pgrep/lsof; apresenta ações ao usuário sem executá-las.",
+   "bodyLines": 125,
+   "contentSha256": "e2132440ee668993a79f51ad8c2d4169fb5b8e33d49c98f1ff4ea0391599e6cd",
+   "familyIds": [
+    3
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": false,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/core/src/skills/bundled/stuck/SKILL.md",
+     "license": "Apache-2.0",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "73af2800",
+     "attribution": "Apache-2.0 © Alibaba/QwenLM (qwen-code)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA: shell obrigatório e específica ao produto Qwen Code; irrelevante para o stack."
+  },
+  {
+   "id": "copilot-doublecheck",
+   "name": "Doublecheck (github/awesome-copilot)",
+   "version": "0.1.0",
+   "description": "Verificação de afirmações em 3 camadas: extração de claims (self-audit), busca de fontes com URL, revisão adversarial (citações fabricadas, números sem fonte, confusão temporal, generalização); escala VERIFIED/PLAUSIBLE/UNVERIFIED/DISPUTED/FABRICATION RISK; auto-escalada em DISPUTED/FABRICATION RISK.",
+   "bodyLines": 278,
+   "contentSha256": "ea16d7eb9d144a1f8d6287695a71be900a37efda468e899af4016361b233bdc7",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/doublecheck/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "f95f1b4c",
+     "attribution": "MIT © GitHub e contribuidores (github/awesome-copilot; LICENSE do repositório; skill sem autor/licença próprios no frontmatter)"
+    }
+   ],
+   "removedDependencies": [
+    "template em assets/ (anexar como File)"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Candidata a MELHORIA de S1 (não Skill nova): camada 3 adversarial e a escala de rating. Camada 2 é viável no Brain via 'Search web'/'Load web pages' (correção à leitura do auditor, que assumiu ausência de web). Redundância parcial com S1 declarada."
+  },
+  {
+   "id": "copilot-quality-playbook",
+   "name": "Quality Playbook (Andrew Stellman via awesome-copilot)",
+   "version": "0.1.0",
+   "description": "Auditoria de qualidade em 6 fases (exploração com ≥8 hipóteses de bug, requisitos, revisão em 3 passes, spec audit com 3 auditores, reconciliação TDD, verificação). 2.739 linhas; scripts Python e execução de testes.",
+   "bodyLines": 2739,
+   "contentSha256": "2b6f0e36e5427d81d94b2ac35ec6e657c57fb9434ba0d9a011b0e462b04ae729",
+   "familyIds": [
+    4,
+    5
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": true,
+    "E": false,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/quality-playbook/SKILL.md",
+     "license": "Unknown",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "f95f1b4c"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA: frontmatter aponta 'Complete terms in LICENSE.txt' de github.com/andrewstellman/quality-playbook — LICENSE.txt não lido; tamanho 5,5× o limite; scripts Python e TDD executável. Claim '35% dos defeitos' sem publicação independente."
+  },
+  {
+   "id": "mattpocock-tdd",
+   "name": "TDD (mattpocock/skills)",
+   "version": "0.1.0",
+   "description": "TDD com seams confirmados pelo usuário antes de qualquer teste, red→green em fatias verticais, proibição de testes tautológicos ('expected values must come from an independent source of truth'), refactor fora do loop.",
+   "bodyLines": 39,
+   "contentSha256": "cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927",
+   "familyIds": [
+    4
+   ],
+   "selectionState": "BLOQUEADA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": false,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "3cca18b3",
+     "attribution": "MIT © 2026 Matt Pocock (mattpocock/skills)"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "BLOQUEADA no Brain por dependência (runner de testes, CONTEXT.md do projeto, Skill tool). Candidata para Antigravity; a regra de 'fonte independente para valores esperados' é aproveitável em S4."
+  },
+  {
+   "id": "mattpocock-triage",
+   "name": "Triage (mattpocock/skills)",
+   "version": "0.1.0",
+   "description": "Máquina de estados para triagem de issues/PRs: exatamente uma category (bug/enhancement) e um state (needs-triage/needs-info/ready-for-agent/ready-for-human/wontfix); ler tudo antes; verificar redundância no domínio; recomendar e aguardar aprovação; todo comentário marcado 'generated by AI during triage'.",
+   "bodyLines": 113,
+   "contentSha256": "623a2ed692bdc77d2090e2a3dea3b627dd722ad3bbaca0be83aada75292c8fc4",
+   "familyIds": [
+    5
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/triage/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "3cca18b3",
+     "attribution": "MIT © 2026 Matt Pocock (mattpocock/skills)"
+    }
+   ],
+   "removedDependencies": [
+    "issue tracker configurado",
+    "reprodução de bugs",
+    "Skill tool grilling/domain-modeling"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Parcial no Brain: o raciocínio e a máquina de estados são aplicáveis à triagem de tarefas do ClickUp (Brain tem tools de tarefa; escrita sob S2). Mecanismo novo em relação a S0–S4."
+  },
+  {
+   "id": "mattpocock-wayfinder",
+   "name": "Wayfinder (mattpocock/skills)",
+   "version": "0.1.0",
+   "description": "Planejamento por decisões, não por entregáveis: nomear o destino, mapear o frontier em largura, tickets tipados (research/prototype/grilling/task) com bloqueios nativos do tracker, uma resolução por sessão, HITL vs AFK.",
+   "bodyLines": 129,
+   "contentSha256": "fee6e1d0c50f0e736b4ef8a599060c959afae904c9a97d82c97f049fcc3aa0f1",
+   "familyIds": [
+    3
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/wayfinder/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "3cca18b3",
+     "attribution": "MIT © 2026 Matt Pocock (mattpocock/skills)"
+    }
+   ],
+   "removedDependencies": [
+    "gestão multi-sessão de tickets",
+    "Skill tool"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Parcial no Brain: o mapa é produzível como texto e o ClickUp tem dependências/bloqueios nativos (viável via MCP com S2). Único candidato da família 3 com mecanismo transplantável."
+  },
+  {
+   "id": "superpowers-systematic-debugging",
+   "name": "Systematic Debugging (obra/superpowers)",
+   "version": "0.1.0",
+   "description": "Depuração em 4 fases: causa raiz (ler erro inteiro, reproduzir, diff recente), análise de padrões, uma hipótese por vez, implementação com teste que falha; '≥3 correções falhas → parar e questionar a arquitetura'.",
+   "bodyLines": 284,
+   "contentSha256": "808fc5717aa88ad65efff312b11c186294d3e6ee301afb584e2f86599b137787",
+   "familyIds": [
+    4,
+    5
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "b36e0829",
+     "attribution": "MIT © 2025 Jesse Vincent (obra/superpowers)"
+    }
+   ],
+   "removedDependencies": [
+    "git",
+    "runner de testes"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Incorporada em S4 (fases 1–3 e teto de 3) com atribuição. Registrada aqui como fonte autenticada."
+  },
+  {
+   "id": "superpowers-verification-before-completion",
+   "name": "Verification Before Completion (obra/superpowers)",
+   "version": "0.1.0",
+   "description": "Gate antes de qualquer afirmação de conclusão: identificar o comando que prova → executar fresco → ler saída completa → só então afirmar; proibido 'should/probably/seems'.",
+   "bodyLines": 121,
+   "contentSha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+   "familyIds": [
+    1,
+    4
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "proposto",
+   "brainTaskId": null,
+   "brainStatus": null,
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "commit": "b36e0829",
+     "attribution": "MIT © 2025 Jesse Vincent (obra/superpowers)"
+    }
+   ],
+   "removedDependencies": [
+    "runner/linter/build"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Incorporada em S0 e S2 (releitura pós-escrita; 'não executado' quando não há executor) com atribuição."
+  },
+  {
+   "id": "q1-anti-hallucination-doubt-driven",
+   "name": "anti-hallucination-doubt-driven (Q1 Stack)",
+   "version": "0.1.0",
+   "description": "Módulo do Stack: ciclo CLAIM → EXTRACT → DOUBT → RECONCILE → STOP (3 ciclos). Cópia próxima de addyosmani/agent-skills/doubt-driven-development (via agregador sickn33) com prefixo 'Anti-Hallucination:' e integração CLI.",
+   "bodyLines": 103,
+   "contentSha256": "51384f2823d7b418804773d0947f9f46c5e4c288c900b66a6ab5ea947cdaeee3",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630jzbg",
+   "brainStatus": "active",
+   "gates": {
+    "A": false,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "attribution": "MIT © 2025 Addy Osmani (addyosmani/agent-skills) — LICENSE lido em 2026-09-08; AVISO AUSENTE no Stack (adicionar)"
+    }
+   ],
+   "removedDependencies": [
+    "clickup-agent CLI",
+    "hitl-escalate"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Gate A falha por atribuição ausente. Ação: adicionar aviso MIT © 2025 Addy Osmani ao texto no Brain ou reescrever; consolidar em S1 (revisão cega = novo chat)."
+  },
+  {
+   "id": "q1-anti-hallucination-source-driven",
+   "name": "anti-hallucination-source-driven (Q1 Stack)",
+   "version": "0.1.0",
+   "description": "Módulo do Stack: DETECT → FETCH → IMPLEMENT → CITE com hierarquia de fontes e flag UNVERIFIED. Cópia próxima de addyosmani/agent-skills/source-driven-development (via agregador sickn33) com 'Iron Rule' adicionada.",
+   "bodyLines": 101,
+   "contentSha256": "63012a9493a3900323d7fd66f74eaa0eca67de08bd9b84b4fb83e68c2d6e0c5a",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630jzbk",
+   "brainStatus": "active",
+   "gates": {
+    "A": false,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/source-driven-development",
+     "license": "MIT",
+     "licenseVerifiedInFile": true,
+     "consultedAt": "2026-09-08T05:50:00-03:00",
+     "attribution": "MIT © 2025 Addy Osmani (addyosmani/agent-skills) — LICENSE lido em 2026-09-08; AVISO AUSENTE no Stack (adicionar)"
+    }
+   ],
+   "removedDependencies": [
+    "git-mcp",
+    "leitura de package.json"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Gate A falha por atribuição ausente. Ação: adicionar aviso MIT ou reescrever; mecanismo já coberto por S1 (citar fonte oficial com versão/data)."
+  },
+  {
+   "id": "q1-calib-claude-opus-5",
+   "name": "Q1 Calibração — Claude Opus 5",
+   "version": "0.2.0",
+   "description": "Práticas de prompting documentadas pela Anthropic para Opus 5 no Brain; auditoria 2026-09-08: 8/10 citações verbatim, 1 completada, 1 removida; fatos 10/10.",
+   "bodyLines": 35,
+   "contentSha256": "f6c2d646729630da02c4321f606fcdbc58e1a789bb659b72a2e34778fdb2c591",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630k3j1",
+   "brainStatus": "active",
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Anthropic — platform.claude.com / anthropic.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://platform.claude.com/docs/en/about-claude/models/whats-new-opus-5",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Anthropic — platform.claude.com / anthropic.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Anthropic — platform.claude.com / anthropic.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Anthropic — platform.claude.com / anthropic.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://www.anthropic.com/research/claude-opus-5",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Anthropic — platform.claude.com / anthropic.com",
+     "role": "reference"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "v0.2 pós-auditoria; PT = adaptações marcadas; delegação removida (Brain não delega) | Gates: todos pass — origem docs oficiais com atribuição; texto puro sem executor; ≤44 linhas compatível Brain; substitui provider-playbook (não redundante); custo proporcional (/slash); teste refutável com pares com/sem. | Estado CANDIDATA até o piloto: auditoria de fontes concluída (rodada 6), avaliação empírica pendente. | v0.4: brainTaskId z9c630k3g2→z9c630k3j1 (a task z9c630k3g2 foi movida por terceiro para a lista 1101030000000383 e está cancelada como duplicata); status active desde 19:41 por autorização explícita, com ganho ainda não medido."
+  },
+  {
+   "id": "q1-calib-gpt-6-astra",
+   "name": "Q1 Calibração — GPT-6 Astra",
+   "version": "0.2.0",
+   "description": "Práticas documentadas pela OpenAI para gpt-6-astra; auditoria: 4 verbatim + 3 completadas; corrigido effort low→max (v0.1 dizia minimal); removidos claim none→400 e regra transferida da Anthropic.",
+   "bodyLines": 35,
+   "contentSha256": "f4c693e1d04ccef702d8de83de9b7fc6e9b970d1c465e53be7db4b0c8124e8e2",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630k3j2",
+   "brainStatus": "active",
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://platform.openai.com/docs/models",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© OpenAI — platform.openai.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© OpenAI — platform.openai.com",
+     "role": "reference"
+    },
+    {
+     "url": "https://platform.openai.com/docs/guides/reasoning",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© OpenAI — platform.openai.com",
+     "role": "reference"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "v0.2 pós-auditoria; vendor-puro | Gates: todos pass — origem docs oficiais com atribuição; texto puro sem executor; ≤44 linhas compatível Brain; substitui provider-playbook (não redundante); custo proporcional (/slash); teste refutável com pares com/sem. | Estado CANDIDATA até o piloto: auditoria de fontes concluída (rodada 6), avaliação empírica pendente. | v0.4: brainTaskId z9c630k3g3→z9c630k3j2 (a task z9c630k3g3 foi movida por terceiro para a lista 1101030000000383 e está cancelada como duplicata); status active desde 19:41 por autorização explícita, com ganho ainda não medido."
+  },
+  {
+   "id": "q1-calib-gemini-3-8-flash",
+   "name": "Q1 Calibração — Gemini 3.8 Flash",
+   "version": "0.2.0",
+   "description": "Práticas documentadas pelo Google para gemini-3.8-flash; auditoria: 7/8 verbatim; cutoff marcado como leituras divergentes; não-faça de CoT reescrito ao que a página sustenta.",
+   "bodyLines": 37,
+   "contentSha256": "3760a48fb662d4e7e3b08b6be7b9c26a59d9f3e0fe923ee4c2362f70f8d4d753",
+   "familyIds": [
+    1
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630k3j3",
+   "brainStatus": "active",
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://ai.google.dev/gemini-api/docs/models",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Google — ai.google.dev / deepmind.google",
+     "role": "reference"
+    },
+    {
+     "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Google — ai.google.dev / deepmind.google",
+     "role": "reference"
+    },
+    {
+     "url": "https://ai.google.dev/gemini-api/docs/generate-content/latest-model",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "consultedAt": "2026-09-08T16:55:00-03:00",
+     "attribution": "© Google — ai.google.dev / deepmind.google",
+     "role": "reference"
+    }
+   ],
+   "removedDependencies": [],
+   "evaluationRunIds": [],
+   "notes": "v0.2 pós-auditoria; 'minimal is not supported on 3.8 Flash' verbatim | Gates: todos pass — origem docs oficiais com atribuição; texto puro sem executor; ≤44 linhas compatível Brain; substitui provider-playbook (não redundante); custo proporcional (/slash); teste refutável com pares com/sem. | Estado CANDIDATA até o piloto: auditoria de fontes concluída (rodada 6), avaliação empírica pendente. | v0.4: brainTaskId z9c630k3g4→z9c630k3j3 (a task z9c630k3g4 foi movida por terceiro para a lista 1101030000000383 e está cancelada como duplicata); status active desde 19:41 por autorização explícita, com ganho ainda não medido."
+  },
+  {
+   "id": "q1-fronteira-de-contrato",
+   "name": "Q1 Fronteira de Contrato (Expand & Contract)",
+   "version": "0.3.0",
+   "description": "Migração de contrato por Expand & Contract: enumera consumidores (ou declara a lacuna), classifica a mudança, exige campo opcional na adição e deprecated em paralelo na renomeação, bloqueia remoção sem migração confirmada, entrega o validador com .strict() e tipos via z.infer, e marca NÃO EXECUTADO.",
+   "bodyLines": 32,
+   "contentSha256": "369c57d43aedfd11597a0d49422439fa10bc124e737045d15313315b8cc31716",
+   "familyIds": [
+    2,
+    5
+   ],
+   "selectionState": "CANDIDATA",
+   "skillState": "criado",
+   "brainTaskId": "z9c630k3hf",
+   "brainStatus": "active",
+   "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true
+   },
+   "sources": [
+    {
+     "url": "https://app.clickup.com/t/z9c630k28e",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "attribution": "reescrita de Contract Boundary Guard, criada na conta Q1 Digital em 2026-09-08",
+     "consultedAt": "2026-09-08T20:35:00-03:00",
+     "role": "reference"
+    },
+    {
+     "url": "https://app.clickup.com/t/z9c630k3gq",
+     "license": "Proprietary",
+     "licenseVerifiedInFile": false,
+     "attribution": "2 regras absorvidas (.strict(), z.infer) do guardrail homônimo, auditoria rodada 9",
+     "consultedAt": "2026-09-08T20:35:00-03:00",
+     "role": "reference"
+    }
+   ],
+   "removedDependencies": [
+    "mapeamento automático de consumidores (exige repo; virou pré-condição declarada)"
+   ],
+   "evaluationRunIds": [],
+   "notes": "Criada na rodada 7 após auditoria das 16 tasks (única das 16 a passar em A–F). v0.3 na rodada 12 absorve gq. Gates: origem interna citada; procedimento em 6 passos; texto curto sem executor; nenhum módulo do Stack traz o protocolo de migração; teste refutável concreto. CANDIDATA até o piloto."
+  }
+ ]
+}

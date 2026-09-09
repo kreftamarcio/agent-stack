@@ -1,0 +1,62 @@
+{
+ "round": "11",
+ "date": "2026-09-08T19:50-03:00",
+ "autorizacao": "usuário 19:41: 'Mude C1 z9c630k3j1, C2 z9c630k3j2, C3 z9c630k3j3 e K1 z9c630k3hf de draft para active — aceito que o ganho ainda não foi medido'",
+ "executado": [
+  {
+   "task": "z9c630k3j1",
+   "de": "draft",
+   "para": "active"
+  },
+  {
+   "task": "z9c630k3j2",
+   "de": "draft",
+   "para": "active"
+  },
+  {
+   "task": "z9c630k3j3",
+   "de": "draft",
+   "para": "active"
+  },
+  {
+   "task": "z9c630k3hf",
+   "de": "draft",
+   "para": "active"
+  }
+ ],
+ "verificacao": "4/4 em active, confirmado por clickup_filter_tasks (2 páginas) na lista 901819647177",
+ "achado_1_duplicatas": {
+  "fato": "a lista Skills contém z9c630k3ha, z9c630k3hb e z9c630k3hc com os MESMOS NOMES das calibrações, já em active, criadas por terceiro entre ~16:51 e 17:36",
+  "conteudo": "comparei byte a byte com meus arquivos v0.2: são o MESMO texto. A única diferença é a normalização de markdown do ClickUp ('- ' vira '*   '), 6 linhas por skill. sha após normalizar difere só por isso.",
+  "metadados": "ha/hb/hc são AI Skills completas: custom_item_id 5, task_type ai_skill, Summary e Category presentes",
+  "consequencia": "há 6 Skills de calibração ATIVAS com nomes idênticos, duas a duas. Colisão de roteamento direta: o Brain tem dois objetos com o mesmo nome e o mesmo Summary."
+ },
+ "erro_meu": {
+  "descricao": "ao recriar C1–C3 às 17:46 (rodada 8) eu agi sobre um snapshot da lista Skills de ~16:45. Não relistei a lista antes de criar. As cópias ha/hb/hc já existiam. Resultado: criei três tarefas redundantes.",
+  "impacto": "3 tasks duplicadas na lista Skills",
+  "como_evitar": "relistar a lista de destino imediatamente antes de qualquer create, não confiar em snapshot de mais de alguns minutos"
+ },
+ "achado_2_novas_skills": {
+  "fato": "a lista saltou de 91 para 111 tasks e de 73 para 91 ativas desde as ~16:45",
+  "novas_de_terceiro_13": [
+   "z9c630k3hy Despacho De Agentes Paralelos",
+   "z9c630k3hw Gate Escalonamento Arquitetural",
+   "z9c630k3hx Frontend Design Anti Slop",
+   "z9c630k3hu Webapp Testing Playwright",
+   "z9c630k3hv Subagent Driven Development",
+   "z9c630k3ht Brainstorm Socratico Spec",
+   "z9c630k3hr Debugging Sistematico 4 Fases",
+   "z9c630k3hq Worktrees E Fechamento De Branch",
+   "z9c630k3hp Verificacao Antes De Concluir",
+   "z9c630k3hm Plano De Implementacao TDD",
+   "z9c630k3hn Prova Red Green Por Reversao",
+   "z9c630k3hk Claude API Prompt Caching",
+   "z9c630k3hj Q1 Frontier Pack"
+  ],
+  "risco_para_o_piloto": "'Verificacao Antes De Concluir', 'Plano De Implementacao TDD' e 'Prova Red Green Por Reversao' são, pelo nome, exatamente o padrão que a documentação da Anthropic diz causar over-verification no Opus 5 — que é o que C1 tenta reduzir. Se estiverem ativas nos dois braços, o efeito de C1 fica mascarado. Nenhuma foi auditada (só nome e status lidos).",
+  "impacto_no_ruido": "o piso de ruído do roteamento subiu de 73 para 91 skills ativas entre o desenho do piloto e agora"
+ },
+ "conflito_com_o_roteiro": "o braço 'sem' do piloto exige C1–C3 em draft. Com as quatro ativas, rode primeiro todas as linhas 'com' e depois volte as três para draft para rodar as linhas 'sem'. A ordem inverte, o pareamento continua válido.",
+ "nao_executado": "não toquei em ha/hb/hc nem nas 13 novas — são objetos de terceiro e a decisão é sua.",
+ "rollback": "as 4 voltam a draft com clickup_update_task status=draft"
+}

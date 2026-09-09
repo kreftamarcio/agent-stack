@@ -1,0 +1,142 @@
+{
+  "thread": {
+    "id": "cmts3iz0o1jde07adfmik4e5e",
+    "name": "Workspace AI Skill Engineering Protocol",
+    "namedAgentId": "cmtt0yxf7004h07adzsvqr5s1",
+    "namedAgentName": "Q1 Operacional",
+    "isRunning": true
+  },
+  "messages": [
+    {
+      "role": "tool_results",
+      "content": "[3 tool results]",
+      "createdAt": "2026-09-08T19:31:33.735Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[3 tool calls]",
+      "createdAt": "2026-09-08T19:31:33.711Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[4 tool results]",
+      "createdAt": "2026-09-08T19:30:32.348Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[4 tool calls]",
+      "createdAt": "2026-09-08T19:30:32.323Z"
+    },
+    {
+      "role": "system",
+      "content": "Context compacted (was ~1,007,991 tokens)",
+      "createdAt": "2026-09-08T19:30:21.888Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[3 tool results]",
+      "createdAt": "2026-09-08T19:27:14.847Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Criação das três Skills de calibração em `draft`",
+      "createdAt": "2026-09-08T19:27:14.827Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[4 tool results]",
+      "createdAt": "2026-09-08T19:26:55.911Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[4 tool calls]",
+      "createdAt": "2026-09-08T19:26:55.878Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:24:53.168Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T19:24:53.148Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:24:40.669Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:24:27.646Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[2 tool calls]",
+      "createdAt": "2026-09-08T19:24:27.621Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:24:18.550Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T19:23:31.271Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:23:12.982Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:23:00.000Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Now let me fetch the Fable 5 and Fable 5.1 specific pages.",
+      "createdAt": "2026-09-08T19:22:59.976Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:22:48.942Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T19:22:48.915Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:22:44.744Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T19:22:44.724Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T19:22:39.858Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T19:22:39.836Z"
+    }
+  ],
+  "pagination": {
+    "totalCount": 858,
+    "offset": 325,
+    "limit": 25,
+    "hasMore": true
+  }
+}
