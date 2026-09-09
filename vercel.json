@@ -2,44 +2,178 @@
   "version": 2,
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/.env(.*)", "destination": "/api/honeypot" },
-    { "source": "/.git(.*)", "destination": "/api/honeypot" },
-    { "source": "/wp-(.*)", "destination": "/api/honeypot" },
-    { "source": "/phpmyadmin(.*)", "destination": "/api/honeypot" },
-    { "source": "/admin(.*)", "destination": "/api/honeypot" },
-    { "source": "/actuator(.*)", "destination": "/api/honeypot" },
-    { "source": "/cgi-bin(.*)", "destination": "/api/honeypot" },
-    { "source": "/setup.php", "destination": "/api/honeypot" },
-    { "source": "/eval-stdin.php", "destination": "/api/honeypot" },
-
-    { "source": "/", "destination": "/api/index" },
-    { "source": "/shield-audit", "destination": "/api/shield-audit" },
-    { "source": "/api/shield-audit", "destination": "/api/shield-audit" },
-    { "source": "/webhook", "destination": "/api/webhook" },
-    { "source": "/webhook/", "destination": "/api/webhook" },
-    { "source": "/webhook/(.*)", "destination": "/api/webhook" },
-    { "source": "/api/webhook", "destination": "/api/webhook" },
-    { "source": "/api/webhook/", "destination": "/api/webhook" },
-    { "source": "/api/webhook/(.*)", "destination": "/api/webhook" },
-    { "source": "/clickup-webhook", "destination": "/api/master-webhook" },
-    { "source": "/clickup-webhook/", "destination": "/api/master-webhook" },
-    { "source": "/clickup-webhook/(.*)", "destination": "/api/master-webhook" },
-    { "source": "/api/clickup-webhook", "destination": "/api/master-webhook" },
-    { "source": "/api/clickup-webhook/", "destination": "/api/master-webhook" },
-    { "source": "/api/clickup-webhook/(.*)", "destination": "/api/master-webhook" },
-    { "source": "/master-webhook", "destination": "/api/master-webhook" },
-    { "source": "/master-webhook/", "destination": "/api/master-webhook" },
-    { "source": "/master-webhook/(.*)", "destination": "/api/master-webhook" },
-    { "source": "/api/master-webhook/(.*)", "destination": "/api/master-webhook" },
-    { "source": "/skills-extractor", "destination": "/api/skills-extractor" },
-    { "source": "/skills-extractor/", "destination": "/api/skills-extractor" },
-    { "source": "/api/skills-extractor/(.*)", "destination": "/api/skills-extractor" },
-    { "source": "/skills-catalog", "destination": "/api/skills-catalog" },
-    { "source": "/skills-catalog/", "destination": "/api/skills-catalog" },
-    { "source": "/api/skills-catalog", "destination": "/api/skills-catalog" },
-    { "source": "/api/skills-catalog/", "destination": "/api/skills-catalog" },
-    { "source": "/api/skills-catalog/(.*)", "destination": "/api/skills-catalog" },
-    { "source": "/api/skills-runner/(.*)", "destination": "/api/skills-runner" }
+    {
+      "source": "/.env(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/.git(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/wp-(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/phpmyadmin(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/admin(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/actuator(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/cgi-bin(.*)",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/setup.php",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/eval-stdin.php",
+      "destination": "/api/honeypot"
+    },
+    {
+      "source": "/",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/health"
+    },
+    {
+      "source": "/api/health",
+      "destination": "/api/health"
+    },
+    {
+      "source": "/callback",
+      "destination": "/api/oauth/callback"
+    },
+    {
+      "source": "/api/callback",
+      "destination": "/api/oauth/callback"
+    },
+    {
+      "source": "/oauth/callback",
+      "destination": "/api/oauth/callback"
+    },
+    {
+      "source": "/api/oauth/callback",
+      "destination": "/api/oauth/callback"
+    },
+    {
+      "source": "/shield-audit",
+      "destination": "/api/shield-audit"
+    },
+    {
+      "source": "/api/shield-audit",
+      "destination": "/api/shield-audit"
+    },
+    {
+      "source": "/webhook",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/webhook/",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/webhook/(.*)",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/api/webhook",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/api/webhook/",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/api/webhook/(.*)",
+      "destination": "/api/webhook"
+    },
+    {
+      "source": "/clickup-webhook",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/clickup-webhook/",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/clickup-webhook/(.*)",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/api/clickup-webhook",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/api/clickup-webhook/",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/api/clickup-webhook/(.*)",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/master-webhook",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/master-webhook/",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/master-webhook/(.*)",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/api/master-webhook/(.*)",
+      "destination": "/api/master-webhook"
+    },
+    {
+      "source": "/skills-extractor",
+      "destination": "/api/skills-extractor"
+    },
+    {
+      "source": "/skills-extractor/",
+      "destination": "/api/skills-extractor"
+    },
+    {
+      "source": "/api/skills-extractor/(.*)",
+      "destination": "/api/skills-extractor"
+    },
+    {
+      "source": "/skills-catalog",
+      "destination": "/api/skills-catalog"
+    },
+    {
+      "source": "/skills-catalog/",
+      "destination": "/api/skills-catalog"
+    },
+    {
+      "source": "/api/skills-catalog",
+      "destination": "/api/skills-catalog"
+    },
+    {
+      "source": "/api/skills-catalog/",
+      "destination": "/api/skills-catalog"
+    },
+    {
+      "source": "/api/skills-catalog/(.*)",
+      "destination": "/api/skills-catalog"
+    },
+    {
+      "source": "/api/skills-runner/(.*)",
+      "destination": "/api/skills-runner"
+    }
   ],
   "headers": [
     {
