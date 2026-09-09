@@ -21,7 +21,8 @@ export default async function handler(req, res) {
     try {
       const candidates = [
         path.join(process.cwd(), 'index.html'),
-        path.join(process.cwd(), 'public-index.html')
+        path.join(process.cwd(), 'public-index.html'),
+        path.join(process.cwd(), 'public', 'index.html')
       ];
       for (const p of candidates) {
         if (fs.existsSync(p)) {
