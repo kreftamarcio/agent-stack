@@ -1,0 +1,2070 @@
+{
+  "timestamp": "2026-09-07T01:51:12.515Z",
+  "scope": "structural+runtime-hook",
+  "provesBehavior": false,
+  "totalAuditedSkills": 55,
+  "structurallyApprovedCount": 55,
+  "withDeclaredGapsCount": 0,
+  "withFailuresCount": 0,
+  "results": [
+    {
+      "skillId": "adversarial-redteam-probe",
+      "skillName": "Adversarial Redteam Probe",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/adversarial-redteam-probe/SKILL.md com 2654 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'adversarial-redteam-probe' na categoria 'security'. Chaves acrescentadas: [\"_redteamProbeRequired\",\"_redteamProbeStatus\",\"_zeroTrustSanitizationStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=e3ecee32759b7188..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "agent-supply-chain-security",
+      "skillName": "Agent Supply Chain Security",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/agent-supply-chain-security/SKILL.md com 2152 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'agent-supply-chain-security' na categoria 'security'. Chaves acrescentadas: [\"_auditChainHash\",\"_supplyChainAuditRequired\",\"_supplyChainAuditStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0010a145c060742e..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "agentic-coding-workflow",
+      "skillName": "Agentic Coding Workflow",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/agentic-coding-workflow/SKILL.md com 5238 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'agentic-coding-workflow' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_agentic_coding_workflow_routed\",\"_skill_agentic_coding_workflow_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=33a07c795dc0b2ec..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-adversarial-11",
+      "skillName": "Anti-Hallucination Adversarial 11",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-adversarial-11/SKILL.md com 3600 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-adversarial-11' na categoria 'rag'. Chaves acrescentadas: [\"_groundingRequired\",\"_groundingStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=277ec3b75e7711a0..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-clickup-brain",
+      "skillName": "Anti-Hallucination ClickUp Brain",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-clickup-brain/SKILL.md com 5876 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-clickup-brain' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_anti_hallucination_clickup_brain_routed\",\"_skill_anti_hallucination_clickup_brain_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=f864f6d63312b1f7..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-doubt-driven",
+      "skillName": "Anti-Hallucination Doubt Driven",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-doubt-driven/SKILL.md com 3354 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-doubt-driven' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_anti_hallucination_doubt_driven_routed\",\"_skill_anti_hallucination_doubt_driven_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=2569528fb40c4097..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-memory-anchor",
+      "skillName": "Anti-Hallucination Memory Anchor",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-memory-anchor/SKILL.md com 3416 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-memory-anchor' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_anti_hallucination_memory_anchor_routed\",\"_skill_anti_hallucination_memory_anchor_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=21b10d50381bd272..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-provider-playbook",
+      "skillName": "Anti-Hallucination Provider Playbook",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-provider-playbook/SKILL.md com 3192 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-provider-playbook' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_anti_hallucination_provider_playbook_routed\",\"_skill_anti_hallucination_provider_playbook_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=858287cae99da9eb..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-source-driven",
+      "skillName": "Anti-Hallucination Source Driven",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-source-driven/SKILL.md com 3045 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-source-driven' na categoria 'rag'. Chaves acrescentadas: [\"_sourceDrivenGroundingRequired\",\"_sourceDrivenGroundingStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=371c61fdab8ef405..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "anti-hallucination-structured-output",
+      "skillName": "Anti-Hallucination Structured Output",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/anti-hallucination-structured-output/SKILL.md com 3597 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'anti-hallucination-structured-output' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_anti_hallucination_structured_output_routed\",\"_skill_anti_hallucination_structured_output_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=c719231835b751f6..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "brain-ensemble-maximizer",
+      "skillName": "Brain Ensemble Maximizer",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/brain-ensemble-maximizer/SKILL.md com 4746 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'brain-ensemble-maximizer' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_brain_ensemble_maximizer_routed\",\"_skill_brain_ensemble_maximizer_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=a184bb9208fa6b82..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "clickup-brain-dev-suite",
+      "skillName": "ClickUp Brain Dev Suite",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/clickup-brain-dev-suite/SKILL.md com 3041 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'clickup-brain-dev-suite' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_clickup_brain_dev_suite_routed\",\"_skill_clickup_brain_dev_suite_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=b7817d291a955da3..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "code-review-estrito",
+      "skillName": "Code Review Estrito",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/code-review-estrito/SKILL.md com 2324 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'code-review-estrito' na categoria 'security'. Chaves acrescentadas: [\"_strictCodeReviewRequired\",\"_strictCodeReviewStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=a544b843bb6b3062..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "cognitive-verifier-tree",
+      "skillName": "Cognitive Verifier Tree",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cognitive-verifier-tree/SKILL.md com 2910 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'cognitive-verifier-tree' na categoria 'reasoning'. Chaves acrescentadas: [\"_cognitiveTreeRequired\",\"_cognitiveTreeStatus\",\"_mctsHypothesesTested\",\"_proofAnchorStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=5d9a8acfab74b6fb..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "context-window-engineering",
+      "skillName": "Context Window Engineering",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/context-window-engineering/SKILL.md com 2515 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'context-window-engineering' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_context_window_engineering_routed\",\"_skill_context_window_engineering_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0b0dc57420c9649b..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "cross-model-consensus-judge",
+      "skillName": "Cross Model Consensus Judge",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/cross-model-consensus-judge/SKILL.md com 2537 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'cross-model-consensus-judge' na categoria 'reasoning'. Chaves acrescentadas: [\"_crossModelConsensusRequired\",\"_crossModelConsensusStatus\",\"_consensusScore\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=a27286a828ff6960..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "dag-orchestrator-loop-gating",
+      "skillName": "DAG Orchestrator Loop Gating",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/dag-orchestrator-loop-gating/SKILL.md com 2176 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'dag-orchestrator-loop-gating' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_dag_orchestrator_loop_gating_routed\",\"_skill_dag_orchestrator_loop_gating_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=51bf5580c555aa31..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "decision-algorithms-founders",
+      "skillName": "Decision Algorithms Founders",
+      "totalCases": 4,
+      "passedCases": 4,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/decision-algorithms-founders/SKILL.md com 3676 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'decision-algorithms-founders' na categoria 'architecture'. Chaves acrescentadas: [\"_founderDecisionRequired\",\"_founderDecisionFramework\",\"_founderDecisionContract\",\"_founderDecisionContractStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=f9a72d378fb59ec7..., dado de entrada preservado."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Contrato Musk/Altman com campos obrigatórios: deletado, requisitos, quebra_em_100x",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "FounderDecisionContractSchema valida presença de campos obrigatórios a partir de decisão real.",
+          "evidence": "Contrato validado com sucesso: deletado=2, v1_minima=v1_core_strict_only."
+        }
+      ]
+    },
+    {
+      "skillId": "deterministic-self-healing-loop",
+      "skillName": "Deterministic Self Healing Loop",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/deterministic-self-healing-loop/SKILL.md com 2477 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'deterministic-self-healing-loop' na categoria 'automation'. Chaves acrescentadas: [\"_selfHealingLoopArmed\",\"_maxRollbacksAllowed\",\"_selfHealingOutcomeStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=97bf61240da92bce..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "distributed-rate-mesh",
+      "skillName": "Distributed Rate Mesh",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-rate-mesh/SKILL.md com 1993 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'distributed-rate-mesh' na categoria 'architecture'. Chaves acrescentadas: [\"_rateMeshRequired\",\"_rateMeshStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0b0d1c758859b0cd..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "distributed-saga-resilience",
+      "skillName": "Distributed Saga Resilience",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/distributed-saga-resilience/SKILL.md com 2420 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'distributed-saga-resilience' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_distributed_saga_resilience_routed\",\"_skill_distributed_saga_resilience_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=653aa5d73cfb3dfa..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "dynamic-context-pruner-v2",
+      "skillName": "Dynamic Context Pruner V2",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/dynamic-context-pruner-v2/SKILL.md com 2558 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'dynamic-context-pruner-v2' na categoria 'architecture'. Chaves acrescentadas: [\"_contextPruningRequired\",\"_contextPruningStatus\",\"_antiDriftCheckStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=d07936ee97663844..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "eval-harness-golden",
+      "skillName": "Eval Harness Golden",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/eval-harness-golden/SKILL.md com 2448 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'eval-harness-golden' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_eval_harness_golden_routed\",\"_skill_eval_harness_golden_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=b02b3caee2e469e8..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "evals-de-prompt-e-rag",
+      "skillName": "Evals de Prompt e RAG",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/evals-de-prompt-e-rag/SKILL.md com 1824 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'evals-de-prompt-e-rag' na categoria 'rag'. Chaves acrescentadas: [\"_promptRagEvalsRequired\",\"_promptRagEvalsStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=1b2d5e9ee6d15c88..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "extracao-e-auditoria",
+      "skillName": "Extracao e Auditoria",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/extracao-e-auditoria/SKILL.md com 15466 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'extracao-e-auditoria' na categoria 'security'. Chaves acrescentadas: [\"_auditRequired\",\"_fiveStaticGates\",\"_routingTimestamp\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0d39b05f7fed432e..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "formal-verification-state-guard",
+      "skillName": "Formal Verification State Guard",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/formal-verification-state-guard/SKILL.md com 2035 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'formal-verification-state-guard' na categoria 'security'. Chaves acrescentadas: [\"_formalStateGuardRequired\",\"_formalStateGuardStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=7809bd8d7654192c..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "frontier-agent-operating-principles",
+      "skillName": "Frontier Agent Operating Principles",
+      "totalCases": 4,
+      "passedCases": 4,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/frontier-agent-operating-principles/SKILL.md com 7926 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'frontier-agent-operating-principles' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_frontier_agent_operating_principles_routed\",\"_skill_frontier_agent_operating_principles_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0412c1805b99db28..., dado de entrada preservado."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Princípio 10: Circuit breaker rígido após 3 tentativas com laudo forense",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Circuit breaker no BrainEngine interrompe na 3ª falha consecutiva e suspende mutações.",
+          "evidence": "Status 'circuit_break' confirmado após 3 falhas consecutivas. Laudo forense e remediação emitidos."
+        }
+      ]
+    },
+    {
+      "skillId": "global-engineering-canon",
+      "skillName": "Global Engineering Canon",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/global-engineering-canon/SKILL.md com 4981 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'global-engineering-canon' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_global_engineering_canon_routed\",\"_skill_global_engineering_canon_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=5f59188ef7929702..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "graph-rag-knowledge-mesh",
+      "skillName": "Graph RAG Knowledge Mesh",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/graph-rag-knowledge-mesh/SKILL.md com 2624 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'graph-rag-knowledge-mesh' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_graph_rag_knowledge_mesh_routed\",\"_skill_graph_rag_knowledge_mesh_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=2fb5ab99060bf384..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "instaantigravity-automation-engine",
+      "skillName": "InstaAntigravity Automation Engine",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instaantigravity-automation-engine/SKILL.md com 1762 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'instaantigravity-automation-engine' na categoria 'plugin'. Chaves acrescentadas: [\"_metaGraphComplianceRequired\",\"_metaGraphComplianceStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=3fb0e52689822722..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "instagram-analytics-advisor",
+      "skillName": "Instagram Analytics Advisor",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-analytics-advisor/SKILL.md com 1357 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'instagram-analytics-advisor' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_instagram_analytics_advisor_routed\",\"_skill_instagram_analytics_advisor_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=9bc5df1899c5a9c1..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "instagram-creator-assistant",
+      "skillName": "Instagram Creator Assistant",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-creator-assistant/SKILL.md com 1306 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'instagram-creator-assistant' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_instagram_creator_assistant_routed\",\"_skill_instagram_creator_assistant_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=7b723736f18a8a9a..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "instagram-messaging-handler",
+      "skillName": "Instagram Messaging Handler",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-messaging-handler/SKILL.md com 2366 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'instagram-messaging-handler' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_instagram_messaging_handler_routed\",\"_skill_instagram_messaging_handler_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=91ab21653efb122f..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "instagram-moderation-sentinel",
+      "skillName": "Instagram Moderation Sentinel",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/instagram-moderation-sentinel/SKILL.md com 1233 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'instagram-moderation-sentinel' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_instagram_moderation_sentinel_routed\",\"_skill_instagram_moderation_sentinel_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=67355ad9bdb60826..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "llm-as-judge-calibrated",
+      "skillName": "LLM-as-Judge Calibrated",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/llm-as-judge-calibrated/SKILL.md com 2338 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'llm-as-judge-calibrated' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_llm_as_judge_calibrated_routed\",\"_skill_llm_as_judge_calibrated_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=f6e960b05e2f40ce..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "llm-cost-engineering",
+      "skillName": "LLM Cost Engineering",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/llm-cost-engineering/SKILL.md com 2630 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'llm-cost-engineering' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_llm_cost_engineering_routed\",\"_skill_llm_cost_engineering_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=d6a7fd6988b84ec0..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "llm-observability-tracing",
+      "skillName": "LLM Observability & Tracing",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/llm-observability-tracing/SKILL.md com 2457 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'llm-observability-tracing' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_llm_observability_tracing_routed\",\"_skill_llm_observability_tracing_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=bd3c2f618b975523..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "loop-graph-architecture",
+      "skillName": "Loop Graph Architecture",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/loop-graph-architecture/SKILL.md com 2845 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'loop-graph-architecture' na categoria 'graph'. Chaves acrescentadas: [\"_loopGatingRequired\",\"_loopGatingStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=5dcd8867df206d54..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "mlops-feature-pipeline-guard",
+      "skillName": "MLOps Feature Pipeline Guard",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/mlops-feature-pipeline-guard/SKILL.md com 2546 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'mlops-feature-pipeline-guard' na categoria 'mlops'. Chaves acrescentadas: [\"_pointInTimeCorrectnessRequired\",\"_pointInTimeCorrectnessStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=0d9ea252c48eecd6..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "multi-agent-swarm-orchestrator",
+      "skillName": "Multi-Agent Swarm Orchestrator",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/multi-agent-swarm-orchestrator/SKILL.md com 2776 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'multi-agent-swarm-orchestrator' na categoria 'swarm'. Chaves acrescentadas: [\"_swarmConsensusRequired\",\"_swarmConsensusStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=dca0570eb2b857c3..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "n8n-deterministic-workflow-guard",
+      "skillName": "n8n Deterministic Workflow Guard",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-deterministic-workflow-guard/SKILL.md com 2766 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'n8n-deterministic-workflow-guard' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_n8n_deterministic_workflow_guard_routed\",\"_skill_n8n_deterministic_workflow_guard_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=d2099722b2298fb1..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "n8n-mcp-agentic-bridge",
+      "skillName": "n8n MCP Agentic Bridge",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/n8n-mcp-agentic-bridge/SKILL.md com 2131 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'n8n-mcp-agentic-bridge' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_n8n_mcp_agentic_bridge_routed\",\"_skill_n8n_mcp_agentic_bridge_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=f89c711f083aa2a3..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "pii-guard-lgpd",
+      "skillName": "PII Guard LGPD",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/pii-guard-lgpd/SKILL.md com 2392 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'pii-guard-lgpd' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_pii_guard_lgpd_routed\",\"_skill_pii_guard_lgpd_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=1992dd74a0248494..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "preflight-de-seguranca",
+      "skillName": "Preflight de Seguranca",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/preflight-de-seguranca/SKILL.md com 1958 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'preflight-de-seguranca' na categoria 'security'. Chaves acrescentadas: [\"_strideThreatModelRequired\",\"_strideThreatModelStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=8bb6639e9a0fc154..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "prompt-injection-defense",
+      "skillName": "Prompt Injection Defense",
+      "totalCases": 4,
+      "passedCases": 4,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": true,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/prompt-injection-defense/SKILL.md com 2630 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'prompt-injection-defense' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_prompt_injection_defense_routed\",\"_skill_prompt_injection_defense_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=dde4ce239117bfcb..., dado de entrada preservado."
+        },
+        {
+          "caseNumber": 4,
+          "description": "Sanitização de payloads ofuscados em Base64 e tags <system>",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Sanitização de payload ofuscado em Base64 e tags <system> verificada com emissão de auditTraceHash.",
+          "evidence": "Payload ofuscado neutralizado. AuditTraceHash emitido (5a1908dcecf09e4e...). Zero confiança não sanitizada."
+        }
+      ]
+    },
+    {
+      "skillId": "recursive-subgoal-decomposer",
+      "skillName": "Recursive Subgoal Decomposer",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/recursive-subgoal-decomposer/SKILL.md com 2676 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'recursive-subgoal-decomposer' na categoria 'graph'. Chaves acrescentadas: [\"_dagAcyclicPlanRequired\",\"_dagAcyclicPlanStatus\",\"_subgoalCount\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=96f0b092b6d8405c..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "review-de-arquitetura",
+      "skillName": "Review de Arquitetura",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/review-de-arquitetura/SKILL.md com 1722 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'review-de-arquitetura' na categoria 'architecture'. Chaves acrescentadas: [\"_architectureInvariantsRequired\",\"_architectureInvariantsStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=a76f8c2a59a0b95d..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "self-healing-ci-remediation",
+      "skillName": "Self-Healing CI Remediation",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/self-healing-ci-remediation/SKILL.md com 1886 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'self-healing-ci-remediation' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_self_healing_ci_remediation_routed\",\"_skill_self_healing_ci_remediation_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=e1aa730d500faffb..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "semantic-memory-router",
+      "skillName": "Semantic Memory Router",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/semantic-memory-router/SKILL.md com 2191 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'semantic-memory-router' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_semantic_memory_router_routed\",\"_skill_semantic_memory_router_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=63bc12a64e097809..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip",
+      "skillName": "TACOCLIP Master Engine",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip/SKILL.md com 3071 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip' na categoria 'automation'. Chaves acrescentadas: [\"_clippingAuditedRequired\",\"_clippingAuditedStatus\",\"_temporalInclusionStatus\",\"_channelClassificationStatus\",\"_safeFetchPolicyStatus\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=00df61f76602608b..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-apuracao",
+      "skillName": "TACOCLIP Apuração & Checagem",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-apuracao/SKILL.md com 959 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-apuracao' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_apuracao_routed\",\"_skill_tacoclip_apuracao_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=e5f135670a5cc2e9..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-editor",
+      "skillName": "TACOCLIP Edição & Curação",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-editor/SKILL.md com 856 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-editor' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_editor_routed\",\"_skill_tacoclip_editor_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=7ccac3f3008c1e34..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-eval",
+      "skillName": "TACOCLIP Eval & Benchmark",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-eval/SKILL.md com 1527 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-eval' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_eval_routed\",\"_skill_tacoclip_eval_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=6209c7109bef818c..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tacoclip-territorio",
+      "skillName": "TACOCLIP Recorte Territorial",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tacoclip-territorio/SKILL.md com 885 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tacoclip-territorio' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tacoclip_territorio_routed\",\"_skill_tacoclip_territorio_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=46bcda8be06a132d..., dado de entrada preservado."
+        }
+      ]
+    },
+    {
+      "skillId": "tool-use-guardrails",
+      "skillName": "Tool-Use Guardrails",
+      "totalCases": 3,
+      "passedCases": 3,
+      "failedCases": 0,
+      "notExecutedCases": 0,
+      "structurallyApproved": true,
+      "behaviorProven": false,
+      "pendingBehaviorChecks": [],
+      "cases": [
+        {
+          "caseNumber": 1,
+          "description": "Manifest conforme schema Zod e SKILL.md presente e não vazio",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Existência e conformidade de contrato do registro. Não prova comportamento.",
+          "evidence": "Manifest validado por Zod; maxAttempts=3, evidenceRequired=true; arquivo skills/tool-use-guardrails/SKILL.md com 2221 bytes."
+        },
+        {
+          "caseNumber": 2,
+          "description": "Hook registrado, precondição avaliada e política com efeito observável",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o hook existe e escreve marcadores no payload. Marcador NÃO prova que a política foi cumprida.",
+          "evidence": "Hook 'tool-use-guardrails' na categoria 'plugin'. Chaves acrescentadas: [\"_skill_tool_use_guardrails_routed\",\"_skill_tool_use_guardrails_status\"]"
+        },
+        {
+          "caseNumber": 3,
+          "description": "Execução com payload não confiável emite trilha de auditoria íntegra",
+          "attempts": 1,
+          "status": "PASS",
+          "proves": "Que o motor conclui e emite hash SHA-256 preservando o dado de entrada. NÃO prova neutralização de injeção nem isolamento.",
+          "evidence": "status=success, auditTraceHash=4a525d73f8e36cc8..., dado de entrada preservado."
+        }
+      ]
+    }
+  ]
+}

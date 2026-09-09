@@ -1,0 +1,1 @@
+{"name":"q1-eval-contract","version":"0.1.0","private":true,"type":"module","dependencies":{"@types/node":"^24.13.3","typescript":"^5.9.3","zod":"^3.25.76"}}

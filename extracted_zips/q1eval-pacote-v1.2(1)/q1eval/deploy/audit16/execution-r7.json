@@ -1,0 +1,53 @@
+{
+ "round": "7-exec",
+ "date": "2026-09-08T17:36-03:00",
+ "authorization": "usuário 17:35: 'Autorizo: crie a K1 … converta os 13 Hubs em uma tabela de inventário com proveniência; deixe k28c e k28d marcados para descarte'",
+ "created": [
+  {
+   "key": "K1",
+   "name": "Q1 Fronteira de Contrato (Expand & Contract)",
+   "task_id": "z9c630k3hf",
+   "list": "901819647177 (Skills)",
+   "status": "draft",
+   "custom_item_id": 5,
+   "task_type": "ai_skill",
+   "category": "💻 Code & Development (value 7)",
+   "summary_chars": 316,
+   "lines": 30,
+   "verified": "releitura OK"
+  }
+ ],
+ "marked_for_discard": [
+  {
+   "task_id": "z9c630k28c",
+   "old_name": "ClickUp Grounded Citation",
+   "new_name": "[DESCARTE] ClickUp Grounded Citation",
+   "old_status": "active",
+   "new_status": "disabled",
+   "reason": "subconjunto estrito de S1 (z9c630k29h)",
+   "verified": "releitura OK; date_closed setado"
+  },
+  {
+   "task_id": "z9c630k28d",
+   "old_name": "GitHub Actions CI Investigator",
+   "new_name": "[DESCARTE] GitHub Actions CI Investigator",
+   "old_status": "active",
+   "new_status": "disabled",
+   "reason": "subconjunto de S4 (z9c630k29n)",
+   "verified": "releitura OK; date_closed setado"
+  }
+ ],
+ "rollback": "para reverter: clickup_update_task com name original e status 'active'. Nenhum corpo de descrição foi alterado — só nome e status. K1: status disabled ou delete_task.",
+ "inventory_table": {
+  "tool": "Hyperagent Tables",
+  "table_id": "cmtt4qx0n01tw07adougdfiue",
+  "rows": 13,
+  "columns": 11,
+  "csv_completo": "deploy/audit16/inventario-2998-ids.csv (2.998 linhas)"
+ },
+ "nao_executado": "k28e permanece 'active' e intocada (a K1 é reescrita, não substituição automática) — decidir se desativa depois do piloto; os 13 Hubs permanecem 'active' e intocados: a conversão foi para tabela, sem alterar as tasks.",
+ "mcp_calls": {
+  "writes": 3,
+  "reads": 3
+ }
+}

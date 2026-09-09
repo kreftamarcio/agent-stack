@@ -1,0 +1,30 @@
+{
+  "appliedAt": "2026-09-08T13:45:00-03:00 a 13:55:00-03:00",
+  "authorization": "usuário, 13:39 UTC-3: 'lhe dou autorização como administrador para implementar o que você auditou e verificou'",
+  "action": "clickup_update_task status=disabled (reversível: status=active restaura)",
+  "basis": "auditoria local dos 55 SKILL.md (subagente, 2026-09-08) + leitura direta dos 2 primeiros: INAPLICÁVEL no Brain (dependem de CLI/runtime/multi-modelo/subagentes)",
+  "disabled": [
+    {"id": "z9c630jzbt", "name": "Cross Model Consensus Judge", "verified": true},
+    {"id": "z9c630jzcx", "name": "Self Healing CI Remediation", "verified": true},
+    {"id": "z9c630jzbm", "name": "Anti-Hallucination Provider Playbook", "verified": false},
+    {"id": "z9c630jzbp", "name": "ClickUp Brain Dev Suite", "verified": false},
+    {"id": "z9c630jzbv", "name": "Deterministic Self Healing Loop", "verified": false},
+    {"id": "z9c630jzbu", "name": "Distributed Saga Resilience", "verified": false},
+    {"id": "z9c630jzc3", "name": "Frontier Agent Operating Principles", "verified": false},
+    {"id": "z9c630jzch", "name": "MLOps Feature Pipeline Guard", "verified": false},
+    {"id": "z9c630jzck", "name": "N8N Deterministic Workflow Guard", "verified": false},
+    {"id": "z9c630jzcw", "name": "Semantic Memory Router", "verified": false},
+    {"id": "z9c630jzbe", "name": "Agentic Coding Workflow", "verified": false},
+    {"id": "z9c630jzbn", "name": "Brain Ensemble Maximizer", "verified": false},
+    {"id": "z9c630jzbr", "name": "DAG Orchestrator Loop Gating", "verified": false},
+    {"id": "z9c630jzbw", "name": "Distributed Rate Mesh", "verified": false},
+    {"id": "z9c630jzc2", "name": "Formal Verification State Guard", "verified": false},
+    {"id": "z9c630jzcd", "name": "LLM as Judge Calibrated", "verified": false},
+    {"id": "z9c630jzcj", "name": "Multi Agent Swarm Orchestrator", "verified": false},
+    {"id": "z9c630jzcm", "name": "N8N MCP Agentic Bridge", "verified": false}
+  ],
+  "kept_active_on_purpose": "módulos das famílias 1/2/4/5 duplicados por S1–S4 (anti-hallucination-*, tool-use-guardrails, prompt-injection-defense, code-review-estrito, extracao-e-auditoria etc.) — mantidos para o piloto (braço B) e para não regredir antes de medir",
+  "out_of_scope": "TACOCLIP (5) e Instagram (5): não tocados",
+  "rollback": "para cada id: clickup_update_task status=active",
+  "verification": "clickup_filter_tasks list 901819647177 include_closed=true → conferir status; ver deploy/stack-fixes/verification-disabled.json"
+}
