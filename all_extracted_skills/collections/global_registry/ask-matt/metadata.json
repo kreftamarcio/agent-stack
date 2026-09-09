@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ask-matt",
+  "name": "ask-matt",
+  "slug": "ask-matt",
+  "full_slug": "global_registry__ask-matt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2117_4b3d63046c7a_ask-matt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2117_4b3d63046c7a_ask-matt/SKILL.md",
+  "size_bytes": 1259,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

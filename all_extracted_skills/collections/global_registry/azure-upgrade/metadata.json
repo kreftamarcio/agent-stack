@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-upgrade",
+  "name": "azure-upgrade",
+  "slug": "azure-upgrade",
+  "full_slug": "global_registry__azure-upgrade",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 50.56,
+  "description": "Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK dependencies in source code. WHEN: upgrade Consumption to Flex Consumption, upgrade Azure Functions plan, change hosting plan, func",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3658_906e4c14b775_azure-upgrade/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3658_906e4c14b775_azure-upgrade/SKILL.md",
+  "size_bytes": 6191,
+  "word_count": 771,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:exa-search",
+  "name": "exa-search",
+  "slug": "exa-search",
+  "full_slug": "global_registry__exa-search",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.99,
+  "description": "Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddings-based search, finding similar content, or searching by category (company, people, research papers, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3602_d4f712f5a809_exa-search/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3602_d4f712f5a809_exa-search/SKILL.md",
+  "size_bytes": 1516,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

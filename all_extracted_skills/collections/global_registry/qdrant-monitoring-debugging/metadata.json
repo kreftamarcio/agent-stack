@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-monitoring-debugging",
+  "name": "qdrant-monitoring-debugging",
+  "slug": "qdrant-monitoring-debugging",
+  "full_slug": "global_registry__qdrant-monitoring-debugging",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.96,
+  "description": "Diagnoses Qdrant production issues using metrics and observability tools. Use when someone reports 'optimizer stuck', 'indexing too slow', 'memory too high', 'OOM crash', 'queries are slow', 'latency spike', or 'search w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1262_ff93627d8038_qdrant-monitoring-debugging/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1262_ff93627d8038_qdrant-monitoring-debugging/SKILL.md",
+  "size_bytes": 3503,
+  "word_count": 439,
+  "has_frontmatter": true,
+  "tags": []
+}

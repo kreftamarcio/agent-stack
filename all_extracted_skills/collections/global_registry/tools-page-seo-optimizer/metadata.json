@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tools-page-seo-optimizer",
+  "name": "tools-page-seo-optimizer",
+  "slug": "tools-page-seo-optimizer",
+  "full_slug": "global_registry__tools-page-seo-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.5,
+  "description": "Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content, unique meta tags, heading hierarchy, internal linking, URL slugs, E-E-A-T, content registry pattern fo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1887_89886904d0f5_tools-page-seo-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1887_89886904d0f5_tools-page-seo-optimizer/SKILL.md",
+  "size_bytes": 1774,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

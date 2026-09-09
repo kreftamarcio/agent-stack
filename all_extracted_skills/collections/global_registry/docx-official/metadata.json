@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:docx-official",
+  "name": "docx-official",
+  "slug": "docx-official",
+  "full_slug": "global_registry__docx-official",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 17.21,
+  "description": "A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and work",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4117_5f6fc0d7b78b_docx-official/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4117_5f6fc0d7b78b_docx-official/SKILL.md",
+  "size_bytes": 1744,
+  "word_count": 197,
+  "has_frontmatter": true,
+  "tags": []
+}

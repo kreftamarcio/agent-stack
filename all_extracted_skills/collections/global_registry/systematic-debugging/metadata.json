@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:systematic-debugging",
+  "name": "systematic-debugging",
+  "slug": "systematic-debugging",
+  "full_slug": "global_registry__systematic-debugging",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7003_52d07909c318_systematic-debugging/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7003_52d07909c318_systematic-debugging/SKILL.md",
+  "size_bytes": 1498,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:api-security-testing",
+  "name": "api-security-testing",
+  "slug": "api-security-testing",
+  "full_slug": "global_registry__api-security-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.6,
+  "description": "API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7539_1ebd98d9b89f_api-security-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7539_1ebd98d9b89f_api-security-testing/SKILL.md",
+  "size_bytes": 1564,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

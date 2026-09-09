@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:telegram-mini-app",
+  "name": "telegram-mini-app",
+  "slug": "telegram-mini-app",
+  "full_slug": "global_registry__telegram-mini-app",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.35,
+  "description": "Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the TON ecosystem, Telegram Web App API, payments, user authentication, and building viral mini apps tha",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1897_58c4ca5b1d87_telegram-mini-app/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1897_58c4ca5b1d87_telegram-mini-app/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

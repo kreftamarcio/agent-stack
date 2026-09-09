@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:post-purchase-upsell-flow",
+  "name": "post-purchase-upsell-flow",
+  "slug": "post-purchase-upsell-flow",
+  "full_slug": "global_registry__post-purchase-upsell-flow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.15,
+  "description": "Design and implement one-click post-purchase upsells and downsells that raise average order value without hurting the main conversion rate. Use when asked to increase AOV, add an upsell, cross-sell or downsell after chec",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1929_116478426882_post-purchase-upsell-flow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1929_116478426882_post-purchase-upsell-flow/SKILL.md",
+  "size_bytes": 8279,
+  "word_count": 1350,
+  "has_frontmatter": true,
+  "tags": []
+}

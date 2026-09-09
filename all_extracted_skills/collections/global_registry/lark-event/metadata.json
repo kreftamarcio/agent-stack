@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-event",
+  "name": "lark-event",
+  "slug": "lark-event",
+  "full_slug": "global_registry__lark-event",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.54,
+  "description": "Lark/Feishu real-time event listening / subscribing / consuming: stream events as NDJSON via `lark-cli event consume <EventKey>` (covers IM messages/reactions/chat changes, Approval status changes, Task updates, VC meeti",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0262_8f5e2c263348_lark-event/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0262_8f5e2c263348_lark-event/SKILL.md",
+  "size_bytes": 11475,
+  "word_count": 1551,
+  "has_frontmatter": true,
+  "tags": []
+}

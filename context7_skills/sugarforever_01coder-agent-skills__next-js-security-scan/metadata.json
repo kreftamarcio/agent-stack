@@ -1,0 +1,15 @@
+{
+  "name": "next.js security scan",
+  "description": "Comprehensive security vulnerability scanner for Next.js and TypeScript/JavaScript projects. Detects OWASP Top 10 vulnerabilities, XSS, injection flaws, authentication issues, hardcoded secrets, and Next.js-specific security problems. Audits dependencies for known CVEs and generates actionable security reports.",
+  "url": "https://raw.githubusercontent.com/sugarforever/01coder-agent-skills/refs/heads/main/skills/nextjs-security-scan/SKILL.md",
+  "project": "/sugarforever/01coder-agent-skills",
+  "verified": false,
+  "versionCommitSha": "d957e45",
+  "benchmarkScore": 97,
+  "installCount": 119,
+  "relevance": 325.3529052734375,
+  "trustScore": 8.6,
+  "matched_queries": [
+    "next.js"
+  ]
+}

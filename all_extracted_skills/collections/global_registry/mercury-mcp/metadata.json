@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mercury-mcp",
+  "name": "mercury-mcp",
+  "slug": "mercury-mcp",
+  "full_slug": "global_registry__mercury-mcp",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Cheatsheet for the Mercury (proton) MCP tools. Use when connected to the Mercury MCP server to look up which mercury_* tool to call for messaging teammates, threads, tasks, automations, or admin team-graph edits.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2679_268edc094f03_mercury-mcp/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2679_268edc094f03_mercury-mcp/SKILL.md",
+  "size_bytes": 1504,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

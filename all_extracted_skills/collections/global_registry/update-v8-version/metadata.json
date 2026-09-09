@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:update-v8-version",
+  "name": "update-v8-version",
+  "slug": "update-v8-version",
+  "full_slug": "global_registry__update-v8-version",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.48,
+  "description": "Update Codex's pinned `v8` / `rusty_v8` versions, validate the release-candidate path, and investigate failed V8 canary or artifact builds. Use when asked to bump V8, update `rusty_v8` artifacts, prepare or validate a V8",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0113_665008bddc26_update-v8-version/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0113_665008bddc26_update-v8-version/SKILL.md",
+  "size_bytes": 3378,
+  "word_count": 468,
+  "has_frontmatter": true,
+  "tags": []
+}

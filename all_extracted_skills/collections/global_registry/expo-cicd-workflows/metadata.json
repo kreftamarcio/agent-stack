@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-cicd-workflows",
+  "name": "expo-cicd-workflows",
+  "slug": "expo-cicd-workflows",
+  "full_slug": "global_registry__expo-cicd-workflows",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.94,
+  "description": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4456_a8e2002128a0_expo-cicd-workflows/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4456_a8e2002128a0_expo-cicd-workflows/SKILL.md",
+  "size_bytes": 1792,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

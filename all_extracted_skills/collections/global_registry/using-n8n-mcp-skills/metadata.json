@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:using-n8n-mcp-skills",
+  "name": "using-n8n-mcp-skills",
+  "slug": "using-n8n-mcp-skills",
+  "full_slug": "global_registry__using-n8n-mcp-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7145_a53c31fb2720_using-n8n-mcp-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7145_a53c31fb2720_using-n8n-mcp-skills/SKILL.md",
+  "size_bytes": 1580,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

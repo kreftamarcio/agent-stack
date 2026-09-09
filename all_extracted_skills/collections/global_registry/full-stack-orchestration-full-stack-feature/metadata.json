@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:full-stack-orchestration-full-stack-feature",
+  "name": "full-stack-orchestration-full-stack-feature",
+  "slug": "full-stack-orchestration-full-stack-feature",
+  "full_slug": "global_registry__full-stack-orchestration-full-stack-feature",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when working with full stack orchestration full stack feature",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6003_d12dcec172d8_full-stack-orchestration-full-stack-feature/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6003_d12dcec172d8_full-stack-orchestration-full-stack-feature/SKILL.md",
+  "size_bytes": 1555,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

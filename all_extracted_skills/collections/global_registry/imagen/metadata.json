@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:imagen",
+  "name": "imagen",
+  "slug": "imagen",
+  "full_slug": "global_registry__imagen",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.01,
+  "description": "AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design assets.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3385_b6b14594d9b1_imagen/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3385_b6b14594d9b1_imagen/SKILL.md",
+  "size_bytes": 1346,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:embedding-strategies",
+  "name": "embedding-strategies",
+  "slug": "embedding-strategies",
+  "full_slug": "global_registry__embedding-strategies",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Guide to selecting and optimizing embedding models for vector search applications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5852_4df7d35862d0_embedding-strategies/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5852_4df7d35862d0_embedding-strategies/SKILL.md",
+  "size_bytes": 1451,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

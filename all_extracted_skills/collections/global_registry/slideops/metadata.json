@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:slideops",
+  "name": "slideops",
+  "slug": "slideops",
+  "full_slug": "global_registry__slideops",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lines, and hash; a stdlib check reports CURRENT, MOVED, or CHANGED.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2940_3e74fedd2e73_slideops/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2940_3e74fedd2e73_slideops/SKILL.md",
+  "size_bytes": 1429,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

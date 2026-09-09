@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:time-ledger",
+  "name": "time-ledger",
+  "slug": "time-ledger",
+  "full_slug": "global_registry__time-ledger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion database \\u2014 asking instead of guessing when unsure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7066_4c2384f2f667_time-ledger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7066_4c2384f2f667_time-ledger/SKILL.md",
+  "size_bytes": 1562,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "git",
+  "description": "Git workflow conventions for Video.js 10. Commit messages, PR descriptions, branch naming, and scope inference. Triggers: \"commit\", \"push\", \"create PR\", \"conventional commit\", \"branch name\", \"open pull request\".",
+  "url": "https://raw.githubusercontent.com/videojs/v10/refs/heads/main/.claude/skills/git/SKILL.md",
+  "project": "/videojs/v10",
+  "verified": true,
+  "versionCommitSha": "8015c30",
+  "benchmarkScore": 72,
+  "installCount": 12,
+  "relevance": 63.67582702636719,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "git"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 989
+}

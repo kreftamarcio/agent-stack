@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:schema",
+  "name": "schema",
+  "slug": "schema",
+  "full_slug": "global_registry__schema",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.17,
+  "description": "When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions \"schema markup,\" \"structured data,\" \"JSON-LD,\" \"rich snippets,\" \"schema.org,\" \"FAQ schema,\" \"p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0223_09f88f9447a1_schema/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0223_09f88f9447a1_schema/SKILL.md",
+  "size_bytes": 5248,
+  "word_count": 765,
+  "has_frontmatter": true,
+  "tags": []
+}

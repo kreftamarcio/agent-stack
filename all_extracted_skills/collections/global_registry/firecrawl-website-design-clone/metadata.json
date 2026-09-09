@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-website-design-clone",
+  "name": "firecrawl-website-design-clone",
+  "slug": "firecrawl-website-design-clone",
+  "full_slug": "global_registry__firecrawl-website-design-clone",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.54,
+  "description": "Firecrawl API key for hosted Firecrawl requests when the workflow runs through the CLI or API.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1881_f4885b491af0_firecrawl-website-design-clone/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1881_f4885b491af0_firecrawl-website-design-clone/SKILL.md",
+  "size_bytes": 7669,
+  "word_count": 1087,
+  "has_frontmatter": true,
+  "tags": []
+}

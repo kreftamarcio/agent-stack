@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:caveman-help",
+  "name": "caveman-help",
+  "slug": "caveman-help",
+  "full_slug": "top500_curated__caveman-help",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/297_caveman-help/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/297_caveman-help/SKILL.md",
+  "size_bytes": 2205,
+  "word_count": 309,
+  "has_frontmatter": true,
+  "tags": []
+}

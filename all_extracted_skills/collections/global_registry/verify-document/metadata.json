@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:verify-document",
+  "name": "verify-document",
+  "slug": "verify-document",
+  "full_slug": "global_registry__verify-document",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 13.79,
+  "description": "Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank statement, ID document, contract, or any document where authent",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7469_e9874829c02b_verify-document/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7469_e9874829c02b_verify-document/SKILL.md",
+  "size_bytes": 1699,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-sliding-time-window",
+  "name": "qdrant-sliding-time-window",
+  "slug": "qdrant-sliding-time-window",
+  "full_slug": "global_registry__qdrant-sliding-time-window",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.85,
+  "description": "Guides sliding time window scaling in Qdrant. Use when someone asks 'only recent data matters', 'how to expire old vectors', 'time-based data rotation', 'delete old data efficiently', 'social media feed search', 'news se",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1048_c0ed29ca26e5_qdrant-sliding-time-window/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1048_c0ed29ca26e5_qdrant-sliding-time-window/SKILL.md",
+  "size_bytes": 4476,
+  "word_count": 573,
+  "has_frontmatter": true,
+  "tags": []
+}

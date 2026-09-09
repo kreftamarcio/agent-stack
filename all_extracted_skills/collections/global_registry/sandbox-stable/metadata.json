@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sandbox-stable",
+  "name": "sandbox-stable",
+  "slug": "sandbox-stable",
+  "full_slug": "global_registry__sandbox-stable",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.41,
+  "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1402_9780557265f3_sandbox-stable/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1402_9780557265f3_sandbox-stable/SKILL.md",
+  "size_bytes": 8834,
+  "word_count": 869,
+  "has_frontmatter": true,
+  "tags": []
+}

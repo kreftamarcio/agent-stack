@@ -1,0 +1,17 @@
+{
+  "name": "react-19",
+  "description": "React 19 patterns with React Compiler. Trigger: When writing React components - no useMemo/useCallback needed.",
+  "url": "https://raw.githubusercontent.com/ahliweb/awcms/refs/heads/main/awcms/.agents/skills/react-19/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "41b2bcd",
+  "benchmarkScore": 90,
+  "installCount": 77,
+  "project": "/ahliweb/awcms",
+  "relevance": 52.35026931762695,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 793
+}

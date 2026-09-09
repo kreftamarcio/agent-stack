@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:writing-hookify-rules",
+  "name": "writing-hookify-rules",
+  "slug": "writing-hookify-rules",
+  "full_slug": "global_registry__writing-hookify-rules",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.7,
+  "description": "This skill should be used when the user asks to \"create a hookify rule\", \"write a hook rule\", \"configure hookify\", \"add a hookify rule\", or needs guidance on hookify rule syntax and patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1345_a8e23d95b1c9_writing-hookify-rules/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1345_a8e23d95b1c9_writing-hookify-rules/SKILL.md",
+  "size_bytes": 8423,
+  "word_count": 1146,
+  "has_frontmatter": true,
+  "tags": []
+}

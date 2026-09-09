@@ -1,0 +1,17 @@
+{
+  "name": "git-commit",
+  "description": "遵循 Angular 规范生成 git commit 消息。在用户请求创建 commit、写 commit message 或暂存并提交时使用。典型场景：改完代码要提交前、或要求按 Angular 规范写 message 时。",
+  "url": "https://raw.githubusercontent.com/qiniu/go-sdk/refs/heads/master/.agents/skills/git-commit/SKILL.md",
+  "project": "/qiniu/go-sdk",
+  "verified": true,
+  "versionCommitSha": "1b86253",
+  "benchmarkScore": 96,
+  "installCount": 3,
+  "relevance": 56.695533752441406,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "git"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 4480
+}

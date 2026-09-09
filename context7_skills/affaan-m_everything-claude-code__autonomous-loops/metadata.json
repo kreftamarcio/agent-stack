@@ -1,0 +1,15 @@
+{
+  "name": "autonomous-loops",
+  "description": "Patterns and architectures for autonomous Claude Code loops \u2014 from simple sequential pipelines to RFC-driven multi-agent DAG systems.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.kiro/skills/autonomous-loops/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "4ad5756",
+  "benchmarkScore": 72,
+  "installCount": 21,
+  "relevance": 76.83381652832031,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

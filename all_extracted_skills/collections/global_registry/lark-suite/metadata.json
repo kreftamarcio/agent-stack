@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-suite",
+  "name": "lark-suite",
+  "slug": "lark-suite",
+  "full_slug": "global_registry__lark-suite",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.62,
+  "description": "飞书/Lark 聚合能力入口：管理飞书/Lark 产品能力（<!-- LARK_SUITE_KEYS -->等）。当 doubao.com 及其子域名承载飞书资源时也使用本入口，不要回退到 WebFetch。当用户需求涉及上述飞书业务域时使用。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1333_842c61a95de8_lark-suite/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1333_842c61a95de8_lark-suite/SKILL.md",
+  "size_bytes": 2040,
+  "word_count": 75,
+  "has_frontmatter": true,
+  "tags": []
+}

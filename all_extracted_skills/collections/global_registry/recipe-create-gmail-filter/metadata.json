@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-gmail-filter",
+  "name": "recipe-create-gmail-filter",
+  "slug": "recipe-create-gmail-filter",
+  "full_slug": "global_registry__recipe-create-gmail-filter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.85,
+  "description": "Create a Gmail filter to automatically label, star, or categorize incoming messages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1282_e9bc4a869535_recipe-create-gmail-filter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1282_e9bc4a869535_recipe-create-gmail-filter/SKILL.md",
+  "size_bytes": 1038,
+  "word_count": 128,
+  "has_frontmatter": true,
+  "tags": []
+}

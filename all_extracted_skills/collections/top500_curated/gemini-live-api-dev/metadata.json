@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gemini-live-api-dev",
+  "name": "gemini-live-api-dev",
+  "slug": "gemini-live-api-dev",
+  "full_slug": "top500_curated__gemini-live-api-dev",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.15,
+  "description": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API. Covers WebSocket-based audio/video/text streaming, voice activity detection (VAD), native audio features, function ca",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/385_gemini-live-api-dev/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/385_gemini-live-api-dev/SKILL.md",
+  "size_bytes": 16960,
+  "word_count": 1850,
+  "has_frontmatter": true,
+  "tags": []
+}

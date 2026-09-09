@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:terraform-infrastructure",
+  "name": "terraform-infrastructure",
+  "slug": "terraform-infrastructure",
+  "full_slug": "global_registry__terraform-infrastructure",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.38,
+  "description": "Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing infrastructure at scale.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7619_5d49ffba7d87_terraform-infrastructure/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7619_5d49ffba7d87_terraform-infrastructure/SKILL.md",
+  "size_bytes": 1580,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

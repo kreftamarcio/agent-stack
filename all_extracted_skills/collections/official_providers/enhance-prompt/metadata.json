@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:enhance-prompt",
+  "name": "enhance-prompt",
+  "slug": "enhance-prompt",
+  "full_slug": "official_providers__enhance-prompt",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 87.55,
+  "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/stitch-skills/enhance-prompt_788b67689149/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/stitch-skills/enhance-prompt_788b67689149/SKILL.md",
+  "size_bytes": 6640,
+  "word_count": 1006,
+  "has_frontmatter": true,
+  "tags": []
+}

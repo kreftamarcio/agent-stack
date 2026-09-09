@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-documentation-code-explain",
+  "name": "code-documentation-code-explain",
+  "slug": "code-documentation-code-explain",
+  "full_slug": "global_registry__code-documentation-code-explain",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 12.48,
+  "description": "You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns. Transform difficult concepts into understandable explanations for developers",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8028_84a58fbbbf5b_code-documentation-code-explain/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8028_84a58fbbbf5b_code-documentation-code-explain/SKILL.md",
+  "size_bytes": 1787,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

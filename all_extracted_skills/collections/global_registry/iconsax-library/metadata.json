@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:iconsax-library",
+  "name": "iconsax-library",
+  "slug": "iconsax-library",
+  "full_slug": "global_registry__iconsax-library",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.9,
+  "description": "Extensive icon library and AI-driven icon generation skill for premium UI/UX design.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7839_48d2fd844a3b_iconsax-library/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7839_48d2fd844a3b_iconsax-library/SKILL.md",
+  "size_bytes": 1424,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

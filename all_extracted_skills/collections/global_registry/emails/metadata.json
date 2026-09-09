@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:emails",
+  "name": "emails",
+  "slug": "emails",
+  "full_slug": "global_registry__emails",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.22,
+  "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"email sequence,\" \"drip campaign,\" \"nurture sequence,\" \"onboar",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0214_6cdd2df45e83_emails/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0214_6cdd2df45e83_emails/SKILL.md",
+  "size_bytes": 8562,
+  "word_count": 1239,
+  "has_frontmatter": true,
+  "tags": []
+}

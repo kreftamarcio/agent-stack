@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-dependency-injection",
+  "name": "golang-dependency-injection",
+  "slug": "golang-dependency-injection",
+  "full_slug": "global_registry__golang-dependency-injection",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Comprehensive guide for dependency injection (DI) in Golang. Covers why DI matters (testability, loose coupling, separation of concerns, lifecycle management), manual constructor injection, and DI library comparison (goo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1063_62d2c7ae2ecc_golang-dependency-injection/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1063_62d2c7ae2ecc_golang-dependency-injection/SKILL.md",
+  "size_bytes": 13045,
+  "word_count": 1763,
+  "has_frontmatter": true,
+  "tags": []
+}

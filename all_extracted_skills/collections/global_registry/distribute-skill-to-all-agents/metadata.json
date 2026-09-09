@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:distribute-skill-to-all-agents",
+  "name": "distribute-skill-to-all-agents",
+  "slug": "distribute-skill-to-all-agents",
+  "full_slug": "global_registry__distribute-skill-to-all-agents",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Distribute a skill across configured agent skill folders while respecting local symlink layouts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2428_b7db9fe381f0_distribute-skill-to-all-agents/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2428_b7db9fe381f0_distribute-skill-to-all-agents/SKILL.md",
+  "size_bytes": 1401,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

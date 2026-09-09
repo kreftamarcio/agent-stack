@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:prototype",
+  "name": "prototype",
+  "slug": "prototype",
+  "full_slug": "top500_curated__prototype",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.84,
+  "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does n",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/367_prototype/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/367_prototype/SKILL.md",
+  "size_bytes": 7488,
+  "word_count": 1220,
+  "has_frontmatter": true,
+  "tags": []
+}

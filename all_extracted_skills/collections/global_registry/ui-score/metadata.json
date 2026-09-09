@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-score",
+  "name": "ui-score",
+  "slug": "ui-score",
+  "full_slug": "global_registry__ui-score",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Score a UI file's design quality 0-100 against StyleSeed's design language \\u2014 per-category breakdown, the worst offenders, and a prioritized fix list. A quantified version of /ss-review.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7110_232b7183dcb5_ui-score/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7110_232b7183dcb5_ui-score/SKILL.md",
+  "size_bytes": 1608,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

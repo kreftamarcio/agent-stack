@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:canvas-design",
+  "name": "canvas-design",
+  "slug": "canvas-design",
+  "full_slug": "official_providers__canvas-design",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 91.34,
+  "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/skills/canvas-design_805a7502a315/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/skills/canvas-design_805a7502a315/SKILL.md",
+  "size_bytes": 11940,
+  "word_count": 1749,
+  "has_frontmatter": true,
+  "tags": []
+}

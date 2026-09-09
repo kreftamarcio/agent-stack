@@ -1,0 +1,15 @@
+{
+  "name": "python-testing",
+  "description": "Python testing best practices using pytest including fixtures, parametrization, mocking, coverage analysis, async testing, and test organization. Use when writing or improving Python tests.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.kiro/skills/python-testing/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "866d9eb",
+  "benchmarkScore": 87,
+  "installCount": 57,
+  "relevance": 53.11971664428711,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "python"
+  ]
+}

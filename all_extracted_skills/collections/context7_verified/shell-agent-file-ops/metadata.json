@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:shell-agent-file-ops",
+  "name": "shell-agent-file-ops",
+  "slug": "shell-agent-file-ops",
+  "full_slug": "context7_verified__shell-agent-file-ops",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Leverage shell_agent for autonomous file creation and modification with automatic tool selection and error recovery",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/hkuds_openspace__shell-agent-file-ops/SKILL.md",
+  "relative_path": "context7_skills/hkuds_openspace__shell-agent-file-ops/SKILL.md",
+  "size_bytes": 841,
+  "word_count": 102,
+  "has_frontmatter": true,
+  "tags": []
+}

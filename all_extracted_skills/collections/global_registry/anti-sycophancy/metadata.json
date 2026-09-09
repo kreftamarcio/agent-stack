@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:anti-sycophancy",
+  "name": "anti-sycophancy",
+  "slug": "anti-sycophancy",
+  "full_slug": "global_registry__anti-sycophancy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.03,
+  "description": "Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3594_6cd6f636ef85_anti-sycophancy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3594_6cd6f636ef85_anti-sycophancy/SKILL.md",
+  "size_bytes": 1316,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

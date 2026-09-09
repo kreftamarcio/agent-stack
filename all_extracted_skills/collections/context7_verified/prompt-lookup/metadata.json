@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:prompt-lookup",
+  "name": "prompt-lookup",
+  "slug": "prompt-lookup",
+  "full_slug": "context7_verified__prompt-lookup",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Activates when the user asks about AI prompts, needs prompt templates, wants to search for prompts, or mentions prompts.chat. Use for discovering, retrieving, and improving prompts.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/f_awesome-chatgpt-prompts__prompt-lookup/SKILL.md",
+  "relative_path": "context7_skills/f_awesome-chatgpt-prompts__prompt-lookup/SKILL.md",
+  "size_bytes": 969,
+  "word_count": 124,
+  "has_frontmatter": true,
+  "tags": []
+}

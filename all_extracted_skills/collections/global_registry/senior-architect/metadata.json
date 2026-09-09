@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:senior-architect",
+  "name": "senior-architect",
+  "slug": "senior-architect",
+  "full_slug": "global_registry__senior-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 19.77,
+  "description": "Complete toolkit for senior architect with modern tools and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3909_4a592f06bb4c_senior-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3909_4a592f06bb4c_senior-architect/SKILL.md",
+  "size_bytes": 1405,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

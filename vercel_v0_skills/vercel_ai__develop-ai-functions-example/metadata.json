@@ -1,0 +1,15 @@
+{
+  "name": "develop-ai-functions-example",
+  "description": "Develop examples for AI SDK functions. Use when creating, running, or modifying examples under examples/ai-functions/src to validate provider support, demonstrate features, or create test fixtures.",
+  "url": "https://raw.githubusercontent.com/vercel/ai/refs/heads/main/skills/develop-ai-functions-example/SKILL.md",
+  "project": "/vercel/ai",
+  "verified": true,
+  "versionCommitSha": "fd133e0",
+  "benchmarkScore": 82,
+  "installCount": 5,
+  "relevance": 85.83610534667969,
+  "trustScore": 10,
+  "matched_queries": [
+    "ai-sdk"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-authz",
+  "name": "convex-authz",
+  "slug": "convex-authz",
+  "full_slug": "global_registry__convex-authz",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.25,
+  "description": "Audit and harden a Convex app's authorization: identity-from-arg impersonation, missing per-document ownership checks, public queries leaking data by a client-supplied id, and writes into a parent/container the caller do",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2037_758a24053c5b_convex-authz/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2037_758a24053c5b_convex-authz/SKILL.md",
+  "size_bytes": 9239,
+  "word_count": 1282,
+  "has_frontmatter": true,
+  "tags": []
+}

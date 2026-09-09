@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:loki-mode",
+  "name": "loki-mode",
+  "slug": "loki-mode",
+  "full_slug": "global_registry__loki-mode",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.83,
+  "description": "Version 2.35.0 | PRD to Production | Zero Human Intervention > Research-enhanced: OpenAI SDK, DeepMind, Anthropic, AWS Bedrock, Agent SDK, HN Production (2025)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1520_dd881b82c928_loki-mode/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1520_dd881b82c928_loki-mode/SKILL.md",
+  "size_bytes": 1383,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

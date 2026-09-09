@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-tool-builder",
+  "name": "agent-tool-builder",
+  "slug": "agent-tool-builder",
+  "full_slug": "global_registry__agent-tool-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.15,
+  "description": "Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tokens than necessary. This skill covers to",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4546_bc5409e1f6c7_agent-tool-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4546_bc5409e1f6c7_agent-tool-builder/SKILL.md",
+  "size_bytes": 1767,
+  "word_count": 195,
+  "has_frontmatter": true,
+  "tags": []
+}

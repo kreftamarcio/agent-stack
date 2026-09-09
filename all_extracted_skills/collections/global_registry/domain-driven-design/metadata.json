@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:domain-driven-design",
+  "name": "domain-driven-design",
+  "slug": "domain-driven-design",
+  "full_slug": "global_registry__domain-driven-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.76,
+  "description": "Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4625_f9f4b18623bb_domain-driven-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4625_f9f4b18623bb_domain-driven-design/SKILL.md",
+  "size_bytes": 1512,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

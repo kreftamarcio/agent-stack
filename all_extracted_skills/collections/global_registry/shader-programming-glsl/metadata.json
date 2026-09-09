@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:shader-programming-glsl",
+  "name": "shader-programming-glsl",
+  "slug": "shader-programming-glsl",
+  "full_slug": "global_registry__shader-programming-glsl",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.75,
+  "description": "Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms, and common effects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7484_b25e2b729830_shader-programming-glsl/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7484_b25e2b729830_shader-programming-glsl/SKILL.md",
+  "size_bytes": 1552,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

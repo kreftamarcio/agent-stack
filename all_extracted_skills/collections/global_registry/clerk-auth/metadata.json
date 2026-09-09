@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:clerk-auth",
+  "name": "clerk-auth",
+  "slug": "clerk-auth",
+  "full_slug": "global_registry__clerk-auth",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.05,
+  "description": "Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1955_41481890afb5_clerk-auth/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1955_41481890afb5_clerk-auth/SKILL.md",
+  "size_bytes": 1262,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

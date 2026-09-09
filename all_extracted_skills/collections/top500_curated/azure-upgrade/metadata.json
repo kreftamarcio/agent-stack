@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-upgrade",
+  "name": "azure-upgrade",
+  "slug": "azure-upgrade",
+  "full_slug": "top500_curated__azure-upgrade",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.45,
+  "description": "Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK dependencies in source code. WHEN: upgrade Consumption to Flex Consumption, upgrade Azure Functions plan, change hosting plan, func",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/440_azure-upgrade/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/440_azure-upgrade/SKILL.md",
+  "size_bytes": 6191,
+  "word_count": 771,
+  "has_frontmatter": true,
+  "tags": []
+}

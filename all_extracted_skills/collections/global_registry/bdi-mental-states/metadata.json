@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bdi-mental-states",
+  "name": "bdi-mental-states",
+  "slug": "bdi-mental-states",
+  "full_slug": "global_registry__bdi-mental-states",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "This skill should be used when the user asks to \\\"model agent mental states\\\", \\\"implement BDI architecture\\\", \\\"create belief-desire-intention models\\\", \\\"transform RDF to beliefs\\\", \\\"build cognitive agent\\\", or mentio",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5423_beb019eac1f8_bdi-mental-states/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5423_beb019eac1f8_bdi-mental-states/SKILL.md",
+  "size_bytes": 1851,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

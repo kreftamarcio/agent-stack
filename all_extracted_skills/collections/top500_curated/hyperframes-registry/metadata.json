@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:hyperframes-registry",
+  "name": "hyperframes-registry",
+  "slug": "hyperframes-registry",
+  "full_slug": "top500_curated__hyperframes-registry",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.61,
+  "description": "Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every block matching a tag, wiring an installed it",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/130_hyperframes-registry/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/130_hyperframes-registry/SKILL.md",
+  "size_bytes": 9211,
+  "word_count": 1325,
+  "has_frontmatter": true,
+  "tags": []
+}

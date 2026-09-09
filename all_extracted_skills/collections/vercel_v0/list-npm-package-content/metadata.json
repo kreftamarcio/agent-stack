@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:list-npm-package-content",
+  "name": "list-npm-package-content",
+  "slug": "list-npm-package-content",
+  "full_slug": "vercel_v0__list-npm-package-content",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "List the contents of an npm package tarball before publishing. Use when the user wants to see what files are included in an npm bundle, verify package contents, or debug npm publish issues.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/list-npm-package-content/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/list-npm-package-content/SKILL.md",
+  "size_bytes": 1054,
+  "word_count": 152,
+  "has_frontmatter": true,
+  "tags": []
+}

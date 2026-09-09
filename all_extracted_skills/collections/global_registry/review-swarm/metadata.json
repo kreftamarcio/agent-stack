@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review-swarm",
+  "name": "review-swarm",
+  "slug": "review-swarm",
+  "full_slug": "global_registry__review-swarm",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, security or privacy risks, performance or reliability issues, and contract or test coverage gaps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6737_e4f129bfc948_review-swarm/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6737_e4f129bfc948_review-swarm/SKILL.md",
+  "size_bytes": 1677,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

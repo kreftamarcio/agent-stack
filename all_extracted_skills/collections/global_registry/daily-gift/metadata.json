@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:daily-gift",
+  "name": "daily-gift",
+  "slug": "daily-gift",
+  "full_slug": "global_registry__daily-gift",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Relationship-aware daily gift engine with five-stage creative pipeline \\u2014 editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5689_8e075c08de72_daily-gift/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5689_8e075c08de72_daily-gift/SKILL.md",
+  "size_bytes": 1604,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

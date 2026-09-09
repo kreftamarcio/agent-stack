@@ -1,0 +1,14 @@
+{
+  "name": "lmms-eval-guide",
+  "description": "Guides AI coding agents through the lmms-eval codebase - a unified evaluation framework for Large Multimodal Models (LMMs). Use when integrating new models, adding evaluation tasks/benchmarks, running YAML config-driven evaluations, orchestrating non-blocking training-time evaluation via the HTTP eval server, or navigating the evaluation pipeline architecture.",
+  "url": "https://raw.githubusercontent.com/evolvinglmms-lab/lmms-eval/refs/heads/main/skills/lmms-eval-guide/SKILL.md",
+  "project": "/evolvinglmms-lab/lmms-eval",
+  "verified": true,
+  "versionCommitSha": "d8fcb9c",
+  "benchmarkScore": 86,
+  "relevance": 56.5210075378418,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "eval"
+  ]
+}

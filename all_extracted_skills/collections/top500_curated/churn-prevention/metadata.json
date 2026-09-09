@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:churn-prevention",
+  "name": "churn-prevention",
+  "slug": "churn-prevention",
+  "full_slug": "top500_curated__churn-prevention",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.63,
+  "description": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,' 'save ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/183_churn-prevention/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/183_churn-prevention/SKILL.md",
+  "size_bytes": 18420,
+  "word_count": 2796,
+  "has_frontmatter": true,
+  "tags": []
+}

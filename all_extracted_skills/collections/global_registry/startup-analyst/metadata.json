@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:startup-analyst",
+  "name": "startup-analyst",
+  "slug": "startup-analyst",
+  "full_slug": "global_registry__startup-analyst",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6957_6dbaa24d49ee_startup-analyst/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6957_6dbaa24d49ee_startup-analyst/SKILL.md",
+  "size_bytes": 1531,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

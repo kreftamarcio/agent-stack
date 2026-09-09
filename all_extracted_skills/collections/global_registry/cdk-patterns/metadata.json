@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cdk-patterns",
+  "name": "cdk-patterns",
+  "slug": "cdk-patterns",
+  "full_slug": "global_registry__cdk-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.12,
+  "description": "Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when designing reusable CDK stacks and L3 constructs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7728_933865c249ba_cdk-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7728_933865c249ba_cdk-patterns/SKILL.md",
+  "size_bytes": 1558,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

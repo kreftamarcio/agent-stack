@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sync-changelog",
+  "name": "sync-changelog",
+  "slug": "sync-changelog",
+  "full_slug": "global_registry__sync-changelog",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.4,
+  "description": "Use after a release succeeds, when maintainers need to sync apps/kimi-code/CHANGELOG.md into docs/en/release-notes/changelog.md and docs/zh/release-notes/changelog.md, then open a PR on a dedicated branch.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0342_73c56d395c1d_sync-changelog/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0342_73c56d395c1d_sync-changelog/SKILL.md",
+  "size_bytes": 36374,
+  "word_count": 5456,
+  "has_frontmatter": true,
+  "tags": []
+}

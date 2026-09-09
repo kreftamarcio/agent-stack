@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-download",
+  "name": "firecrawl-download",
+  "slug": "firecrawl-download",
+  "full_slug": "global_registry__firecrawl-download",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 38.81,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3729_f17a55b4b5ba_firecrawl-download/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3729_f17a55b4b5ba_firecrawl-download/SKILL.md",
+  "size_bytes": 2038,
+  "word_count": 256,
+  "has_frontmatter": true,
+  "tags": []
+}

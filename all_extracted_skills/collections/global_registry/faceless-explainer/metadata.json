@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:faceless-explainer",
+  "name": "faceless-explainer",
+  "slug": "faceless-explainer",
+  "full_slug": "global_registry__faceless-explainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.11,
+  "description": "Turn arbitrary text — an article, notes, a topic, a brief — into a faceless explainer video: there is no site or footage to capture, so the visuals are invented per scene (typography, abstract graphics, diagrams, data-vi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0064_6d43bf6c36d6_faceless-explainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0064_6d43bf6c36d6_faceless-explainer/SKILL.md",
+  "size_bytes": 28829,
+  "word_count": 3541,
+  "has_frontmatter": true,
+  "tags": []
+}

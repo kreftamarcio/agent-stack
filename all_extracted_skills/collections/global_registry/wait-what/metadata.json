@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wait-what",
+  "name": "wait-what",
+  "slug": "wait-what",
+  "full_slug": "global_registry__wait-what",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.14,
+  "description": "Stop. That last message did not land: re-pitch it.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0305_fcca95db258f_wait-what/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0305_fcca95db258f_wait-what/SKILL.md",
+  "size_bytes": 394,
+  "word_count": 60,
+  "has_frontmatter": true,
+  "tags": []
+}

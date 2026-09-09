@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:internal-comms-community",
+  "name": "internal-comms-community",
+  "slug": "internal-comms-community",
+  "full_slug": "global_registry__internal-comms-community",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.08,
+  "description": "Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3367_5c20f4d71450_internal-comms-community/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3367_5c20f4d71450_internal-comms-community/SKILL.md",
+  "size_bytes": 1376,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

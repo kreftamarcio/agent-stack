@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:remote-tests",
+  "name": "remote-tests",
+  "slug": "remote-tests",
+  "full_slug": "official_providers__remote-tests",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.63,
+  "description": "Testing against remote executors in integration tests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/codex/remote-tests_51764d66dc53/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/codex/remote-tests_51764d66dc53/SKILL.md",
+  "size_bytes": 3367,
+  "word_count": 451,
+  "has_frontmatter": true,
+  "tags": []
+}

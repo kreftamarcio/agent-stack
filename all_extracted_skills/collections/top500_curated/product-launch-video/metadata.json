@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:product-launch-video",
+  "name": "product-launch-video",
+  "slug": "product-launch-video",
+  "full_slug": "top500_curated__product-launch-video",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.11,
+  "description": "Turn a product or marketing URL, pasted script, or brief into a product launch / promo video — SaaS promos, feature reveals, product demos, app and company launches. Use when the user wants to market, launch, promote, or",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/065_product-launch-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/065_product-launch-video/SKILL.md",
+  "size_bytes": 31984,
+  "word_count": 4018,
+  "has_frontmatter": true,
+  "tags": []
+}

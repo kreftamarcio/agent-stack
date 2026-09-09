@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wrap-up",
+  "name": "wrap-up",
+  "slug": "wrap-up",
+  "full_slug": "global_registry__wrap-up",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.25,
+  "description": "Close out (or revisit) a Claude Managed Agent build — refresh the overview page, recap every primitive the founder now owns, show the run log and live status, suggest 1–2 tailored next upgrades, and sweep hygiene (sessio",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0687_b705b8b7bed0_wrap-up/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0687_b705b8b7bed0_wrap-up/SKILL.md",
+  "size_bytes": 5850,
+  "word_count": 912,
+  "has_frontmatter": true,
+  "tags": []
+}

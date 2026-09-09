@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:robius-app-architecture",
+  "name": "robius-app-architecture",
+  "slug": "robius-app-architecture",
+  "full_slug": "global_registry__robius-app-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "CRITICAL: Use for Robius app architecture patterns. Triggers on:\\nTokio, async, submit_async_request, \\u5f02\\u6b65, \\u67b6\\u6784,\\nSignalToUI, Cx::post_action, worker task,\\napp structure, MatchEvent, handle_startup",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2860_a3557e49b5a9_robius-app-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2860_a3557e49b5a9_robius-app-architecture/SKILL.md",
+  "size_bytes": 1567,
+  "word_count": 148,
+  "has_frontmatter": true,
+  "tags": []
+}

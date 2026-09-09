@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:event-staffing-ordering",
+  "name": "event-staffing-ordering",
+  "slug": "event-staffing-ordering",
+  "full_slug": "global_registry__event-staffing-ordering",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Order W-2 compliant temporary event staff for conventions, trade shows, festivals, concerts, sporting events, and brand activations across 300+ US and Canadian markets via TempGuru. Covers city coverage, role pricing, av",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5876_541e3c7e0032_event-staffing-ordering/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5876_541e3c7e0032_event-staffing-ordering/SKILL.md",
+  "size_bytes": 1854,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

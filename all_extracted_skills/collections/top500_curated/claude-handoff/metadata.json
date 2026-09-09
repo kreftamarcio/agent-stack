@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:claude-handoff",
+  "name": "claude-handoff",
+  "slug": "claude-handoff",
+  "full_slug": "top500_curated__claude-handoff",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.83,
+  "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/282_claude-handoff/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/282_claude-handoff/SKILL.md",
+  "size_bytes": 1301,
+  "word_count": 199,
+  "has_frontmatter": true,
+  "tags": []
+}

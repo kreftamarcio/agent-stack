@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dwarf-expert",
+  "name": "dwarf-expert",
+  "slug": "dwarf-expert",
+  "full_slug": "global_registry__dwarf-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, interacting with DWARF files, answering DWARF-related questions",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2448_9f06e895c0ba_dwarf-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2448_9f06e895c0ba_dwarf-expert/SKILL.md",
+  "size_bytes": 1671,
+  "word_count": 181,
+  "has_frontmatter": true,
+  "tags": []
+}

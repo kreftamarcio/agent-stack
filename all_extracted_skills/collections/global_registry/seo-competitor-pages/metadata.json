@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-competitor-pages",
+  "name": "seo-competitor-pages",
+  "slug": "seo-competitor-pages",
+  "full_slug": "global_registry__seo-competitor-pages",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate SEO-optimized competitor comparison and alternatives pages. Covers \\\"X vs Y\\\" layouts, \\\"alternatives to X\\\" pages, feature matrices, schema markup, and conversion optimization. Use when user says \\\"comparison p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6844_ad3dab7e5f6d_seo-competitor-pages/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6844_ad3dab7e5f6d_seo-competitor-pages/SKILL.md",
+  "size_bytes": 1947,
+  "word_count": 191,
+  "has_frontmatter": true,
+  "tags": []
+}

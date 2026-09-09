@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:computer-use",
+  "name": "computer-use",
+  "slug": "computer-use",
+  "full_slug": "top500_curated__computer-use",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.63,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/372_computer-use/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/372_computer-use/SKILL.md",
+  "size_bytes": 1865,
+  "word_count": 283,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:onboard-context-matic",
+  "name": "onboard-context-matic",
+  "slug": "onboard-context-matic",
+  "full_slug": "global_registry__onboard-context-matic",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Interactive onboarding tour for the context-matic MCP server. Walks the user through what the server does, shows all available APIs, lets them pick one to explore, explains it in their project language, demonstrates mode",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0840_af29741f4f43_onboard-context-matic/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0840_af29741f4f43_onboard-context-matic/SKILL.md",
+  "size_bytes": 13517,
+  "word_count": 2237,
+  "has_frontmatter": true,
+  "tags": []
+}

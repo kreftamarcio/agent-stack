@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-data-tables-py",
+  "name": "azure-data-tables-py",
+  "slug": "azure-data-tables-py",
+  "full_slug": "global_registry__azure-data-tables-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1127_3e758fbdb53f_azure-data-tables-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1127_3e758fbdb53f_azure-data-tables-py/SKILL.md",
+  "size_bytes": 8418,
+  "word_count": 925,
+  "has_frontmatter": true,
+  "tags": []
+}

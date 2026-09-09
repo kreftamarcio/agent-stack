@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:idea-autopsy",
+  "name": "idea-autopsy",
+  "slug": "idea-autopsy",
+  "full_slug": "global_registry__idea-autopsy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, and a verdict with a named kill-pattern.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6127_e562e4318126_idea-autopsy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6127_e562e4318126_idea-autopsy/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

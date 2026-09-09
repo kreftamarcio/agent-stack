@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-popular-libraries",
+  "name": "golang-popular-libraries",
+  "slug": "golang-popular-libraries",
+  "full_slug": "global_registry__golang-popular-libraries",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.37,
+  "description": "Golang library and framework selection — vetted production-ready options by category (web, database, testing, logging, messaging), new and experimental stdlib packages, standard-library-first tradeoffs, and maturity sign",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1199_069fa779af6b_golang-popular-libraries/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1199_069fa779af6b_golang-popular-libraries/SKILL.md",
+  "size_bytes": 5203,
+  "word_count": 636,
+  "has_frontmatter": true,
+  "tags": []
+}

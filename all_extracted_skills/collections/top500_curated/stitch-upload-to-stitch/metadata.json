@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:stitch-upload-to-stitch",
+  "name": "stitch::upload-to-stitch",
+  "slug": "stitch-upload-to-stitch",
+  "full_slug": "top500_curated__stitch-upload-to-stitch",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.24,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/412_stitch_upload-to-stitch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/412_stitch_upload-to-stitch/SKILL.md",
+  "size_bytes": 4201,
+  "word_count": 592,
+  "has_frontmatter": true,
+  "tags": []
+}

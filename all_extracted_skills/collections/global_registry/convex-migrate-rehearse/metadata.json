@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-migrate-rehearse",
+  "name": "convex-migrate-rehearse",
+  "slug": "convex-migrate-rehearse",
+  "full_slug": "global_registry__convex-migrate-rehearse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.25,
+  "description": "Rehearse a live-app schema change + backfill on a snapshot-seeded preview deployment, verify, then promote the proven change to prod with the snapshot as rollback.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2044_63947c2f0753_convex-migrate-rehearse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2044_63947c2f0753_convex-migrate-rehearse/SKILL.md",
+  "size_bytes": 4810,
+  "word_count": 748,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-docs",
+  "name": "convex-docs",
+  "slug": "convex-docs",
+  "full_slug": "global_registry__convex-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 53.71,
+  "description": "Pull version-current Convex docs for the version this project uses — pin the installed version, fetch page-as-markdown or check node_modules types, freshness hierarchy — instead of writing a possibly-stale API from memor",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3234_a21632476d93_convex-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3234_a21632476d93_convex-docs/SKILL.md",
+  "size_bytes": 3377,
+  "word_count": 509,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:before-and-after",
+  "name": "before-and-after",
+  "slug": "before-and-after",
+  "full_slug": "vercel_v0__before-and-after",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Add existing screenshots or screen recordings to a GitHub pull request as a before/after or preview block. Use when a PR needs visual media attached to its description. Browser navigation and capture belong to agent-brow",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/before-and-after/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/before-and-after/SKILL.md",
+  "size_bytes": 8298,
+  "word_count": 1159,
+  "has_frontmatter": true,
+  "tags": []
+}

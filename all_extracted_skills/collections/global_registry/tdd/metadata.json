@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tdd",
+  "name": "tdd",
+  "slug": "tdd",
+  "full_slug": "global_registry__tdd",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.62,
+  "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0129_bbd49f7876d3_tdd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0129_bbd49f7876d3_tdd/SKILL.md",
+  "size_bytes": 3549,
+  "word_count": 559,
+  "has_frontmatter": true,
+  "tags": []
+}

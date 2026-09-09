@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-attendance",
+  "name": "lark-attendance",
+  "slug": "lark-attendance",
+  "full_slug": "top500_curated__lark-attendance",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.97,
+  "description": "飞书考勤打卡：查询自己的考勤打卡记录",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/468_lark-attendance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/468_lark-attendance/SKILL.md",
+  "size_bytes": 1619,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

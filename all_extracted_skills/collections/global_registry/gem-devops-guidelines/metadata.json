@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gem-devops-guidelines",
+  "name": "gem-devops-guidelines",
+  "slug": "gem-devops-guidelines",
+  "full_slug": "global_registry__gem-devops-guidelines",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.69,
+  "description": "Design or review infrastructure, deployment, CI/CD, Docker, Kubernetes, health checks, rollback, feature flags, production readiness, and mobile release workflows. Use for DevOps, platform, container, pipeline, or releas",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0990_49528e945f00_gem-devops-guidelines/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0990_49528e945f00_gem-devops-guidelines/SKILL.md",
+  "size_bytes": 3185,
+  "word_count": 416,
+  "has_frontmatter": true,
+  "tags": []
+}

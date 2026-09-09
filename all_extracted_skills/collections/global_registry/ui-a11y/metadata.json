@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-a11y",
+  "name": "ui-a11y",
+  "slug": "ui-a11y",
+  "full_slug": "global_registry__ui-a11y",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.58,
+  "description": "Audit a component or page for accessibility issues and fix them",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7561_02f3e157e662_ui-a11y/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7561_02f3e157e662_ui-a11y/SKILL.md",
+  "size_bytes": 1371,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

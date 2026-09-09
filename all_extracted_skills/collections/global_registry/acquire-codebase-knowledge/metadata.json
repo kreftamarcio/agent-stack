@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:acquire-codebase-knowledge",
+  "name": "acquire-codebase-knowledge",
+  "slug": "acquire-codebase-knowledge",
+  "full_slug": "global_registry__acquire-codebase-knowledge",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": "Use this skill when the user explicitly asks to map, document, or onboard into an existing codebase. Trigger for prompts like \"map this codebase\", \"document this architecture\", \"onboard me to this repo\", or \"create codeb",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0387_6d26945ba294_acquire-codebase-knowledge/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0387_6d26945ba294_acquire-codebase-knowledge/SKILL.md",
+  "size_bytes": 9124,
+  "word_count": 1174,
+  "has_frontmatter": true,
+  "tags": []
+}

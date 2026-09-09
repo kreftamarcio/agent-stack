@@ -1,0 +1,93 @@
+{
+ "id": "c3ec3185dac1",
+ "company": "larksuite",
+ "tier": "registry",
+ "official": false,
+ "owner": "larksuite",
+ "repo": "cli",
+ "repo_full": "larksuite/cli",
+ "branch": "main",
+ "skill_path": "skills/lark-whiteboard/SKILL.md",
+ "skill_dir": "skills/lark-whiteboard",
+ "dir_name": "lark-whiteboard",
+ "url": "https://github.com/larksuite/cli/blob/main/skills/lark-whiteboard/SKILL.md",
+ "name": "lark-whiteboard",
+ "description": "飞书画板：查询和编辑飞书云文档中的画板。支持导出画板为预览图片、导出原始节点结构、使用多种格式更新画板内容。 当用户需要查看画板内容、导出画板图片、编辑画板时使用此 skill。不负责：飞书云文档内容编辑（lark-doc）、文档内嵌电子表格/Base（lark-sheets / lark-base）。",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "requires": {
+   "bins": [
+    "lark-cli"
+   ]
+  },
+  "cliHelp": "lark-cli whiteboard --help"
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name",
+  "version"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 3,
+ "n_files": 31,
+ "total_bytes": 229790,
+ "body_words": 232,
+ "n_headings": 5,
+ "n_code_blocks": 0,
+ "n_links": 0,
+ "category": "Design, Frontend & Creative",
+ "categories": [
+  "Design, Frontend & Creative",
+  "Coding, DevOps & Infra"
+ ],
+ "ai_engineer_relevance": "low",
+ "ai_keyword_hits": 0,
+ "repo_stars": 17049,
+ "repo_forks": 1381,
+ "repo_pushed_at": "2026-09-07T16:29:43Z",
+ "repo_pushed_days_ago": 0,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
+ "meta_source": "api.github.com",
+ "registry_installs": 433746,
+ "registry_weekly_installs": 91028,
+ "registry_installs_24h": null,
+ "registry_rank": 91,
+ "registry_official_badge": false,
+ "content_sha1": "604a2681dbbdbf82",
+ "body_sha1": "26b9136664d37747",
+ "body_chars": 1760,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 76.71,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 20.15,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 4.16,
+  "adoption": 9.4
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 321
+}

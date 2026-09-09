@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-visual-validator",
+  "name": "ui-visual-validator",
+  "slug": "ui-visual-validator",
+  "full_slug": "global_registry__ui-visual-validator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7118_0e21c44a4858_ui-visual-validator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7118_0e21c44a4858_ui-visual-validator/SKILL.md",
+  "size_bytes": 1519,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

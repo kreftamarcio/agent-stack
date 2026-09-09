@@ -1,0 +1,15 @@
+{
+  "name": "agentic-development",
+  "description": "Build AI agents with Pydantic AI (Python) and Claude SDK (Node.js)",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/agentic-development/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 72,
+  "installCount": 62,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 44.77347183227539,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "agent"
+  ]
+}

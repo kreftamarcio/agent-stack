@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:java-mcp-server-generator",
+  "name": "java-mcp-server-generator",
+  "slug": "java-mcp-server-generator",
+  "full_slug": "global_registry__java-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate a complete Model Context Protocol server project in Java using the official MCP Java SDK with reactive streams and optional Spring Boot integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0826_b90aa8559b9f_java-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0826_b90aa8559b9f_java-mcp-server-generator/SKILL.md",
+  "size_bytes": 22289,
+  "word_count": 1562,
+  "has_frontmatter": true,
+  "tags": []
+}

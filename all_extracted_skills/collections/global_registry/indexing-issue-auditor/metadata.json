@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:indexing-issue-auditor",
+  "name": "indexing-issue-auditor",
+  "slug": "indexing-issue-auditor",
+  "full_slug": "global_registry__indexing-issue-auditor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl budget, and structural errors.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6151_f597972d0966_indexing-issue-auditor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6151_f597972d0966_indexing-issue-auditor/SKILL.md",
+  "size_bytes": 1556,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

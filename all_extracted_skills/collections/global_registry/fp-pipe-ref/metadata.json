@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-pipe-ref",
+  "name": "fp-pipe-ref",
+  "slug": "fp-pipe-ref",
+  "full_slug": "global_registry__fp-pipe-ref",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.3,
+  "description": "Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipelines in fp-ts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8113_22dd18189f36_fp-pipe-ref/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8113_22dd18189f36_fp-pipe-ref/SKILL.md",
+  "size_bytes": 1478,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

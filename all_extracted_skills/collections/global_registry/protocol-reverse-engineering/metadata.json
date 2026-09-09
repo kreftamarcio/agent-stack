@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:protocol-reverse-engineering",
+  "name": "protocol-reverse-engineering",
+  "slug": "protocol-reverse-engineering",
+  "full_slug": "global_registry__protocol-reverse-engineering",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.95,
+  "description": "Comprehensive techniques for capturing, analyzing, and documenting network protocols for security research, interoperability, and debugging.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3617_bc1355be2f86_protocol-reverse-engineering/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3617_bc1355be2f86_protocol-reverse-engineering/SKILL.md",
+  "size_bytes": 1453,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

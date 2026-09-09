@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-to-hyperframes",
+  "name": "remotion-to-hyperframes",
+  "slug": "remotion-to-hyperframes",
+  "full_slug": "global_registry__remotion-to-hyperframes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.24,
+  "description": "Port an existing Remotion (React) composition''s source to HyperFrames HTML. Use ONLY on an explicit ask to port/convert/migrate/translate a Remotion source — one-way, Remotion-only. A passing Remotion mention, reference",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0052_5d07bf2cce69_remotion-to-hyperframes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0052_5d07bf2cce69_remotion-to-hyperframes/SKILL.md",
+  "size_bytes": 9735,
+  "word_count": 1226,
+  "has_frontmatter": true,
+  "tags": []
+}

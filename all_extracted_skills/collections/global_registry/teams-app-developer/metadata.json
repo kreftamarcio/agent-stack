@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:teams-app-developer",
+  "name": "teams-app-developer",
+  "slug": "teams-app-developer",
+  "full_slug": "global_registry__teams-app-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "Builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot. Includes sub-skills for project creation, local testing, cloud deployment, troubleshooting, and Slack-to-Teams migration. USE FOR: Teams age",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1393_a8ce76b4d845_teams-app-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1393_a8ce76b4d845_teams-app-developer/SKILL.md",
+  "size_bytes": 7766,
+  "word_count": 873,
+  "has_frontmatter": true,
+  "tags": []
+}

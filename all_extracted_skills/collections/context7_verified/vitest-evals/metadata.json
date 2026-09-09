@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:vitest-evals",
+  "name": "vitest-evals",
+  "slug": "vitest-evals",
+  "full_slug": "context7_verified__vitest-evals",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.7,
+  "description": "Use when authoring, reviewing, or debugging harness-backed vitest-evals suites, custom Harness adapters, first-party ai-sdk or pi-ai harness integrations, judges, replay, reporter-facing normalized run data, or examples ",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/getsentry_vitest-evals__vitest-evals/SKILL.md",
+  "relative_path": "context7_skills/getsentry_vitest-evals__vitest-evals/SKILL.md",
+  "size_bytes": 3007,
+  "word_count": 412,
+  "has_frontmatter": true,
+  "tags": []
+}

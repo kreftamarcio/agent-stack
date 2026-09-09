@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-refactor",
+  "name": "fp-refactor",
+  "slug": "fp-refactor",
+  "full_slug": "global_registry__fp-refactor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.01,
+  "description": "Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4859_4dcc16b0fa87_fp-refactor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4859_4dcc16b0fa87_fp-refactor/SKILL.md",
+  "size_bytes": 1379,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

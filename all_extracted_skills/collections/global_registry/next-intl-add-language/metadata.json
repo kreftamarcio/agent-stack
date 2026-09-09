@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:next-intl-add-language",
+  "name": "next-intl-add-language",
+  "slug": "next-intl-add-language",
+  "full_slug": "global_registry__next-intl-add-language",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.37,
+  "description": "Add new language to a Next.js + next-intl application",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1198_a1360184268e_next-intl-add-language/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1198_a1360184268e_next-intl-add-language/SKILL.md",
+  "size_bytes": 750,
+  "word_count": 111,
+  "has_frontmatter": true,
+  "tags": []
+}

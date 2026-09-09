@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aomi-transact",
+  "name": "aomi-transact",
+  "slug": "aomi-transact",
+  "full_slug": "global_registry__aomi-transact",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build natural-language crypto/DeFi agents and EVM MCP plugins (Claude Code, Cursor, Codex, Gemini). Aomi turns prompts into wallet-signed txs on Ethereum, Base, Arbitrum, Optimism, Polygon, Linea \\u2014 non-custodial, fo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5102_3eb62cf25012_aomi-transact/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5102_3eb62cf25012_aomi-transact/SKILL.md",
+  "size_bytes": 1860,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pdftk-server",
+  "name": "pdftk-server",
+  "slug": "pdftk-server",
+  "full_slug": "global_registry__pdftk-server",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Skill for using the command-line tool pdftk (PDFtk Server) for working with PDF files. Use when asked to merge PDFs, split PDFs, rotate pages, encrypt or decrypt PDFs, fill PDF forms, apply watermarks, stamp overlays, ex",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0595_84a97606f161_pdftk-server/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0595_84a97606f161_pdftk-server/SKILL.md",
+  "size_bytes": 4743,
+  "word_count": 682,
+  "has_frontmatter": true,
+  "tags": []
+}

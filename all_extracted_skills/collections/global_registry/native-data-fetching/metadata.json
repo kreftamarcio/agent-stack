@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:native-data-fetching",
+  "name": "native-data-fetching",
+  "slug": "native-data-fetching",
+  "full_slug": "global_registry__native-data-fetching",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.83,
+  "description": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderData`).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1835_89af599ee635_native-data-fetching/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1835_89af599ee635_native-data-fetching/SKILL.md",
+  "size_bytes": 1560,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

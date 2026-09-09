@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-build-scrape",
+  "name": "firecrawl-build-scrape",
+  "slug": "firecrawl-build-scrape",
+  "full_slug": "global_registry__firecrawl-build-scrape",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.71,
+  "description": "Optional base URL for self-hosted Firecrawl deployments.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1057_c3682e801228_firecrawl-build-scrape/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1057_c3682e801228_firecrawl-build-scrape/SKILL.md",
+  "size_bytes": 3776,
+  "word_count": 419,
+  "has_frontmatter": true,
+  "tags": []
+}

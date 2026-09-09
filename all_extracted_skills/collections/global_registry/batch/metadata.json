@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:batch",
+  "name": "batch",
+  "slug": "batch",
+  "full_slug": "global_registry__batch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Execute batch operations on multiple files in parallel. Automatically discovers files, splits into chunks, and processes with parallel worker agents. Use `/batch` followed by operation and file pattern.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0225_734f2a522de6_batch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0225_734f2a522de6_batch/SKILL.md",
+  "size_bytes": 8954,
+  "word_count": 1404,
+  "has_frontmatter": true,
+  "tags": []
+}

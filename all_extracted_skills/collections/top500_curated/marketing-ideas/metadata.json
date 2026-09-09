@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:marketing-ideas",
+  "name": "marketing-ideas",
+  "slug": "marketing-ideas",
+  "full_slug": "top500_curated__marketing-ideas",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.79,
+  "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/167_marketing-ideas/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/167_marketing-ideas/SKILL.md",
+  "size_bytes": 5789,
+  "word_count": 859,
+  "has_frontmatter": true,
+  "tags": []
+}

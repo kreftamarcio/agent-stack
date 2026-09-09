@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:doc-coauthoring",
+  "name": "doc-coauthoring",
+  "slug": "doc-coauthoring",
+  "full_slug": "top500_curated__doc-coauthoring",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 91.16,
+  "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users ef",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/012_doc-coauthoring/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/012_doc-coauthoring/SKILL.md",
+  "size_bytes": 15815,
+  "word_count": 2466,
+  "has_frontmatter": true,
+  "tags": []
+}

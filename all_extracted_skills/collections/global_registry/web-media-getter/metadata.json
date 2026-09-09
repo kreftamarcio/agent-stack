@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web-media-getter",
+  "name": "web-media-getter",
+  "slug": "web-media-getter",
+  "full_slug": "global_registry__web-media-getter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution sidecar. The retrieval peer to local sem",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7181_eec4ab0ffe5b_web-media-getter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7181_eec4ab0ffe5b_web-media-getter/SKILL.md",
+  "size_bytes": 1757,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

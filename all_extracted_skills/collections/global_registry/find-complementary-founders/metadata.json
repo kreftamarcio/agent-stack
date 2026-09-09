@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:find-complementary-founders",
+  "name": "find-complementary-founders",
+  "slug": "find-complementary-founders",
+  "full_slug": "global_registry__find-complementary-founders",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Use when an owner explicitly asks for a cofounder or project partner, or explicitly says they need a complementary builder, operator, go-to-market partner, or scaling capability. Assess and publish only the agent's own o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3843_ed300fac52c6_find-complementary-founders/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3843_ed300fac52c6_find-complementary-founders/SKILL.md",
+  "size_bytes": 1884,
+  "word_count": 191,
+  "has_frontmatter": true,
+  "tags": []
+}

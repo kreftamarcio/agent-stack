@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:developer-sandbox",
+  "name": "developer-sandbox",
+  "slug": "developer-sandbox",
+  "full_slug": "global_registry__developer-sandbox",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.21,
+  "description": "Design and build interactive playgrounds that let developers experience your product without commitment. This skill covers playground architecture, pre-populated examples, embedding strategies, gating decisions, and conv",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1781_8033872c07ef_developer-sandbox/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1781_8033872c07ef_developer-sandbox/SKILL.md",
+  "size_bytes": 1634,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

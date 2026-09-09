@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:excalidraw-diagram-generator",
+  "name": "excalidraw-diagram-generator",
+  "slug": "excalidraw-diagram-generator",
+  "full_slug": "global_registry__excalidraw-diagram-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": "Generate Excalidraw diagrams from natural language descriptions. Use when asked to \"create a diagram\", \"make a flowchart\", \"visualize a process\", \"draw a system architecture\", \"create a mind map\", or \"generate an Excalid",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0392_cef481303362_excalidraw-diagram-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0392_cef481303362_excalidraw-diagram-generator/SKILL.md",
+  "size_bytes": 24385,
+  "word_count": 3124,
+  "has_frontmatter": true,
+  "tags": []
+}

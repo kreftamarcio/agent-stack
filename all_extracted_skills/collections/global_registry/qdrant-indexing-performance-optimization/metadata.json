@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-indexing-performance-optimization",
+  "name": "qdrant-indexing-performance-optimization",
+  "slug": "qdrant-indexing-performance-optimization",
+  "full_slug": "global_registry__qdrant-indexing-performance-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.85,
+  "description": "Diagnoses and fixes slow Qdrant indexing and data ingestion. Use when someone reports 'uploads are slow', 'indexing takes forever', 'optimizer is stuck', 'HNSW build time too long', or 'data uploaded but search is bad'. ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1044_04e9d74fbf1f_qdrant-indexing-performance-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1044_04e9d74fbf1f_qdrant-indexing-performance-optimization/SKILL.md",
+  "size_bytes": 4863,
+  "word_count": 555,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,163 @@
+{
+ "per_hub": {
+  "z9c630k3dx": {
+   "declared": 280,
+   "extracted": 280,
+   "unique_canonical": 205,
+   "internal_dupes": 75,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3dy": {
+   "declared": 280,
+   "extracted": 280,
+   "unique_canonical": 256,
+   "internal_dupes": 24,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3dz": {
+   "declared": 276,
+   "extracted": 276,
+   "unique_canonical": 276,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e0": {
+   "declared": 310,
+   "extracted": 310,
+   "unique_canonical": 310,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e1": {
+   "declared": 310,
+   "extracted": 310,
+   "unique_canonical": 310,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e2": {
+   "declared": 310,
+   "extracted": 310,
+   "unique_canonical": 310,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e3": {
+   "declared": 294,
+   "extracted": 294,
+   "unique_canonical": 294,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e4": {
+   "declared": 290,
+   "extracted": 179,
+   "unique_canonical": 179,
+   "internal_dupes": 0,
+   "truncated": true,
+   "has_procedure": false
+  },
+  "z9c630k3e5": {
+   "declared": 290,
+   "extracted": 164,
+   "unique_canonical": 164,
+   "internal_dupes": 0,
+   "truncated": true,
+   "has_procedure": false
+  },
+  "z9c630k3e6": {
+   "declared": 296,
+   "extracted": 159,
+   "unique_canonical": 159,
+   "internal_dupes": 0,
+   "truncated": true,
+   "has_procedure": false
+  },
+  "z9c630k3e7": {
+   "declared": 176,
+   "extracted": 155,
+   "unique_canonical": 155,
+   "internal_dupes": 0,
+   "truncated": true,
+   "has_procedure": false
+  },
+  "z9c630k3e8": {
+   "declared": 248,
+   "extracted": 248,
+   "unique_canonical": 248,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  },
+  "z9c630k3e9": {
+   "declared": 283,
+   "extracted": 283,
+   "unique_canonical": 283,
+   "internal_dupes": 0,
+   "truncated": false,
+   "has_procedure": false
+  }
+ },
+ "totals": {
+  "declared": 3643,
+  "extracted": 3248,
+  "sum_unique_per_hub": 3149,
+  "global_union": 2998,
+  "cross_hub_dupes": 151
+ },
+ "stack_selfreference": [
+  "adversarial-redteam-probe",
+  "agent-supply-chain-security",
+  "agentic-coding-workflow",
+  "brain-ensemble-maximizer",
+  "code-review-estrito",
+  "cognitive-verifier-tree",
+  "context-window-engineering",
+  "cross-model-consensus-judge",
+  "decision-algorithms-founders",
+  "dynamic-context-pruner-v2",
+  "formal-verification-state-guard",
+  "frontier-agent-operating-principles",
+  "global-engineering-canon",
+  "instaantigravity-automation-engine",
+  "instagram-analytics-advisor",
+  "instagram-creator-assistant",
+  "instagram-messaging-handler",
+  "instagram-moderation-sentinel",
+  "llm-as-judge-calibrated",
+  "llm-cost-engineering",
+  "llm-observability-tracing",
+  "n8n-deterministic-workflow-guard",
+  "n8n-mcp-agentic-bridge",
+  "pii-guard-lgpd",
+  "preflight-de-seguranca",
+  "prompt-injection-defense",
+  "recursive-subgoal-decomposer",
+  "review-de-arquitetura",
+  "self-healing-ci-remediation",
+  "semantic-memory-router",
+  "tacoclip",
+  "tacoclip-editor",
+  "tacoclip-territorio",
+  "tool-use-guardrails"
+ ],
+ "proprietary_listed": [
+  "docx",
+  "docx-official",
+  "pdf",
+  "pdf-conversion-router",
+  "pdf-official",
+  "pptx",
+  "pptx-deck-creation",
+  "pptx-official",
+  "xlsx",
+  "xlsx-official"
+ ]
+}

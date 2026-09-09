@@ -1,0 +1,15 @@
+{
+  "name": "testing",
+  "description": "Write and maintain tests with Vitest v4 dual configuration, mock utilities, and Zustand store testing patterns.",
+  "url": "https://raw.githubusercontent.com/redpanda-data/console/refs/heads/master/frontend/.claude/skills/testing/SKILL.md",
+  "project": "/redpanda-data/console",
+  "verified": true,
+  "versionCommitSha": "408c24f",
+  "benchmarkScore": 72,
+  "installCount": 4,
+  "relevance": 45.71211242675781,
+  "trustScore": 10,
+  "matched_queries": [
+    "testing"
+  ]
+}

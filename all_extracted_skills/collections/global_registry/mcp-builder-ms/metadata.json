@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mcp-builder-ms",
+  "name": "mcp-builder-ms",
+  "slug": "mcp-builder-ms",
+  "full_slug": "global_registry__mcp-builder-ms",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2675_5622ed3dd5ea_mcp-builder-ms/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2675_5622ed3dd5ea_mcp-builder-ms/SKILL.md",
+  "size_bytes": 1365,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

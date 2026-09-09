@@ -1,0 +1,15 @@
+{
+  "name": "deploy-to-vercel",
+  "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+  "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/refs/heads/main/skills/deploy-to-vercel/SKILL.md",
+  "project": "/vercel-labs/agent-skills",
+  "verified": true,
+  "versionCommitSha": "aed32ad",
+  "benchmarkScore": 89,
+  "installCount": 293,
+  "relevance": 53.90635681152344,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "vercel"
+  ]
+}

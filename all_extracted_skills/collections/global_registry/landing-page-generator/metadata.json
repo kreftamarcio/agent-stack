@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:landing-page-generator",
+  "name": "landing-page-generator",
+  "slug": "landing-page-generator",
+  "full_slug": "global_registry__landing-page-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PAS, AIDA, and BAB frameworks for optimized copy/components (Heroes, Features, Pricing). Focuses on Core Web Vitals/SEO.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3853_075025ae0fe1_landing-page-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3853_075025ae0fe1_landing-page-generator/SKILL.md",
+  "size_bytes": 1697,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

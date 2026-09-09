@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:screenshot",
+  "name": "screenshot",
+  "slug": "screenshot",
+  "full_slug": "top500_curated__screenshot",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.03,
+  "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/159_screenshot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/159_screenshot/SKILL.md",
+  "size_bytes": 7754,
+  "word_count": 983,
+  "has_frontmatter": true,
+  "tags": []
+}

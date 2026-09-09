@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:openclaw-github-repo-commander",
+  "name": "openclaw-github-repo-commander",
+  "slug": "openclaw-github-repo-commander",
+  "full_slug": "global_registry__openclaw-github-repo-commander",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.8,
+  "description": "7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4470_0faa6649393b_openclaw-github-repo-commander/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4470_0faa6649393b_openclaw-github-repo-commander/SKILL.md",
+  "size_bytes": 1514,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

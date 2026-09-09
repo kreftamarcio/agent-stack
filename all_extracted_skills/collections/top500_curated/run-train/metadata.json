@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:run-train",
+  "name": "run-train",
+  "slug": "run-train",
+  "full_slug": "top500_curated__run-train",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.27,
+  "description": "Rigor Train skill for deep learning research repositories. Use when a documented or selected training command should be run conservatively for startup verification, short-run verification, full kickoff, or resume, with c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/495_run-train/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/495_run-train/SKILL.md",
+  "size_bytes": 2529,
+  "word_count": 315,
+  "has_frontmatter": true,
+  "tags": []
+}

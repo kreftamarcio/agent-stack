@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-implement-design",
+  "name": "figma-implement-design",
+  "slug": "figma-implement-design",
+  "full_slug": "global_registry__figma-implement-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.03,
+  "description": "Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code from Figma files, when user mentions \"implement design\", \"generate code\", \"implement component\", pro",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0308_60d991e7e60e_figma-implement-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0308_60d991e7e60e_figma-implement-design/SKILL.md",
+  "size_bytes": 11621,
+  "word_count": 1568,
+  "has_frontmatter": true,
+  "tags": []
+}

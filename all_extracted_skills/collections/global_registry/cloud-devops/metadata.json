@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cloud-devops",
+  "name": "cloud-devops",
+  "slug": "cloud-devops",
+  "full_slug": "global_registry__cloud-devops",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2311_e706a0c270a7_cloud-devops/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2311_e706a0c270a7_cloud-devops/SKILL.md",
+  "size_bytes": 1352,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

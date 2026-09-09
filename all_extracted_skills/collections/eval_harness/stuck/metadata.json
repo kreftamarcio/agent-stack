@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:stuck",
+  "name": "stuck",
+  "slug": "stuck",
+  "full_slug": "eval_harness__stuck",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Diagnose frozen, stuck, or slow Qwen Code sessions on this machine. Scans for problematic processes, high CPU/memory usage, hung subprocesses, and debug logs. Use /stuck or /stuck <PID> to focus on a specific process.",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/qwen-stuck/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/qwen-stuck/SKILL.md",
+  "size_bytes": 12182,
+  "word_count": 1883,
+  "has_frontmatter": true,
+  "tags": []
+}

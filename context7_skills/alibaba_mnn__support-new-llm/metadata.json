@@ -1,0 +1,14 @@
+{
+  "name": "support-new-llm",
+  "description": "\u4e3a MNN \u6846\u67b6\u6dfb\u52a0\u65b0\u7684 LLM \u6a21\u578b\u652f\u6301\u3002\u652f\u6301\u4ece HuggingFace/ModelScope \u4e0b\u8f7d\u6a21\u578b\uff0c\u5206\u6790\u67b6\u6784\uff0c\u6dfb\u52a0\u6620\u5c04\uff0cHook \u5bf9\u9f50\u6d4b\u8bd5\uff0c\u5bfc\u51fa MNN \u6a21\u578b\u3002\u91c7\u7528 TDD \u6a21\u5f0f\uff0c\u5206 6 \u6b65\u6267\u884c\uff0c\u6bcf\u6b65\u6709\u72ec\u7acb\u6d4b\u8bd5\u6807\u51c6\u3002",
+  "url": "https://raw.githubusercontent.com/alibaba/mnn/refs/heads/master/skills/support-new-llm/SKILL.md",
+  "project": "/alibaba/mnn",
+  "verified": true,
+  "versionCommitSha": "ba76938",
+  "benchmarkScore": 100,
+  "relevance": 53.69179916381836,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "llm"
+  ]
+}

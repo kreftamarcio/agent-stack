@@ -1,0 +1,16 @@
+{
+  "name": "shadcn",
+  "description": "Pre-built shadcn/ui components for json-render. Use when working with @json-render/shadcn, adding standard UI components to a catalog, or building web UIs with Radix UI + Tailwind CSS components.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/shadcn/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 100,
+  "installCount": 46,
+  "relevance": 76.74166107177734,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "shadcn",
+    "json-render"
+  ]
+}

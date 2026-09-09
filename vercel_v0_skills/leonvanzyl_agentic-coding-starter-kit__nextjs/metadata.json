@@ -1,0 +1,15 @@
+{
+  "name": "nextjs",
+  "description": "Next.js App Router expert guidance. Use when building, debugging, or architecting Next.js applications \u2014 routing, Server Components, Server Actions, Cache Components, layouts, middleware/proxy, data fetching, rendering strategies, and deployment on Vercel.",
+  "url": "https://raw.githubusercontent.com/leonvanzyl/agentic-coding-starter-kit/refs/heads/master/create-agentic-app/template/.claude/skills/nextjs/SKILL.md",
+  "project": "/leonvanzyl/agentic-coding-starter-kit",
+  "verified": true,
+  "versionCommitSha": "1f4df15",
+  "benchmarkScore": 98,
+  "installCount": 1,
+  "relevance": 59.67938232421875,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

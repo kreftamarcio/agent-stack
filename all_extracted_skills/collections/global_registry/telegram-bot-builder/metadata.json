@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:telegram-bot-builder",
+  "name": "telegram-bot-builder",
+  "slug": "telegram-bot-builder",
+  "full_slug": "global_registry__telegram-bot-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bot architecture, the Telegram Bot API, user experience, monetization strategies, and scaling bots to ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7033_12b04b672174_telegram-bot-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7033_12b04b672174_telegram-bot-builder/SKILL.md",
+  "size_bytes": 1728,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

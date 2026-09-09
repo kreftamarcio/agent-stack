@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:postgresql",
+  "name": "postgresql",
+  "slug": "postgresql",
+  "full_slug": "global_registry__postgresql",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2790_05c264b71132_postgresql/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2790_05c264b71132_postgresql/SKILL.md",
+  "size_bytes": 1353,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

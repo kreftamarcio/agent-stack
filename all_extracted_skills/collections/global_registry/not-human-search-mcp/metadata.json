@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:not-human-search-mcp",
+  "name": "not-human-search-mcp",
+  "slug": "not-human-search-mcp",
+  "full_slug": "global_registry__not-human-search-mcp",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Search AI-ready websites, inspect indexed site details, verify MCP endpoints, and discover tools and APIs using the Not Human Search MCP server",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6465_e69e684375fe_not-human-search-mcp/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6465_e69e684375fe_not-human-search-mcp/SKILL.md",
+  "size_bytes": 1572,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

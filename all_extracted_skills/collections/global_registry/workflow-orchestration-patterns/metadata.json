@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:workflow-orchestration-patterns",
+  "name": "workflow-orchestration-patterns",
+  "slug": "workflow-orchestration-patterns",
+  "full_slug": "global_registry__workflow-orchestration-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master workflow orchestration architecture with Temporal, covering fundamental design decisions, resilience patterns, and best practices for building reliable distributed systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7203_b3fae8193b1b_workflow-orchestration-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7203_b3fae8193b1b_workflow-orchestration-patterns/SKILL.md",
+  "size_bytes": 1683,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

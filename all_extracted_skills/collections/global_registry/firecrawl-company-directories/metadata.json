@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-company-directories",
+  "name": "firecrawl-company-directories",
+  "slug": "firecrawl-company-directories",
+  "full_slug": "global_registry__firecrawl-company-directories",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.58,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3267_6980d06a33b5_firecrawl-company-directories/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3267_6980d06a33b5_firecrawl-company-directories/SKILL.md",
+  "size_bytes": 2228,
+  "word_count": 281,
+  "has_frontmatter": true,
+  "tags": []
+}

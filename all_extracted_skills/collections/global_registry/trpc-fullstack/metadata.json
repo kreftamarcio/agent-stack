@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:trpc-fullstack",
+  "name": "trpc-fullstack",
+  "slug": "trpc-fullstack",
+  "full_slug": "global_registry__trpc-fullstack",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build end-to-end type-safe APIs with tRPC \\u2014 routers, procedures, middleware, subscriptions, and Next.js/React integration patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7089_251b728a9ea3_trpc-fullstack/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7089_251b728a9ea3_trpc-fullstack/SKILL.md",
+  "size_bytes": 1512,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

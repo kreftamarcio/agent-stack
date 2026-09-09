@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-document-intelligence-ts",
+  "name": "azure-ai-document-intelligence-ts",
+  "slug": "azure-ai-document-intelligence-ts",
+  "full_slug": "global_registry__azure-ai-document-intelligence-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 62.56,
+  "description": "Extract text, tables, and structured data from documents using Azure Document Intelligence (@azure-rest/ai-document-intelligence). Use when processing invoices, receipts, IDs, forms, or building custom document models.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1350_97e3a1ea9eb7_azure-ai-document-intelligence-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1350_97e3a1ea9eb7_azure-ai-document-intelligence-ts/SKILL.md",
+  "size_bytes": 9740,
+  "word_count": 883,
+  "has_frontmatter": true,
+  "tags": []
+}

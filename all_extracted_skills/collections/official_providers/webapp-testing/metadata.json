@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:webapp-testing",
+  "name": "webapp-testing",
+  "slug": "webapp-testing",
+  "full_slug": "official_providers__webapp-testing",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 93.86,
+  "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/skills/webapp-testing_726e862b1a49/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/skills/webapp-testing_726e862b1a49/SKILL.md",
+  "size_bytes": 3914,
+  "word_count": 501,
+  "has_frontmatter": true,
+  "tags": []
+}

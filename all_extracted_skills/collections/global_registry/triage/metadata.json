@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:triage",
+  "name": "triage",
+  "slug": "triage",
+  "full_slug": "global_registry__triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Move issues and external PRs through a state machine of triage roles \\u2014 categorise, verify, grill if needed, and write agent-ready briefs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7086_c0842f6142ca_triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7086_c0842f6142ca_triage/SKILL.md",
+  "size_bytes": 1471,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

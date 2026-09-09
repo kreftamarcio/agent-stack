@@ -1,0 +1,33 @@
+---
+name: "swiftui-performance-audit"
+description: "Audit SwiftUI performance issues from code review and profiling evidence."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 17.21
+rank: 4367
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/swiftui-performance-audit/SKILL.md"
+---
+
+# swiftui-performance-audit
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/swiftui-performance-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4367 | **Score:** 17.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Audit SwiftUI performance issues from code review and profiling evidence.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 9 (19638 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 7
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/swiftui-performance-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/swiftui-performance-audit/SKILL.md)

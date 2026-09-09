@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:robius-state-management",
+  "name": "robius-state-management",
+  "slug": "robius-state-management",
+  "full_slug": "global_registry__robius-state-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Robius state management patterns. Triggers on:\\nAppState, persistence, theme switch, \\u72b6\\u6001\\u7ba1\\u7406,\\nScope::with_data, save state, load state, serde,\\n\\u72b6\\u6001\\u6301\\u4e45\\u5316, \\u4e3b\\u",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6751_491147ff75d7_robius-state-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6751_491147ff75d7_robius-state-management/SKILL.md",
+  "size_bytes": 1727,
+  "word_count": 148,
+  "has_frontmatter": true,
+  "tags": []
+}

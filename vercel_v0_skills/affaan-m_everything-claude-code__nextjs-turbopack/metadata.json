@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-turbopack",
+  "description": "Next.js 16+ and Turbopack \u2014 incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.agents/skills/nextjs-turbopack/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "d89f8d8",
+  "benchmarkScore": 72,
+  "installCount": 22,
+  "relevance": 51.68492889404297,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

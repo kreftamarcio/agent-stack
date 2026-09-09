@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:helm-chart-scaffolding",
+  "name": "helm-chart-scaffolding",
+  "slug": "helm-chart-scaffolding",
+  "full_slug": "global_registry__helm-chart-scaffolding",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 19.07,
+  "description": "Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3928_bbf3a5a80d88_helm-chart-scaffolding/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3928_bbf3a5a80d88_helm-chart-scaffolding/SKILL.md",
+  "size_bytes": 1509,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:caveman-commit",
+  "name": "caveman-commit",
+  "slug": "caveman-commit",
+  "full_slug": "top500_curated__caveman-commit",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.7,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/286_caveman-commit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/286_caveman-commit/SKILL.md",
+  "size_bytes": 2371,
+  "word_count": 358,
+  "has_frontmatter": true,
+  "tags": []
+}

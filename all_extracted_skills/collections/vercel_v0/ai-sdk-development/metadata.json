@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:ai-sdk-development",
+  "name": "ai-sdk-development",
+  "slug": "ai-sdk-development",
+  "full_slug": "vercel_v0__ai-sdk-development",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "TRIGGER when working with ai-sdk, Laravel's official first-party AI SDK. Activate when building or editing AI agents, chatbots, text generation, image generation, audio/TTS, transcription/STT, embeddings, RAG, vector sto",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/laravel_ai__ai-sdk-development/SKILL.md",
+  "relative_path": "vercel_v0_skills/laravel_ai__ai-sdk-development/SKILL.md",
+  "size_bytes": 15821,
+  "word_count": 1688,
+  "has_frontmatter": true,
+  "tags": []
+}

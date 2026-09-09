@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:faf-go",
+  "name": "faf-go",
+  "slug": "faf-go",
+  "full_slug": "global_registry__faf-go",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Guided interview to Gold Code (100% AI-Readiness). Use when helping users improve their .faf file through questions. Leverages Claude Code's AskUserQuestion for seamless integration. Just type /faf-go and answer question",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5899_048afefd8260_faf-go/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5899_048afefd8260_faf-go/SKILL.md",
+  "size_bytes": 1671,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

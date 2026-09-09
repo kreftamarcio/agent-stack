@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase-security-rules-auditor",
+  "name": "firebase-security-rules-auditor",
+  "slug": "firebase-security-rules-auditor",
+  "full_slug": "global_registry__firebase-security-rules-auditor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "CloudSecurity",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 66.43,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1017_178bf07ccf5d_firebase-security-rules-auditor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1017_178bf07ccf5d_firebase-security-rules-auditor/SKILL.md",
+  "size_bytes": 3848,
+  "word_count": 540,
+  "has_frontmatter": true,
+  "tags": []
+}

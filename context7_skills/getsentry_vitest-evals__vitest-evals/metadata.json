@@ -1,0 +1,14 @@
+{
+  "name": "vitest-evals",
+  "description": "Use when authoring, reviewing, or debugging harness-backed vitest-evals suites, custom Harness adapters, first-party ai-sdk or pi-ai harness integrations, judges, replay, reporter-facing normalized run data, or examples and docs for these APIs.",
+  "url": "https://raw.githubusercontent.com/getsentry/vitest-evals/refs/heads/main/skills/vitest-evals/SKILL.md",
+  "project": "/getsentry/vitest-evals",
+  "verified": true,
+  "versionCommitSha": "86ff175",
+  "benchmarkScore": 100,
+  "relevance": 64.12529754638672,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "eval"
+  ]
+}

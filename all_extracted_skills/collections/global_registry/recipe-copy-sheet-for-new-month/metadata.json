@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-copy-sheet-for-new-month",
+  "name": "recipe-copy-sheet-for-new-month",
+  "slug": "recipe-copy-sheet-for-new-month",
+  "full_slug": "global_registry__recipe-copy-sheet-for-new-month",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.79,
+  "description": "Duplicate a Google Sheets template tab for a new month of tracking.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1291_04586894a96c_recipe-copy-sheet-for-new-month/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1291_04586894a96c_recipe-copy-sheet-for-new-month/SKILL.md",
+  "size_bytes": 1001,
+  "word_count": 118,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:research-prompt",
+  "name": "research-prompt",
+  "slug": "research-prompt",
+  "full_slug": "global_registry__research-prompt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Turn vague research needs into one precise deep-research prompt with context and output criteria.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6724_59a2e4ea25d5_research-prompt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6724_59a2e4ea25d5_research-prompt/SKILL.md",
+  "size_bytes": 1437,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

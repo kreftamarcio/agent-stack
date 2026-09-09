@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:viral-generator-builder",
+  "name": "viral-generator-builder",
+  "slug": "viral-generator-builder",
+  "full_slug": "global_registry__viral-generator-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. Covers the psychology of sharing, viral mechanics, and building tools p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7174_86acea283486_viral-generator-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7174_86acea283486_viral-generator-builder/SKILL.md",
+  "size_bytes": 1826,
+  "word_count": 181,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma",
+  "name": "figma",
+  "slug": "figma",
+  "full_slug": "global_registry__figma",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.63,
+  "description": "Import Figma content into a HyperFrames composition — rendered assets, brand tokens, components, storyboard sections → reconstructed motion (frames read as states, not slides) (REST/CLI), connector-assisted motion when a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0185_14e8df646516_figma/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0185_14e8df646516_figma/SKILL.md",
+  "size_bytes": 18031,
+  "word_count": 2616,
+  "has_frontmatter": true,
+  "tags": []
+}

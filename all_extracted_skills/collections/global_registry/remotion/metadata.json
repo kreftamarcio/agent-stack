@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion",
+  "name": "remotion",
+  "slug": "remotion",
+  "full_slug": "global_registry__remotion",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2846_336fde68d4c0_remotion/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2846_336fde68d4c0_remotion/SKILL.md",
+  "size_bytes": 1375,
+  "word_count": 144,
+  "has_frontmatter": true,
+  "tags": []
+}

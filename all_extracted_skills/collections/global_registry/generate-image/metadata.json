@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:generate-image",
+  "name": "generate-image",
+  "slug": "generate-image",
+  "full_slug": "global_registry__generate-image",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.16,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0949_6aaae828edcd_generate-image/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0949_6aaae828edcd_generate-image/SKILL.md",
+  "size_bytes": 3849,
+  "word_count": 516,
+  "has_frontmatter": true,
+  "tags": []
+}

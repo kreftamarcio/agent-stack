@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:flowhunt-skill",
+  "name": "flowhunt-skill",
+  "slug": "flowhunt-skill",
+  "full_slug": "global_registry__flowhunt-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user wants to discover what processes in their",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5942_a0d7837f29bf_flowhunt-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5942_a0d7837f29bf_flowhunt-skill/SKILL.md",
+  "size_bytes": 1739,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

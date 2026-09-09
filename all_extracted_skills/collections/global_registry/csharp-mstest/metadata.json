@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:csharp-mstest",
+  "name": "csharp-mstest",
+  "slug": "csharp-mstest",
+  "full_slug": "global_registry__csharp-mstest",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Get best practices for MSTest 3.x/4.x unit testing, including modern assertion APIs and data-driven tests",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0788_9837925db654_csharp-mstest/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0788_9837925db654_csharp-mstest/SKILL.md",
+  "size_bytes": 13856,
+  "word_count": 1518,
+  "has_frontmatter": true,
+  "tags": []
+}

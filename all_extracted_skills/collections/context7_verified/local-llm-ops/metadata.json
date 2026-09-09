@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:local-llm-ops",
+  "name": "local-llm-ops",
+  "slug": "local-llm-ops",
+  "full_slug": "context7_verified__local-llm-ops",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "toolchain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "Local LLM operations with Ollama on Apple Silicon, including setup, model pulls, chat launchers, benchmarks, and diagnostics.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/bobmatnyc_claude-mpm-skills__local-llm-ops/SKILL.md",
+  "relative_path": "context7_skills/bobmatnyc_claude-mpm-skills__local-llm-ops/SKILL.md",
+  "size_bytes": 2364,
+  "word_count": 311,
+  "has_frontmatter": true,
+  "tags": []
+}

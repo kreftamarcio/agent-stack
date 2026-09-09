@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-samber-do",
+  "name": "golang-samber-do",
+  "slug": "golang-samber-do",
+  "full_slug": "global_registry__golang-samber-do",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Dependency injection in Golang using samber/do — service containers, lifecycle management, scopes, health checks, graceful shutdown, and module organization. Apply when using or adopting samber/do, when the codebase impo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1075_2354547b8aa5_golang-samber-do/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1075_2354547b8aa5_golang-samber-do/SKILL.md",
+  "size_bytes": 9283,
+  "word_count": 1104,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seedance-2-5-reference-to-video",
+  "name": "seedance-2-5-reference-to-video",
+  "slug": "seedance-2-5-reference-to-video",
+  "full_slug": "global_registry__seedance-2-5-reference-to-video",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.13,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1730_8bb134082f07_seedance-2-5-reference-to-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1730_8bb134082f07_seedance-2-5-reference-to-video/SKILL.md",
+  "size_bytes": 17660,
+  "word_count": 2214,
+  "has_frontmatter": true,
+  "tags": []
+}

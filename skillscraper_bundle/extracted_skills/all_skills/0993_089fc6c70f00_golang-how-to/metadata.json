@@ -1,0 +1,112 @@
+{
+ "id": "089fc6c70f00",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-how-to/SKILL.md",
+ "skill_dir": "skills/golang-how-to",
+ "dir_name": "golang-how-to",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-how-to/SKILL.md",
+ "name": "golang-how-to",
+ "description": "Golang skills orchestrator — always active on any Golang coding, review, debug, or setup task. Reads the task context and loads the most relevant skills from samber/cc-skills-golang, often multiple at once: writing a gRPC service loads golang-grpc + golang-testing + golang-error-handling; debugging a panic loads golang-troubleshooting + golang-safety; auditing security loads golang-security + golang-lint + golang-safety. Also: disambiguates competing clusters when two skills seem to overlap (performance vs benchmark vs troubleshooting, samber/lo vs mo vs ro, DI cluster, safety vs security), and configures the project's agent-config file (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor rules, or Copilot instructions) to force-trigger skills in a project (/golang-how-to configure).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness. Requires git.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(git:*) Agent AskUserQuestion LSP Bash(gopls:*) mcp__gopls__*",
+ "metadata": {
+  "author": "samber",
+  "version": "1.4.2",
+  "openclaw": {
+   "emoji": "🧭",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go",
+     "gopls"
+    ]
+   },
+   "install": [
+    {
+     "kind": "go",
+     "package": "golang.org/x/tools/gopls@latest",
+     "bins": [
+      "gopls"
+     ]
+    }
+   ]
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": true,
+ "n_scripts": 0,
+ "n_references": 3,
+ "n_files": 5,
+ "total_bytes": 68266,
+ "body_words": 1975,
+ "n_headings": 6,
+ "n_code_blocks": 0,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Security & Compliance",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 16,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "47ac4b1f8015f30e",
+ "body_sha1": "e6eacb0269964c09",
+ "body_chars": 14336,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 66.69,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 7,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 993
+}

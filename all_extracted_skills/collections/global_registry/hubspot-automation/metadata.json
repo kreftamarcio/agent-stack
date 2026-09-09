@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hubspot-automation",
+  "name": "hubspot-automation",
+  "slug": "hubspot-automation",
+  "full_slug": "global_registry__hubspot-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6106_c1a012d8a43d_hubspot-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6106_c1a012d8a43d_hubspot-automation/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

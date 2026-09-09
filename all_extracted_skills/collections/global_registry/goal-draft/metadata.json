@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:goal-draft",
+  "name": "goal-draft",
+  "slug": "goal-draft",
+  "full_slug": "global_registry__goal-draft",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Turn a fuzzy intention into a /goal objective the Goal verifier can actually judge - one outcome, numbered binary \"Done when\" checks that leave evidence in the transcript, guardrails, a budget, and a block protocol. Use ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0230_63c137247e91_goal-draft/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0230_63c137247e91_goal-draft/SKILL.md",
+  "size_bytes": 12956,
+  "word_count": 1939,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:optimize-simplicite-logs",
+  "name": "optimize-simplicite-logs",
+  "slug": "optimize-simplicite-logs",
+  "full_slug": "global_registry__optimize-simplicite-logs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.39,
+  "description": "capability to parse Simplicité logs from a raw `.txt` file, filter fields to reduce noise, and output the result as structured JSON.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0645_d463c9fde85f_optimize-simplicite-logs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0645_d463c9fde85f_optimize-simplicite-logs/SKILL.md",
+  "size_bytes": 3743,
+  "word_count": 505,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-authentication",
+  "name": "agent-authentication",
+  "slug": "agent-authentication",
+  "full_slug": "context7_verified__agent-authentication",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Agent skill for authentication - invoke with $agent-authentication",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__agent-authentication/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__agent-authentication/SKILL.md",
+  "size_bytes": 2841,
+  "word_count": 347,
+  "has_frontmatter": true,
+  "tags": []
+}

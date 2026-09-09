@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:system-prompts",
+  "name": "system-prompts",
+  "slug": "system-prompts",
+  "full_slug": "context7_verified__system-prompts",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Write system prompts, tool docs, and agent definitions. Project tag conventions + RFC 2119 keywords + dense compression. Use when authoring or editing any prompt the model reads.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/can1357_oh-my-pi__system-prompts/SKILL.md",
+  "relative_path": "context7_skills/can1357_oh-my-pi__system-prompts/SKILL.md",
+  "size_bytes": 9393,
+  "word_count": 1234,
+  "has_frontmatter": true,
+  "tags": []
+}

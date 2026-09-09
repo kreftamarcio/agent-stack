@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:em-dash",
+  "name": "em-dash",
+  "slug": "em-dash",
+  "full_slug": "global_registry__em-dash",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Expert on the history, origin, and correct use of the em dash. Use when writing or reviewing code, comments, or data files to avoid em and en dashes, defaulting to never using them and replacing any found with a hyphen (",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0793_3b862aa7bb25_em-dash/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0793_3b862aa7bb25_em-dash/SKILL.md",
+  "size_bytes": 9668,
+  "word_count": 1429,
+  "has_frontmatter": true,
+  "tags": []
+}

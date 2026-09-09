@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:entra-app-registration",
+  "name": "entra-app-registration",
+  "slug": "entra-app-registration",
+  "full_slug": "top500_curated__entra-app-registration",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.66,
+  "description": "Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app registration, register Azure AD app, configure OAuth, set up authentication, add API permissions, generate s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/435_entra-app-registration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/435_entra-app-registration/SKILL.md",
+  "size_bytes": 8223,
+  "word_count": 994,
+  "has_frontmatter": true,
+  "tags": []
+}

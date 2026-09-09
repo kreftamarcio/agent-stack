@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swiftui-view-refactor",
+  "name": "swiftui-view-refactor",
+  "slug": "swiftui-view-refactor",
+  "full_slug": "global_registry__swiftui-view-refactor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Refactor SwiftUI views into smaller components with stable, explicit data flow.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4371_d0ab603d0a54_swiftui-view-refactor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4371_d0ab603d0a54_swiftui-view-refactor/SKILL.md",
+  "size_bytes": 1415,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

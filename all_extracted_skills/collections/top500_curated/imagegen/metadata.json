@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:imagegen",
+  "name": "imagegen",
+  "slug": "imagegen",
+  "full_slug": "top500_curated__imagegen",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.03,
+  "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/070_imagegen/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/070_imagegen/SKILL.md",
+  "size_bytes": 16204,
+  "word_count": 2340,
+  "has_frontmatter": true,
+  "tags": []
+}

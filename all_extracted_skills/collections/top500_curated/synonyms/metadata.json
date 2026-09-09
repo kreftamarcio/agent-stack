@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:synonyms",
+  "name": "synonyms",
+  "slug": "synonyms",
+  "full_slug": "top500_curated__synonyms",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.12,
+  "description": "Generate synonyms for words or phrases. Use this skill when the user needs alternative words with similar meanings, wants to expand vocabulary, or seeks varied expressions for writing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/306_synonyms/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/306_synonyms/SKILL.md",
+  "size_bytes": 1860,
+  "word_count": 253,
+  "has_frontmatter": true,
+  "tags": []
+}

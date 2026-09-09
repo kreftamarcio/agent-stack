@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sshepherd",
+  "name": "sshepherd",
+  "slug": "sshepherd",
+  "full_slug": "global_registry__sshepherd",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Zero-knowledge SSH ops CLI \\u2014 server health checks, docker/systemd control, log tailing, Postgres introspection, and declarative deploys, without ever exposing credentials to the agent.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2962_9b69f0f070b8_sshepherd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2962_9b69f0f070b8_sshepherd/SKILL.md",
+  "size_bytes": 1448,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

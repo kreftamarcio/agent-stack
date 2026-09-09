@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:eas-update-insights",
+  "name": "eas-update-insights",
+  "slug": "eas-update-insights",
+  "full_slug": "global_registry__eas-update-insights",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1591_281ef6dd46f2_eas-update-insights/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1591_281ef6dd46f2_eas-update-insights/SKILL.md",
+  "size_bytes": 1482,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

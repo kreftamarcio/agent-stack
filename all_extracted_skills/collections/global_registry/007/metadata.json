@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:007",
+  "name": "007",
+  "slug": "007",
+  "full_slug": "global_registry__007",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.12,
+  "description": "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3969_788d11e03459_007/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3969_788d11e03459_007/SKILL.md",
+  "size_bytes": 1505,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

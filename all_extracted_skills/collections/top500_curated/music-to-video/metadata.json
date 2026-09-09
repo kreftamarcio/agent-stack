@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:music-to-video",
+  "name": "music-to-video",
+  "slug": "music-to-video",
+  "full_slug": "top500_curated__music-to-video",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.95,
+  "description": "Turn a music track (an audio file, a video to pull audio from, or a track generated from a mood brief) into a beat-synced video — lyric video, slideshow, or kinetic promo. The music drives all pacing; any user-supplied i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/075_music-to-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/075_music-to-video/SKILL.md",
+  "size_bytes": 17669,
+  "word_count": 2318,
+  "has_frontmatter": true,
+  "tags": []
+}

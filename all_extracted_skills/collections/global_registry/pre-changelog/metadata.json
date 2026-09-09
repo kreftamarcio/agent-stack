@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pre-changelog",
+  "name": "pre-changelog",
+  "slug": "pre-changelog",
+  "full_slug": "global_registry__pre-changelog",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.4,
+  "description": "Use before merging a kimi-code release PR to preview the user-facing CLI changelog in Chinese. Reads the changelog that changesets pre-generated in the release PR, then reuses sync-changelog's strip / classify / translat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0341_b21ad078fb95_pre-changelog/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0341_b21ad078fb95_pre-changelog/SKILL.md",
+  "size_bytes": 6604,
+  "word_count": 941,
+  "has_frontmatter": true,
+  "tags": []
+}

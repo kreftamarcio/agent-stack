@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:llm-finetuning",
+  "name": "llm-finetuning",
+  "slug": "llm-finetuning",
+  "full_slug": "context7_verified__llm-finetuning",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.1,
+  "description": "LLM fine-tuning expert for LoRA, QLoRA, dataset preparation, and training optimization",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/rightnow-ai_openfang__llm-finetuning/SKILL.md",
+  "relative_path": "context7_skills/rightnow-ai_openfang__llm-finetuning/SKILL.md",
+  "size_bytes": 3941,
+  "word_count": 557,
+  "has_frontmatter": true,
+  "tags": []
+}

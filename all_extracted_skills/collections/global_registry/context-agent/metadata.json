@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-agent",
+  "name": "context-agent",
+  "slug": "context-agent",
+  "full_slug": "global_registry__context-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e carrega briefing automatico na sessao seguinte.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1435_6b9a107d8e21_context-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1435_6b9a107d8e21_context-agent/SKILL.md",
+  "size_bytes": 1383,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

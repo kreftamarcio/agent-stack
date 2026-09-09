@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-cloudwatch-investigation",
+  "name": "aws-cloudwatch-investigation",
+  "slug": "aws-cloudwatch-investigation",
+  "full_slug": "global_registry__aws-cloudwatch-investigation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0756_0eefd75e4b30_aws-cloudwatch-investigation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0756_0eefd75e4b30_aws-cloudwatch-investigation/SKILL.md",
+  "size_bytes": 10587,
+  "word_count": 1366,
+  "has_frontmatter": true,
+  "tags": []
+}

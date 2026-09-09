@@ -1,0 +1,15 @@
+{
+  "name": "shadcn",
+  "description": "Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/web-development/shadcn/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 100,
+  "installCount": 6,
+  "relevance": 78.48558807373047,
+  "trustScore": 10,
+  "matched_queries": [
+    "shadcn"
+  ]
+}

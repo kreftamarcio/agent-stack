@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-product-led-growth",
+  "name": "gtm-product-led-growth",
+  "slug": "gtm-product-led-growth",
+  "full_slug": "global_registry__gtm-product-led-growth",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Build self-serve acquisition and expansion motions. Use when deciding PLG vs sales-led, optimizing activation, driving freemium conversion, building growth equations, or recognizing when product complexity demands human ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0816_f7c9c7bfc17f_gtm-product-led-growth/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0816_f7c9c7bfc17f_gtm-product-led-growth/SKILL.md",
+  "size_bytes": 12688,
+  "word_count": 1890,
+  "has_frontmatter": true,
+  "tags": []
+}

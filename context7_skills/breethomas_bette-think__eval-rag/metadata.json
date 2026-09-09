@@ -1,0 +1,14 @@
+{
+  "name": "eval-rag",
+  "description": "Evaluate RAG pipeline retrieval and generation quality separately. Measure Recall@k, Precision@k, MRR, NDCG@k for retrieval. Assess faithfulness and relevance for generation. Use when the AI feature uses retrieval (search, knowledge base, document QA). Do NOT use for non-RAG AI features.",
+  "url": "https://raw.githubusercontent.com/breethomas/bette-think/refs/heads/main/plugins/pm-thought-partner/skills/eval-rag/SKILL.md",
+  "project": "/breethomas/bette-think",
+  "verified": false,
+  "versionCommitSha": "6b7491b",
+  "benchmarkScore": 82,
+  "relevance": 61.010093688964844,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "rag"
+  ]
+}

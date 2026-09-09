@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vercel-react-view-transitions",
+  "name": "vercel-react-view-transitions",
+  "slug": "vercel-react-view-transitions",
+  "full_slug": "global_registry__vercel-react-view-transitions",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Guide React and Next.js view transitions, shared element animations, route transitions, transition types, and reduced-motion-safe UI state animation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1713_5adeb4aa2a73_vercel-react-view-transitions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1713_5adeb4aa2a73_vercel-react-view-transitions/SKILL.md",
+  "size_bytes": 1486,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

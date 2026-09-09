@@ -1,0 +1,15 @@
+{
+  "name": "git environment",
+  "description": "Create development environments with git worktrees, branches, commits, and push to remote. Auto-applies for git workflow tasks.",
+  "url": "https://raw.githubusercontent.com/openshift/hypershift/refs/heads/main/.claude/skills/dev/git-env/SKILL.md",
+  "project": "/openshift/hypershift",
+  "verified": true,
+  "versionCommitSha": "cfb745e",
+  "benchmarkScore": 100,
+  "installCount": 1,
+  "relevance": 56.62185287475586,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "git"
+  ]
+}

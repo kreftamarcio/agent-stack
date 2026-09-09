@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pick-ui-library",
+  "name": "pick-ui-library",
+  "slug": "pick-ui-library",
+  "full_slug": "global_registry__pick-ui-library",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.94,
+  "description": "Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state, styling, and more. Only runs when explicitly i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0365_eecffe1e4334_pick-ui-library/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0365_eecffe1e4334_pick-ui-library/SKILL.md",
+  "size_bytes": 4514,
+  "word_count": 658,
+  "has_frontmatter": true,
+  "tags": []
+}

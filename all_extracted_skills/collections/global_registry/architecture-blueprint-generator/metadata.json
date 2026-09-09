@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:architecture-blueprint-generator",
+  "name": "architecture-blueprint-generator",
+  "slug": "architecture-blueprint-generator",
+  "full_slug": "global_registry__architecture-blueprint-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Comprehensive project architecture blueprint generator that analyzes codebases to create detailed architectural documentation. Automatically detects technology stacks and architectural patterns, generates visual diagrams",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0753_39f308b4e261_architecture-blueprint-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0753_39f308b4e261_architecture-blueprint-generator/SKILL.md",
+  "size_bytes": 13358,
+  "word_count": 1611,
+  "has_frontmatter": true,
+  "tags": []
+}

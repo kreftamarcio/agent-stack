@@ -1,0 +1,17 @@
+{
+  "name": "security",
+  "description": "OWASP security patterns, secrets management, security testing",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/security/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 83,
+  "installCount": 54,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 61.41954040527344,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 723
+}

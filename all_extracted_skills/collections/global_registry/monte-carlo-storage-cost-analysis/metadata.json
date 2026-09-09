@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monte-carlo-storage-cost-analysis",
+  "name": "monte-carlo-storage-cost-analysis",
+  "slug": "monte-carlo-storage-cost-analysis",
+  "full_slug": "global_registry__monte-carlo-storage-cost-analysis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Analyze a warehouse for stale, unused, or redundant tables via the analyze_storage_costs MCP tool. Classifies waste patterns and table categories, computes safety tiers, and handles category drill-downs and lineage follo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2706_68116fcc5ef0_monte-carlo-storage-cost-analysis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2706_68116fcc5ef0_monte-carlo-storage-cost-analysis/SKILL.md",
+  "size_bytes": 1686,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

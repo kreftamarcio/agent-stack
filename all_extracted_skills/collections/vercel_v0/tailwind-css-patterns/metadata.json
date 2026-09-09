@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:tailwind-css-patterns",
+  "name": "tailwind-css-patterns",
+  "slug": "tailwind-css-patterns",
+  "full_slug": "vercel_v0__tailwind-css-patterns",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Provides comprehensive Tailwind CSS utility-first styling patterns including responsive design, layout utilities, flexbox, grid, spacing, typography, colors, and modern CSS best practices. Use when styling React/Vue/Svel",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/giuseppe-trisciuoglio_developer-kit__tailwind-css-patterns/SKILL.md",
+  "relative_path": "vercel_v0_skills/giuseppe-trisciuoglio_developer-kit__tailwind-css-patterns/SKILL.md",
+  "size_bytes": 6342,
+  "word_count": 738,
+  "has_frontmatter": true,
+  "tags": []
+}

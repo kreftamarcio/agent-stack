@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:rayden-code",
+  "name": "rayden-code",
+  "slug": "rayden-code",
+  "full_slug": "global_registry__rayden-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6686_43c8aa5d6f63_rayden-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6686_43c8aa5d6f63_rayden-code/SKILL.md",
+  "size_bytes": 1408,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

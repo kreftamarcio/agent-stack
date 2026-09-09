@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-docs-automation",
+  "name": "google-docs-automation",
+  "slug": "google-docs-automation",
+  "full_slug": "global_registry__google-docs-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 12.9,
+  "description": "Read and edit Google Docs through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7836_f5e03bbbfe81_google-docs-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7836_f5e03bbbfe81_google-docs-automation/SKILL.md",
+  "size_bytes": 1576,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

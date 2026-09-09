@@ -1,0 +1,15 @@
+{
+  "name": "python-testing",
+  "description": "Guidelines for writing and running tests in the Agent Framework Python codebase. Use this when creating, modifying, or running tests.",
+  "url": "https://raw.githubusercontent.com/microsoft/agent-framework/refs/heads/main/python/.github/skills/python-testing/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "95fd5ec",
+  "benchmarkScore": 78,
+  "installCount": 37,
+  "project": "/microsoft/agent-framework",
+  "relevance": 53.39627456665039,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ]
+}

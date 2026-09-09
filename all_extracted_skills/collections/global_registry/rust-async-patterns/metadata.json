@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:rust-async-patterns",
+  "name": "rust-async-patterns",
+  "slug": "rust-async-patterns",
+  "full_slug": "global_registry__rust-async-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.99,
+  "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3606_9cf4ea1ccbf3_rust-async-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3606_9cf4ea1ccbf3_rust-async-patterns/SKILL.md",
+  "size_bytes": 1515,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

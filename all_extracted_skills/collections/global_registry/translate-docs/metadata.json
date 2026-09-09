@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:translate-docs",
+  "name": "translate-docs",
+  "slug": "translate-docs",
+  "full_slug": "global_registry__translate-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 74.48,
+  "description": "Translate and sync bilingual documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0408_6b10518de6db_translate-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0408_6b10518de6db_translate-docs/SKILL.md",
+  "size_bytes": 790,
+  "word_count": 39,
+  "has_frontmatter": true,
+  "tags": []
+}

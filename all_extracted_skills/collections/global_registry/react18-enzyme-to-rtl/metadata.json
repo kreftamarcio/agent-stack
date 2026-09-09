@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react18-enzyme-to-rtl",
+  "name": "react18-enzyme-to-rtl",
+  "slug": "react18-enzyme-to-rtl",
+  "full_slug": "global_registry__react18-enzyme-to-rtl",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.73,
+  "description": "Provides exact Enzyme → React Testing Library migration patterns for React 18 upgrades. Use this skill whenever Enzyme tests need to be rewritten - shallow, mount, wrapper.find(), wrapper.simulate(), wrapper.prop(), wrap",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0674_814fd00ce753_react18-enzyme-to-rtl/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0674_814fd00ce753_react18-enzyme-to-rtl/SKILL.md",
+  "size_bytes": 3672,
+  "word_count": 447,
+  "has_frontmatter": true,
+  "tags": []
+}

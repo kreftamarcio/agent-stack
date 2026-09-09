@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:docker-compose-basics",
+  "name": "docker-compose-basics",
+  "slug": "docker-compose-basics",
+  "full_slug": "context7_verified__docker-compose-basics",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 7.5,
+  "description": "Use when defining and running multi-container Docker applications with Docker Compose YAML configuration.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thebushidocollective_han__docker-compose-basics/SKILL.md",
+  "relative_path": "context7_skills/thebushidocollective_han__docker-compose-basics/SKILL.md",
+  "size_bytes": 1660,
+  "word_count": 184,
+  "has_frontmatter": true,
+  "tags": []
+}

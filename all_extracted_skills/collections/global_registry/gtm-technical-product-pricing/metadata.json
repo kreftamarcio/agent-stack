@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-technical-product-pricing",
+  "name": "gtm-technical-product-pricing",
+  "slug": "gtm-technical-product-pricing",
+  "full_slug": "global_registry__gtm-technical-product-pricing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Pricing strategy for technical products. Use when choosing usage-based vs seat-based, designing freemium thresholds, structuring enterprise pricing conversations, deciding when to raise prices, or using price as a positi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0817_6d11d8dadca5_gtm-technical-product-pricing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0817_6d11d8dadca5_gtm-technical-product-pricing/SKILL.md",
+  "size_bytes": 13108,
+  "word_count": 1886,
+  "has_frontmatter": true,
+  "tags": []
+}

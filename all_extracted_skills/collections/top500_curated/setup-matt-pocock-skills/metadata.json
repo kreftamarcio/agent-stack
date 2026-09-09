@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:setup-matt-pocock-skills",
+  "name": "setup-matt-pocock-skills",
+  "slug": "setup-matt-pocock-skills",
+  "full_slug": "top500_curated__setup-matt-pocock-skills",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.83,
+  "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/123_setup-matt-pocock-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/123_setup-matt-pocock-skills/SKILL.md",
+  "size_bytes": 6841,
+  "word_count": 1008,
+  "has_frontmatter": true,
+  "tags": []
+}

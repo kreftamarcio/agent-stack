@@ -1,0 +1,15 @@
+{
+  "name": "security-review",
+  "description": "How to review PRs for security \u2014 credentials, injection, workflow permissions, supply chain, git operation safety",
+  "url": "https://raw.githubusercontent.com/bradygaster/squad/refs/heads/dev/.copilot/skills/security-review/SKILL.md",
+  "project": "/bradygaster/squad",
+  "verified": true,
+  "versionCommitSha": "003f05f",
+  "benchmarkScore": 93,
+  "installCount": 5,
+  "relevance": 52.312164306640625,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "security"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:import-infrastructure-as-code",
+  "name": "import-infrastructure-as-code",
+  "slug": "import-infrastructure-as-code",
+  "full_slug": "global_registry__import-infrastructure-as-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Import existing Azure resources into Terraform using Azure CLI discovery and Azure Verified Modules (AVM). Use when asked to reverse-engineer live Azure infrastructure, generate Infrastructure as Code from existing subsc",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0821_4b0fb0d279c3_import-infrastructure-as-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0821_4b0fb0d279c3_import-infrastructure-as-code/SKILL.md",
+  "size_bytes": 18742,
+  "word_count": 2476,
+  "has_frontmatter": true,
+  "tags": []
+}

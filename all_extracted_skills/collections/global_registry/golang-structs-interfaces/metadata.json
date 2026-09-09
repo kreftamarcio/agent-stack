@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-structs-interfaces",
+  "name": "golang-structs-interfaces",
+  "slug": "golang-structs-interfaces",
+  "full_slug": "global_registry__golang-structs-interfaces",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang struct and interface design patterns — composition, embedding, type assertions, type switches, interface segregation, dependency injection via interfaces, struct field tags, and pointer vs value receivers. Use thi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1085_debd03a7d406_golang-structs-interfaces/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1085_debd03a7d406_golang-structs-interfaces/SKILL.md",
+  "size_bytes": 12174,
+  "word_count": 1768,
+  "has_frontmatter": true,
+  "tags": []
+}

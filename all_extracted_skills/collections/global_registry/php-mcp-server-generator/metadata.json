@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:php-mcp-server-generator",
+  "name": "php-mcp-server-generator",
+  "slug": "php-mcp-server-generator",
+  "full_slug": "global_registry__php-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate a complete PHP Model Context Protocol server project with tools, resources, prompts, and tests using the official PHP SDK",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0842_986300dac503_php-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0842_986300dac503_php-mcp-server-generator/SKILL.md",
+  "size_bytes": 10897,
+  "word_count": 1076,
+  "has_frontmatter": true,
+  "tags": []
+}

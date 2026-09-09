@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-video-generation",
+  "name": "ai-video-generation",
+  "slug": "ai-video-generation",
+  "full_slug": "global_registry__ai-video-generation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 58.63,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1489_f89da34ce582_ai-video-generation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1489_f89da34ce582_ai-video-generation/SKILL.md",
+  "size_bytes": 24829,
+  "word_count": 2556,
+  "has_frontmatter": true,
+  "tags": []
+}

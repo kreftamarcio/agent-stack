@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-guardian",
+  "name": "context-guardian",
+  "slug": "context-guardian",
+  "full_slug": "global_registry__context-guardian",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 20.21,
+  "description": "Guardiao de contexto que preserva dados criticos antes da compactacao automatica. Snapshots, verificacao de integridade e zero perda de informacao.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3834_751971de8d53_context-guardian/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3834_751971de8d53_context-guardian/SKILL.md",
+  "size_bytes": 1557,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

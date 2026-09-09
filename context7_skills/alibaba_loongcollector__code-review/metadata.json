@@ -1,0 +1,16 @@
+{
+  "name": "code-review",
+  "description": "在进行 Code Review 时，使用这个技能对 LoongCollector 变更进行安全导向、架构一致性优先的深度代码评审。",
+  "url": "https://raw.githubusercontent.com/alibaba/loongcollector/refs/heads/main/.cursor/skills/code-review/SKILL.md",
+  "project": "/alibaba/loongcollector",
+  "verified": false,
+  "versionCommitSha": "aff876c",
+  "benchmarkScore": 82,
+  "relevance": 261.0388488769531,
+  "trustScore": 8.5,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 6589
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:test-framework-migration-skill",
+  "name": "test-framework-migration-skill",
+  "slug": "test-framework-migration-skill",
+  "full_slug": "global_registry__test-framework-migration-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3002_4ec17b3afaa1_test-framework-migration-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3002_4ec17b3afaa1_test-framework-migration-skill/SKILL.md",
+  "size_bytes": 1401,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gsap-utils",
+  "name": "gsap-utils",
+  "slug": "gsap-utils",
+  "full_slug": "global_registry__gsap-utils",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.69,
+  "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0629_ad01e026cd02_gsap-utils/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0629_ad01e026cd02_gsap-utils/SKILL.md",
+  "size_bytes": 12093,
+  "word_count": 1704,
+  "has_frontmatter": true,
+  "tags": []
+}

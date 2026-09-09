@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vibecode-production-qa-validator",
+  "name": "vibecode-production-qa-validator",
+  "slug": "vibecode-production-qa-validator",
+  "full_slug": "global_registry__vibecode-production-qa-validator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX cards, error boundaries, database, secure ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3062_0c3dd58dd903_vibecode-production-qa-validator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3062_0c3dd58dd903_vibecode-production-qa-validator/SKILL.md",
+  "size_bytes": 1685,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

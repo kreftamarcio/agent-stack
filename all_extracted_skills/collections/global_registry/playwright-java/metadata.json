@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:playwright-java",
+  "name": "playwright-java",
+  "slug": "playwright-java",
+  "full_slug": "global_registry__playwright-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allure reporting, and parallel execution.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6566_99583e6196c6_playwright-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6566_99583e6196c6_playwright-java/SKILL.md",
+  "size_bytes": 1567,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

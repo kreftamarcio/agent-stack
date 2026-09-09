@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wiki-qa",
+  "name": "wiki-qa",
+  "slug": "wiki-qa",
+  "full_slug": "global_registry__wiki-qa",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.31,
+  "description": "Answer repository questions grounded entirely in source code evidence. Use when user asks a question about the codebase, user wants to understand a specific file, function, or component, or user asks \\\"how does X work\\\" ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8106_abb67e15526a_wiki-qa/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8106_abb67e15526a_wiki-qa/SKILL.md",
+  "size_bytes": 1689,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

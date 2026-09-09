@@ -1,0 +1,34 @@
+---
+name: "handoff"
+description: "Compact the current conversation into a handoff document for another agent to pick up."
+category: "AI Agents & LLM Engineering"
+company: "Community"
+tier: aggregator
+score: 52.24
+rank: 3550
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/handoff/SKILL.md"
+license: "MIT"
+---
+
+# handoff
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/handoff/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3550 | **Score:** 52.24/100  
+> **Category:** AI Agents & LLM Engineering  
+> **AI Engineer Relevance:** `high`  
+
+## Description
+Compact the current conversation into a handoff document for another agent to pick up.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1942 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/handoff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/handoff/SKILL.md)

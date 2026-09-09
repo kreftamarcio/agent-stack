@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:arize-prompt-optimization",
+  "name": "arize-prompt-optimization",
+  "slug": "arize-prompt-optimization",
+  "full_slug": "global_registry__arize-prompt-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Optimizes, improves, and debugs LLM prompts using production trace data, evaluations, and annotations. Extracts prompts from spans, gathers performance signal, and runs a data-driven optimization loop using the ax CLI. U",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0547_6ded26f83d81_arize-prompt-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0547_6ded26f83d81_arize-prompt-optimization/SKILL.md",
+  "size_bytes": 19208,
+  "word_count": 2704,
+  "has_frontmatter": true,
+  "tags": []
+}

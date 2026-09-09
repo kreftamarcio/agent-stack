@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:task-intelligence",
+  "name": "task-intelligence",
+  "slug": "task-intelligence",
+  "full_slug": "global_registry__task-intelligence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Protocolo de Intelig\\u00eancia Pr\\u00e9-Tarefa \\u2014 ativa TODOS os agentes relevantes do ecossistema ANTES de executar qualquer tarefa solicitada pelo usu\\u00e1rio.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1706_9c5f255ee539_task-intelligence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1706_9c5f255ee539_task-intelligence/SKILL.md",
+  "size_bytes": 1434,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

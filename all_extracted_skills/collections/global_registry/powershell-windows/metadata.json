@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:powershell-windows",
+  "name": "powershell-windows",
+  "slug": "powershell-windows",
+  "full_slug": "global_registry__powershell-windows",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.37,
+  "description": "PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7624_320d8a00db92_powershell-windows/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7624_320d8a00db92_powershell-windows/SKILL.md",
+  "size_bytes": 1402,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

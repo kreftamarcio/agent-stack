@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:postgresql-code-review",
+  "name": "postgresql-code-review",
+  "slug": "postgresql-code-review",
+  "full_slug": "global_registry__postgresql-code-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 67.85,
+  "description": "PostgreSQL-specific code review assistant focusing on PostgreSQL best practices, anti-patterns, and unique quality standards. Covers JSONB operations, array usage, custom types, schema design, function optimization, and ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0845_15768f465ffd_postgresql-code-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0845_15768f465ffd_postgresql-code-review/SKILL.md",
+  "size_bytes": 7439,
+  "word_count": 992,
+  "has_frontmatter": true,
+  "tags": []
+}

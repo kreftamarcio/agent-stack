@@ -1,0 +1,9 @@
+{
+  "name": "cpo-code-review",
+  "slug": "cpo-code-review",
+  "origin": "q1eval_sources",
+  "source_file": "cpo-code-review.md",
+  "description": "Code review a pull request",
+  "size_bytes": 7422,
+  "tier": "eval"
+}

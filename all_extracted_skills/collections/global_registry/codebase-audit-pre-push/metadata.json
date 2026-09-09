@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codebase-audit-pre-push",
+  "name": "codebase-audit-pre-push",
+  "slug": "codebase-audit-pre-push",
+  "full_slug": "global_registry__codebase-audit-pre-push",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every file line-by-line for production readiness.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5582_d66cf3f6d9bb_codebase-audit-pre-push/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5582_d66cf3f6d9bb_codebase-audit-pre-push/SKILL.md",
+  "size_bytes": 1584,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-textures",
+  "name": "threejs-textures",
+  "slug": "threejs-textures",
+  "full_slug": "global_registry__threejs-textures",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.9,
+  "description": "Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4933_a144f4855dc0_threejs-textures/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4933_a144f4855dc0_threejs-textures/SKILL.md",
+  "size_bytes": 1622,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

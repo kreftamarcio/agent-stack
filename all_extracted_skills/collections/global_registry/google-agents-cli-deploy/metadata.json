@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-agents-cli-deploy",
+  "name": "google-agents-cli-deploy",
+  "slug": "google-agents-cli-deploy",
+  "full_slug": "global_registry__google-agents-cli-deploy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 87.6,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0023_4732e8f16a8f_google-agents-cli-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0023_4732e8f16a8f_google-agents-cli-deploy/SKILL.md",
+  "size_bytes": 28469,
+  "word_count": 3637,
+  "has_frontmatter": true,
+  "tags": []
+}

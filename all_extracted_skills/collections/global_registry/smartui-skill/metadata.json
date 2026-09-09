@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:smartui-skill",
+  "name": "smartui-skill",
+  "slug": "smartui-skill",
+  "full_slug": "global_registry__smartui-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.5,
+  "description": "Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic \\u2014 works with Playwright, Selenium, Cypress, Puppeteer. Use when user mentions \\\"SmartUI\\\", \\\"v",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7580_7aa99e6fe66a_smartui-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7580_7aa99e6fe66a_smartui-skill/SKILL.md",
+  "size_bytes": 1814,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

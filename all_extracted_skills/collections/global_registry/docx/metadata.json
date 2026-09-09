@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:docx",
+  "name": "docx",
+  "slug": "docx",
+  "full_slug": "global_registry__docx",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 94.75,
+  "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0005_151931566599_docx/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0005_151931566599_docx/SKILL.md",
+  "size_bytes": 6911,
+  "word_count": 975,
+  "has_frontmatter": true,
+  "tags": []
+}

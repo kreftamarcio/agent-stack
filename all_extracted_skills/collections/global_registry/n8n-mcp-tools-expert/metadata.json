@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-mcp-tools-expert",
+  "name": "n8n-mcp-tools-expert",
+  "slug": "n8n-mcp-tools-expert",
+  "full_slug": "global_registry__n8n-mcp-tools-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.66,
+  "description": "Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using any n8n-mcp tool. Provides tool selection guidance, paramet",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4491_fb052fd9b5ca_n8n-mcp-tools-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4491_fb052fd9b5ca_n8n-mcp-tools-expert/SKILL.md",
+  "size_bytes": 1791,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

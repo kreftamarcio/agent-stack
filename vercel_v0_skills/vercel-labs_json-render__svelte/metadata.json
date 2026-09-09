@@ -1,0 +1,15 @@
+{
+  "name": "svelte",
+  "description": "Svelte 5 renderer for json-render that turns JSON specs into Svelte component trees. Use when working with @json-render/svelte, building Svelte UIs from JSON, creating component catalogs, or rendering AI-generated specs.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/svelte/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 97,
+  "installCount": 11,
+  "relevance": 88.27552032470703,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

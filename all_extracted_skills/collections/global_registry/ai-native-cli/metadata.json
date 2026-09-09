@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-native-cli",
+  "name": "ai-native-cli",
+  "slug": "ai-native-cli",
+  "full_slug": "global_registry__ai-native-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design spec with 98 rules for building CLI tools that AI agents can safely use. Covers structured JSON output, error handling, input contracts, safety guardrails, exit codes, and agent self-description.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5067_9c9d6c7cf9a4_ai-native-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5067_9c9d6c7cf9a4_ai-native-cli/SKILL.md",
+  "size_bytes": 1621,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:youtube-transcript-extractor",
+  "name": "YouTube Transcript Extractor",
+  "slug": "youtube-transcript-extractor",
+  "full_slug": "official_providers__youtube-transcript-extractor",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.04,
+  "description": "Extracts timestamped transcripts from YouTube videos for translation, summarization, and content creation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/YouTube_Transcript_Extractor_3e0f360553cd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/YouTube_Transcript_Extractor_3e0f360553cd/SKILL.md",
+  "size_bytes": 1363,
+  "word_count": 166,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ditto",
+  "name": "ditto",
+  "slug": "ditto",
+  "full_slug": "global_registry__ditto",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot CLI, or OpenCode sessions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5796_ceef568c12b3_ditto/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5796_ceef568c12b3_ditto/SKILL.md",
+  "size_bytes": 1499,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

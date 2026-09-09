@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-state-management",
+  "name": "react-state-management",
+  "slug": "react-state-management",
+  "full_slug": "global_registry__react-state-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2837_c5667c719c4a_react-state-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2837_c5667c719c4a_react-state-management/SKILL.md",
+  "size_bytes": 1537,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

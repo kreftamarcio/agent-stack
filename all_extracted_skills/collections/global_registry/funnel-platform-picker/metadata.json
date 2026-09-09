@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:funnel-platform-picker",
+  "name": "funnel-platform-picker",
+  "slug": "funnel-platform-picker",
+  "full_slug": "global_registry__funnel-platform-picker",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.15,
+  "description": "Choose a landing page or sales funnel platform by working out the real total cost and lock-in for a specific case - comparing ClickFunnels, CartFlows, FunnelKit, systeme.io, GoHighLevel, Shopify apps, hand-rolled pages a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1928_82256077b36b_funnel-platform-picker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1928_82256077b36b_funnel-platform-picker/SKILL.md",
+  "size_bytes": 9953,
+  "word_count": 1607,
+  "has_frontmatter": true,
+  "tags": []
+}

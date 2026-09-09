@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-web-pubsub-ts",
+  "name": "azure-web-pubsub-ts",
+  "slug": "azure-web-pubsub-ts",
+  "full_slug": "global_registry__azure-web-pubsub-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Real-time messaging with WebSocket connections and pub/sub patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2236_14897b5ac40c_azure-web-pubsub-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2236_14897b5ac40c_azure-web-pubsub-ts/SKILL.md",
+  "size_bytes": 1254,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lore",
+  "name": "lore",
+  "slug": "lore",
+  "full_slug": "global_registry__lore",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Markdown project memory for AI agents. Use for decisions, architecture, conventions, monorepo scopes, `.lore/`, or `lore` commands; not native `/init`/`/compact` or generic init/compress/audit/query.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1449_aeb2c33e6e35_lore/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1449_aeb2c33e6e35_lore/SKILL.md",
+  "size_bytes": 1437,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

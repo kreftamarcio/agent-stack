@@ -1,0 +1,15 @@
+{
+  "name": "react-web",
+  "description": "React web development with hooks, React Query, Zustand",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/react-web/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 90,
+  "installCount": 241,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 53.8944091796875,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "react"
+  ]
+}

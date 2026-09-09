@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-vision-trainer",
+  "name": "huggingface-vision-trainer",
+  "slug": "huggingface-vision-trainer",
+  "full_slug": "global_registry__huggingface-vision-trainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.25,
+  "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet, ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0532_952e0f3a1cf9_huggingface-vision-trainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0532_952e0f3a1cf9_huggingface-vision-trainer/SKILL.md",
+  "size_bytes": 30195,
+  "word_count": 3408,
+  "has_frontmatter": true,
+  "tags": []
+}

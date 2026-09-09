@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:recipe-research-agent",
+  "name": "recipe-research-agent",
+  "slug": "recipe-research-agent",
+  "full_slug": "context7_verified__recipe-research-agent",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Full recipe for a web research agent with memory, semantic search, hallucination verification, and source-cited synthesis.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tylerjrbuell_reactive-agents-ts__recipe-research-agent/SKILL.md",
+  "relative_path": "context7_skills/tylerjrbuell_reactive-agents-ts__recipe-research-agent/SKILL.md",
+  "size_bytes": 4324,
+  "word_count": 533,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:senior-fullstack",
+  "name": "senior-fullstack",
+  "slug": "senior-fullstack",
+  "full_slug": "global_registry__senior-fullstack",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 59.77,
+  "description": "Complete toolkit for senior fullstack with modern tools and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1476_b26e300c2afb_senior-fullstack/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1476_b26e300c2afb_senior-fullstack/SKILL.md",
+  "size_bytes": 1253,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

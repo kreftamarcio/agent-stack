@@ -1,0 +1,15 @@
+{
+  "name": "eval",
+  "description": "Evaluate and rank agent results by metric or LLM judge for an AgentHub session.",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/engineering/agenthub/skills/eval/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "2f57ef8",
+  "benchmarkScore": 72,
+  "installCount": 4,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 62.7076530456543,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "eval"
+  ]
+}

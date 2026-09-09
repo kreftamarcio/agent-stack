@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-google-wire",
+  "name": "golang-google-wire",
+  "slug": "golang-google-wire",
+  "full_slug": "global_registry__golang-google-wire",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Compile-time dependency injection in Golang using google/wire — wire.NewSet, wire.Build, wire.Bind (interface→concrete), wire.Struct, wire.Value, wire.InterfaceValue, wire.FieldsOf, cleanup functions, //go:build wireinje",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1065_242780787982_golang-google-wire/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1065_242780787982_golang-google-wire/SKILL.md",
+  "size_bytes": 11139,
+  "word_count": 1421,
+  "has_frontmatter": true,
+  "tags": []
+}

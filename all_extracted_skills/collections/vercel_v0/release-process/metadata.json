@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:release-process",
+  "name": "release-process",
+  "slug": "release-process",
+  "full_slug": "vercel_v0__release-process",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 9.5,
+  "description": "Operate Squad's automated insider, preview, and stable release channels safely",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/bradygaster_squad__release-process/SKILL.md",
+  "relative_path": "vercel_v0_skills/bradygaster_squad__release-process/SKILL.md",
+  "size_bytes": 4219,
+  "word_count": 538,
+  "has_frontmatter": true,
+  "tags": []
+}

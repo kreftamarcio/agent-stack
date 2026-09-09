@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:performance-testing-review-multi-agent-review",
+  "name": "performance-testing-review-multi-agent-review",
+  "slug": "performance-testing-review-multi-agent-review",
+  "full_slug": "global_registry__performance-testing-review-multi-agent-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 53.19,
+  "description": "Use when working with performance testing review multi agent review",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3341_67487c75993f_performance-testing-review-multi-agent-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3341_67487c75993f_performance-testing-review-multi-agent-review/SKILL.md",
+  "size_bytes": 1418,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

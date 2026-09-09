@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:screen-adverse-media",
+  "name": "screen-adverse-media",
+  "slug": "screen-adverse-media",
+  "full_slug": "global_registry__screen-adverse-media",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.7,
+  "description": "Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure \\u2014 corroboration-gated, returns \\\"review\\\" never \\\"guilty\\\". Use when the user asks to screen someone before onboarding, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7503_3971f2a48330_screen-adverse-media/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7503_3971f2a48330_screen-adverse-media/SKILL.md",
+  "size_bytes": 1895,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

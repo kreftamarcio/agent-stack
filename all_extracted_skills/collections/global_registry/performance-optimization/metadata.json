@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:performance-optimization",
+  "name": "performance-optimization",
+  "slug": "performance-optimization",
+  "full_slug": "global_registry__performance-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use when profiling reveals bottlenecks that ne",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6551_c8961c698d2b_performance-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6551_c8961c698d2b_performance-optimization/SKILL.md",
+  "size_bytes": 1760,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

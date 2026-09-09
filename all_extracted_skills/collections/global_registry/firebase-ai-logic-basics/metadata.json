@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase-ai-logic-basics",
+  "name": "firebase-ai-logic-basics",
+  "slug": "firebase-ai-logic-basics",
+  "full_slug": "global_registry__firebase-ai-logic-basics",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AiAndMachineLearning",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.96,
+  "description": "Official skill for integrating Firebase AI Logic (Gemini API) into web applications. Covers setup, multimodal inference, structured output, and security.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0662_46818e144f22_firebase-ai-logic-basics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0662_46818e144f22_firebase-ai-logic-basics/SKILL.md",
+  "size_bytes": 9057,
+  "word_count": 1126,
+  "has_frontmatter": true,
+  "tags": []
+}

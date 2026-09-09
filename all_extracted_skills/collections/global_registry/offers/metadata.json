@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:offers",
+  "name": "offers",
+  "slug": "offers",
+  "full_slug": "global_registry__offers",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "When the user wants to design, construct, or improve an offer \\u2014 the thing they actually sell \\u2014 including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, and payment structure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1660_13416f57aa16_offers/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1660_13416f57aa16_offers/SKILL.md",
+  "size_bytes": 1492,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

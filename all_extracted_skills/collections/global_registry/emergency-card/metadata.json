@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:emergency-card",
+  "name": "emergency-card",
+  "slug": "emergency-card",
+  "full_slug": "global_registry__emergency-card",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "\\u751f\\u6210\\u7d27\\u6025\\u60c5\\u51b5\\u4e0b\\u5feb\\u901f\\u8bbf\\u95ee\\u7684\\u533b\\u7597\\u4fe1\\u606f\\u6458\\u8981\\u5361\\u7247\\u3002\\u5f53\\u7528\\u6237\\u9700\\u8981\\u65c5\\u884c\\u3001\\u5c31\\u8bca\\u51c6\\u5907\\u3001\\u7d27\\u6025\\u60",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5855_8ab34fc2b947_emergency-card/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5855_8ab34fc2b947_emergency-card/SKILL.md",
+  "size_bytes": 2259,
+  "word_count": 109,
+  "has_frontmatter": true,
+  "tags": []
+}

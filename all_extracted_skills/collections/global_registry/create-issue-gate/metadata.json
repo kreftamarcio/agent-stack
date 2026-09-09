@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-issue-gate",
+  "name": "create-issue-gate",
+  "slug": "create-issue-gate",
+  "full_slug": "global_registry__create-issue-gate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.95,
+  "description": "Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3394_9390c763f22b_create-issue-gate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3394_9390c763f22b_create-issue-gate/SKILL.md",
+  "size_bytes": 1370,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

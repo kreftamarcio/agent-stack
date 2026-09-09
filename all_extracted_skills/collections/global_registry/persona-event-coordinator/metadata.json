@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:persona-event-coordinator",
+  "name": "persona-event-coordinator",
+  "slug": "persona-event-coordinator",
+  "full_slug": "global_registry__persona-event-coordinator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "persona",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.05,
+  "description": "Plan and manage events — scheduling, invitations, and logistics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1250_bc220dc3b2a5_persona-event-coordinator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1250_bc220dc3b2a5_persona-event-coordinator/SKILL.md",
+  "size_bytes": 1331,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

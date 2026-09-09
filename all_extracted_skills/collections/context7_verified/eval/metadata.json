@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:eval",
+  "name": "eval",
+  "slug": "eval",
+  "full_slug": "context7_verified__eval",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.7,
+  "description": "Formal evaluation framework implementing eval-driven development (EDD). Define evals before coding, run continuously, track pass@k metrics.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/luohaothu_everything-codex__eval/SKILL.md",
+  "relative_path": "context7_skills/luohaothu_everything-codex__eval/SKILL.md",
+  "size_bytes": 3166,
+  "word_count": 461,
+  "has_frontmatter": true,
+  "tags": []
+}

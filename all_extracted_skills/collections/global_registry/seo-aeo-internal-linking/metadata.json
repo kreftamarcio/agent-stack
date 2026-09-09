@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-aeo-internal-linking",
+  "name": "seo-aeo-internal-linking",
+  "slug": "seo-aeo-internal-linking",
+  "full_slug": "global_registry__seo-aeo-internal-linking",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.99,
+  "description": "Maps internal link opportunities between pages with anchor text, placement instructions, orphan page detection, and cannibalization checks. Activate when the user wants to build an internal linking strategy or find link ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7376_328f10ff22e1_seo-aeo-internal-linking/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7376_328f10ff22e1_seo-aeo-internal-linking/SKILL.md",
+  "size_bytes": 1788,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:changelog-updates",
+  "name": "changelog-updates",
+  "slug": "changelog-updates",
+  "full_slug": "global_registry__changelog-updates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.05,
+  "description": "Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breaking change announcements, deprecation notices, and building an",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1954_f0bd7f8589c4_changelog-updates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1954_f0bd7f8589c4_changelog-updates/SKILL.md",
+  "size_bytes": 1617,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-voicelive-java",
+  "name": "azure-ai-voicelive-java",
+  "slug": "azure-ai-voicelive-java",
+  "full_slug": "global_registry__azure-ai-voicelive-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure AI VoiceLive SDK for Java. Real-time bidirectional voice conversations with AI assistants using WebSocket.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5251_b88eb27cad23_azure-ai-voicelive-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5251_b88eb27cad23_azure-ai-voicelive-java/SKILL.md",
+  "size_bytes": 1518,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

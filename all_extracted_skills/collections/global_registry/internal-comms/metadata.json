@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:internal-comms",
+  "name": "internal-comms",
+  "slug": "internal-comms",
+  "full_slug": "global_registry__internal-comms",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 88.81,
+  "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0020_7154e824d3dc_internal-comms/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0020_7154e824d3dc_internal-comms/SKILL.md",
+  "size_bytes": 1511,
+  "word_count": 211,
+  "has_frontmatter": true,
+  "tags": []
+}

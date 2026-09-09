@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react19-source-patterns",
+  "name": "react19-source-patterns",
+  "slug": "react19-source-patterns",
+  "full_slug": "global_registry__react19-source-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.97,
+  "description": "Reference for React 19 source-file migration patterns, including API changes, ref handling, and context updates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0697_3660bdf4a524_react19-source-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0697_3660bdf4a524_react19-source-patterns/SKILL.md",
+  "size_bytes": 1977,
+  "word_count": 260,
+  "has_frontmatter": true,
+  "tags": []
+}

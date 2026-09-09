@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:csharp-docs",
+  "name": "csharp-docs",
+  "slug": "csharp-docs",
+  "full_slug": "global_registry__csharp-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 67.77,
+  "description": "Ensure that C# types are documented with XML comments and follow best practices for documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0905_3fb46be22c47_csharp-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0905_3fb46be22c47_csharp-docs/SKILL.md",
+  "size_bytes": 4082,
+  "word_count": 644,
+  "has_frontmatter": true,
+  "tags": []
+}

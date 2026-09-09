@@ -1,0 +1,33 @@
+---
+name: "pptx-official"
+description: "A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks."
+category: "Documents & Office"
+company: "Community"
+tier: aggregator
+score: 57.21
+rank: 1672
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pptx-official/SKILL.md"
+---
+
+# pptx-official
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pptx-official/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1672 | **Score:** 57.21/100  
+> **Category:** Documents & Office  
+> **AI Engineer Relevance:** `low`  
+
+## Description
+A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 56 (1239929 bytes)
+- **Embedded Scripts:** 5
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/pptx-official/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pptx-official/SKILL.md)

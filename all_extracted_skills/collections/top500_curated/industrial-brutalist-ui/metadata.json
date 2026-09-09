@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:industrial-brutalist-ui",
+  "name": "industrial-brutalist-ui",
+  "slug": "industrial-brutalist-ui",
+  "full_slug": "top500_curated__industrial-brutalist-ui",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.58,
+  "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/333_industrial-brutalist-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/333_industrial-brutalist-ui/SKILL.md",
+  "size_bytes": 8456,
+  "word_count": 1075,
+  "has_frontmatter": true,
+  "tags": []
+}

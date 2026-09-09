@@ -1,0 +1,97 @@
+{
+ "id": "b63ba8fb904e",
+ "company": "larksuite",
+ "tier": "registry",
+ "official": false,
+ "owner": "larksuite",
+ "repo": "cli",
+ "repo_full": "larksuite/cli",
+ "branch": "main",
+ "skill_path": "skills/lark-sheets/SKILL.md",
+ "skill_dir": "skills/lark-sheets",
+ "dir_name": "lark-sheets",
+ "url": "https://github.com/larksuite/cli/blob/main/skills/lark-sheets/SKILL.md",
+ "name": "lark-sheets",
+ "description": "飞书电子表格：创建和操作电子表格。支持创建表格、管理工作表与行列结构（增删/合并/调整尺寸/隐藏/冻结）、读写单元格（值/公式/样式/批注/单元格图片）、查找替换、多操作批量更新，以及图表、透视表、条件格式、筛选器、迷你图、浮动图片等对象的创建与维护。当用户需要创建电子表格、管理工作表、批量读写或编辑数据、统计汇总与可视化、表格美化、公式计算（含 Excel 公式迁移）、金融/财务建模（DCF、三张表、预算、Sensitivity 等）等任务时使用。若用户是想按名称或关键词搜索云空间（云盘/云存储）里的表格文件，请改用 lark-drive 的 drive +search 先定位资源。当用户给出 doubao.com 的 /sheets/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "requires": {
+   "bins": [
+    "lark-cli"
+   ],
+   "siblings": [
+    "lark-shared"
+   ]
+  },
+  "cliHelp": "lark-cli sheets --help"
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name",
+  "version"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": true,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 7,
+ "n_references": 21,
+ "n_files": 29,
+ "total_bytes": 494831,
+ "body_words": 3463,
+ "n_headings": 18,
+ "n_code_blocks": 3,
+ "n_links": 0,
+ "category": "Documents & Office",
+ "categories": [
+  "Documents & Office",
+  "Data, ML & Research",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 4,
+ "repo_stars": 17049,
+ "repo_forks": 1381,
+ "repo_pushed_at": "2026-09-07T16:29:43Z",
+ "repo_pushed_days_ago": 0,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
+ "meta_source": "api.github.com",
+ "registry_installs": 434845,
+ "registry_weekly_installs": 92133,
+ "registry_installs_24h": null,
+ "registry_rank": 89,
+ "registry_official_badge": false,
+ "content_sha1": "b055b93025ba487b",
+ "body_sha1": "482959cc4a8b804e",
+ "body_chars": 25130,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 81.55,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 20.15,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 9,
+  "adoption": 9.4
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 112
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-code-expert",
+  "name": "claude-code-expert",
+  "slug": "claude-code-expert",
+  "full_slug": "global_registry__claude-code-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.93,
+  "description": "Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permissoes e integracao com ecossistemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1986_c226cef7da99_claude-code-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1986_c226cef7da99_claude-code-expert/SKILL.md",
+  "size_bytes": 1555,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

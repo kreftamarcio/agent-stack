@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-workflow-meeting-summary",
+  "name": "lark-workflow-meeting-summary",
+  "slug": "lark-workflow-meeting-summary",
+  "full_slug": "global_registry__lark-workflow-meeting-summary",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.54,
+  "description": "会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0374_74107693227f_lark-workflow-meeting-summary/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0374_74107693227f_lark-workflow-meeting-summary/SKILL.md",
+  "size_bytes": 7150,
+  "word_count": 424,
+  "has_frontmatter": true,
+  "tags": []
+}

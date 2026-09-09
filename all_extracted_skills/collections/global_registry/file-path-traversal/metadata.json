@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:file-path-traversal",
+  "name": "file-path-traversal",
+  "slug": "file-path-traversal",
+  "full_slug": "global_registry__file-path-traversal",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Identify and exploit file path traversal (directory traversal) vulnerabilities that allow attackers to read arbitrary files on the server, potentially including sensitive configuration files, credentials, and source code",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2482_60cf929a9294_file-path-traversal/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2482_60cf929a9294_file-path-traversal/SKILL.md",
+  "size_bytes": 1561,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-automation",
+  "name": "figma-automation",
+  "slug": "figma-automation",
+  "full_slug": "global_registry__figma-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5912_16d14a86a50f_figma-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5912_16d14a86a50f_figma-automation/SKILL.md",
+  "size_bytes": 1524,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

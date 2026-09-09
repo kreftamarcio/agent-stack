@@ -1,0 +1,15 @@
+{
+  "name": "typescript-sdk",
+  "description": "TypeScript SDK patterns for Opik. Use when working in sdks/typescript.",
+  "url": "https://raw.githubusercontent.com/comet-ml/opik/refs/heads/main/.agents/skills/typescript-sdk/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "ae5f993",
+  "benchmarkScore": 92,
+  "installCount": 25,
+  "project": "/comet-ml/opik",
+  "relevance": 60.37852478027344,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "typescript"
+  ]
+}

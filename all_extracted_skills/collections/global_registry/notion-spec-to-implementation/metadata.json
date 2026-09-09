@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:notion-spec-to-implementation",
+  "name": "notion-spec-to-implementation",
+  "slug": "notion-spec-to-implementation",
+  "full_slug": "global_registry__notion-spec-to-implementation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.37,
+  "description": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0198_139258b983ba_notion-spec-to-implementation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0198_139258b983ba_notion-spec-to-implementation/SKILL.md",
+  "size_bytes": 3521,
+  "word_count": 449,
+  "has_frontmatter": true,
+  "tags": []
+}

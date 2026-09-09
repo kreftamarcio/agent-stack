@@ -1,0 +1,33 @@
+---
+name: "iconsax-library"
+description: "Extensive icon library and AI-driven icon generation skill for premium UI/UX design."
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 12.9
+rank: 7840
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md"
+---
+
+# iconsax-library
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7840 | **Score:** 12.9/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Extensive icon library and AI-driven icon generation skill for premium UI/UX design.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (2523 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md)

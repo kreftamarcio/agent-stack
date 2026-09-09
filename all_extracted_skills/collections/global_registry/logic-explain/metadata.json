@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:logic-explain",
+  "name": "logic-explain",
+  "slug": "logic-explain",
+  "full_slug": "global_registry__logic-explain",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.6,
+  "description": "Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (interprocedural, with name resolution and type transitions).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7548_8fbb4a6ff9c5_logic-explain/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7548_8fbb4a6ff9c5_logic-explain/SKILL.md",
+  "size_bytes": 1563,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

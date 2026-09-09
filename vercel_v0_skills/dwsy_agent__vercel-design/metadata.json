@@ -1,0 +1,15 @@
+{
+  "name": "vercel-design",
+  "description": "Vercel \u8bbe\u8ba1\u6307\u5357 - \u6784\u5efa\u9ad8\u8d28\u91cf Web \u5e94\u7528\u7684\u6700\u4f73\u5b9e\u8df5\uff0c\u5305\u542b\u73b0\u4ee3 UI/UX \u539f\u5219\u3001\u6027\u80fd\u4f18\u5316\u548c\u65e0\u969c\u788d\u6807\u51c6\u3002",
+  "url": "https://raw.githubusercontent.com/dwsy/agent/refs/heads/main/skills/vercel-design/SKILL.md",
+  "project": "/dwsy/agent",
+  "verified": false,
+  "versionCommitSha": "cbe652b",
+  "benchmarkScore": 72,
+  "installCount": 2,
+  "relevance": 57.34925079345703,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "vercel"
+  ]
+}

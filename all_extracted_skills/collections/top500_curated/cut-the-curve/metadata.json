@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:cut-the-curve",
+  "name": "cut-the-curve",
+  "slug": "cut-the-curve",
+  "full_slug": "top500_curated__cut-the-curve",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.14,
+  "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades fo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/359_cut-the-curve/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/359_cut-the-curve/SKILL.md",
+  "size_bytes": 18832,
+  "word_count": 2563,
+  "has_frontmatter": true,
+  "tags": []
+}

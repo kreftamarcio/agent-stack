@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:durable-objects",
+  "name": "durable-objects",
+  "slug": "durable-objects",
+  "full_slug": "global_registry__durable-objects",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.44,
+  "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0441_4f77d43b6fc3_durable-objects/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0441_4f77d43b6fc3_durable-objects/SKILL.md",
+  "size_bytes": 5506,
+  "word_count": 676,
+  "has_frontmatter": true,
+  "tags": []
+}

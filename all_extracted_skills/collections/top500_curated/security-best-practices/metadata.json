@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:security-best-practices",
+  "name": "security-best-practices",
+  "slug": "security-best-practices",
+  "full_slug": "top500_curated__security-best-practices",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.03,
+  "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-def",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/245_security-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/245_security-best-practices/SKILL.md",
+  "size_bytes": 8612,
+  "word_count": 1431,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-presence",
+  "name": "github-presence",
+  "slug": "github-presence",
+  "full_slug": "global_registry__github-presence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include \\\"GitHub README,\\\" \\\"README optimization,\\\" \\\"GitHub profile,\\\" \\\"GitHub stars,\\\" \\\"GitHub discoverability",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2536_f5d48b2168b5_github-presence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2536_f5d48b2168b5_github-presence/SKILL.md",
+  "size_bytes": 1632,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

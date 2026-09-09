@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:eval-runner",
+  "name": "eval-runner",
+  "slug": "eval-runner",
+  "full_slug": "context7_verified__eval-runner",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.6,
+  "description": "Create and run agent evals to verify AI output quality. Use when the user asks to test agent outputs, create eval cases, or benchmark skill performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/nickolai-brennan___vault__eval-runner/SKILL.md",
+  "relative_path": "context7_skills/nickolai-brennan___vault__eval-runner/SKILL.md",
+  "size_bytes": 903,
+  "word_count": 124,
+  "has_frontmatter": true,
+  "tags": []
+}

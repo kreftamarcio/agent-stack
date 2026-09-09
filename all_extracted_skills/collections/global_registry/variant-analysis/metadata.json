@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:variant-analysis",
+  "name": "variant-analysis",
+  "slug": "variant-analysis",
+  "full_slug": "global_registry__variant-analysis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing security vulnerabilities, or performing systematic code audit",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3055_b4040b2e9499_variant-analysis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3055_b4040b2e9499_variant-analysis/SKILL.md",
+  "size_bytes": 1606,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

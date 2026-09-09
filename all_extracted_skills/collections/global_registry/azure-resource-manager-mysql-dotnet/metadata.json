@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-resource-manager-mysql-dotnet",
+  "name": "azure-resource-manager-mysql-dotnet",
+  "slug": "azure-resource-manager-mysql-dotnet",
+  "full_slug": "global_registry__azure-resource-manager-mysql-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5359_16393ad4a9c9_azure-resource-manager-mysql-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5359_16393ad4a9c9_azure-resource-manager-mysql-dotnet/SKILL.md",
+  "size_bytes": 1541,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

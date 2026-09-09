@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:cpo-pr-review-toolkit",
+  "name": "cpo-pr-review-toolkit",
+  "slug": "cpo-pr-review-toolkit",
+  "full_slug": "eval_harness__cpo-pr-review-toolkit",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.0,
+  "description": "Comprehensive PR review using specialized agents",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/cpo-pr-review-toolkit/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/cpo-pr-review-toolkit/SKILL.md",
+  "size_bytes": 4997,
+  "word_count": 676,
+  "has_frontmatter": true,
+  "tags": []
+}

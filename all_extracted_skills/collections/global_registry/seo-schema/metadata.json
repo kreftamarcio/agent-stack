@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-schema",
+  "name": "seo-schema",
+  "slug": "seo-schema",
+  "full_slug": "global_registry__seo-schema",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says \\\"schema\\\", \\\"structured data\\\", \\\"rich results\\\", \\\"JSON-LD\\\", or \\\"markup\\\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6865_b53e2857d29d_seo-schema/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6865_b53e2857d29d_seo-schema/SKILL.md",
+  "size_bytes": 1623,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

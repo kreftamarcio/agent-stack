@@ -1,0 +1,97 @@
+{
+ "id": "0c27f900a760",
+ "company": "Z.ai (GLM)",
+ "tier": "official",
+ "official": true,
+ "owner": "zai-org",
+ "repo": "GLM-skills",
+ "repo_full": "zai-org/GLM-skills",
+ "branch": "main",
+ "skill_path": "skills/glm-image-gen/SKILL.md",
+ "skill_dir": "skills/glm-image-gen",
+ "dir_name": "glm-image-gen",
+ "url": "https://github.com/zai-org/GLM-skills/blob/main/skills/glm-image-gen/SKILL.md",
+ "name": "glm-image-gen",
+ "description": "Official skill for generating high-quality images from text prompts using ZhiPu GLM-Image API. Excellent at scientific illustrations, high-quality portraits, social media graphics, and commercial posters. Supports multiple aspect ratios, HD quality, and watermark control. Use this skill when the user wants to generate images, create AI art, text-to-image, or convert text descriptions into visual content.",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "openclaw": {
+   "requires": {
+    "env": [
+     "ZHIPU_API_KEY"
+    ]
+   },
+   "primaryEnv": "ZHIPU_API_KEY",
+   "emoji": "🎨",
+   "homepage": "https://github.com/zai-org/GLM-Image/tree/main/skills/glm-image-gen"
+  }
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": true,
+ "has_references": false,
+ "has_assets": false,
+ "n_scripts": 1,
+ "n_references": 0,
+ "n_files": 2,
+ "total_bytes": 22704,
+ "body_words": 1301,
+ "n_headings": 22,
+ "n_code_blocks": 17,
+ "n_links": 4,
+ "category": "Design, Frontend & Creative",
+ "categories": [
+  "Design, Frontend & Creative",
+  "AI Agents & LLM Engineering",
+  "Coding, DevOps & Infra"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 43,
+ "repo_stars": 474,
+ "repo_forks": 43,
+ "repo_pushed_at": "2026-04-15T12:28:08Z",
+ "repo_pushed_days_ago": 145,
+ "repo_license": "Apache-2.0",
+ "repo_archived": false,
+ "repo_description": "Official skills for the GLM family of models.",
+ "meta_source": null,
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "4fe3d4d8ed1824e1",
+ "body_sha1": "65695319c5c88ba7",
+ "body_chars": 9896,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 66.75,
+ "score_parts": {
+  "provenance": 30,
+  "popularity": 12.75,
+  "recency": 8,
+  "compliance": 10,
+  "richness": 6,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 975
+}

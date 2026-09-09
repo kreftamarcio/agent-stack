@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:leiloeiro-mercado",
+  "name": "leiloeiro-mercado",
+  "slug": "leiloeiro-mercado",
+  "full_slug": "global_registry__leiloeiro-mercado",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 58.19,
+  "description": "Analise de mercado imobiliario para leiloes. Liquidez, desagio tipico, ROI, estrategias de saida (flip/reforma/renda), Selic 2025 e benchmark CDI/FII.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1510_77f394a6e7ed_leiloeiro-mercado/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1510_77f394a6e7ed_leiloeiro-mercado/SKILL.md",
+  "size_bytes": 1413,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

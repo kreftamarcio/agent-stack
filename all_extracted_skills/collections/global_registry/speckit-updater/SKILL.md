@@ -1,0 +1,33 @@
+---
+name: "speckit-updater"
+description: "SpecKit Safe Update"
+category: "AI Agents & LLM Engineering"
+company: "Community"
+tier: aggregator
+score: 54.21
+rank: 2953
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/speckit-updater/SKILL.md"
+---
+
+# speckit-updater
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/speckit-updater/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2953 | **Score:** 54.21/100  
+> **Category:** AI Agents & LLM Engineering  
+> **AI Engineer Relevance:** `high`  
+
+## Description
+SpecKit Safe Update
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (8908 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/speckit-updater/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/speckit-updater/SKILL.md)

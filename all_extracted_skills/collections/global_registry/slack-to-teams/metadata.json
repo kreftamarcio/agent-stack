@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:slack-to-teams",
+  "name": "slack-to-teams",
+  "slug": "slack-to-teams",
+  "full_slug": "global_registry__slack-to-teams",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridging, and dual-platform bot development. USE FOR: migrating Slack bot to ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1392_3ca43bbc89d8_slack-to-teams/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1392_3ca43bbc89d8_slack-to-teams/SKILL.md",
+  "size_bytes": 9109,
+  "word_count": 1050,
+  "has_frontmatter": true,
+  "tags": []
+}

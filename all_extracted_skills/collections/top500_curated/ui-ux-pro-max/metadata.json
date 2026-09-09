@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ui-ux-pro-max",
+  "name": "ui-ux-pro-max",
+  "slug": "ui-ux-pro-max",
+  "full_slug": "top500_curated__ui-ux-pro-max",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 85.52,
+  "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, respon",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/037_ui-ux-pro-max/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/037_ui-ux-pro-max/SKILL.md",
+  "size_bytes": 15969,
+  "word_count": 2118,
+  "has_frontmatter": true,
+  "tags": []
+}

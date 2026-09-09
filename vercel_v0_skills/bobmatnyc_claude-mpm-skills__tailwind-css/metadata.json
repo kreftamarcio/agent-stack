@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-css",
+  "description": "Tailwind CSS utility-first framework for rapid UI development with responsive design and dark mode",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ui/styling/tailwind/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 90,
+  "installCount": 929,
+  "relevance": 68.42288970947266,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

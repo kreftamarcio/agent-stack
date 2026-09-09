@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:add-app-clip",
+  "name": "add-app-clip",
+  "slug": "add-app-clip",
+  "full_slug": "global_registry__add-app-clip",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their par",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4000_60365e721c22_add-app-clip/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4000_60365e721c22_add-app-clip/SKILL.md",
+  "size_bytes": 1674,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

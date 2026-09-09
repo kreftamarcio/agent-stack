@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dos-verify-done-claims",
+  "name": "dos-verify-done-claims",
+  "slug": "dos-verify-done-claims",
+  "full_slug": "global_registry__dos-verify-done-claims",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the DOS kernel's `dos verify` and `dos commit-audit` \\u2014 never the agent's own na",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2439_78af5caf6a50_dos-verify-done-claims/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2439_78af5caf6a50_dos-verify-done-claims/SKILL.md",
+  "size_bytes": 1604,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

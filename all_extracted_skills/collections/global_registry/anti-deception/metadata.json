@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:anti-deception",
+  "name": "anti-deception",
+  "slug": "anti-deception",
+  "full_slug": "global_registry__anti-deception",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.67,
+  "description": "Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsupported claims; separate evidence from persuasion and state uncertainty.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3457_b1db441418ea_anti-deception/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3457_b1db441418ea_anti-deception/SKILL.md",
+  "size_bytes": 1481,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

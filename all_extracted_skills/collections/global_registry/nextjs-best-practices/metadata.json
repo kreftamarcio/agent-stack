@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nextjs-best-practices",
+  "name": "nextjs-best-practices",
+  "slug": "nextjs-best-practices",
+  "full_slug": "global_registry__nextjs-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.44,
+  "description": "Next.js App Router principles. Server Components, data fetching, routing patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7602_e3d22446421d_nextjs-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7602_e3d22446421d_nextjs-best-practices/SKILL.md",
+  "size_bytes": 1458,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

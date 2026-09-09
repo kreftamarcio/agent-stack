@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:notion-research-documentation",
+  "name": "notion-research-documentation",
+  "slug": "notion-research-documentation",
+  "full_slug": "global_registry__notion-research-documentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 79.24,
+  "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0212_b3855ef20ac2_notion-research-documentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0212_b3855ef20ac2_notion-research-documentation/SKILL.md",
+  "size_bytes": 3404,
+  "word_count": 456,
+  "has_frontmatter": true,
+  "tags": []
+}

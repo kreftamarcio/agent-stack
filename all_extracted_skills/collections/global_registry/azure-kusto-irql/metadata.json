@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kusto-irql",
+  "name": "azure-kusto-irql",
+  "slug": "azure-kusto-irql",
+  "full_slug": "global_registry__azure-kusto-irql",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 49.07,
+  "description": "Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity investigations. Translates natural language hunting questions into composable IRQL pipelines using Get_*, Extract_*, and Enrich_* functions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3672_3c4508eb57e1_azure-kusto-irql/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3672_3c4508eb57e1_azure-kusto-irql/SKILL.md",
+  "size_bytes": 10489,
+  "word_count": 1397,
+  "has_frontmatter": true,
+  "tags": []
+}

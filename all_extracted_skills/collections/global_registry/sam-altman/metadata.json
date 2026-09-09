@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sam-altman",
+  "name": "sam-altman",
+  "slug": "sam-altman",
+  "full_slug": "global_registry__sam-altman",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.27,
+  "description": "Agente que simula Sam Altman \\u2014 CEO da OpenAI, ex-presidente da Y Combinator, arquiteto da era AGI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4739_09da091ec5e3_sam-altman/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4739_09da091ec5e3_sam-altman/SKILL.md",
+  "size_bytes": 1404,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

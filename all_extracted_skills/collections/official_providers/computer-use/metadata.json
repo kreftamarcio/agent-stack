@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:computer-use",
+  "name": "computer-use",
+  "slug": "computer-use",
+  "full_slug": "official_providers__computer-use",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 59.93,
+  "description": "Control the local desktop using the `computer` MCP tool from computer-use-mcp. Use when the user asks to operate local Mac/Windows apps, inspect the screen, click UI, type text, press shortcuts, scroll, drag, or interact",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/computer-use_feff63c6fb91/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/computer-use_feff63c6fb91/SKILL.md",
+  "size_bytes": 2526,
+  "word_count": 376,
+  "has_frontmatter": true,
+  "tags": []
+}

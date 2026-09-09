@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:onboarding",
+  "name": "onboarding",
+  "slug": "onboarding",
+  "full_slug": "global_registry__onboarding",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4275_dab61188c8b0_onboarding/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4275_dab61188c8b0_onboarding/SKILL.md",
+  "size_bytes": 1476,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

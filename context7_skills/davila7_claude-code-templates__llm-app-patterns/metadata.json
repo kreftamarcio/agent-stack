@@ -1,0 +1,15 @@
+{
+  "name": "llm-app-patterns",
+  "description": "Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI applications, implementing RAG, building agents, or setting up LLM observability.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/llm-app-patterns/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 90,
+  "installCount": 2,
+  "relevance": 52.896968841552734,
+  "trustScore": 10,
+  "matched_queries": [
+    "llm"
+  ]
+}

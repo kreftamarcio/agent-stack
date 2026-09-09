@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:weixin-channel-setup",
+  "name": "weixin-channel-setup",
+  "slug": "weixin-channel-setup",
+  "full_slug": "official_providers__weixin-channel-setup",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.11,
+  "description": "帮助用户快速配置和使用微信通道功能。当用户想要\"配置微信\"、\"连接微信\"、\"设置微信机器人\"、\"weixin setup\"、\"wechat channel\"时使用此技能。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/weixin-channel-setup_a2606f4ed15d/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/weixin-channel-setup_a2606f4ed15d/SKILL.md",
+  "size_bytes": 5357,
+  "word_count": 414,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:amplitude-automation",
+  "name": "amplitude-automation",
+  "slug": "amplitude-automation",
+  "full_slug": "global_registry__amplitude-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5081_f52f301947db_amplitude-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5081_f52f301947db_amplitude-automation/SKILL.md",
+  "size_bytes": 1556,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vr-ar",
+  "name": "vr-ar",
+  "slug": "vr-ar",
+  "full_slug": "global_registry__vr-ar",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.78,
+  "description": "VR/AR development principles. Comfort, interaction, performance requirements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7903_f2abd0e1168d_vr-ar/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7903_f2abd0e1168d_vr-ar/SKILL.md",
+  "size_bytes": 1392,
+  "word_count": 121,
+  "has_frontmatter": true,
+  "tags": []
+}

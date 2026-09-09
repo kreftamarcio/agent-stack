@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-send-team-announcement",
+  "name": "recipe-send-team-announcement",
+  "slug": "recipe-send-team-announcement",
+  "full_slug": "global_registry__recipe-send-team-announcement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.73,
+  "description": "Send a team announcement via both Gmail and a Google Chat space.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1306_81475d907bf2_recipe-send-team-announcement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1306_81475d907bf2_recipe-send-team-announcement/SKILL.md",
+  "size_bytes": 790,
+  "word_count": 105,
+  "has_frontmatter": true,
+  "tags": []
+}

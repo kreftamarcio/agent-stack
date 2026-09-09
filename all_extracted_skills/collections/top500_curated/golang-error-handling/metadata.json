@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:golang-error-handling",
+  "name": "golang-error-handling",
+  "slug": "golang-error-handling",
+  "full_slug": "top500_curated__golang-error-handling",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.35,
+  "description": "Idiomatic Golang error handling — creation, wrapping with %w, errors.Is/As, errors.Join, custom error types, sentinel errors, panic/recover, the single handling rule, structured logging with slog, HTTP request logging mi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/456_golang-error-handling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/456_golang-error-handling/SKILL.md",
+  "size_bytes": 7363,
+  "word_count": 900,
+  "has_frontmatter": true,
+  "tags": []
+}

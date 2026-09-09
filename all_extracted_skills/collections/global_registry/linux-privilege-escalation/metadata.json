@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linux-privilege-escalation",
+  "name": "linux-privilege-escalation",
+  "slug": "linux-privilege-escalation",
+  "full_slug": "global_registry__linux-privilege-escalation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.52,
+  "description": "Execute systematic privilege escalation assessments on Linux systems to identify and exploit misconfigurations, vulnerable services, and security weaknesses that allow elevation from low-privilege user access to root-lev",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4503_41e7e69a8d8a_linux-privilege-escalation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4503_41e7e69a8d8a_linux-privilege-escalation/SKILL.md",
+  "size_bytes": 1803,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

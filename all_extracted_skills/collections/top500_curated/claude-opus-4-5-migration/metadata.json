@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:claude-opus-4-5-migration",
+  "name": "claude-opus-4-5-migration",
+  "slug": "claude-opus-4-5-migration",
+  "full_slug": "top500_curated__claude-opus-4-5-migration",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 85.57,
+  "description": "Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handles model string updates and prompt adjus",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/036_claude-opus-4-5-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/036_claude-opus-4-5-migration/SKILL.md",
+  "size_bytes": 4746,
+  "word_count": 654,
+  "has_frontmatter": true,
+  "tags": []
+}

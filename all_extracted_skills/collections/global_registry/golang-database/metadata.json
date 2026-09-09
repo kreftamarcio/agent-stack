@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-database",
+  "name": "golang-database",
+  "slug": "golang-database",
+  "full_slug": "global_registry__golang-database",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Comprehensive guide for Go database access — parameterized queries, struct scanning, NULLable columns, transactions, isolation levels, SELECT FOR UPDATE, connection pool, batch processing, context propagation, and migrat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1062_d76aaa218002_golang-database/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1062_d76aaa218002_golang-database/SKILL.md",
+  "size_bytes": 11564,
+  "word_count": 1558,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:blog-writing-guide",
+  "name": "blog-writing-guide",
+  "slug": "blog-writing-guide",
+  "full_slug": "global_registry__blog-writing-guide",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "This skill enforces Sentry's blog writing standards across every post \\u2014 whether you're helping an engineer write their first blog post or a marketer draft a product announcement.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5440_44eab8364620_blog-writing-guide/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5440_44eab8364620_blog-writing-guide/SKILL.md",
+  "size_bytes": 1647,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

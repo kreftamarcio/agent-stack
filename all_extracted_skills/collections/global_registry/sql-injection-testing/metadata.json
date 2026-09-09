@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sql-injection-testing",
+  "name": "sql-injection-testing",
+  "slug": "sql-injection-testing",
+  "full_slug": "global_registry__sql-injection-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Execute comprehensive SQL injection vulnerability assessments on web applications to identify database security flaws, demonstrate exploitation techniques, and validate input sanitization mechanisms.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6940_57d0147fa6d5_sql-injection-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6940_57d0147fa6d5_sql-injection-testing/SKILL.md",
+  "size_bytes": 1653,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

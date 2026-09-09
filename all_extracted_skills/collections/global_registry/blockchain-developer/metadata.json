@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:blockchain-developer",
+  "name": "blockchain-developer",
+  "slug": "blockchain-developer",
+  "full_slug": "global_registry__blockchain-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise blockchain integrations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5438_b7ca36836305_blockchain-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5438_b7ca36836305_blockchain-developer/SKILL.md",
+  "size_bytes": 1623,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

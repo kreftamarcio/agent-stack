@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codebase-memory-mcp",
+  "name": "codebase-memory-mcp",
+  "slug": "codebase-memory-mcp",
+  "full_slug": "global_registry__codebase-memory-mcp",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Use when exploring unfamiliar code, mapping architecture, finding symbols or relationships, tracing callers, callees, data flow or dependencies, assessing impact, auditing dead or complex code, or handling explicit Codeb",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0770_4d6f7d8da613_codebase-memory-mcp/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0770_4d6f7d8da613_codebase-memory-mcp/SKILL.md",
+  "size_bytes": 7053,
+  "word_count": 1019,
+  "has_frontmatter": true,
+  "tags": []
+}

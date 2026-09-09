@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:grill-me",
+  "name": "grill-me",
+  "slug": "grill-me",
+  "full_slug": "global_registry__grill-me",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.69,
+  "description": "A relentless interview to sharpen a plan or design.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3649_529359e05e86_grill-me/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3649_529359e05e86_grill-me/SKILL.md",
+  "size_bytes": 1178,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

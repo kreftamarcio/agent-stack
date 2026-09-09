@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-nextjs-development",
+  "name": "react-nextjs-development",
+  "slug": "react-nextjs-development",
+  "full_slug": "global_registry__react-nextjs-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwind CSS, and modern frontend patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6696_70ce63b01f0a_react-nextjs-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6696_70ce63b01f0a_react-nextjs-development/SKILL.md",
+  "size_bytes": 1584,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

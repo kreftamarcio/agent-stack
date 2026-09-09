@@ -1,0 +1,17 @@
+{
+  "name": "docker",
+  "description": "Docker containerization for packaging applications with dependencies into isolated, portable units ensuring consistency across development, testing, and production environments.",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/universal/infrastructure/docker/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 83,
+  "installCount": 24,
+  "relevance": 73.69835662841797,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "docker"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 29619
+}

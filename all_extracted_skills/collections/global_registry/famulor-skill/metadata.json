@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:famulor-skill",
+  "name": "famulor-skill",
+  "slug": "famulor-skill",
+  "full_slug": "global_registry__famulor-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Operate Famulor assistants, communication history, campaigns, knowledge, automations, telephony, and workspace administration through its hosted MCP server.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4136_7d3fd1028d0a_famulor-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4136_7d3fd1028d0a_famulor-skill/SKILL.md",
+  "size_bytes": 1546,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

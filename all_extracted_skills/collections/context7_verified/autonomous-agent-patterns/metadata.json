@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:autonomous-agent-patterns",
+  "name": "autonomous-agent-patterns",
+  "slug": "autonomous-agent-patterns",
+  "full_slug": "context7_verified__autonomous-agent-patterns",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Design patterns for building autonomous coding agents. Covers tool integration, permission systems, browser automation, and human-in-the-loop workflows. Use when building AI agents, designing tool APIs, implementing perm",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/davila7_claude-code-templates__autonomous-agent-patterns/SKILL.md",
+  "relative_path": "context7_skills/davila7_claude-code-templates__autonomous-agent-patterns/SKILL.md",
+  "size_bytes": 23086,
+  "word_count": 2088,
+  "has_frontmatter": true,
+  "tags": []
+}

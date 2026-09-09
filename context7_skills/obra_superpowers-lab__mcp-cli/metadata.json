@@ -1,0 +1,15 @@
+{
+  "name": "mcp-cli",
+  "description": "Use MCP servers on-demand via the mcp CLI tool - discover tools, resources, and prompts without polluting context with pre-loaded MCP integrations",
+  "url": "https://raw.githubusercontent.com/obra/superpowers-lab/refs/heads/main/skills/mcp-cli/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "4cb1143",
+  "benchmarkScore": 72,
+  "project": "/obra/superpowers-lab",
+  "installCount": 21,
+  "relevance": 48.71184539794922,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "mcp"
+  ]
+}

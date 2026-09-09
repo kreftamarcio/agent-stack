@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-architecture-autopilot",
+  "name": "azure-architecture-autopilot",
+  "slug": "azure-architecture-autopilot",
+  "full_slug": "global_registry__azure-architecture-autopilot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0388_64b986c833ac_azure-architecture-autopilot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0388_64b986c833ac_azure-architecture-autopilot/SKILL.md",
+  "size_bytes": 7649,
+  "word_count": 1078,
+  "has_frontmatter": true,
+  "tags": []
+}

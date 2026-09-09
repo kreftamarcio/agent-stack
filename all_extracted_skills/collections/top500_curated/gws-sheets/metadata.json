@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-sheets",
+  "name": "gws-sheets",
+  "slug": "gws-sheets",
+  "full_slug": "top500_curated__gws-sheets",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.93,
+  "description": "Google Sheets: Read and write spreadsheets.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/417_gws-sheets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/417_gws-sheets/SKILL.md",
+  "size_bytes": 2601,
+  "word_count": 364,
+  "has_frontmatter": true,
+  "tags": []
+}

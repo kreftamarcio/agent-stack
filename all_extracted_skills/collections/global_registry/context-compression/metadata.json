@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-compression",
+  "name": "context-compression",
+  "slug": "context-compression",
+  "full_slug": "global_registry__context-compression",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "When agent sessions generate millions of tokens of conversation history, compression becomes mandatory. The naive approach is aggressive compression to minimize tokens per request.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2348_f2cdb4c5cc1b_context-compression/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2348_f2cdb4c5cc1b_context-compression/SKILL.md",
+  "size_bytes": 1489,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

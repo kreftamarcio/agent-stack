@@ -1,0 +1,15 @@
+{
+  "name": "tldr-prompt",
+  "description": "Create tldr summaries for GitHub Copilot files (prompts, agents, instructions, collections), MCP servers, or documentation from URLs and queries.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/tldr-prompt/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "caab1f6",
+  "benchmarkScore": 90,
+  "installCount": 2,
+  "relevance": 59.29533004760742,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "prompt"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-and-hardening",
+  "name": "security-and-hardening",
+  "slug": "security-and-hardening",
+  "full_slug": "global_registry__security-and-hardening",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sessions, or interacts w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4338_6a73bf9a5d72_security-and-hardening/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4338_6a73bf9a5d72_security-and-hardening/SKILL.md",
+  "size_bytes": 1764,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

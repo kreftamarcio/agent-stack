@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:travel-planner",
+  "name": "travel-planner",
+  "slug": "travel-planner",
+  "full_slug": "global_registry__travel-planner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "\\u65c5\\u884c/\\u884c\\u7a0b\\u89c4\\u5212\\u9700\\u6c42\\u65f6\\u4f7f\\u7528:\\u89c4\\u5212\\u53bb\\u67d0\\u5730\\u65c5\\u884c\\u3001X\\u5929X\\u57ce\\u3001\\u5e26\\u8001\\u4eba\\u5b69\\u5b50\\u3001\\u81ea\\u9a7e\\u3001\\u5047\\u671f\\u5b89\\u6392\\u7b49",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7079_b389ecccffa3_travel-planner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7079_b389ecccffa3_travel-planner/SKILL.md",
+  "size_bytes": 2194,
+  "word_count": 109,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:m5-onboard",
+  "name": "m5-onboard",
+  "slug": "m5-onboard",
+  "full_slug": "global_registry__m5-onboard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.7,
+  "description": "End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) — detect on USB, flash UIFlow 2.0 firmware, and install the Claude Buddy MicroPython app bundle. Use whe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0177_e247b5024b1b_m5-onboard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0177_e247b5024b1b_m5-onboard/SKILL.md",
+  "size_bytes": 23913,
+  "word_count": 3503,
+  "has_frontmatter": true,
+  "tags": []
+}

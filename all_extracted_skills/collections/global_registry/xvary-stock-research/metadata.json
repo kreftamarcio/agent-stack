@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:xvary-stock-research",
+  "name": "xvary-stock-research",
+  "slug": "xvary-stock-research",
+  "full_slug": "global_registry__xvary-stock-research",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.73,
+  "description": "Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3981_ba1ca63eb3c7_xvary-stock-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3981_ba1ca63eb3c7_xvary-stock-research/SKILL.md",
+  "size_bytes": 1594,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

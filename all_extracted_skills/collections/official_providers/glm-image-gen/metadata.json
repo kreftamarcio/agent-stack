@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:glm-image-gen",
+  "name": "glm-image-gen",
+  "slug": "glm-image-gen",
+  "full_slug": "official_providers__glm-image-gen",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Official skill for generating high-quality images from text prompts using ZhiPu GLM-Image API. Excellent at scientific illustrations, high-quality portraits, social media graphics, and commercial posters. Supports multip",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Z.ai_GLM/GLM-skills/glm-image-gen_0c27f900a760/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Z.ai_GLM/GLM-skills/glm-image-gen_0c27f900a760/SKILL.md",
+  "size_bytes": 12728,
+  "word_count": 1506,
+  "has_frontmatter": true,
+  "tags": []
+}

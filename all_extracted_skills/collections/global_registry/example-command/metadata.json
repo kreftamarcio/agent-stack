@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:example-command",
+  "name": "example-command",
+  "slug": "example-command",
+  "full_slug": "global_registry__example-command",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.39,
+  "description": "An example user-invoked skill that demonstrates frontmatter options and the skills/<name>/SKILL.md layout",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0295_6f7cb693c605_example-command/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0295_6f7cb693c605_example-command/SKILL.md",
+  "size_bytes": 1226,
+  "word_count": 162,
+  "has_frontmatter": true,
+  "tags": []
+}

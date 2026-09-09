@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:higgsfield-brandkit",
+  "name": "higgsfield-brandkit",
+  "slug": "higgsfield-brandkit",
+  "full_slug": "global_registry__higgsfield-brandkit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.75,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0624_f688c63cce47_higgsfield-brandkit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0624_f688c63cce47_higgsfield-brandkit/SKILL.md",
+  "size_bytes": 12693,
+  "word_count": 1512,
+  "has_frontmatter": true,
+  "tags": []
+}

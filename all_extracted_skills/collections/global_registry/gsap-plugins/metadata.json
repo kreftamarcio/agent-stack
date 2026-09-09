@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gsap-plugins",
+  "name": "gsap-plugins",
+  "slug": "gsap-plugins",
+  "full_slug": "global_registry__gsap-plugins",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.71,
+  "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0626_8edd6804994e_gsap-plugins/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0626_8edd6804994e_gsap-plugins/SKILL.md",
+  "size_bytes": 21579,
+  "word_count": 2951,
+  "has_frontmatter": true,
+  "tags": []
+}

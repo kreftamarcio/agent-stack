@@ -1,0 +1,127 @@
+{
+ "id": "70acfb6f557a",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-continuous-integration/SKILL.md",
+ "skill_dir": "skills/golang-continuous-integration",
+ "dir_name": "golang-continuous-integration",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-continuous-integration/SKILL.md",
+ "name": "golang-continuous-integration",
+ "description": "GitHub Actions CI/CD pipeline configuration for Golang projects — workflow files for test, lint, SAST, coverage and vulnerability-scan jobs, Dependabot and Renovate config files, GoReleaser release pipelines, Docker build/push, repository security settings, and AI-driven PR review. Use when setting up or improving Go project CI, writing or fixing `.github/workflows/*.yml`, adding a linter or security scanner as a pipeline job, wiring automated dependency-update bots, or adding quality gates. Covers wiring tools into a pipeline, not the analysis they perform: do NOT use for choosing or interpreting security findings (→ See `samber/cc-skills-golang@golang-security` skill) or for choosing, upgrading, or auditing dependency versions (→ See `samber/cc-skills-golang@golang-dependency-management` skill).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch Bash(goreleaser:*) Bash(gh:*) AskUserQuestion",
+ "metadata": {
+  "author": "samber",
+  "version": "1.4.2",
+  "openclaw": {
+   "emoji": "🚀",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go",
+     "goreleaser",
+     "gh"
+    ]
+   },
+   "install": [
+    {
+     "kind": "brew",
+     "formula": "goreleaser",
+     "bins": [
+      "goreleaser"
+     ]
+    },
+    {
+     "kind": "brew",
+     "formula": "gh",
+     "bins": [
+      "gh"
+     ]
+    },
+    {
+     "kind": "npm",
+     "package": "skills",
+     "bins": [
+      "skills"
+     ]
+    }
+   ]
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": true,
+ "n_scripts": 0,
+ "n_references": 1,
+ "n_files": 19,
+ "total_bytes": 72587,
+ "body_words": 1798,
+ "n_headings": 27,
+ "n_code_blocks": 2,
+ "n_links": 1,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Security & Compliance",
+  "Evals, Testing & Quality"
+ ],
+ "ai_engineer_relevance": "medium",
+ "ai_keyword_hits": 1,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "bf9229ff0b7d3214",
+ "body_sha1": "ecd6928794508f53",
+ "body_chars": 12826,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 66.69,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 7,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 991
+}

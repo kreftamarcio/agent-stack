@@ -1,0 +1,16 @@
+{
+  "name": "media-audit",
+  "description": "Audit all images used on a Wikipedia page. Use when you need to inventory",
+  "url": "https://raw.githubusercontent.com/martin-majlis/wikipedia-api/refs/heads/master/SKILLS/media_audit/SKILL.md",
+  "project": "/martin-majlis/wikipedia-api",
+  "verified": true,
+  "versionCommitSha": "3f0758a",
+  "benchmarkScore": 88,
+  "relevance": 52.07373809814453,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 753
+}

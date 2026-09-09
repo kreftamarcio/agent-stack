@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kubernetes-app-deploy",
+  "name": "azure-kubernetes-app-deploy",
+  "slug": "azure-kubernetes-app-deploy",
+  "full_slug": "global_registry__azure-kubernetes-app-deploy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 64.24,
+  "description": "Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects the framework, generates a Dockerfile and Kubernetes manifests, validates against AKS Deployment Safeg",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1323_a96c0814056e_azure-kubernetes-app-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1323_a96c0814056e_azure-kubernetes-app-deploy/SKILL.md",
+  "size_bytes": 2012,
+  "word_count": 222,
+  "has_frontmatter": true,
+  "tags": []
+}

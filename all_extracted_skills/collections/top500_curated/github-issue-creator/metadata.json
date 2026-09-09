@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:github-issue-creator",
+  "name": "github-issue-creator",
+  "slug": "github-issue-creator",
+  "full_slug": "top500_curated__github-issue-creator",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.92,
+  "description": "Use this skill when asked to create a GitHub issue. It handles different issue types (bug, feature, etc.) using repository templates and ensures proper labeling.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/120_github-issue-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/120_github-issue-creator/SKILL.md",
+  "size_bytes": 3016,
+  "word_count": 424,
+  "has_frontmatter": true,
+  "tags": []
+}

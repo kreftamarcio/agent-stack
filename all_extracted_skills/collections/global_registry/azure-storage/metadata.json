@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage",
+  "name": "azure-storage",
+  "slug": "azure-storage",
+  "full_slug": "global_registry__azure-storage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 33.18,
+  "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot, cool, cold, archive), when to use each tier, and tier comparison",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3785_9134c1ac7e26_azure-storage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3785_9134c1ac7e26_azure-storage/SKILL.md",
+  "size_bytes": 4898,
+  "word_count": 626,
+  "has_frontmatter": true,
+  "tags": []
+}

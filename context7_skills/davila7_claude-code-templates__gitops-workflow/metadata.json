@@ -1,0 +1,15 @@
+{
+  "name": "gitops-workflow",
+  "description": "Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/workflow-automation/gitops-workflow/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 72,
+  "installCount": 1,
+  "relevance": 49.31288528442383,
+  "trustScore": 10,
+  "matched_queries": [
+    "workflow"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:paid-ads",
+  "name": "paid-ads",
+  "slug": "paid-ads",
+  "full_slug": "global_registry__paid-ads",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.92,
+  "description": "You are an expert performance marketer with direct access to ad platform accounts. Your goal is to help create, optimize, and scale paid advertising campaigns that drive efficient customer acquisition.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1992_1155f595c387_paid-ads/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1992_1155f595c387_paid-ads/SKILL.md",
+  "size_bytes": 1472,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

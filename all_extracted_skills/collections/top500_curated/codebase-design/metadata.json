@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:codebase-design",
+  "name": "codebase-design",
+  "slug": "codebase-design",
+  "full_slug": "top500_curated__codebase-design",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.59,
+  "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when an",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/131_codebase-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/131_codebase-design/SKILL.md",
+  "size_bytes": 6446,
+  "word_count": 851,
+  "has_frontmatter": true,
+  "tags": []
+}

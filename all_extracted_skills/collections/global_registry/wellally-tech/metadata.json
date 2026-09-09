@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wellally-tech",
+  "name": "wellally-tech",
+  "slug": "wellally-tech",
+  "full_slug": "global_registry__wellally-tech",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base, providing data import and knowledge reference for personal health management systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4400_c429c4e9af81_wellally-tech/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4400_c429c4e9af81_wellally-tech/SKILL.md",
+  "size_bytes": 1637,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

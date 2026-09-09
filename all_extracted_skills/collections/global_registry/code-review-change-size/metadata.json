@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review-change-size",
+  "name": "code-review-change-size",
+  "slug": "code-review-change-size",
+  "full_slug": "global_registry__code-review-change-size",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 79.55,
+  "description": "Change size guidance (800 lines)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0190_28c099afff8e_code-review-change-size/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0190_28c099afff8e_code-review-change-size/SKILL.md",
+  "size_bytes": 466,
+  "word_count": 73,
+  "has_frontmatter": true,
+  "tags": []
+}

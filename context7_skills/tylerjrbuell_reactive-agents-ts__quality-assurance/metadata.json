@@ -1,0 +1,14 @@
+{
+  "name": "quality-assurance",
+  "description": "Enable output verification (hallucination detection, semantic entropy, self-consistency), add post-run verification steps, and run LLM-scored evals across 5 quality dimensions.",
+  "url": "https://raw.githubusercontent.com/tylerjrbuell/reactive-agents-ts/refs/heads/main/apps/docs/skills/quality-assurance/SKILL.md",
+  "project": "/tylerjrbuell/reactive-agents-ts",
+  "verified": true,
+  "versionCommitSha": "dd544a6",
+  "benchmarkScore": 100,
+  "relevance": 21.705615997314453,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

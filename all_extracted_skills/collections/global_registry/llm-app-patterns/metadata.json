@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:llm-app-patterns",
+  "name": "llm-app-patterns",
+  "slug": "llm-app-patterns",
+  "full_slug": "global_registry__llm-app-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.11,
+  "description": "Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy and verification boundaries.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4559_7ab15a693d1c_llm-app-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4559_7ab15a693d1c_llm-app-patterns/SKILL.md",
+  "size_bytes": 1577,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

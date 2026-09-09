@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:nextjs-v16",
+  "name": "nextjs-v16",
+  "slug": "nextjs-v16",
+  "full_slug": "vercel_v0__nextjs-v16",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "toolchain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "Next.js 16 migration guide (async request APIs, \"use cache\", Turbopack)",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/bobmatnyc_claude-mpm-skills__nextjs-v16/SKILL.md",
+  "relative_path": "vercel_v0_skills/bobmatnyc_claude-mpm-skills__nextjs-v16/SKILL.md",
+  "size_bytes": 812,
+  "word_count": 89,
+  "has_frontmatter": true,
+  "tags": []
+}

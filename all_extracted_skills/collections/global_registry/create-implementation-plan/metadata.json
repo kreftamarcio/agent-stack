@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-implementation-plan",
+  "name": "create-implementation-plan",
+  "slug": "create-implementation-plan",
+  "full_slug": "global_registry__create-implementation-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create a new implementation plan file for new features, refactoring existing code or upgrading packages, design, architecture or infrastructure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0783_760142c5a635_create-implementation-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0783_760142c5a635_create-implementation-plan/SKILL.md",
+  "size_bytes": 8366,
+  "word_count": 1175,
+  "has_frontmatter": true,
+  "tags": []
+}

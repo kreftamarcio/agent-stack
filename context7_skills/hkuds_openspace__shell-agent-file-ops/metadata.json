@@ -1,0 +1,16 @@
+{
+  "name": "shell-agent-file-ops",
+  "description": "Leverage shell_agent for autonomous file creation and modification with automatic tool selection and error recovery",
+  "url": "https://raw.githubusercontent.com/hkuds/openspace/refs/heads/main/gdpval_bench/skills/shell-agent-file-ops/SKILL.md",
+  "project": "/hkuds/openspace",
+  "verified": true,
+  "versionCommitSha": "6ff4861",
+  "benchmarkScore": 98,
+  "relevance": 19.39742660522461,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "autonomous"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 841
+}

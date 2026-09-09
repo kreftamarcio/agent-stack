@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:prompt-builder",
+  "name": "prompt-builder",
+  "slug": "prompt-builder",
+  "full_slug": "context7_verified__prompt-builder",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.2,
+  "description": "Guide users through creating high-quality GitHub Copilot prompts with proper structure, tools, and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/github_awesome-copilot__prompt-builder/SKILL.md",
+  "relative_path": "context7_skills/github_awesome-copilot__prompt-builder/SKILL.md",
+  "size_bytes": 835,
+  "word_count": 102,
+  "has_frontmatter": true,
+  "tags": []
+}

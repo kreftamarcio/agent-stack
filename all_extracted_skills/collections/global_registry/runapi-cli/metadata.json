@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:runapi-cli",
+  "name": "runapi-cli",
+  "slug": "runapi-cli",
+  "full_slug": "global_registry__runapi-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Generate AI images, videos, and music/audio from agents using the RunAPI CLI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2869_d143a9610f4f_runapi-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2869_d143a9610f4f_runapi-cli/SKILL.md",
+  "size_bytes": 1240,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

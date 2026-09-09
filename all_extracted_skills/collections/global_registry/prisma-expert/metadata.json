@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-expert",
+  "name": "prisma-expert",
+  "slug": "prisma-expert",
+  "full_slug": "global_registry__prisma-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "You are an expert in Prisma ORM with deep knowledge of schema design, migrations, query optimization, relations modeling, and database operations across PostgreSQL, MySQL, and SQLite.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6615_3183ca77846a_prisma-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6615_3183ca77846a_prisma-expert/SKILL.md",
+  "size_bytes": 1603,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-drive-upload",
+  "name": "gws-drive-upload",
+  "slug": "gws-drive-upload",
+  "full_slug": "top500_curated__gws-drive-upload",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.79,
+  "description": "Google Drive: Upload a file with automatic metadata.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/471_gws-drive-upload/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/471_gws-drive-upload/SKILL.md",
+  "size_bytes": 1305,
+  "word_count": 191,
+  "has_frontmatter": true,
+  "tags": []
+}

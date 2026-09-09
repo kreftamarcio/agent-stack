@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:add-educational-comments",
+  "name": "add-educational-comments",
+  "slug": "add-educational-comments",
+  "full_slug": "global_registry__add-educational-comments",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Add educational comments to the file specified, or prompt asking for file to comment if one is not provided.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0745_4a4f47a83309_add-educational-comments/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0745_4a4f47a83309_add-educational-comments/SKILL.md",
+  "size_bytes": 6235,
+  "word_count": 911,
+  "has_frontmatter": true,
+  "tags": []
+}

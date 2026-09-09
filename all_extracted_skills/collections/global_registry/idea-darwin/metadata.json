@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:idea-darwin",
+  "name": "idea-darwin",
+  "slug": "idea-darwin",
+  "full_slug": "global_registry__idea-darwin",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.97,
+  "description": "Darwinian idea evolution engine \\u2014 toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your strongest concepts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3169_5d8596b6c579_idea-darwin/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3169_5d8596b6c579_idea-darwin/SKILL.md",
+  "size_bytes": 1441,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

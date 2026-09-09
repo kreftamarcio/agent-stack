@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:centos-linux-triage",
+  "name": "centos-linux-triage",
+  "slug": "centos-linux-triage",
+  "full_slug": "global_registry__centos-linux-triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.34,
+  "description": "Triage and resolve CentOS issues using RHEL-compatible tooling, SELinux-aware practices, and firewalld.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1202_5698fbb7759c_centos-linux-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1202_5698fbb7759c_centos-linux-triage/SKILL.md",
+  "size_bytes": 959,
+  "word_count": 119,
+  "has_frontmatter": true,
+  "tags": []
+}

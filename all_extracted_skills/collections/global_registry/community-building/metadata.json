@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:community-building",
+  "name": "community-building",
+  "slug": "community-building",
+  "full_slug": "global_registry__community-building",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2335_8d69994f07c7_community-building/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2335_8d69994f07c7_community-building/SKILL.md",
+  "size_bytes": 1326,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

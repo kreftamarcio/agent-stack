@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hasdata-cli",
+  "name": "hasdata-cli",
+  "slug": "hasdata-cli",
+  "full_slug": "global_registry__hasdata-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Command-line access to search, scraping, and structured web data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1610_5cf1dfc80ce1_hasdata-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1610_5cf1dfc80ce1_hasdata-cli/SKILL.md",
+  "size_bytes": 1218,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

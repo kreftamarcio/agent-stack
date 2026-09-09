@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ruby-mcp-server-generator",
+  "name": "ruby-mcp-server-generator",
+  "slug": "ruby-mcp-server-generator",
+  "full_slug": "global_registry__ruby-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate a complete Model Context Protocol server project in Ruby using the official MCP Ruby SDK gem.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0864_05069534fe9a_ruby-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0864_05069534fe9a_ruby-mcp-server-generator/SKILL.md",
+  "size_bytes": 14824,
+  "word_count": 1343,
+  "has_frontmatter": true,
+  "tags": []
+}

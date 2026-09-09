@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-research-papers",
+  "name": "firecrawl-research-papers",
+  "slug": "firecrawl-research-papers",
+  "full_slug": "global_registry__firecrawl-research-papers",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.54,
+  "description": "Firecrawl API key for hosted Firecrawl Research, CLI, MCP, or equivalent tool requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1880_0e2b847304b1_firecrawl-research-papers/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1880_0e2b847304b1_firecrawl-research-papers/SKILL.md",
+  "size_bytes": 7224,
+  "word_count": 995,
+  "has_frontmatter": true,
+  "tags": []
+}

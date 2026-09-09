@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:professional-proofreader",
+  "name": "professional-proofreader",
+  "slug": "professional-proofreader",
+  "full_slug": "global_registry__professional-proofreader",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.08,
+  "description": "Use when a user asks to \\\"proofread\\\", \\\"review and correct\\\", \\\"fix grammar\\\", \\\"improve readability while keeping my voice\\\", and to proofread a document file and save an updated version.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4565_4dabf8ff9ee0_professional-proofreader/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4565_4dabf8ff9ee0_professional-proofreader/SKILL.md",
+  "size_bytes": 1661,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

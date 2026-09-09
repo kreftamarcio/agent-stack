@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:backend-security-coder",
+  "name": "backend-security-coder",
+  "slug": "backend-security-coder",
+  "full_slug": "global_registry__backend-security-coder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementations or security code reviews.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5408_9062e1ac8beb_backend-security-coder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5408_9062e1ac8beb_backend-security-coder/SKILL.md",
+  "size_bytes": 1663,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

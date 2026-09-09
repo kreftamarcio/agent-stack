@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-transcription-py",
+  "name": "azure-ai-transcription-py",
+  "slug": "azure-ai-transcription-py",
+  "full_slug": "global_registry__azure-ai-transcription-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.35,
+  "description": "Azure AI Transcription SDK for Python. Use for real-time and batch speech-to-text transcription with timestamps and diarization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3528_ef4048cb35cc_azure-ai-transcription-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3528_ef4048cb35cc_azure-ai-transcription-py/SKILL.md",
+  "size_bytes": 1412,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-calendar-agenda",
+  "name": "gws-calendar-agenda",
+  "slug": "gws-calendar-agenda",
+  "full_slug": "global_registry__gws-calendar-agenda",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.92,
+  "description": "Google Calendar: Show upcoming events across all calendars.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0470_78f95b819b1b_gws-calendar-agenda/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0470_78f95b819b1b_gws-calendar-agenda/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 234,
+  "has_frontmatter": true,
+  "tags": []
+}

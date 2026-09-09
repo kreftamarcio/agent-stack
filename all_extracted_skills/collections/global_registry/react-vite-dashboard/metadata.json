@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-vite-dashboard",
+  "name": "react-vite-dashboard",
+  "slug": "react-vite-dashboard",
+  "full_slug": "global_registry__react-vite-dashboard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.85,
+  "description": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0366_70fdf3502c6c_react-vite-dashboard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0366_70fdf3502c6c_react-vite-dashboard/SKILL.md",
+  "size_bytes": 3702,
+  "word_count": 504,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "audit",
+  "description": "Perform comprehensive audit of interface quality across accessibility, performance, theming, and responsive design. Generates detailed report of issues with severity ratings and recommendations.",
+  "url": "https://raw.githubusercontent.com/childrentime/reactuse/refs/heads/main/packages/website-astro/.agents/skills/audit/SKILL.md",
+  "project": "/childrentime/reactuse",
+  "verified": true,
+  "versionCommitSha": "08ef4ff",
+  "benchmarkScore": 90,
+  "relevance": 57.930912017822266,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "audit"
+  ]
+}

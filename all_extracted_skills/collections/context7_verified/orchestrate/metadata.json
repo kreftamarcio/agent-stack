@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:orchestrate",
+  "name": "orchestrate",
+  "slug": "orchestrate",
+  "full_slug": "context7_verified__orchestrate",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Multi-agent orchestration — domain experts author, lens-and-method reviewers review",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/haalfi_remote-store__orchestrate/SKILL.md",
+  "relative_path": "context7_skills/haalfi_remote-store__orchestrate/SKILL.md",
+  "size_bytes": 22602,
+  "word_count": 3395,
+  "has_frontmatter": true,
+  "tags": []
+}

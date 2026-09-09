@@ -1,0 +1,15 @@
+{
+  "name": "cost-aware-llm-pipeline",
+  "description": "LLM API\u306e\u4f7f\u7528\u91cf\u306e\u30b3\u30b9\u30c8\u6700\u9069\u5316\u30d1\u30bf\u30fc\u30f3 \u2014 \u30bf\u30b9\u30af\u306e\u8907\u96d1\u3055\u306b\u3088\u308b\u30e2\u30c7\u30eb\u30eb\u30fc\u30c6\u30a3\u30f3\u30b0\u3001\u4e88\u7b97\u8ffd\u8de1\u3001\u30ea\u30c8\u30e9\u30a4\u30ed\u30b8\u30c3\u30af\u3001\u30d7\u30ed\u30f3\u30d7\u30c8\u30ad\u30e3\u30c3\u30b7\u30f3\u30b0\u3002",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/docs/ja-JP/skills/cost-aware-llm-pipeline/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "ec9ace9",
+  "benchmarkScore": 78,
+  "installCount": 10,
+  "relevance": 53.251522064208984,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "llm"
+  ]
+}

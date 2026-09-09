@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:daily-news-report",
+  "name": "daily-news-report",
+  "slug": "daily-news-report",
+  "full_slug": "global_registry__daily-news-report",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown reports.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5691_5a5021e64ceb_daily-news-report/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5691_5a5021e64ceb_daily-news-report/SKILL.md",
+  "size_bytes": 1519,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

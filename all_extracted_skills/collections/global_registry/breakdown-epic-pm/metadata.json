@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:breakdown-epic-pm",
+  "name": "breakdown-epic-pm",
+  "slug": "breakdown-epic-pm",
+  "full_slug": "global_registry__breakdown-epic-pm",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.44,
+  "description": "Prompt for creating an Epic Product Requirements Document (PRD) for a new epic. This PRD will be used as input for generating a technical architecture specification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1016_e73a74cbbe69_breakdown-epic-pm/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1016_e73a74cbbe69_breakdown-epic-pm/SKILL.md",
+  "size_bytes": 2297,
+  "word_count": 353,
+  "has_frontmatter": true,
+  "tags": []
+}

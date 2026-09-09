@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-node-configuration",
+  "name": "n8n-node-configuration",
+  "slug": "n8n-node-configuration",
+  "full_slug": "global_registry__n8n-node-configuration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.94,
+  "description": "Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node detail levels, or learning common configuration pattern",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4897_96151cc0039b_n8n-node-configuration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4897_96151cc0039b_n8n-node-configuration/SKILL.md",
+  "size_bytes": 1734,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

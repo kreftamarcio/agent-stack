@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-sheets-automation",
+  "name": "google-sheets-automation",
+  "slug": "google-sheets-automation",
+  "full_slug": "global_registry__google-sheets-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.95,
+  "description": "Read and edit Google Sheets through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7812_30157dd638d7_google-sheets-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7812_30157dd638d7_google-sheets-automation/SKILL.md",
+  "size_bytes": 1650,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

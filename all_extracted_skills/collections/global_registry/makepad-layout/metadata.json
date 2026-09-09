@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-layout",
+  "name": "makepad-layout",
+  "slug": "makepad-layout",
+  "full_slug": "global_registry__makepad-layout",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.19,
+  "description": "CRITICAL: Use for Makepad layout system. Triggers on:\\nmakepad layout, makepad width, makepad height, makepad flex,\\nmakepad padding, makepad margin, makepad flow, makepad align,\\nFit, Fill, Size, Walk, \\\"how to center i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7247_449ed4c59b58_makepad-layout/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7247_449ed4c59b58_makepad-layout/SKILL.md",
+  "size_bytes": 1852,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

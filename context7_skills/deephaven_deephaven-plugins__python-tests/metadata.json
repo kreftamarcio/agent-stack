@@ -1,0 +1,17 @@
+{
+  "name": "python-tests",
+  "description": "Run Python plugin tests using tox. Use when asked to run Python tests, unit tests for a plugin, or tox commands.",
+  "url": "https://raw.githubusercontent.com/deephaven/deephaven-plugins/refs/heads/main/.github/skills/python-tests/SKILL.md",
+  "project": "/deephaven/deephaven-plugins",
+  "verified": true,
+  "versionCommitSha": "7094b7b",
+  "benchmarkScore": 97,
+  "installCount": 16,
+  "relevance": 52.941558837890625,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "python"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 752
+}

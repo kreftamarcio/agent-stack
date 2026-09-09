@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:floating-ui",
+  "name": "floating-ui",
+  "slug": "floating-ui",
+  "full_slug": "global_registry__floating-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for Floating UI. Trigger when user wants detached cards, elevated components, and a light, airy feel.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2493_00be0f0ce47e_floating-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2493_00be0f0ce47e_floating-ui/SKILL.md",
+  "size_bytes": 1388,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

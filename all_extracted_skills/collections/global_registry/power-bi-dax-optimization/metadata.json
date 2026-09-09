@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:power-bi-dax-optimization",
+  "name": "power-bi-dax-optimization",
+  "slug": "power-bi-dax-optimization",
+  "full_slug": "global_registry__power-bi-dax-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.81,
+  "description": "Comprehensive Power BI DAX formula optimization prompt for improving performance, readability, and maintainability of DAX calculations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0904_f1450d61e320_power-bi-dax-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0904_f1450d61e320_power-bi-dax-optimization/SKILL.md",
+  "size_bytes": 5558,
+  "word_count": 713,
+  "has_frontmatter": true,
+  "tags": []
+}

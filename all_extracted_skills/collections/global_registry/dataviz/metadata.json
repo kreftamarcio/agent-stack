@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dataviz",
+  "name": "dataviz",
+  "slug": "dataviz",
+  "full_slug": "global_registry__dataviz",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.4,
+  "description": "Design guidance for charts, graphs, dashboards, maps, and data visualizations, including a local palette validator.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0062_f24ddc4c3983_dataviz/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0062_f24ddc4c3983_dataviz/SKILL.md",
+  "size_bytes": 2055,
+  "word_count": 289,
+  "has_frontmatter": true,
+  "tags": []
+}

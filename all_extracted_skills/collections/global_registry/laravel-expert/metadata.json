@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:laravel-expert",
+  "name": "laravel-expert",
+  "slug": "laravel-expert",
+  "full_slug": "global_registry__laravel-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.67,
+  "description": "Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Laravel 10/11+).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3246_760174084376_laravel-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3246_760174084376_laravel-expert/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

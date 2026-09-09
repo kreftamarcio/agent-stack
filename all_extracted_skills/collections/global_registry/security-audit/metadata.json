@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-audit",
+  "name": "security-audit",
+  "slug": "security-audit",
+  "full_slug": "global_registry__security-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6808_7a3911b34e94_security-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6808_7a3911b34e94_security-audit/SKILL.md",
+  "size_bytes": 1552,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

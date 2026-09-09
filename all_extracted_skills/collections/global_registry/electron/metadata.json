@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:electron",
+  "name": "electron",
+  "slug": "electron",
+  "full_slug": "global_registry__electron",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.02,
+  "description": "Automate Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify, etc.) using agent-browser via Chrome DevTools Protocol. Use when the user needs to interact with an Electron app, automate a desktop app, c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0738_637175ef8558_electron/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0738_637175ef8558_electron/SKILL.md",
+  "size_bytes": 6727,
+  "word_count": 916,
+  "has_frontmatter": true,
+  "tags": []
+}

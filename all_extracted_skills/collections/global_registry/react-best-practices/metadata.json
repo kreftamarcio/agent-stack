@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-best-practices",
+  "name": "react-best-practices",
+  "slug": "react-best-practices",
+  "full_slug": "global_registry__react-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Use when writing new React components or Next.js pages, implementing data fetching (client or server-side), or review",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6693_636e98b2b0fd_react-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6693_636e98b2b0fd_react-best-practices/SKILL.md",
+  "size_bytes": 1815,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

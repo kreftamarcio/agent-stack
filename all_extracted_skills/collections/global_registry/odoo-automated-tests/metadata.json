@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-automated-tests",
+  "name": "odoo-automated-tests",
+  "slug": "odoo-automated-tests",
+  "full_slug": "global_registry__odoo-automated-tests",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2743_80a852452228_odoo-automated-tests/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2743_80a852452228_odoo-automated-tests/SKILL.md",
+  "size_bytes": 1418,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

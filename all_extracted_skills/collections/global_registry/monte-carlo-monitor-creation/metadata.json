@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monte-carlo-monitor-creation",
+  "name": "monte-carlo-monitor-creation",
+  "slug": "monte-carlo-monitor-creation",
+  "full_slug": "global_registry__monte-carlo-monitor-creation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-code YAML for CI/CD deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4250_7a5040b5fe48_monte-carlo-monitor-creation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4250_7a5040b5fe48_monte-carlo-monitor-creation/SKILL.md",
+  "size_bytes": 1535,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

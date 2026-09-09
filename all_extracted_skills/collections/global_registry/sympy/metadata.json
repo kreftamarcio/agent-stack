@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sympy",
+  "name": "sympy",
+  "slug": "sympy",
+  "full_slug": "global_registry__sympy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.83,
+  "description": "SymPy is a Python library for symbolic mathematics that enables exact computation using mathematical symbols rather than numerical approximations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4607_91be4638b071_sympy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4607_91be4638b071_sympy/SKILL.md",
+  "size_bytes": 1515,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-well-architected-review",
+  "name": "azure-well-architected-review",
+  "slug": "azure-well-architected-review",
+  "full_slug": "global_registry__azure-well-architected-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 67.85,
+  "description": "Perform an Azure Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0764_29c79624089d_azure-well-architected-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0764_29c79624089d_azure-well-architected-review/SKILL.md",
+  "size_bytes": 10158,
+  "word_count": 1467,
+  "has_frontmatter": true,
+  "tags": []
+}

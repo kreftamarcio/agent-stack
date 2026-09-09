@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:file-uploads",
+  "name": "file-uploads",
+  "slug": "file-uploads",
+  "full_slug": "global_registry__file-uploads",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization. Knows how to handle large files without blocking.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2483_0b7a3f9a4354_file-uploads/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2483_0b7a3f9a4354_file-uploads/SKILL.md",
+  "size_bytes": 1458,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

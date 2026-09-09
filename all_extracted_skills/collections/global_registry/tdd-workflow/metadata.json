@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tdd-workflow",
+  "name": "tdd-workflow",
+  "slug": "tdd-workflow",
+  "full_slug": "global_registry__tdd-workflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.19,
+  "description": "Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3342_63b04f86071d_tdd-workflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3342_63b04f86071d_tdd-workflow/SKILL.md",
+  "size_bytes": 1220,
+  "word_count": 119,
+  "has_frontmatter": true,
+  "tags": []
+}

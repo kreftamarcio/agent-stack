@@ -1,0 +1,14 @@
+{
+  "name": "code-reviewer",
+  "description": "Review code changes like a pragmatic senior engineer \u2014 focus on functional bugs, regressions, type-safety, and missing tests. Use when performing code reviews on PRs or diffs in the rsdoctor repository.",
+  "url": "https://raw.githubusercontent.com/web-infra-dev/rsdoctor/refs/heads/main/.agents/skills/code-reviewer/SKILL.md",
+  "project": "/web-infra-dev/rsdoctor",
+  "verified": true,
+  "versionCommitSha": "509277c",
+  "benchmarkScore": 100,
+  "relevance": 252.40647888183594,
+  "trustScore": 9,
+  "matched_queries": [
+    "code-review"
+  ]
+}

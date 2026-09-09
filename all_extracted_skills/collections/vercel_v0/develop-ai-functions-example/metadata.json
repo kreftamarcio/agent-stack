@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:develop-ai-functions-example",
+  "name": "develop-ai-functions-example",
+  "slug": "develop-ai-functions-example",
+  "full_slug": "vercel_v0__develop-ai-functions-example",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Develop examples for AI SDK functions. Use when creating, running, or modifying examples under examples/ai-functions/src to validate provider support, demonstrate features, or create test fixtures.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/develop-ai-functions-example/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/develop-ai-functions-example/SKILL.md",
+  "size_bytes": 8155,
+  "word_count": 901,
+  "has_frontmatter": true,
+  "tags": []
+}

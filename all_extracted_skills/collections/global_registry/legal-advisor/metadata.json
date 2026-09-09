@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:legal-advisor",
+  "name": "legal-advisor",
+  "slug": "legal-advisor",
+  "full_slug": "global_registry__legal-advisor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.88,
+  "description": "Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7857_f66d70b4799b_legal-advisor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7857_f66d70b4799b_legal-advisor/SKILL.md",
+  "size_bytes": 1501,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

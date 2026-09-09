@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:desktop-brand-builder",
+  "name": "desktop-brand-builder",
+  "slug": "desktop-brand-builder",
+  "full_slug": "top500_curated__desktop-brand-builder",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.15,
+  "description": "Generate a branded Qwen Code desktop package from the Tauri desktop shell using a minimal brandId and logo. Use when the user wants a custom, white-label, or rebranded desktop client, installer, DMG/EXE/AppImage/deb, or ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/092_desktop-brand-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/092_desktop-brand-builder/SKILL.md",
+  "size_bytes": 8543,
+  "word_count": 1109,
+  "has_frontmatter": true,
+  "tags": []
+}

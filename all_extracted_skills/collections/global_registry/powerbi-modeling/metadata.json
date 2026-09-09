@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:powerbi-modeling",
+  "name": "powerbi-modeling",
+  "slug": "powerbi-modeling",
+  "full_slug": "global_registry__powerbi-modeling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.71,
+  "description": "Power BI semantic modeling assistant for building optimized data models. Use when working with Power BI semantic models, creating measures, designing star schemas, configuring relationships, implementing RLS, or optimizi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0625_4c3e6fc0fc2f_powerbi-modeling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0625_4c3e6fc0fc2f_powerbi-modeling/SKILL.md",
+  "size_bytes": 5979,
+  "word_count": 731,
+  "has_frontmatter": true,
+  "tags": []
+}

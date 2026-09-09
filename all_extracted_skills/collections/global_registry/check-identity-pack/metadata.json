@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:check-identity-pack",
+  "name": "check-identity-pack",
+  "slug": "check-identity-pack",
+  "full_slug": "global_registry__check-identity-pack",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.67,
+  "description": "Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify someone's ID for onboarding, or assess wh",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3244_2799c6b8aceb_check-identity-pack/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3244_2799c6b8aceb_check-identity-pack/SKILL.md",
+  "size_bytes": 1701,
+  "word_count": 193,
+  "has_frontmatter": true,
+  "tags": []
+}

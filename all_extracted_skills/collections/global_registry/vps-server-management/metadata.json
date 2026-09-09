@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vps-server-management",
+  "name": "vps-server-management",
+  "slug": "vps-server-management",
+  "full_slug": "global_registry__vps-server-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.46,
+  "description": "Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7598_9945b252a3c9_vps-server-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7598_9945b252a3c9_vps-server-management/SKILL.md",
+  "size_bytes": 1501,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

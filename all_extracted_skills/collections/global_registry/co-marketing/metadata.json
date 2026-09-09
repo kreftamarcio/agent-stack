@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:co-marketing",
+  "name": "co-marketing",
+  "slug": "co-marketing",
+  "full_slug": "global_registry__co-marketing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5555_c2b3ecc756e8_co-marketing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5555_c2b3ecc756e8_co-marketing/SKILL.md",
+  "size_bytes": 1488,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

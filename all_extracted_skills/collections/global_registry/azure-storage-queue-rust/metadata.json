@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-queue-rust",
+  "name": "azure-storage-queue-rust",
+  "slug": "azure-storage-queue-rust",
+  "full_slug": "global_registry__azure-storage-queue-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: \\\"queue storage rust\\\", \\\"QueueClient rust\\\", \\\"send message rust\\\", \\\"receive messages rust\\\", \\\"QueueServiceClient rust\\\", \\\"que",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5395_56099d75471a_azure-storage-queue-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5395_56099d75471a_azure-storage-queue-rust/SKILL.md",
+  "size_bytes": 1737,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

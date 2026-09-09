@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:chrome-devtools",
+  "name": "chrome-devtools",
+  "slug": "chrome-devtools",
+  "full_slug": "global_registry__chrome-devtools",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.35,
+  "description": "Expert-level browser automation, debugging, and performance analysis using Chrome DevTools MCP. Use for interacting with web pages, capturing screenshots, analyzing network traffic, and profiling performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0938_7a66ba124984_chrome-devtools/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0938_7a66ba124984_chrome-devtools/SKILL.md",
+  "size_bytes": 4145,
+  "word_count": 567,
+  "has_frontmatter": true,
+  "tags": []
+}

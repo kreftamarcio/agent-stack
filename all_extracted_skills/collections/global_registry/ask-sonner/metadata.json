@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ask-sonner",
+  "name": "ask-sonner",
+  "slug": "ask-sonner",
+  "full_slug": "global_registry__ask-sonner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.49,
+  "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0376_ac4b4db3d994_ask-sonner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0376_ac4b4db3d994_ask-sonner/SKILL.md",
+  "size_bytes": 6944,
+  "word_count": 1083,
+  "has_frontmatter": true,
+  "tags": []
+}

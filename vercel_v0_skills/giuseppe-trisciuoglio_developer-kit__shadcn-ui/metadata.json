@@ -1,0 +1,15 @@
+{
+  "name": "shadcn-ui",
+  "description": "Provides complete shadcn/ui component library patterns including installation, configuration, and implementation of accessible React components. Use when setting up shadcn/ui, installing components, building forms with React Hook Form and Zod, customizing themes with Tailwind CSS, or implementing UI patterns like buttons, dialogs, dropdowns, tables, and complex form layouts.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/shadcn-ui/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a02e282",
+  "benchmarkScore": 78,
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "installCount": 411,
+  "relevance": 66.08672332763672,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "shadcn"
+  ]
+}

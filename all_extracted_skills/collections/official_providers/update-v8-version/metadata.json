@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:update-v8-version",
+  "name": "update-v8-version",
+  "slug": "update-v8-version",
+  "full_slug": "official_providers__update-v8-version",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 81.48,
+  "description": "Update Codex's pinned `v8` / `rusty_v8` versions, validate the release-candidate path, and investigate failed V8 canary or artifact builds. Use when asked to bump V8, update `rusty_v8` artifacts, prepare or validate a V8",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/codex/update-v8-version_665008bddc26/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/codex/update-v8-version_665008bddc26/SKILL.md",
+  "size_bytes": 3378,
+  "word_count": 468,
+  "has_frontmatter": true,
+  "tags": []
+}

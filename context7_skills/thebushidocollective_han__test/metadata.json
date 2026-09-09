@@ -1,0 +1,14 @@
+{
+  "name": "test",
+  "description": "Write tests for code using test-driven development principles",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/core/skills/test/SKILL.md",
+  "project": "/thebushidocollective/han",
+  "verified": true,
+  "versionCommitSha": "019f568",
+  "benchmarkScore": 100,
+  "relevance": 46.110530853271484,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "testing"
+  ]
+}

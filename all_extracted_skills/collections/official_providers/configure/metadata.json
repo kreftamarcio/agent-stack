@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:configure",
+  "name": "configure",
+  "slug": "configure",
+  "full_slug": "official_providers__configure",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.7,
+  "description": "Set up the Discord channel — save the bot token and review access policy. Use when the user pastes a Discord bot token, asks to configure Discord, asks \"how do I set this up\" or \"who can reach me,\" or wants to check chan",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/configure_46fe8c631e8a/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/configure_46fe8c631e8a/SKILL.md",
+  "size_bytes": 4324,
+  "word_count": 684,
+  "has_frontmatter": true,
+  "tags": []
+}

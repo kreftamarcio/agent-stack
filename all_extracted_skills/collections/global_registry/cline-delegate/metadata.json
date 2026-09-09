@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cline-delegate",
+  "name": "cline-delegate",
+  "slug": "cline-delegate",
+  "full_slug": "global_registry__cline-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4070_9d7d138e4591_cline-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4070_9d7d138e4591_cline-delegate/SKILL.md",
+  "size_bytes": 1746,
+  "word_count": 182,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "python-anti-patterns",
+  "description": "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/python-development/skills/python-anti-patterns/SKILL.md",
+  "project": "/wshobson/agents",
+  "verified": true,
+  "versionCommitSha": "b6a3da4",
+  "benchmarkScore": 82,
+  "installCount": 5,
+  "relevance": 54.70451354980469,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:diagnose-android-overheating",
+  "name": "diagnose-android-overheating",
+  "slug": "diagnose-android-overheating",
+  "full_slug": "global_registry__diagnose-android-overheating",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery drain with read-only ADB evidence and approval gates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4107_46ca60c9a520_diagnose-android-overheating/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4107_46ca60c9a520_diagnose-android-overheating/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

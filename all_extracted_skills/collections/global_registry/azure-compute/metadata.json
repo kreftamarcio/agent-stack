@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-compute",
+  "name": "azure-compute",
+  "slug": "azure-compute",
+  "full_slug": "global_registry__azure-compute",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 31.86,
+  "description": "Azure VM/VMSS router. WHEN: create / provision / deploy / spin-up VM, recommend VM size, compare VM pricing, VMSS, scale set, autoscale, burstable, lightweight server, website, backend, GPU, machine learning, HPC simulat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3794_392de2598638_azure-compute/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3794_392de2598638_azure-compute/SKILL.md",
+  "size_bytes": 2619,
+  "word_count": 335,
+  "has_frontmatter": true,
+  "tags": []
+}

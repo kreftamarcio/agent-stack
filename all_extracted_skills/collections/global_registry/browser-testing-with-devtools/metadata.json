@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:browser-testing-with-devtools",
+  "name": "browser-testing-with-devtools",
+  "slug": "browser-testing-with-devtools",
+  "full_slug": "global_registry__browser-testing-with-devtools",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and performance traces.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2271_651b87f153d3_browser-testing-with-devtools/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2271_651b87f153d3_browser-testing-with-devtools/SKILL.md",
+  "size_bytes": 1502,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react18-dep-compatibility",
+  "name": "react18-dep-compatibility",
+  "slug": "react18-dep-compatibility",
+  "full_slug": "global_registry__react18-dep-compatibility",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "React 18.3.1 and React 19 dependency compatibility matrix.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0603_7badca6f72d0_react18-dep-compatibility/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0603_7badca6f72d0_react18-dep-compatibility/SKILL.md",
+  "size_bytes": 4519,
+  "word_count": 731,
+  "has_frontmatter": true,
+  "tags": []
+}

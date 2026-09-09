@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review-and-quality",
+  "name": "code-review-and-quality",
+  "slug": "code-review-and-quality",
+  "full_slug": "global_registry__code-review-and-quality",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5566_9879a7e0e663_code-review-and-quality/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5566_9879a7e0e663_code-review-and-quality/SKILL.md",
+  "size_bytes": 1756,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

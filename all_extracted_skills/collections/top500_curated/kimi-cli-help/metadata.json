@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:kimi-cli-help",
+  "name": "kimi-cli-help",
+  "slug": "kimi-cli-help",
+  "full_slug": "top500_curated__kimi-cli-help",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.47,
+  "description": "Answer Kimi Code CLI usage, configuration, and troubleshooting questions. Use when user asks about Kimi Code CLI installation, setup, configuration, slash commands, keyboard shortcuts, MCP integration, providers, environ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/377_kimi-cli-help/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/377_kimi-cli-help/SKILL.md",
+  "size_bytes": 2018,
+  "word_count": 257,
+  "has_frontmatter": true,
+  "tags": []
+}

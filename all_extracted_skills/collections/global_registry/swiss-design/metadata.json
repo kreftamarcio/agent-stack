@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swiss-design",
+  "name": "swiss-design",
+  "slug": "swiss-design",
+  "full_slug": "global_registry__swiss-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for Swiss Design (International Typographic Style). Trigger when user wants strict grid systems, strong typography, and clean, asymmetrical alignment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2980_64cb894ee021_swiss-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2980_64cb894ee021_swiss-design/SKILL.md",
+  "size_bytes": 1492,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

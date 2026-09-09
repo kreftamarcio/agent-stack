@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ux-feedback",
+  "name": "ux-feedback",
+  "slug": "ux-feedback",
+  "full_slug": "global_registry__ux-feedback",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.78,
+  "description": "Add appropriate user feedback states (loading, success, error, empty) to a component or page",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7473_b2fa79c87338_ux-feedback/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7473_b2fa79c87338_ux-feedback/SKILL.md",
+  "size_bytes": 1402,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow-weekly-digest",
+  "name": "gws-workflow-weekly-digest",
+  "slug": "gws-workflow-weekly-digest",
+  "full_slug": "global_registry__gws-workflow-weekly-digest",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.89,
+  "description": "Google Workflow: Weekly summary: this week's meetings + unread email count.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1272_4e573cafff9b_gws-workflow-weekly-digest/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1272_4e573cafff9b_gws-workflow-weekly-digest/SKILL.md",
+  "size_bytes": 1132,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

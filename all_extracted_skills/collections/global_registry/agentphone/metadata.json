@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agentphone",
+  "name": "agentphone",
+  "slug": "agentphone",
+  "full_slug": "global_registry__agentphone",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.45,
+  "description": "Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phone numbers, create voice agents, set up webhooks, or check usage \\u2014 anything related to telephony, p",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4516_637012de8201_agentphone/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4516_637012de8201_agentphone/SKILL.md",
+  "size_bytes": 1688,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

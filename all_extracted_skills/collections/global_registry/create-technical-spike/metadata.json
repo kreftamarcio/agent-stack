@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-technical-spike",
+  "name": "create-technical-spike",
+  "slug": "create-technical-spike",
+  "full_slug": "global_registry__create-technical-spike",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create time-boxed technical spike documents for researching and resolving critical development decisions before implementation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0786_2644bc362649_create-technical-spike/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0786_2644bc362649_create-technical-spike/SKILL.md",
+  "size_bytes": 6578,
+  "word_count": 800,
+  "has_frontmatter": true,
+  "tags": []
+}

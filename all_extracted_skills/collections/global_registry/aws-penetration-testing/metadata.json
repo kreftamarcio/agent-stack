@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-penetration-testing",
+  "name": "aws-penetration-testing",
+  "slug": "aws-penetration-testing",
+  "full_slug": "global_registry__aws-penetration-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Provide comprehensive techniques for penetration testing AWS cloud environments. Covers IAM enumeration, privilege escalation, SSRF to metadata endpoint, S3 bucket exploitation, Lambda code extraction, and persistence te",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4041_df5527ec08f7_aws-penetration-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4041_df5527ec08f7_aws-penetration-testing/SKILL.md",
+  "size_bytes": 1801,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:nextjs-deployment",
+  "name": "nextjs-deployment",
+  "slug": "nextjs-deployment",
+  "full_slug": "vercel_v0__nextjs-deployment",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 7.5,
+  "description": "Provides comprehensive patterns for deploying Next.js applications to production. Use when configuring Docker containers, setting up GitHub Actions CI/CD pipelines, managing environment variables, implementing preview de",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/giuseppe-trisciuoglio_developer-kit__nextjs-deployment/SKILL.md",
+  "relative_path": "vercel_v0_skills/giuseppe-trisciuoglio_developer-kit__nextjs-deployment/SKILL.md",
+  "size_bytes": 9023,
+  "word_count": 992,
+  "has_frontmatter": true,
+  "tags": []
+}

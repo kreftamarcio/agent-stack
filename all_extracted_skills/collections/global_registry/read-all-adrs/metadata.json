@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:read-all-adrs",
+  "name": "read-all-adrs",
+  "slug": "read-all-adrs",
+  "full_slug": "global_registry__read-all-adrs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.8,
+  "description": "Read every ADR in a project before summarizing architectural context or decisions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8338_40ebb687442d_read-all-adrs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8338_40ebb687442d_read-all-adrs/SKILL.md",
+  "size_bytes": 1423,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

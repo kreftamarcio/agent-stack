@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sales-automator",
+  "name": "sales-automator",
+  "slug": "sales-automator",
+  "full_slug": "global_registry__sales-automator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.36,
+  "description": "Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PROACTIVELY for sales outreach or lead nurturing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8085_a1063e6f12e9_sales-automator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8085_a1063e6f12e9_sales-automator/SKILL.md",
+  "size_bytes": 1566,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

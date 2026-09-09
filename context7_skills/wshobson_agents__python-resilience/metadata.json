@@ -1,0 +1,15 @@
+{
+  "name": "python-resilience",
+  "description": "Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing timeouts, building fault-tolerant services, or handling transient failures.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/python-development/skills/python-resilience/SKILL.md",
+  "project": "/wshobson/agents",
+  "verified": true,
+  "versionCommitSha": "cbb6049",
+  "benchmarkScore": 88,
+  "installCount": 41,
+  "relevance": 52.572933197021484,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:helium-mcp",
+  "name": "helium-mcp",
+  "slug": "helium-mcp",
+  "full_slug": "global_registry__helium-mcp",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Connect to Helium's MCP server for news research, media bias analysis, balanced perspectives, stock/options data, and semantic meme search across 3.2M+ articles and 5,000+ sources",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2556_ae47f0db6f06_helium-mcp/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2556_ae47f0db6f06_helium-mcp/SKILL.md",
+  "size_bytes": 1432,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

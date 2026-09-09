@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:logistics-exception-management",
+  "name": "logistics-exception-management",
+  "slug": "logistics-exception-management",
+  "full_slug": "global_registry__logistics-exception-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Codified expertise for handling freight exceptions, shipment delays, damages, losses, and carrier disputes. Informed by logistics professionals with 15+ years operational experience.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4230_bee203ae999a_logistics-exception-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4230_bee203ae999a_logistics-exception-management/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

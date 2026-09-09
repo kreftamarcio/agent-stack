@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:c4-architecture-c4-architecture",
+  "name": "c4-architecture-c4-architecture",
+  "slug": "c4-architecture-c4-architecture",
+  "full_slug": "global_registry__c4-architecture-c4-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5495_8c068d10a0e5_c4-architecture-c4-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5495_8c068d10a0e5_c4-architecture-c4-architecture/SKILL.md",
+  "size_bytes": 1575,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

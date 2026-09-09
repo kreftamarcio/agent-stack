@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hig-components-controls",
+  "name": "hig-components-controls",
+  "slug": "hig-components-controls",
+  "full_slug": "global_registry__hig-components-controls",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information not already covered.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1612_9a9b7effe7db_hig-components-controls/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1612_9a9b7effe7db_hig-components-controls/SKILL.md",
+  "size_bytes": 1430,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

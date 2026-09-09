@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-scaling-query-volume",
+  "name": "qdrant-scaling-query-volume",
+  "slug": "qdrant-scaling-query-volume",
+  "full_slug": "global_registry__qdrant-scaling-query-volume",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.73,
+  "description": "Guides Qdrant query volume scaling. Use when someone asks 'query returns too many results', 'scroll performance', 'large limit values', 'paginating search results', 'fetching many vectors', or 'high cardinality results'.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1329_f26fb6a5ca6f_qdrant-scaling-query-volume/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1329_f26fb6a5ca6f_qdrant-scaling-query-volume/SKILL.md",
+  "size_bytes": 1407,
+  "word_count": 211,
+  "has_frontmatter": true,
+  "tags": []
+}

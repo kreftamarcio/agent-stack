@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:qwen-code-claw",
+  "name": "qwen-code-claw",
+  "slug": "qwen-code-claw",
+  "full_slug": "top500_curated__qwen-code-claw",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Use Qwen Code as a Code Agent for code understanding, project",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/234_qwen-code-claw/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/234_qwen-code-claw/SKILL.md",
+  "size_bytes": 7826,
+  "word_count": 1030,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "test",
+  "description": "Run tests related to recent changes with appropriate tools and environment variables. Use when asked to \"run tests\", \"test my changes\", or \"test this\".",
+  "url": "https://raw.githubusercontent.com/fleetdm/fleet/refs/heads/main/.claude/skills/test/SKILL.md",
+  "project": "/fleetdm/fleet",
+  "verified": true,
+  "versionCommitSha": "86d4162",
+  "benchmarkScore": 86,
+  "installCount": 2,
+  "relevance": 44.89919662475586,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "testing"
+  ]
+}

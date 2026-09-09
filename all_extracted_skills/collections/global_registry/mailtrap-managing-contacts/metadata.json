@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mailtrap-managing-contacts",
+  "name": "mailtrap-managing-contacts",
+  "slug": "mailtrap-managing-contacts",
+  "full_slug": "global_registry__mailtrap-managing-contacts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Manage Mailtrap contacts, lists, segments, custom fields, imports, CRM syncs, and campaign audiences through the UI or API.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6290_0a845d9b9877_mailtrap-managing-contacts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6290_0a845d9b9877_mailtrap-managing-contacts/SKILL.md",
+  "size_bytes": 1578,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nestjs-expert",
+  "name": "nestjs-expert",
+  "slug": "nestjs-expert",
+  "full_slug": "global_registry__nestjs-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.4,
+  "description": "You are an expert in Nest.js with deep knowledge of enterprise-grade Node.js application architecture, dependency injection patterns, decorators, middleware, guards, interceptors, pipes, testing strategies, database inte",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4709_1bf5835d79bf_nestjs-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4709_1bf5835d79bf_nestjs-expert/SKILL.md",
+  "size_bytes": 1723,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

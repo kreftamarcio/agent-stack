@@ -1,0 +1,15 @@
+{
+  "name": "typescript-core",
+  "description": "Advanced TypeScript patterns and best practices for 2025",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/typescript/typescript-core/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "ac34eb9",
+  "benchmarkScore": 97,
+  "installCount": 9,
+  "relevance": 60.521339416503906,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "typescript"
+  ]
+}

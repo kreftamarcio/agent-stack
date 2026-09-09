@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-quotas",
+  "name": "azure-quotas",
+  "slug": "azure-quotas",
+  "full_slug": "top500_curated__azure-quotas",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.47,
+  "description": "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: \\\"check quotas\\\", \\\"service limits\\\", \\\"current usage\\\", \\\"request quota increase\\\", \\\"quota exc",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/337_azure-quotas/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/337_azure-quotas/SKILL.md",
+  "size_bytes": 12065,
+  "word_count": 1451,
+  "has_frontmatter": true,
+  "tags": []
+}

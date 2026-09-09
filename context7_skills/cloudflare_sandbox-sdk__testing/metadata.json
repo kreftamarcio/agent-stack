@@ -1,0 +1,16 @@
+{
+  "name": "testing",
+  "description": "Use when writing or running tests for this project. Covers unit vs E2E test decisions, test file locations, mock patterns, and project-specific testing conventions. (project)",
+  "url": "https://raw.githubusercontent.com/cloudflare/sandbox-sdk/refs/heads/main/.agents/skills/testing/SKILL.md",
+  "project": "/cloudflare/sandbox-sdk",
+  "verified": true,
+  "versionCommitSha": "90ba454",
+  "benchmarkScore": 82,
+  "relevance": 44.63606643676758,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 941
+}

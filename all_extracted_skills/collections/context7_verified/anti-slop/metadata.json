@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:anti-slop",
+  "name": "anti-slop",
+  "slug": "anti-slop",
+  "full_slug": "context7_verified__anti-slop",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Comprehensive toolkit for detecting and eliminating \"AI slop\" - generic, low-quality AI-generated patterns in natural language, code, and design. Use when reviewing or improving content quality, preventing generic AI pat",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/rand_cc-polymath__anti-slop/SKILL.md",
+  "relative_path": "context7_skills/rand_cc-polymath__anti-slop/SKILL.md",
+  "size_bytes": 11788,
+  "word_count": 1650,
+  "has_frontmatter": true,
+  "tags": []
+}

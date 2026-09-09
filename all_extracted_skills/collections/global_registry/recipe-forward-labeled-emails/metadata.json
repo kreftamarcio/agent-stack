@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-forward-labeled-emails",
+  "name": "recipe-forward-labeled-emails",
+  "slug": "recipe-forward-labeled-emails",
+  "full_slug": "global_registry__recipe-forward-labeled-emails",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.79,
+  "description": "Find Gmail messages with a specific label and forward them to another address.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1293_aecd45b71ca8_recipe-forward-labeled-emails/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1293_aecd45b71ca8_recipe-forward-labeled-emails/SKILL.md",
+  "size_bytes": 903,
+  "word_count": 116,
+  "has_frontmatter": true,
+  "tags": []
+}

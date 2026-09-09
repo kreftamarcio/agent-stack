@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hf-cloud-sagemaker-iam-preflight",
+  "name": "hf-cloud-sagemaker-iam-preflight",
+  "slug": "hf-cloud-sagemaker-iam-preflight",
+  "full_slug": "global_registry__hf-cloud-sagemaker-iam-preflight",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.25,
+  "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it esp",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0528_71a2e3fd3e9b_hf-cloud-sagemaker-iam-preflight/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0528_71a2e3fd3e9b_hf-cloud-sagemaker-iam-preflight/SKILL.md",
+  "size_bytes": 6807,
+  "word_count": 976,
+  "has_frontmatter": true,
+  "tags": []
+}

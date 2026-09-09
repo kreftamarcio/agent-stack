@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:steno-mode",
+  "name": "steno-mode",
+  "slug": "steno-mode",
+  "full_slug": "global_registry__steno-mode",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.36,
+  "description": "Shorthand-first response compression that cuts ~40% of response tokens while preserving technical precision and exact literals. Use when the user says \"steno mode\", \"shorthand mode\", \"compressed responses\", \"token reduct",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0936_ca0d4f108e22_steno-mode/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0936_ca0d4f108e22_steno-mode/SKILL.md",
+  "size_bytes": 4216,
+  "word_count": 628,
+  "has_frontmatter": true,
+  "tags": []
+}

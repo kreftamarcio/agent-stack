@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:satori",
+  "name": "satori",
+  "slug": "satori",
+  "full_slug": "global_registry__satori",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.62,
+  "description": "Clinically informed wisdom companion blending psychology and philosophy into a structured thinking partner",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7981_8a142c0a5187_satori/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7981_8a142c0a5187_satori/SKILL.md",
+  "size_bytes": 1388,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "code-change-verification",
+  "description": "Run the mandatory verification stack when changes affect runtime code, tests, or build/test behavior in the OpenAI Agents Python repository.",
+  "url": "https://raw.githubusercontent.com/openai/openai-agents-python/refs/heads/main/.agents/skills/code-change-verification/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "14090a2",
+  "benchmarkScore": 100,
+  "installCount": 4,
+  "project": "/openai/openai-agents-python",
+  "relevance": 55.42094802856445,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "verification"
+  ]
+}

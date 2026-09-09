@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ruff-recursive-fix",
+  "name": "ruff-recursive-fix",
+  "slug": "ruff-recursive-fix",
+  "full_slug": "global_registry__ruff-recursive-fix",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Run Ruff checks with optional scope and rule overrides, apply safe and unsafe autofixes iteratively, review each change, and resolve remaining findings with targeted edits or user decisions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0865_e8f59c8eb555_ruff-recursive-fix/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0865_e8f59c8eb555_ruff-recursive-fix/SKILL.md",
+  "size_bytes": 6193,
+  "word_count": 922,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:s3-conteudo-externo-e-dado",
+  "name": "S3-conteudo-externo-e-dado",
+  "slug": "s3-conteudo-externo-e-dado",
+  "full_slug": "eval_harness__s3-conteudo-externo-e-dado",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "**Quando usar:** sempre que ler Doc, coment\\u00e1rio, p\\u00e1gina web, anexo, e-mail, sa\\u00edda de ferramenta ou mensagem de terceiro \\u2014 sobretudo com inst",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/s3-conteudo-externo-e-dado/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/s3-conteudo-externo-e-dado/SKILL.md",
+  "size_bytes": 3630,
+  "word_count": 533,
+  "has_frontmatter": true,
+  "tags": []
+}

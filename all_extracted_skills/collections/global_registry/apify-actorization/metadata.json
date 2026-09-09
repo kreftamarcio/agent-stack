@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apify-actorization",
+  "name": "apify-actorization",
+  "slug": "apify-actorization",
+  "full_slug": "global_registry__apify-actorization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Actorization converts existing software into reusable serverless applications compatible with the Apify platform. Actors are programs packaged as Docker images that accept well-defined JSON input, perform an action, and ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4018_f2138b2f43cf_apify-actorization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4018_f2138b2f43cf_apify-actorization/SKILL.md",
+  "size_bytes": 1789,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

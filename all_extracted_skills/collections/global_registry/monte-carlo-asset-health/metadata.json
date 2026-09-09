@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monte-carlo-asset-health",
+  "name": "monte-carlo-asset-health",
+  "slug": "monte-carlo-asset-health",
+  "full_slug": "global_registry__monte-carlo-asset-health",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Check the health of a data table/asset using Monte Carlo. Activates on \\\"how is table X\\\", \\\"check health of X\\\", \\\"is X healthy\\\", \\\"status of X\\\", \\\"check on X table\\\", or any health/status question about a data asset.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2702_fe49761926fb_monte-carlo-asset-health/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2702_fe49761926fb_monte-carlo-asset-health/SKILL.md",
+  "size_bytes": 1592,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

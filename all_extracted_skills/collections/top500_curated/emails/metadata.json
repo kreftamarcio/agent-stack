@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:emails",
+  "name": "emails",
+  "slug": "emails",
+  "full_slug": "top500_curated__emails",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.22,
+  "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"email sequence,\" \"drip campaign,\" \"nurture sequence,\" \"onboar",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/214_emails/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/214_emails/SKILL.md",
+  "size_bytes": 8562,
+  "word_count": 1239,
+  "has_frontmatter": true,
+  "tags": []
+}

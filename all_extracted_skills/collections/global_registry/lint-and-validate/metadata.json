@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lint-and-validate",
+  "name": "lint-and-validate",
+  "slug": "lint-and-validate",
+  "full_slug": "global_registry__lint-and-validate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.46,
+  "description": "Run configured lint and type checks, distinguish failures from checks that did not run, and report concrete validation results.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4510_49e9e2477974_lint-and-validate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4510_49e9e2477974_lint-and-validate/SKILL.md",
+  "size_bytes": 1487,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

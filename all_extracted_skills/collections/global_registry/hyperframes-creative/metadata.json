@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hyperframes-creative",
+  "name": "hyperframes-creative",
+  "slug": "hyperframes-creative",
+  "full_slug": "global_registry__hyperframes-creative",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.46,
+  "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / styl",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0050_1cde189d8a8e_hyperframes-creative/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0050_1cde189d8a8e_hyperframes-creative/SKILL.md",
+  "size_bytes": 6354,
+  "word_count": 638,
+  "has_frontmatter": true,
+  "tags": []
+}

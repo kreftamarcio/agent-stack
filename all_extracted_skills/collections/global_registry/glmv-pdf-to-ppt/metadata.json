@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmv-pdf-to-ppt",
+  "name": "glmv-pdf-to-ppt",
+  "slug": "glmv-pdf-to-ppt",
+  "full_slug": "global_registry__glmv-pdf-to-ppt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Convert a PDF (research paper, report, or any document) into a polished multi-slide HTML presentation with a structured outline JSON and summary markdown. Trigger this skill when the user mentions making slides or a PPT ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0982_b0952f4d43e4_glmv-pdf-to-ppt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0982_b0952f4d43e4_glmv-pdf-to-ppt/SKILL.md",
+  "size_bytes": 14203,
+  "word_count": 2080,
+  "has_frontmatter": true,
+  "tags": []
+}

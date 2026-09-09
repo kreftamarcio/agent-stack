@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bash",
+  "name": "bash",
+  "slug": "bash",
+  "full_slug": "global_registry__bash",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Language-specific super-code guidelines for bash.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5416_cf11e5a17dd0_bash/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5416_cf11e5a17dd0_bash/SKILL.md",
+  "size_bytes": 1324,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apk-reverse",
+  "name": "apk-reverse",
+  "slug": "apk-reverse",
+  "full_slug": "global_registry__apk-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with jadx, apktool, adb, and related tools.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4036_3c33264f7409_apk-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4036_3c33264f7409_apk-reverse/SKILL.md",
+  "size_bytes": 1606,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

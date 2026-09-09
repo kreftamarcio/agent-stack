@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vibers-code-review",
+  "name": "vibers-code-review",
+  "slug": "vibers-code-review",
+  "full_slug": "global_registry__vibers-code-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7168_52b616baa9c6_vibers-code-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7168_52b616baa9c6_vibers-code-review/SKILL.md",
+  "size_bytes": 1544,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

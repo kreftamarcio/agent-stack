@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:rhino3d-scripts",
+  "name": "rhino3d-scripts",
+  "slug": "rhino3d-scripts",
+  "full_slug": "global_registry__rhino3d-scripts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Authoring and debugging scripts for Rhinoceros 3D (Rhino 8 and later). Use when asked to write RhinoScript (VBScript / .rvb / .vbs), RhinoPython, or RhinoCommon-based scripts; automate Rhino modeling tasks; build command",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0605_0f88a11464ee_rhino3d-scripts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0605_0f88a11464ee_rhino3d-scripts/SKILL.md",
+  "size_bytes": 11972,
+  "word_count": 1630,
+  "has_frontmatter": true,
+  "tags": []
+}

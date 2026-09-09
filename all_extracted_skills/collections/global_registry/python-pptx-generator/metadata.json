@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:python-pptx-generator",
+  "name": "python-pptx-generator",
+  "slug": "python-pptx-generator",
+  "full_slug": "global_registry__python-pptx-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Generate complete Python scripts that build polished PowerPoint decks with python-pptx and real slide content.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2826_b1af58adb448_python-pptx-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2826_b1af58adb448_python-pptx-generator/SKILL.md",
+  "size_bytes": 1344,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

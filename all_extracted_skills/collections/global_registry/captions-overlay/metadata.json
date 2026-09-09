@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:captions-overlay",
+  "name": "captions-overlay",
+  "slug": "captions-overlay",
+  "full_slug": "global_registry__captions-overlay",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 36.14,
+  "description": "Overlay doctrine for the embedded-captions workflow — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3744_f2ef6bd0d53b_captions-overlay/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3744_f2ef6bd0d53b_captions-overlay/SKILL.md",
+  "size_bytes": 6068,
+  "word_count": 894,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "prompt-builder",
+  "description": "Guide users through creating high-quality GitHub Copilot prompts with proper structure, tools, and best practices.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/prompt-builder/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "caab1f6",
+  "benchmarkScore": 100,
+  "installCount": 3,
+  "relevance": 59.83538818359375,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "prompt"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 835
+}

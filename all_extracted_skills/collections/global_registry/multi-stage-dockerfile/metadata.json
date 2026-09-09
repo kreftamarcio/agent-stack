@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:multi-stage-dockerfile",
+  "name": "multi-stage-dockerfile",
+  "slug": "multi-stage-dockerfile",
+  "full_slug": "global_registry__multi-stage-dockerfile",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 66.38,
+  "description": "Create optimized multi-stage Dockerfiles for any language or framework",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1021_08c1ea63a2ad_multi-stage-dockerfile/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1021_08c1ea63a2ad_multi-stage-dockerfile/SKILL.md",
+  "size_bytes": 2314,
+  "word_count": 341,
+  "has_frontmatter": true,
+  "tags": []
+}

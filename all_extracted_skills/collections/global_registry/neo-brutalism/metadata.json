@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:neo-brutalism",
+  "name": "neo-brutalism",
+  "slug": "neo-brutalism",
+  "full_slug": "global_registry__neo-brutalism",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Neo-Brutalism. Trigger when user wants thick borders, hard shadows, bright colors, and a playful yet structured look.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6428_d476ea53e0da_neo-brutalism/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6428_d476ea53e0da_neo-brutalism/SKILL.md",
+  "size_bytes": 1591,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-design",
+  "name": "convex-design",
+  "slug": "convex-design",
+  "full_slug": "global_registry__convex-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.96,
+  "description": "Design and build reactive, type-safe, production-grade backends on Convex. Covers schema, queries/mutations/actions, indexes, auth, file storage, scheduling, real-time multiplayer, mobile backends, and LLM/agent workflow",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3171_90afc3e31426_convex-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3171_90afc3e31426_convex-design/SKILL.md",
+  "size_bytes": 3888,
+  "word_count": 550,
+  "has_frontmatter": true,
+  "tags": []
+}

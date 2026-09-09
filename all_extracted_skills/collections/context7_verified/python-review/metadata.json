@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:python-review",
+  "name": "python-review",
+  "slug": "python-review",
+  "full_slug": "context7_verified__python-review",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.8,
+  "description": "Python code review guidelines for the Cog SDK",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/replicate_cog__python-review/SKILL.md",
+  "relative_path": "context7_skills/replicate_cog__python-review/SKILL.md",
+  "size_bytes": 1708,
+  "word_count": 248,
+  "has_frontmatter": true,
+  "tags": []
+}

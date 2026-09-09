@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:receipts",
+  "name": "receipts",
+  "slug": "receipts",
+  "full_slug": "top500_curated__receipts",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "Generate a personal Claude Code usage & impact report (\"receipts\") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or \"what have I been using this for\" ch",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/084_receipts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/084_receipts/SKILL.md",
+  "size_bytes": 17254,
+  "word_count": 2802,
+  "has_frontmatter": true,
+  "tags": []
+}

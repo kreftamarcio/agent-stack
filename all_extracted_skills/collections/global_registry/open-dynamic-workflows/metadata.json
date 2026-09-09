@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:open-dynamic-workflows",
+  "name": "open-dynamic-workflows",
+  "slug": "open-dynamic-workflows",
+  "full_slug": "global_registry__open-dynamic-workflows",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.97,
+  "description": "Plan, orchestrate, and adversarially verify parallel AI coding agents with a dynamic multi-agent workflow engine.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3170_66c108b2d3b1_open-dynamic-workflows/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3170_66c108b2d3b1_open-dynamic-workflows/SKILL.md",
+  "size_bytes": 1387,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

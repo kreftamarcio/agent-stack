@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:base",
+  "name": "base",
+  "slug": "base",
+  "full_slug": "global_registry__base",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.83,
+  "description": "Database management, forms, reports, and data operations with LibreOffice Base.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7435_e6ba3f7222ca_base/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7435_e6ba3f7222ca_base/SKILL.md",
+  "size_bytes": 1360,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

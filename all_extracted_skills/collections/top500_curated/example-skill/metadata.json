@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:example-skill",
+  "name": "example-skill",
+  "slug": "example-skill",
+  "full_slug": "top500_curated__example-skill",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.12,
+  "description": "This skill should be used when the user asks to \"demonstrate skills\", \"show skill format\", \"create a skill template\", or discusses skill development patterns. Provides a reference template for creating Claude Code plugin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/275_example-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/275_example-skill/SKILL.md",
+  "size_bytes": 2725,
+  "word_count": 364,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:email-sequence",
+  "name": "email-sequence",
+  "slug": "email-sequence",
+  "full_slug": "global_registry__email-sequence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.9,
+  "description": "You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people toward conversion.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4926_7354e009811e_email-sequence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4926_7354e009811e_email-sequence/SKILL.md",
+  "size_bytes": 1600,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

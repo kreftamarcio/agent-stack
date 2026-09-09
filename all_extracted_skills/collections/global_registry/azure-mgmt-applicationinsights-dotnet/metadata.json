@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-mgmt-applicationinsights-dotnet",
+  "name": "azure-mgmt-applicationinsights-dotnet",
+  "slug": "azure-mgmt-applicationinsights-dotnet",
+  "full_slug": "global_registry__azure-mgmt-applicationinsights-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Application Insights SDK for .NET. Application performance monitoring and observability resource management.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5321_ab649d2c5f64_azure-mgmt-applicationinsights-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5321_ab649d2c5f64_azure-mgmt-applicationinsights-dotnet/SKILL.md",
+  "size_bytes": 1609,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

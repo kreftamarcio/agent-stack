@@ -1,0 +1,14 @@
+{
+  "name": "task",
+  "description": "Get detailed information about a specific ClickUp task",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/services/clickup/skills/task/SKILL.md",
+  "verified": true,
+  "project": "/thebushidocollective/han",
+  "versionCommitSha": "bc76f2b",
+  "benchmarkScore": 100,
+  "relevance": 31.178237915039062,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "clickup"
+  ]
+}

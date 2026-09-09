@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hf-cloud-sagemaker-deployment-planner",
+  "name": "hf-cloud-sagemaker-deployment-planner",
+  "slug": "hf-cloud-sagemaker-deployment-planner",
+  "full_slug": "global_registry__hf-cloud-sagemaker-deployment-planner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 65.25,
+  "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS — including phrases like \"deploy a model\", \"host ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1213_104389df6140_hf-cloud-sagemaker-deployment-planner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1213_104389df6140_hf-cloud-sagemaker-deployment-planner/SKILL.md",
+  "size_bytes": 8620,
+  "word_count": 1300,
+  "has_frontmatter": true,
+  "tags": []
+}

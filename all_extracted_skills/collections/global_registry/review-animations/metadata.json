@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review-animations",
+  "name": "review-animations",
+  "slug": "review-animations",
+  "full_slug": "global_registry__review-animations",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 76.3,
+  "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0346_4c5bf115fdcd_review-animations/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0346_4c5bf115fdcd_review-animations/SKILL.md",
+  "size_bytes": 8108,
+  "word_count": 1120,
+  "has_frontmatter": true,
+  "tags": []
+}

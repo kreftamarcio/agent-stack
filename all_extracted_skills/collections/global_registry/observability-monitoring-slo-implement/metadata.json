@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:observability-monitoring-slo-implement",
+  "name": "observability-monitoring-slo-implement",
+  "slug": "observability-monitoring-slo-implement",
+  "full_slug": "global_registry__observability-monitoring-slo-implement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.42,
+  "description": "You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-based engineering practices. Design comprehensive SLO frameworks, establish meaningful SLIs, and create ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8066_2271ab1ea7d4_observability-monitoring-slo-implement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8066_2271ab1ea7d4_observability-monitoring-slo-implement/SKILL.md",
+  "size_bytes": 1966,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

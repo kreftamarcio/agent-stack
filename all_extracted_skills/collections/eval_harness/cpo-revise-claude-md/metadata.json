@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:cpo-revise-claude-md",
+  "name": "cpo-revise-claude-md",
+  "slug": "cpo-revise-claude-md",
+  "full_slug": "eval_harness__cpo-revise-claude-md",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Update CLAUDE.md with learnings from this session",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/cpo-revise-claude-md/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/cpo-revise-claude-md/SKILL.md",
+  "size_bytes": 1357,
+  "word_count": 207,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:notion-knowledge-capture",
+  "name": "notion-knowledge-capture",
+  "slug": "notion-knowledge-capture",
+  "full_slug": "global_registry__notion-knowledge-capture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.28,
+  "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0205_6fdd132cb40b_notion-knowledge-capture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0205_6fdd132cb40b_notion-knowledge-capture/SKILL.md",
+  "size_bytes": 3316,
+  "word_count": 444,
+  "has_frontmatter": true,
+  "tags": []
+}

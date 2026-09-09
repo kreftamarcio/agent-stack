@@ -1,0 +1,17 @@
+{
+  "name": "code-review",
+  "description": "Perform comprehensive code reviews focusing on best practices, security vulnerabilities, performance optimization, and maintainability",
+  "url": "https://raw.githubusercontent.com/kyegomez/swarms/refs/heads/master/examples/single_agent/agent_skill_examples/code-review/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "1d67d11",
+  "benchmarkScore": 100,
+  "project": "/kyegomez/swarms",
+  "installCount": 23,
+  "relevance": 259.8973693847656,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 6589
+}

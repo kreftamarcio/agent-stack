@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vexor",
+  "name": "vexor",
+  "slug": "vexor",
+  "full_slug": "global_registry__vexor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.9,
+  "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3629_96a0e2afc98c_vexor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3629_96a0e2afc98c_vexor/SKILL.md",
+  "size_bytes": 1180,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

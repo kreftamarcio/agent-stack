@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-github-issues-feature-from-implementation-plan",
+  "name": "create-github-issues-feature-from-implementation-plan",
+  "slug": "create-github-issues-feature-from-implementation-plan",
+  "full_slug": "global_registry__create-github-issues-feature-from-implementation-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.34,
+  "description": "Create GitHub Issues from implementation plan phases using feature_request.yml or chore_request.yml templates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1203_5a5524f6a1e7_create-github-issues-feature-from-implementation-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1203_5a5524f6a1e7_create-github-issues-feature-from-implementation-plan/SKILL.md",
+  "size_bytes": 945,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

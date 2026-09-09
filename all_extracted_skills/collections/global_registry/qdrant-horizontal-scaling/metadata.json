@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-horizontal-scaling",
+  "name": "qdrant-horizontal-scaling",
+  "slug": "qdrant-horizontal-scaling",
+  "full_slug": "global_registry__qdrant-horizontal-scaling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.86,
+  "description": "Diagnoses and guides Qdrant horizontal scaling decisions. Use when someone asks 'vertical or horizontal?', 'how many nodes?', 'how many shards?', 'how to add nodes', 'resharding', 'data doesn't fit', or 'need more capaci",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1278_bb440108e9f8_qdrant-horizontal-scaling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1278_bb440108e9f8_qdrant-horizontal-scaling/SKILL.md",
+  "size_bytes": 2995,
+  "word_count": 438,
+  "has_frontmatter": true,
+  "tags": []
+}

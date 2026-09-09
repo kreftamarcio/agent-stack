@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agents-md",
+  "name": "agents-md",
+  "slug": "agents-md",
+  "full_slug": "global_registry__agents-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Create, revise, or audit AGENTS.md files from repository evidence, verified commands, and correctly scoped instructions without overwriting maintainer intent.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5048_983f8fa3e901_agents-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5048_983f8fa3e901_agents-md/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:render-deploy",
+  "name": "render-deploy",
+  "slug": "render-deploy",
+  "full_slug": "official_providers__render-deploy",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 80.03,
+  "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/skills/render-deploy_a13110d7e55d/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/skills/render-deploy_a13110d7e55d/SKILL.md",
+  "size_bytes": 17582,
+  "word_count": 2443,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:llm-api-contract",
+  "name": "llm-api-contract",
+  "slug": "llm-api-contract",
+  "full_slug": "context7_verified__llm-api-contract",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "LLMService API contract — the correct signatures for complete(), stream(), embed(), and response types. Use when calling LLMService from any layer, writing reasoning strategies, or building LLM-dependent features.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tylerjrbuell_reactive-agents-ts__llm-api-contract/SKILL.md",
+  "relative_path": "context7_skills/tylerjrbuell_reactive-agents-ts__llm-api-contract/SKILL.md",
+  "size_bytes": 6196,
+  "word_count": 749,
+  "has_frontmatter": true,
+  "tags": []
+}

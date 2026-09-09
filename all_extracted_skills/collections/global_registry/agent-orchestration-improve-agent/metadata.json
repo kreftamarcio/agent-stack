@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-orchestration-improve-agent",
+  "name": "agent-orchestration-improve-agent",
+  "slug": "agent-orchestration-improve-agent",
+  "full_slug": "global_registry__agent-orchestration-improve-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5035_2e5354b23427_agent-orchestration-improve-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5035_2e5354b23427_agent-orchestration-improve-agent/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

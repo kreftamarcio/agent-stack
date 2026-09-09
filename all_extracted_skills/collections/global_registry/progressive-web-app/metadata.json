@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:progressive-web-app",
+  "name": "progressive-web-app",
+  "slug": "progressive-web-app",
+  "full_slug": "global_registry__progressive-web-app",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app manifests, Workbox, 'add to home screen', or wants their we",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6634_90f7aaadb010_progressive-web-app/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6634_90f7aaadb010_progressive-web-app/SKILL.md",
+  "size_bytes": 1829,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "description": "Run a final code review on a pull request",
+  "url": "https://raw.githubusercontent.com/openai/codex/refs/heads/main/.codex/skills/code-review/SKILL.md",
+  "project": "/openai/codex",
+  "verified": true,
+  "versionCommitSha": "a3ed506",
+  "benchmarkScore": 90,
+  "installCount": 12,
+  "relevance": 263.6370849609375,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "code-review"
+  ]
+}

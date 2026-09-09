@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:to-spec",
+  "name": "to-spec",
+  "slug": "to-spec",
+  "full_slug": "top500_curated__to-spec",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.75,
+  "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/170_to-spec/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/170_to-spec/SKILL.md",
+  "size_bytes": 3043,
+  "word_count": 493,
+  "has_frontmatter": true,
+  "tags": []
+}

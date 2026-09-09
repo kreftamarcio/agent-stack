@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hf-cloud-sagemaker-production-defaults",
+  "name": "hf-cloud-sagemaker-production-defaults",
+  "slug": "hf-cloud-sagemaker-production-defaults",
+  "full_slug": "global_registry__hf-cloud-sagemaker-production-defaults",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.25,
+  "description": "Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployme",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0529_d05c176b6582_hf-cloud-sagemaker-production-defaults/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0529_d05c176b6582_hf-cloud-sagemaker-production-defaults/SKILL.md",
+  "size_bytes": 27002,
+  "word_count": 3644,
+  "has_frontmatter": true,
+  "tags": []
+}

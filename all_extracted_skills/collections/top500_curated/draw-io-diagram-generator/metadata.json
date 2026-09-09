@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:draw-io-diagram-generator",
+  "name": "draw-io-diagram-generator",
+  "slug": "draw-io-diagram-generator",
+  "full_slug": "top500_curated__draw-io-diagram-generator",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": "Use when creating, editing, or generating draw.io diagram files (.drawio, .drawio.svg, .drawio.png). Covers mxGraph XML authoring, shape libraries, style strings, flowcharts, system architecture, sequence diagrams, ER di",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/391_draw-io-diagram-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/391_draw-io-diagram-generator/SKILL.md",
+  "size_bytes": 19595,
+  "word_count": 2404,
+  "has_frontmatter": true,
+  "tags": []
+}

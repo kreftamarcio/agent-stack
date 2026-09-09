@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:accesslint-scan",
+  "name": "accesslint-scan",
+  "slug": "accesslint-scan",
+  "full_slug": "global_registry__accesslint-scan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.48,
+  "description": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8022_d870e5e29189_accesslint-scan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8022_d870e5e29189_accesslint-scan/SKILL.md",
+  "size_bytes": 1594,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

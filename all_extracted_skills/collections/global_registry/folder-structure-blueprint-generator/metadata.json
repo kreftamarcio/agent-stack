@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:folder-structure-blueprint-generator",
+  "name": "folder-structure-blueprint-generator",
+  "slug": "folder-structure-blueprint-generator",
+  "full_slug": "global_registry__folder-structure-blueprint-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Comprehensive technology-agnostic prompt for analyzing and documenting project folder structures. Auto-detects project types (.NET, Java, React, Angular, Python, Node.js, Flutter), generates detailed blueprints with visu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0800_f95c263a4217_folder-structure-blueprint-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0800_f95c263a4217_folder-structure-blueprint-generator/SKILL.md",
+  "size_bytes": 13880,
+  "word_count": 1744,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "loop",
+  "description": "Start an autonomous experiment loop with user-selected interval (10min, 1h, daily, weekly, monthly). Uses CronCreate for scheduling.",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/engineering/autoresearch-agent/skills/loop/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "7911cf9",
+  "benchmarkScore": 100,
+  "installCount": 4,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 19.308935165405273,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

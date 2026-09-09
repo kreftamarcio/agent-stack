@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:writing-fragments",
+  "name": "writing-fragments",
+  "slug": "writing-fragments",
+  "full_slug": "top500_curated__writing-fragments",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.06,
+  "description": "Writing, explore: mine raw fragments, no structure yet.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/153_writing-fragments/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/153_writing-fragments/SKILL.md",
+  "size_bytes": 3558,
+  "word_count": 595,
+  "has_frontmatter": true,
+  "tags": []
+}

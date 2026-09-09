@@ -1,0 +1,17 @@
+{
+  "name": "react-start",
+  "description": "React bindings for TanStack Start: createStart, StartClient, StartServer, React-specific imports, re-exports from @tanstack/react-router, full project setup with React, useServerFn hook.",
+  "url": "https://raw.githubusercontent.com/tanstack/router/refs/heads/main/packages/react-start/skills/react-start/SKILL.md",
+  "project": "/tanstack/router",
+  "verified": true,
+  "versionCommitSha": "8caa202",
+  "benchmarkScore": 94,
+  "installCount": 58,
+  "relevance": 51.167415618896484,
+  "trustScore": 8,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 951
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cc-skill-security-review",
+  "name": "cc-skill-security-review",
+  "slug": "cc-skill-security-review",
+  "full_slug": "global_registry__cc-skill-security-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 17.21,
+  "description": "This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implementing authentication or authorization, handling user input or file uploads, or creating new API endpoi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4061_25bb53b74cc7_cc-skill-security-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4061_25bb53b74cc7_cc-skill-security-review/SKILL.md",
+  "size_bytes": 1763,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

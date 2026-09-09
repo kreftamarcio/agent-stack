@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:translate-docs",
+  "name": "translate-docs",
+  "slug": "translate-docs",
+  "full_slug": "official_providers__translate-docs",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 76.13,
+  "description": "Translate and sync bilingual user documentation between docs/zh/ and docs/en/ following the source-of-truth rules in docs/AGENTS.md.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Moonshot_Kimi/kimi-code/translate-docs_6ea3e7d80330/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Moonshot_Kimi/kimi-code/translate-docs_6ea3e7d80330/SKILL.md",
+  "size_bytes": 3930,
+  "word_count": 579,
+  "has_frontmatter": true,
+  "tags": []
+}

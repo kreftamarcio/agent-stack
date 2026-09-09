@@ -1,0 +1,14 @@
+{
+  "name": "llm-api-contract",
+  "description": "LLMService API contract \u2014 the correct signatures for complete(), stream(), embed(), and response types. Use when calling LLMService from any layer, writing reasoning strategies, or building LLM-dependent features.",
+  "url": "https://raw.githubusercontent.com/tylerjrbuell/reactive-agents-ts/refs/heads/main/.agents/skills/llm-api-contract/SKILL.md",
+  "project": "/tylerjrbuell/reactive-agents-ts",
+  "verified": true,
+  "versionCommitSha": "125ee95",
+  "benchmarkScore": 82,
+  "relevance": 53.094764709472656,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "llm"
+  ]
+}

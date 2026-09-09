@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lovable-cleanup",
+  "name": "lovable-cleanup",
+  "slug": "lovable-cleanup",
+  "full_slug": "global_registry__lovable-cleanup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Audits and strips Lovable scaffolding from Vite + React projects \\u2014 removes lovable-tagger, swaps placeholder assets, prunes unused Radix deps, cleans generated docs, and neutralizes stale favicon/CDN caching so the ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3862_859651833543_lovable-cleanup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3862_859651833543_lovable-cleanup/SKILL.md",
+  "size_bytes": 1716,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

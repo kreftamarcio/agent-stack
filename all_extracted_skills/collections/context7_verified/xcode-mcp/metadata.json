@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:xcode-mcp",
+  "name": "xcode-mcp",
+  "slug": "xcode-mcp",
+  "full_slug": "context7_verified__xcode-mcp",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.8,
+  "description": "Guidelines for using the Xcode MCP server tools effectively in this project. Auto-triggers when working with Xcode builds, previews, tests, or project file management. Covers all 20 Xcode MCP tools: project discovery, fi",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/datlechin_tablepro__xcode-mcp/SKILL.md",
+  "relative_path": "context7_skills/datlechin_tablepro__xcode-mcp/SKILL.md",
+  "size_bytes": 1159,
+  "word_count": 152,
+  "has_frontmatter": true,
+  "tags": []
+}

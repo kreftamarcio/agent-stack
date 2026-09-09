@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-security-keyvault-keys-java",
+  "name": "azure-security-keyvault-keys-java",
+  "slug": "azure-security-keyvault-keys-java",
+  "full_slug": "global_registry__azure-security-keyvault-keys-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, performing encrypt/decrypt/sign/verify operations, or working with HSM-backed keys.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1160_3abc5fbed38b_azure-security-keyvault-keys-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1160_3abc5fbed38b_azure-security-keyvault-keys-java/SKILL.md",
+  "size_bytes": 11671,
+  "word_count": 1067,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:constant-time-analysis",
+  "name": "constant-time-analysis",
+  "slug": "constant-time-analysis",
+  "full_slug": "global_registry__constant-time-analysis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Analyze cryptographic code to detect operations that leak secret data through execution timing variations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5620_4537280afe7a_constant-time-analysis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5620_4537280afe7a_constant-time-analysis/SKILL.md",
+  "size_bytes": 1502,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

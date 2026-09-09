@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-window-management",
+  "name": "context-window-management",
+  "slug": "context-window-management",
+  "full_slug": "global_registry__context-window-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5642_0c982b4af395_context-window-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5642_0c982b4af395_context-window-management/SKILL.md",
+  "size_bytes": 1600,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

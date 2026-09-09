@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-data-fetching",
+  "name": "expo-data-fetching",
+  "slug": "expo-data-fetching",
+  "full_slug": "global_registry__expo-data-fetching",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderD",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1229_4fd712e2c116_expo-data-fetching/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1229_4fd712e2c116_expo-data-fetching/SKILL.md",
+  "size_bytes": 11374,
+  "word_count": 1443,
+  "has_frontmatter": true,
+  "tags": []
+}

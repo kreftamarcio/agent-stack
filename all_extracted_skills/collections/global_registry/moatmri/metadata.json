@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:moatmri",
+  "name": "moatmri",
+  "slug": "moatmri",
+  "full_slug": "global_registry__moatmri",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.8,
+  "description": "Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7450_73bd8d7270e8_moatmri/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7450_73bd8d7270e8_moatmri/SKILL.md",
+  "size_bytes": 1444,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

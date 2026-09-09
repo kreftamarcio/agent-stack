@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-agents-cli-publish",
+  "name": "google-agents-cli-publish",
+  "slug": "google-agents-cli-publish",
+  "full_slug": "global_registry__google-agents-cli-publish",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 44.59,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3689_167b74dee158_google-agents-cli-publish/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3689_167b74dee158_google-agents-cli-publish/SKILL.md",
+  "size_bytes": 11549,
+  "word_count": 1447,
+  "has_frontmatter": true,
+  "tags": []
+}

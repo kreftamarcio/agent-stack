@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review-duplication",
+  "name": "review-duplication",
+  "slug": "review-duplication",
+  "full_slug": "global_registry__review-duplication",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 81.95,
+  "description": "Use this skill during code reviews to proactively investigate the codebase for duplicated functionality, reinvented wheels, or failure to reuse existing project best practices and shared utilities.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0108_4de8fded5ef6_review-duplication/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0108_4de8fded5ef6_review-duplication/SKILL.md",
+  "size_bytes": 5687,
+  "word_count": 782,
+  "has_frontmatter": true,
+  "tags": []
+}

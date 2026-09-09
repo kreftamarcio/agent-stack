@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:python-resilience",
+  "name": "python-resilience",
+  "slug": "python-resilience",
+  "full_slug": "context7_verified__python-resilience",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing timeouts, building fault-tolerant services, or handling tran",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/wshobson_agents__python-resilience/SKILL.md",
+  "relative_path": "context7_skills/wshobson_agents__python-resilience/SKILL.md",
+  "size_bytes": 6031,
+  "word_count": 650,
+  "has_frontmatter": true,
+  "tags": []
+}

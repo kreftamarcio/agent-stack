@@ -1,0 +1,15 @@
+{
+  "name": "react-expert",
+  "description": "Use when researching React APIs or concepts for documentation. Use when you need authoritative usage examples, caveats, warnings, or errors for a React feature.",
+  "url": "https://raw.githubusercontent.com/reactjs/react.dev/refs/heads/main/.claude/skills/react-expert/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "38b52cf",
+  "benchmarkScore": 98,
+  "installCount": 359,
+  "project": "/reactjs/react.dev",
+  "relevance": 51.94676971435547,
+  "trustScore": 10,
+  "matched_queries": [
+    "react"
+  ]
+}

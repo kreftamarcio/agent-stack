@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-requirement-extraction",
+  "name": "security-requirement-extraction",
+  "slug": "security-requirement-extraction",
+  "full_slug": "global_registry__security-requirement-extraction",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.94,
+  "description": "Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, or building security test cases.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8307_4e552e31f7d1_security-requirement-extraction/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8307_4e552e31f7d1_security-requirement-extraction/SKILL.md",
+  "size_bytes": 1701,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

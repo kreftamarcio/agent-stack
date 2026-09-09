@@ -1,0 +1,15 @@
+{
+  "name": "git-commit",
+  "description": "Use when creating git commits to ensure commit messages follow project standards. Applies the 7 rules for great commit messages with focus on conciseness and imperative mood.",
+  "url": "https://raw.githubusercontent.com/cloudflare/sandbox-sdk/refs/heads/main/.agents/skills/git-commit/SKILL.md",
+  "project": "/cloudflare/sandbox-sdk",
+  "verified": true,
+  "versionCommitSha": "90ba454",
+  "benchmarkScore": 100,
+  "installCount": 4,
+  "relevance": 55.72829818725586,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "git"
+  ]
+}

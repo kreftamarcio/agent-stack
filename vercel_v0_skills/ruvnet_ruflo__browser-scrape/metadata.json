@@ -1,0 +1,15 @@
+{
+  "name": "browser-scrape",
+  "description": "DEPRECATED in v0.2.0 -- use browser-extract instead; this is a thin shim for backward compatibility, removed in v0.3.0",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-browser/skills/browser-scrape/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b5b6fb3",
+  "benchmarkScore": 85,
+  "installCount": 2,
+  "relevance": 20.79541778564453,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "v0"
+  ]
+}

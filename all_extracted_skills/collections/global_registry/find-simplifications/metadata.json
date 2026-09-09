@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:find-simplifications",
+  "name": "find-simplifications",
+  "slug": "find-simplifications",
+  "full_slug": "global_registry__find-simplifications",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.15,
+  "description": "Use for a periodic repo-wide sweep of qwen-code for accumulated excess surface — dead components and files, orphaned locale keys, exports nothing consumes, added-then-removed scaffolding — filing candidates on a tracking",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0093_5e2c5d8e5919_find-simplifications/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0093_5e2c5d8e5919_find-simplifications/SKILL.md",
+  "size_bytes": 44910,
+  "word_count": 3519,
+  "has_frontmatter": true,
+  "tags": []
+}

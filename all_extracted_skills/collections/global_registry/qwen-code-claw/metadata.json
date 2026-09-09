@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qwen-code-claw",
+  "name": "qwen-code-claw",
+  "slug": "qwen-code-claw",
+  "full_slug": "global_registry__qwen-code-claw",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Use Qwen Code as a Code Agent for code understanding, project",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0234_b5d0cf48cce8_qwen-code-claw/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0234_b5d0cf48cce8_qwen-code-claw/SKILL.md",
+  "size_bytes": 7826,
+  "word_count": 1030,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tavily-web",
+  "name": "tavily-web",
+  "slug": "tavily-web",
+  "full_slug": "global_registry__tavily-web",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.98,
+  "description": "Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the web for current information, extracting content from URLs, or crawling websites.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3608_bfb8e814254e_tavily-web/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3608_bfb8e814254e_tavily-web/SKILL.md",
+  "size_bytes": 1462,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

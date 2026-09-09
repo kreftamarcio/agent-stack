@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:autonomous-agents",
+  "name": "autonomous-agents",
+  "slug": "autonomous-agents",
+  "full_slug": "global_registry__autonomous-agents",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.09,
+  "description": "Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making them capable - it's making them reliable.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4562_d7634332c894_autonomous-agents/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4562_d7634332c894_autonomous-agents/SKILL.md",
+  "size_bytes": 1787,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

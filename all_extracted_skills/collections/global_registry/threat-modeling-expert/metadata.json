@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threat-modeling-expert",
+  "name": "threat-modeling-expert",
+  "slug": "threat-modeling-expert",
+  "full_slug": "global_registry__threat-modeling-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.6,
+  "description": "Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVELY for security architecture reviews, thr",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3478_9391cf5f6829_threat-modeling-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3478_9391cf5f6829_threat-modeling-expert/SKILL.md",
+  "size_bytes": 1688,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

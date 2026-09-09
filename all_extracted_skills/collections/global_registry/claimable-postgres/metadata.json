@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claimable-postgres",
+  "name": "claimable-postgres",
+  "slug": "claimable-postgres",
+  "full_slug": "global_registry__claimable-postgres",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no login, signup, or credit card. Supports REST API, CLI, and SDK.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2302_0d083374336f_claimable-postgres/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2302_0d083374336f_claimable-postgres/SKILL.md",
+  "size_bytes": 1455,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

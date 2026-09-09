@@ -1,0 +1,34 @@
+---
+name: "onboarding"
+description: "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value."
+category: "Product, Growth & Communication"
+company: "Community"
+tier: aggregator
+score: 17.21
+rank: 4276
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/onboarding/SKILL.md"
+license: "MIT"
+---
+
+# onboarding
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/onboarding/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4276 | **Score:** 17.21/100  
+> **Category:** Product, Growth & Communication  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 3 (21099 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 1
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/onboarding/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/onboarding/SKILL.md)

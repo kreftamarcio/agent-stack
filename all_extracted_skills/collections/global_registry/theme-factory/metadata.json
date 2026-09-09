@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:theme-factory",
+  "name": "theme-factory",
+  "slug": "theme-factory",
+  "full_slug": "global_registry__theme-factory",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.63,
+  "description": "This skill provides a curated collection of professional font and color themes themes, each with carefully selected color palettes and font pairings. Once a theme is chosen, it can be applied to any artifact.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3254_4bd555238745_theme-factory/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3254_4bd555238745_theme-factory/SKILL.md",
+  "size_bytes": 1510,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

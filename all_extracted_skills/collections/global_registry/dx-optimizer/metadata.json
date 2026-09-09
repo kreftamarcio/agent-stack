@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dx-optimizer",
+  "name": "dx-optimizer",
+  "slug": "dx-optimizer",
+  "full_slug": "global_registry__dx-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.86,
+  "description": "Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback, or when development friction is noticed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7865_473d89bf17cd_dx-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7865_473d89bf17cd_dx-optimizer/SKILL.md",
+  "size_bytes": 1562,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

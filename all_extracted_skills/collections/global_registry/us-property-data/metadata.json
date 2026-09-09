@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:us-property-data",
+  "name": "us-property-data",
+  "slug": "us-property-data",
+  "full_slug": "global_registry__us-property-data",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7142_8c4f1c1b3c4a_us-property-data/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7142_8c4f1c1b3c4a_us-property-data/SKILL.md",
+  "size_bytes": 1503,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "S2-guardrails-de-escrita",
+  "slug": "s2-guardrails-de-escrita",
+  "origin": "q1eval_skills",
+  "source_file": "S2-guardrails-de-escrita.md",
+  "description": "**Quando usar:** qualquer ação que crie, altere, mova, comente, publique, envie ou apague algo no workspace, em app conectado ou via MCP. **",
+  "size_bytes": 2940,
+  "tier": "eval"
+}

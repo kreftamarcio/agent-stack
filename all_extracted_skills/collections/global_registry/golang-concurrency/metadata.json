@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-concurrency",
+  "name": "golang-concurrency",
+  "slug": "golang-concurrency",
+  "full_slug": "global_registry__golang-concurrency",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang concurrency design — goroutine lifecycle and leak prevention, channels and `select`, channel ownership and direction, `sync.Mutex`/`RWMutex`/`sync.Map`/`sync.Once`/atomics, `errgroup`, `singleflight`, worker pools",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1059_033f45e61800_golang-concurrency/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1059_033f45e61800_golang-concurrency/SKILL.md",
+  "size_bytes": 9540,
+  "word_count": 1320,
+  "has_frontmatter": true,
+  "tags": []
+}

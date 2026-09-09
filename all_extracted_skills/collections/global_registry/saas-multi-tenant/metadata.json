@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:saas-multi-tenant",
+  "name": "saas-multi-tenant",
+  "slug": "saas-multi-tenant",
+  "full_slug": "global_registry__saas-multi-tenant",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and TypeScript.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6773_e32fd22ef5ee_saas-multi-tenant/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6773_e32fd22ef5ee_saas-multi-tenant/SKILL.md",
+  "size_bytes": 1617,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

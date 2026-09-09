@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:slack-bot-builder",
+  "name": "slack-bot-builder",
+  "slug": "slack-bot-builder",
+  "full_slug": "global_registry__slack-bot-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.17,
+  "description": "Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit for rich UIs, interactive components, slash commands, event handling, OAuth installation flows, and Workflow Builder integra",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4779_e057fa71d3b3_slack-bot-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4779_e057fa71d3b3_slack-bot-builder/SKILL.md",
+  "size_bytes": 1701,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

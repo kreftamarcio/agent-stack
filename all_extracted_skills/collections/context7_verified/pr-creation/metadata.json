@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:pr-creation",
+  "name": "pr-creation",
+  "slug": "pr-creation",
+  "full_slug": "context7_verified__pr-creation",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Use whenever you are about to create, push, open, update, or edit a pull request in the Handsontable monorepo — load this BEFORE running `gh pr create` or pushing a feature/docs/fix branch, not only when the user says \"P",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/handsontable_handsontable__pr-creation/SKILL.md",
+  "relative_path": "context7_skills/handsontable_handsontable__pr-creation/SKILL.md",
+  "size_bytes": 11572,
+  "word_count": 1731,
+  "has_frontmatter": true,
+  "tags": []
+}

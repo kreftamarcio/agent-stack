@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cohesivity",
+  "name": "cohesivity",
+  "slug": "cohesivity",
+  "full_slug": "global_registry__cohesivity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, LLMs, and third-party APIs over one HTTP API. Use when a trusted .cohesivity file exists or the user approves a new backe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5590_9993fba0aed8_cohesivity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5590_9993fba0aed8_cohesivity/SKILL.md",
+  "size_bytes": 1650,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

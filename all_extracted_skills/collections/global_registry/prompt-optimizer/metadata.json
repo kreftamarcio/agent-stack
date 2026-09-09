@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prompt-optimizer",
+  "name": "prompt-optimizer",
+  "slug": "prompt-optimizer",
+  "full_slug": "global_registry__prompt-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Turn any rough prompt, half-formed idea, or task description into a finished, ready-to-send prompt optimized for any LLM model inside a chat interface — NOT the API. Use this skill whenever the user wants to write, rewri",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0856_9da7e2492259_prompt-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0856_9da7e2492259_prompt-optimizer/SKILL.md",
+  "size_bytes": 19876,
+  "word_count": 3252,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gen-changesets",
+  "name": "gen-changesets",
+  "slug": "gen-changesets",
+  "full_slug": "global_registry__gen-changesets",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.4,
+  "description": "Use when generating changesets in the kimi-code repository — deciding whether to write one, which package to list, the bump level, the wording, and the confirmation workflow.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0338_ef3100a1625d_gen-changesets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0338_ef3100a1625d_gen-changesets/SKILL.md",
+  "size_bytes": 3955,
+  "word_count": 624,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:latex-paper-conversion",
+  "name": "latex-paper-conversion",
+  "slug": "latex-paper-conversion",
+  "full_slug": "global_registry__latex-paper-conversion",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.09,
+  "description": "This skill should be used when the user asks to convert an academic paper in LaTeX from one format (e.g., Springer, IPOL) to another format (e.g., MDPI, IEEE, Nature). It automates extraction, injection, fixing formattin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7304_dcf81d13d3ea_latex-paper-conversion/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7304_dcf81d13d3ea_latex-paper-conversion/SKILL.md",
+  "size_bytes": 1728,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

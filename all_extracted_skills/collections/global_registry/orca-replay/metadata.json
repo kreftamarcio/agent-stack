@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:orca-replay",
+  "name": "orca-replay",
+  "slug": "orca-replay",
+  "full_slug": "global_registry__orca-replay",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. Use when asked why an earlier run did something, or to reproduce a failure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6513_6dae27749270_orca-replay/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6513_6dae27749270_orca-replay/SKILL.md",
+  "size_bytes": 1637,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

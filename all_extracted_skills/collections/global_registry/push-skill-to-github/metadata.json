@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:push-skill-to-github",
+  "name": "push-skill-to-github",
+  "slug": "push-skill-to-github",
+  "full_slug": "global_registry__push-skill-to-github",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.98,
+  "description": "Commit and push skill changes to the configured skills repository after review and validation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3391_98e61b821da6_push-skill-to-github/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3391_98e61b821da6_push-skill-to-github/SKILL.md",
+  "size_bytes": 1327,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

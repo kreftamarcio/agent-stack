@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hyperframes-animation",
+  "name": "hyperframes-animation",
+  "slug": "hyperframes-animation",
+  "full_slug": "global_registry__hyperframes-animation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.5,
+  "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0139_e3b623dce658_hyperframes-animation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0139_e3b623dce658_hyperframes-animation/SKILL.md",
+  "size_bytes": 7785,
+  "word_count": 842,
+  "has_frontmatter": true,
+  "tags": []
+}

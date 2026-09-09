@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-security-coder",
+  "name": "frontend-security-coder",
+  "slug": "frontend-security-coder",
+  "full_slug": "global_registry__frontend-security-coder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2514_545fa5d64373_frontend-security-coder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2514_545fa5d64373_frontend-security-coder/SKILL.md",
+  "size_bytes": 1401,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

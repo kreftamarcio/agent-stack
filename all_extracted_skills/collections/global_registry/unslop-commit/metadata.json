@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unslop-commit",
+  "name": "unslop-commit",
+  "slug": "unslop-commit",
+  "full_slug": "global_registry__unslop-commit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.94,
+  "description": "Rewrites commit messages so they sound like a careful human engineer wrote them. Strips AI/marketing slop (\\\"comprehensive solution\\\", \\\"robust implementation\\\", \\\"leverage\\\", \\\"enhance\\\", \\\"seamlessly\\\", \\\"This commit..",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7400_d48ff7545008_unslop-commit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7400_d48ff7545008_unslop-commit/SKILL.md",
+  "size_bytes": 1731,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

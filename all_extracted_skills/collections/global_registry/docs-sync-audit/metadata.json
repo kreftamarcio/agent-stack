@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:docs-sync-audit",
+  "name": "docs-sync-audit",
+  "slug": "docs-sync-audit",
+  "full_slug": "global_registry__docs-sync-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 70.85,
+  "description": "Run a read-only documentation drift audit for a feature, PR, branch, release, API, configuration change, workflow, CLI, package, or repository area. Use when the user asks whether docs are stale, missing, inconsistent wi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0560_75ad92c7a825_docs-sync-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0560_75ad92c7a825_docs-sync-audit/SKILL.md",
+  "size_bytes": 13243,
+  "word_count": 2026,
+  "has_frontmatter": true,
+  "tags": []
+}

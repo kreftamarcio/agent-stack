@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:notebooklm",
+  "name": "notebooklm",
+  "slug": "notebooklm",
+  "full_slug": "global_registry__notebooklm",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a fresh browser session, retrieves the answer exclusively from your uploaded documents, and closes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1454_d2859cc1fcf4_notebooklm/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1454_d2859cc1fcf4_notebooklm/SKILL.md",
+  "size_bytes": 1490,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:pdf",
+  "name": "pdf",
+  "slug": "pdf",
+  "full_slug": "top500_curated__pdf",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.57,
+  "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` fo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/373_pdf/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/373_pdf/SKILL.md",
+  "size_bytes": 2517,
+  "word_count": 373,
+  "has_frontmatter": true,
+  "tags": []
+}

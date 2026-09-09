@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:animate-expo",
+  "name": "animate-expo",
+  "slug": "animate-expo",
+  "full_slug": "global_registry__animate-expo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.7,
+  "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0910_a3302ad12bf4_animate-expo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0910_a3302ad12bf4_animate-expo/SKILL.md",
+  "size_bytes": 17564,
+  "word_count": 2786,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:trading-ledger",
+  "name": "trading-ledger",
+  "slug": "trading-ledger",
+  "full_slug": "global_registry__trading-ledger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "A trading journal that captures the decision, not just the fill: thesis, plan, and emotion at the moment of entry, written to the user's own Notion database; reviews grade decisions, not P&L.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3015_1add334c8cb8_trading-ledger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3015_1add334c8cb8_trading-ledger/SKILL.md",
+  "size_bytes": 1495,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-security-keyvault-keys-dotnet",
+  "name": "azure-security-keyvault-keys-dotnet",
+  "slug": "azure-security-keyvault-keys-dotnet",
+  "full_slug": "global_registry__azure-security-keyvault-keys-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Key Vault Keys SDK for .NET. Client library for managing cryptographic keys in Azure Key Vault and Managed HSM. Use for key creation, rotation, encryption, decryption, signing, and verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5372_98564714fe42_azure-security-keyvault-keys-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5372_98564714fe42_azure-security-keyvault-keys-dotnet/SKILL.md",
+  "size_bytes": 1769,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-add",
+  "name": "convex-add",
+  "slug": "convex-add",
+  "full_slug": "global_registry__convex-add",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.59,
+  "description": "Add a capability to the CURRENT Convex app — consults the served Convex capability catalog for always-current procedures (billing, crons, auth, agent, search, …); falls back to built-in hosting or @convex-dev component s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3481_621bfca40e20_convex-add/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3481_621bfca40e20_convex-add/SKILL.md",
+  "size_bytes": 2099,
+  "word_count": 306,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hyperexecute-skill",
+  "name": "hyperexecute-skill",
+  "slug": "hyperexecute-skill",
+  "full_slug": "global_registry__hyperexecute-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, create YAML, validate locally, run CLI jobs, debug failures, and wire CI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6126_d591ccf64e19_hyperexecute-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6126_d591ccf64e19_hyperexecute-skill/SKILL.md",
+  "size_bytes": 1593,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

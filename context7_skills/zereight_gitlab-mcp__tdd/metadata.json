@@ -1,0 +1,14 @@
+{
+  "name": "tdd",
+  "description": "Test-Driven Development enforcement skill. Activates full TDD mode. Activate when: TDD, test-driven, test first, red-green-refactor, write tests first.",
+  "url": "https://raw.githubusercontent.com/zereight/gitlab-mcp/refs/heads/main/.github/skills/tdd/SKILL.md",
+  "project": "/zereight/gitlab-mcp",
+  "verified": false,
+  "versionCommitSha": "9d9ce51",
+  "benchmarkScore": 78,
+  "relevance": 68.55957794189453,
+  "trustScore": 8.8,
+  "matched_queries": [
+    "tdd"
+  ]
+}

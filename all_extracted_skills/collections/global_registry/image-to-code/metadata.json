@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:image-to-code",
+  "name": "image-to-code",
+  "slug": "image-to-code",
+  "full_slug": "global_registry__image-to-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.54,
+  "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In C",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0336_f1ec581a34cb_image-to-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0336_f1ec581a34cb_image-to-code/SKILL.md",
+  "size_bytes": 36442,
+  "word_count": 5820,
+  "has_frontmatter": true,
+  "tags": []
+}

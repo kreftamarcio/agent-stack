@@ -1,0 +1,17 @@
+{
+  "name": "code-reviewer",
+  "description": "Thorough code review with focus on security, performance, and best practices. Use when: reviewing code, performing security audits, checking for code quality, reviewing pull requests, or when user mentions code review, PR review, security vulnerabilities, performance issues.",
+  "url": "https://raw.githubusercontent.com/shubhamsaboo/awesome-llm-apps/refs/heads/main/awesome_agent_skills/code-reviewer/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "7509c2b",
+  "benchmarkScore": 100,
+  "project": "/shubhamsaboo/awesome-llm-apps",
+  "installCount": 2,
+  "relevance": 259.5679016113281,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1360
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-env",
+  "name": "convex-env",
+  "slug": "convex-env",
+  "full_slug": "global_registry__convex-env",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.8,
+  "description": "Set and wire Convex deployment env vars / secrets for the app.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3640_78dc80c6c019_convex-env/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3640_78dc80c6c019_convex-env/SKILL.md",
+  "size_bytes": 787,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

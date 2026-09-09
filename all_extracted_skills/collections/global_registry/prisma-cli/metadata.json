@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-cli",
+  "name": "prisma-cli",
+  "slug": "prisma-cli",
+  "full_slug": "global_registry__prisma-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.4,
+  "description": "Prisma ORM CLI commands reference covering init, generate, migrate, db, dev, complete, studio, validate, format, debug, and mcp. Use for ORM/database CLI workflows, not the Prisma Platform CLI. Triggers on \"prisma init\",",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1336_c556bc31a425_prisma-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1336_c556bc31a425_prisma-cli/SKILL.md",
+  "size_bytes": 7404,
+  "word_count": 1021,
+  "has_frontmatter": true,
+  "tags": []
+}

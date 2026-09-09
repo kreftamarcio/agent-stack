@@ -1,0 +1,15 @@
+{
+  "name": "git",
+  "description": "Git commits and PRs using conventional commits. Use when: \"commit this\", \"stage and commit\", \"write a commit message\", \"create a PR\", or reviewing PR descriptions.",
+  "url": "https://raw.githubusercontent.com/epicenterhq/epicenter/refs/heads/main/.agents/skills/git/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "7a76c30",
+  "benchmarkScore": 100,
+  "project": "/epicenterhq/epicenter",
+  "installCount": 4,
+  "relevance": 59.94136428833008,
+  "trustScore": 7.4,
+  "matched_queries": [
+    "git"
+  ]
+}

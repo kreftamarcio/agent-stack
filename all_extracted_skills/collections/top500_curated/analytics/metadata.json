@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:analytics",
+  "name": "analytics",
+  "slug": "analytics",
+  "full_slug": "top500_curated__analytics",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.26,
+  "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions \"set up tracking,\" \"GA4,\" \"Google Analytics,\" \"conversion tracking,\" \"event tracking,\" \"UTM parameters,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/208_analytics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/208_analytics/SKILL.md",
+  "size_bytes": 8635,
+  "word_count": 1222,
+  "has_frontmatter": true,
+  "tags": []
+}

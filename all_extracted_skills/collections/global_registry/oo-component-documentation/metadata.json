@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:oo-component-documentation",
+  "name": "oo-component-documentation",
+  "slug": "oo-component-documentation",
+  "full_slug": "global_registry__oo-component-documentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 71.85,
+  "description": "Create or update standardized object-oriented component documentation using a shared template plus mode-specific guidance for new and existing docs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0513_0384a8b2df36_oo-component-documentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0513_0384a8b2df36_oo-component-documentation/SKILL.md",
+  "size_bytes": 5384,
+  "word_count": 708,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-github-issues-for-unmet-specification-requirements",
+  "name": "create-github-issues-for-unmet-specification-requirements",
+  "slug": "create-github-issues-for-unmet-specification-requirements",
+  "full_slug": "global_registry__create-github-issues-for-unmet-specification-requirements",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.49,
+  "description": "Create GitHub Issues for unimplemented requirements from specification files using feature_request.yml template.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1182_714d4883ed86_create-github-issues-for-unmet-specification-requirements/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1182_714d4883ed86_create-github-issues-for-unmet-specification-requirements/SKILL.md",
+  "size_bytes": 1275,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

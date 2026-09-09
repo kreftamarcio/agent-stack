@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:incident-responder",
+  "name": "incident-responder",
+  "slug": "incident-responder",
+  "full_slug": "global_registry__incident-responder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6142_139b11d80eee_incident-responder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6142_139b11d80eee_incident-responder/SKILL.md",
+  "size_bytes": 1573,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

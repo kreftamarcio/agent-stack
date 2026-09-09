@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:yao-meta-skill",
+  "name": "yao-meta-skill",
+  "slug": "yao-meta-skill",
+  "full_slug": "global_registry__yao-meta-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.61,
+  "description": "Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for skill creation, reusable workflow packaging, skill improvement, evals, and team-ready distribution.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1764_1fdbeddbdb78_yao-meta-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1764_1fdbeddbdb78_yao-meta-skill/SKILL.md",
+  "size_bytes": 1539,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

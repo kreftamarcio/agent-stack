@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:competitor-profiling",
+  "name": "competitor-profiling",
+  "slug": "competitor-profiling",
+  "full_slug": "top500_curated__competitor-profiling",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.39,
+  "description": "When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'competitor research,' 'competitor analysis,' 'profile this competitor,' 'analyze co",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/196_competitor-profiling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/196_competitor-profiling/SKILL.md",
+  "size_bytes": 14558,
+  "word_count": 2043,
+  "has_frontmatter": true,
+  "tags": []
+}

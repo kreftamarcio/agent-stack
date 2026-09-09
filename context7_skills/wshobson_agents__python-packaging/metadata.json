@@ -1,0 +1,15 @@
+{
+  "name": "python-packaging",
+  "description": "Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and publishing to PyPI. Use when packaging Python libraries, creating CLI tools, or distributing Python code.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/python-development/skills/python-packaging/SKILL.md",
+  "verified": true,
+  "installCount": 72,
+  "project": "/wshobson/agents",
+  "versionCommitSha": "3e0cff6",
+  "benchmarkScore": 72,
+  "relevance": 52.80869674682617,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ]
+}

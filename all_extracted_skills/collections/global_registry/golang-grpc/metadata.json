@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-grpc",
+  "name": "golang-grpc",
+  "slug": "golang-grpc",
+  "full_slug": "global_registry__golang-grpc",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Provides gRPC usage guidelines, protobuf organization, and production-ready patterns for Golang microservices. Use when implementing, reviewing, or debugging gRPC servers/clients, writing proto files, setting up intercep",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1068_8f704b27f23a_golang-grpc/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1068_8f704b27f23a_golang-grpc/SKILL.md",
+  "size_bytes": 10143,
+  "word_count": 1254,
+  "has_frontmatter": true,
+  "tags": []
+}

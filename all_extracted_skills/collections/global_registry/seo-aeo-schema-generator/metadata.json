@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-aeo-schema-generator",
+  "name": "seo-aeo-schema-generator",
+  "slug": "seo-aeo-schema-generator",
+  "full_slug": "global_registry__seo-aeo-schema-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generates valid JSON-LD structured data for 10 schema types with rich result eligibility validation and implementation-ready script blocks. Activate when the user wants to generate schema markup, JSON-LD, or structured d",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6836_88f83acf1409_seo-aeo-schema-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6836_88f83acf1409_seo-aeo-schema-generator/SKILL.md",
+  "size_bytes": 1766,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

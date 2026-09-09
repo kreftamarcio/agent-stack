@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fabric-lakehouse",
+  "name": "fabric-lakehouse",
+  "slug": "fabric-lakehouse",
+  "full_slug": "global_registry__fabric-lakehouse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Use this skill to get context about Fabric Lakehouse and its features for software systems and AI-powered functions. It offers descriptions of Lakehouse data components, organization with schemas and shortcuts, access co",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0564_786fa6076283_fabric-lakehouse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0564_786fa6076283_fabric-lakehouse/SKILL.md",
+  "size_bytes": 6098,
+  "word_count": 918,
+  "has_frontmatter": true,
+  "tags": []
+}

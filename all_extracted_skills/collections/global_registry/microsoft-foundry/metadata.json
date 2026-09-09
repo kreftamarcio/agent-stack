@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:microsoft-foundry",
+  "name": "microsoft-foundry",
+  "slug": "microsoft-foundry",
+  "full_slug": "global_registry__microsoft-foundry",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.67,
+  "description": "Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end. USE FOR: azd ai agent, azd provision/deploy, hosted agent scaffold/develop/run/deploy/troubleshoot, pro",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0325_b484542cbf63_microsoft-foundry/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0325_b484542cbf63_microsoft-foundry/SKILL.md",
+  "size_bytes": 26342,
+  "word_count": 3260,
+  "has_frontmatter": true,
+  "tags": []
+}

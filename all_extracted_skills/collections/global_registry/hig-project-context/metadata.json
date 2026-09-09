@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hig-project-context",
+  "name": "hig-project-context",
+  "slug": "hig-project-context",
+  "full_slug": "global_registry__hig-project-context",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.9,
+  "description": "Create or update a shared Apple design context document that other HIG skills use to tailor guidance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7408_16f94721a7ee_hig-project-context/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7408_16f94721a7ee_hig-project-context/SKILL.md",
+  "size_bytes": 1480,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

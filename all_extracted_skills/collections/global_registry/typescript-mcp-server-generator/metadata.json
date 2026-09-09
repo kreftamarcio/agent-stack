@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:typescript-mcp-server-generator",
+  "name": "typescript-mcp-server-generator",
+  "slug": "typescript-mcp-server-generator",
+  "full_slug": "global_registry__typescript-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate a complete MCP server project in TypeScript using the MCP TypeScript SDK v2 (@modelcontextprotocol/server) with tools, resources, and proper configuration",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0887_5c0c24d7f3c6_typescript-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0887_5c0c24d7f3c6_typescript-mcp-server-generator/SKILL.md",
+  "size_bytes": 6731,
+  "word_count": 839,
+  "has_frontmatter": true,
+  "tags": []
+}

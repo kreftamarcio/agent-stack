@@ -1,0 +1,14 @@
+{
+  "name": "orchestrate",
+  "description": "Multi-agent orchestration \u2014 delegates to domain experts for complex tasks",
+  "url": "https://raw.githubusercontent.com/haalfi/remote-store/refs/heads/master/.claude/skills/orchestrate/SKILL.md",
+  "project": "/haalfi/remote-store",
+  "verified": true,
+  "versionCommitSha": "f6622ae",
+  "benchmarkScore": 68,
+  "relevance": 71.33659362792969,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "orchestrator"
+  ]
+}

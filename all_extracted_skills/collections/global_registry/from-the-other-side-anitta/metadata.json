@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:from-the-other-side-anitta",
+  "name": "from-the-other-side-anitta",
+  "slug": "from-the-other-side-anitta",
+  "full_slug": "global_registry__from-the-other-side-anitta",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.41,
+  "description": "Rigorous challenge profile for Anitta: assumption checks, evidence calibration, and defensible reasoning patterns for Ember collaboration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0929_019a8a83afd4_from-the-other-side-anitta/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0929_019a8a83afd4_from-the-other-side-anitta/SKILL.md",
+  "size_bytes": 3995,
+  "word_count": 583,
+  "has_frontmatter": true,
+  "tags": []
+}

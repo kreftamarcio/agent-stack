@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:context-fundamentals",
+  "name": "context-fundamentals",
+  "slug": "context-fundamentals",
+  "full_slug": "global_registry__context-fundamentals",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Context is the complete state available to a language model at inference time. It includes everything the model can attend to when generating responses: system instructions, tool definitions, retrieved documents, message",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2352_631632914824_context-fundamentals/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2352_631632914824_context-fundamentals/SKILL.md",
+  "size_bytes": 1629,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

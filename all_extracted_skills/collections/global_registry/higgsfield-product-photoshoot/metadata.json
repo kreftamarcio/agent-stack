@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:higgsfield-product-photoshoot",
+  "name": "higgsfield-product-photoshoot",
+  "slug": "higgsfield-product-photoshoot",
+  "full_slug": "global_registry__higgsfield-product-photoshoot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.61,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1095_db04bd8ed0e7_higgsfield-product-photoshoot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1095_db04bd8ed0e7_higgsfield-product-photoshoot/SKILL.md",
+  "size_bytes": 9438,
+  "word_count": 1366,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-share-event-materials",
+  "name": "recipe-share-event-materials",
+  "slug": "recipe-share-event-materials",
+  "full_slug": "global_registry__recipe-share-event-materials",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.76,
+  "description": "Share Google Drive files with all attendees of a Google Calendar event.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1301_a61a4bc0d57f_recipe-share-event-materials/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1301_a61a4bc0d57f_recipe-share-event-materials/SKILL.md",
+  "size_bytes": 926,
+  "word_count": 111,
+  "has_frontmatter": true,
+  "tags": []
+}

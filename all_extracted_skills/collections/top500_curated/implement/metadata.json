@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:implement",
+  "name": "implement",
+  "slug": "implement",
+  "full_slug": "top500_curated__implement",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.78,
+  "description": "Implement a piece of work based on a spec or set of tickets.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/285_implement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/285_implement/SKILL.md",
+  "size_bytes": 433,
+  "word_count": 70,
+  "has_frontmatter": true,
+  "tags": []
+}

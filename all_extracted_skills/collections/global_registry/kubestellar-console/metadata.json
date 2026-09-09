@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:kubestellar-console",
+  "name": "kubestellar-console",
+  "slug": "kubestellar-console",
+  "full_slug": "global_registry__kubestellar-console",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.13,
+  "description": "Multi-cluster Kubernetes dashboard with AI-powered operations via MCP server and 10+ built-in agent skills",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3114_f13fb6803e2f_kubestellar-console/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3114_f13fb6803e2f_kubestellar-console/SKILL.md",
+  "size_bytes": 1362,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

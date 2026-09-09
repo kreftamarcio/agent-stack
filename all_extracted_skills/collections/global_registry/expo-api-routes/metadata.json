@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-api-routes",
+  "name": "expo-api-routes",
+  "slug": "expo-api-routes",
+  "full_slug": "global_registry__expo-api-routes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Guidelines for creating API routes in Expo Router with EAS Hosting",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2469_d515256f8149_expo-api-routes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2469_d515256f8149_expo-api-routes/SKILL.md",
+  "size_bytes": 1241,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

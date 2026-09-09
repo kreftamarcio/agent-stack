@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:microsoft-agent-framework",
+  "name": "microsoft-agent-framework",
+  "slug": "microsoft-agent-framework",
+  "full_slug": "global_registry__microsoft-agent-framework",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.58,
+  "description": "Create, update, refactor, explain, or review Microsoft Agent Framework solutions using shared guidance plus language-specific references for .NET and Python.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0632_816469806455_microsoft-agent-framework/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0632_816469806455_microsoft-agent-framework/SKILL.md",
+  "size_bytes": 4162,
+  "word_count": 541,
+  "has_frontmatter": true,
+  "tags": []
+}

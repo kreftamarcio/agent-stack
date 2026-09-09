@@ -1,0 +1,15 @@
+{
+  "name": "python-development",
+  "description": "Coding standards, conventions, and patterns for developing Python code in the Agent Framework repository. Use this when writing or modifying Python source files in the python/ directory.",
+  "url": "https://raw.githubusercontent.com/microsoft/agent-framework/refs/heads/main/python/.github/skills/python-development/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "3a49b1d",
+  "benchmarkScore": 96,
+  "installCount": 72,
+  "project": "/microsoft/agent-framework",
+  "relevance": 52.907047271728516,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ]
+}

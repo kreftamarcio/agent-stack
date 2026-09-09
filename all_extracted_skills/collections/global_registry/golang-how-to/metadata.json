@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-how-to",
+  "name": "golang-how-to",
+  "slug": "golang-how-to",
+  "full_slug": "global_registry__golang-how-to",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.69,
+  "description": "Golang skills orchestrator — always active on any Golang coding, review, debug, or setup task. Reads the task context and loads the most relevant skills from samber/cc-skills-golang, often multiple at once: writing a gRP",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0993_089fc6c70f00_golang-how-to/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0993_089fc6c70f00_golang-how-to/SKILL.md",
+  "size_bytes": 15816,
+  "word_count": 1986,
+  "has_frontmatter": true,
+  "tags": []
+}

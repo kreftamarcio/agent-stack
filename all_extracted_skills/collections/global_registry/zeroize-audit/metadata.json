@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:zeroize-audit",
+  "name": "zeroize-audit",
+  "slug": "zeroize-audit",
+  "full_slug": "global_registry__zeroize-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level analysis, and control-flow verification. Use for auditing C/C++/Rust code han",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7234_4343a7527ab2_zeroize-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7234_4343a7527ab2_zeroize-audit/SKILL.md",
+  "size_bytes": 1980,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

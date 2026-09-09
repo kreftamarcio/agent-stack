@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-self-scheduling",
+  "name": "agent-self-scheduling",
+  "slug": "agent-self-scheduling",
+  "full_slug": "global_registry__agent-self-scheduling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5039_268dd261dc16_agent-self-scheduling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5039_268dd261dc16_agent-self-scheduling/SKILL.md",
+  "size_bytes": 1491,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

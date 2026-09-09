@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:marketing-ideas",
+  "name": "marketing-ideas",
+  "slug": "marketing-ideas",
+  "full_slug": "global_registry__marketing-ideas",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.79,
+  "description": "When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth ideas,' 'how to market,' 'marketing strategies,' 'marketing t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0167_cc833112fc04_marketing-ideas/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0167_cc833112fc04_marketing-ideas/SKILL.md",
+  "size_bytes": 5789,
+  "word_count": 859,
+  "has_frontmatter": true,
+  "tags": []
+}

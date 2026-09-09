@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:academy-guide",
+  "name": "academy-guide",
+  "slug": "academy-guide",
+  "full_slug": "global_registry__academy-guide",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.97,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0073_f983d71b5794_academy-guide/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0073_f983d71b5794_academy-guide/SKILL.md",
+  "size_bytes": 7755,
+  "word_count": 1209,
+  "has_frontmatter": true,
+  "tags": []
+}

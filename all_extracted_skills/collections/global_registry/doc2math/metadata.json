@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:doc2math",
+  "name": "doc2math",
+  "slug": "doc2math",
+  "full_slug": "global_registry__doc2math",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 13.34,
+  "description": "Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7632_f2b4cb17593a_doc2math/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7632_f2b4cb17593a_doc2math/SKILL.md",
+  "size_bytes": 1476,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

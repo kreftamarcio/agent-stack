@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-orchestrator",
+  "name": "agent-orchestrator",
+  "slug": "agent-orchestrator",
+  "full_slug": "context7_verified__agent-orchestrator",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.3,
+  "description": "Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/mrclrchtr_skills__agent-orchestrator/SKILL.md",
+  "relative_path": "context7_skills/mrclrchtr_skills__agent-orchestrator/SKILL.md",
+  "size_bytes": 1609,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

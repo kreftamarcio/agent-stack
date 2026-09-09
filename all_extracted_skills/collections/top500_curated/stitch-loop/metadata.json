@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:stitch-loop",
+  "name": "stitch-loop",
+  "slug": "stitch-loop",
+  "full_slug": "top500_curated__stitch-loop",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.53,
+  "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/049_stitch-loop/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/049_stitch-loop/SKILL.md",
+  "size_bytes": 10328,
+  "word_count": 1406,
+  "has_frontmatter": true,
+  "tags": []
+}

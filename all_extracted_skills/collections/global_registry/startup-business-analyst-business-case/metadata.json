@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:startup-business-analyst-business-case",
+  "name": "startup-business-analyst-business-case",
+  "slug": "startup-business-analyst-business-case",
+  "full_slug": "global_registry__startup-business-analyst-business-case",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Generate comprehensive investor-ready business case document with\\nmarket, solution, financials, and strategy",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2964_2ee9dd52e1eb_startup-business-analyst-business-case/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2964_2ee9dd52e1eb_startup-business-analyst-business-case/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 130,
+  "has_frontmatter": true,
+  "tags": []
+}

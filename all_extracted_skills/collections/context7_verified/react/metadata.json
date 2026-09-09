@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:react",
+  "name": "react",
+  "slug": "react",
+  "full_slug": "context7_verified__react",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "React renderer for json-render that turns JSON specs into React components. Use when working with @json-render/react, building React UIs from JSON, creating component catalogs, or rendering AI-generated specs.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/vercel-labs_json-render__react/SKILL.md",
+  "relative_path": "context7_skills/vercel-labs_json-render__react/SKILL.md",
+  "size_bytes": 1005,
+  "word_count": 128,
+  "has_frontmatter": true,
+  "tags": []
+}
