@@ -1,0 +1,11 @@
+.agents/skills/q1-agent-stack/modules
+extracted_bundle
+packages
+evals
+scripts
+.git
+.github
+.gitlab
+.devcontainer
+bootstrap
+reports

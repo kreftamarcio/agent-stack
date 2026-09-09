@@ -1,0 +1,1504 @@
+{
+  "total_skills": 214,
+  "zero_hallucination_seal": "SEAL_Q1_BRAIN_IDE_LOCAL_AUTH_OK",
+  "skills": [
+    {
+      "id": "add-function-examples",
+      "name": "add-function-examples",
+      "path": "/home/marcio/.gemini/config/skills/add-function-examples/SKILL.md",
+      "desc": "Guide for adding new AI function examples, for testing specific features against the actual pro",
+      "hash": "b4befbc5a0e0571a"
+    },
+    {
+      "id": "add-harness-package",
+      "name": "add-harness-package",
+      "path": "/home/marcio/.gemini/config/skills/add-harness-package/SKILL.md",
+      "desc": "Guide for adding new AI SDK harness packages. Use when creating a new @ai-sdk/harness-<name> pa",
+      "hash": "897415ac0f559ea9"
+    },
+    {
+      "id": "add-provider-package",
+      "name": "add-provider-package",
+      "path": "/home/marcio/.gemini/config/skills/add-provider-package/SKILL.md",
+      "desc": "Guide for adding first-party AI provider packages to the AI SDK. Use when creating a provider p",
+      "hash": "93925811ddd51d81"
+    },
+    {
+      "id": "adr-skill",
+      "name": "adr-skill",
+      "path": "/home/marcio/.gemini/config/skills/adr-skill/SKILL.md",
+      "desc": "Create and maintain Architecture Decision Records (ADRs) optimized for agentic coding workflows",
+      "hash": "98d3ebb3d8298650"
+    },
+    {
+      "id": "agent-browser",
+      "name": "agent-browser",
+      "path": "/home/marcio/.gemini/config/skills/agent-browser/SKILL.md",
+      "desc": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, includ",
+      "hash": "3a7520e64de2dfaa"
+    },
+    {
+      "id": "ai-elements",
+      "name": "ai-elements",
+      "path": "/home/marcio/.gemini/config/skills/ai-elements/SKILL.md",
+      "desc": "Build AI chat interfaces using ai-elements components \u2014 conversations, messages, tool displays,",
+      "hash": "6e1697f6728f131c"
+    },
+    {
+      "id": "ai-sdk",
+      "name": "ai-sdk",
+      "path": "/home/marcio/.gemini/config/skills/ai-sdk/SKILL.md",
+      "desc": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) ",
+      "hash": "864e110a36c00975"
+    },
+    {
+      "id": "autoship",
+      "name": "autoship",
+      "path": "/home/marcio/.gemini/config/skills/autoship/SKILL.md",
+      "desc": "CLI tool for automated changeset-based releases with AI-generated descriptions. Use when the us",
+      "hash": "5513498d14b578ed"
+    },
+    {
+      "id": "before-and-after",
+      "name": "before-and-after",
+      "path": "/home/marcio/.gemini/config/skills/before-and-after/SKILL.md",
+      "desc": "Add existing screenshots or screen recordings to a GitHub pull request as a before/after or pre",
+      "hash": "324c12c490fbf13d"
+    },
+    {
+      "id": "building-components",
+      "name": "building-components",
+      "path": "/home/marcio/.gemini/config/skills/building-components/SKILL.md",
+      "desc": "Guide for building modern, accessible, and composable UI components. Use when building new comp",
+      "hash": "c26a17c53e59d119"
+    },
+    {
+      "id": "capture-api-response-test-fixture",
+      "name": "capture-api-response-test-fixture",
+      "path": "/home/marcio/.gemini/config/skills/capture-api-response-test-fixture/SKILL.md",
+      "desc": "Capture API response test fixture.",
+      "hash": "05feab002033c911"
+    },
+    {
+      "id": "codegen",
+      "name": "codegen",
+      "path": "/home/marcio/.gemini/config/skills/codegen/SKILL.md",
+      "desc": "Code generation utilities for json-render. Use when generating code from UI specs, building cus",
+      "hash": "f0773c77513701b3"
+    },
+    {
+      "id": "core",
+      "name": "core",
+      "path": "/home/marcio/.gemini/config/skills/core/SKILL.md",
+      "desc": "Core package for defining schemas, catalogs, and AI prompt generation for json-render. Use when",
+      "hash": "1b4dd1f33e0307b4"
+    },
+    {
+      "id": "cra-to-next-migration",
+      "name": "cra-to-next-migration",
+      "path": "/home/marcio/.gemini/config/skills/cra-to-next-migration/SKILL.md",
+      "desc": "Comprehensive guide for migrating Create React App (CRA) projects to Next.js. Use when migratin",
+      "hash": "50edca40e777dc4a"
+    },
+    {
+      "id": "deploy-to-vercel",
+      "name": "deploy-to-vercel",
+      "path": "/home/marcio/.gemini/config/skills/deploy-to-vercel/SKILL.md",
+      "desc": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like ",
+      "hash": "cfcc3dd479ab2e0a"
+    },
+    {
+      "id": "develop-ai-functions-example",
+      "name": "develop-ai-functions-example",
+      "path": "/home/marcio/.gemini/config/skills/develop-ai-functions-example/SKILL.md",
+      "desc": "Develop examples for AI SDK functions. Use when creating, running, or modifying examples under ",
+      "hash": "e4e2778f6a597b6f"
+    },
+    {
+      "id": "devtools",
+      "name": "devtools",
+      "path": "/home/marcio/.gemini/config/skills/devtools/SKILL.md",
+      "desc": "Drop-in inspector panel for any json-render app. Use when the user wants to debug a generative ",
+      "hash": "3dacf170385b7878"
+    },
+    {
+      "id": "directives",
+      "name": "directives",
+      "path": "/home/marcio/.gemini/config/skills/directives/SKILL.md",
+      "desc": "Pre-built custom directives for json-render \u2014 formatting, math, string manipulation, and i18n. ",
+      "hash": "af32f33e68b73393"
+    },
+    {
+      "id": "find-skills",
+      "name": "find-skills",
+      "path": "/home/marcio/.gemini/config/skills/find-skills/SKILL.md",
+      "desc": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"fi",
+      "hash": "c00eeea0e13e74fe"
+    },
+    {
+      "id": "image",
+      "name": "image",
+      "path": "/home/marcio/.gemini/config/skills/image/SKILL.md",
+      "desc": "Image renderer for json-render that turns JSON specs into SVG and PNG images via Satori. Use wh",
+      "hash": "117929c3ffbf08d3"
+    },
+    {
+      "id": "ink",
+      "name": "ink",
+      "path": "/home/marcio/.gemini/config/skills/ink/SKILL.md",
+      "desc": "Ink terminal renderer for json-render that turns JSON specs into interactive terminal UIs. Use ",
+      "hash": "e1e05aafb753379e"
+    },
+    {
+      "id": "internal-dev-workbench",
+      "name": "internal-dev-workbench",
+      "path": "/home/marcio/.gemini/config/skills/internal-dev-workbench/SKILL.md",
+      "desc": "Spin up a portless + tmux dev session for the Workflow SDK that gives each git worktree isolate",
+      "hash": "4135589af1608687"
+    },
+    {
+      "id": "jotai",
+      "name": "jotai",
+      "path": "/home/marcio/.gemini/config/skills/jotai/SKILL.md",
+      "desc": "Jotai adapter for json-render's StateStore interface. Use when integrating json-render with Jot",
+      "hash": "9b0fd4fd0359465d"
+    },
+    {
+      "id": "list-npm-package-content",
+      "name": "list-npm-package-content",
+      "path": "/home/marcio/.gemini/config/skills/list-npm-package-content/SKILL.md",
+      "desc": "List the contents of an npm package tarball before publishing. Use when the user wants to see w",
+      "hash": "77d8cd66c4fdb6a2"
+    },
+    {
+      "id": "major-version-mode",
+      "name": "major-version-mode",
+      "path": "/home/marcio/.gemini/config/skills/major-version-mode/SKILL.md",
+      "desc": "Context for working on the next AI SDK major release. Only use when explicitly invoked by the u",
+      "hash": "d1a8fd62e49149a8"
+    },
+    {
+      "id": "mcp",
+      "name": "mcp",
+      "path": "/home/marcio/.gemini/config/skills/mcp/SKILL.md",
+      "desc": "MCP Apps integration for json-render. Use when building MCP servers that render interactive UIs",
+      "hash": "706ccd32b5107bd5"
+    },
+    {
+      "id": "migrate-ai-sdk-v6-to-v7",
+      "name": "migrate-ai-sdk-v6-to-v7",
+      "path": "/home/marcio/.gemini/config/skills/migrate-ai-sdk-v6-to-v7/SKILL.md",
+      "desc": "Migrate applications from AI SDK 6.x to AI SDK 7.0. Use when upgrading Vercel AI SDK packages, ",
+      "hash": "ad70ac5629cafeca"
+    },
+    {
+      "id": "next-best-practices",
+      "name": "next-best-practices",
+      "path": "/home/marcio/.gemini/config/skills/next-best-practices/SKILL.md",
+      "desc": "Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata,",
+      "hash": "c78f952d4e98bf36"
+    },
+    {
+      "id": "next-cache-components",
+      "name": "next-cache-components",
+      "path": "/home/marcio/.gemini/config/skills/next-cache-components/SKILL.md",
+      "desc": "Next.js 16 Cache Components - PPR, use cache directive, cacheLife, cacheTag, updateTag",
+      "hash": "92fc6ac94c5cabdc"
+    },
+    {
+      "id": "next-upgrade",
+      "name": "next-upgrade",
+      "path": "/home/marcio/.gemini/config/skills/next-upgrade/SKILL.md",
+      "desc": "Upgrade Next.js to the latest version following official migration guides and codemods",
+      "hash": "562f9834d7c55c37"
+    },
+    {
+      "id": "next",
+      "name": "next",
+      "path": "/home/marcio/.gemini/config/skills/next/SKILL.md",
+      "desc": "Next.js renderer for json-render that turns JSON specs into full Next.js applications with rout",
+      "hash": "1891c3cfa24ab58b"
+    },
+    {
+      "id": "react-email",
+      "name": "react-email",
+      "path": "/home/marcio/.gemini/config/skills/react-email/SKILL.md",
+      "desc": "React Email renderer for json-render that turns JSON specs into HTML or plain-text emails using",
+      "hash": "a226eddc48900067"
+    },
+    {
+      "id": "react-native",
+      "name": "react-native",
+      "path": "/home/marcio/.gemini/config/skills/react-native/SKILL.md",
+      "desc": "React Native renderer for json-render that turns JSON specs into native mobile UIs. Use when wo",
+      "hash": "d5dfbc6128d29da0"
+    },
+    {
+      "id": "react-pdf",
+      "name": "react-pdf",
+      "path": "/home/marcio/.gemini/config/skills/react-pdf/SKILL.md",
+      "desc": "React PDF renderer for json-render. Use when generating PDF documents from JSON specs, working ",
+      "hash": "8e94db1ea2ba0785"
+    },
+    {
+      "id": "react-three-fiber",
+      "name": "react-three-fiber",
+      "path": "/home/marcio/.gemini/config/skills/react-three-fiber/SKILL.md",
+      "desc": "React Three Fiber 3D renderer for json-render. Use when working with @json-render/react-three-f",
+      "hash": "f1120aeaf7cf6958"
+    },
+    {
+      "id": "react",
+      "name": "react",
+      "path": "/home/marcio/.gemini/config/skills/react/SKILL.md",
+      "desc": "React renderer for json-render that turns JSON specs into React components. Use when working wi",
+      "hash": "15c1ccc5f776cf40"
+    },
+    {
+      "id": "redux",
+      "name": "redux",
+      "path": "/home/marcio/.gemini/config/skills/redux/SKILL.md",
+      "desc": "Redux adapter for json-render's StateStore interface. Use when integrating json-render with Red",
+      "hash": "39b7e0118373688d"
+    },
+    {
+      "id": "remotion-best-practices",
+      "name": "remotion-best-practices",
+      "path": "/home/marcio/.gemini/config/skills/remotion-best-practices/SKILL.md",
+      "desc": "Best practices for Remotion - Video creation in React",
+      "hash": "a76a94cc9ad73ace"
+    },
+    {
+      "id": "remotion",
+      "name": "remotion",
+      "path": "/home/marcio/.gemini/config/skills/remotion/SKILL.md",
+      "desc": "Remotion renderer for json-render that turns JSON timeline specs into videos. Use when working ",
+      "hash": "e18ad0b3307fe1b1"
+    },
+    {
+      "id": "shadcn-svelte",
+      "name": "shadcn-svelte",
+      "path": "/home/marcio/.gemini/config/skills/shadcn-svelte/SKILL.md",
+      "desc": "Pre-built shadcn-svelte components for json-render Svelte apps. Use when working with @json-ren",
+      "hash": "2afe2d38f582163d"
+    },
+    {
+      "id": "shadcn",
+      "name": "shadcn",
+      "path": "/home/marcio/.gemini/config/skills/shadcn/SKILL.md",
+      "desc": "Pre-built shadcn/ui components for json-render. Use when working with @json-render/shadcn, addi",
+      "hash": "f5b6293d1155aa5e"
+    },
+    {
+      "id": "skill-creator",
+      "name": "skill-creator",
+      "path": "/home/marcio/.gemini/config/skills/skill-creator/SKILL.md",
+      "desc": "Guide for creating effective skills. This skill should be used when users want to create a new ",
+      "hash": "b2e3d83f60425c2d"
+    },
+    {
+      "id": "solid",
+      "name": "solid",
+      "path": "/home/marcio/.gemini/config/skills/solid/SKILL.md",
+      "desc": "SolidJS renderer for json-render. Use when building @json-render/solid catalogs/registries, wir",
+      "hash": "90a03fd56ad4a43d"
+    },
+    {
+      "id": "streamdown",
+      "name": "streamdown",
+      "path": "/home/marcio/.gemini/config/skills/streamdown/SKILL.md",
+      "desc": ">-",
+      "hash": "1465e100885588a3"
+    },
+    {
+      "id": "svelte",
+      "name": "svelte",
+      "path": "/home/marcio/.gemini/config/skills/svelte/SKILL.md",
+      "desc": "Svelte 5 renderer for json-render that turns JSON specs into Svelte component trees. Use when w",
+      "hash": "03e6e301b5199600"
+    },
+    {
+      "id": "tanstack-start",
+      "name": "tanstack-start",
+      "path": "/home/marcio/.gemini/config/skills/tanstack-start/SKILL.md",
+      "desc": "Build JSON-defined TanStack Start applications with @json-render/tanstack-start. Use for Start ",
+      "hash": "ca31a5a557a1a459"
+    },
+    {
+      "id": "turborepo",
+      "name": "turborepo",
+      "path": "/home/marcio/.gemini/config/skills/turborepo/SKILL.md",
+      "desc": "-",
+      "hash": "49ee4543bebb6ea4"
+    },
+    {
+      "id": "ucp",
+      "name": "ucp",
+      "path": "/home/marcio/.gemini/config/skills/ucp/SKILL.md",
+      "desc": ">-",
+      "hash": "c7cc2e01645089fa"
+    },
+    {
+      "id": "update-harness-dependencies",
+      "name": "update-harness-dependencies",
+      "path": "/home/marcio/.gemini/config/skills/update-harness-dependencies/SKILL.md",
+      "desc": "Update the primary SDK dependencies of harness packages. Use when asked to update the harness S",
+      "hash": "de2689da7c15df41"
+    },
+    {
+      "id": "update-provider-models",
+      "name": "update-provider-models",
+      "path": "/home/marcio/.gemini/config/skills/update-provider-models/SKILL.md",
+      "desc": "Add new or remove obsolete model IDs for existing AI SDK providers. Use when adding a model to ",
+      "hash": "51105d58a20d55cb"
+    },
+    {
+      "id": "vercel-cli-with-tokens",
+      "name": "vercel-cli-with-tokens",
+      "path": "/home/marcio/.gemini/config/skills/vercel-cli-with-tokens/SKILL.md",
+      "desc": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Ve",
+      "hash": "c06bea99e75eab07"
+    },
+    {
+      "id": "vercel-cli",
+      "name": "vercel-cli",
+      "path": "/home/marcio/.gemini/config/skills/vercel-cli/SKILL.md",
+      "desc": "Deploy, manage, inspect, and troubleshoot Vercel projects from the command line. Use for Vercel",
+      "hash": "1dc16e63883745a6"
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "name": "vercel-composition-patterns",
+      "path": "/home/marcio/.gemini/config/skills/vercel-composition-patterns/SKILL.md",
+      "desc": "React composition patterns that scale. Use when refactoring components with",
+      "hash": "e38e0eaa609316b1"
+    },
+    {
+      "id": "vercel-optimize",
+      "name": "vercel-optimize",
+      "path": "/home/marcio/.gemini/config/skills/vercel-optimize/SKILL.md",
+      "desc": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, Svel",
+      "hash": "95ae2683b30d892d"
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "path": "/home/marcio/.gemini/config/skills/vercel-react-best-practices/SKILL.md",
+      "desc": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill shoul",
+      "hash": "71ed7794962fa6e8"
+    },
+    {
+      "id": "vercel-react-native-skills",
+      "name": "vercel-react-native-skills",
+      "path": "/home/marcio/.gemini/config/skills/vercel-react-native-skills/SKILL.md",
+      "desc": "React Native and Expo best practices for building performant mobile apps. Use",
+      "hash": "4012750a5ccbe064"
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "name": "vercel-react-view-transitions",
+      "path": "/home/marcio/.gemini/config/skills/vercel-react-view-transitions/SKILL.md",
+      "desc": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<V",
+      "hash": "1520343c8814c972"
+    },
+    {
+      "id": "vue",
+      "name": "vue",
+      "path": "/home/marcio/.gemini/config/skills/vue/SKILL.md",
+      "desc": "Vue 3 renderer for json-render. Use when building Vue UIs from JSON specs, working with @json-r",
+      "hash": "0a08a9a2bc1040ef"
+    },
+    {
+      "id": "web-design-guidelines",
+      "name": "web-design-guidelines",
+      "path": "/home/marcio/.gemini/config/skills/web-design-guidelines/SKILL.md",
+      "desc": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"chec",
+      "hash": "f4647ca866a3accf"
+    },
+    {
+      "id": "workflow-init",
+      "name": "workflow-init",
+      "path": "/home/marcio/.gemini/config/skills/workflow-init/SKILL.md",
+      "desc": "Install and configure Vercel Workflow SDK before it exists in node_modules. Use when the user a",
+      "hash": "c2c9c94090d8d8bb"
+    },
+    {
+      "id": "workflow",
+      "name": "workflow",
+      "path": "/home/marcio/.gemini/config/skills/workflow/SKILL.md",
+      "desc": "Creates durable, resumable workflows using Vercel's Workflow SDK. Use when building workflows t",
+      "hash": "a8f1725b7c887e26"
+    },
+    {
+      "id": "writing-guidelines",
+      "name": "writing-guidelines",
+      "path": "/home/marcio/.gemini/config/skills/writing-guidelines/SKILL.md",
+      "desc": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check",
+      "hash": "89a5f581193289b8"
+    },
+    {
+      "id": "xstate",
+      "name": "xstate",
+      "path": "/home/marcio/.gemini/config/skills/xstate/SKILL.md",
+      "desc": "XState Store adapter for json-render's StateStore interface. Use when integrating json-render w",
+      "hash": "5feb60b159363775"
+    },
+    {
+      "id": "yaml",
+      "name": "yaml",
+      "path": "/home/marcio/.gemini/config/skills/yaml/SKILL.md",
+      "desc": "YAML wire format for json-render with streaming parser, prompt generation, and AI SDK transform",
+      "hash": "510a4898a18df93d"
+    },
+    {
+      "id": "zustand",
+      "name": "zustand",
+      "path": "/home/marcio/.gemini/config/skills/zustand/SKILL.md",
+      "desc": "Zustand adapter for json-render's StateStore interface. Use when integrating json-render with Z",
+      "hash": "96fafc71b8b955c3"
+    },
+    {
+      "id": "q1-agent-stack",
+      "name": "q1-agent-stack",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-agent-stack/SKILL.md",
+      "desc": "Skill Mestre Centralizadora do Q1 Agent Stack no ClickUp Brain e Antigravity IDE. Orquestra o n",
+      "hash": "3ae6e6365ba82557"
+    },
+    {
+      "id": "q1-agents-autonomous",
+      "name": "q1-agents-autonomous",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-agents-autonomous/SKILL.md",
+      "desc": "Hub de agentes aut\u00f4nomos, personas cognitivas, engenharia de prompts avan\u00e7ada e algoritmos de d",
+      "hash": "608558141ca2244b"
+    },
+    {
+      "id": "q1-agents-cognitive-tools",
+      "name": "q1-agents-cognitive-tools",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-agents-cognitive-tools/SKILL.md",
+      "desc": "Hub de ferramentas cognitivas, resolu\u00e7\u00e3o de problemas complexos, \u00e1rvores de pensamento e person",
+      "hash": "c5d03128bdb8bf19"
+    },
+    {
+      "id": "q1-agents-software-eng",
+      "name": "q1-agents-software-eng",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-agents-software-eng/SKILL.md",
+      "desc": "Hub de habilidades de desenvolvimento de software, arquitetura de sistemas, engenharia de c\u00f3dig",
+      "hash": "9917bf5b9f3628fc"
+    },
+    {
+      "id": "q1-automation-devops-infra",
+      "name": "q1-automation-devops-infra",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-automation-devops-infra/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es para pipelines de CI/CD, scripts bash/powershell, deploy em nuvem e automa\u00e7\u00e3o",
+      "hash": "ff5af5beb6d7718e"
+    },
+    {
+      "id": "q1-automation-scraping-etl",
+      "name": "q1-automation-scraping-etl",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-automation-scraping-etl/SKILL.md",
+      "desc": "Hub de extra\u00e7\u00e3o de dados da web, crawlers resilientes, parsing de documentos (PDF, DOCX, HTML) ",
+      "hash": "4fb6c9ef83da2543"
+    },
+    {
+      "id": "q1-automation-workflows-1",
+      "name": "q1-automation-workflows-1",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-automation-workflows-1/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es orientadas a eventos, agendadores, cron jobs, filas de execu\u00e7\u00e3o e background ",
+      "hash": "d0eaf9b01b6c7ae2"
+    },
+    {
+      "id": "q1-automation-workflows-2",
+      "name": "q1-automation-workflows-2",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-automation-workflows-2/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es de integra\u00e7\u00e3o via API, conectores de terceiros, webhooks determin\u00edsticos e po",
+      "hash": "016b3b36774a96b4"
+    },
+    {
+      "id": "q1-automation-workflows",
+      "name": "q1-automation-workflows",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-automation-workflows/SKILL.md",
+      "desc": "Hub de habilidades para automa\u00e7\u00e3o de tarefas, web scraping, workflows determin\u00edsticos n8n, proc",
+      "hash": "5006928d67637708"
+    },
+    {
+      "id": "q1-context-integrations-mesh",
+      "name": "q1-context-integrations-mesh",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-context-integrations-mesh/SKILL.md",
+      "desc": "Hub de ancoragem de mem\u00f3ria de contexto, Knowledge Graphs, conectores de comunica\u00e7\u00e3o corporativ",
+      "hash": "82cc8f3b1a68eea1"
+    },
+    {
+      "id": "q1-data-context-integration",
+      "name": "q1-data-context-integration",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-data-context-integration/SKILL.md",
+      "desc": "Hub de engenharia de dados, pipelines anal\u00edticos, RAG, gerenciamento de contexto de tokens, ban",
+      "hash": "fd40e34f2d34e7c5"
+    },
+    {
+      "id": "q1-data-mlops-engineering",
+      "name": "q1-data-mlops-engineering",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-data-mlops-engineering/SKILL.md",
+      "desc": "Hub de engenharia de dados, otimiza\u00e7\u00e3o de consultas SQL, modelagem de banco de dados, Delta Lak",
+      "hash": "68e7a74f6593245a"
+    },
+    {
+      "id": "q1-design-creative-motion",
+      "name": "q1-design-creative-motion",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-design-creative-motion/SKILL.md",
+      "desc": "Hub de anima\u00e7\u00f5es, micro-intera\u00e7\u00f5es, gr\u00e1ficos vetoriais (SVG), canvas, design visual e multim\u00eddi",
+      "hash": "e78c56a182db4ff4"
+    },
+    {
+      "id": "q1-design-frontend-ui",
+      "name": "q1-design-frontend-ui",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-design-frontend-ui/SKILL.md",
+      "desc": "Hub de design systems, componentes modernos de interface (Tailwind, Shadcn, CSS), responsividad",
+      "hash": "82ea9dea48777631"
+    },
+    {
+      "id": "q1-quality-testing-ci",
+      "name": "q1-quality-testing-ci",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-quality-testing-ci/SKILL.md",
+      "desc": "Hub de testes automatizados (unit\u00e1rios, integra\u00e7\u00e3o, E2E com Playwright/Vitest), TDD, code revie",
+      "hash": "117b85f6a0a6ad79"
+    },
+    {
+      "id": "q1-security-governance",
+      "name": "q1-security-governance",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-security-governance/SKILL.md",
+      "desc": "Hub de seguran\u00e7a de aplica\u00e7\u00f5es, modelagem de amea\u00e7as STRIDE, conformidade LGPD/GDPR, firewall d",
+      "hash": "9412775599f45bce"
+    },
+    {
+      "id": "q1-whatsapp-os",
+      "name": "q1-whatsapp-os",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/q1-whatsapp-os/SKILL.md",
+      "desc": "Sistema Operacional de Agentes Aut\u00f4nomos para WhatsApp com M\u00e1quina de Estados, RAG, Isolamento ",
+      "hash": "abf9503781396779"
+    },
+    {
+      "id": "root-cause-ci-investigator",
+      "name": "root-cause-ci-investigator",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/root-cause-ci-investigator/SKILL.md",
+      "desc": "An\u00e1lise sistem\u00e1tica de logs de CI/CD, isolamento de causas ra\u00edzes, distin\u00e7\u00e3o de falhas transit\u00f3",
+      "hash": "8a4da88858b13e8c"
+    },
+    {
+      "id": "source-driven-api-grounding",
+      "name": "source-driven-api-grounding",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/source-driven-api-grounding/SKILL.md",
+      "desc": "Verifica\u00e7\u00e3o obrigat\u00f3ria de defini\u00e7\u00f5es tipadas (.d.ts) e documenta\u00e7\u00e3o prim\u00e1ria antes da gera\u00e7\u00e3o ",
+      "hash": "09b662ebc1893ae3"
+    },
+    {
+      "id": "state-anchor-planning-with-files",
+      "name": "state-anchor-planning-with-files",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/state-anchor-planning-with-files/SKILL.md",
+      "desc": "Ancoragem de estado persistente em disco para fluxos de trabalho longos, preven\u00e7\u00e3o de context d",
+      "hash": "973576c00eca5e43"
+    },
+    {
+      "id": "strict-contract-zod-boundary",
+      "name": "strict-contract-zod-boundary",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/strict-contract-zod-boundary/SKILL.md",
+      "desc": "Valida\u00e7\u00e3o estrita de contratos e schemas Zod em tempo de execu\u00e7\u00e3o para todas as fronteiras de e",
+      "hash": "4d04a47f2b870d47"
+    },
+    {
+      "id": "systematic-debugging-regression-first",
+      "name": "systematic-debugging-regression-first",
+      "path": "/home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/.agents/skills/systematic-debugging-regression-first/SKILL.md",
+      "desc": "Procedimento disciplinado de depura\u00e7\u00e3o em tr\u00eas fases (observa\u00e7\u00e3o, teste RED que reproduz a falh",
+      "hash": "7a43947d4e2f77f6"
+    },
+    {
+      "id": "google-antigravity-sdk",
+      "name": "google-antigravity-sdk",
+      "path": "/home/marcio/.gemini/config/plugins/google-antigravity-sdk/skills/google-antigravity-sdk/SKILL.md",
+      "desc": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Anti",
+      "hash": "0f01d763ab1cf83a"
+    },
+    {
+      "id": "q1-agent-stack",
+      "name": "q1-agent-stack",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-agent-stack/SKILL.md",
+      "desc": "Skill Mestre Centralizadora do Q1 Agent Stack no ClickUp Brain e Antigravity IDE. Orquestra o n",
+      "hash": "3ae6e6365ba82557"
+    },
+    {
+      "id": "q1-agents-autonomous",
+      "name": "q1-agents-autonomous",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-agents-autonomous/SKILL.md",
+      "desc": "Hub de agentes aut\u00f4nomos, personas cognitivas, engenharia de prompts avan\u00e7ada e algoritmos de d",
+      "hash": "608558141ca2244b"
+    },
+    {
+      "id": "q1-agents-cognitive-tools",
+      "name": "q1-agents-cognitive-tools",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-agents-cognitive-tools/SKILL.md",
+      "desc": "Hub de ferramentas cognitivas, resolu\u00e7\u00e3o de problemas complexos, \u00e1rvores de pensamento e person",
+      "hash": "c5d03128bdb8bf19"
+    },
+    {
+      "id": "q1-agents-software-eng",
+      "name": "q1-agents-software-eng",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-agents-software-eng/SKILL.md",
+      "desc": "Hub de habilidades de desenvolvimento de software, arquitetura de sistemas, engenharia de c\u00f3dig",
+      "hash": "9917bf5b9f3628fc"
+    },
+    {
+      "id": "q1-automation-devops-infra",
+      "name": "q1-automation-devops-infra",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-automation-devops-infra/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es para pipelines de CI/CD, scripts bash/powershell, deploy em nuvem e automa\u00e7\u00e3o",
+      "hash": "ff5af5beb6d7718e"
+    },
+    {
+      "id": "q1-automation-scraping-etl",
+      "name": "q1-automation-scraping-etl",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-automation-scraping-etl/SKILL.md",
+      "desc": "Hub de extra\u00e7\u00e3o de dados da web, crawlers resilientes, parsing de documentos (PDF, DOCX, HTML) ",
+      "hash": "4fb6c9ef83da2543"
+    },
+    {
+      "id": "q1-automation-workflows-1",
+      "name": "q1-automation-workflows-1",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-automation-workflows-1/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es orientadas a eventos, agendadores, cron jobs, filas de execu\u00e7\u00e3o e background ",
+      "hash": "d0eaf9b01b6c7ae2"
+    },
+    {
+      "id": "q1-automation-workflows-2",
+      "name": "q1-automation-workflows-2",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-automation-workflows-2/SKILL.md",
+      "desc": "Hub de automa\u00e7\u00f5es de integra\u00e7\u00e3o via API, conectores de terceiros, webhooks determin\u00edsticos e po",
+      "hash": "016b3b36774a96b4"
+    },
+    {
+      "id": "q1-automation-workflows",
+      "name": "q1-automation-workflows",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-automation-workflows/SKILL.md",
+      "desc": "Hub de habilidades para automa\u00e7\u00e3o de tarefas, web scraping, workflows determin\u00edsticos n8n, proc",
+      "hash": "5006928d67637708"
+    },
+    {
+      "id": "q1-context-integrations-mesh",
+      "name": "q1-context-integrations-mesh",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-context-integrations-mesh/SKILL.md",
+      "desc": "Hub de ancoragem de mem\u00f3ria de contexto, Knowledge Graphs, conectores de comunica\u00e7\u00e3o corporativ",
+      "hash": "82cc8f3b1a68eea1"
+    },
+    {
+      "id": "q1-data-context-integration",
+      "name": "q1-data-context-integration",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-data-context-integration/SKILL.md",
+      "desc": "Hub de engenharia de dados, pipelines anal\u00edticos, RAG, gerenciamento de contexto de tokens, ban",
+      "hash": "fd40e34f2d34e7c5"
+    },
+    {
+      "id": "q1-data-mlops-engineering",
+      "name": "q1-data-mlops-engineering",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-data-mlops-engineering/SKILL.md",
+      "desc": "Hub de engenharia de dados, otimiza\u00e7\u00e3o de consultas SQL, modelagem de banco de dados, Delta Lak",
+      "hash": "68e7a74f6593245a"
+    },
+    {
+      "id": "q1-design-creative-motion",
+      "name": "q1-design-creative-motion",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-design-creative-motion/SKILL.md",
+      "desc": "Hub de anima\u00e7\u00f5es, micro-intera\u00e7\u00f5es, gr\u00e1ficos vetoriais (SVG), canvas, design visual e multim\u00eddi",
+      "hash": "e78c56a182db4ff4"
+    },
+    {
+      "id": "q1-design-frontend-ui",
+      "name": "q1-design-frontend-ui",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-design-frontend-ui/SKILL.md",
+      "desc": "Hub de design systems, componentes modernos de interface (Tailwind, Shadcn, CSS), responsividad",
+      "hash": "82ea9dea48777631"
+    },
+    {
+      "id": "q1-quality-testing-ci",
+      "name": "q1-quality-testing-ci",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-quality-testing-ci/SKILL.md",
+      "desc": "Hub de testes automatizados (unit\u00e1rios, integra\u00e7\u00e3o, E2E com Playwright/Vitest), TDD, code revie",
+      "hash": "117b85f6a0a6ad79"
+    },
+    {
+      "id": "q1-security-governance",
+      "name": "q1-security-governance",
+      "path": "/home/marcio/.gemini/config/plugins/q1-agent-stack/skills/q1-security-governance/SKILL.md",
+      "desc": "Hub de seguran\u00e7a de aplica\u00e7\u00f5es, modelagem de amea\u00e7as STRIDE, conformidade LGPD/GDPR, firewall d",
+      "hash": "9412775599f45bce"
+    },
+    {
+      "id": "a11y-debugging",
+      "name": "a11y-debugging",
+      "path": "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/a11y-debugging/SKILL.md",
+      "desc": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guide",
+      "hash": "f2ee15c98641fd10"
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "chrome-devtools",
+      "path": "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md",
+      "desc": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. U",
+      "hash": "3fb1cdc33e3f484c"
+    },
+    {
+      "id": "debug-optimize-lcp",
+      "name": "debug-optimize-lcp",
+      "path": "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/debug-optimize-lcp/SKILL.md",
+      "desc": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools.",
+      "hash": "3617cbbc64378652"
+    },
+    {
+      "id": "memory-leak-debugging",
+      "name": "memory-leak-debugging",
+      "path": "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging/SKILL.md",
+      "desc": "Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports",
+      "hash": "483d4fe3ba2f383f"
+    },
+    {
+      "id": "troubleshooting",
+      "name": "troubleshooting",
+      "path": "/home/marcio/.gemini/config/plugins/chrome-devtools-plugin/skills/troubleshooting/SKILL.md",
+      "desc": "Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigge",
+      "hash": "b12e5163b89f714c"
+    },
+    {
+      "id": "gemini-api-dev",
+      "name": "gemini-api-dev",
+      "path": "/home/marcio/.gemini/config/plugins/gemini-api/skills/gemini-api-dev/SKILL.md",
+      "desc": "Use this skill when building applications with Gemini API hosted models, including Gemini and G",
+      "hash": "06d030c8a11ad60d"
+    },
+    {
+      "id": "gemini-interactions-api",
+      "name": "gemini-interactions-api",
+      "path": "/home/marcio/.gemini/config/plugins/gemini-api/skills/gemini-interactions-api/SKILL.md",
+      "desc": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat",
+      "hash": "7df216aa5c36d7e0"
+    },
+    {
+      "id": "gemini-live-api-dev",
+      "name": "gemini-live-api-dev",
+      "path": "/home/marcio/.gemini/config/plugins/gemini-api/skills/gemini-live-api-dev/SKILL.md",
+      "desc": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Li",
+      "hash": "dc186b5d46a8193f"
+    },
+    {
+      "id": "gemini-omni-flash-api",
+      "name": "gemini-omni-flash-api",
+      "path": "/home/marcio/.gemini/config/plugins/gemini-api/skills/gemini-omni-flash-api/SKILL.md",
+      "desc": "Use this skill for generative video editing, text-to-video, image-referenced video generation, ",
+      "hash": "99d56255c081aadd"
+    },
+    {
+      "id": "firebase-ai-logic-basics",
+      "name": "firebase-ai-logic-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_ai_logic_basics/SKILL.md",
+      "desc": "Official skill for integrating Firebase AI Logic (Gemini API) into web applications. Covers set",
+      "hash": "da8cd253b9b128d0"
+    },
+    {
+      "id": "firebase-app-hosting-basics",
+      "name": "firebase-app-hosting-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_app_hosting_basics/SKILL.md",
+      "desc": "Deploy and manage web apps with Firebase App Hosting. Use this skill when deploying Next.js/Ang",
+      "hash": "290812d34b60de39"
+    },
+    {
+      "id": "firebase-auth-basics",
+      "name": "firebase-auth-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_auth_basics/SKILL.md",
+      "desc": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requ",
+      "hash": "b3c7d35908ccb69d"
+    },
+    {
+      "id": "firebase-basics",
+      "name": "firebase-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_basics/SKILL.md",
+      "desc": ">-",
+      "hash": "9f654bad2f229a5d"
+    },
+    {
+      "id": "firebase-crashlytics",
+      "name": "firebase-crashlytics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_crashlytics/SKILL.md",
+      "desc": "Comprehensive guide for Firebase Crashlytics, including provisioning and SDK usage. Use this sk",
+      "hash": "dbe4be1ca09edebb"
+    },
+    {
+      "id": "firebase-data-connect",
+      "name": "firebase-data-connect",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_data_connect_basics/SKILL.md",
+      "desc": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL se",
+      "hash": "ef9cee1fc7b69d65"
+    },
+    {
+      "id": "firebase-firestore",
+      "name": "firebase-firestore",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_firestore/SKILL.md",
+      "desc": ">-",
+      "hash": "9fe84902bb67d12e"
+    },
+    {
+      "id": "firebase-hosting-basics",
+      "name": "firebase-hosting-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_hosting_basics/SKILL.md",
+      "desc": "Skill for working with Firebase Hosting (Classic). Use this when you want to deploy static web ",
+      "hash": "e8dc68d7c9bed54b"
+    },
+    {
+      "id": "firebase-remote-config-basics",
+      "name": "firebase-remote-config-basics",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_remote_config_basics/SKILL.md",
+      "desc": "Comprehensive guide for Firebase Remote Config, including template management and SDK usage. Us",
+      "hash": "ffda6ad7c5f293ef"
+    },
+    {
+      "id": "firebase-security-rules-auditor",
+      "name": "firebase-security-rules-auditor",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/firebase_security_rules_auditor/SKILL.md",
+      "desc": "A skill to evaluate how secure Firestore security rules are. Use this when Firestore security r",
+      "hash": "271dfd3d770f6e40"
+    },
+    {
+      "id": "xcode-project-setup",
+      "name": "xcode-project-setup",
+      "path": "/home/marcio/.gemini/config/plugins/firebase/skills/xcode_project_setup/SKILL.md",
+      "desc": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill ",
+      "hash": "78c7a2e297891e99"
+    },
+    {
+      "id": "dart-add-unit-test",
+      "name": "dart-add-unit-test",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-add-unit-test/SKILL.md",
+      "desc": "Write and organize unit tests for functions, methods, and classes using `package:test`. Use whe",
+      "hash": "02428fa20c2cb90a"
+    },
+    {
+      "id": "dart-build-cli-app",
+      "name": "dart-build-cli-app",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-build-cli-app/SKILL.md",
+      "desc": "Entrypoint structure, exit codes, cross-platform scripts. Use when building command line utilit",
+      "hash": "39c82e4ca39fadc8"
+    },
+    {
+      "id": "dart-collect-coverage",
+      "name": "dart-collect-coverage",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-collect-coverage/SKILL.md",
+      "desc": "Collect coverage using the coverage packge and create an LCOV report",
+      "hash": "229035193bfd7853"
+    },
+    {
+      "id": "dart-fix-runtime-errors",
+      "name": "dart-fix-runtime-errors",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-fix-runtime-errors/SKILL.md",
+      "desc": "Uses get_runtime_errors and lsp to fetch an active stack trace, locate the failing line, apply ",
+      "hash": "0c18be0cbda925cb"
+    },
+    {
+      "id": "dart-generate-test-mocks",
+      "name": "dart-generate-test-mocks",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-generate-test-mocks/SKILL.md",
+      "desc": "Define and generate mock objects for external dependencies using `package:mockito` and `build_r",
+      "hash": "ca58b0e0d045595a"
+    },
+    {
+      "id": "dart-migrate-to-checks-package",
+      "name": "dart-migrate-to-checks-package",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-migrate-to-checks-package/SKILL.md",
+      "desc": "--",
+      "hash": "005dbd697fcfb314"
+    },
+    {
+      "id": "dart-resolve-package-conflicts",
+      "name": "dart-resolve-package-conflicts",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-resolve-package-conflicts/SKILL.md",
+      "desc": "Workflow for fixing package version conflicts. Use this when `pub get` fails due to incompatibl",
+      "hash": "967093ae2bca2784"
+    },
+    {
+      "id": "dart-run-static-analysis",
+      "name": "dart-run-static-analysis",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-run-static-analysis/SKILL.md",
+      "desc": "Execute `dart analyze` to identify warnings and errors, and use `dart fix --apply` to automatic",
+      "hash": "5e41a03011647bca"
+    },
+    {
+      "id": "dart-setup-ffi-assets",
+      "name": "dart-setup-ffi-assets",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-setup-ffi-assets/SKILL.md",
+      "desc": "Guides agents in compiling and packaging C/C++ source code into dynamic or static libraries (Co",
+      "hash": "361b38a74d11abe5"
+    },
+    {
+      "id": "dart-use-ffigen",
+      "name": "dart-use-ffigen",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-use-ffigen/SKILL.md",
+      "desc": "Guide agents to use `package:ffigen` to automatically generate FFI bindings instead of writing ",
+      "hash": "129ae526e854ea73"
+    },
+    {
+      "id": "dart-use-pattern-matching",
+      "name": "dart-use-pattern-matching",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-use-pattern-matching/SKILL.md",
+      "desc": "Use switch expressions and pattern matching where appropriate",
+      "hash": "39d71b585417a2cc"
+    },
+    {
+      "id": "dart-use-primary-constructors",
+      "name": "dart-use-primary-constructors",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-use-primary-constructors/SKILL.md",
+      "desc": ">",
+      "hash": "598d2fcb7641f671"
+    },
+    {
+      "id": "dart-write-documentation",
+      "name": "dart-write-documentation",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/dart-write-documentation/SKILL.md",
+      "desc": "Rules and formatting guidelines for writing Dart /// API documentation and doc comments. Use wh",
+      "hash": "0629abbb9e0c0bb9"
+    },
+    {
+      "id": "flutter-add-integration-test",
+      "name": "flutter-add-integration-test",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-add-integration-test/SKILL.md",
+      "desc": "Configures Flutter Driver for app interaction and converts MCP actions into permanent integrati",
+      "hash": "8d81b053c5fdf5b6"
+    },
+    {
+      "id": "flutter-add-widget-preview",
+      "name": "flutter-add-widget-preview",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-add-widget-preview/SKILL.md",
+      "desc": "Adds interactive widget previews to the project using the previews.dart system. Use when creati",
+      "hash": "88cfeb7084e79871"
+    },
+    {
+      "id": "flutter-add-widget-test",
+      "name": "flutter-add-widget-test",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-add-widget-test/SKILL.md",
+      "desc": "Implement a component-level test using `WidgetTester` to verify UI rendering and user interacti",
+      "hash": "6c449ebd844e331e"
+    },
+    {
+      "id": "flutter-apply-architecture-best-practices",
+      "name": "flutter-apply-architecture-best-practices",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-apply-architecture-best-practices/SKILL.md",
+      "desc": "Architects a Flutter application using the recommended layered approach (UI, Logic, Data). Use ",
+      "hash": "00497869976a903c"
+    },
+    {
+      "id": "flutter-build-responsive-layout",
+      "name": "flutter-build-responsive-layout",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-build-responsive-layout/SKILL.md",
+      "desc": "Use `LayoutBuilder`, `MediaQuery`, or `Expanded/Flexible` to create a layout that adapts to dif",
+      "hash": "c7a5d18071c62513"
+    },
+    {
+      "id": "flutter-fix-layout-issues",
+      "name": "flutter-fix-layout-issues",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-fix-layout-issues/SKILL.md",
+      "desc": "Fixes Flutter layout errors (overflows, unbounded constraints) using Dart and Flutter MCP tools",
+      "hash": "e82c82b4245ef502"
+    },
+    {
+      "id": "flutter-implement-json-serialization",
+      "name": "flutter-implement-json-serialization",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-implement-json-serialization/SKILL.md",
+      "desc": "Create model classes with `fromJson` and `toJson` methods using `dart:convert`. Use when manual",
+      "hash": "05a4478e0a3d119f"
+    },
+    {
+      "id": "flutter-setup-declarative-routing",
+      "name": "flutter-setup-declarative-routing",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-setup-declarative-routing/SKILL.md",
+      "desc": "Configure `MaterialApp.router` using a package like `go_router` for advanced URL-based navigati",
+      "hash": "3a52fc5663cf37d6"
+    },
+    {
+      "id": "flutter-setup-localization",
+      "name": "flutter-setup-localization",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-setup-localization/SKILL.md",
+      "desc": "Add `flutter_localizations` and `intl` dependencies, enable \"generate true\" in `pubspec.yaml`, ",
+      "hash": "dda4ef8b74976a3e"
+    },
+    {
+      "id": "flutter-use-http-package",
+      "name": "flutter-use-http-package",
+      "path": "/home/marcio/.gemini/config/plugins/flutter/skills/flutter-use-http-package/SKILL.md",
+      "desc": "Use the `http` package to execute GET, POST, PUT, or DELETE requests. Use when you need to fetc",
+      "hash": "439fec047f07e9ec"
+    },
+    {
+      "id": "accidental-data-loss-prevention",
+      "name": "accidental-data-loss-prevention",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/accidental_data_loss_prevention/SKILL.md",
+      "desc": "-",
+      "hash": "82769e3c99fbbae0"
+    },
+    {
+      "id": "bigquery-ai-ml",
+      "name": "bigquery-ai-ml",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/bigquery_ai_ml/SKILL.md",
+      "desc": ">-",
+      "hash": "d8d93967ba922c41"
+    },
+    {
+      "id": "bigquery-bigframes",
+      "name": "bigquery-bigframes",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/bigquery_bigframes/SKILL.md",
+      "desc": ">-",
+      "hash": "1f736d9a558d3a7d"
+    },
+    {
+      "id": "bigquery-data-transfer-service",
+      "name": "bigquery-data-transfer-service",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/bigquery_data_transfer_service/SKILL.md",
+      "desc": "Discovers and inspects BigQuery Data Transfer Service (DTS) configurations.",
+      "hash": "8b34bf814948ecbc"
+    },
+    {
+      "id": "bigquery-graph",
+      "name": "bigquery-graph",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/bigquery_graph/SKILL.md",
+      "desc": ">-",
+      "hash": "92bfd5659463da61"
+    },
+    {
+      "id": "bigquery-sql",
+      "name": "bigquery-sql",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/bigquery_sql/SKILL.md",
+      "desc": ">-",
+      "hash": "43f7f28e56fc30fc"
+    },
+    {
+      "id": "building-data-apps",
+      "name": "building-data-apps",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/building_data_apps/SKILL.md",
+      "desc": "-",
+      "hash": "a9153d270f9d50b3"
+    },
+    {
+      "id": "data-autocleaning",
+      "name": "data-autocleaning",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/data_autocleaning/SKILL.md",
+      "desc": "Automated data quality and transformation capabilities for Dataform/dbt/BigQuery",
+      "hash": "2d4339a699687f70"
+    },
+    {
+      "id": "dataform-bigquery",
+      "name": "dataform-bigquery",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/dataform_bigquery/SKILL.md",
+      "desc": "Expertise in generating clean, correct, and efficient Dataform pipeline",
+      "hash": "9e71d551917757cb"
+    },
+    {
+      "id": "dbt-bigquery",
+      "name": "dbt-bigquery",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/dbt_bigquery/SKILL.md",
+      "desc": "Expert guidance for creating, modifying, and optimizing dbt pipelines",
+      "hash": "ea301dab1547e603"
+    },
+    {
+      "id": "discovering-gcp-data-assets",
+      "name": "discovering-gcp-data-assets",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/discovering_gcp_data_assets/SKILL.md",
+      "desc": "-",
+      "hash": "558a0e0738a9d944"
+    },
+    {
+      "id": "enforcing-resource-attribution",
+      "name": "enforcing-resource-attribution",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/enforcing_resource_attribution/SKILL.md",
+      "desc": "-",
+      "hash": "e1e0cfe256e790d6"
+    },
+    {
+      "id": "federate-lakehouse-catalog",
+      "name": "federate-lakehouse-catalog",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/federate_lakehouse_catalog/SKILL.md",
+      "desc": ">-",
+      "hash": "0bf225594ee61c7c"
+    },
+    {
+      "id": "gcloud-auth-verification",
+      "name": "gcloud-auth-verification",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcloud_auth_verification/SKILL.md",
+      "desc": "Guidelines for identifying and resolving missing Google Cloud authentication",
+      "hash": "fcdd8ae4407ebc1c"
+    },
+    {
+      "id": "gcp-composer-troubleshooting",
+      "name": "gcp-composer-troubleshooting",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_composer_troubleshooting/SKILL.md",
+      "desc": "Provides expert guidance for troubleshooting Cloud Composer (Apache",
+      "hash": "5d9490d56980b30f"
+    },
+    {
+      "id": "gcp-data-pipelines",
+      "name": "gcp-data-pipelines",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_data_pipelines/SKILL.md",
+      "desc": "Primary entry point for building, managing, and orchestrating data pipelines",
+      "hash": "9320eb3940628c68"
+    },
+    {
+      "id": "gcp-dataflow",
+      "name": "gcp-dataflow",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_dataflow/SKILL.md",
+      "desc": ">",
+      "hash": "85a57595c1b0c625"
+    },
+    {
+      "id": "gcp-managed-airflow-migrations",
+      "name": "gcp-managed-airflow-migrations",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_managed_airflow_migrations/SKILL.md",
+      "desc": "Provides guidance for migrating Apache Airflow DAGs in Managed Service for Apache Airflow (MSAA",
+      "hash": "b8f3c7d63de317e2"
+    },
+    {
+      "id": "gcp-pipeline-orchestration",
+      "name": "gcp-pipeline-orchestration",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_pipeline_orchestration/SKILL.md",
+      "desc": "This skill helps the agent generate or update orchestration pipeline",
+      "hash": "197afdeb6d5a0767"
+    },
+    {
+      "id": "gcp-pipeline-resource-provisioning",
+      "name": "gcp-pipeline-resource-provisioning",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_pipeline_resource_provisioning/SKILL.md",
+      "desc": "-",
+      "hash": "375d3a13d9fa91ee"
+    },
+    {
+      "id": "gcp-spark",
+      "name": "gcp-spark",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcp_spark/SKILL.md",
+      "desc": "-",
+      "hash": "fd9cc357a764832c"
+    },
+    {
+      "id": "gcs-security-assessment",
+      "name": "gcs-security-assessment",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/gcs_security_assessment/SKILL.md",
+      "desc": ">-",
+      "hash": "f8ac5e316ab7870c"
+    },
+    {
+      "id": "managing-python-dependencies",
+      "name": "managing-python-dependencies",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/managing_python_dependencies/SKILL.md",
+      "desc": "-",
+      "hash": "7ad459a5a8188fa0"
+    },
+    {
+      "id": "ml-best-practices",
+      "name": "ml-best-practices",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/ml_best_practices/SKILL.md",
+      "desc": "-",
+      "hash": "ae010fd52e6b29f9"
+    },
+    {
+      "id": "notebook-guidance",
+      "name": "notebook-guidance",
+      "path": "/home/marcio/.gemini/config/plugins/data-agent-kit-plugin/skills/notebook_guidance/SKILL.md",
+      "desc": "--",
+      "hash": "bddf53b2c3ab71ee"
+    },
+    {
+      "id": "alphafold-database-fetch-and-analyze",
+      "name": "alphafold-database-fetch-and-analyze",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/alphafold_database_fetch_and_analyze/SKILL.md",
+      "desc": ">",
+      "hash": "a16c4defe16ce1c2"
+    },
+    {
+      "id": "alphagenome-atlas-website-links",
+      "name": "alphagenome-atlas-website-links",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/alphagenome_atlas_website_links/SKILL.md",
+      "desc": ">-",
+      "hash": "32260de03795a64e"
+    },
+    {
+      "id": "alphagenome-single-variant-analysis",
+      "name": "alphagenome-single-variant-analysis",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/alphagenome_single_variant_analysis/SKILL.md",
+      "desc": ">",
+      "hash": "bd663b06a6b01883"
+    },
+    {
+      "id": "alphagenome-variant-impact-score",
+      "name": "alphagenome-variant-impact-score",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/alphagenome_variant_impact_score/SKILL.md",
+      "desc": ">-",
+      "hash": "047e0b38f3ebbd56"
+    },
+    {
+      "id": "chembl-database",
+      "name": "chembl-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/chembl_database/SKILL.md",
+      "desc": ">",
+      "hash": "67d375e3a869fd61"
+    },
+    {
+      "id": "clinical-trials-database",
+      "name": "clinical-trials-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/clinical_trials_database/SKILL.md",
+      "desc": ">",
+      "hash": "d7c3390f01dd9c1f"
+    },
+    {
+      "id": "clinvar-database",
+      "name": "clinvar-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/clinvar_database/SKILL.md",
+      "desc": ">",
+      "hash": "2e3e3e5c79b67b34"
+    },
+    {
+      "id": "credentials",
+      "name": "credentials",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/credentials/SKILL.md",
+      "desc": ">-",
+      "hash": "82f252acbf135c37"
+    },
+    {
+      "id": "dbsnp-database",
+      "name": "dbsnp-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/dbsnp_database/SKILL.md",
+      "desc": ">",
+      "hash": "261817ea3ca4ff63"
+    },
+    {
+      "id": "embl-ebi-ols",
+      "name": "embl-ebi-ols",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/embl_ebi_ols/SKILL.md",
+      "desc": ">",
+      "hash": "fd6b63b2d5095020"
+    },
+    {
+      "id": "encode-ccres-database",
+      "name": "encode-ccres-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/encode_ccres_database/SKILL.md",
+      "desc": ">",
+      "hash": "756f1c1520886edc"
+    },
+    {
+      "id": "ensembl-database",
+      "name": "ensembl-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/ensembl_database/SKILL.md",
+      "desc": ">",
+      "hash": "aff4c6f7c86268af"
+    },
+    {
+      "id": "foldseek-structural-search",
+      "name": "foldseek-structural-search",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/foldseek_structural_search/SKILL.md",
+      "desc": ">",
+      "hash": "3aff6e5f47256cfc"
+    },
+    {
+      "id": "gnomad-database",
+      "name": "gnomad-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/gnomad_database/SKILL.md",
+      "desc": ">",
+      "hash": "f2082c83ddca825e"
+    },
+    {
+      "id": "gtex-database",
+      "name": "gtex-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/gtex_database/SKILL.md",
+      "desc": ">",
+      "hash": "bbd4c8ac358dbcbe"
+    },
+    {
+      "id": "human-protein-atlas-database",
+      "name": "human-protein-atlas-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/human_protein_atlas_database/SKILL.md",
+      "desc": ">",
+      "hash": "35f990cd2348bd2b"
+    },
+    {
+      "id": "interpro-database",
+      "name": "interpro-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/interpro_database/SKILL.md",
+      "desc": ">",
+      "hash": "ab24b22410571bf5"
+    },
+    {
+      "id": "jaspar-database",
+      "name": "jaspar-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/jaspar_database/SKILL.md",
+      "desc": ">",
+      "hash": "5cbe866bfd4c9b39"
+    },
+    {
+      "id": "literature-search-arxiv",
+      "name": "literature-search-arxiv",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/literature_search_arxiv/SKILL.md",
+      "desc": ">",
+      "hash": "b71daf2b4f847b5c"
+    },
+    {
+      "id": "literature-search-biorxiv",
+      "name": "literature-search-biorxiv",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/literature_search_biorxiv/SKILL.md",
+      "desc": ">",
+      "hash": "bb9477b5a0b8a5c3"
+    },
+    {
+      "id": "literature-search-europepmc",
+      "name": "literature-search-europepmc",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/literature_search_europepmc/SKILL.md",
+      "desc": ">",
+      "hash": "4582fcc3fa366579"
+    },
+    {
+      "id": "literature-search-openalex",
+      "name": "literature-search-openalex",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/literature_search_openalex/SKILL.md",
+      "desc": ">",
+      "hash": "5f01889e2c75c51d"
+    },
+    {
+      "id": "ncbi-sequence-fetch",
+      "name": "ncbi-sequence-fetch",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/ncbi_sequence_fetch/SKILL.md",
+      "desc": ">",
+      "hash": "9cda15b57873e867"
+    },
+    {
+      "id": "openfda-database",
+      "name": "openfda-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/openfda_database/SKILL.md",
+      "desc": ">",
+      "hash": "940638f64b64f296"
+    },
+    {
+      "id": "opentargets-database",
+      "name": "opentargets-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/opentargets_database/SKILL.md",
+      "desc": ">",
+      "hash": "06f42275cb2a6b6e"
+    },
+    {
+      "id": "pdb-database",
+      "name": "pdb-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/pdb_database/SKILL.md",
+      "desc": ">",
+      "hash": "9d5f96f75127ad1e"
+    },
+    {
+      "id": "predictingthepast",
+      "name": "predictingthepast",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/predictingthepast/SKILL.md",
+      "desc": ">",
+      "hash": "07520c497a85afb1"
+    },
+    {
+      "id": "protein-sequence-msa",
+      "name": "protein-sequence-msa",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/protein_sequence_msa/SKILL.md",
+      "desc": ">",
+      "hash": "899c45684b07e252"
+    },
+    {
+      "id": "protein-sequence-similarity-search",
+      "name": "protein-sequence-similarity-search",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/protein_sequence_similarity_search/SKILL.md",
+      "desc": ">",
+      "hash": "489005b99c426140"
+    },
+    {
+      "id": "pubchem-database",
+      "name": "pubchem-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/pubchem_database/SKILL.md",
+      "desc": ">",
+      "hash": "dfb7876a2da5bea3"
+    },
+    {
+      "id": "pubmed-database",
+      "name": "pubmed-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/pubmed_database/SKILL.md",
+      "desc": ">-",
+      "hash": "f1f4a89fb2b7be80"
+    },
+    {
+      "id": "pymol",
+      "name": "pymol",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/pymol/SKILL.md",
+      "desc": ">",
+      "hash": "72bf6ae780d21e47"
+    },
+    {
+      "id": "quickgo-database",
+      "name": "quickgo-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/quickgo_database/SKILL.md",
+      "desc": ">",
+      "hash": "a835ba8553377952"
+    },
+    {
+      "id": "reactome-database",
+      "name": "reactome-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/reactome_database/SKILL.md",
+      "desc": ">",
+      "hash": "bccfb05ac68a5c52"
+    },
+    {
+      "id": "string-database",
+      "name": "string-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/string_database/SKILL.md",
+      "desc": ">",
+      "hash": "6de0f5994327052e"
+    },
+    {
+      "id": "ucsc-conservation-and-tfbs",
+      "name": "ucsc-conservation-and-tfbs",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/ucsc_conservation_and_tfbs/SKILL.md",
+      "desc": ">",
+      "hash": "c416b214ae567b29"
+    },
+    {
+      "id": "unibind-database",
+      "name": "unibind-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/unibind_database/SKILL.md",
+      "desc": ">-",
+      "hash": "779f16722e93f493"
+    },
+    {
+      "id": "uniprot-database",
+      "name": "uniprot-database",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/uniprot_database/SKILL.md",
+      "desc": ">-",
+      "hash": "c430156a6826cc43"
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/uv/SKILL.md",
+      "desc": ">-",
+      "hash": "d01562f2dcc104b3"
+    },
+    {
+      "id": "workflow-skill-creator",
+      "name": "workflow-skill-creator",
+      "path": "/home/marcio/.gemini/config/plugins/science/skills/workflow_skill_creator/SKILL.md",
+      "desc": ">",
+      "hash": "4833b12e3bbe5298"
+    },
+    {
+      "id": "chrome-extensions",
+      "name": "chrome-extensions",
+      "path": "/home/marcio/.gemini/config/plugins/modern-web-guidance-plugin/skills/chrome-extensions/SKILL.md",
+      "desc": ">",
+      "hash": "dd6f51093a5f20fe"
+    },
+    {
+      "id": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "path": "/home/marcio/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md",
+      "desc": "-",
+      "hash": "a8cd81010a1388be"
+    }
+  ]
+}
