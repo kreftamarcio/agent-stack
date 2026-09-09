@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-09T10:13:05.000Z",
+  "generatedAt": "2026-09-09T17:41:38.000Z",
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -144033,6 +144033,3396 @@
       },
       "modules": [
         "vercel-labs-json-render-react-pdf"
+      ]
+    },
+    {
+      "id": "a11y-debugging",
+      "name": "a11y-debugging",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/a11y-debugging/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 720,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "a11y-debugging"
+      ]
+    },
+    {
+      "id": "accidental-data-loss-prevention",
+      "name": "accidental-data-loss-prevention",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/accidental-data-loss-prevention/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 100,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "accidental-data-loss-prevention"
+      ]
+    },
+    {
+      "id": "agy-customizations",
+      "name": "agy-customizations",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/agy-customizations/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 558,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "agy-customizations"
+      ]
+    },
+    {
+      "id": "alphafold-database-fetch-and-analyze",
+      "name": "alphafold-database-fetch-and-analyze",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/alphafold-database-fetch-and-analyze/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 596,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "alphafold-database-fetch-and-analyze"
+      ]
+    },
+    {
+      "id": "alphagenome-atlas-website-links",
+      "name": "alphagenome-atlas-website-links",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/alphagenome-atlas-website-links/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1156,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "alphagenome-atlas-website-links"
+      ]
+    },
+    {
+      "id": "alphagenome-single-variant-analysis",
+      "name": "alphagenome-single-variant-analysis",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/alphagenome-single-variant-analysis/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1279,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "alphagenome-single-variant-analysis"
+      ]
+    },
+    {
+      "id": "alphagenome-variant-impact-score",
+      "name": "alphagenome-variant-impact-score",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/alphagenome-variant-impact-score/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1926,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "alphagenome-variant-impact-score"
+      ]
+    },
+    {
+      "id": "antigravity-guide",
+      "name": "antigravity-guide",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/antigravity-guide/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 230,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "antigravity-guide"
+      ]
+    },
+    {
+      "id": "bigquery-ai-ml",
+      "name": "bigquery-ai-ml",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/bigquery-ai-ml/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 193,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "bigquery-ai-ml"
+      ]
+    },
+    {
+      "id": "bigquery-bigframes",
+      "name": "bigquery-bigframes",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/bigquery-bigframes/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 605,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "bigquery-bigframes"
+      ]
+    },
+    {
+      "id": "bigquery-data-transfer-service",
+      "name": "bigquery-data-transfer-service",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/bigquery-data-transfer-service/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 914,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "bigquery-data-transfer-service"
+      ]
+    },
+    {
+      "id": "bigquery-graph",
+      "name": "bigquery-graph",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/bigquery-graph/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 106,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "bigquery-graph"
+      ]
+    },
+    {
+      "id": "bigquery-sql",
+      "name": "bigquery-sql",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/bigquery-sql/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 184,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "bigquery-sql"
+      ]
+    },
+    {
+      "id": "building-data-apps",
+      "name": "building-data-apps",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/building-data-apps/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 714,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "building-data-apps"
+      ]
+    },
+    {
+      "id": "c-programming-guidelines",
+      "name": "Skill c",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/c-programming-guidelines/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 100,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "c-programming-guidelines"
+      ]
+    },
+    {
+      "id": "chembl-database",
+      "name": "chembl-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/chembl-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1269,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "chembl-database"
+      ]
+    },
+    {
+      "id": "chrome-extensions",
+      "name": "chrome-extensions",
+      "domain": "plugins",
+      "path": "skills/q1-agent-stack/modules/chrome-extensions/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2977,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "chrome-extensions"
+      ]
+    },
+    {
+      "id": "clinical-trials-database",
+      "name": "clinical-trials-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/clinical-trials-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1471,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "clinical-trials-database"
+      ]
+    },
+    {
+      "id": "clinvar-database",
+      "name": "clinvar-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/clinvar-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2078,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "clinvar-database"
+      ]
+    },
+    {
+      "id": "credentials",
+      "name": "credentials",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/credentials/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 620,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "credentials"
+      ]
+    },
+    {
+      "id": "dart-add-unit-test",
+      "name": "dart-add-unit-test",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/dart-add-unit-test/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 544,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-add-unit-test"
+      ]
+    },
+    {
+      "id": "dart-build-cli-app",
+      "name": "dart-build-cli-app",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/dart-build-cli-app/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1098,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-build-cli-app"
+      ]
+    },
+    {
+      "id": "dart-collect-coverage",
+      "name": "dart-collect-coverage",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/dart-collect-coverage/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 606,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-collect-coverage"
+      ]
+    },
+    {
+      "id": "dart-fix-runtime-errors",
+      "name": "dart-fix-runtime-errors",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-fix-runtime-errors/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 836,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-fix-runtime-errors"
+      ]
+    },
+    {
+      "id": "dart-generate-test-mocks",
+      "name": "dart-generate-test-mocks",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/dart-generate-test-mocks/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 730,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-generate-test-mocks"
+      ]
+    },
+    {
+      "id": "dart-migrate-to-checks-package",
+      "name": "dart-migrate-to-checks-package",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-migrate-to-checks-package/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2226,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-migrate-to-checks-package"
+      ]
+    },
+    {
+      "id": "dart-resolve-package-conflicts",
+      "name": "dart-resolve-package-conflicts",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-resolve-package-conflicts/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 699,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-resolve-package-conflicts"
+      ]
+    },
+    {
+      "id": "dart-run-static-analysis",
+      "name": "dart-run-static-analysis",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-run-static-analysis/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 620,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-run-static-analysis"
+      ]
+    },
+    {
+      "id": "dart-setup-ffi-assets",
+      "name": "dart-setup-ffi-assets",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-setup-ffi-assets/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2047,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-setup-ffi-assets"
+      ]
+    },
+    {
+      "id": "dart-use-ffigen",
+      "name": "dart-use-ffigen",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-use-ffigen/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1380,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-use-ffigen"
+      ]
+    },
+    {
+      "id": "dart-use-pattern-matching",
+      "name": "dart-use-pattern-matching",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-use-pattern-matching/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 843,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-use-pattern-matching"
+      ]
+    },
+    {
+      "id": "dart-use-primary-constructors",
+      "name": "dart-use-primary-constructors",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-use-primary-constructors/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1652,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-use-primary-constructors"
+      ]
+    },
+    {
+      "id": "dart-write-documentation",
+      "name": "dart-write-documentation",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/dart-write-documentation/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 932,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dart-write-documentation"
+      ]
+    },
+    {
+      "id": "data-autocleaning",
+      "name": "data-autocleaning",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/data-autocleaning/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1577,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "data-autocleaning"
+      ]
+    },
+    {
+      "id": "dataform-bigquery",
+      "name": "dataform-bigquery",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/dataform-bigquery/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1565,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dataform-bigquery"
+      ]
+    },
+    {
+      "id": "dbsnp-database",
+      "name": "dbsnp-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/dbsnp-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1815,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dbsnp-database"
+      ]
+    },
+    {
+      "id": "dbt-bigquery",
+      "name": "dbt-bigquery",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/dbt-bigquery/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1545,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "dbt-bigquery"
+      ]
+    },
+    {
+      "id": "debug-optimize-lcp",
+      "name": "debug-optimize-lcp",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/debug-optimize-lcp/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 886,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "debug-optimize-lcp"
+      ]
+    },
+    {
+      "id": "discovering-gcp-data-assets",
+      "name": "discovering-gcp-data-assets",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/discovering-gcp-data-assets/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1284,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "discovering-gcp-data-assets"
+      ]
+    },
+    {
+      "id": "embl-ebi-ols",
+      "name": "embl-ebi-ols",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/embl-ebi-ols/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1425,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "embl-ebi-ols"
+      ]
+    },
+    {
+      "id": "encode-ccres-database",
+      "name": "encode-ccres-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/encode-ccres-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 835,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "encode-ccres-database"
+      ]
+    },
+    {
+      "id": "enforcing-resource-attribution",
+      "name": "enforcing-resource-attribution",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/enforcing-resource-attribution/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 416,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "enforcing-resource-attribution"
+      ]
+    },
+    {
+      "id": "ensembl-database",
+      "name": "ensembl-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/ensembl-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1111,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "ensembl-database"
+      ]
+    },
+    {
+      "id": "federate-lakehouse-catalog",
+      "name": "federate-lakehouse-catalog",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/federate-lakehouse-catalog/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1191,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "federate-lakehouse-catalog"
+      ]
+    },
+    {
+      "id": "flutter-add-integration-test",
+      "name": "flutter-add-integration-test",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/flutter-add-integration-test/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 768,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-add-integration-test"
+      ]
+    },
+    {
+      "id": "flutter-add-widget-preview",
+      "name": "flutter-add-widget-preview",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/flutter-add-widget-preview/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 708,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-add-widget-preview"
+      ]
+    },
+    {
+      "id": "flutter-add-widget-test",
+      "name": "flutter-add-widget-test",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/flutter-add-widget-test/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 683,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-add-widget-test"
+      ]
+    },
+    {
+      "id": "flutter-apply-architecture-best-practices",
+      "name": "flutter-apply-architecture-best-practices",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-apply-architecture-best-practices/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 763,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-apply-architecture-best-practices"
+      ]
+    },
+    {
+      "id": "flutter-build-responsive-layout",
+      "name": "flutter-build-responsive-layout",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-build-responsive-layout/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 805,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-build-responsive-layout"
+      ]
+    },
+    {
+      "id": "flutter-fix-layout-issues",
+      "name": "flutter-fix-layout-issues",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-fix-layout-issues/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 682,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-fix-layout-issues"
+      ]
+    },
+    {
+      "id": "flutter-implement-json-serialization",
+      "name": "flutter-implement-json-serialization",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-implement-json-serialization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 680,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-implement-json-serialization"
+      ]
+    },
+    {
+      "id": "flutter-setup-declarative-routing",
+      "name": "flutter-setup-declarative-routing",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-setup-declarative-routing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 844,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-setup-declarative-routing"
+      ]
+    },
+    {
+      "id": "flutter-setup-localization",
+      "name": "flutter-setup-localization",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-setup-localization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 652,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-setup-localization"
+      ]
+    },
+    {
+      "id": "flutter-use-http-package",
+      "name": "flutter-use-http-package",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/flutter-use-http-package/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 695,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "flutter-use-http-package"
+      ]
+    },
+    {
+      "id": "foldseek-structural-search",
+      "name": "foldseek-structural-search",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/foldseek-structural-search/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 679,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "foldseek-structural-search"
+      ]
+    },
+    {
+      "id": "gcloud-auth-verification",
+      "name": "gcloud-auth-verification",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/gcloud-auth-verification/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 230,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcloud-auth-verification"
+      ]
+    },
+    {
+      "id": "gcp-composer-troubleshooting",
+      "name": "gcp-composer-troubleshooting",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/gcp-composer-troubleshooting/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1069,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-composer-troubleshooting"
+      ]
+    },
+    {
+      "id": "gcp-data-pipelines",
+      "name": "gcp-data-pipelines",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gcp-data-pipelines/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1005,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-data-pipelines"
+      ]
+    },
+    {
+      "id": "gcp-dataflow",
+      "name": "gcp-dataflow",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gcp-dataflow/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2379,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-dataflow"
+      ]
+    },
+    {
+      "id": "gcp-managed-airflow-migrations",
+      "name": "gcp-managed-airflow-migrations",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/gcp-managed-airflow-migrations/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1339,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-managed-airflow-migrations"
+      ]
+    },
+    {
+      "id": "gcp-pipeline-orchestration",
+      "name": "gcp-pipeline-orchestration",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/gcp-pipeline-orchestration/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2159,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-pipeline-orchestration"
+      ]
+    },
+    {
+      "id": "gcp-pipeline-resource-provisioning",
+      "name": "gcp-pipeline-resource-provisioning",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/gcp-pipeline-resource-provisioning/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 762,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-pipeline-resource-provisioning"
+      ]
+    },
+    {
+      "id": "gcp-spark",
+      "name": "gcp-spark",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gcp-spark/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 368,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcp-spark"
+      ]
+    },
+    {
+      "id": "gcs-security-assessment",
+      "name": "gcs-security-assessment",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/gcs-security-assessment/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 758,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gcs-security-assessment"
+      ]
+    },
+    {
+      "id": "gnomad-database",
+      "name": "gnomad-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gnomad-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 312,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gnomad-database"
+      ]
+    },
+    {
+      "id": "google-antigravity-sdk",
+      "name": "google-antigravity-sdk",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/google-antigravity-sdk/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 867,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "google-antigravity-sdk"
+      ]
+    },
+    {
+      "id": "google-maps-platform",
+      "name": "google-maps-platform",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/google-maps-platform/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 3208,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "google-maps-platform"
+      ]
+    },
+    {
+      "id": "gtex-database",
+      "name": "gtex-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gtex-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 796,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "gtex-database"
+      ]
+    },
+    {
+      "id": "human-protein-atlas-database",
+      "name": "human-protein-atlas-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/human-protein-atlas-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 842,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "human-protein-atlas-database"
+      ]
+    },
+    {
+      "id": "interpro-database",
+      "name": "interpro-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/interpro-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1995,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "interpro-database"
+      ]
+    },
+    {
+      "id": "jaspar-database",
+      "name": "jaspar-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/jaspar-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 554,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "jaspar-database"
+      ]
+    },
+    {
+      "id": "literature-search-arxiv",
+      "name": "literature-search-arxiv",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/literature-search-arxiv/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 606,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "literature-search-arxiv"
+      ]
+    },
+    {
+      "id": "literature-search-biorxiv",
+      "name": "literature-search-biorxiv",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/literature-search-biorxiv/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 892,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "literature-search-biorxiv"
+      ]
+    },
+    {
+      "id": "literature-search-europepmc",
+      "name": "literature-search-europepmc",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/literature-search-europepmc/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1149,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "literature-search-europepmc"
+      ]
+    },
+    {
+      "id": "literature-search-openalex",
+      "name": "literature-search-openalex",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/literature-search-openalex/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 912,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "literature-search-openalex"
+      ]
+    },
+    {
+      "id": "managing-python-dependencies",
+      "name": "managing-python-dependencies",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/managing-python-dependencies/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 256,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "managing-python-dependencies"
+      ]
+    },
+    {
+      "id": "memory-leak-debugging",
+      "name": "memory-leak-debugging",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/memory-leak-debugging/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 369,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "memory-leak-debugging"
+      ]
+    },
+    {
+      "id": "ml-best-practices",
+      "name": "ml-best-practices",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ml-best-practices/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1344,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "ml-best-practices"
+      ]
+    },
+    {
+      "id": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/modern-web-guidance/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 641,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "modern-web-guidance"
+      ]
+    },
+    {
+      "id": "ncbi-sequence-fetch",
+      "name": "ncbi-sequence-fetch",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ncbi-sequence-fetch/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1147,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "ncbi-sequence-fetch"
+      ]
+    },
+    {
+      "id": "notebook-guidance",
+      "name": "notebook-guidance",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/notebook-guidance/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2024,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "notebook-guidance"
+      ]
+    },
+    {
+      "id": "openfda-database",
+      "name": "openfda-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/openfda-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1138,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "openfda-database"
+      ]
+    },
+    {
+      "id": "opentargets-database",
+      "name": "opentargets-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/opentargets-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1241,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "opentargets-database"
+      ]
+    },
+    {
+      "id": "pdb-database",
+      "name": "pdb-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/pdb-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1052,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "pdb-database"
+      ]
+    },
+    {
+      "id": "permissioned-github",
+      "name": "permissioned-github",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/permissioned-github/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 778,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "permissioned-github"
+      ]
+    },
+    {
+      "id": "predictingthepast",
+      "name": "predictingthepast",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/predictingthepast/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1825,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "predictingthepast"
+      ]
+    },
+    {
+      "id": "protein-sequence-msa",
+      "name": "protein-sequence-msa",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/protein-sequence-msa/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 682,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "protein-sequence-msa"
+      ]
+    },
+    {
+      "id": "protein-sequence-similarity-search",
+      "name": "protein-sequence-similarity-search",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/protein-sequence-similarity-search/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1314,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "protein-sequence-similarity-search"
+      ]
+    },
+    {
+      "id": "pubchem-database",
+      "name": "pubchem-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/pubchem-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 676,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "pubchem-database"
+      ]
+    },
+    {
+      "id": "pymol",
+      "name": "pymol",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/pymol/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 835,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "pymol"
+      ]
+    },
+    {
+      "id": "q1-agents-autonomous",
+      "name": "q1-agents-autonomous",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-agents-autonomous/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2694,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-agents-autonomous"
+      ]
+    },
+    {
+      "id": "q1-agents-cognitive-tools",
+      "name": "q1-agents-cognitive-tools",
+      "domain": "plugins",
+      "path": "skills/q1-agent-stack/modules/q1-agents-cognitive-tools/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2651,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-agents-cognitive-tools"
+      ]
+    },
+    {
+      "id": "q1-agents-software-eng",
+      "name": "q1-agents-software-eng",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-agents-software-eng/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2688,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-agents-software-eng"
+      ]
+    },
+    {
+      "id": "q1-automation-devops-infra",
+      "name": "q1-automation-devops-infra",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-automation-devops-infra/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2809,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-automation-devops-infra"
+      ]
+    },
+    {
+      "id": "q1-automation-scraping-etl",
+      "name": "q1-automation-scraping-etl",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/q1-automation-scraping-etl/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2955,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-automation-scraping-etl"
+      ]
+    },
+    {
+      "id": "q1-automation-workflows",
+      "name": "q1-automation-workflows",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-automation-workflows/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1911,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-automation-workflows"
+      ]
+    },
+    {
+      "id": "q1-automation-workflows-1",
+      "name": "q1-automation-workflows-1",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-automation-workflows-1/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2960,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-automation-workflows-1"
+      ]
+    },
+    {
+      "id": "q1-automation-workflows-2",
+      "name": "q1-automation-workflows-2",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-automation-workflows-2/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2953,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-automation-workflows-2"
+      ]
+    },
+    {
+      "id": "q1-context-integrations-mesh",
+      "name": "q1-context-integrations-mesh",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/q1-context-integrations-mesh/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2713,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-context-integrations-mesh"
+      ]
+    },
+    {
+      "id": "q1-data-context-integration",
+      "name": "q1-data-context-integration",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/q1-data-context-integration/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1062,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-data-context-integration"
+      ]
+    },
+    {
+      "id": "q1-data-mlops-engineering",
+      "name": "q1-data-mlops-engineering",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/q1-data-mlops-engineering/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2401,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-data-mlops-engineering"
+      ]
+    },
+    {
+      "id": "q1-design-creative-motion",
+      "name": "q1-design-creative-motion",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/q1-design-creative-motion/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2774,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-design-creative-motion"
+      ]
+    },
+    {
+      "id": "q1-design-frontend-ui",
+      "name": "q1-design-frontend-ui",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/q1-design-frontend-ui/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2775,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-design-frontend-ui"
+      ]
+    },
+    {
+      "id": "q1-quality-testing-ci",
+      "name": "q1-quality-testing-ci",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/q1-quality-testing-ci/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 2833,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-quality-testing-ci"
+      ]
+    },
+    {
+      "id": "q1-security-governance",
+      "name": "q1-security-governance",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/q1-security-governance/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1748,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "q1-security-governance"
+      ]
+    },
+    {
+      "id": "quickgo-database",
+      "name": "quickgo-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/quickgo-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 719,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "quickgo-database"
+      ]
+    },
+    {
+      "id": "reactome-database",
+      "name": "reactome-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/reactome-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1210,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "reactome-database"
+      ]
+    },
+    {
+      "id": "string-database",
+      "name": "string-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/string-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 364,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "string-database"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "name": "troubleshooting",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/troubleshooting/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 852,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "ucsc-conservation-and-tfbs",
+      "name": "ucsc-conservation-and-tfbs",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ucsc-conservation-and-tfbs/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 900,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "ucsc-conservation-and-tfbs"
+      ]
+    },
+    {
+      "id": "unibind-database",
+      "name": "unibind-database",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/unibind-database/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 650,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "unibind-database"
+      ]
+    },
+    {
+      "id": "uv",
+      "name": "Skill uv",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/uv/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 206,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "uv"
+      ]
+    },
+    {
+      "id": "workflow-skill-creator",
+      "name": "workflow-skill-creator",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/workflow-skill-creator/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 1803,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-09T17:41:38Z"
+      },
+      "modules": [
+        "workflow-skill-creator"
       ]
     }
   ],
