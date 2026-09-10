@@ -276,19 +276,35 @@ export class ClickUpBrainSyncEngine {
         content_format: "text/md",
       };
 
-      const response = await this.requestWithRetry(url, {
-        method: "PUT",
-        headers: {
-          Authorization: this.config.clickupApiKey,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(payload),
-      });
+      let response: Response | undefined;
+      let errorText = "";
 
-      if (!response.ok) {
-        const errorText = await response.text().catch(() => "");
+      for (let attempt = 1; attempt <= this.config.maxAttempts; attempt++) {
+        response = await this.requestWithRetry(url, {
+          method: "PUT",
+          headers: {
+            Authorization: this.config.clickupApiKey,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(payload),
+        });
+
+        if (response.ok) {
+          break;
+        }
+
+        errorText = await response.text().catch(() => "");
+        // Se for erro transitório do servidor ClickUp (5xx) ou limite de taxa (429), tenta novamente com backoff
+        if ((response.status >= 500 || response.status === 429) && attempt < this.config.maxAttempts) {
+          await new Promise((r) => setTimeout(r, attempt * 2000));
+          continue;
+        }
+        break;
+      }
+
+      if (!response || !response.ok) {
         throw new Error(
-          `Falha ao sincronizar chunk ${i + 1}/${chunks.length} no ClickUp (status ${response.status}): ${errorText}`,
+          `Falha ao sincronizar chunk ${i + 1}/${chunks.length} no ClickUp (status ${response?.status || "unknown"}): ${errorText}`,
         );
       }
 

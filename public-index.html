@@ -793,6 +793,9 @@
   </div>
 
   <script>
+    const API_BASE = (window.location.hostname.endsWith('github.io') || window.location.protocol === 'file:')
+      ? 'https://q1-agent-stack.vercel.app'
+      : '';
     const TOKEN_KEY = 'q1_portal_token';
     const loginView = document.getElementById('loginView');
     const adminCockpit = document.getElementById('adminCockpit');
@@ -869,7 +872,7 @@
       showCockpit('mkflindinho');
 
       try {
-        const res = await fetch('/api/auth/verify', {
+        const res = await fetch(API_BASE + '/api/auth/verify', {
           headers: { 'Authorization': 'Bearer ' + token }
         });
         const data = await res.json();
@@ -896,7 +899,7 @@
       const password = passwordInput.value;
 
       try {
-        const res = await fetch('/api/auth/login', {
+        const res = await fetch(API_BASE + '/api/auth/login', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ username, password })
@@ -941,7 +944,7 @@
       if (action === 'oauth') {
         logToTerminal('info', '▶ Verificando autenticação OAuth 2.0 ClickUp (/api/oauth/callback)...');
         try {
-          const res = await fetch('/api/oauth/callback?format=json', {
+          const res = await fetch(API_BASE + '/api/oauth/callback?format=json', {
             headers: { 'Accept': 'application/json' }
           });
           const data = await res.json();
@@ -959,7 +962,7 @@
       else if (action === 'webhook') {
         logToTerminal('info', '▶ Testando disparo e recepção do Master Webhook (/api/master-webhook)...');
         try {
-          const res = await fetch('/api/master-webhook', {
+          const res = await fetch(API_BASE + '/api/master-webhook', {
             method: 'POST',
             headers: { 
               'Content-Type': 'application/json',
@@ -988,7 +991,7 @@
       else if (action === 'ai') {
         logToTerminal('info', '▶ Consultando ponte direta com ClickUp Brain AI (/api/ai)...');
         try {
-          const res = await fetch('/api/ai');
+          const res = await fetch(API_BASE + '/api/ai');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok && data.success) {
@@ -1004,7 +1007,7 @@
       else if (action === 'shield') {
         logToTerminal('info', '▶ Executando auditoria do Firewall Hobby Shield (/api/shield-audit)...');
         try {
-          const res = await fetch('/api/shield-audit');
+          const res = await fetch(API_BASE + '/api/shield-audit');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok) {
@@ -1020,7 +1023,7 @@
       else if (action === 'health') {
         logToTerminal('info', '▶ Consultando Health Check do container serverless (/api/health)...');
         try {
-          const res = await fetch('/api/health');
+          const res = await fetch(API_BASE + '/api/health');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok) {
@@ -1036,7 +1039,7 @@
       else if (action === 'repair') {
         logToTerminal('warn', '⚙️ Iniciando rotina de Auto-Correção Cirúrgica (Self-Healing)...');
         try {
-          const res = await fetch('/api/auth/repair');
+          const res = await fetch(API_BASE + '/api/auth/repair');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok && data.ok) {
@@ -1057,7 +1060,7 @@
       else if (action === 'deploy') {
         logToTerminal('deploy', '🚀 DISPARANDO FORÇAMENTO DE DEPLOY DE PRODUÇÃO NA VERCEL...');
         try {
-          const res = await fetch('/api/auth/deploy');
+          const res = await fetch(API_BASE + '/api/auth/deploy');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok && data.ok) {
@@ -1074,7 +1077,7 @@
       else if (action === 'catalog') {
         logToTerminal('info', '▶ Consultando amostragem do catálogo canônico (/api/skills-catalog)...');
         try {
-          const res = await fetch('/api/skills-catalog?limit=5');
+          const res = await fetch(API_BASE + '/api/skills-catalog?limit=5');
           const data = await res.json();
           const latency = Date.now() - startTime;
           if (res.ok && data.success) {
