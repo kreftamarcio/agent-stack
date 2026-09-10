@@ -87,6 +87,33 @@ export const FirecrawlSearchResponseSchema = z.object({
 
 export type FirecrawlSearchResponse = z.infer<typeof FirecrawlSearchResponseSchema>;
 
+export const FirecrawlAgentOptionsSchema = z.object({
+  prompt: z.string().min(1, 'O prompt de pesquisa não pode estar vazio'),
+  urls: z.array(z.string().url()).optional(),
+  schema: z.record(z.any()).optional()
+});
+
+export type FirecrawlAgentOptions = z.infer<typeof FirecrawlAgentOptionsSchema>;
+
+export const FirecrawlAgentStartResponseSchema = z.object({
+  success: z.boolean(),
+  id: z.string().optional(),
+  threadId: z.string().optional(),
+  threadTurn: z.number().optional(),
+  error: z.string().optional().nullable()
+});
+
+export type FirecrawlAgentStartResponse = z.infer<typeof FirecrawlAgentStartResponseSchema>;
+
+export const FirecrawlAgentStatusResponseSchema = z.object({
+  success: z.boolean(),
+  status: z.enum(['processing', 'completed', 'failed']).or(z.string()).optional(),
+  data: z.any().optional(),
+  error: z.string().optional().nullable()
+}).passthrough();
+
+export type FirecrawlAgentStatusResponse = z.infer<typeof FirecrawlAgentStatusResponseSchema>;
+
 /**
  * Circuit Breaker para chamadas de rede resilientes
  */
@@ -359,5 +386,112 @@ export class FirecrawlClient {
       error: lastError?.message || 'Unknown network error',
       code: 'NETWORK_FAILURE'
     };
+  }
+
+  public async startAgent(rawOptions: unknown): Promise<FirecrawlAgentStartResponse> {
+    const validated = FirecrawlAgentOptionsSchema.safeParse(rawOptions);
+    if (!validated.success) {
+      return {
+        success: false,
+        error: 'Invalid input: ' + validated.error.errors.map(e => `${e.path.join('.')}: ${e.message}`).join(', ')
+      };
+    }
+
+    if (!this.apiKey) {
+      return {
+        success: false,
+        error: 'FIRECRAWL_API_KEY is not configured'
+      };
+    }
+
+    if (!this.breaker.canExecute()) {
+      return {
+        success: false,
+        error: 'Circuit breaker is OPEN. Firecrawl API requests temporarily suspended.'
+      };
+    }
+
+    try {
+      const response = await fetch(`${this.baseUrl}/agent`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${this.apiKey}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(validated.data)
+      });
+
+      const json = await response.json().catch(() => null);
+      if (!response.ok) {
+        return {
+          success: false,
+          error: json?.error || `HTTP ${response.status}: ${response.statusText}`
+        };
+      }
+
+      const parsed = FirecrawlAgentStartResponseSchema.safeParse(json);
+      if (!parsed.success) {
+        return {
+          success: false,
+          error: 'Failed to validate agent response schema: ' + parsed.error.message
+        };
+      }
+
+      this.breaker.recordSuccess();
+      return parsed.data;
+    } catch (err: unknown) {
+      this.breaker.recordFailure();
+      return {
+        success: false,
+        error: err instanceof Error ? err.message : String(err)
+      };
+    }
+  }
+
+  public async getAgentStatus(id: string): Promise<FirecrawlAgentStatusResponse> {
+    if (!id) {
+      return {
+        success: false,
+        error: 'Agent job ID is required'
+      };
+    }
+
+    if (!this.apiKey) {
+      return {
+        success: false,
+        error: 'FIRECRAWL_API_KEY is not configured'
+      };
+    }
+
+    try {
+      const response = await fetch(`${this.baseUrl}/agent/${encodeURIComponent(id)}`, {
+        headers: {
+          'Authorization': `Bearer ${this.apiKey}`
+        }
+      });
+
+      const json = await response.json().catch(() => null);
+      if (!response.ok) {
+        return {
+          success: false,
+          error: json?.error || `HTTP ${response.status}: ${response.statusText}`
+        };
+      }
+
+      const parsed = FirecrawlAgentStatusResponseSchema.safeParse(json);
+      if (!parsed.success) {
+        return {
+          success: false,
+          error: 'Failed to validate agent status schema: ' + parsed.error.message
+        };
+      }
+
+      return parsed.data;
+    } catch (err: unknown) {
+      return {
+        success: false,
+        error: err instanceof Error ? err.message : String(err)
+      };
+    }
   }
 }

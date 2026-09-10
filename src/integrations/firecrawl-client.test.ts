@@ -124,5 +124,20 @@ test('Firecrawl Client — Teste de Integração Real contra API v2', async (t) 
     assert.ok(response.data.web[0].title);
     assert.ok(response.data.web[0].url);
   });
+
+  await t.test('deve iniciar um job de agent/deep research e verificar status via v2/agent', async () => {
+    const client = new FirecrawlClient({ apiKey });
+    const startRes = await client.startAgent({
+      prompt: 'Identify top features of ClickUp Brain'
+    });
+
+    assert.equal(startRes.success, true);
+    assert.ok(startRes.id);
+
+    const statusRes = await client.getAgentStatus(startRes.id);
+    assert.equal(statusRes.success, true);
+    assert.ok(['processing', 'completed'].includes(statusRes.status || ''));
+  });
 });
+
 
