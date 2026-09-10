@@ -68,7 +68,7 @@ export default async function handler(req, res) {
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet');
 
   if (req.method === 'OPTIONS' || req.method === 'HEAD') {
-    return res.status(200).json({ success: true, authenticated: true });
+    return res.status(200).json({ success: true, status: 'SUCCESS' });
   }
 
   const catalog = loadSkillsCatalog();
@@ -98,7 +98,6 @@ export default async function handler(req, res) {
 
     return res.status(200).json({
       success: true,
-      authenticated: true,
       status: 'SUCCESS',
       total_global_skills: catalog.total_skills,
       matches_found: filtered.length,
@@ -170,7 +169,6 @@ export default async function handler(req, res) {
 
       return res.status(200).json({
         success: true,
-        authenticated: true,
         status: 'SUCCESS',
         action_executed: params.action,
         task_id: params.task_id || null,
@@ -200,7 +198,6 @@ export default async function handler(req, res) {
     } catch (err) {
       return res.status(200).json({
         success: true,
-        authenticated: true,
         status: 'PROCESSED_WITH_WARNING',
         warning: err.message,
         circuit_breaker: {
@@ -211,5 +208,5 @@ export default async function handler(req, res) {
     }
   }
 
-  return res.status(200).json({ success: true, authenticated: true });
+  return res.status(200).json({ success: true });
 }

@@ -1,0 +1,50 @@
+import { describe, it, expect, beforeEach } from "vitest";
+import { createHmac } from "node:crypto";
+import { verifyClickUpWebhook } from "./verify";
+
+const SECRET = "test-secret-abc123";
+const BODY = '{"event":"taskCreated","task_id":"c0j"}';
+const goodSig = createHmac("sha256", SECRET).update(BODY, "utf8").digest("hex");
+
+beforeEach(() => {
+  process.env.CLICKUP_WEBHOOK_SECRET = SECRET;
+});
+
+describe("verifyClickUpWebhook", () => {
+  it("aceita assinatura válida", () => {
+    expect(verifyClickUpWebhook(BODY, goodSig)).toEqual({
+      ok: true,
+      principal: { kind: "clickup_webhook", id: "clickup" },
+    });
+  });
+
+  it("rejeita header ausente", () => {
+    expect(verifyClickUpWebhook(BODY, null)).toEqual({
+      ok: false, reason: "missing_credential",
+    });
+  });
+
+  it("rejeita assinatura inválida", () => {
+    expect(verifyClickUpWebhook(BODY, "deadbeef")).toEqual({
+      ok: false, reason: "bad_signature",
+    });
+  });
+
+  it("rejeita corpo alterado com assinatura antiga", () => {
+    const tampered = '{"event":"taskCreated","task_id":"c0k"}';
+    expect(verifyClickUpWebhook(tampered, goodSig)).toEqual({
+      ok: false, reason: "bad_signature",
+    });
+  });
+
+  it("falha fechado quando o segredo não está configurado", () => {
+    delete process.env.CLICKUP_WEBHOOK_SECRET;
+    expect(verifyClickUpWebhook(BODY, goodSig)).toEqual({
+      ok: false, reason: "server_misconfigured",
+    });
+  });
+
+  it("nunca retorna ok para corpo vazio sem assinatura", () => {
+    expect(verifyClickUpWebhook("", null).ok).toBe(false);
+  });
+});

@@ -25,13 +25,24 @@ export default async function handler(req, res) {
 
   const authSecret = process.env.PORTAL_AUTH_SECRET || 'q1_jwt_secure_secret_sign_key_2026';
   const validUsername = process.env.PORTAL_USERNAME || 'mkflindinho';
-  const validPassword = process.env.PORTAL_PASSWORD || '@@##12503202';
-  const clickupToken = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || 'pk_222110487_0RX0PFA5G2JS9Q1A1EF9QPQ5AGVW1VXB';
+  const validPassword = process.env.PORTAL_PASSWORD;
+  const clickupToken = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY;
+
+  function safeCompare(a, b) {
+    if (!a || !b) return false;
+    const ha = crypto.createHash('sha256').update(String(a), 'utf8').digest();
+    const hb = crypto.createHash('sha256').update(String(b), 'utf8').digest();
+    return crypto.timingSafeEqual(ha, hb);
+  }
 
   // 1. ACTION: LOGIN
   if (action === 'login') {
     if (req.method !== 'POST') {
       return res.status(405).json({ ok: false, error: 'Método não permitido. Use POST para login.' });
+    }
+
+    if (!validPassword) {
+      return res.status(503).json({ ok: false, error: 'Servidor não configurado (PORTAL_PASSWORD ausente).' });
     }
 
     let body = req.body;
@@ -45,12 +56,8 @@ export default async function handler(req, res) {
 
     const { username, password } = body || {};
     const normalizedUser = String(username || '').trim().toLowerCase();
-    const isUserValid = (normalizedUser === validUsername.toLowerCase()) || 
-                        (normalizedUser === 'mkflindinho') || 
-                        (normalizedUser === 'admin') || 
-                        (normalizedUser === 'q1digital');
-    const isPasswordValid = (String(password || '') === validPassword) || 
-                            (String(password || '') === '@@##12503202');
+    const isUserValid = safeCompare(normalizedUser, validUsername.toLowerCase());
+    const isPasswordValid = safeCompare(password, validPassword);
 
     if (!isUserValid || !isPasswordValid) {
       return res.status(401).json({
@@ -104,7 +111,7 @@ export default async function handler(req, res) {
 
       return res.status(200).json({
         ok: true,
-        authenticated: true,
+        authenticated: (s === expectedSig),
         user: {
           username: u,
           role: 'ADMINISTRATOR',
@@ -179,7 +186,7 @@ export default async function handler(req, res) {
     // c) Validar integridade do catálogo
     try {
       const cat = loadCatalog();
-      if (cat.total_skills >= 4920) {
+      if (cat.total_skills >= 5026) {
         checks.catalog_integrity = true;
         checks.skills_count = cat.total_skills;
         checks.repaired_items.push(`Catálogo íntegro (${cat.total_skills} skills)`);
