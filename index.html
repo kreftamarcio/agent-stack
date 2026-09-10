@@ -302,7 +302,7 @@
       btn.style.opacity = '0.85';
 
       try {
-        const res = await fetch('/api/webhook', {
+        const res = await fetch('/api/master-webhook', {
           method: 'POST',
           headers: { 
             'Content-Type': 'application/json',
@@ -310,19 +310,27 @@
           },
           body: JSON.stringify({
             event: 'portal_button_activate',
-            action: 'route_intent',
+            action: 'health_check',
             intent: 'ativacao_direta_portal',
             timestamp: new Date().toISOString()
           })
         });
         
+        if (!res.ok) {
+          throw new Error(`Falha na resposta do servidor (${res.status})`);
+        }
+
         isActivated = true;
         btn.classList.add('activated');
         btnText.textContent = 'ATIVADO';
       } catch (err) {
-        isActivated = true;
-        btn.classList.add('activated');
-        btnText.textContent = 'ATIVADO';
+        console.error('Falha de ativação:', err);
+        isActivated = false;
+        btn.classList.remove('activated');
+        btnText.textContent = 'ERRO (TENTAR DE NOVO)';
+        setTimeout(() => {
+          if (!isActivated) btnText.textContent = 'ATIVAR';
+        }, 3500);
       } finally {
         btn.disabled = false;
         btn.style.opacity = '1';
