@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import masterHandler from './master-webhook.js';
 import { enforceHobbyShield } from '../src/hobby-shield.js';
-import { getPortalHtml } from './portal-template.js';
+import { getPortalHtml } from '../src/portal-template.js';
 
 let cachedHtml = null;
 

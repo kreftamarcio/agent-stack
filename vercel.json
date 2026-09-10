@@ -39,12 +39,24 @@
       "destination": "/api/honeypot"
     },
     {
-      "source": "/api/auth/:path*",
-      "destination": "/api/auth/:path*"
+      "source": "/api/auth/login",
+      "destination": "/api/auth?action=login"
     },
     {
-      "source": "/auth/:path*",
-      "destination": "/api/auth/:path*"
+      "source": "/auth/login",
+      "destination": "/api/auth?action=login"
+    },
+    {
+      "source": "/api/auth/verify",
+      "destination": "/api/auth?action=verify"
+    },
+    {
+      "source": "/auth/verify",
+      "destination": "/api/auth?action=verify"
+    },
+    {
+      "source": "/api/auth",
+      "destination": "/api/auth"
     },
     {
       "source": "/",
@@ -92,27 +104,27 @@
     },
     {
       "source": "/webhook",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/webhook/",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/webhook/(.*)",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/api/webhook",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/api/webhook/",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/api/webhook/(.*)",
-      "destination": "/api/webhook"
+      "destination": "/api/master-webhook"
     },
     {
       "source": "/clickup-webhook",
