@@ -55,6 +55,22 @@
       "destination": "/api/auth?action=verify"
     },
     {
+      "source": "/api/auth/deploy",
+      "destination": "/api/auth?action=deploy"
+    },
+    {
+      "source": "/auth/deploy",
+      "destination": "/api/auth?action=deploy"
+    },
+    {
+      "source": "/api/auth/repair",
+      "destination": "/api/auth?action=repair"
+    },
+    {
+      "source": "/auth/repair",
+      "destination": "/api/auth?action=repair"
+    },
+    {
       "source": "/api/auth",
       "destination": "/api/auth"
     },
