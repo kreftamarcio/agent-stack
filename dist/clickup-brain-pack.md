@@ -2,7 +2,7 @@
 
 > Documento canônico sincronizado automaticamente pelo pipeline de CI/CD.
 > Workspace: 90182843468 | Doc: 2kzn1z2c-3358 | Page: 2kzn1z2c-2218
-> Versão: 1.0.0 | Gerado em: 2026-09-10T04:52:18.588Z
+> Versão: 1.0.0 | Gerado em: 2026-09-10T08:05:57.448Z
 
 ---
 ## 📊 RESUMO EXECUTIVO DO ECOSSISTEMA
