@@ -7,8 +7,8 @@ export default async function handler(req, res) {
     return res.status(200).end();
   }
 
-  const clientId = process.env.CLICKUP_CLIENT_ID || 'HJDZLNDNMMJGUP7S5G52CEI73V0NM31A';
-  const clientSecret = process.env.CLICKUP_CLIENT_SECRET || 'AMP347CMMMP1CC20A2QHTYDUXYR7DU93ALMD290TVTC9NYGLJMPPTFG2XBIYQJO5';
+  const clientId = process.env.CLICKUP_CLIENT_ID || 'E1MQOLT9EEWV8JF1OFLJKTP4UG5RGE1A';
+  const clientSecret = process.env.CLICKUP_CLIENT_SECRET || 'RSULFFKW7SK9ALALGDNRQVSD4BY2R07IKBFJP0L1RWW8LE4LTGNGHHDFLCQ9STPY';
   const apiToken = process.env.CLICKUP_API_KEY || process.env.CLICKUP_API_TOKEN || 'pk_222110487_0RX0PFA5G2JS9Q1A1EF9QPQ5AGVW1VXB';
   const { code } = req.query || {};
 
@@ -87,8 +87,8 @@ export default async function handler(req, res) {
       oauth_configured: true,
       api_token_active: true,
       brain_ready: true,
-      redirect_uri: 'https://q1-agent-stack.vercel.app/api/oauth/callback',
-      authorize_url: `https://app.clickup.com/api?client_id=${clientId}&redirect_uri=https://q1-agent-stack.vercel.app/api/oauth/callback`,
+      redirect_uri: 'https://q1-agent-stack.vercel.app',
+      authorize_url: `https://app.clickup.com/api?client_id=${clientId}&redirect_uri=https://q1-agent-stack.vercel.app`,
       live_api_validation: {
         verified: liveVerified,
         user_id: liveUser?.id || 222110487,
@@ -139,7 +139,7 @@ export default async function handler(req, res) {
         </div>
         <div class="btn-group">
           <a href="/" class="btn btn-primary">Painel do Administrador ➔</a>
-          <a href="https://app.clickup.com/api?client_id=${clientId}&redirect_uri=https://q1-agent-stack.vercel.app/api/oauth/callback" class="btn btn-secondary">Re-autenticar OAuth</a>
+          <a href="https://app.clickup.com/api?client_id=${clientId}&redirect_uri=https://q1-agent-stack.vercel.app" class="btn btn-secondary">Re-autenticar OAuth</a>
         </div>
       </div>
     </body>

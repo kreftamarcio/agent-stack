@@ -26,7 +26,7 @@ export default async function handler(req, res) {
       description: 'Acesso direto e de alta velocidade ao App Skills e ao catálogo canônico de 4.920 habilidades',
       app: {
         name: 'Skills',
-        client_id: 'HJDZLNDNMMJGUP7S5G52CEI73V0NM31A',
+        client_id: 'E1MQOLT9EEWV8JF1OFLJKTP4UG5RGE1A',
         workspace_id: '90182843468',
         workspace_name: 'Q1 Digital',
         backend_url: 'https://q1-agent-stack.vercel.app'

@@ -138,7 +138,7 @@ export default async function handler(req, res) {
         workspace_id: '90182843468',
         workspace_name: 'Q1 Digital',
         app_name: 'skills',
-        client_id: 'HJDZLNDNMMJGUP7S5G52CEI73V0NM31A',
+        client_id: 'E1MQOLT9EEWV8JF1OFLJKTP4UG5RGE1A',
         brain_ready: true,
         webhooks_active: [
           'cf0ebfc8-d71c-4cff-a0f4-71afc9334afc',
