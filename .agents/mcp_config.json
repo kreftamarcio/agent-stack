@@ -13,6 +13,16 @@
     },
     "hyperagent": {
       "serverUrl": "https://hyperagent.com/api/mcp"
+    },
+    "firecrawl": {
+      "serverUrl": "https://mcp.firecrawl.dev/v2/mcp-oauth",
+      "headers": {
+        "Authorization": "Bearer fc-137090d12c1947a8a6037d39ceffa93e",
+        "Accept": "application/json, text/event-stream"
+      },
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-137090d12c1947a8a6037d39ceffa93e"
+      }
     }
   }
 }
