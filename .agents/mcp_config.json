@@ -23,6 +23,25 @@
       "env": {
         "FIRECRAWL_API_KEY": "fc-137090d12c1947a8a6037d39ceffa93e"
       }
+    },
+    "firecrawl-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-137090d12c1947a8a6037d39ceffa93e"
+      }
+    },
+    "tavily": {
+      "serverUrl": "https://mcp.tavily.com/mcp/?tavilyApiKey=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",
+      "headers": {
+        "Accept": "application/json, text/event-stream"
+      },
+      "env": {
+        "TAVILY_API_KEY": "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"
+      }
     }
   }
 }
