@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Security & Compliance"
 ---
 
 # Firecrawl Lead Gen
@@ -71,9 +70,3 @@ output: [json/csv/markdown]
 - Note masked, unavailable, or paywalled fields.
 - Deduplicate leads.
 - Do not bypass CAPTCHAs or access controls.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-lead-gen** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

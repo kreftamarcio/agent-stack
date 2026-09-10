@@ -1,14 +1,7 @@
 ---
 name: harness-engineering
 description: "This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, PR preparation, and human approval boundaries."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and editable surfaces, durable logs, novelty gates, pruning, rollback, pr preparation, and human approval boundaries**
-- **Tarefas relacionadas a harness engineering no ecossistema de agentes**
-- **Aplicação prática de harness engineering sob arquitetura de ia**
 
 # Harness Engineering
 

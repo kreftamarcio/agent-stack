@@ -1,14 +1,7 @@
 ---
 name: latent-briefing
 description: "This skill should be used when the user asks to \"share memory between agents\", \"KV cache compaction for multi-agent\", \"orchestrator worker context\", \"latent briefing\", \"reduce worker tokens\", \"cross-agent memory without summarization\", or discusses Attention Matching compaction, recursive language models with workers, or token explosion in hierarchical agents."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used when the user asks to \"share memory between agents\", \"kv cache compaction for multi-agent\", \"orchestrator worker context\", \"latent briefing\", \"reduce worker tokens\", \"cross-agent memory without summarization\", or discusses attention matching compaction, recursive language models with workers, or token explosion in hierarchical agents**
-- **Tarefas relacionadas a latent briefing no ecossistema de agentes**
-- **Aplicação prática de latent briefing sob arquitetura de ia**
 
 # Latent Briefing and KV Cache Memory Sharing
 

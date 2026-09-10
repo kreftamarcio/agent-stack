@@ -1,7 +1,6 @@
 ---
 name: cloudflare-email-service
 description: Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.
-category: "Product, Growth & Communication"
 ---
 
 # Cloudflare Email Service
@@ -72,9 +71,3 @@ Read the reference that matches your situation. You don't need all of them.
 - **[references/routing.md](references/routing.md)** — Inbound `email()` handler, forwarding, replying, parsing. For receiving emails.
 - **[references/cli-and-mcp.md](references/cli-and-mcp.md)** — Domain setup, wrangler commands, MCP tools. For first-time setup.
 - **[references/deliverability.md](references/deliverability.md)** — SPF/DKIM/DMARC, bounces, suppressions, best practices.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloudflare-email-service** (context).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Cloudflare.
-- Consulta a padrões canônicos de implementação e boas práticas.

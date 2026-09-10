@@ -1,0 +1,57 @@
+# 🌐 Q1 Agent Stack — Deep API Skills Scraper Report
+
+> **Data:** 2026-09-10T08:44:13.445Z
+> **APIs Utilizadas:** Firecrawl v2 API & Tavily Advanced Search API
+> **Repositórios Escaneados:** trailofbits/skills, openai/skills, firecrawl/skills, cloudflare/skills, microsoft/skills, muratcankoylan/Agent-Skills-for-Context-Engineering, vercel-labs/skills, neondatabase/skills, resend/resend-skills
+> **Total de Skills Auditadas:** 43
+> **Total Aprovadas:** 43
+> **Novas Ingeridas:** 8
+> **Tamanho Total do Catálogo:** 4930
+
+## 🏆 Top Skills Mundiais Extraídas e Ingeridas
+
+| ID | Nome | Repositório | Domínio | Score | Palavras | Status |
+|---|---|---|---|:---:|:---:|---|
+| `audit-context-building` | Audit Context Building | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/audit-context-building/skills/audit-context-building/SKILL.md) | `security` | **7/8** | 579 | `structurally_verified` |
+| `semgrep-rule-creator` | Semgrep Rule Creator | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md) | `security` | **8/8** | 874 | `structurally_verified` |
+| `differential-review` | Differential Review | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/differential-review/skills/differential-review/SKILL.md) | `security` | **7/8** | 1004 | `structurally_verified` |
+| `variant-analysis` | Variant Analysis | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/variant-analysis/skills/variant-analysis/SKILL.md) | `security` | **7/8** | 479 | `structurally_verified` |
+| `fp-check` | False Positive Verification (FP-Check) | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/fp-check/skills/fp-check/SKILL.md) | `quality` | **7/8** | 883 | `structurally_verified` |
+| `sharp-edges` | Sharp Edges API Footgun Detector | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/sharp-edges/skills/sharp-edges/SKILL.md) | `security` | **7/8** | 1473 | `structurally_verified` |
+| `supply-chain-risk-auditor` | Supply Chain Risk Auditor | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md) | `security` | **8/8** | 995 | `structurally_verified` |
+| `mutation-testing` | Mutation Testing Campaign Manager | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/mutation-testing/skills/mutation-testing/SKILL.md) | `quality` | **7/8** | 350 | `structurally_verified` |
+| `property-based-testing` | Property-Based Testing Architecture | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md) | `quality` | **5/8** | 522 | `draft` |
+| `spec-to-code-compliance` | Spec-To-Code Compliance Verifier | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md) | `quality` | **7/8** | 1118 | `structurally_verified` |
+| `zeroize-audit` | Zeroize Memory Secret Audit | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/zeroize-audit/skills/zeroize-audit/SKILL.md) | `security` | **8/8** | 3157 | `structurally_verified` |
+| `second-opinion` | Second Opinion Multi-LLM Review | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/second-opinion/skills/second-opinion/SKILL.md) | `quality` | **8/8** | 1521 | `structurally_verified` |
+| `code-improver` | Autonomous Code Improver | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/code-improver/skills/code-improver/SKILL.md) | `quality` | **7/8** | 1011 | `structurally_verified` |
+| `vulnerability-triage-brocards` | Vulnerability Triage Brocards | [trailofbits/skills](https://raw.githubusercontent.com/trailofbits/skills/main/plugins/vulnerability-triage-brocards/skills/vulnerability-triage-brocards/SKILL.md) | `security` | **8/8** | 1189 | `structurally_verified` |
+| `security-threat-model` | OpenAI Security Threat Modeling (STRIDE) | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/security-threat-model/SKILL.md) | `security` | **5/8** | 702 | `draft` |
+| `security-best-practices` | OpenAI Security Best Practices | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/security-best-practices/SKILL.md) | `security` | **6/8** | 1378 | `structurally_verified` |
+| `security-ownership-map` | OpenAI Security Ownership Mapping | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/security-ownership-map/SKILL.md) | `security` | **6/8** | 858 | `structurally_verified` |
+| `gh-fix-ci` | OpenAI GitHub Actions CI Failure Diagnosis | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/gh-fix-ci/SKILL.md) | `quality` | **6/8** | 468 | `structurally_verified` |
+| `notion-knowledge-capture` | OpenAI Notion Knowledge Capture | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/notion-knowledge-capture/SKILL.md) | `context` | **6/8** | 409 | `structurally_verified` |
+| `develop-web-game` | OpenAI Web Game Development & Playwright Stepping | [openai/skills](https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/creative-design/develop-web-game/SKILL.md) | `quality` | **6/8** | 1239 | `structurally_verified` |
+| `linear` | OpenAI Linear Workflow Automation | [openai/skills](https://raw.githubusercontent.com/openai/skills/main/skills/.curated/linear/SKILL.md) | `integration` | **6/8** | 666 | `structurally_verified` |
+| `firecrawl-build` | Firecrawl Build Application Integration | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/build/firecrawl-build/SKILL.md) | `integration` | **6/8** | 820 | `structurally_verified` |
+| `firecrawl-build-scrape` | Firecrawl Build Scrape API | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/build/firecrawl-build-scrape/SKILL.md) | `integration` | **6/8** | 333 | `structurally_verified` |
+| `firecrawl-build-search` | Firecrawl Build Search API | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/build/firecrawl-build-search/SKILL.md) | `integration` | **5/8** | 384 | `draft` |
+| `firecrawl-build-interact` | Firecrawl Build Interact API | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/build/firecrawl-build-interact/SKILL.md) | `integration` | **5/8** | 235 | `draft` |
+| `firecrawl-build-onboarding` | Firecrawl SDK Onboarding | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/build/firecrawl-build-onboarding/SKILL.md) | `integration` | **6/8** | 460 | `structurally_verified` |
+| `firecrawl-deep-research` | Firecrawl Deep Research & Analysis | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/workflows/firecrawl-deep-research/SKILL.md) | `rag` | **6/8** | 634 | `structurally_verified` |
+| `firecrawl-lead-gen` | Firecrawl Autonomous Lead Generation | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/workflows/firecrawl-lead-gen/SKILL.md) | `automation` | **4/8** | 202 | `draft` |
+| `firecrawl-seo-audit` | Firecrawl Technical SEO Audit | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/workflows/firecrawl-seo-audit/SKILL.md) | `quality` | **4/8** | 283 | `draft` |
+| `firecrawl-competitive-intel` | Firecrawl Competitive Intelligence | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/workflows/firecrawl-competitive-intel/SKILL.md) | `automation` | **4/8** | 245 | `draft` |
+| `firecrawl-research-index` | Firecrawl Research Papers Index | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/core/firecrawl-research-index/SKILL.md) | `rag` | **6/8** | 1294 | `structurally_verified` |
+| `firecrawl-developer-index` | Firecrawl Developer Documentation Index | [firecrawl/skills](https://raw.githubusercontent.com/firecrawl/skills/main/skills/core/firecrawl-developer-index/SKILL.md) | `rag` | **6/8** | 1151 | `structurally_verified` |
+| `agents-sdk` | Cloudflare Agents SDK | [cloudflare/skills](https://raw.githubusercontent.com/cloudflare/skills/main/skills/agents-sdk/SKILL.md) | `agents` | **6/8** | 1138 | `structurally_verified` |
+| `durable-objects` | Cloudflare Durable Objects & WebSockets | [cloudflare/skills](https://raw.githubusercontent.com/cloudflare/skills/main/skills/durable-objects/SKILL.md) | `distributed` | **7/8** | 658 | `structurally_verified` |
+| `cloudflare-email-service` | Cloudflare Transactional Email & Routing | [cloudflare/skills](https://raw.githubusercontent.com/cloudflare/skills/main/skills/cloudflare-email-service/SKILL.md) | `integration` | **6/8** | 884 | `structurally_verified` |
+| `long-horizon-prompting` | Long-Horizon Prompting & Task Decomposition | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/long-horizon-prompting/SKILL.md) | `context` | **5/8** | 3407 | `draft` |
+| `memory-systems` | Hierarchical Memory Systems for Agents | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/memory-systems/SKILL.md) | `context` | **6/8** | 2152 | `structurally_verified` |
+| `context-compression` | Lossless & Lossy Context Compression | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/context-compression/SKILL.md) | `context` | **7/8** | 2453 | `structurally_verified` |
+| `latent-briefing` | Latent Briefing Context Anchoring | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/latent-briefing/SKILL.md) | `context` | **6/8** | 1746 | `structurally_verified` |
+| `harness-engineering` | Harness Engineering for Agent Sandboxes | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/harness-engineering/SKILL.md) | `quality` | **6/8** | 1606 | `structurally_verified` |
+| `self-improvement-loops` | Autonomous Self-Improvement Loops (Reflexion) | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/self-improvement-loops/SKILL.md) | `agents` | **6/8** | 2990 | `structurally_verified` |
+| `bdi-mental-states` | Belief-Desire-Intention (BDI) Mental State Modeling | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/bdi-mental-states/SKILL.md) | `agents` | **6/8** | 2166 | `structurally_verified` |
+| `resend` | Resend Transactional Email & Webhooks | [resend/resend-skills](https://raw.githubusercontent.com/resend/resend-skills/main/skills/resend/SKILL.md) | `integration` | **5/8** | 1593 | `draft` |

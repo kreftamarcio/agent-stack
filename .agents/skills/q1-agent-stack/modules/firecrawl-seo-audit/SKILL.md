@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Product, Growth & Communication"
 ---
 
 # Firecrawl SEO Audit
@@ -78,9 +77,3 @@ output: [markdown/json]
 - Make recommendations specific, not generic.
 - Show the page or source behind each issue.
 - Distinguish technical findings from content strategy guesses.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-seo-audit** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

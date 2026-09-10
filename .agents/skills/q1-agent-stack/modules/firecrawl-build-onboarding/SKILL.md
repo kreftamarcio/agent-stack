@@ -18,7 +18,6 @@ references:
   - references/auth-flow.md
   - references/sdk-installation.md
   - references/project-setup.md
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build Onboarding
@@ -101,9 +100,3 @@ Once the key is present:
 6. run a smoke test that proves one real Firecrawl request succeeds
 7. use the endpoint-specific skills in this repo for implementation guidance
 8. if you also need live web tooling during the current task, the CLI skills are already installed — use `firecrawl/cli`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-build-onboarding** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

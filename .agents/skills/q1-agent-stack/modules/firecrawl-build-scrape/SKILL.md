@@ -16,7 +16,6 @@ inputs:
     required: false
 references:
   - references/freshness-and-liveness.md
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build Scrape
@@ -76,9 +75,3 @@ Read the source-of-truth page for your project language before writing integrati
 - [firecrawl-build](../firecrawl-build/SKILL.md)
 - [firecrawl-build-search](../firecrawl-build-search/SKILL.md)
 - [firecrawl-build-interact](../firecrawl-build-interact/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-build-scrape** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

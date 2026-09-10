@@ -3,7 +3,6 @@ name: linear
 description: Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.
 metadata:
   short-description: Manage Linear issues in Codex
-category: "Coding, DevOps & Infra"
 ---
 
 # Linear
@@ -86,9 +85,3 @@ Documentation & Collaboration: `list_documents`, `get_document`, `search_documen
 - Tool Calling Errors: Confirm the model supports multiple tool calls, provide all required fields, and split complex requests.
 - Missing Data: Refresh token, verify workspace access, check for archived projects, and confirm correct team selection.
 - Performance: Remember Linear API rate limits; batch bulk operations, use specific filters, or cache frequent queries.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **linear** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

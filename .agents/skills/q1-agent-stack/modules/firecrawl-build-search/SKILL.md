@@ -14,7 +14,6 @@ inputs:
   - name: FIRECRAWL_API_URL
     description: Optional base URL for self-hosted Firecrawl deployments.
     required: false
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build Search
@@ -75,9 +74,3 @@ Read the source-of-truth page for your project language before writing integrati
 - [firecrawl-build-interact](../firecrawl-build-interact/SKILL.md)
 - [firecrawl-research-index](../firecrawl-research-index/SKILL.md)
 - [firecrawl-developer-index](../firecrawl-developer-index/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-build-search** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
