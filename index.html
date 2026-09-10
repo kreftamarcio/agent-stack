@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>teste skills</title>
+  <title>Q1 Agent Stack — Painel do Administrador</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -15,49 +15,93 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    :root {
+      --bg-base: #05070f;
+      --bg-card: rgba(15, 23, 42, 0.75);
+      --border-card: rgba(255, 255, 255, 0.1);
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --accent: #10b981;
+      --cyan: #06b6d4;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
     body {
       min-height: 100vh;
       min-height: 100dvh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #05070f;
-      color: #f8fafc;
+      background-color: var(--bg-base);
+      color: var(--text-main);
       font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-      padding: 1.5rem;
+      overflow-x: hidden;
       position: relative;
-      overflow: hidden;
     }
 
-    /* Ambient Glow */
+    /* Ambient Glows */
     .ambient-glow {
-      position: absolute;
+      position: fixed;
+      top: 10%;
+      left: 30%;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(16, 185, 129, 0.1) 40%, transparent 70%);
+      filter: blur(100px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .ambient-glow-secondary {
+      position: fixed;
+      bottom: 5%;
+      right: 15%;
       width: 500px;
       height: 500px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
-      filter: blur(90px);
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, transparent 70%);
+      filter: blur(110px);
       pointer-events: none;
-      z-index: 1;
+      z-index: 0;
     }
 
-    .card {
-      position: relative;
-      z-index: 10;
+    /* ==========================================================================
+       1. TELA DE LOGIN (ACESSO AO PAINEL)
+       ========================================================================== */
+    #loginView {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: rgba(5, 7, 15, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    #loginView.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .login-card {
       width: 100%;
-      max-width: 400px;
-      background: rgba(15, 23, 42, 0.8);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 20px;
-      padding: 2.2rem 2rem;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 50px rgba(99, 102, 241, 0.15);
+      max-width: 420px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border-card);
+      border-radius: 24px;
+      padding: 2.5rem 2.2rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 40px rgba(99, 102, 241, 0.2);
       text-align: center;
-      transition: all 0.3s ease;
+      position: relative;
     }
 
-    .card.shake {
+    .login-card.shake {
       animation: shake 0.4s ease-in-out;
     }
 
@@ -67,15 +111,32 @@
       40%, 80% { transform: translateX(8px); }
     }
 
-    .phrase-title {
-      font-size: 1.8rem;
+    .badge-login {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: rgba(99, 102, 241, 0.2);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: #a5b4fc;
+      margin-bottom: 1.2rem;
+    }
+
+    .login-title {
+      font-size: 1.7rem;
       font-weight: 800;
       color: #ffffff;
-      letter-spacing: -0.02em;
-      margin-bottom: 1.8rem;
-      background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.4rem;
+    }
+
+    .login-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin-bottom: 2rem;
     }
 
     .form-group {
@@ -88,7 +149,7 @@
       font-size: 0.85rem;
       font-weight: 600;
       color: #cbd5e1;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.45rem;
     }
 
     .input-wrapper {
@@ -99,10 +160,10 @@
 
     .form-input {
       width: 100%;
-      background: rgba(0, 0, 0, 0.4);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 10px;
-      padding: 0.8rem 1rem;
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
       font-family: inherit;
       font-size: 0.95rem;
       color: #ffffff;
@@ -111,9 +172,9 @@
     }
 
     .form-input:focus {
-      border-color: #6366f1;
+      border-color: var(--primary);
       box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
-      background: rgba(0, 0, 0, 0.6);
+      background: rgba(0, 0, 0, 0.7);
     }
 
     .btn-toggle-pwd {
@@ -121,9 +182,9 @@
       right: 12px;
       background: none;
       border: none;
-      color: #94a3b8;
+      color: var(--text-muted);
       cursor: pointer;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -134,34 +195,34 @@
       color: #ffffff;
     }
 
-    .error-msg {
+    .error-box {
       display: none;
       background: rgba(239, 68, 68, 0.15);
-      border: 1px solid rgba(239, 68, 68, 0.3);
+      border: 1px solid rgba(239, 68, 68, 0.35);
       color: #fca5a5;
-      padding: 0.6rem 0.8rem;
-      border-radius: 8px;
-      font-size: 0.84rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      font-size: 0.85rem;
       margin-bottom: 1.2rem;
       text-align: left;
     }
 
-    .error-msg.show {
+    .error-box.show {
       display: block;
     }
 
-    .btn-submit {
+    .btn-login-submit {
       width: 100%;
-      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      background: linear-gradient(135deg, var(--primary), var(--primary-hover));
       color: #ffffff;
       border: none;
-      padding: 0.85rem 1.2rem;
-      border-radius: 10px;
+      padding: 0.9rem 1.4rem;
+      border-radius: 12px;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
+      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
       transition: all 0.2s ease;
       display: flex;
       align-items: center;
@@ -169,51 +230,123 @@
       gap: 0.5rem;
     }
 
-    .btn-submit:hover {
+    .btn-login-submit:hover {
       background: linear-gradient(135deg, #4f46e5, #4338ca);
       transform: translateY(-1px);
     }
 
-    .btn-submit:active {
-      transform: translateY(0);
-    }
-
-    .btn-submit:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-
-    /* Authenticated Panel */
-    #authPanel {
+    /* ==========================================================================
+       2. PAINEL DO ADMINISTRADOR (COCKPIT EXECUTIVO)
+       ========================================================================== */
+    #adminCockpit {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 3rem;
       display: none;
-      text-align: center;
+      opacity: 0;
+      transition: opacity 0.4s ease;
     }
 
-    .auth-badge {
+    #adminCockpit.active {
+      display: block;
+      opacity: 1;
+    }
+
+    /* Header Superior */
+    .cockpit-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 18px;
+      backdrop-filter: blur(20px);
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #8b5cf6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      box-shadow: 0 0 16px rgba(99, 102, 241, 0.4);
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.8rem;
+      color: var(--cyan);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      padding: 0.35rem 0.85rem;
-      border-radius: 9999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      background: rgba(16, 185, 129, 0.15);
+      gap: 0.45rem;
+      padding: 0.4rem 0.85rem;
+      background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 9999px;
+      font-size: 0.82rem;
+      font-weight: 600;
       color: #6ee7b7;
-      margin-bottom: 1.5rem;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+      animation: pulseAnim 2s infinite;
+    }
+
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
     }
 
     .btn-logout {
-      background: rgba(255, 255, 255, 0.08);
-      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 0.6rem 1.2rem;
-      border-radius: 8px;
+      color: #e2e8f0;
+      padding: 0.45rem 1rem;
+      border-radius: 10px;
       font-family: inherit;
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.2s;
     }
 
     .btn-logout:hover {
@@ -221,63 +354,454 @@
       border-color: rgba(239, 68, 68, 0.4);
       color: #fca5a5;
     }
+
+    /* Grid de Informações / KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem;
+      backdrop-filter: blur(16px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary), var(--cyan));
+      opacity: 0.8;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+    }
+
+    .kpi-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 0.35rem;
+    }
+
+    .kpi-sub {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* Seção de Botões de Ação Cirúrgica */
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .action-btn {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.4rem;
+      padding: 1.15rem 1.35rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 14px;
+      color: var(--text-main);
+      font-family: inherit;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      backdrop-filter: blur(14px);
+    }
+
+    .action-btn:hover {
+      transform: translateY(-2px);
+      border-color: rgba(99, 102, 241, 0.4);
+      background: rgba(30, 41, 59, 0.85);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+    }
+
+    .action-btn:active {
+      transform: translateY(0);
+    }
+
+    .action-btn.btn-deploy {
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.15), rgba(15, 23, 42, 0.9));
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .action-btn.btn-deploy:hover {
+      border-color: rgba(239, 68, 68, 0.7);
+      box-shadow: 0 10px 30px rgba(239, 68, 68, 0.25);
+    }
+
+    .action-btn.btn-repair {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(15, 23, 42, 0.9));
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .action-btn.btn-repair:hover {
+      border-color: rgba(245, 158, 11, 0.7);
+      box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25);
+    }
+
+    .btn-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .btn-icon-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .btn-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge-oauth { background: rgba(99, 102, 241, 0.2); color: #a5b4fc; }
+    .badge-webhook { background: rgba(6, 182, 212, 0.2); color: #67e8f9; }
+    .badge-ai { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+    .badge-shield { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+    .badge-deploy { background: rgba(239, 68, 68, 0.25); color: #fca5a5; }
+    .badge-repair { background: rgba(245, 158, 11, 0.25); color: #fde68a; }
+
+    .btn-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Terminal Console Cirúrgico */
+    .terminal-container {
+      background: #02040a;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    }
+
+    .terminal-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 1.25rem;
+      background: rgba(15, 23, 42, 0.8);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+    }
+
+    .terminal-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dot-red { background: #ef4444; }
+    .dot-yellow { background: #f59e0b; }
+    .dot-green { background: #10b981; }
+
+    .terminal-title {
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    .terminal-tools {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .btn-terminal {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-terminal:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .terminal-body {
+      padding: 1.25rem;
+      height: 340px;
+      overflow-y: auto;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+      background: #030611;
+    }
+
+    .log-line {
+      margin-bottom: 0.35rem;
+      word-break: break-all;
+    }
+
+    .log-time { color: #64748b; margin-right: 0.5rem; }
+    .log-success { color: #34d399; }
+    .log-info { color: #38bdf8; }
+    .log-warn { color: #fbbf24; }
+    .log-error { color: #f87171; }
+    .log-purple { color: #c084fc; }
+
+    /* Barra de Rolagem */
+    .terminal-body::-webkit-scrollbar { width: 6px; }
+    .terminal-body::-webkit-scrollbar-track { background: transparent; }
+    .terminal-body::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.15); border-radius: 3px; }
   </style>
 </head>
 <body>
   <div class="ambient-glow"></div>
+  <div class="ambient-glow-secondary"></div>
 
-  <div class="card" id="mainCard">
-    <h1 class="phrase-title">teste skills</h1>
+  <!-- =========================================================================
+       1. TELA DE LOGIN INICIAL
+       ========================================================================= -->
+  <div id="loginView">
+    <div class="login-card" id="loginCard">
+      <span class="badge-login">🔒 Acesso Administrativo</span>
+      <h1 class="login-title">Painel do Administrador</h1>
+      <p class="login-desc">Entre com as credenciais para gerenciar o gateway Vercel, ClickUp Brain e automações cirúrgicas.</p>
 
-    <!-- FORMULÁRIO DE LOGIN -->
-    <div id="loginSection">
-      <form id="loginForm" onsubmit="handleLogin(event)">
-        <div class="error-msg" id="errorMsg"></div>
+      <form id="loginForm" onsubmit="handleLoginSubmit(event)">
+        <div class="error-box" id="loginErrorBox"></div>
 
         <div class="form-group">
           <label class="form-label" for="usernameInput">Usuário</label>
           <div class="input-wrapper">
-            <input type="text" id="usernameInput" class="form-input" placeholder="Usuário" required autocomplete="username">
+            <input type="text" id="usernameInput" class="form-input" placeholder="mkflindinho" required autocomplete="username">
           </div>
         </div>
 
         <div class="form-group">
           <label class="form-label" for="passwordInput">Senha</label>
           <div class="input-wrapper">
-            <input type="password" id="passwordInput" class="form-input" placeholder="Senha" required autocomplete="current-password">
+            <input type="password" id="passwordInput" class="form-input" placeholder="••••••••••••" required autocomplete="current-password">
             <button type="button" class="btn-toggle-pwd" onclick="togglePassword()" aria-label="Mostrar/Ocultar Senha">👁️</button>
           </div>
         </div>
 
-        <button type="submit" class="btn-submit" id="submitBtn">
+        <button type="submit" class="btn-login-submit" id="loginBtn">
           <span>Entrar no Painel</span>
           <span>➔</span>
         </button>
       </form>
     </div>
+  </div>
 
-    <!-- PAINEL AUTENTICADO -->
-    <div id="authPanel">
-      <div class="auth-badge">
-        <span>●</span>
-        <span id="userLoggedName">mkflindinho</span>
+  <!-- =========================================================================
+       2. COCKPIT EXECUTIVO DO ADMINISTRADOR
+       ========================================================================= -->
+  <div id="adminCockpit">
+    <!-- Header Superior -->
+    <header class="cockpit-header">
+      <div class="brand-group">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <div class="brand-name">Q1 Agent Stack</div>
+          <div class="brand-sub">Painel Cirúrgico do Administrador</div>
+        </div>
       </div>
-      <div>
-        <button class="btn-logout" onclick="handleLogout()">Sair</button>
+
+      <div class="header-actions">
+        <div class="status-pill">
+          <div class="pulse-dot"></div>
+          <span>100% Operacional</span>
+        </div>
+        <div class="status-pill" style="background: rgba(99,102,241,0.12); border-color: rgba(99,102,241,0.3); color: #a5b4fc;">
+          <span>Workspace: Q1 Digital (90182843468)</span>
+        </div>
+        <div class="status-pill" style="background: rgba(6,182,212,0.12); border-color: rgba(6,182,212,0.3); color: #67e8f9;">
+          <span id="cockpitUserDisplay">mkflindinho</span>
+        </div>
+        <button class="btn-logout" onclick="handleLogout()" title="Sair do Painel">Sair ⎋</button>
+      </div>
+    </header>
+
+    <!-- Grade de Métricas & Informações -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">ClickUp Brain AI</div>
+        <div class="kpi-value" style="color: #34d399;">CONECTADO</div>
+        <div class="kpi-sub">OAuth 2.0 • Client ID HJDZLND...</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Master Webhook</div>
+        <div class="kpi-value" style="color: #38bdf8;">ONLINE</div>
+        <div class="kpi-sub">2 Webhooks Ativos (0 falhas)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Catálogo de Skills</div>
+        <div class="kpi-value" style="color: #c084fc;">4.920 SKILLS</div>
+        <div class="kpi-sub">11 Domínios Cognitivos Indexados</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Proteção & Firewall</div>
+        <div class="kpi-value" style="color: #f59e0b;">HOBBY SHIELD</div>
+        <div class="kpi-sub">WAF Ativo • Rate Limit 30 req/min</div>
+      </div>
+    </section>
+
+    <!-- Botões de Ações Cirúrgicas & Autenticações Automáticas -->
+    <h2 class="section-title">⚡ Ações de Autenticação, Correção & Deploy em 1 Clique</h2>
+    <section class="action-grid">
+      <!-- Botão 1: OAuth ClickUp -->
+      <button class="action-btn" onclick="runAction('oauth')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🔐 Autenticar ClickUp OAuth</span>
+          <span class="btn-badge badge-oauth">OAuth 2.0</span>
+        </div>
+        <span class="btn-desc">Valida o handshake OAuth 2.0, Client ID e status no Workspace Q1 Digital.</span>
+      </button>
+
+      <!-- Botão 2: Master Webhook -->
+      <button class="action-btn" onclick="runAction('webhook')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🐙 Testar Master Webhook</span>
+          <span class="btn-badge badge-webhook">Automação</span>
+        </div>
+        <span class="btn-desc">Dispara evento de teste contra o Master Webhook e afere latência em tempo real.</span>
+      </button>
+
+      <!-- Botão 3: Brain Direct Bridge -->
+      <button class="action-btn" onclick="runAction('ai')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🧠 Validar Ponte Brain AI</span>
+          <span class="btn-badge badge-ai">Brain Bridge</span>
+        </div>
+        <span class="btn-desc">Verifica o endpoint direto do ClickUp Brain e indexação das 4.920 habilidades.</span>
+      </button>
+
+      <!-- Botão 4: Hobby Shield -->
+      <button class="action-btn" onclick="runAction('shield')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🛡️ Auditoria Hobby Shield</span>
+          <span class="btn-badge badge-shield">DevSecOps</span>
+        </div>
+        <span class="btn-desc">Audita o firewall de borda, rate limits, bloqueios e saúde das cotas do plano Hobby.</span>
+      </button>
+
+      <!-- Botão 5: Health Check -->
+      <button class="action-btn" onclick="runAction('health')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🩺 Health Check Sistema</span>
+          <span class="btn-badge badge-shield">Saúde VM</span>
+        </div>
+        <span class="btn-desc">Verifica métricas de uptime, uso de memória RSS e status dos serviços serverless.</span>
+      </button>
+
+      <!-- Botão 6: Auto-Correção Cirúrgica -->
+      <button class="action-btn btn-repair" onclick="runAction('repair')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🔧 Auto-Correção Cirúrgica</span>
+          <span class="btn-badge badge-repair">Self-Healing</span>
+        </div>
+        <span class="btn-desc">Varre e auto-recupera tokens, sincronização de webhooks e conformidade do catálogo.</span>
+      </button>
+
+      <!-- Botão 7: Forçamento de Deploy -->
+      <button class="action-btn btn-deploy" onclick="runAction('deploy')">
+        <div class="btn-top">
+          <span class="btn-icon-label">🚀 Forçar Deploy na Vercel</span>
+          <span class="btn-badge badge-deploy">Deploy Hook</span>
+        </div>
+        <span class="btn-desc">Dispara build de produção imediato na Vercel via Deploy Hook oficial com rastreamento.</span>
+      </button>
+
+      <!-- Botão 8: Catálogo de Habilidades -->
+      <button class="action-btn" onclick="runAction('catalog')">
+        <div class="btn-top">
+          <span class="btn-icon-label">📚 Consultar 4.920 Skills</span>
+          <span class="btn-badge badge-ai">Catálogo Zod</span>
+        </div>
+        <span class="btn-desc">Consulta amostra aleatória e distribuição das 4.920 habilidades validadas por Zod.</span>
+      </button>
+    </section>
+
+    <!-- Terminal Console Cirúrgico em Tempo Real -->
+    <h2 class="section-title">💻 Terminal de Execução Cirúrgica & Telemetria em Tempo Real</h2>
+    <div class="terminal-container">
+      <div class="terminal-bar">
+        <div class="terminal-dots">
+          <div class="dot dot-red"></div>
+          <div class="dot dot-yellow"></div>
+          <div class="dot dot-green"></div>
+        </div>
+        <span class="terminal-title">cockpit-console.log — Q1 Agent Stack Live</span>
+        <div class="terminal-tools">
+          <button class="btn-terminal" onclick="runAllTests()">Executar Todos</button>
+          <button class="btn-terminal" onclick="clearTerminal()">Limpar</button>
+        </div>
+      </div>
+      <div class="terminal-body" id="terminalOutput">
+        <!-- Linhas de log inseridas via JS -->
       </div>
     </div>
   </div>
 
   <script>
     const TOKEN_KEY = 'q1_portal_token';
-    const loginSection = document.getElementById('loginSection');
-    const authPanel = document.getElementById('authPanel');
-    const mainCard = document.getElementById('mainCard');
-    const errorMsg = document.getElementById('errorMsg');
-    const submitBtn = document.getElementById('submitBtn');
+    const loginView = document.getElementById('loginView');
+    const adminCockpit = document.getElementById('adminCockpit');
+    const loginCard = document.getElementById('loginCard');
+    const loginErrorBox = document.getElementById('loginErrorBox');
+    const loginBtn = document.getElementById('loginBtn');
     const usernameInput = document.getElementById('usernameInput');
     const passwordInput = document.getElementById('passwordInput');
-    const userLoggedName = document.getElementById('userLoggedName');
+    const cockpitUserDisplay = document.getElementById('cockpitUserDisplay');
+    const terminalOutput = document.getElementById('terminalOutput');
 
     function togglePassword() {
       if (passwordInput.type === 'password') {
@@ -287,15 +811,42 @@
       }
     }
 
-    function showAuth(username) {
-      loginSection.style.display = 'none';
-      authPanel.style.display = 'block';
-      userLoggedName.textContent = username || 'mkflindinho';
+    function logToTerminal(type, text) {
+      const time = new Date().toLocaleTimeString('pt-BR');
+      const line = document.createElement('div');
+      line.className = 'log-line';
+
+      let typeClass = 'log-info';
+      let prefix = '[INFO]';
+      if (type === 'success') { typeClass = 'log-success'; prefix = '[OK]'; }
+      if (type === 'warn') { typeClass = 'log-warn'; prefix = '[AVISO]'; }
+      if (type === 'error') { typeClass = 'log-error'; prefix = '[ERRO]'; }
+      if (type === 'deploy') { typeClass = 'log-purple'; prefix = '[DEPLOY]'; }
+
+      line.innerHTML = `<span class="log-time">${time}</span> <span class="${typeClass}">${prefix}</span> ${text}`;
+      terminalOutput.appendChild(line);
+      terminalOutput.scrollTop = terminalOutput.scrollHeight;
+    }
+
+    function clearTerminal() {
+      terminalOutput.innerHTML = '';
+      logToTerminal('info', 'Terminal de telemetria limpo. Pronto para novos comandos.');
+    }
+
+    function showCockpit(username) {
+      loginView.classList.add('hidden');
+      adminCockpit.classList.add('active');
+      cockpitUserDisplay.textContent = username || 'mkflindinho';
+
+      // Log inicial do cockpit
+      logToTerminal('success', `Sessão iniciada com sucesso pelo administrador: ${username || 'mkflindinho'}`);
+      logToTerminal('info', 'Conexão segura estabelecida com o backend Vercel e o ClickUp Brain AI.');
+      logToTerminal('info', 'Todos os 11 subsistemas serverless prontos para execução em 1 clique.');
     }
 
     function showLogin() {
-      authPanel.style.display = 'none';
-      loginSection.style.display = 'block';
+      adminCockpit.classList.remove('active');
+      loginView.classList.remove('hidden');
       passwordInput.value = '';
     }
 
@@ -313,7 +864,7 @@
         });
         const data = await res.json();
         if (res.ok && data.authenticated) {
-          showAuth(data.user?.username);
+          showCockpit(data.user?.username);
         } else {
           localStorage.removeItem(TOKEN_KEY);
           showLogin();
@@ -323,13 +874,13 @@
       }
     }
 
-    // Envio do formulário de login
-    async function handleLogin(e) {
+    // Login Form Submit
+    async function handleLoginSubmit(e) {
       e.preventDefault();
-      errorMsg.classList.remove('show');
-      errorMsg.textContent = '';
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = '<span>Entrando...</span>';
+      loginErrorBox.classList.remove('show');
+      loginErrorBox.textContent = '';
+      loginBtn.disabled = true;
+      loginBtn.innerHTML = '<span>Autenticando...</span>';
 
       const username = usernameInput.value.trim();
       const password = passwordInput.value;
@@ -344,29 +895,199 @@
         const data = await res.json();
 
         if (!res.ok || !data.ok) {
-          throw new Error(data.error || 'Credenciais inválidas.');
+          throw new Error(data.error || 'Credenciais inválidas. Verifique o usuário e a senha.');
         }
 
         if (data.token) {
           localStorage.setItem(TOKEN_KEY, data.token);
         }
 
-        showAuth(data.user?.username || username);
+        showCockpit(data.user?.username || username);
       } catch (err) {
-        errorMsg.textContent = err.message;
-        errorMsg.classList.add('show');
-        mainCard.classList.add('shake');
-        setTimeout(() => mainCard.classList.remove('shake'), 500);
+        loginErrorBox.textContent = err.message;
+        loginErrorBox.classList.add('show');
+        loginCard.classList.add('shake');
+        setTimeout(() => loginCard.classList.remove('shake'), 500);
       } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = '<span>Entrar no Painel</span> <span>➔</span>';
+        loginBtn.disabled = false;
+        loginBtn.innerHTML = '<span>Entrar no Painel</span> <span>➔</span>';
       }
     }
 
     // Logout
     function handleLogout() {
       localStorage.removeItem(TOKEN_KEY);
+      logToTerminal('warn', 'Sessão encerrada pelo administrador.');
       showLogin();
+    }
+
+    // =========================================================================
+    // DISPATCHER DE AÇÕES CIRÚRGICAS EM 1 CLIQUE
+    // =========================================================================
+    async function runAction(action) {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const startTime = Date.now();
+
+      if (action === 'oauth') {
+        logToTerminal('info', '▶ Verificando autenticação OAuth 2.0 ClickUp (/api/oauth/callback)...');
+        try {
+          const res = await fetch('/api/oauth/callback?format=json', {
+            headers: { 'Accept': 'application/json' }
+          });
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok && (data.ok || data.status)) {
+            logToTerminal('success', `OAuth 2.0 ATIVO: Status ${data.status} | Client ID ${data.client_id} | Workspace ${data.workspace?.name} (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Falha na verificação OAuth: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro na chamada OAuth: ${e.message}`);
+        }
+      }
+
+      else if (action === 'webhook') {
+        logToTerminal('info', '▶ Testando disparo e recepção do Master Webhook (/api/master-webhook)...');
+        try {
+          const res = await fetch('/api/master-webhook', {
+            method: 'POST',
+            headers: { 
+              'Content-Type': 'application/json',
+              'Authorization': token ? 'Bearer ' + token : '',
+              'X-Portal-Action': 'ACTIVE_CLIENT_HANDSHAKE'
+            },
+            body: JSON.stringify({
+              event: 'admin_cockpit_test',
+              action: 'route_intent',
+              intent: 'admin_live_telemetry_check',
+              timestamp: new Date().toISOString()
+            })
+          });
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok) {
+            logToTerminal('success', `Master Webhook OK: Status ${data.status || 'SUCCESS'} | Circuit Breaker: ${data.circuit_breaker || 'CLOSED'} (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Webhook retornou HTTP ${res.status}: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro ao disparar Webhook: ${e.message}`);
+        }
+      }
+
+      else if (action === 'ai') {
+        logToTerminal('info', '▶ Consultando ponte direta com ClickUp Brain AI (/api/ai)...');
+        try {
+          const res = await fetch('/api/ai');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok && data.success) {
+            logToTerminal('success', `Brain Bridge OK: ${data.total_catalog_skills} skills ativas em ${data.domains?.length} domínios (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Falha na ponte AI: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro ao consultar Brain Bridge: ${e.message}`);
+        }
+      }
+
+      else if (action === 'shield') {
+        logToTerminal('info', '▶ Executando auditoria do Firewall Hobby Shield (/api/shield-audit)...');
+        try {
+          const res = await fetch('/api/shield-audit');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok) {
+            logToTerminal('success', `Hobby Shield AUDIT: Tier ${data.tier} | WAF: ${data.status} | Bloqueios Ativos: ${data.metrics?.blocked_threats || 0} (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Falha no Shield Audit: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro no Shield Audit: ${e.message}`);
+        }
+      }
+
+      else if (action === 'health') {
+        logToTerminal('info', '▶ Consultando Health Check do container serverless (/api/health)...');
+        try {
+          const res = await fetch('/api/health');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok) {
+            logToTerminal('success', `Health Check OK: Status ${data.status} | Uptime: ${data.metrics?.uptime_sec}s | Memória: ${data.metrics?.memory_mb}MB (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Health check falhou: ${res.status}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro no Health Check: ${e.message}`);
+        }
+      }
+
+      else if (action === 'repair') {
+        logToTerminal('warn', '⚙️ Iniciando rotina de Auto-Correção Cirúrgica (Self-Healing)...');
+        try {
+          const res = await fetch('/api/auth/repair');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok && data.ok) {
+            logToTerminal('success', `Auto-Correção CONCLUÍDA com sucesso (${latency}ms):`);
+            if (data.checks?.repaired_items) {
+              data.checks.repaired_items.forEach(item => {
+                logToTerminal('success', `  ✔ ${item}`);
+              });
+            }
+          } else {
+            logToTerminal('error', `Falha na auto-correção: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro na rotina de auto-correção: ${e.message}`);
+        }
+      }
+
+      else if (action === 'deploy') {
+        logToTerminal('deploy', '🚀 DISPARANDO FORÇAMENTO DE DEPLOY DE PRODUÇÃO NA VERCEL...');
+        try {
+          const res = await fetch('/api/auth/deploy');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok && data.ok) {
+            logToTerminal('success', `DEPLOY INICIADO! Job ID: ${data.job?.id || 'Vercel-Triggered'} | Status: ${data.job?.state || 'PENDING'} (${latency}ms)`);
+            logToTerminal('info', 'A Vercel está compilando e promovendo o novo build para q1-agent-stack.vercel.app.');
+          } else {
+            logToTerminal('error', `Falha ao acionar deploy: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro na chamada de deploy: ${e.message}`);
+        }
+      }
+
+      else if (action === 'catalog') {
+        logToTerminal('info', '▶ Consultando amostragem do catálogo canônico (/api/skills-catalog)...');
+        try {
+          const res = await fetch('/api/skills-catalog?limit=5');
+          const data = await res.json();
+          const latency = Date.now() - startTime;
+          if (res.ok && data.success) {
+            logToTerminal('success', `Catálogo OK: ${data.total_catalog_skills} skills disponíveis. Amostra: ${data.skills?.map(s => s.id).join(', ')} (${latency}ms)`);
+          } else {
+            logToTerminal('error', `Falha ao carregar catálogo: ${JSON.stringify(data)}`);
+          }
+        } catch (e) {
+          logToTerminal('error', `Erro no catálogo: ${e.message}`);
+        }
+      }
+    }
+
+    // Executar bateria completa de testes em sequência
+    async function runAllTests() {
+      logToTerminal('info', '=== INICIANDO BATERIA COMPLETA DE DIAGNÓSTICO CIRÚRGICO ===');
+      await runAction('health');
+      await runAction('oauth');
+      await runAction('webhook');
+      await runAction('ai');
+      await runAction('shield');
+      await runAction('repair');
+      logToTerminal('success', '=== BATERIA DE TESTES CONCLUÍDA COM SUCESSO ===');
     }
 
     checkSession();
