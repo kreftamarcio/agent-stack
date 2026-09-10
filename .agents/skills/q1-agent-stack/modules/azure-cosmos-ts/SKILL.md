@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/cosmos'
-category: "Coding, DevOps & Infra"
 ---
 
 # @azure/cosmos (TypeScript/JavaScript)

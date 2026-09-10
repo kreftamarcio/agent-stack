@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/storage-blob'
-category: "Coding, DevOps & Infra"
 ---
 
 # @azure/storage-blob (TypeScript/JavaScript)

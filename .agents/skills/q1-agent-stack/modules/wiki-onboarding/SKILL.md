@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Wiki Onboarding Guide Generator
@@ -223,9 +222,3 @@ After generating each guide, verify:
 - Mermaid diagrams render (no syntax errors)
 - No bare HTML-like tags (generics like `List<T>`) outside code fences — wrap in backticks
 - Each guide is appropriate for its audience — no code in Executive/PM guides
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-onboarding** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

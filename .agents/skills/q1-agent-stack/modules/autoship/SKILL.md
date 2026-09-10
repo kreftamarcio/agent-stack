@@ -1,24 +1,9 @@
 ---
-name: "autoship"
-description: "CLI tool for automated changeset-based releases with AI-generated descriptions. Use when the user needs to release a package, create changesets, bump versions, or automate npm publishing workflows. Triggers include requests to "release a pa"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: autoship
+description: CLI tool for automated changeset-based releases with AI-generated descriptions. Use when the user needs to release a package, create changesets, bump versions, or automate npm publishing workflows. Triggers include requests to "release a package", "create a changeset", "publish to npm", "bump the version", "automate releases", or any task involving version management and package publishing for repositories using the changesets workflow.
+allowed-tools: Bash(autoship:*), Bash(npx autoship:*)
 ---
 
-# autoship
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Automated Releases with autoship
 
 ## Core Workflow

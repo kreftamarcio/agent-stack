@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Deploy Model to Optimal Region
@@ -102,9 +101,3 @@ az cognitiveservices account deployment delete --name <acct> --resource-group <r
 - **azure-quick-review** - Review Azure resources for compliance
 - **azure-cost-estimation** - Estimate costs for Azure deployments
 - **azure-validate** - Validate Azure infrastructure before deployment
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **preset** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

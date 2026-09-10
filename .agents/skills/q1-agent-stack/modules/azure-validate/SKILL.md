@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.2"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Validate
@@ -66,9 +65,3 @@ The steps reference recipe details in [references/recipes/README.md](references/
 > - **If the user only asked to validate or prepare** (not deploy), STOP after recording proof and setting status to `Validated`. Report the validation results and do NOT invoke azure-deploy.
 >
 > If any validation failed, fix the issues and re-run azure-validate before proceeding.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Azure Validate**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

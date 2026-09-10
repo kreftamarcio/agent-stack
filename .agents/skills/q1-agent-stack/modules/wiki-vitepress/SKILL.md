@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Design, Frontend & Creative"
 ---
 
 # Wiki VitePress Packager
@@ -151,9 +150,3 @@ Output goes to `wiki-site/.vitepress/dist/`.
 - `isCustomElement` compiler option for bare `<T>` causes worse crashes — do NOT use it
 - Node text in Mermaid uses inline `style` with highest specificity — CSS alone won't fix it
 - `enhanceApp()` runs during SSR where `document` doesn't exist — use `setup()` only
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-vitepress** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,24 +1,9 @@
 ---
-name: "next-best-practices"
-description: "Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: next-best-practices
+description: Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling
+user-invocable: false
 ---
 
-# next-best-practices
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Next.js Best Practices
 
 Apply these rules when writing or reviewing Next.js code.
@@ -165,3 +150,4 @@ See [self-hosting.md](./self-hosting.md) for:
 See [debug-tricks.md](./debug-tricks.md) for:
 - MCP endpoint for AI-assisted debugging
 - Rebuild specific routes with `--debug-build-paths`
+

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: "@microsoft/applicationinsights-web"
-category: "Coding, DevOps & Infra"
 ---
 
 # Application Insights JavaScript SDK (Web) for TypeScript
@@ -464,9 +463,3 @@ import {
 - Microsoft Learn: <https://learn.microsoft.com/azure/azure-monitor/app/javascript-sdk>
 - ApplicationInsights-JS source: <https://github.com/microsoft/ApplicationInsights-JS>
 - OTel GenAI semantic conventions: <https://opentelemetry.io/docs/specs/semconv/gen-ai/>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **applicationinsights-web-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

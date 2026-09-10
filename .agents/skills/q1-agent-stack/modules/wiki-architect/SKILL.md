@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Wiki Architect
@@ -83,9 +82,3 @@ Detect primary language from file extensions and build files, then select a comp
 ## Output
 
 JSON code block following the catalogue schema with `items[].children[]` structure, where each node has `title`, `name`, `prompt`, and `children` fields.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-architect** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

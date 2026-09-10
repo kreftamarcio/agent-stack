@@ -1,7 +1,6 @@
 ---
 name: figma
 description: Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.
-category: "Design, Frontend & Creative"
 ---
 
 # Figma MCP
@@ -41,9 +40,3 @@ These rules define how to translate Figma inputs into code for this project and 
 ## References
 - `references/figma-mcp-config.md` — setup, verification, troubleshooting, and link-based usage reminders.
 - `references/figma-tools-and-prompts.md` — tool catalog and prompt patterns for selecting frameworks/components and fetching metadata.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Figma**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

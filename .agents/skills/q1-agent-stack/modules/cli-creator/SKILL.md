@@ -1,7 +1,6 @@
 ---
 name: cli-creator
 description: Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.
-category: "Coding, DevOps & Infra"
 ---
 
 # CLI Creator
@@ -159,9 +158,3 @@ Write the companion skill in the order a future Codex thread should use the CLI,
 - Three copy-pasteable command examples.
 
 Keep API reference details in the CLI docs or a skill reference file. Keep the skill focused on ordering, safety, and examples future Codex threads should actually run.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cli-creator** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

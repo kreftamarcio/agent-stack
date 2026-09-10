@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-voicelive
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Voice Live SDK
@@ -338,9 +337,3 @@ except ConnectionError as e:
 - **Detailed API Reference**: See [references/api-reference.md](references/api-reference.md)
 - **Complete Examples**: See [references/examples.md](references/examples.md)
 - **All Models & Types**: See [references/models.md](references/models.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-voicelive-py** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

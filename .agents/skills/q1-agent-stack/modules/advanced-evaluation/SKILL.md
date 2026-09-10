@@ -1,14 +1,7 @@
 ---
 name: advanced-evaluation
 description: "This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigation, confidence scoring, and automated quality assessment."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used for advanced llm evaluation: llm-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigation, confidence scoring, and automated quality assessment**
-- **Tarefas relacionadas a advanced evaluation no ecossistema de agentes**
-- **Aplicação prática de advanced evaluation sob arquitetura de ia**
 
 # Advanced Evaluation
 

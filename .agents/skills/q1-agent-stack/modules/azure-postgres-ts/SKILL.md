@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: pg
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure PostgreSQL for TypeScript (node-postgres)

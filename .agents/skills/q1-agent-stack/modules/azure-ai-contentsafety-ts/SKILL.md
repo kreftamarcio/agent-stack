@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure-rest/ai-content-safety'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Content Safety REST SDK for TypeScript
@@ -310,9 +309,3 @@ import ContentSafetyClient, {
 3. **Use blocklists for domain-specific terms** - Supplement AI detection with custom rules
 4. **Log moderation decisions** - Keep audit trail for compliance
 5. **Handle edge cases** - Empty text, very long text, unsupported image formats
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-contentsafety-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

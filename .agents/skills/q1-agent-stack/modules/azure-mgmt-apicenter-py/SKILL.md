@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-mgmt-apicenter
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure API Center Management SDK for Python

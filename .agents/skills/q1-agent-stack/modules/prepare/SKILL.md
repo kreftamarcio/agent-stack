@@ -1,24 +1,3 @@
----
-name: "prepare"
-description: "Habilidade corporativa prepare para pipelines e automações autônomas."
-category: "AI Agents & LLM Engineering"
-score: 55.56
-rank: 1869
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
----
-
-# prepare
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Prepare — Architecture Planning & Cost Estimation
 
 ## Quick Reference

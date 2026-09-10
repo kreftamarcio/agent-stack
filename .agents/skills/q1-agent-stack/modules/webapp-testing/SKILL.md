@@ -2,14 +2,7 @@
 name: webapp-testing
 description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
 license: Complete terms in LICENSE.txt
-category: "Coding, DevOps & Infra"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de toolkit for interacting with and testing local web applications using playwright**
-- **Tarefas relacionadas a webapp testing no ecossistema de agentes**
-- **Aplicação prática de webapp testing sob arquitetura de ia**
 
 # Web Application Testing
 

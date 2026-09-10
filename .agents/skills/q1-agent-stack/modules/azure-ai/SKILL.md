@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Services
@@ -70,9 +69,3 @@ For deep documentation on specific services:
 
 - AI Search indexing and queries -> [Azure AI Search documentation](https://learn.microsoft.com/azure/search/search-what-is-azure-search)
 - Speech transcription patterns -> [Azure AI Speech documentation](https://learn.microsoft.com/azure/ai-services/speech-service/overview)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

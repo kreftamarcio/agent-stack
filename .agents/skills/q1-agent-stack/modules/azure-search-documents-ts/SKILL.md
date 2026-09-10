@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/search-documents'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Search SDK for TypeScript
@@ -274,9 +273,3 @@ import {
 4. **Use filters for security** - Implement document-level security with filters
 5. **Index incrementally** - Use `mergeOrUploadDocuments` for updates
 6. **Monitor query performance** - Use `includeTotalCount: true` sparingly in production
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-search-documents-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

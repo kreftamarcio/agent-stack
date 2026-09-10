@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "AI Agents & LLM Engineering"
 ---
 
 # llms.txt Generator
@@ -128,9 +127,3 @@ Before finalizing:
 - [ ] "Optional" section only contains truly optional content
 - [ ] `llms.txt` is concise (1-5 KB)
 - [ ] `llms-full.txt` contains all wiki pages
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-llms-txt** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

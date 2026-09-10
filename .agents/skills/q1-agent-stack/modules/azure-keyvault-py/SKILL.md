@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-keyvault-secrets, azure-keyvault-keys, azure-keyvault-certificates
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Key Vault SDK for Python

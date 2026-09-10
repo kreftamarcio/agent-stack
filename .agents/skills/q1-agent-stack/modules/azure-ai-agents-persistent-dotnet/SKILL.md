@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.AI.Agents.Persistent
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.AI.Agents.Persistent (.NET)

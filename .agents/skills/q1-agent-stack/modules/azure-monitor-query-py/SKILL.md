@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-monitor-query
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Monitor Query SDK for Python

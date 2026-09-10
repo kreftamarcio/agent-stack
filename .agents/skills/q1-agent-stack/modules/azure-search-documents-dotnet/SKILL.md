@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.Search.Documents
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.Search.Documents (.NET)

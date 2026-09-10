@@ -1,7 +1,6 @@
 ---
 name: wrangler
 description: Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, deployment, and Cloudflare resource management.
-category: "Coding, DevOps & Infra"
 ---
 
 # Wrangler CLI
@@ -22,6 +21,8 @@ Use the Cloudflare MCP `docs` tool if available, or fetch the relevant linked pa
 | --- | --- |
 | Discover commands and flags, including resource management, deployments, rollback, and diagnostics | Project-local `wrangler --help` and `wrangler <command> --help`; [command reference](https://developers.cloudflare.com/workers/wrangler/commands/) |
 | Edit config or add a binding | Installed `wrangler/config-schema.json` (usually under `node_modules`); [configuration reference](https://developers.cloudflare.com/workers/wrangler/configuration/) |
+| Deploy a framework application | [Framework guides](https://developers.cloudflare.com/workers/framework-guides/); follow the guide for the project's existing framework and adapter |
+| Migrate an application to Workers when requested | [Pages to Workers](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/); [Vercel to Workers](https://developers.cloudflare.com/workers/static-assets/migration-guides/vercel-to-workers/) |
 | Configure staging or production | [Environments](https://developers.cloudflare.com/workers/wrangler/environments/) |
 | Set secrets locally, in CI, or on a deployed Worker | [Secrets](https://developers.cloudflare.com/workers/configuration/secrets/) |
 | Generate binding and runtime types | [TypeScript](https://developers.cloudflare.com/workers/languages/typescript/) |
@@ -49,9 +50,3 @@ After changing config or bindings in a TypeScript project, regenerate types with
 For deployment changes, use the project's build workflow and `wrangler deploy --dry-run` where supported, with the intended config and environment. A successful dry run checks the build and packaging; it does not prove remote resources or runtime behavior work. Use task-specific local or remote checks as appropriate to the requested work.
 
 Report what changed, the target environment, checks performed, and any unresolved validation gaps. Link the documentation used when the result depends on current command or configuration behavior.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wrangler** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

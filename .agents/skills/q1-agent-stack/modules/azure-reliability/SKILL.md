@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.1.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Reliability Assessment & Configuration

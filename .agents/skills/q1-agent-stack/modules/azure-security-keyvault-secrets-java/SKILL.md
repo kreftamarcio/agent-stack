@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-security-keyvault-secrets
-category: "Security & Compliance"
 ---
 
 # Azure Key Vault Secrets (Java)
@@ -371,9 +370,3 @@ secretClient.setSecret(new KeyVaultSecret("cert-password", "CertP@ss!")
 - "store password", "store API key", "connection string"
 - "retrieve secret", "rotate secret"
 - "Azure secrets", "vault secrets"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-security-keyvault-secrets-java** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-messaging-webpubsub
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Web PubSub SDK for Java
@@ -317,9 +316,3 @@ AZURE_TOKEN_CREDENTIALS=prod  # Required only if DefaultAzureCredential is used 
 - "server-sent events"
 - "chat application backend"
 - "live updates broadcasting"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-messaging-webpubsub-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

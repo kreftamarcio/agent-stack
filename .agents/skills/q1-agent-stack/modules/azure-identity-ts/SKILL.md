@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/identity'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Identity library for TypeScript
@@ -326,9 +325,3 @@ AzureLogger.log = (...args) => {
 4. **Scope credentials appropriately** - Use user-assigned identity for multi-tenant scenarios
 5. **Handle token refresh** - Azure SDK handles this automatically
 6. **Use ChainedTokenCredential** - For custom fallback scenarios
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-identity-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

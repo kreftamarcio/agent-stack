@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure-rest/ai-document-intelligence'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Document Intelligence REST SDK for TypeScript
@@ -333,9 +332,3 @@ import DocumentIntelligence, {
 4. **Handle confidence scores** - Fields have confidence values, set thresholds for your use case
 5. **Use pagination** - Use `paginate()` helper for listing models
 6. **Prefer neural mode** - For custom models, neural handles more variation than template
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-document-intelligence-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

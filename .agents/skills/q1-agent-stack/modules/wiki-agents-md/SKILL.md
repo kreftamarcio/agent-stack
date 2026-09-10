@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # AGENTS.md Generator
@@ -375,9 +374,3 @@ This ensures Claude Code (and similar tools that look for `CLAUDE.md`) are redir
 - ❌ **Overwriting existing files** — if AGENTS.md exists, do not touch it
 - ❌ **Padding empty sections** — if there are no tests, don't write a testing section
 - ❌ **Describing what agents should "think" or "feel"** — describe what they should DO
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-agents-md** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

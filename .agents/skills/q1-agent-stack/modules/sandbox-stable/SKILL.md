@@ -1,7 +1,6 @@
 ---
 name: sandbox-stable
 description: Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.
-category: "Coding, DevOps & Infra"
 ---
 
 # Sandbox SDK — stable package
@@ -108,10 +107,4 @@ This path does **not** switch you to `@next`.
 - Typecheck against installed stable types  
 - No live secrets in sandbox env  
 - If using deprecated transports/helpers, finish or track [2026 deprecation](https://developers.cloudflare.com/sandbox/guides/2026-deprecation/) cleanup  
-- When the team is ready for 1.0, use **`sandbox-migrate-to-next`**—do not force cutover unprompted
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sandbox-stable** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+- When the team is ready for 1.0, use **`sandbox-migrate-to-next`**—do not force cutover unprompted  

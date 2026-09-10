@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.1.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Python on Azure App Service — Code Deploy
@@ -35,9 +34,3 @@ Deploys Python (Flask, Django, FastAPI, generic) code to Azure App Service Linux
 ## Error Handling
 
 See [errors.md](references/errors.md) for the full symptom → cause → fix matrix. Quick triage: missing plan/app → re-run Step 4; container ping timeout on 8000 → fix startup (Step 5); `ModuleNotFoundError` after deploy → ensure Step 6 ran, redeploy.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **python-appservice-deploy** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Microsoft.Agents.Hosting.AspNetCore, Microsoft.Agents.Authentication.Msal, Microsoft.Agents.CopilotStudio.Client
-category: "Coding, DevOps & Infra"
 ---
 
 # Microsoft 365 Agents SDK (.NET)

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-vision-imageanalysis
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Vision Image Analysis SDK for Java
@@ -303,9 +302,3 @@ Caption and Dense Captions require GPU-supported regions. Check [supported regio
 - "object detection image"
 - "smart crop thumbnail"
 - "detect people image"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-vision-imageanalysis-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

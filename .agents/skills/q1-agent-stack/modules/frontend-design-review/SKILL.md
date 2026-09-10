@@ -11,7 +11,6 @@ acknowledgments: |
   Design review principles and quality pillar framework created by @Quirinevwm (https://github.com/Quirinevwm).
   Creative frontend guidance inspired by Anthropic's frontend-design skill
   (https://github.com/anthropics/skills/tree/main/skills/frontend-design). Licensed under respective terms.
-category: "Design, Frontend & Creative"
 ---
 
 # Frontend Design Review
@@ -137,9 +136,3 @@ See [references/pattern-examples.md](references/pattern-examples.md) for good/ba
 ## Acknowledgments
 
 Creative frontend principles inspired by [Anthropic's frontend-design skill](https://github.com/anthropics/skills/tree/main/skills/frontend-design). Design review principles and quality pillar framework created by [@Quirinevwm](https://github.com/Quirinevwm) for systematic UI evaluation.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-design-review** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

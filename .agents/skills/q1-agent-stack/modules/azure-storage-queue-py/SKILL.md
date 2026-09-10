@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-storage-queue
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Queue Storage SDK for Python

@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Design, Frontend & Creative"
 ---
 
 # React Flow Node
@@ -69,9 +68,3 @@ export type MyNode = Node<MyNodeData, 'my-node'>;
 4. Add defaults in `src/frontend/src/store/app-store.ts`
 5. Register in canvas `nodeTypes`
 6. Add to AddBlockMenu and ConnectMenu
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react-flow-node-ts** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

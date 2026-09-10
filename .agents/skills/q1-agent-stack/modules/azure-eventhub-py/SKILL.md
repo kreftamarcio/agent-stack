@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-eventhub
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Hubs SDK for Python

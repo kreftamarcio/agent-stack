@@ -23,7 +23,7 @@ export default async function handler(req, res) {
       skill: 'ai',
       name: 'Q1 AI Direct Brain Bridge',
       version: '1.1.0',
-      description: 'Acesso direto e de alta velocidade ao App Skills e ao catálogo canônico de 4.930 habilidades sob Calibração Extrema PhD',
+      description: 'Acesso direto e de alta velocidade ao App Skills e ao catálogo canônico de 5.026 habilidades sob Calibração Extrema PhD',
       calibration: 'EXTREME_PHD_GOVERNANCE',
       calibration_principles: [
         'TRÍADE_EPISTÊMICA: [FATO COMPROVADO] / [INFERÊNCIA FUNDAMENTADA] / [LACUNA DECLARADA]',
@@ -52,7 +52,7 @@ export default async function handler(req, res) {
         { id: 'anti-hallucination', count: 11, desc: 'Validação Zod estrita, fail-closed' },
         { id: 'rag', count: 6, desc: 'Ancoragem de fontes e busca semântica' }
       ],
-      total_catalog_skills: 4930,
+      total_catalog_skills: 5026,
       status: 'ONLINE_ACTIVE',
       latency_ms: Date.now() - startTime
     });

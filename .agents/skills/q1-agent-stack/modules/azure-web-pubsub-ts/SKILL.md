@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/web-pubsub, @azure/web-pubsub-client'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Web PubSub SDKs for TypeScript
@@ -320,9 +319,3 @@ import {
 4. **Handle reconnection** - Client auto-reconnects by default
 5. **Validate in handleConnect** - Reject unauthorized connections early
 6. **Use noEcho** - Prevent message echo back to sender when needed
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-web-pubsub-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

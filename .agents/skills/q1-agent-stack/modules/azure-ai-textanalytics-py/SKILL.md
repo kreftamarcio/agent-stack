@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-textanalytics
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Text Analytics SDK for Python

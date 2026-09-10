@@ -1,7 +1,6 @@
 ---
 name: "transcribe"
 description: "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings."
-category: "Coding, DevOps & Infra"
 ---
 
 
@@ -80,9 +79,3 @@ python3 "$TRANSCRIBE_CLI" \
 
 ## Reference map
 - `references/api.md`: supported formats, limits, response formats, and known-speaker notes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **transcribe** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -10,7 +10,6 @@ description: |
   - Configuring mcpPlugin.json manifests with RemoteMCPServer runtime
   Do NOT use this skill for general agent development (scaffolding, manifests, deployment) — use declarative-agent-developer instead. This skill is ONLY for MCP server + widget development.
   Triggers: "MCP server for Copilot", "OpenAI Apps SDK", "Copilot widget", "structuredContent", "MCP plugin", "devtunnels MCP", "OAI app", "widget rendering", "UI widget"
-category: "Coding, DevOps & Infra"
 ---
 
 # Copilot MCP Server Development

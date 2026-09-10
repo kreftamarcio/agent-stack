@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.3.2"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Cloud Migrate
@@ -51,9 +50,3 @@ All output goes to `<workspace-root-basename>-azure/` at workspace root, where `
 5. **Hand off** to azure-prepare for infrastructure, testing, and deployment
 
 Track progress in `migration-status.md` — see [workflow-details.md](references/workflow-details.md).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-cloud-migrate** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

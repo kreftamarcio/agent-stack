@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Kusto Graph Semantics

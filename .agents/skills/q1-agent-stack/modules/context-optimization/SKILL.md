@@ -1,14 +1,7 @@
 ---
 name: context-optimization
 description: "This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost reduction, retrieval scoping, and extending effective context capacity without lowering answer quality."
-category: "Evals, Testing & Quality"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used for improving context efficiency: context budgeting, observation masking, prefix or kv-cache strategy, partitioning, token-cost reduction, retrieval scoping, and extending effective context capacity without lowering answer quality**
-- **Tarefas relacionadas a context optimization no ecossistema de agentes**
-- **Aplicação prática de context optimization sob arquitetura de ia**
 
 # Context Optimization Techniques
 

@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Design, Frontend & Creative"
 ---
 
 # Frontend UI Dark Theme (TypeScript)
@@ -591,9 +590,3 @@ export function PageTransition({ children }: PageTransitionProps) {
 - [Design Tokens](./references/design-tokens.md) — Complete color system, spacing, typography scales
 - [Components](./references/components.md) — Button, Card, Input, Dialog, Tabs, and more
 - [Patterns](./references/patterns.md) — Page layouts, navigation, lists, forms
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-ui-dark-ts** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

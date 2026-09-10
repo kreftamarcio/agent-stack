@@ -1,24 +1,15 @@
 ---
-name: "ucp"
-description: ">-"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: ucp
+description: >-
+  Expert-level implementation assistant for the Universal Commerce Protocol
+  (UCP). Provides comprehensive tooling for adding UCP support to Next.js
+  ecommerce codebases — from initial consultation through full implementation,
+  testing, and validation.
+arguments:
+  Optional sub-command: init | consult | plan | gaps | scaffold | validate | profile | test | docs
+user_invocable: true
 ---
 
-# ucp
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # UCP Skill — Universal Commerce Protocol Implementation
 
 ## Core Principles

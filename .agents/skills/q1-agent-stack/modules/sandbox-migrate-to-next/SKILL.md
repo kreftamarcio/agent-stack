@@ -1,7 +1,6 @@
 ---
 name: sandbox-migrate-to-next
 description: Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.
-category: "Coding, DevOps & Infra"
 ---
 
 # Migrate stable → Sandbox SDK 1.0 preview (`@next`)
@@ -183,10 +182,4 @@ Then day-to-day work uses **`sandbox-next`**.
 - Inventing `gitCheckout`, process stdin, or undocumented APIs  
 - Keeping pre-cutover process/terminal IDs after deploy  
 - Forcing production cutover without user agreement  
-- Putting live secrets in `setEnvVars` / launch `env`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sandbox-migrate-to-next** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+- Putting live secrets in `setEnvVars` / launch `env`  

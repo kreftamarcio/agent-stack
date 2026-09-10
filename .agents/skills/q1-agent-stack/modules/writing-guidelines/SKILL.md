@@ -5,7 +5,6 @@ metadata:
   author: vercel
   version: "1.0.0"
   argument-hint: <file-or-pattern>
-category: "AI Agents & LLM Engineering"
 ---
 
 # Writing Guidelines
@@ -38,9 +37,3 @@ When a user provides a file or pattern argument:
 4. Output findings using the format specified in the guidelines
 
 If no files specified, ask the user which files to review.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **writing-guidelines** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Vercel).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

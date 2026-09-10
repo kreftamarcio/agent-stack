@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: agent-framework-azure-ai
-category: "Coding, DevOps & Infra"
 ---
 
 # Agent Framework Azure Hosted Agents
@@ -357,9 +356,3 @@ if __name__ == "__main__":
 - [references/mcp.md](references/mcp.md): MCP integration (hosted + local)
 - [references/threads.md](references/threads.md): Thread and conversation management
 - [references/advanced.md](references/advanced.md): OpenAPI, citations, structured outputs
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-framework-azure-ai-py** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: figma-generate-library
 description: "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. This skill teaches WHAT to build and in WHAT ORDER — it complements the `figma-use` skill which teaches HOW to call the Plugin API. Both skills should be loaded together."
-category: "Design, Frontend & Creative"
 ---
 
 # Design System Builder — Figma MCP Skill
@@ -313,9 +312,3 @@ Reusable Plugin API helper functions. Embed in `use_figma` calls:
 | [validateCreation.js](scripts/validateCreation.js) | Verify created nodes match expected counts, names, structure |
 | [cleanupOrphans.js](scripts/cleanupOrphans.js) | Remove orphaned nodes by name convention or state ledger IDs |
 | [rehydrateState.js](scripts/rehydrateState.js) | Scan file for all pages, components, variables by name; returns full `{key → nodeId}` map for state reconstruction |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **figma-generate-library** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

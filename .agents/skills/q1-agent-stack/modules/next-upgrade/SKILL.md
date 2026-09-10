@@ -1,24 +1,9 @@
 ---
-name: "next-upgrade"
-description: "Upgrade Next.js to the latest version following official migration guides and codemods"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: next-upgrade
+description: Upgrade Next.js to the latest version following official migration guides and codemods
+argument-hint: "[target-version]"
 ---
 
-# next-upgrade
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Upgrade Next.js
 
 Upgrade the current project to the latest Next.js version following official migration guides.

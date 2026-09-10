@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
-category: "Security & Compliance"
 ---
 
 ## Overview
@@ -190,9 +189,3 @@ MSAL is the recommended library for integrating Microsoft identity platform.
 - [OAuth 2.0 and OpenID Connect protocols](https://learn.microsoft.com/entra/identity-platform/v2-protocols)
 - [MSAL Documentation](https://learn.microsoft.com/entra/msal/)
 - [Microsoft Graph API](https://learn.microsoft.com/graph/)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **entra-app-registration** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

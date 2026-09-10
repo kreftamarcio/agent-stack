@@ -4,7 +4,6 @@ description: Deploy applications and websites to Vercel. Use when the user reque
 metadata:
   author: vercel
   version: "3.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Deploy to Vercel

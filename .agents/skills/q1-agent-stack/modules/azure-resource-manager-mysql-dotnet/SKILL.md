@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.MySql
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.MySql (.NET)

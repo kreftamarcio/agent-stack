@@ -7,7 +7,6 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_storage_queue
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Queue Storage library for Rust

@@ -1,83 +1,137 @@
 ---
 name: github-issue-creator
-description:
-  Use this skill when asked to create a GitHub issue. It handles different issue
-  types (bug, feature, etc.) using repository templates and ensures proper
-  labeling.
-category: "Evals, Testing & Quality"
+description: Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports images/GIFs for visual evidence.
 ---
 
 # GitHub Issue Creator
 
-This skill guides the creation of high-quality GitHub issues that adhere to the
-repository's standards and use the appropriate templates.
+Transform messy input (error logs, voice notes, screenshots) into clean, actionable GitHub issues.
 
-## Workflow
+## Output Template
 
-Follow these steps to create a GitHub issue:
+```markdown
+## Summary
+[One-line description of the issue]
 
-1.  **Identify Issue Type**: Determine if the request is a bug report, feature
-    request, or other category.
+## Environment
+- **Product/Service**: 
+- **Region/Version**: 
+- **Browser/OS**: (if relevant)
 
-2.  **Locate Template**: Search for issue templates in
-    `.github/ISSUE_TEMPLATE/`.
-    - `bug_report.yml`
-    - `feature_request.yml`
-    - `website_issue.yml`
-    - If no relevant YAML template is found, look for `.md` templates in the same
-      directory.
+## Reproduction Steps
+1. [Step]
+2. [Step]
+3. [Step]
 
-3.  **Read Template**: Read the content of the identified template file to
-    understand the required fields.
+## Expected Behavior
+[What should happen]
 
-4.  **Draft Content**: Draft the issue title and body/fields.
-    - If using a YAML template (form), prepare values for each `id` defined in
-      the template.
-    - If using a Markdown template, follow its structure exactly.
-    - **Default Label**: Always include the `🔒 maintainer only` label unless the
-      user explicitly requests otherwise.
+## Actual Behavior
+[What actually happens]
 
-5.  **Create Issue**: Use the `gh` CLI to create the issue.
-    - **CRITICAL:** To avoid shell escaping and formatting issues with
-      multi-line Markdown or complex text, ALWAYS write the description/body to
-      a temporary file first.
+## Error Details
+```
+[Error message/code if applicable]
+```
 
-    **For Markdown Templates or Simple Body:**
-    ```bash
-    # 1. Write the drafted content to a temporary file
-    # 2. Create the issue using the --body-file flag
-    gh issue create --title "Succinct title" --body-file <temp_file_path> --label "🔒 maintainer only"
-    # 3. Remove the temporary file
-    rm <temp_file_path>
-    ```
+## Visual Evidence
+[Reference to attached screenshots/GIFs]
 
-    **For YAML Templates (Forms):**
-    While `gh issue create` supports `--body-file`, YAML forms usually expect
-    key-value pairs via flags if you want to bypass the interactive prompt.
-    However, the most reliable non-interactive way to ensure formatting is
-    preserved for long text fields is to use the `--body` or `--body-file` if the
-    form has been converted to a standard body, OR to use the `--field` flags
-    for YAML forms.
+## Impact
+[Severity: Critical/High/Medium/Low + brief explanation]
 
-    *Note: For the `gemini-cli` repository which uses YAML forms, you can often
-    submit the content as a single body if a specific field-based submission is
-    not required by the automation.*
+## Additional Context
+[Any other relevant details]
+```
 
-6.  **Verify**: Confirm the issue was created successfully and provide the link
-    to the user.
+## Output Location
 
-## Principles
+**Create issues as markdown files** in `/issues/` directory at the repo root. Use naming convention: `YYYY-MM-DD-short-description.md`
 
-- **Clarity**: Titles should be descriptive and follow project conventions.
-- **Defensive Formatting**: Always use temporary files with `--body-file` to
-  prevent newline and special character issues.
-- **Maintainer Priority**: Default to internal/maintainer labels to keep the
-  backlog organized.
-- **Completeness**: Provide all requested information (e.g., version info,
-  reproduction steps).
+## Guidelines
 
+**Be crisp**: No fluff. Every word should add value.
 
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **github-issue-creator** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.
+**Extract structure from chaos**: Voice dictation and raw notes often contain the facts buried in casual language. Pull them out.
+
+**Infer missing context**: If user mentions "same project" or "the dashboard", use context from conversation or memory to fill in specifics.
+
+**Placeholder sensitive data**: Use `[PROJECT_NAME]`, `[USER_ID]`, etc. for anything that might be sensitive.
+
+**Match severity to impact**:
+- Critical: Service down, data loss, security issue
+- High: Major feature broken, no workaround
+- Medium: Feature impaired, workaround exists
+- Low: Minor inconvenience, cosmetic
+
+**Image/GIF handling**: Reference attachments inline. Format: `![Description](attachment-name.png)`
+
+## Examples
+
+**Input (voice dictation)**:
+> so I was trying to deploy the agent and it just failed silently no error nothing the workflow ran but then poof gone from the list had to refresh and try again three times
+
+**Output**:
+```markdown
+## Summary
+Agent deployment fails silently - no error displayed, agent disappears from list
+
+## Environment
+- **Product/Service**: Azure AI Foundry
+- **Region/Version**: westus2
+
+## Reproduction Steps
+1. Navigate to agent deployment
+2. Configure and deploy agent
+3. Observe workflow completes
+4. Check agent list
+
+## Expected Behavior
+Agent appears in list with deployment status, errors shown if deployment fails
+
+## Actual Behavior
+Agent disappears from list. No error message. Requires page refresh and retry.
+
+## Impact
+**High** - Blocks agent deployment workflow, no feedback on failure cause
+
+## Additional Context
+Required 3 retry attempts before successful deployment
+```
+
+---
+
+**Input (error paste)**:
+> Error: PERMISSION_DENIED when publishing to Teams channel. Code: 403. Was working yesterday.
+
+**Output**:
+```markdown
+## Summary
+403 PERMISSION_DENIED error when publishing to Teams channel
+
+## Environment
+- **Product/Service**: Copilot Studio → Teams integration
+- **Region/Version**: [REGION]
+
+## Reproduction Steps
+1. Configure agent for Teams channel
+2. Attempt to publish
+
+## Expected Behavior
+Agent publishes successfully to Teams channel
+
+## Actual Behavior
+Returns `PERMISSION_DENIED` with code 403
+
+## Error Details
+```
+Error: PERMISSION_DENIED
+Code: 403
+```
+
+## Impact
+**High** - Blocks Teams integration, regression from previous working state
+
+## Additional Context
+Was working yesterday - possible permission/config change or service regression
+```

@@ -1,24 +1,3 @@
----
-name: "scaffold"
-description: "Habilidade corporativa scaffold para pipelines e automações autônomas."
-category: "Coding, DevOps & Infra"
-score: 42.07
-rank: 3718
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
----
-
-# scaffold
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Azure App Onboard Scaffold — IaC Generation + Self-Review
 
 Generate deployment-ready infrastructure code from an architecture plan, verify it with adversarial self-review, and bridge to validation — all without deploying.

@@ -11,7 +11,6 @@ description: >
   "localize my agent", "add localization", "translate my agent", "multi-language agent",
   "add an API plugin", "add an MCP plugin", "add OAuth to my plugin",
   "review instructions", "improve instructions", "fix my instructions"
-category: "Coding, DevOps & Infra"
 ---
 
 # M365 Agent Developer

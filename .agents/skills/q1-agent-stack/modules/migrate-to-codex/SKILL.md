@@ -1,7 +1,6 @@
 ---
 name: migrate-to-codex
 description: Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.
-category: "Documents & Office"
 ---
 
 # Migrate to Codex
@@ -113,9 +112,3 @@ Run the post-migration validator against each target after edits.
    ```
 
 Run `$MIGRATE_TO_CODEX --help` for flags (`--scan-only`, `--plan`, `--doctor`, `--validate-target`, defaults, and so on). Deep tables and more links are in `references/differences.md`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **migrate-to-codex** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

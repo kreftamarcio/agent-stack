@@ -1,7 +1,6 @@
 ---
 name: cloudflare-one
 description: Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors.
-category: "Design, Frontend & Creative"
 ---
 
 # Cloudflare One
@@ -177,9 +176,3 @@ Use these to avoid jumping straight to configuration. Ask only the prompts relev
 - Use fully qualified MCP tool names when MCP tools are available.
 - Never guess category IDs, application IDs, wirefilter fields, or API request bodies. Retrieve the current schema/docs and existing account objects.
 - Do not enable broad production policies without explicit approval.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloudflare-one** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
