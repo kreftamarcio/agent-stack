@@ -3,75 +3,204 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ATIVAR</title>
+  <title>Q1 Agent Stack — Vercel & ClickUp Brain Gateway</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
       -webkit-tap-highlight-color: transparent;
-      user-select: none;
+    }
+
+    :root {
+      --bg-base: #05070f;
+      --bg-card: rgba(15, 23, 42, 0.65);
+      --border-card: rgba(255, 255, 255, 0.08);
+      --primary: #6366f1;
+      --accent: #10b981;
+      --cyan: #06b6d4;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
     }
 
     body {
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      background-color: #05070d;
-      overflow: hidden;
+      justify-content: space-between;
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      overflow-x: hidden;
       position: relative;
       font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 1.5rem 1rem;
     }
 
-    /* Ambient dynamic glow in the background */
+    /* Ambient Glow Orbs */
     .ambient-glow {
       position: absolute;
-      width: 550px;
-      height: 550px;
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 650px;
+      height: 650px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(16, 185, 129, 0.15) 45%, transparent 70%);
-      filter: blur(80px);
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.18) 0%, rgba(16, 185, 129, 0.12) 40%, transparent 70%);
+      filter: blur(100px);
       pointer-events: none;
-      animation: ambientPulse 8s ease-in-out infinite alternate;
       z-index: 1;
+      animation: ambientPulse 10s ease-in-out infinite alternate;
     }
 
     .ambient-glow-secondary {
       position: absolute;
-      width: 400px;
-      height: 400px;
+      bottom: 5%;
+      right: 10%;
+      width: 450px;
+      height: 450px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(139, 92, 246, 0.18) 0%, rgba(6, 182, 212, 0.15) 50%, transparent 75%);
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, transparent 70%);
       filter: blur(90px);
       pointer-events: none;
-      animation: ambientFloat 12s ease-in-out infinite alternate-reverse;
       z-index: 1;
     }
 
     @keyframes ambientPulse {
-      0% { transform: scale(0.85) translate(-10px, -10px); opacity: 0.6; }
-      100% { transform: scale(1.25) translate(15px, 15px); opacity: 1; }
+      0% { transform: translateX(-50%) scale(0.9); opacity: 0.7; }
+      100% { transform: translateX(-50%) scale(1.15); opacity: 1; }
     }
 
-    @keyframes ambientFloat {
-      0% { transform: translate(30px, -20px) scale(0.9); }
-      100% { transform: translate(-30px, 30px) scale(1.2); }
+    /* Header Nav */
+    header {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.85rem 1.5rem;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-card);
+      border-radius: 9999px;
     }
 
-    .container {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: linear-gradient(135deg, #6366f1, #10b981);
+      border-radius: 8px;
+      font-size: 0.85rem;
+      color: white;
+    }
+
+    .status-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .badge:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+    }
+
+    .badge-dot.pulse {
+      animation: dotPulse 2s infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    /* Main Hero Area */
+    main {
       position: relative;
       z-index: 10;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
+      text-align: center;
+      width: 100%;
+      max-width: 900px;
+      margin: 2rem 0;
+    }
+
+    .hero-title {
+      font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #ffffff 30%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+      max-width: 600px;
+      margin-bottom: 2.5rem;
+      line-height: 1.5;
     }
 
     /* Giant ATIVAR Button */
+    .button-wrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
     .giant-btn {
       position: relative;
       display: inline-flex;
@@ -79,7 +208,7 @@
       justify-content: center;
       gap: 16px;
       min-width: 320px;
-      padding: 30px 64px;
+      padding: 26px 56px;
       border-radius: 9999px;
       border: none;
       cursor: pointer;
@@ -96,7 +225,6 @@
       text-decoration: none;
     }
 
-    /* Animated outer border neon glow */
     .giant-btn::before {
       content: "";
       position: absolute;
@@ -110,7 +238,7 @@
       -webkit-mask-composite: xor;
       mask-composite: exclude;
       animation: shimmerBorder 6s linear infinite;
-      opacity: 0.8;
+      opacity: 0.85;
       transition: opacity 0.4s ease, filter 0.4s ease;
     }
 
@@ -120,20 +248,6 @@
       100% { background-position: 0% 50%; }
     }
 
-    /* Inner light reflection */
-    .giant-btn::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 15%;
-      right: 15%;
-      height: 40%;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, transparent 100%);
-      border-radius: 9999px 9999px 40px 40px;
-      pointer-events: none;
-    }
-
-    /* Pulsing power icon */
     .btn-icon {
       width: 32px;
       height: 32px;
@@ -146,9 +260,8 @@
       transition: all 0.4s ease;
     }
 
-    /* Button Typography */
     .btn-text {
-      font-size: 38px;
+      font-size: 34px;
       font-weight: 900;
       letter-spacing: 0.18em;
       text-transform: uppercase;
@@ -159,71 +272,30 @@
       transition: all 0.4s ease;
     }
 
-    /* Hover State */
     .giant-btn:hover {
-      transform: translateY(-4px) scale(1.05);
+      transform: translateY(-3px) scale(1.03);
       box-shadow: 
         0 0 0 1px rgba(255, 255, 255, 0.25),
         0 24px 60px rgba(0, 0, 0, 0.7),
         0 0 80px rgba(99, 102, 241, 0.45),
-        0 0 120px rgba(16, 185, 129, 0.35),
-        inset 0 1px 2px rgba(255, 255, 255, 0.5);
+        0 0 120px rgba(16, 185, 129, 0.35);
     }
 
-    .giant-btn:hover::before {
-      opacity: 1;
-      filter: drop-shadow(0 0 16px rgba(99, 102, 241, 0.8));
-    }
-
-    .giant-btn:hover .btn-icon {
-      transform: scale(1.15) rotate(5deg);
-      stroke: #34d399;
-      filter: drop-shadow(0 0 20px rgba(52, 211, 153, 1));
-    }
-
-    .giant-btn:hover .btn-text {
-      letter-spacing: 0.22em;
-    }
-
-    /* Active / Click Press Effect */
     .giant-btn:active {
       transform: translateY(2px) scale(0.98);
-      box-shadow: 
-        0 0 0 1px rgba(255, 255, 255, 0.15),
-        0 8px 24px rgba(0, 0, 0, 0.6),
-        0 0 40px rgba(16, 185, 129, 0.5);
     }
 
-    /* Activated / Online Success State */
     .giant-btn.activated {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(6, 78, 59, 0.3));
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(6, 78, 59, 0.35));
       box-shadow: 
         0 0 0 2px rgba(16, 185, 129, 0.8),
-        0 0 100px rgba(16, 185, 129, 0.6),
-        inset 0 0 30px rgba(16, 185, 129, 0.3);
-    }
-
-    .giant-btn.activated::before {
-      background: linear-gradient(135deg, #10b981, #34d399, #6ee7b7, #10b981);
-      opacity: 1;
-      filter: drop-shadow(0 0 24px rgba(16, 185, 129, 1));
-    }
-
-    .giant-btn.activated .btn-icon {
-      stroke: #6ee7b7;
-      transform: scale(1.2);
+        0 0 80px rgba(16, 185, 129, 0.6);
     }
 
     .giant-btn.activated .btn-text {
       background: linear-gradient(135deg, #ffffff 0%, #a7f3d0 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-    }
-
-    /* Subtle ripple animation */
-    @keyframes rippleEffect {
-      0% { transform: scale(0.9); opacity: 1; }
-      100% { transform: scale(1.6); opacity: 0; }
     }
 
     .ripple-ring {
@@ -236,55 +308,334 @@
     }
 
     .giant-btn.activated .ripple-ring {
-      animation: rippleEffect 1.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      animation: rippleEffect 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
     }
 
-    /* Responsive adjustments */
+    @keyframes rippleEffect {
+      0% { transform: scale(0.95); opacity: 1; }
+      100% { transform: scale(1.5); opacity: 0; }
+    }
+
+    /* Live Telemetry Display */
+    .telemetry-card {
+      margin-top: 1rem;
+      padding: 0.65rem 1.25rem;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      transition: all 0.3s ease;
+    }
+
+    .telemetry-card.active {
+      border-color: rgba(16, 185, 129, 0.5);
+      color: #a7f3d0;
+      background: rgba(6, 78, 59, 0.25);
+    }
+
+    /* Control Deck Grid */
+    .deck-grid {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .deck-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-card);
+      border-radius: 18px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .deck-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .card-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .tag-green { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .tag-blue { background: rgba(59, 130, 246, 0.2); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
+    .tag-purple { background: rgba(139, 92, 246, 0.2); color: #c084fc; border: 1px solid rgba(139, 92, 246, 0.3); }
+
+    .card-body {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .card-body code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      color: #38bdf8;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      background: rgba(255, 255, 255, 0.06);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-action:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-1px);
+    }
+
+    .btn-action.primary {
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      border: none;
+      box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+    }
+
+    .btn-action.primary:hover {
+      background: linear-gradient(135deg, #4f46e5, #4338ca);
+      box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 20;
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #64748b;
+      text-align: center;
+    }
+
+    footer a {
+      color: #94a3b8;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover {
+      color: #f1f5f9;
+    }
+
     @media (max-width: 640px) {
       .giant-btn {
         min-width: 260px;
-        padding: 24px 48px;
-        gap: 12px;
+        padding: 20px 42px;
       }
       .btn-text {
-        font-size: 28px;
-        letter-spacing: 0.15em;
+        font-size: 26px;
       }
-      .btn-icon {
-        width: 26px;
-        height: 26px;
+      header {
+        justify-content: center;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Ambient Glow Orbs -->
+  <!-- Background Glow FX -->
   <div class="ambient-glow"></div>
   <div class="ambient-glow-secondary"></div>
 
-  <!-- Centerpiece: Giant ATIVAR Button -->
-  <div class="container">
-    <button id="activateBtn" class="giant-btn" aria-label="Ativar Sistema">
-      <div class="ripple-ring"></div>
-      <svg class="btn-icon" viewBox="0 0 24 24">
-        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-      </svg>
-      <span class="btn-text" id="btnText">ATIVAR</span>
-    </button>
-  </div>
+  <!-- Top Navigation & Status Bar -->
+  <header>
+    <div class="brand">
+      <span class="brand-badge">⚡</span>
+      <span>Q1 Agent Stack</span>
+    </div>
+    <div class="status-group">
+      <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="badge" id="clickupWorkspaceBadge">
+        <span class="badge-dot pulse"></span>
+        <span>ClickUp Brain: Q1 Digital</span>
+      </a>
+      <span class="badge">
+        <span class="badge-dot"></span>
+        <span>4.920 Skills Ativas</span>
+      </span>
+      <span class="badge">
+        <span class="badge-dot"></span>
+        <span>Vercel Hobby: Ready</span>
+      </span>
+    </div>
+  </header>
 
+  <!-- Hero Activation Section -->
+  <main>
+    <h1 class="hero-title">ClickUp Brain & Vercel Gateway</h1>
+    <p class="hero-subtitle">Orquestrador de execução em ciclo fechado com 4.920 habilidades auditadas, automações determinísticas e barreira anti-alucinação.</p>
+
+    <div class="button-wrapper">
+      <button id="activateBtn" class="giant-btn" aria-label="Ativar Sistema">
+        <div class="ripple-ring"></div>
+        <svg class="btn-icon" viewBox="0 0 24 24">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        <span class="btn-text" id="btnText">ATIVAR</span>
+      </button>
+
+      <div class="telemetry-card" id="telemetryCard">
+        <span>● Status: <strong id="telemetryStatus">Pronto para Disparo</strong></span>
+        <span>|</span>
+        <span>Latência: <strong id="telemetryLatency">-- ms</strong></span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Control Deck Grid -->
+  <section class="deck-grid">
+    <!-- Card 1: ClickUp Integration -->
+    <div class="deck-card">
+      <div>
+        <div class="card-header">
+          <div class="card-title">
+            <span>📋</span>
+            <span>ClickUp Brain</span>
+          </div>
+          <span class="card-tag tag-green">Vinculado</span>
+        </div>
+        <div class="card-body" style="margin-top: 0.75rem;">
+          <p>Workspace: <strong>Q1 Digital</strong> (ID: <code>90182843468</code>)</p>
+          <p style="margin-top: 0.35rem;">OAuth 2.0 ativo com Client ID <code>HJDZLNDN...</code> e sincronização total de contexto na IA do Brains.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="btn-action primary" id="openClickUpTaskBtn">
+          <span>Abrir no ClickUp</span>
+          <span>↗</span>
+        </a>
+        <a href="/api/oauth/callback" class="btn-action" id="oauthStatusBtn">
+          <span>OAuth Status</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 2: Master Webhook -->
+    <div class="deck-card">
+      <div>
+        <div class="card-header">
+          <div class="card-title">
+            <span>⚡</span>
+            <span>Master Webhook</span>
+          </div>
+          <span class="card-tag tag-blue">Ativo</span>
+        </div>
+        <div class="card-body" style="margin-top: 0.75rem;">
+          <p>Webhook ID: <code>cf0ebfc8-d71c-4cff-a0f4-71afc9334afc</code></p>
+          <p style="margin-top: 0.35rem;">Roteador semântico de tarefas para despacho determinístico de habilidades em tempo real.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <a href="/api/master-webhook" target="_blank" class="btn-action" id="inspectWebhookBtn">
+          <span>Inspecionar Webhook</span>
+          <span>↗</span>
+        </a>
+        <a href="/api/shield-audit" target="_blank" class="btn-action" id="shieldAuditBtn">
+          <span>Auditoria Hobby Shield</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3: Skills Catalog -->
+    <div class="deck-card">
+      <div>
+        <div class="card-header">
+          <div class="card-title">
+            <span>🧠</span>
+            <span>Catálogo Master</span>
+          </div>
+          <span class="card-tag tag-purple">4.920 Skills</span>
+        </div>
+        <div class="card-body" style="margin-top: 0.75rem;">
+          <p>Indexação Zod com 11 domínios cognitivos (DevOps, QA, Automação, IA, MLOps, Anti-Alucinação).</p>
+          <p style="margin-top: 0.35rem;">Pronto para consulta semântica direta via API REST.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <a href="/api/skills-catalog" target="_blank" class="btn-action" id="viewCatalogBtn">
+          <span>Explorar Catálogo JSON</span>
+          <span>↗</span>
+        </a>
+        <a href="/api/health" target="_blank" class="btn-action" id="viewHealthBtn">
+          <span>Health Check</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Q1 Agent Stack &copy; 2026 &bull; Conectado via ClickUp Brain AI &bull; Vercel Serverless Gateway</p>
+  </footer>
+
+  <!-- Frontend Logic & Telemetry -->
   <script>
     const btn = document.getElementById('activateBtn');
     const btnText = document.getElementById('btnText');
+    const telemetryCard = document.getElementById('telemetryCard');
+    const telemetryStatus = document.getElementById('telemetryStatus');
+    const telemetryLatency = document.getElementById('telemetryLatency');
+
     let isActivated = false;
     let isPending = false;
     let lastClickTime = 0;
 
     btn.addEventListener('click', async () => {
       const now = Date.now();
-      // Proteção contra cliques em rajada (Client-Side Debounce & Anti-Spam)
-      if (isPending || (now - lastClickTime < 2000)) {
+      if (isPending || (now - lastClickTime < 1500)) {
         return;
       }
       lastClickTime = now;
@@ -293,6 +644,9 @@
         isActivated = false;
         btn.classList.remove('activated');
         btnText.textContent = 'ATIVAR';
+        telemetryCard.classList.remove('active');
+        telemetryStatus.textContent = 'Pronto para Disparo';
+        telemetryLatency.textContent = '-- ms';
         return;
       }
 
@@ -300,6 +654,9 @@
       btn.disabled = true;
       btnText.textContent = 'ATIVANDO...';
       btn.style.opacity = '0.85';
+      telemetryStatus.textContent = 'Enviando Handshake...';
+
+      const startTime = performance.now();
 
       try {
         const res = await fetch('/api/master-webhook', {
@@ -310,26 +667,42 @@
           },
           body: JSON.stringify({
             event: 'portal_button_activate',
-            action: 'route_intent',
+            action: 'health_check',
             intent: 'ativacao_direta_portal',
             timestamp: new Date().toISOString()
           })
         });
+
+        const latency = Math.round(performance.now() - startTime);
         
         if (!res.ok) {
-          throw new Error(`Falha na resposta do servidor (${res.status})`);
+          throw new Error(`Falha HTTP ${res.status}`);
         }
+
+        const data = await res.json();
 
         isActivated = true;
         btn.classList.add('activated');
         btnText.textContent = 'ATIVADO';
+        telemetryCard.classList.add('active');
+        telemetryStatus.textContent = 'Online & Verificado';
+        telemetryLatency.textContent = `${latency} ms`;
+
       } catch (err) {
         console.error('Falha de ativação:', err);
+        const latency = Math.round(performance.now() - startTime);
         isActivated = false;
         btn.classList.remove('activated');
-        btnText.textContent = 'ERRO (TENTAR DE NOVO)';
+        btnText.textContent = 'ERRO (REPETIR)';
+        telemetryCard.classList.remove('active');
+        telemetryStatus.textContent = 'Erro de Comunicação';
+        telemetryLatency.textContent = `${latency} ms`;
+
         setTimeout(() => {
-          if (!isActivated) btnText.textContent = 'ATIVAR';
+          if (!isActivated) {
+            btnText.textContent = 'ATIVAR';
+            telemetryStatus.textContent = 'Pronto para Disparo';
+          }
         }, 3500);
       } finally {
         btn.disabled = false;
