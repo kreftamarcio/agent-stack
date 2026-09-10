@@ -39,6 +39,14 @@
       "destination": "/api/honeypot"
     },
     {
+      "source": "/api/auth/:path*",
+      "destination": "/api/auth/:path*"
+    },
+    {
+      "source": "/auth/:path*",
+      "destination": "/api/auth/:path*"
+    },
+    {
       "source": "/",
       "destination": "/api/index"
     },

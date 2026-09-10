@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Q1 Agent Stack — Vercel & ClickUp Brain Gateway</title>
+  <title>Q1 Agent Stack — Gateway Seguro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -17,11 +17,12 @@
 
     :root {
       --bg-base: #05070f;
-      --bg-card: rgba(15, 23, 42, 0.65);
+      --bg-card: rgba(15, 23, 42, 0.7);
       --border-card: rgba(255, 255, 255, 0.08);
       --primary: #6366f1;
       --accent: #10b981;
       --cyan: #06b6d4;
+      --error: #ef4444;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
     }
@@ -41,7 +42,7 @@
       padding: 1.5rem 1rem;
     }
 
-    /* Ambient Glow Orbs */
+    /* Ambient Dynamic Glow */
     .ambient-glow {
       position: absolute;
       top: 15%;
@@ -73,6 +74,217 @@
     @keyframes ambientPulse {
       0% { transform: translateX(-50%) scale(0.9); opacity: 0.7; }
       100% { transform: translateX(-50%) scale(1.15); opacity: 1; }
+    }
+
+    /* ==========================================================================
+       1. LOGIN OVERLAY & CARD
+       ========================================================================== */
+    #loginOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(5, 7, 15, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    #loginOverlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .login-card {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 2.5rem 2.2rem;
+      box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.8),
+        0 0 60px rgba(99, 102, 241, 0.2);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .login-card.shake {
+      animation: shake 0.4s ease-in-out;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-10px); }
+      40%, 80% { transform: translateX(10px); }
+    }
+
+    .login-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(99, 102, 241, 0.2);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: #a5b4fc;
+      margin-bottom: 1.2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .login-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-bottom: 0.4rem;
+    }
+
+    .login-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      text-align: left;
+      margin-bottom: 1.2rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 0.45rem;
+    }
+
+    .input-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .form-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: #ffffff;
+      outline: none;
+      transition: all 0.25s ease;
+    }
+
+    .form-input:focus {
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .btn-toggle-pwd {
+      position: absolute;
+      right: 12px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s;
+    }
+
+    .btn-toggle-pwd:hover {
+      color: #ffffff;
+    }
+
+    .login-error {
+      display: none;
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: #fca5a5;
+      padding: 0.65rem 1rem;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      margin-bottom: 1.2rem;
+      text-align: left;
+    }
+
+    .login-error.show {
+      display: block;
+    }
+
+    .btn-submit-login {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: #ffffff;
+      border: none;
+      padding: 0.9rem 1.5rem;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+      transition: all 0.25s ease;
+    }
+
+    .btn-submit-login:hover {
+      background: linear-gradient(135deg, #4f46e5, #4338ca);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(99, 102, 241, 0.6);
+    }
+
+    .btn-submit-login:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .login-hint {
+      margin-top: 1.25rem;
+      font-size: 0.8rem;
+      color: #64748b;
+      line-height: 1.4;
+    }
+
+    .login-hint code {
+      font-family: 'JetBrains Mono', monospace;
+      color: #94a3b8;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    /* ==========================================================================
+       2. DASHBOARD / PORTAL CONTENT
+       ========================================================================== */
+    #dashboardContent {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 90vh;
+      opacity: 1;
+      transition: opacity 0.4s ease;
     }
 
     /* Header Nav */
@@ -158,6 +370,23 @@
     @keyframes dotPulse {
       0%, 100% { opacity: 1; transform: scale(1); }
       50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .btn-logout {
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: #fca5a5;
+      padding: 0.3rem 0.8rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-logout:hover {
+      background: rgba(239, 68, 68, 0.25);
+      color: #ffffff;
     }
 
     /* Main Hero Area */
@@ -487,142 +716,301 @@
 </head>
 <body>
 
-  <!-- Background Glow FX -->
+  <!-- Ambient Glow Background -->
   <div class="ambient-glow"></div>
   <div class="ambient-glow-secondary"></div>
 
-  <!-- Top Navigation & Status Bar -->
-  <header>
-    <div class="brand">
-      <span class="brand-badge">⚡</span>
-      <span>Q1 Agent Stack</span>
-    </div>
-    <div class="status-group">
-      <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="badge" id="clickupWorkspaceBadge">
-        <span class="badge-dot pulse"></span>
-        <span>ClickUp Brain: Q1 Digital</span>
-      </a>
-      <span class="badge">
-        <span class="badge-dot"></span>
-        <span>4.920 Skills Ativas</span>
-      </span>
-      <span class="badge">
-        <span class="badge-dot"></span>
-        <span>Vercel Hobby: Ready</span>
-      </span>
-    </div>
-  </header>
+  <!-- =========================================================================
+       LOGIN GATE OVERLAY
+       ========================================================================= -->
+  <div id="loginOverlay">
+    <div class="login-card" id="loginCard">
+      <span class="login-badge">🔒 Acesso Restrito</span>
+      <h2 class="login-title">Q1 Agent Stack</h2>
+      <p class="login-desc">Entre com as credenciais do administrador para gerenciar o gateway Vercel & ClickUp Brain.</p>
 
-  <!-- Hero Activation Section -->
-  <main>
-    <h1 class="hero-title">ClickUp Brain & Vercel Gateway</h1>
-    <p class="hero-subtitle">Orquestrador de execução em ciclo fechado com 4.920 habilidades auditadas, automações determinísticas e barreira anti-alucinação.</p>
+      <form id="loginForm" onsubmit="handleLoginSubmit(event)">
+        <div class="login-error" id="loginErrorMsg"></div>
 
-    <div class="button-wrapper">
-      <button id="activateBtn" class="giant-btn" aria-label="Ativar Sistema">
-        <div class="ripple-ring"></div>
-        <svg class="btn-icon" viewBox="0 0 24 24">
-          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-        </svg>
-        <span class="btn-text" id="btnText">ATIVAR</span>
-      </button>
-
-      <div class="telemetry-card" id="telemetryCard">
-        <span>● Status: <strong id="telemetryStatus">Pronto para Disparo</strong></span>
-        <span>|</span>
-        <span>Latência: <strong id="telemetryLatency">-- ms</strong></span>
-      </div>
-    </div>
-  </main>
-
-  <!-- Interactive Control Deck Grid -->
-  <section class="deck-grid">
-    <!-- Card 1: ClickUp Integration -->
-    <div class="deck-card">
-      <div>
-        <div class="card-header">
-          <div class="card-title">
-            <span>📋</span>
-            <span>ClickUp Brain</span>
+        <div class="form-group">
+          <label class="form-label" for="usernameInput">Usuário</label>
+          <div class="input-wrapper">
+            <input type="text" id="usernameInput" class="form-input" placeholder="admin" required autocomplete="username">
           </div>
-          <span class="card-tag tag-green">Vinculado</span>
         </div>
-        <div class="card-body" style="margin-top: 0.75rem;">
-          <p>Workspace: <strong>Q1 Digital</strong> (ID: <code>90182843468</code>)</p>
-          <p style="margin-top: 0.35rem;">OAuth 2.0 ativo com Client ID <code>HJDZLNDN...</code> e sincronização total de contexto na IA do Brains.</p>
-        </div>
-      </div>
-      <div class="card-actions">
-        <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="btn-action primary" id="openClickUpTaskBtn">
-          <span>Abrir no ClickUp</span>
-          <span>↗</span>
-        </a>
-        <a href="/api/oauth/callback" class="btn-action" id="oauthStatusBtn">
-          <span>OAuth Status</span>
-        </a>
-      </div>
-    </div>
 
-    <!-- Card 2: Master Webhook -->
-    <div class="deck-card">
-      <div>
-        <div class="card-header">
-          <div class="card-title">
-            <span>⚡</span>
-            <span>Master Webhook</span>
+        <div class="form-group">
+          <label class="form-label" for="passwordInput">Senha</label>
+          <div class="input-wrapper">
+            <input type="password" id="passwordInput" class="form-input" placeholder="••••••••••••" required autocomplete="current-password">
+            <button type="button" class="btn-toggle-pwd" onclick="togglePasswordVisibility()" aria-label="Mostrar/Ocultar Senha">👁️</button>
           </div>
-          <span class="card-tag tag-blue">Ativo</span>
         </div>
-        <div class="card-body" style="margin-top: 0.75rem;">
-          <p>Webhook ID: <code>cf0ebfc8-d71c-4cff-a0f4-71afc9334afc</code></p>
-          <p style="margin-top: 0.35rem;">Roteador semântico de tarefas para despacho determinístico de habilidades em tempo real.</p>
-        </div>
-      </div>
-      <div class="card-actions">
-        <a href="/api/master-webhook" target="_blank" class="btn-action" id="inspectWebhookBtn">
-          <span>Inspecionar Webhook</span>
-          <span>↗</span>
-        </a>
-        <a href="/api/shield-audit" target="_blank" class="btn-action" id="shieldAuditBtn">
-          <span>Auditoria Hobby Shield</span>
-        </a>
+
+        <button type="submit" class="btn-submit-login" id="submitLoginBtn">
+          <span>Entrar no Painel</span>
+          <span>➔</span>
+        </button>
+      </form>
+
+      <div class="login-hint">
+        Ambiente protegido &bull; Workspace <code>Q1 Digital (90182843468)</code>
       </div>
     </div>
+  </div>
 
-    <!-- Card 3: Skills Catalog -->
-    <div class="deck-card">
-      <div>
-        <div class="card-header">
-          <div class="card-title">
-            <span>🧠</span>
-            <span>Catálogo Master</span>
+  <!-- =========================================================================
+       AUTHENTICATED DASHBOARD CONTENT
+       ========================================================================= -->
+  <div id="dashboardContent">
+    <!-- Top Navigation & Status Bar -->
+    <header>
+      <div class="brand">
+        <span class="brand-badge">⚡</span>
+        <span>Q1 Agent Stack</span>
+      </div>
+      <div class="status-group">
+        <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="badge" id="clickupWorkspaceBadge">
+          <span class="badge-dot pulse"></span>
+          <span>ClickUp Brain: Q1 Digital</span>
+        </a>
+        <span class="badge">
+          <span class="badge-dot"></span>
+          <span>4.920 Skills Ativas</span>
+        </span>
+        <span class="badge" id="userBadge">
+          <span class="badge-dot"></span>
+          <span id="usernameDisplay">admin</span>
+        </span>
+        <button class="btn-logout" onclick="handleLogout()" title="Encerrar Sessão">
+          Sair ⎋
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Activation Section -->
+    <main>
+      <h1 class="hero-title">ClickUp Brain & Vercel Gateway</h1>
+      <p class="hero-subtitle">Orquestrador de execução em ciclo fechado com 4.920 habilidades auditadas, automações determinísticas e barreira anti-alucinação.</p>
+
+      <div class="button-wrapper">
+        <button id="activateBtn" class="giant-btn" aria-label="Ativar Sistema">
+          <div class="ripple-ring"></div>
+          <svg class="btn-icon" viewBox="0 0 24 24">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+          <span class="btn-text" id="btnText">ATIVAR</span>
+        </button>
+
+        <div class="telemetry-card" id="telemetryCard">
+          <span>● Status: <strong id="telemetryStatus">Pronto para Disparo</strong></span>
+          <span>|</span>
+          <span>Latência: <strong id="telemetryLatency">-- ms</strong></span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Interactive Control Deck Grid -->
+    <section class="deck-grid">
+      <!-- Card 1: ClickUp Integration -->
+      <div class="deck-card">
+        <div>
+          <div class="card-header">
+            <div class="card-title">
+              <span>📋</span>
+              <span>ClickUp Brain</span>
+            </div>
+            <span class="card-tag tag-green">Vinculado</span>
           </div>
-          <span class="card-tag tag-purple">4.920 Skills</span>
+          <div class="card-body" style="margin-top: 0.75rem;">
+            <p>Workspace: <strong>Q1 Digital</strong> (ID: <code>90182843468</code>)</p>
+            <p style="margin-top: 0.35rem;">OAuth 2.0 ativo com Client ID <code>HJDZLNDN...</code> e sincronização total de contexto na IA do Brains.</p>
+          </div>
         </div>
-        <div class="card-body" style="margin-top: 0.75rem;">
-          <p>Indexação Zod com 11 domínios cognitivos (DevOps, QA, Automação, IA, MLOps, Anti-Alucinação).</p>
-          <p style="margin-top: 0.35rem;">Pronto para consulta semântica direta via API REST.</p>
+        <div class="card-actions">
+          <a href="https://q1digital.clickup.com/t/90182843468/z9c630k56b" target="_blank" rel="noopener" class="btn-action primary" id="openClickUpTaskBtn">
+            <span>Abrir no ClickUp</span>
+            <span>↗</span>
+          </a>
+          <a href="/api/oauth/callback" class="btn-action" id="oauthStatusBtn">
+            <span>OAuth Status</span>
+          </a>
         </div>
       </div>
-      <div class="card-actions">
-        <a href="/api/skills-catalog" target="_blank" class="btn-action" id="viewCatalogBtn">
-          <span>Explorar Catálogo JSON</span>
-          <span>↗</span>
-        </a>
-        <a href="/api/health" target="_blank" class="btn-action" id="viewHealthBtn">
-          <span>Health Check</span>
-        </a>
+
+      <!-- Card 2: Master Webhook -->
+      <div class="deck-card">
+        <div>
+          <div class="card-header">
+            <div class="card-title">
+              <span>⚡</span>
+              <span>Master Webhook</span>
+            </div>
+            <span class="card-tag tag-blue">Ativo</span>
+          </div>
+          <div class="card-body" style="margin-top: 0.75rem;">
+            <p>Webhook ID: <code>cf0ebfc8-d71c-4cff-a0f4-71afc9334afc</code></p>
+            <p style="margin-top: 0.35rem;">Roteador semântico de tarefas para despacho determinístico de habilidades em tempo real.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="/api/master-webhook" target="_blank" class="btn-action" id="inspectWebhookBtn">
+            <span>Inspecionar Webhook</span>
+            <span>↗</span>
+          </a>
+          <a href="/api/shield-audit" target="_blank" class="btn-action" id="shieldAuditBtn">
+            <span>Auditoria Hobby Shield</span>
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>Q1 Agent Stack &copy; 2026 &bull; Conectado via ClickUp Brain AI &bull; Vercel Serverless Gateway</p>
-  </footer>
+      <!-- Card 3: Skills Catalog -->
+      <div class="deck-card">
+        <div>
+          <div class="card-header">
+            <div class="card-title">
+              <span>🧠</span>
+              <span>Catálogo Master</span>
+            </div>
+            <span class="card-tag tag-purple">4.920 Skills</span>
+          </div>
+          <div class="card-body" style="margin-top: 0.75rem;">
+            <p>Indexação Zod com 11 domínios cognitivos (DevOps, QA, Automação, IA, MLOps, Anti-Alucinação).</p>
+            <p style="margin-top: 0.35rem;">Pronto para consulta semântica direta via API REST.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="/api/skills-catalog" target="_blank" class="btn-action" id="viewCatalogBtn">
+            <span>Explorar Catálogo JSON</span>
+            <span>↗</span>
+          </a>
+          <a href="/api/health" target="_blank" class="btn-action" id="viewHealthBtn">
+            <span>Health Check</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-  <!-- Frontend Logic & Telemetry -->
+    <!-- Footer -->
+    <footer>
+      <p>Q1 Agent Stack &copy; 2026 &bull; Conectado via ClickUp Brain AI &bull; Vercel Serverless Gateway</p>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
   <script>
+    // =========================================================================
+    // AUTHENTICATION LOGIC
+    // =========================================================================
+    const loginOverlay = document.getElementById('loginOverlay');
+    const loginCard = document.getElementById('loginCard');
+    const loginErrorMsg = document.getElementById('loginErrorMsg');
+    const usernameInput = document.getElementById('usernameInput');
+    const passwordInput = document.getElementById('passwordInput');
+    const submitLoginBtn = document.getElementById('submitLoginBtn');
+    const usernameDisplay = document.getElementById('usernameDisplay');
+
+    function checkExistingSession() {
+      const token = localStorage.getItem('q1_auth_token');
+      const savedUser = localStorage.getItem('q1_auth_user');
+
+      if (!token) {
+        showLoginScreen();
+        return;
+      }
+
+      // Validar sessão com backend
+      fetch('/api/auth/verify', {
+        headers: { 'Authorization': `Bearer ${token}` }
+      })
+      .then(res => res.json())
+      .then(data => {
+        if (data.ok && data.authenticated) {
+          unlockDashboard(data.user?.username || savedUser || 'admin');
+        } else {
+          localStorage.removeItem('q1_auth_token');
+          showLoginScreen();
+        }
+      })
+      .catch(() => {
+        // Se a API estiver offline, mas tiver token válido localmente
+        if (savedUser) unlockDashboard(savedUser);
+        else showLoginScreen();
+      });
+    }
+
+    function showLoginScreen() {
+      loginOverlay.classList.remove('hidden');
+      setTimeout(() => usernameInput.focus(), 200);
+    }
+
+    function unlockDashboard(user) {
+      loginOverlay.classList.add('hidden');
+      usernameDisplay.textContent = user;
+    }
+
+    async function handleLoginSubmit(event) {
+      event.preventDefault();
+      loginErrorMsg.classList.remove('show');
+      loginErrorMsg.textContent = '';
+      submitLoginBtn.disabled = true;
+      submitLoginBtn.innerHTML = '<span>Verificando...</span>';
+
+      const username = usernameInput.value.trim();
+      const password = passwordInput.value;
+
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username, password })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || 'Usuário ou senha incorretos.');
+        }
+
+        // Sucesso
+        localStorage.setItem('q1_auth_token', data.token);
+        localStorage.setItem('q1_auth_user', data.user.username);
+        unlockDashboard(data.user.username);
+
+      } catch (err) {
+        loginErrorMsg.textContent = err.message;
+        loginErrorMsg.classList.add('show');
+        loginCard.classList.add('shake');
+        setTimeout(() => loginCard.classList.remove('shake'), 500);
+        passwordInput.value = '';
+        passwordInput.focus();
+      } finally {
+        submitLoginBtn.disabled = false;
+        submitLoginBtn.innerHTML = '<span>Entrar no Painel</span><span>➔</span>';
+      }
+    }
+
+    function handleLogout() {
+      localStorage.removeItem('q1_auth_token');
+      localStorage.removeItem('q1_auth_user');
+      passwordInput.value = '';
+      showLoginScreen();
+    }
+
+    function togglePasswordVisibility() {
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+      } else {
+        passwordInput.type = 'password';
+      }
+    }
+
+    // Executa verificação inicial ao carregar a página
+    checkExistingSession();
+
+    // =========================================================================
+    // BUTTON TELEMETRY & ACTIVATION
+    // =========================================================================
     const btn = document.getElementById('activateBtn');
     const btnText = document.getElementById('btnText');
     const telemetryCard = document.getElementById('telemetryCard');
@@ -657,12 +1045,14 @@
       telemetryStatus.textContent = 'Enviando Handshake...';
 
       const startTime = performance.now();
+      const authToken = localStorage.getItem('q1_auth_token') || '';
 
       try {
         const res = await fetch('/api/master-webhook', {
           method: 'POST',
           headers: { 
             'Content-Type': 'application/json',
+            'Authorization': authToken ? `Bearer ${authToken}` : '',
             'X-Portal-Action': 'ACTIVE_CLIENT_HANDSHAKE'
           },
           body: JSON.stringify({
