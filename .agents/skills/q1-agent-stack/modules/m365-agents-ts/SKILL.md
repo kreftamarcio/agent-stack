@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: "@microsoft/agents-hosting, @microsoft/agents-hosting-express, @microsoft/agents-activity, @microsoft/agents-copilotstudio-client"
-category: "Coding, DevOps & Infra"
 ---
 
 # Microsoft 365 Agents SDK (TypeScript)

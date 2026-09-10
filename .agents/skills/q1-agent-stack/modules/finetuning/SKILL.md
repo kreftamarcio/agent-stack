@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "0.0.0-placeholder"
-category: "AI Agents & LLM Engineering"
 ---
 
 # Fine-Tuning on Microsoft Foundry

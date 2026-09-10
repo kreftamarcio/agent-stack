@@ -1,7 +1,6 @@
 ---
 name: "yeet"
 description: "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`)."
-category: "Coding, DevOps & Infra"
 ---
 
 ## Prerequisites
@@ -131,9 +130,3 @@ Describe the user-facing or maintainer-facing problem, including cause and effec
 
 Describe the net implementation change in concise prose.
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **yeet** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

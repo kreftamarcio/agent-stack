@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-eventgrid
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Grid SDK for Python

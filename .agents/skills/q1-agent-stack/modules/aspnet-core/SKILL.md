@@ -1,7 +1,6 @@
 ---
 name: aspnet-core
 description: Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication, authorization, testing, performance, deployment, or ASP.NET Core upgrades.
-category: "Coding, DevOps & Infra"
 ---
 
 # ASP.NET Core
@@ -60,9 +59,3 @@ Load the smallest set of references that fits the task. Do not load every refere
 - When generating new code, start from the correct `dotnet new` template and keep the generated structure recognizable.
 - When editing an existing solution, follow the solution's conventions first and use these references to avoid framework misuse or outdated patterns.
 - When a task mentions "latest", verify the feature on Microsoft Learn or the ASP.NET Core docs repo before relying on memory.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aspnet-core** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

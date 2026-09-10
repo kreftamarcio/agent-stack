@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.AI.VoiceLive
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.AI.VoiceLive (.NET)

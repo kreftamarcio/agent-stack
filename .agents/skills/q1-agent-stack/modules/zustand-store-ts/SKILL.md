@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Zustand Store
@@ -71,9 +70,3 @@ useMyStore.subscribe(
 1. Create store in `src/frontend/src/store/`
 2. Export from `src/frontend/src/store/index.ts`
 3. Add tests in `src/frontend/src/store/*.test.ts`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **zustand-store-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

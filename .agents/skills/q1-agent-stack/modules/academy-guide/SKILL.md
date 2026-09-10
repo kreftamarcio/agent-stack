@@ -16,7 +16,6 @@ description: >
   and an Academy recommendation belong together. Only recommend on a strong
   match; never invent Academy content.
 license: Complete terms in LICENSE.txt
-category: "AI Agents & LLM Engineering"
 ---
 
 # Claude Academy guide
@@ -146,9 +145,3 @@ applies to its items — strong matches only, at most 2 items, URLs
 copied verbatim and only ever under `https://academy.claude.com/`.
 The catalog can include gated courses, so when you recommend an item
 with `visibility: "gated"`, mention that it needs an Academy sign-in.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Academy Guide**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

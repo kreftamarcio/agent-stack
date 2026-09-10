@@ -3,7 +3,6 @@ name: notion-spec-to-implementation
 description: Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.
 metadata:
   short-description: Turn Notion specs into implementation plans, tasks, and progress tracking
-category: "Evals, Testing & Quality"
 ---
 
 # Spec to Implementation
@@ -57,9 +56,3 @@ After successful login, the user will have to restart codex. You should finish y
 ## References and examples
 - `reference/` — parsing patterns, plan/task templates, progress cadence (e.g., `spec-parsing.md`, `standard-implementation-plan.md`, `task-creation.md`, `progress-tracking.md`).
 - `examples/` — end-to-end walkthroughs (e.g., `ui-component.md`, `api-feature.md`, `database-migration.md`).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **notion-spec-to-implementation** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

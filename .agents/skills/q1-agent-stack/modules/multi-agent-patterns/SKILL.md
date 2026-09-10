@@ -1,14 +1,7 @@
 ---
 name: multi-agent-patterns
 description: "This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordination, explicit handoffs, parallel execution, or a decision on whether multiple agents are justified."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Orquestração e coordenação de múltiplos agentes com papéis distintos**
-- **Leilão de tarefas, handoffs acíclicos e comunicação inter-agentes**
-- **Prevenção de conflitos e deadlocks em enxames agênticos**
 
 # Multi-Agent Architecture Patterns
 

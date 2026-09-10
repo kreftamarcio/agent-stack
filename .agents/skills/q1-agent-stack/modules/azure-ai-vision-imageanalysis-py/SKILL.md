@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-vision-imageanalysis
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Vision Image Analysis SDK for Python

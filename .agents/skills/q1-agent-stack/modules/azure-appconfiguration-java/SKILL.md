@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-data-appconfiguration
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure App Configuration SDK for Java

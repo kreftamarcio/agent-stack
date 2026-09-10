@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # ADO Wiki Converter
@@ -247,9 +246,3 @@ The converted ADO wiki must maintain the same quality standards:
 - The script should work with **any VitePress wiki**, not just this specific one
 - Print statistics at the end showing count of each transformation type
 - Script uses zero external dependencies — only Node.js builtins
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-ado-convert** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "3.2.1"
 compatibility: Requires Azure CLI (az) for configuration and testing
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Gateway

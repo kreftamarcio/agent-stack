@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-communication-callingserver
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Communication CallingServer (Java) - DEPRECATED
@@ -94,9 +93,3 @@ See the `azure-communication-callautomation-java` skill for:
 
 - "callingserver legacy", "deprecated calling SDK"
 - "migrate callingserver to callautomation"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-communication-callingserver-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -3,7 +3,6 @@ name: gh-address-comments
 description: Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.
 metadata:
   short-description: Address comments in a GitHub PR review
-category: "Coding, DevOps & Infra"
 ---
 
 # PR Comment Handler
@@ -24,9 +23,3 @@ Prereq: ensure `gh` is authenticated (for example, run `gh auth login` once), th
 
 Notes:
 - If gh hits auth/rate issues mid-run, prompt the user to re-authenticate with `gh auth login`, then retry.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gh-address-comments** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

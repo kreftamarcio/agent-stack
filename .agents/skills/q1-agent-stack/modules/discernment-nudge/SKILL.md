@@ -17,13 +17,7 @@ description: >
   to double-check, cite, or review — the skill file explains these
   boundaries and the exact output format.
 license: Complete terms in LICENSE.txt
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Tarefas relacionadas a discernment nudge no ecossistema de agentes**
-- **Aplicação prática de discernment nudge sob arquitetura de ia**
 
 # Discernment nudge
 

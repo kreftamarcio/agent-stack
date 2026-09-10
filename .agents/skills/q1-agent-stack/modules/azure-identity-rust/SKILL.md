@@ -7,7 +7,6 @@ license: MIT
 metadata:
   author: Microsoft
   package: azure_identity
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Identity library for Rust

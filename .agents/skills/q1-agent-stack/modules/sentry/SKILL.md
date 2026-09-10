@@ -1,71 +1,120 @@
 ---
-name: sentry
-description: >-
-  Assists with monitoring application errors, performance, and user experience using Sentry.
-  Use when integrating Sentry SDKs, configuring alerting, analyzing stack traces, uploading
-  source maps, or tracking release health in production. Trigger words: sentry, error
-  monitoring, error tracking, performance monitoring, source maps, session replay.
-license: Apache-2.0
-compatibility: "No special requirements"
-metadata:
-  author: terminal-skills
-  version: "1.0.0"
-  category: development
-  tags: ["sentry", "error-monitoring", "performance", "observability", "debugging"]
-category: "Coding, DevOps & Infra"
+name: "sentry"
+description: "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command."
 ---
 
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Tarefas relacionadas a sentry no ecossistema de agentes**
-- **Aplicação prática de sentry sob arquitetura de ia**
 
-# Sentry
+# Sentry (Read-only Observability)
 
-## Overview
+## Quick start
 
-Sentry is an error monitoring and performance platform that captures unhandled exceptions, tracks request performance with Web Vitals, records session replays, and alerts on regressions. It supports JavaScript, Python, Go, and mobile platforms with auto-instrumentation, source-mapped stack traces, and release health tracking.
+- If not already authenticated, ask the user to run `sentry auth login` or set `SENTRY_AUTH_TOKEN` as an env var.
+- The CLI auto-detects org/project from DSNs in `.env` files, source code, config defaults, and directory names. Only specify `<org>/<project>` if auto-detection fails or picks the wrong target.
+- Defaults: time range `24h`, environment `production`, limit 20.
+- Always use `--json` when processing output programmatically. Use `--json --fields` to select specific fields and reduce output size.
+- Use `sentry schema <resource>` to discover API endpoints quickly.
 
-## Instructions
+If the CLI is not installed, give the user these steps:
+1. Install the Sentry CLI: `curl https://cli.sentry.dev/install -fsS | bash`
+2. Authenticate: `sentry auth login`
+3. Confirm authentication: `sentry auth status`
+- Never ask the user to paste the full token in chat. Ask them to set it locally and confirm when ready.
 
-- When integrating the SDK, call `Sentry.init()` with `dsn`, `environment`, `release`, and `tracesSampleRate`, choosing the framework-specific SDK (`@sentry/nextjs`, `@sentry/sveltekit`, `sentry-sdk` for Python) for automatic instrumentation.
-- When configuring error tracking, set up `Sentry.setUser()` after login for user correlation, add custom tags with `Sentry.setTag()` for filtering, and configure `ignoreErrors` for known harmless errors from browser extensions and third-party scripts.
-- When uploading source maps, use `@sentry/vite-plugin` or `@sentry/webpack-plugin` in the CI build step to map minified stack traces back to original source code, associating them with the release version.
-- When monitoring performance, set `tracesSampleRate` to 0.1-0.2 in production, add custom spans with `Sentry.startSpan()` for business-critical operations, and monitor Web Vitals (LCP, CLS, INP) for real user experience.
-- When setting up alerts, configure rules for error rate spikes rather than individual errors, integrate with Slack or PagerDuty, and filter by environment and error level.
-- When using session replay, set `replaysOnErrorSampleRate: 1.0` for all error sessions and `replaysSessionSampleRate: 0.1` for general sampling, with privacy masking for sensitive data.
+## Core tasks (use Sentry CLI)
 
-## Examples
+Use the `sentry` CLI for all queries. It handles authentication, org/project detection, pagination, and retries automatically. Use `--json` for machine-readable output.
 
-### Example 1: Set up Sentry for a Next.js production app
+### 1) List issues (ordered by most recent)
 
-**User request:** "Add Sentry error monitoring and performance tracking to my Next.js app"
+```bash
+sentry issue list \
+  --query "is:unresolved environment:production" \
+  --period 24h \
+  --limit 20 \
+  --json --fields shortId,title,priority,level,status
+```
 
-**Actions:**
-1. Install `@sentry/nextjs` and run the setup wizard to configure `sentry.client.config.ts` and `sentry.server.config.ts`
-2. Configure `Sentry.init()` with environment, release, and `tracesSampleRate: 0.2`
-3. Add source map upload to the CI build pipeline with `@sentry/nextjs` webpack integration
-4. Set up Slack alerts for error rate spikes in the production environment
+If auto-detection doesn't resolve org/project, pass them explicitly:
+```bash
+sentry issue list {your-org}/{your-project} \
+  --query "is:unresolved environment:production" \
+  --period 24h \
+  --limit 20 \
+  --json
+```
 
-**Output:** A Next.js app with automatic error capture, source-mapped stack traces, performance monitoring, and Slack alerting.
+### 2) Resolve an issue short ID to issue detail
 
-### Example 2: Track release health and identify regressions
+```bash
+sentry issue view {ABC-123} --json
+```
 
-**User request:** "Set up release tracking to identify which deployment introduced a bug"
+Use the short ID format (e.g., `ABC-123`), not the numeric ID.
 
-**Actions:**
-1. Configure `release` in `Sentry.init()` using the git commit SHA or semantic version
-2. Integrate with GitHub to link releases to commits for suspect commit detection
-3. Set up deploy tracking to mark when releases go to staging and production
-4. Configure regression alerts that notify when a previously resolved issue reappears
+### 3) Issue detail
 
-**Output:** Release health monitoring with crash-free session tracking, suspect commits, and regression alerts.
+```bash
+sentry issue view {ABC-123}
+```
 
-## Guidelines
+### 4) Issue events
 
-- Set `tracesSampleRate` to 0.1-0.2 in production since 100% sampling is expensive and unnecessary.
-- Upload source maps in CI since unreadable minified stack traces are not useful for debugging.
-- Set `environment` and `release` on every `Sentry.init()` call to filter errors by staging versus production.
-- Use `Sentry.setUser()` after login to correlate errors with specific users for support.
-- Configure alert rules for error rate spikes rather than individual errors to reduce noise.
-- Set `ignoreErrors` for known harmless errors from browser extensions, network timeouts, and third-party scripts.
+```bash
+sentry issue events {ABC-123} --limit 20 --json
+```
+
+### 5) Event detail
+
+```bash
+sentry event view {your-org}/{your-project}/{event_id} --json
+```
+
+### 6) AI-powered root cause analysis
+
+```bash
+sentry issue explain {ABC-123}
+```
+
+### 7) AI-powered fix plan
+
+```bash
+sentry issue plan {ABC-123}
+```
+
+## Fallback: arbitrary API access
+
+For endpoints not covered by dedicated CLI commands, use `sentry api`:
+```bash
+sentry api /api/0/organizations/{your-org}/ --method GET
+```
+
+Use `sentry schema` to discover available API endpoints:
+```bash
+sentry schema issues
+```
+
+## Inputs and defaults
+
+- `org_slug`, `project_slug`: auto-detected by the CLI from DSNs, env vars, and directory names. Override with positional `{your-org}/{your-project}` if auto-detection fails.
+- `time_range`: default `24h` (pass as `--period 24h`).
+- `environment`: default `prod` (pass as part of `--query`, e.g., `environment:production`).
+- `limit`: default 20 (pass as `--limit`).
+- `search_query`: optional `--query` parameter, uses Sentry search syntax (e.g., `is:unresolved`, `assigned:me`).
+- `issue_short_id`: use directly with `sentry issue view`.
+
+## Output formatting rules
+
+- Issue list: show title, short_id, status, first_seen, last_seen, count, environments, top_tags; order by most recent.
+- Event detail: include culprit, timestamp, environment, release, url.
+- If no results, state explicitly.
+- Redact PII in output (emails, IPs). Do not print raw stack traces.
+- Never echo auth tokens.
+
+## Golden test inputs
+
+- Org: `{your-org}`
+- Project: `{your-project}`
+- Issue short ID: `{ABC-123}`
+
+Example prompt: "List the top 10 open issues for prod in the last 24h."
+Expected: ordered list with titles, short IDs, counts, last seen.

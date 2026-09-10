@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-contentsafety
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Content Safety SDK for Java
@@ -296,9 +295,3 @@ AZURE_TOKEN_CREDENTIALS=prod  # Required only if DefaultAzureCredential is used 
 - "blocklist management"
 - "hate speech detection"
 - "harmful content filter"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-contentsafety-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

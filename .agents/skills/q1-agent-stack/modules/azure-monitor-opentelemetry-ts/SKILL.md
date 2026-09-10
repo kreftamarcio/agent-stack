@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/monitor-opentelemetry'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Monitor OpenTelemetry SDK for TypeScript
@@ -329,9 +328,3 @@ import {
 4. **Set sampling ratio** - For high-traffic applications
 5. **Add custom dimensions** - Use span processors for enrichment
 6. **Graceful shutdown** - Call `shutdownAzureMonitor()` to flush telemetry
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-monitor-opentelemetry-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

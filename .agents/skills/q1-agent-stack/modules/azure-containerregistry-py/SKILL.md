@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-containerregistry
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Container Registry SDK for Python

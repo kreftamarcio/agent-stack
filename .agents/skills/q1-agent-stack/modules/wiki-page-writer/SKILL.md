@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Wiki Page Writer
@@ -105,9 +104,3 @@ description: "One-line description"
 - Escape bare generics outside code fences: `` `List<T>` `` not bare `List<T>`
 - No `<br/>` in Mermaid blocks
 - All hex colors must be 3 or 6 digits
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wiki-page-writer** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: figma-create-new-file
 description: Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan resolution via whoami if needed. Usage — /figma-create-new-file [editorType] [fileName] (e.g. /figma-create-new-file figjam My Whiteboard)
-category: "Design, Frontend & Creative"
 ---
 
 # create_new_file — Create a New Figma File
@@ -67,9 +66,3 @@ Use the `file_key` for subsequent tool calls like `use_figma`.
 - The file is created in the user's **drafts folder** for the selected plan.
 - Only `"design"` and `"figjam"` editor types are supported.
 - If `use_figma` is your next step, load the `figma-use` skill before calling it.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **figma-create-new-file** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

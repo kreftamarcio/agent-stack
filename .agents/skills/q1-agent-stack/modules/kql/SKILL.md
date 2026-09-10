@@ -1,7 +1,6 @@
 ---
 name: kql
 description: "KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns, serialization, memory management, result-size discipline, and advanced functions (geo, vector, graph). USE THIS SKILL whenever writing, debugging, or reviewing KQL queries — even simple ones — because the gotchas section prevents the most common errors that waste tool calls and cause expensive retry cascades. Trigger on: KQL, Kusto, ADX, Azure Data Explorer, Fabric Real-Time Intelligence, EventHouse, Log Analytics, log analysis, data exploration, time series, anomaly detection, summarize, where clause, join, extend, project, let statement, parse operator, extract function, any mention of pipe-forward query syntax."
-category: "Data, ML & Research"
 ---
 
 # KQL Mastery
@@ -441,9 +440,3 @@ Before running any KQL query, mentally check:
 7. **Datetime literals valid?** Using `datetime(2024-01-01)` not `datetime(2024)` or bare integers
 8. **Complex by-expressions?** Use `| extend` first, then `| summarize by` the computed column
 9. **Error recovery plan?** If a query fails, fix the specific error — don't change strategy
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kql** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

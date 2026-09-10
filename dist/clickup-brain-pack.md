@@ -2,19 +2,19 @@
 
 > Documento canônico sincronizado automaticamente pelo pipeline de CI/CD.
 > Workspace: 90182843468 | Doc: 2kzn1z2c-3358 | Page: 2kzn1z2c-2218
-> Versão: 1.0.0 | Gerado em: 2026-09-10T08:55:18.413Z
+> Versão: 1.0.0 | Gerado em: 2026-09-10T09:03:16.359Z
 
 ---
 ## 📊 RESUMO EXECUTIVO DO ECOSSISTEMA
 
-- **Total de Skills Auditadas:** 4930
+- **Total de Skills Auditadas:** 5026
 - **Status da Suíte:** 100% Passando em Testes Adversariais
 - **Distribuição por Domínio:**
-  - **CONTEXT:** 300 skills
+  - **CONTEXT:** 305 skills
   - **AUTOMATION:** 1978 skills
   - **DESIGN:** 711 skills
-  - **SECURITY:** 249 skills
-  - **QUALITY:** 435 skills
+  - **SECURITY:** 332 skills
+  - **QUALITY:** 443 skills
   - **PLUGINS:** 12 skills
   - **MLOPS:** 110 skills
   - **AGENTS:** 884 skills
@@ -3626,7 +3626,7 @@
 | `youtube-summarizer` | youtube-summarizer | `structurally_verified` |
 | `youtube-transcript` | youtube-transcript | `structurally_verified` |
 
-### 🌐 Domínio: QUALITY (435 Habilidades)
+### 🌐 Domínio: QUALITY (443 Habilidades)
 
 | ID da Skill | Nome Canônico | Status |
 |---|---|---|
@@ -3658,6 +3658,7 @@
 | `457-golang-testing` | golang-testing | `structurally_verified` |
 | `ab-test-setup` | ab-test-setup | `structurally_verified` |
 | `ab-testing` | ab-testing | `structurally_verified` |
+| `accessibility` | Accessibility | `structurally_verified` |
 | `accint-commitments` | accint-commitments | `structurally_verified` |
 | `acquire-codebase-knowledge` | acquire-codebase-knowledge | `structurally_verified` |
 | `ad-campaign-analyzer` | ad-campaign-analyzer | `structurally_verified` |
@@ -3698,6 +3699,7 @@
 | `bats-testing-patterns` | bats-testing-patterns | `structurally_verified` |
 | `beautiful-prose` | beautiful-prose | `structurally_verified` |
 | `behavioral-evals` | behavioral-evals | `structurally_verified` |
+| `best-practices` | Best Practices | `structurally_verified` |
 | `bhauman-clojure-mcp-light-clojure-eval` | clojure-eval | `structurally_verified` |
 | `binary-analysis-patterns` | binary-analysis-patterns | `structurally_verified` |
 | `bootstrap-realtime-eval` | bootstrap-realtime-eval | `structurally_verified` |
@@ -3740,6 +3742,7 @@
 | `concise-planning` | concise-planning | `structurally_verified` |
 | `conductor-implement` | conductor-implement | `structurally_verified` |
 | `conductor-validator` | conductor-validator | `structurally_verified` |
+| `constraint-driven-development` | Constraint Driven Development | `structurally_verified` |
 | `context-map` | context-map | `structurally_verified` |
 | `contract-boundary-guard` | Contract Boundary Guard | `structurally_verified` |
 | `convex-test` | convex-test | `structurally_verified` |
@@ -3747,6 +3750,7 @@
 | `copilot-doublecheck` | Double Check Verification Protocol | `structurally_verified` |
 | `copilot-instructions-blueprint-generator` | copilot-instructions-blueprint-generator | `structurally_verified` |
 | `copilot-quality-playbook` | Quality Engineering Playbook | `structurally_verified` |
+| `core-web-vitals` | Core Web Vitals | `structurally_verified` |
 | `cpo-claude-md-improver` | Agent Memory & Instruction Refinement Engine | `structurally_verified` |
 | `cpo-code-review` | Adversarial Code Review Guidelines | `structurally_verified` |
 | `cpo-pr-review-toolkit` | Pull Request Review Toolkit & Diff Checklist | `structurally_verified` |
@@ -3854,6 +3858,7 @@
 | `idea-refine` | idea-refine | `structurally_verified` |
 | `image-enhancer` | image-enhancer | `structurally_verified` |
 | `implement` | implement | `structurally_verified` |
+| `interview-me` | Interview Me | `structurally_verified` |
 | `investigate-first` | investigate-first | `structurally_verified` |
 | `java-junit` | java-junit | `structurally_verified` |
 | `java-springboot` | java-springboot | `structurally_verified` |
@@ -3915,6 +3920,7 @@
 | `page-cro` | page-cro | `structurally_verified` |
 | `paywall-upgrade-cro` | paywall-upgrade-cro | `structurally_verified` |
 | `pci-compliance` | pci-compliance | `structurally_verified` |
+| `performance` | Performance | `structurally_verified` |
 | `performance-engineer` | performance-engineer | `structurally_verified` |
 | `pester-migration` | pester-migration | `structurally_verified` |
 | `pester-should-migration` | pester-should-migration | `structurally_verified` |
@@ -4044,6 +4050,7 @@
 | `update-specification` | update-specification | `structurally_verified` |
 | `upgrade-evals` | upgrade-evals | `structurally_verified` |
 | `upstash-qstash` | upstash-qstash | `structurally_verified` |
+| `using-agent-skills` | Using Agent Skills | `structurally_verified` |
 | `verification-before-completion` | verification-before-completion | `structurally_verified` |
 | `verification-quality-assurance` | Verification & Quality Assurance | `structurally_verified` |
 | `verify-agent-action` | verify-agent-action | `structurally_verified` |
@@ -4054,6 +4061,7 @@
 | `web-design-systems-wcag-accessibility-gates-and-core-web-vitals-budgets-in-ci` | Web Design Systems, WCAG Accessibility Gates and Core Web Vitals Budgets in CI | `structurally_verified` |
 | `web-infra-dev-rsdoctor-code-reviewer` | code-reviewer | `structurally_verified` |
 | `web-infra-dev-rstest-testing` | testing | `structurally_verified` |
+| `web-quality-audit` | Web Quality Audit | `structurally_verified` |
 | `web-security-testing` | web-security-testing | `structurally_verified` |
 | `webdriverio-skill` | webdriverio-skill | `structurally_verified` |
 | `wjttc-builder` | wjttc-builder | `structurally_verified` |
@@ -4066,7 +4074,344 @@
 | `yeachan-heo-oh-my-codex-code-review` | code-review | `structurally_verified` |
 | `zereight-gitlab-mcp-tdd` | tdd | `structurally_verified` |
 
-### 🌐 Domínio: CONTEXT (300 Habilidades)
+### 🌐 Domínio: SECURITY (332 Habilidades)
+
+| ID da Skill | Nome Canônico | Status |
+|---|---|---|
+| `007` | 007 | `structurally_verified` |
+| `012-doc-coauthoring` | doc-coauthoring | `structurally_verified` |
+| `105-security-ownership-map` | security-ownership-map | `structurally_verified` |
+| `110-docs-audit-and-refresh` | docs-audit-and-refresh | `structurally_verified` |
+| `114-git-guardrails-claude-code` | git-guardrails-claude-code | `structurally_verified` |
+| `149-seo-audit` | seo-audit | `structurally_verified` |
+| `174-claude-security` | claude-security | `structurally_verified` |
+| `245-security-best-practices` | security-best-practices | `structurally_verified` |
+| `246-security-threat-model` | security-threat-model | `structurally_verified` |
+| `459-golang-security` | golang-security | `structurally_verified` |
+| `461-azure-compliance` | azure-compliance | `structurally_verified` |
+| `474-minimal-run-and-audit` | minimal-run-and-audit | `structurally_verified` |
+| `a11y-audit` | a11y-audit | `structurally_verified` |
+| `accessibility-compliance-accessibility-audit` | accessibility-compliance-accessibility-audit | `structurally_verified` |
+| `accesslint-audit` | accesslint-audit | `structurally_verified` |
+| `accesslint-scan` | accesslint-scan | `structurally_verified` |
+| `accint-frames` | accint-frames | `structurally_verified` |
+| `address-sanitizer` | Address Sanitizer | `structurally_verified` |
+| `adversarial-redteam-probe` | adversarial-redteam-probe | `structurally_verified` |
+| `affaan-m-everything-claude-code-django-security` | django-security | `structurally_verified` |
+| `aflpp` | Aflpp | `structurally_verified` |
+| `agent-authentication` | agent-authentication | `structurally_verified` |
+| `agent-supply-chain-security` | agent-supply-chain-security | `structurally_verified` |
+| `ai-code-review` | ai-code-review | `structurally_verified` |
+| `akf-trust-metadata` | akf-trust-metadata | `structurally_verified` |
+| `algorand-vulnerability-scanner` | Algorand Vulnerability Scanner | `structurally_verified` |
+| `alinaqi-claude-bootstrap-security` | security | `structurally_verified` |
+| `anti-deception` | anti-deception | `structurally_verified` |
+| `anti-reversing-techniques` | anti-reversing-techniques | `structurally_verified` |
+| `apicurio-apicurio-registry-security-review` | security-review | `structurally_verified` |
+| `apple-appstore-reviewer` | apple-appstore-reviewer | `structurally_verified` |
+| `atheris` | Atheris | `structurally_verified` |
+| `atlas-ledger` | atlas-ledger | `structurally_verified` |
+| `attack-chain` | attack-chain | `structurally_verified` |
+| `attack-tree-construction` | attack-tree-construction | `structurally_verified` |
+| `audit` | audit | `structurally_verified` |
+| `audit-arithmetic` | audit-arithmetic | `structurally_verified` |
+| `audit-augmentation` | Audit Augmentation | `structurally_verified` |
+| `audit-context-building` | audit-context-building | `structurally_verified` |
+| `audit-dependencies` | audit-dependencies | `structurally_verified` |
+| `audit-jmm` | audit-jmm | `structurally_verified` |
+| `audit-performance` | audit-performance | `structurally_verified` |
+| `audit-prep-assistant` | Audit Prep Assistant | `structurally_verified` |
+| `audit-skills` | audit-skills | `structurally_verified` |
+| `auth-implementation-patterns` | auth-implementation-patterns | `structurally_verified` |
+| `avoid-ai-writing` | avoid-ai-writing | `structurally_verified` |
+| `aws-compliance-checker` | aws-compliance-checker | `structurally_verified` |
+| `aws-secrets-rotation` | aws-secrets-rotation | `structurally_verified` |
+| `axiom` | axiom | `structurally_verified` |
+| `azure-keyvault-secrets-ts` | azure-keyvault-secrets-ts | `structurally_verified` |
+| `azure-security-keyvault-secrets-java` | azure-security-keyvault-secrets-java | `structurally_verified` |
+| `backend-security-coder` | backend-security-coder | `structurally_verified` |
+| `ben-manes-caffeine-audit-arithmetic` | audit-arithmetic | `structurally_verified` |
+| `ben-manes-caffeine-audit-jmm` | audit-jmm | `structurally_verified` |
+| `ben-manes-caffeine-audit-performance` | audit-performance | `structurally_verified` |
+| `bobmatnyc-claude-mpm-skills-security-scanning` | security-scanning | `structurally_verified` |
+| `breakdown-epic-pm` | breakdown-epic-pm | `structurally_verified` |
+| `breakdown-feature-prd` | breakdown-feature-prd | `structurally_verified` |
+| `brooks-audit` | brooks-audit | `structurally_verified` |
+| `browser-extension-reverse` | browser-extension-reverse | `structurally_verified` |
+| `bugs-are-annoying` | bugs-are-annoying | `structurally_verified` |
+| `builderio-agent-native-security` | security | `structurally_verified` |
+| `c-review` | C Review | `structurally_verified` |
+| `cairo-vulnerability-scanner` | Cairo Vulnerability Scanner | `structurally_verified` |
+| `cargo-fuzz` | Cargo Fuzz | `structurally_verified` |
+| `carrier-relationship-management` | carrier-relationship-management | `structurally_verified` |
+| `cc-skill-security-review` | cc-skill-security-review | `structurally_verified` |
+| `chrome-mcp-troubleshooting` | Chrome Mcp Troubleshooting | `structurally_verified` |
+| `clickup-brain-security-gatekeeper` | ClickUp Brain Security Gatekeeper | `structurally_verified` |
+| `cloudflare-security-audit` | cloudflare-security-audit | `structurally_verified` |
+| `code-audit` | code-audit | `structurally_verified` |
+| `code-maturity-assessor` | Code Maturity Assessor | `draft` |
+| `code-review-checklist` | code-review-checklist | `structurally_verified` |
+| `codebase-audit-pre-push` | codebase-audit-pre-push | `structurally_verified` |
+| `codebase-cleanup-deps-audit` | codebase-cleanup-deps-audit | `structurally_verified` |
+| `comprehensive-review-full-review` | comprehensive-review-full-review | `structurally_verified` |
+| `constant-time-testing` | Constant Time Testing | `structurally_verified` |
+| `container-security-hardening` | container-security-hardening | `structurally_verified` |
+| `convex-authz` | convex-authz | `structurally_verified` |
+| `convex-env` | convex-env | `structurally_verified` |
+| `convex-explain-app` | convex-explain-app | `structurally_verified` |
+| `convex-optimize` | convex-optimize | `structurally_verified` |
+| `convex-reviewer` | convex-reviewer | `structurally_verified` |
+| `convex-seed` | convex-seed | `structurally_verified` |
+| `cosmos-vulnerability-scanner` | Cosmos Vulnerability Scanner | `structurally_verified` |
+| `coverage-analysis` | Coverage Analysis | `structurally_verified` |
+| `cpo-security-guidance` | Application Security Guidance & Threat Modeling | `structurally_verified` |
+| `cred-omega` | cred-omega | `structurally_verified` |
+| `crossframe-public` | crossframe-public | `structurally_verified` |
+| `crypto-protocol-diagram` | Crypto Protocol Diagram | `structurally_verified` |
+| `customs-trade-compliance` | customs-trade-compliance | `structurally_verified` |
+| `cyber-audit` | cyber-audit | `structurally_verified` |
+| `database-security` | database-security | `structurally_verified` |
+| `davila7-claude-code-templates-nemo-guardrails` | nemo-guardrails | `structurally_verified` |
+| `davila7-claude-code-templates-security-audit` | security-audit | `structurally_verified` |
+| `dependency-management-deps-audit` | dependency-management-deps-audit | `structurally_verified` |
+| `developer-churn` | developer-churn | `structurally_verified` |
+| `diagramming-code` | Diagramming Code | `structurally_verified` |
+| `dimensional-analysis` | Dimensional Analysis | `structurally_verified` |
+| `django-access-review` | django-access-review | `structurally_verified` |
+| `django-security` | django-security | `structurally_verified` |
+| `docs-audit-and-refresh` | docs-audit-and-refresh | `structurally_verified` |
+| `email-security` | email-security | `structurally_verified` |
+| `entry-point-analyzer` | Entry Point Analyzer | `structurally_verified` |
+| `epic-security` | epic-security | `structurally_verified` |
+| `epicweb-dev-epic-stack-epic-security` | epic-security | `structurally_verified` |
+| `ethical-hacking-methodology` | ethical-hacking-methodology | `structurally_verified` |
+| `event-staffing-compliance` | event-staffing-compliance | `structurally_verified` |
+| `fda-food-safety-auditor` | fda-food-safety-auditor | `structurally_verified` |
+| `fda-medtech-compliance-auditor` | fda-medtech-compliance-auditor | `structurally_verified` |
+| `federation-audit` | federation-audit | `structurally_verified` |
+| `file-path-traversal` | file-path-traversal | `structurally_verified` |
+| `find-bugs` | find-bugs | `structurally_verified` |
+| `firebase` | firebase | `structurally_verified` |
+| `firebase-apk-scanner` | Firebase Apk Scanner | `structurally_verified` |
+| `firebase-security-rules-auditor` | firebase-security-rules-auditor | `structurally_verified` |
+| `firmware-analyst` | firmware-analyst | `structurally_verified` |
+| `fix-audit` | fix-audit | `structurally_verified` |
+| `fix-review` | fix-review | `structurally_verified` |
+| `flowstudio-power-automate-governance` | flowstudio-power-automate-governance | `structurally_verified` |
+| `formal-verification-state-guard` | formal-verification-state-guard | `structurally_verified` |
+| `frontend-mobile-security-xss-scan` | frontend-mobile-security-xss-scan | `structurally_verified` |
+| `frontend-security-coder` | frontend-security-coder | `structurally_verified` |
+| `fsi-compliance-checker` | fsi-compliance-checker | `structurally_verified` |
+| `fuzzing-dictionary` | Fuzzing Dictionary | `structurally_verified` |
+| `fuzzing-obstacles` | Fuzzing Obstacles | `structurally_verified` |
+| `gcloud-auth-verification` | gcloud-auth-verification | `structurally_verified` |
+| `gcs-security-assessment` | gcs-security-assessment | `structurally_verified` |
+| `gdpr-data-handling` | gdpr-data-handling | `structurally_verified` |
+| `genotoxic` | Genotoxic | `structurally_verified` |
+| `gh-cli` | Gh Cli | `structurally_verified` |
+| `gha-security-review` | gha-security-review | `structurally_verified` |
+| `ghidra-headless` | Ghidra Headless | `structurally_verified` |
+| `git-guardrails-claude-code` | git-guardrails-claude-code | `structurally_verified` |
+| `github-triage` | Github Triage | `structurally_verified` |
+| `goal-prompt` | Goal Prompt | `structurally_verified` |
+| `golang-security` | golang-security | `structurally_verified` |
+| `graph-evolution` | Graph Evolution | `structurally_verified` |
+| `guidelines-advisor` | Guidelines Advisor | `draft` |
+| `haalfi-remote-store-audit` | audit | `structurally_verified` |
+| `hardware-security` | hardware-security | `structurally_verified` |
+| `harness-writing` | Harness Writing | `structurally_verified` |
+| `html-injection-testing` | html-injection-testing | `structurally_verified` |
+| `humanizer` | Humanizer | `structurally_verified` |
+| `idor-testing` | idor-testing | `structurally_verified` |
+| `impediment-prioritization` | impediment-prioritization | `structurally_verified` |
+| `indexing-issue-auditor` | indexing-issue-auditor | `structurally_verified` |
+| `interpreting-culture-index` | Interpreting Culture Index | `structurally_verified` |
+| `inventario-ai-bom` | inventario-ai-bom | `structurally_verified` |
+| `ios-developer` | ios-developer | `structurally_verified` |
+| `k8s-security-policies` | k8s-security-policies | `structurally_verified` |
+| `kernel-de-confianca` | kernel-de-confianca | `structurally_verified` |
+| `kotler-macro-analyzer` | kotler-macro-analyzer | `structurally_verified` |
+| `kubernetes-security` | kubernetes-security | `structurally_verified` |
+| `landing-page-conversion-audit` | landing-page-conversion-audit | `structurally_verified` |
+| `laravel-security-audit` | laravel-security-audit | `structurally_verified` |
+| `leiloeiro-edital` | leiloeiro-edital | `structurally_verified` |
+| `let-fate-decide` | Let Fate Decide | `structurally_verified` |
+| `libafl` | Libafl | `structurally_verified` |
+| `libfuzzer` | Libfuzzer | `structurally_verified` |
+| `linux-privilege-escalation` | linux-privilege-escalation | `structurally_verified` |
+| `longbridge-market-data` | longbridge-market-data | `structurally_verified` |
+| `loopy` | loopy | `structurally_verified` |
+| `luna` | luna | `structurally_verified` |
+| `martin-majlis-wikipedia-api-media-audit` | media-audit | `structurally_verified` |
+| `mastra-ai-mastra-security-review` | security-review | `structurally_verified` |
+| `mathguard` | mathguard | `structurally_verified` |
+| `media-audit` | media-audit | `structurally_verified` |
+| `mermaid-to-proverif` | Mermaid To Proverif | `structurally_verified` |
+| `metasploit-framework` | metasploit-framework | `structurally_verified` |
+| `mobile-security-coder` | mobile-security-coder | `structurally_verified` |
+| `mock-hunter` | mock-hunter | `structurally_verified` |
+| `modern-cpp` | Modern Cpp | `structurally_verified` |
+| `mtls-configuration` | mtls-configuration | `structurally_verified` |
+| `multiplayer` | multiplayer | `structurally_verified` |
+| `mystenlabs-ts-sdks-fix-audit` | fix-audit | `structurally_verified` |
+| `nemo-guardrails` | nemo-guardrails | `structurally_verified` |
+| `next-js-security-scan` | Next.js Security Scan | `structurally_verified` |
+| `notebooklm` | notebooklm | `structurally_verified` |
+| `odoo-module-developer` | odoo-module-developer | `structurally_verified` |
+| `odoo-security-rules` | odoo-security-rules | `structurally_verified` |
+| `open-sourcing` | Open Sourcing | `structurally_verified` |
+| `openai-cloudflare-deploy` | Openai Cloudflare Deploy | `structurally_verified` |
+| `openai-develop-web-game` | Openai Develop Web Game | `structurally_verified` |
+| `openai-doc` | Openai Doc | `structurally_verified` |
+| `openai-gh-address-comments` | Openai Gh Address Comments | `structurally_verified` |
+| `openai-gh-fix-ci` | Openai Gh Fix Ci | `structurally_verified` |
+| `openai-jupyter-notebook` | Openai Jupyter Notebook | `structurally_verified` |
+| `openai-netlify-deploy` | Openai Netlify Deploy | `structurally_verified` |
+| `openai-pdf` | Openai Pdf | `structurally_verified` |
+| `openai-playwright` | Openai Playwright | `structurally_verified` |
+| `openai-screenshot` | Openai Screenshot | `structurally_verified` |
+| `openai-security-best-practices` | Openai Security Best Practices | `structurally_verified` |
+| `openai-security-ownership-map` | Openai Security Ownership Map | `structurally_verified` |
+| `openai-security-threat-model` | Openai Security Threat Model | `structurally_verified` |
+| `openai-sentry` | Openai Sentry | `structurally_verified` |
+| `openai-spreadsheet` | Openai Spreadsheet | `structurally_verified` |
+| `openai-yeet` | Openai Yeet | `structurally_verified` |
+| `ossfuzz` | Ossfuzz | `structurally_verified` |
+| `ot-ics` | ot-ics | `structurally_verified` |
+| `pagespeed-enhancer` | pagespeed-enhancer | `structurally_verified` |
+| `panel-review` | Panel Review | `insufficient` |
+| `patch-diff-exploit` | patch-diff-exploit | `structurally_verified` |
+| `path-types` | path-types | `structurally_verified` |
+| `payment-integration` | payment-integration | `structurally_verified` |
+| `pc-games` | pc-games | `structurally_verified` |
+| `pentest-checklist` | pentest-checklist | `structurally_verified` |
+| `pentest-commands` | pentest-commands | `structurally_verified` |
+| `persona-it-admin` | persona-it-admin | `structurally_verified` |
+| `pii-guard-lgpd` | pii-guard-lgpd | `structurally_verified` |
+| `plaid-fintech` | plaid-fintech | `structurally_verified` |
+| `pr-improver` | Pr Improver | `structurally_verified` |
+| `preflight-de-seguranca` | preflight-de-seguranca | `structurally_verified` |
+| `privacy-by-design` | privacy-by-design | `structurally_verified` |
+| `privacy-mask` | privacy-mask | `structurally_verified` |
+| `proactive-agent` | proactive-agent | `structurally_verified` |
+| `production-audit` | production-audit | `structurally_verified` |
+| `production-code-audit` | production-code-audit | `structurally_verified` |
+| `prompt-injection-defense` | prompt-injection-defense | `structurally_verified` |
+| `protocol-reverse` | protocol-reverse | `structurally_verified` |
+| `protocol-reverse-engineering` | protocol-reverse-engineering | `structurally_verified` |
+| `q1-security-governance` | q1-security-governance | `structurally_verified` |
+| `radio-sdr` | radio-sdr | `structurally_verified` |
+| `red-team-tactics` | red-team-tactics | `structurally_verified` |
+| `redpanda-data-console-security-scan` | security-scan | `structurally_verified` |
+| `review` | review | `structurally_verified` |
+| `review-pr` | Review Pr | `insufficient` |
+| `rshankras-claude-code-apple-skills-security` | security | `structurally_verified` |
+| `rubenpenap-epic-stack-agent-skills-epic-security` | epic-security | `structurally_verified` |
+| `ruchernchong-claude-kit-security` | security | `structurally_verified` |
+| `rust-review` | Rust Review | `structurally_verified` |
+| `ruzzy` | Ruzzy | `structurally_verified` |
+| `s2-guardrails-de-escrita` | Q1 Guardrails de Escrita no Workspace | `structurally_verified` |
+| `s3-conteudo-externo-e-dado` | Q1 Isolamento de Conteúdo Externo e Dado | `structurally_verified` |
+| `sap-fundamental-ngx-a11y-audit` | a11y-audit | `structurally_verified` |
+| `sarif-parsing` | Sarif Parsing | `structurally_verified` |
+| `sast-configuration` | sast-configuration | `structurally_verified` |
+| `scanning-tools` | scanning-tools | `structurally_verified` |
+| `scv-scan` | Scv Scan | `structurally_verified` |
+| `secret-scanning` | secret-scanning | `structurally_verified` |
+| `secrets-management` | secrets-management | `structurally_verified` |
+| `secure-workflow-guide` | Secure Workflow Guide | `structurally_verified` |
+| `security` | security | `structurally_verified` |
+| `security-and-hardening` | security-and-hardening | `structurally_verified` |
+| `security-audit` | security-audit | `structurally_verified` |
+| `security-auditor` | security-auditor | `structurally_verified` |
+| `security-awareness` | Security Awareness | `structurally_verified` |
+| `security-best-practices` | security-best-practices | `structurally_verified` |
+| `security-bluebook-builder` | security-bluebook-builder | `structurally_verified` |
+| `security-checklist` | security-checklist | `structurally_verified` |
+| `security-compliance-compliance-check` | security-compliance-compliance-check | `structurally_verified` |
+| `security-requirement-extraction` | security-requirement-extraction | `structurally_verified` |
+| `security-review` | security-review | `structurally_verified` |
+| `security-scan` | security-scan | `structurally_verified` |
+| `security-scanning` | security-scanning | `structurally_verified` |
+| `security-scanning-security-dependencies` | security-scanning-security-dependencies | `structurally_verified` |
+| `security-scanning-security-hardening` | security-scanning-security-hardening | `structurally_verified` |
+| `security-scanning-security-sast` | security-scanning-security-sast | `structurally_verified` |
+| `security-threat-model` | security-threat-model | `structurally_verified` |
+| `semgrep` | Semgrep | `structurally_verified` |
+| `server-management` | server-management | `structurally_verified` |
+| `setup` | qdrant-monitoring-setup | `structurally_verified` |
+| `setup-help` | setup-help | `structurally_verified` |
+| `sharp-edges` | sharp-edges | `structurally_verified` |
+| `shodan-reconnaissance` | shodan-reconnaissance | `structurally_verified` |
+| `skill-audit` | skill-audit | `structurally_verified` |
+| `skill-extractor` | Skill Extractor | `structurally_verified` |
+| `skill-security-audit` | skill-security-audit | `structurally_verified` |
+| `skill-sentinel` | skill-sentinel | `structurally_verified` |
+| `slicing-code-context` | Slicing Code Context | `structurally_verified` |
+| `slo-implementation` | slo-implementation | `structurally_verified` |
+| `solana-vulnerability-scanner` | Solana Vulnerability Scanner | `structurally_verified` |
+| `solidity-security` | solidity-security | `structurally_verified` |
+| `spec-to-code-compliance` | spec-to-code-compliance | `structurally_verified` |
+| `sql-injection-testing` | sql-injection-testing | `structurally_verified` |
+| `ssh-penetration-testing` | ssh-penetration-testing | `structurally_verified` |
+| `stride-analysis-patterns` | stride-analysis-patterns | `structurally_verified` |
+| `substrate-vulnerability-scanner` | Substrate Vulnerability Scanner | `structurally_verified` |
+| `sugarforever-01coder-agent-skills-next-js-security-scan` | Next.js Security Scan | `structurally_verified` |
+| `supabase-postgres-best-practices` | supabase-postgres-best-practices | `structurally_verified` |
+| `supply-chain-risk-auditor` | supply-chain-risk-auditor | `structurally_verified` |
+| `tenant-scaling` | qdrant-tenant-scaling | `structurally_verified` |
+| `testing-handbook-generator` | Testing Handbook Generator | `structurally_verified` |
+| `the-honoured-one` | the-honoured-one | `structurally_verified` |
+| `thick-client` | thick-client | `structurally_verified` |
+| `threat-mitigation-mapping` | threat-mitigation-mapping | `structurally_verified` |
+| `threat-model` | threat-model | `structurally_verified` |
+| `threat-model-analyst` | threat-model-analyst | `structurally_verified` |
+| `threat-modeling-expert` | threat-modeling-expert | `structurally_verified` |
+| `tm7-threat-model` | tm7-threat-model | `structurally_verified` |
+| `token-integration-analyzer` | Token Integration Analyzer | `draft` |
+| `ton-vulnerability-scanner` | Ton Vulnerability Scanner | `structurally_verified` |
+| `tool-use-guardrails` | tool-use-guardrails | `structurally_verified` |
+| `top-web-vulnerabilities` | top-web-vulnerabilities | `structurally_verified` |
+| `trailmark` | Trailmark | `structurally_verified` |
+| `trailmark-finding-triage` | Trailmark Finding Triage | `structurally_verified` |
+| `trailmark-review-gate` | Trailmark Review Gate | `structurally_verified` |
+| `trailmark-structural` | Trailmark Structural | `structurally_verified` |
+| `trailmark-summary` | Trailmark Summary | `structurally_verified` |
+| `trailmark-variant-neighborhood` | Trailmark Variant Neighborhood | `structurally_verified` |
+| `variant-analysis` | variant-analysis | `structurally_verified` |
+| `varlock` | varlock | `structurally_verified` |
+| `varlock-claude-skill` | varlock-claude-skill | `structurally_verified` |
+| `vector-forge` | Vector Forge | `structurally_verified` |
+| `vibe-code-auditor` | vibe-code-auditor | `structurally_verified` |
+| `vibeguard` | vibeguard | `structurally_verified` |
+| `vuln-scan` | vuln-scan | `structurally_verified` |
+| `vulnerability-scanner` | vulnerability-scanner | `structurally_verified` |
+| `vulnerability-triage-brocards` | Vulnerability Triage Brocards | `structurally_verified` |
+| `warehouse` | warehouse | `structurally_verified` |
+| `wcag-audit-patterns` | wcag-audit-patterns | `structurally_verified` |
+| `whizard-auditing` | whizard-auditing | `structurally_verified` |
+| `wifi-wireless` | wifi-wireless | `structurally_verified` |
+| `windows-ad` | windows-ad | `structurally_verified` |
+| `windows-privilege-escalation` | windows-privilege-escalation | `structurally_verified` |
+| `wireshark-analysis` | wireshark-analysis | `structurally_verified` |
+| `wizard` | wizard | `structurally_verified` |
+| `wooyun-legacy` | Wooyun Legacy | `structurally_verified` |
+| `wordpress` | wordpress | `structurally_verified` |
+| `wordpress-penetration-testing` | wordpress-penetration-testing | `structurally_verified` |
+| `workflow-automation` | workflow-automation | `structurally_verified` |
+| `wp-guard` | wp-guard | `structurally_verified` |
+| `writing-beats` | writing-beats | `structurally_verified` |
+| `writing-guidelines` | writing-guidelines | `structurally_verified` |
+| `writing-lean-proofs` | Writing Lean Proofs | `structurally_verified` |
+| `writing-shape` | writing-shape | `structurally_verified` |
+| `wycheproof` | Wycheproof | `structurally_verified` |
+| `x-research` | X Research | `structurally_verified` |
+| `xss-html-injection` | xss-html-injection | `structurally_verified` |
+| `yara-rule-authoring` | Yara Rule Authoring | `structurally_verified` |
+| `yeachan-heo-oh-my-codex-security-review` | security-review | `structurally_verified` |
+| `zeroize-audit` | zeroize-audit | `structurally_verified` |
+
+### 🌐 Domínio: CONTEXT (305 Habilidades)
 
 | ID da Skill | Nome Canônico | Status |
 |---|---|---|
@@ -4082,6 +4427,7 @@
 | `azure-communication-common-java` | azure-communication-common-java | `structurally_verified` |
 | `billing-automation` | billing-automation | `structurally_verified` |
 | `blog-writing-guide` | blog-writing-guide | `structurally_verified` |
+| `book-sft-pipeline` | Book Sft Pipeline | `structurally_verified` |
 | `brevo-automation` | brevo-automation | `structurally_verified` |
 | `bullmq-specialist` | bullmq-specialist | `structurally_verified` |
 | `cc-skill-continuous-learning` | cc-skill-continuous-learning | `structurally_verified` |
@@ -4097,9 +4443,11 @@
 | `competitor-profiling` | competitor-profiling | `structurally_verified` |
 | `competitor-tracking` | competitor-tracking | `structurally_verified` |
 | `competitors` | competitors | `structurally_verified` |
+| `comprehensive-research-agent` | Comprehensive Research Agent | `draft` |
 | `content-marketer` | content-marketer | `structurally_verified` |
 | `content-strategy` | content-strategy | `structurally_verified` |
 | `context-degradation` | context-degradation | `structurally_verified` |
+| `context-engineering-collection` | SKILL | `draft` |
 | `context-window-engineering` | context-window-engineering | `structurally_verified` |
 | `convertkit-automation` | convertkit-automation | `structurally_verified` |
 | `convex-billing` | convex-billing | `structurally_verified` |
@@ -4122,6 +4470,7 @@
 | `dev-to-hashnode` | dev-to-hashnode | `structurally_verified` |
 | `developer-newsletter` | developer-newsletter | `structurally_verified` |
 | `developer-seo` | developer-seo | `structurally_verified` |
+| `digital-brain` | Digital Brain Skill | `structurally_verified` |
 | `directory-submissions` | directory-submissions | `structurally_verified` |
 | `docusign-automation` | docusign-automation | `structurally_verified` |
 | `dynamic-context-pruner-v2` | dynamic-context-pruner-v2 | `structurally_verified` |
@@ -4265,6 +4614,7 @@
 | `prospecting` | prospecting | `structurally_verified` |
 | `public-relations` | public-relations | `structurally_verified` |
 | `quality-nonconformance` | quality-nonconformance | `structurally_verified` |
+| `reasoning-trace-optimizer` | Interleaved Thinking | `structurally_verified` |
 | `recipe-batch-invite-to-event` | recipe-batch-invite-to-event | `structurally_verified` |
 | `recipe-create-classroom-course` | recipe-create-classroom-course | `structurally_verified` |
 | `recipe-create-doc-from-template` | recipe-create-doc-from-template | `structurally_verified` |
@@ -4370,260 +4720,6 @@
 | `xiaohongshu-content-strategist` | xiaohongshu-content-strategist | `structurally_verified` |
 | `xvary-stock-research` | xvary-stock-research | `structurally_verified` |
 | `zapier-make-patterns` | zapier-make-patterns | `structurally_verified` |
-
-### 🌐 Domínio: SECURITY (249 Habilidades)
-
-| ID da Skill | Nome Canônico | Status |
-|---|---|---|
-| `007` | 007 | `structurally_verified` |
-| `012-doc-coauthoring` | doc-coauthoring | `structurally_verified` |
-| `105-security-ownership-map` | security-ownership-map | `structurally_verified` |
-| `110-docs-audit-and-refresh` | docs-audit-and-refresh | `structurally_verified` |
-| `114-git-guardrails-claude-code` | git-guardrails-claude-code | `structurally_verified` |
-| `149-seo-audit` | seo-audit | `structurally_verified` |
-| `174-claude-security` | claude-security | `structurally_verified` |
-| `245-security-best-practices` | security-best-practices | `structurally_verified` |
-| `246-security-threat-model` | security-threat-model | `structurally_verified` |
-| `459-golang-security` | golang-security | `structurally_verified` |
-| `461-azure-compliance` | azure-compliance | `structurally_verified` |
-| `474-minimal-run-and-audit` | minimal-run-and-audit | `structurally_verified` |
-| `a11y-audit` | a11y-audit | `structurally_verified` |
-| `accessibility-compliance-accessibility-audit` | accessibility-compliance-accessibility-audit | `structurally_verified` |
-| `accesslint-audit` | accesslint-audit | `structurally_verified` |
-| `accesslint-scan` | accesslint-scan | `structurally_verified` |
-| `accint-frames` | accint-frames | `structurally_verified` |
-| `adversarial-redteam-probe` | adversarial-redteam-probe | `structurally_verified` |
-| `affaan-m-everything-claude-code-django-security` | django-security | `structurally_verified` |
-| `agent-authentication` | agent-authentication | `structurally_verified` |
-| `agent-supply-chain-security` | agent-supply-chain-security | `structurally_verified` |
-| `ai-code-review` | ai-code-review | `structurally_verified` |
-| `akf-trust-metadata` | akf-trust-metadata | `structurally_verified` |
-| `alinaqi-claude-bootstrap-security` | security | `structurally_verified` |
-| `anti-deception` | anti-deception | `structurally_verified` |
-| `anti-reversing-techniques` | anti-reversing-techniques | `structurally_verified` |
-| `apicurio-apicurio-registry-security-review` | security-review | `structurally_verified` |
-| `apple-appstore-reviewer` | apple-appstore-reviewer | `structurally_verified` |
-| `atlas-ledger` | atlas-ledger | `structurally_verified` |
-| `attack-chain` | attack-chain | `structurally_verified` |
-| `attack-tree-construction` | attack-tree-construction | `structurally_verified` |
-| `audit` | audit | `structurally_verified` |
-| `audit-arithmetic` | audit-arithmetic | `structurally_verified` |
-| `audit-context-building` | audit-context-building | `structurally_verified` |
-| `audit-dependencies` | audit-dependencies | `structurally_verified` |
-| `audit-jmm` | audit-jmm | `structurally_verified` |
-| `audit-performance` | audit-performance | `structurally_verified` |
-| `audit-skills` | audit-skills | `structurally_verified` |
-| `auth-implementation-patterns` | auth-implementation-patterns | `structurally_verified` |
-| `avoid-ai-writing` | avoid-ai-writing | `structurally_verified` |
-| `aws-compliance-checker` | aws-compliance-checker | `structurally_verified` |
-| `aws-secrets-rotation` | aws-secrets-rotation | `structurally_verified` |
-| `axiom` | axiom | `structurally_verified` |
-| `azure-keyvault-secrets-ts` | azure-keyvault-secrets-ts | `structurally_verified` |
-| `azure-security-keyvault-secrets-java` | azure-security-keyvault-secrets-java | `structurally_verified` |
-| `backend-security-coder` | backend-security-coder | `structurally_verified` |
-| `ben-manes-caffeine-audit-arithmetic` | audit-arithmetic | `structurally_verified` |
-| `ben-manes-caffeine-audit-jmm` | audit-jmm | `structurally_verified` |
-| `ben-manes-caffeine-audit-performance` | audit-performance | `structurally_verified` |
-| `bobmatnyc-claude-mpm-skills-security-scanning` | security-scanning | `structurally_verified` |
-| `breakdown-epic-pm` | breakdown-epic-pm | `structurally_verified` |
-| `breakdown-feature-prd` | breakdown-feature-prd | `structurally_verified` |
-| `brooks-audit` | brooks-audit | `structurally_verified` |
-| `browser-extension-reverse` | browser-extension-reverse | `structurally_verified` |
-| `bugs-are-annoying` | bugs-are-annoying | `structurally_verified` |
-| `builderio-agent-native-security` | security | `structurally_verified` |
-| `carrier-relationship-management` | carrier-relationship-management | `structurally_verified` |
-| `cc-skill-security-review` | cc-skill-security-review | `structurally_verified` |
-| `clickup-brain-security-gatekeeper` | ClickUp Brain Security Gatekeeper | `structurally_verified` |
-| `cloudflare-security-audit` | cloudflare-security-audit | `structurally_verified` |
-| `code-audit` | code-audit | `structurally_verified` |
-| `code-review-checklist` | code-review-checklist | `structurally_verified` |
-| `codebase-audit-pre-push` | codebase-audit-pre-push | `structurally_verified` |
-| `codebase-cleanup-deps-audit` | codebase-cleanup-deps-audit | `structurally_verified` |
-| `comprehensive-review-full-review` | comprehensive-review-full-review | `structurally_verified` |
-| `container-security-hardening` | container-security-hardening | `structurally_verified` |
-| `convex-authz` | convex-authz | `structurally_verified` |
-| `convex-env` | convex-env | `structurally_verified` |
-| `convex-explain-app` | convex-explain-app | `structurally_verified` |
-| `convex-optimize` | convex-optimize | `structurally_verified` |
-| `convex-reviewer` | convex-reviewer | `structurally_verified` |
-| `convex-seed` | convex-seed | `structurally_verified` |
-| `cpo-security-guidance` | Application Security Guidance & Threat Modeling | `structurally_verified` |
-| `cred-omega` | cred-omega | `structurally_verified` |
-| `crossframe-public` | crossframe-public | `structurally_verified` |
-| `customs-trade-compliance` | customs-trade-compliance | `structurally_verified` |
-| `cyber-audit` | cyber-audit | `structurally_verified` |
-| `database-security` | database-security | `structurally_verified` |
-| `davila7-claude-code-templates-nemo-guardrails` | nemo-guardrails | `structurally_verified` |
-| `davila7-claude-code-templates-security-audit` | security-audit | `structurally_verified` |
-| `dependency-management-deps-audit` | dependency-management-deps-audit | `structurally_verified` |
-| `developer-churn` | developer-churn | `structurally_verified` |
-| `django-access-review` | django-access-review | `structurally_verified` |
-| `django-security` | django-security | `structurally_verified` |
-| `docs-audit-and-refresh` | docs-audit-and-refresh | `structurally_verified` |
-| `email-security` | email-security | `structurally_verified` |
-| `epic-security` | epic-security | `structurally_verified` |
-| `epicweb-dev-epic-stack-epic-security` | epic-security | `structurally_verified` |
-| `ethical-hacking-methodology` | ethical-hacking-methodology | `structurally_verified` |
-| `event-staffing-compliance` | event-staffing-compliance | `structurally_verified` |
-| `fda-food-safety-auditor` | fda-food-safety-auditor | `structurally_verified` |
-| `fda-medtech-compliance-auditor` | fda-medtech-compliance-auditor | `structurally_verified` |
-| `federation-audit` | federation-audit | `structurally_verified` |
-| `file-path-traversal` | file-path-traversal | `structurally_verified` |
-| `find-bugs` | find-bugs | `structurally_verified` |
-| `firebase` | firebase | `structurally_verified` |
-| `firebase-security-rules-auditor` | firebase-security-rules-auditor | `structurally_verified` |
-| `firmware-analyst` | firmware-analyst | `structurally_verified` |
-| `fix-audit` | fix-audit | `structurally_verified` |
-| `fix-review` | fix-review | `structurally_verified` |
-| `flowstudio-power-automate-governance` | flowstudio-power-automate-governance | `structurally_verified` |
-| `formal-verification-state-guard` | formal-verification-state-guard | `structurally_verified` |
-| `frontend-mobile-security-xss-scan` | frontend-mobile-security-xss-scan | `structurally_verified` |
-| `frontend-security-coder` | frontend-security-coder | `structurally_verified` |
-| `fsi-compliance-checker` | fsi-compliance-checker | `structurally_verified` |
-| `gcloud-auth-verification` | gcloud-auth-verification | `structurally_verified` |
-| `gcs-security-assessment` | gcs-security-assessment | `structurally_verified` |
-| `gdpr-data-handling` | gdpr-data-handling | `structurally_verified` |
-| `gha-security-review` | gha-security-review | `structurally_verified` |
-| `git-guardrails-claude-code` | git-guardrails-claude-code | `structurally_verified` |
-| `golang-security` | golang-security | `structurally_verified` |
-| `haalfi-remote-store-audit` | audit | `structurally_verified` |
-| `hardware-security` | hardware-security | `structurally_verified` |
-| `html-injection-testing` | html-injection-testing | `structurally_verified` |
-| `idor-testing` | idor-testing | `structurally_verified` |
-| `impediment-prioritization` | impediment-prioritization | `structurally_verified` |
-| `indexing-issue-auditor` | indexing-issue-auditor | `structurally_verified` |
-| `inventario-ai-bom` | inventario-ai-bom | `structurally_verified` |
-| `ios-developer` | ios-developer | `structurally_verified` |
-| `k8s-security-policies` | k8s-security-policies | `structurally_verified` |
-| `kernel-de-confianca` | kernel-de-confianca | `structurally_verified` |
-| `kotler-macro-analyzer` | kotler-macro-analyzer | `structurally_verified` |
-| `kubernetes-security` | kubernetes-security | `structurally_verified` |
-| `landing-page-conversion-audit` | landing-page-conversion-audit | `structurally_verified` |
-| `laravel-security-audit` | laravel-security-audit | `structurally_verified` |
-| `leiloeiro-edital` | leiloeiro-edital | `structurally_verified` |
-| `linux-privilege-escalation` | linux-privilege-escalation | `structurally_verified` |
-| `longbridge-market-data` | longbridge-market-data | `structurally_verified` |
-| `loopy` | loopy | `structurally_verified` |
-| `luna` | luna | `structurally_verified` |
-| `martin-majlis-wikipedia-api-media-audit` | media-audit | `structurally_verified` |
-| `mastra-ai-mastra-security-review` | security-review | `structurally_verified` |
-| `mathguard` | mathguard | `structurally_verified` |
-| `media-audit` | media-audit | `structurally_verified` |
-| `metasploit-framework` | metasploit-framework | `structurally_verified` |
-| `mobile-security-coder` | mobile-security-coder | `structurally_verified` |
-| `mock-hunter` | mock-hunter | `structurally_verified` |
-| `mtls-configuration` | mtls-configuration | `structurally_verified` |
-| `multiplayer` | multiplayer | `structurally_verified` |
-| `mystenlabs-ts-sdks-fix-audit` | fix-audit | `structurally_verified` |
-| `nemo-guardrails` | nemo-guardrails | `structurally_verified` |
-| `next-js-security-scan` | Next.js Security Scan | `structurally_verified` |
-| `notebooklm` | notebooklm | `structurally_verified` |
-| `odoo-module-developer` | odoo-module-developer | `structurally_verified` |
-| `odoo-security-rules` | odoo-security-rules | `structurally_verified` |
-| `ot-ics` | ot-ics | `structurally_verified` |
-| `pagespeed-enhancer` | pagespeed-enhancer | `structurally_verified` |
-| `patch-diff-exploit` | patch-diff-exploit | `structurally_verified` |
-| `path-types` | path-types | `structurally_verified` |
-| `payment-integration` | payment-integration | `structurally_verified` |
-| `pc-games` | pc-games | `structurally_verified` |
-| `pentest-checklist` | pentest-checklist | `structurally_verified` |
-| `pentest-commands` | pentest-commands | `structurally_verified` |
-| `persona-it-admin` | persona-it-admin | `structurally_verified` |
-| `pii-guard-lgpd` | pii-guard-lgpd | `structurally_verified` |
-| `plaid-fintech` | plaid-fintech | `structurally_verified` |
-| `preflight-de-seguranca` | preflight-de-seguranca | `structurally_verified` |
-| `privacy-by-design` | privacy-by-design | `structurally_verified` |
-| `privacy-mask` | privacy-mask | `structurally_verified` |
-| `proactive-agent` | proactive-agent | `structurally_verified` |
-| `production-audit` | production-audit | `structurally_verified` |
-| `production-code-audit` | production-code-audit | `structurally_verified` |
-| `prompt-injection-defense` | prompt-injection-defense | `structurally_verified` |
-| `protocol-reverse` | protocol-reverse | `structurally_verified` |
-| `protocol-reverse-engineering` | protocol-reverse-engineering | `structurally_verified` |
-| `q1-security-governance` | q1-security-governance | `structurally_verified` |
-| `radio-sdr` | radio-sdr | `structurally_verified` |
-| `red-team-tactics` | red-team-tactics | `structurally_verified` |
-| `redpanda-data-console-security-scan` | security-scan | `structurally_verified` |
-| `review` | review | `structurally_verified` |
-| `rshankras-claude-code-apple-skills-security` | security | `structurally_verified` |
-| `rubenpenap-epic-stack-agent-skills-epic-security` | epic-security | `structurally_verified` |
-| `ruchernchong-claude-kit-security` | security | `structurally_verified` |
-| `s2-guardrails-de-escrita` | Q1 Guardrails de Escrita no Workspace | `structurally_verified` |
-| `s3-conteudo-externo-e-dado` | Q1 Isolamento de Conteúdo Externo e Dado | `structurally_verified` |
-| `sap-fundamental-ngx-a11y-audit` | a11y-audit | `structurally_verified` |
-| `sast-configuration` | sast-configuration | `structurally_verified` |
-| `scanning-tools` | scanning-tools | `structurally_verified` |
-| `secret-scanning` | secret-scanning | `structurally_verified` |
-| `secrets-management` | secrets-management | `structurally_verified` |
-| `security` | security | `structurally_verified` |
-| `security-and-hardening` | security-and-hardening | `structurally_verified` |
-| `security-audit` | security-audit | `structurally_verified` |
-| `security-auditor` | security-auditor | `structurally_verified` |
-| `security-best-practices` | security-best-practices | `structurally_verified` |
-| `security-bluebook-builder` | security-bluebook-builder | `structurally_verified` |
-| `security-checklist` | security-checklist | `structurally_verified` |
-| `security-compliance-compliance-check` | security-compliance-compliance-check | `structurally_verified` |
-| `security-requirement-extraction` | security-requirement-extraction | `structurally_verified` |
-| `security-review` | security-review | `structurally_verified` |
-| `security-scan` | security-scan | `structurally_verified` |
-| `security-scanning` | security-scanning | `structurally_verified` |
-| `security-scanning-security-dependencies` | security-scanning-security-dependencies | `structurally_verified` |
-| `security-scanning-security-hardening` | security-scanning-security-hardening | `structurally_verified` |
-| `security-scanning-security-sast` | security-scanning-security-sast | `structurally_verified` |
-| `security-threat-model` | security-threat-model | `structurally_verified` |
-| `server-management` | server-management | `structurally_verified` |
-| `setup` | qdrant-monitoring-setup | `structurally_verified` |
-| `setup-help` | setup-help | `structurally_verified` |
-| `sharp-edges` | sharp-edges | `structurally_verified` |
-| `shodan-reconnaissance` | shodan-reconnaissance | `structurally_verified` |
-| `skill-audit` | skill-audit | `structurally_verified` |
-| `skill-security-audit` | skill-security-audit | `structurally_verified` |
-| `skill-sentinel` | skill-sentinel | `structurally_verified` |
-| `slo-implementation` | slo-implementation | `structurally_verified` |
-| `solidity-security` | solidity-security | `structurally_verified` |
-| `spec-to-code-compliance` | spec-to-code-compliance | `structurally_verified` |
-| `sql-injection-testing` | sql-injection-testing | `structurally_verified` |
-| `ssh-penetration-testing` | ssh-penetration-testing | `structurally_verified` |
-| `stride-analysis-patterns` | stride-analysis-patterns | `structurally_verified` |
-| `sugarforever-01coder-agent-skills-next-js-security-scan` | Next.js Security Scan | `structurally_verified` |
-| `supabase-postgres-best-practices` | supabase-postgres-best-practices | `structurally_verified` |
-| `supply-chain-risk-auditor` | supply-chain-risk-auditor | `structurally_verified` |
-| `tenant-scaling` | qdrant-tenant-scaling | `structurally_verified` |
-| `the-honoured-one` | the-honoured-one | `structurally_verified` |
-| `thick-client` | thick-client | `structurally_verified` |
-| `threat-mitigation-mapping` | threat-mitigation-mapping | `structurally_verified` |
-| `threat-model` | threat-model | `structurally_verified` |
-| `threat-model-analyst` | threat-model-analyst | `structurally_verified` |
-| `threat-modeling-expert` | threat-modeling-expert | `structurally_verified` |
-| `tm7-threat-model` | tm7-threat-model | `structurally_verified` |
-| `tool-use-guardrails` | tool-use-guardrails | `structurally_verified` |
-| `top-web-vulnerabilities` | top-web-vulnerabilities | `structurally_verified` |
-| `variant-analysis` | variant-analysis | `structurally_verified` |
-| `varlock` | varlock | `structurally_verified` |
-| `varlock-claude-skill` | varlock-claude-skill | `structurally_verified` |
-| `vibe-code-auditor` | vibe-code-auditor | `structurally_verified` |
-| `vibeguard` | vibeguard | `structurally_verified` |
-| `vuln-scan` | vuln-scan | `structurally_verified` |
-| `vulnerability-scanner` | vulnerability-scanner | `structurally_verified` |
-| `vulnerability-triage-brocards` | Vulnerability Triage Brocards | `structurally_verified` |
-| `warehouse` | warehouse | `structurally_verified` |
-| `wcag-audit-patterns` | wcag-audit-patterns | `structurally_verified` |
-| `whizard-auditing` | whizard-auditing | `structurally_verified` |
-| `wifi-wireless` | wifi-wireless | `structurally_verified` |
-| `windows-ad` | windows-ad | `structurally_verified` |
-| `windows-privilege-escalation` | windows-privilege-escalation | `structurally_verified` |
-| `wireshark-analysis` | wireshark-analysis | `structurally_verified` |
-| `wizard` | wizard | `structurally_verified` |
-| `wordpress` | wordpress | `structurally_verified` |
-| `wordpress-penetration-testing` | wordpress-penetration-testing | `structurally_verified` |
-| `workflow-automation` | workflow-automation | `structurally_verified` |
-| `wp-guard` | wp-guard | `structurally_verified` |
-| `writing-beats` | writing-beats | `structurally_verified` |
-| `writing-guidelines` | writing-guidelines | `structurally_verified` |
-| `writing-shape` | writing-shape | `structurally_verified` |
-| `xss-html-injection` | xss-html-injection | `structurally_verified` |
-| `yeachan-heo-oh-my-codex-security-review` | security-review | `structurally_verified` |
-| `zeroize-audit` | zeroize-audit | `structurally_verified` |
 
 ### 🌐 Domínio: INTEGRATION (195 Habilidades)
 

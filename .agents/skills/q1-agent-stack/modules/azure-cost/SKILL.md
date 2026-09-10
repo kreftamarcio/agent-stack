@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.3.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Cost Management Skill
@@ -44,9 +43,3 @@ Query historical costs, forecast future spending, optimize to reduce waste.
 
 - [MCP Tools, Best Practices, Safety](references/tools-and-best-practices.md)
 - [SDK: Redis .NET](cost-optimization/sdk/azure-resource-manager-redis-dotnet.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-cost** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

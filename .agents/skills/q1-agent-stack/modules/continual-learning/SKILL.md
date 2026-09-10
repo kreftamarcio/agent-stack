@@ -1,7 +1,6 @@
 ---
 name: continual-learning
 description: Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructure for agents.
-category: "Coding, DevOps & Infra"
 ---
 
 # Continual Learning for AI Coding Agents
@@ -78,9 +77,3 @@ This prevents unbounded growth while preserving what matters.
 2. **Scope correctly** — global for tool patterns, local for project conventions
 3. **Be specific** — `"Use semantic_configuration_name="` beats `"use the right parameter"`
 4. **Let it compound** — small improvements per session create exponential gains over weeks
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **continual-learning** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

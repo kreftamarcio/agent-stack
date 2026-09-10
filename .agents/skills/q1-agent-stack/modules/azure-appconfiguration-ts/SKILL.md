@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/app-configuration'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure App Configuration SDK for TypeScript
@@ -358,9 +357,3 @@ import {
 5. **Use snapshots** - For immutable release configurations
 6. **Sentinel pattern** - Use a sentinel key to trigger full refresh
 7. **RBAC roles** - `App Configuration Data Reader` for read-only access
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-appconfiguration-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

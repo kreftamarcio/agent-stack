@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.2"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure App Onboard Prereq — Repository Evaluation
@@ -119,9 +118,3 @@ Severity tiers (🛑🔶❌🔧⚠️✅) are defined in [readiness-gate.md](ref
 | Session context | `context.json` → `components[]`, `repo{}`, `detectedInfra[]`, `detectedServices[]` | All downstream phases |
 | Prereq output | `prereq-output.json` | prepare phase (via `azure-app-onboard`) |
 | Readiness report | `.copilot-azure/sessions/{uuid}/readiness-report.md` | User (offline reference) |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-app-onboard-prereq** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

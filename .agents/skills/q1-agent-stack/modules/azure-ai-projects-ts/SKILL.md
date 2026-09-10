@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/ai-projects'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Projects SDK for TypeScript
@@ -299,9 +298,3 @@ import {
 3. **Clean up resources** - Delete agents, conversations when done
 4. **Use connections** - Get credentials from project connections, don't hardcode
 5. **Filter deployments** - Use `modelPublisher` filter to find specific models
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-projects-ts** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

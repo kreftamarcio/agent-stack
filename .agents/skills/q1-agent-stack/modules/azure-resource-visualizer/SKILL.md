@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.2"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Resource Visualizer - Architecture Diagram Generator
@@ -182,9 +181,3 @@ A successful analysis includes:
 - ✅ Professional, architect-level output
 
 Your goal is to provide clarity and insight into Azure architectures, making complex resource relationships easy to understand through excellent visualization.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-resource-visualizer** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Microsoft.
-- Consulta a padrões canônicos de implementação e boas práticas.

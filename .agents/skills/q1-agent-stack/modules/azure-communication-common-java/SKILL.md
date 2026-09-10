@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-communication-common
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Communication Common (Java)
@@ -307,9 +306,3 @@ private String refreshToken() {
 - "user access token", "token refresh"
 - "CommunicationUserIdentifier", "PhoneNumberIdentifier"
 - "Azure Communication Services authentication"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-communication-common-java** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

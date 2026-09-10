@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-communication-chat
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Communication Chat (Java)
@@ -313,9 +312,3 @@ AZURE_COMMUNICATION_USER_TOKEN=<user-access-token>
 - "chat thread", "chat participants", "chat messages"
 - "read receipts", "typing notifications"
 - "Azure Communication Services chat"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-communication-chat-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

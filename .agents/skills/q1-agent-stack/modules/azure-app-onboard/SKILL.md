@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.3"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure App Onboard

@@ -2,14 +2,7 @@
 name: mcp-builder
 description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
 license: Complete terms in LICENSE.txt
-category: "Coding, DevOps & Infra"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Criação e especificação de servidores model context protocol (mcp)**
-- **Definição de ferramentas, recursos e prompts padronizados**
-- **Teste e validação de comunicação stdio e sse entre agentes e mcps**
 
 # MCP Server Development Guide
 

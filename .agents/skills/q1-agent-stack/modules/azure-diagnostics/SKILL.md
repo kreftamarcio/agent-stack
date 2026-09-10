@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.6"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Diagnostics
@@ -154,9 +153,3 @@ az monitor activity-log list -g RG --max-events 20
 - [Function Apps Troubleshooting](references/functions/README.md)
 - [VM Connectivity Troubleshooting](troubleshooting/compute/vm-troubleshooting.md)
 - [Messaging Troubleshooting](troubleshooting/messaging/README.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Azure Diagnostics**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

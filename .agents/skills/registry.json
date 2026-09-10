@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-10T08:44:10.032Z",
+  "generatedAt": "2026-09-10T09:03:06.379Z",
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -15603,6 +15603,40 @@
       ]
     },
     {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/accessibility/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1844,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "accessibility-compliance-accessibility-audit",
       "name": "accessibility-compliance-accessibility-audit",
       "domain": "security",
@@ -16383,6 +16417,40 @@
       ]
     },
     {
+      "id": "address-sanitizer",
+      "name": "Address Sanitizer",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/address-sanitizer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1391,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "adhx",
       "name": "adhx",
       "domain": "automation",
@@ -17011,6 +17079,40 @@
       "modules": [
         "affaan-m-everything-claude-code-verification-loop"
       ]
+    },
+    {
+      "id": "aflpp",
+      "name": "Aflpp",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/aflpp/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3096,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "agent",
@@ -20485,6 +20587,40 @@
       "modules": [
         "algolia-search"
       ]
+    },
+    {
+      "id": "algorand-vulnerability-scanner",
+      "name": "Algorand Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/algorand-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1804,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "algorithmic-art",
@@ -25065,6 +25201,40 @@
       ]
     },
     {
+      "id": "atheris",
+      "name": "Atheris",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/atheris/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1677,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "atlas-cloud-media",
       "name": "atlas-cloud-media",
       "domain": "automation",
@@ -25395,6 +25565,40 @@
       ]
     },
     {
+      "id": "audit-augmentation",
+      "name": "Audit Augmentation",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/audit-augmentation/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1126,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "audit-context-building",
       "name": "audit-context-building",
       "domain": "security",
@@ -25543,6 +25747,40 @@
       "modules": [
         "audit-performance"
       ]
+    },
+    {
+      "id": "audit-prep-assistant",
+      "name": "Audit Prep Assistant",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/audit-prep-assistant/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1394,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "audit-skills",
@@ -32925,6 +33163,40 @@
       ]
     },
     {
+      "id": "best-practices",
+      "name": "Best Practices",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/best-practices/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1568,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "better-icons",
       "name": "better-icons",
       "domain": "integration",
@@ -34063,6 +34335,40 @@
       "modules": [
         "bobmatnyc-claude-mpm-skills-verification-before-completion"
       ]
+    },
+    {
+      "id": "book-sft-pipeline",
+      "name": "Book Sft Pipeline",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/book-sft-pipeline/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1627,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "boost-asio-pro",
@@ -36405,6 +36711,40 @@
       ]
     },
     {
+      "id": "c-review",
+      "name": "C Review",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/c-review/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1918,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "c1-calibracao-claude-opus-5",
       "name": "Q1 Calibração para Claude Opus 5",
       "domain": "agents",
@@ -36625,6 +36965,40 @@
       "modules": [
         "c4-context"
       ]
+    },
+    {
+      "id": "cairo-vulnerability-scanner",
+      "name": "Cairo Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/cairo-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1812,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "cal-com-automation",
@@ -37015,6 +37389,40 @@
       "modules": [
         "cardputer-buddy-19ff48b9203e"
       ]
+    },
+    {
+      "id": "cargo-fuzz",
+      "name": "Cargo Fuzz",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/cargo-fuzz/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1436,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "carrier-relationship-management",
@@ -38155,6 +38563,40 @@
       "modules": [
         "chrome-extensions"
       ]
+    },
+    {
+      "id": "chrome-mcp-troubleshooting",
+      "name": "Chrome Mcp Troubleshooting",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/chrome-mcp-troubleshooting/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1158,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "churn-prevention",
@@ -41035,6 +41477,40 @@
       "modules": []
     },
     {
+      "id": "code-maturity-assessor",
+      "name": "Code Maturity Assessor",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/code-maturity-assessor/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 908,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "code-polish",
       "name": "code-polish",
       "domain": "automation",
@@ -43513,6 +43989,40 @@
       ]
     },
     {
+      "id": "comprehensive-research-agent",
+      "name": "Comprehensive Research Agent",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/comprehensive-research-agent/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1145,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "comprehensive-review-full-review",
       "name": "comprehensive-review-full-review",
       "domain": "security",
@@ -44323,6 +44833,74 @@
       ]
     },
     {
+      "id": "constant-time-testing",
+      "name": "Constant Time Testing",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/constant-time-testing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2497,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "constraint-driven-development",
+      "name": "Constraint Driven Development",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/constraint-driven-development/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3410,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "container-security-hardening",
       "name": "container-security-hardening",
       "domain": "security",
@@ -44741,6 +45319,40 @@
       "modules": [
         "context-engineering"
       ]
+    },
+    {
+      "id": "context-engineering-collection",
+      "name": "SKILL",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-engineering-collection/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1156,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "context-fundamentals",
@@ -46861,6 +47473,74 @@
       ]
     },
     {
+      "id": "core-web-vitals",
+      "name": "Core Web Vitals",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/core-web-vitals/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1289,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "cosmos-vulnerability-scanner",
+      "name": "Cosmos Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/cosmos-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1412,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "cosmosdb-datamodeling",
       "name": "cosmosdb-datamodeling",
       "domain": "design",
@@ -46949,6 +47629,40 @@
       "modules": [
         "cost-optimization"
       ]
+    },
+    {
+      "id": "coverage-analysis",
+      "name": "Coverage Analysis",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/coverage-analysis/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2530,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "cowork-to-code-bridge",
@@ -48587,6 +49301,40 @@
       "modules": [
         "crypto-bd-agent"
       ]
+    },
+    {
+      "id": "crypto-protocol-diagram",
+      "name": "Crypto Protocol Diagram",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/crypto-protocol-diagram/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2660,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "csharp",
@@ -54653,6 +55401,40 @@
       ]
     },
     {
+      "id": "diagramming-code",
+      "name": "Diagramming Code",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/diagramming-code/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 911,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "diary",
       "name": "diary",
       "domain": "automation",
@@ -54713,6 +55495,40 @@
       ]
     },
     {
+      "id": "digital-brain",
+      "name": "Digital Brain Skill",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/digital-brain/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 857,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "digital-forensics",
       "name": "digital-forensics",
       "domain": "design",
@@ -54741,6 +55557,40 @@
       "modules": [
         "digital-forensics"
       ]
+    },
+    {
+      "id": "dimensional-analysis",
+      "name": "Dimensional Analysis",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/dimensional-analysis/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2341,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "directives",
@@ -59181,6 +60031,40 @@
       "modules": [
         "entropy-box"
       ]
+    },
+    {
+      "id": "entry-point-analyzer",
+      "name": "Entry Point Analyzer",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/entry-point-analyzer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1191,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "env-and-assets-bootstrap",
@@ -63713,6 +64597,40 @@
       ]
     },
     {
+      "id": "firebase-apk-scanner",
+      "name": "Firebase Apk Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/firebase-apk-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 931,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "firebase-app-hosting-basics",
       "name": "firebase-app-hosting-basics",
       "domain": "automation",
@@ -68037,6 +68955,74 @@
       ]
     },
     {
+      "id": "fuzzing-dictionary",
+      "name": "Fuzzing Dictionary",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/fuzzing-dictionary/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1339,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "fuzzing-obstacles",
+      "name": "Fuzzing Obstacles",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/fuzzing-obstacles/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2010,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "game-art",
       "name": "game-art",
       "domain": "design",
@@ -69381,6 +70367,40 @@
       ]
     },
     {
+      "id": "genotoxic",
+      "name": "Genotoxic",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/genotoxic/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1709,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "geo-fundamentals",
       "name": "geo-fundamentals",
       "domain": "agents",
@@ -69711,6 +70731,40 @@
       ]
     },
     {
+      "id": "gh-cli",
+      "name": "Gh Cli",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/gh-cli/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 161,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "gh-fix-ci",
       "name": "gh-fix-ci",
       "domain": "automation",
@@ -69859,6 +70913,40 @@
       "modules": [
         "gha-security-review"
       ]
+    },
+    {
+      "id": "ghidra-headless",
+      "name": "Ghidra Headless",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ghidra-headless/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 828,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "ghidra-reverse",
@@ -71389,6 +72477,40 @@
       "modules": [
         "github-release"
       ]
+    },
+    {
+      "id": "github-triage",
+      "name": "Github Triage",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/github-triage/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3454,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "github-workflow-automation",
@@ -73249,6 +74371,40 @@
       "modules": [
         "goal-loop"
       ]
+    },
+    {
+      "id": "goal-prompt",
+      "name": "Goal Prompt",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/goal-prompt/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 935,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "godot-4-migration",
@@ -75891,6 +77047,40 @@
       ]
     },
     {
+      "id": "graph-evolution",
+      "name": "Graph Evolution",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/graph-evolution/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1785,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "graph-rag-knowledge-mesh",
       "name": "graph-rag-knowledge-mesh",
       "domain": "rag",
@@ -76849,6 +78039,40 @@
       "modules": [
         "gtm-technical-product-pricing"
       ]
+    },
+    {
+      "id": "guidelines-advisor",
+      "name": "Guidelines Advisor",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/guidelines-advisor/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1036,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "gws-admin-reports",
@@ -78409,6 +79633,40 @@
       "modules": [
         "harness-engineering"
       ]
+    },
+    {
+      "id": "harness-writing",
+      "name": "Harness Writing",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/harness-writing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2708,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "hasdata",
@@ -80989,6 +82247,40 @@
       "modules": [
         "humanize-chinese"
       ]
+    },
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/humanizer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1711,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "hybrid-cloud-architect",
@@ -83601,6 +84893,40 @@
       ]
     },
     {
+      "id": "interpreting-culture-index",
+      "name": "Interpreting Culture Index",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/interpreting-culture-index/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1972,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "interpro-database",
       "name": "interpro-database",
       "domain": "mlops",
@@ -83659,6 +84985,40 @@
       "modules": [
         "interview-coach"
       ]
+    },
+    {
+      "id": "interview-me",
+      "name": "Interview Me",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/interview-me/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2322,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "interview-style-doc-building",
@@ -88575,6 +89935,40 @@
       ]
     },
     {
+      "id": "let-fate-decide",
+      "name": "Let Fate Decide",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/let-fate-decide/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1404,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "lex",
       "name": "lex",
       "domain": "context",
@@ -88603,6 +89997,74 @@
       "modules": [
         "lex"
       ]
+    },
+    {
+      "id": "libafl",
+      "name": "Libafl",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/libafl/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1885,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "libfuzzer",
+      "name": "Libfuzzer",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/libfuzzer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2972,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "lighthouse-ci",
@@ -94587,6 +96049,40 @@
       ]
     },
     {
+      "id": "mermaid-to-proverif",
+      "name": "Mermaid To Proverif",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/mermaid-to-proverif/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2579,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "mesh-memory",
       "name": "mesh-memory",
       "domain": "agents",
@@ -96175,6 +97671,40 @@
       "modules": [
         "modellix"
       ]
+    },
+    {
+      "id": "modern-cpp",
+      "name": "Modern Cpp",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/modern-cpp/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1155,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "modern-javascript-patterns",
@@ -102421,6 +103951,142 @@
       ]
     },
     {
+      "id": "open-sourcing",
+      "name": "Open Sourcing",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/open-sourcing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1386,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-cloudflare-deploy",
+      "name": "Openai Cloudflare Deploy",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-cloudflare-deploy/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 912,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-develop-web-game",
+      "name": "Openai Develop Web Game",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-develop-web-game/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1243,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-doc",
+      "name": "Openai Doc",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-doc/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 399,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "openai-docs",
       "name": "openai-docs",
       "domain": "agents",
@@ -102571,6 +104237,74 @@
       ]
     },
     {
+      "id": "openai-gh-address-comments",
+      "name": "Openai Gh Address Comments",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-gh-address-comments/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 141,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-gh-fix-ci",
+      "name": "Openai Gh Fix Ci",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-gh-fix-ci/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 485,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "openai-image-gen",
       "name": "openai-image-gen",
       "domain": "integration",
@@ -102599,6 +104333,74 @@
       "modules": [
         "openai-image-gen"
       ]
+    },
+    {
+      "id": "openai-jupyter-notebook",
+      "name": "Openai Jupyter Notebook",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-jupyter-notebook/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 480,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-netlify-deploy",
+      "name": "Openai Netlify Deploy",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-netlify-deploy/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 924,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "openai-openai-agents-js-code-change-verification",
@@ -102691,6 +104493,278 @@
       ]
     },
     {
+      "id": "openai-pdf",
+      "name": "Openai Pdf",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-pdf/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 341,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-playwright",
+      "name": "Openai Playwright",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-playwright/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 495,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-screenshot",
+      "name": "Openai Screenshot",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-screenshot/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 968,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-security-best-practices",
+      "name": "Openai Security Best Practices",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-security-best-practices/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1396,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-security-ownership-map",
+      "name": "Openai Security Ownership Map",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-security-ownership-map/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 875,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-security-threat-model",
+      "name": "Openai Security Threat Model",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-security-threat-model/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 719,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-sentry",
+      "name": "Openai Sentry",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-sentry/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 358,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "openai-spreadsheet",
+      "name": "Openai Spreadsheet",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-spreadsheet/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 714,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "openai-tts",
       "name": "openai-tts",
       "domain": "integration",
@@ -102749,6 +104823,40 @@
       "modules": [
         "openai-whisper"
       ]
+    },
+    {
+      "id": "openai-yeet",
+      "name": "Openai Yeet",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/openai-yeet/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 254,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "openapi-spec-generation",
@@ -103561,6 +105669,40 @@
       ]
     },
     {
+      "id": "ossfuzz",
+      "name": "Ossfuzz",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ossfuzz/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1898,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "osterwalder-canvas-architect",
       "name": "osterwalder-canvas-architect",
       "domain": "design",
@@ -103943,6 +106085,40 @@
       "modules": [
         "pakistan-payments-stack"
       ]
+    },
+    {
+      "id": "panel-review",
+      "name": "Panel Review",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/panel-review/SKILL.md",
+      "status": "insufficient",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 3,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": false,
+          "casoDeRecusa": false,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 109,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "paper-context-resolver",
@@ -104813,6 +106989,40 @@
       "modules": [
         "people-data"
       ]
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/performance/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1604,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "performance-engineer",
@@ -108233,6 +110443,40 @@
       "modules": [
         "pr-dashboard"
       ]
+    },
+    {
+      "id": "pr-improver",
+      "name": "Pr Improver",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/pr-improver/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1057,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "pr-merge-champion",
@@ -115568,6 +117812,40 @@
       ]
     },
     {
+      "id": "reasoning-trace-optimizer",
+      "name": "Interleaved Thinking",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/reasoning-trace-optimizer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 760,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "recallmax",
       "name": "recallmax",
       "domain": "agents",
@@ -119352,6 +121630,40 @@
       ]
     },
     {
+      "id": "review-pr",
+      "name": "Review Pr",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/review-pr/SKILL.md",
+      "status": "insufficient",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 3,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": false,
+          "casoDeRecusa": false,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 148,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "review-swarm",
       "name": "review-swarm",
       "domain": "agents",
@@ -120552,6 +122864,74 @@
       ]
     },
     {
+      "id": "rust-review",
+      "name": "Rust Review",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/rust-review/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 5811,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ruzzy",
+      "name": "Ruzzy",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ruzzy/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1415,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "s0-nucleo-q1",
       "name": "Q1 Núcleo — Procedimento Operacional no ClickUp Brain",
       "domain": "agents",
@@ -121360,6 +123740,40 @@
       "modules": [
         "sap-fundamental-ngx-a11y-audit"
       ]
+    },
+    {
+      "id": "sarif-parsing",
+      "name": "Sarif Parsing",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/sarif-parsing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2067,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "sast-configuration",
@@ -122262,6 +124676,40 @@
       ]
     },
     {
+      "id": "scv-scan",
+      "name": "Scv Scan",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/scv-scan/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 958,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "sdk-dx",
       "name": "sdk-dx",
       "domain": "automation",
@@ -122566,6 +125014,40 @@
       ]
     },
     {
+      "id": "secure-workflow-guide",
+      "name": "Secure Workflow Guide",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/secure-workflow-guide/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 877,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "security",
       "name": "security",
       "domain": "security",
@@ -122684,6 +125166,40 @@
       "modules": [
         "security-auditor"
       ]
+    },
+    {
+      "id": "security-awareness",
+      "name": "Security Awareness",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/security-awareness/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 832,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "security-best-practices",
@@ -123524,6 +126040,40 @@
       "modules": [
         "semantic-memory-router"
       ]
+    },
+    {
+      "id": "semgrep",
+      "name": "Semgrep",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/semgrep/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2007,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "semgrep-rule-creator",
@@ -126706,6 +129256,40 @@
       ]
     },
     {
+      "id": "skill-extractor",
+      "name": "Skill Extractor",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/skill-extractor/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1074,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "skill-improver",
       "name": "skill-improver",
       "domain": "agents",
@@ -127486,6 +130070,40 @@
       ]
     },
     {
+      "id": "slicing-code-context",
+      "name": "Slicing Code Context",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/slicing-code-context/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1225,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "slideops",
       "name": "slideops",
       "domain": "automation",
@@ -128114,6 +130732,40 @@
       "modules": [
         "software-architecture"
       ]
+    },
+    {
+      "id": "solana-vulnerability-scanner",
+      "name": "Solana Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/solana-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1888,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "solid",
@@ -130814,6 +133466,40 @@
       "modules": [
         "subject-line-psychologist"
       ]
+    },
+    {
+      "id": "substrate-vulnerability-scanner",
+      "name": "Substrate Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/substrate-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1772,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "sugarforever-01coder-agent-skills-next-js-security-scan",
@@ -134494,6 +137180,40 @@
       ]
     },
     {
+      "id": "testing-handbook-generator",
+      "name": "Testing Handbook Generator",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/testing-handbook-generator/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1820,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "testing-patterns",
       "name": "testing-patterns",
       "domain": "quality",
@@ -135784,6 +138504,40 @@
       ]
     },
     {
+      "id": "token-integration-analyzer",
+      "name": "Token Integration Analyzer",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/token-integration-analyzer/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1595,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "tokenwise",
       "name": "tokenwise",
       "domain": "agents",
@@ -135812,6 +138566,40 @@
       "modules": [
         "tokenwise"
       ]
+    },
+    {
+      "id": "ton-vulnerability-scanner",
+      "name": "Ton Vulnerability Scanner",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ton-vulnerability-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1969,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "tool-design",
@@ -136112,6 +138900,210 @@
       "modules": [
         "trading-ledger"
       ]
+    },
+    {
+      "id": "trailmark",
+      "name": "Trailmark",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1943,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "trailmark-finding-triage",
+      "name": "Trailmark Finding Triage",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark-finding-triage/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 802,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "trailmark-review-gate",
+      "name": "Trailmark Review Gate",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark-review-gate/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 579,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "trailmark-structural",
+      "name": "Trailmark Structural",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark-structural/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 724,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "trailmark-summary",
+      "name": "Trailmark Summary",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark-summary/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 494,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "trailmark-variant-neighborhood",
+      "name": "Trailmark Variant Neighborhood",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/trailmark-variant-neighborhood/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 538,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "train-sentence-transformers",
@@ -139414,6 +142406,40 @@
       ]
     },
     {
+      "id": "using-agent-skills",
+      "name": "Using Agent Skills",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/using-agent-skills/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1273,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "using-git-worktrees",
       "name": "using-git-worktrees",
       "domain": "automation",
@@ -140042,6 +143068,40 @@
       "modules": [
         "vector-database-engineer"
       ]
+    },
+    {
+      "id": "vector-forge",
+      "name": "Vector Forge",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/vector-forge/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2671,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "vector-index-tuning",
@@ -143414,6 +146474,40 @@
       ]
     },
     {
+      "id": "web-quality-audit",
+      "name": "Web Quality Audit",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/web-quality-audit/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1427,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "web-scraper",
       "name": "web-scraper",
       "domain": "distributed",
@@ -144734,6 +147828,40 @@
       ]
     },
     {
+      "id": "wooyun-legacy",
+      "name": "Wooyun Legacy",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/wooyun-legacy/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1564,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "wordpress",
       "name": "wordpress",
       "domain": "security",
@@ -145904,6 +149032,40 @@
       ]
     },
     {
+      "id": "writing-lean-proofs",
+      "name": "Writing Lean Proofs",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/writing-lean-proofs/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2270,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "writing-plans",
       "name": "writing-plans",
       "domain": "quality",
@@ -146024,6 +149186,40 @@
       ]
     },
     {
+      "id": "wycheproof",
+      "name": "Wycheproof",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/wycheproof/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2435,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
       "id": "x-article-publisher-skill",
       "name": "x-article-publisher-skill",
       "domain": "quality",
@@ -146052,6 +149248,40 @@
       "modules": [
         "x-article-publisher-skill"
       ]
+    },
+    {
+      "id": "x-research",
+      "name": "X Research",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/x-research/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 865,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "x-twitter-scraper",
@@ -146682,6 +149912,40 @@
       "modules": [
         "yao-meta-skill"
       ]
+    },
+    {
+      "id": "yara-rule-authoring",
+      "name": "Yara Rule Authoring",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/yara-rule-authoring/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3319,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
+        "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
     },
     {
       "id": "yeachan-heo-oh-my-codex-autopilot",

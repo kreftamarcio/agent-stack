@@ -1,7 +1,6 @@
 ---
 name: web-perf
 description: Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.
-category: "Coding, DevOps & Infra"
 ---
 
 # Web Performance Audit
@@ -200,9 +199,3 @@ Present findings as:
 2. **Top Issues** - Prioritized list of problems with estimated impact (high/medium/low)
 3. **Recommendations** - Specific, actionable fixes with code snippets or config changes
 4. **Codebase Findings** - Framework/bundler detected, optimization opportunities (omit if no codebase access)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **web-perf** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

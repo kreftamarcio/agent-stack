@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.Messaging.EventHubs
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.Messaging.EventHubs (.NET)

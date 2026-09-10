@@ -1,14 +1,7 @@
 ---
 name: evaluation
 description: "This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparison, and outcome measurement for agent pipelines."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparison, and outcome measurement for agent pipelines**
-- **Tarefas relacionadas a evaluation no ecossistema de agentes**
-- **Aplicação prática de evaluation sob arquitetura de ia**
 
 # Evaluation Methods for Agent Systems
 

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/event-hubs'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Event Hubs SDK for TypeScript
@@ -276,9 +275,3 @@ consumer.subscribe({
 5. **Handle errors gracefully** - Don't checkpoint on processing failures
 6. **Close clients** - Always close producer/consumer when done
 7. **Monitor lag** - Track `lastEnqueuedSequenceNumber` vs processed sequence
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-eventhub-ts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

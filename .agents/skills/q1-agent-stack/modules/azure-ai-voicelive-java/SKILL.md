@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-voicelive
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI VoiceLive SDK for Java

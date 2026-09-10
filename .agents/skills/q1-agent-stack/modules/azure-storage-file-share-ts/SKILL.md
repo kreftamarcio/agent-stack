@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/storage-file-share'
-category: "Coding, DevOps & Infra"
 ---
 
 # @azure/storage-file-share (TypeScript/JavaScript)

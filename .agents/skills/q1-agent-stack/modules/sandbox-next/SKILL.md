@@ -1,7 +1,6 @@
 ---
 name: sandbox-next
 description: Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app.
-category: "Coding, DevOps & Infra"
 ---
 
 # Sandbox SDK — `@next` (1.0 preview)
@@ -90,10 +89,4 @@ Fetch the page before implementing. Installed `@next` types win over guesses.
 - Lockfile and Dockerfile on the **same** `@next` line  
 - Typecheck against installed `@next` types  
 - No live secrets in sandbox env  
-- Production preview hostnames need wildcard DNS on a custom domain when using those URL patterns
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sandbox-next** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+- Production preview hostnames need wildcard DNS on a custom domain when using those URL patterns  

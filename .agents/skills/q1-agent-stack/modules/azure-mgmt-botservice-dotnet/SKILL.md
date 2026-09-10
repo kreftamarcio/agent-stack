@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.BotService
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.BotService (.NET)

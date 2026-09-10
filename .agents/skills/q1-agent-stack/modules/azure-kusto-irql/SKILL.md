@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Microsoft
   version: "1.2.1"
-category: "Security & Compliance"
 ---
 
 # IRQL -- Incident Response Query Language

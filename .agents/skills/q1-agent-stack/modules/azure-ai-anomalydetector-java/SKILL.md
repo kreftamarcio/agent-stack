@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-ai-anomalydetector
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Anomaly Detector SDK for Java
@@ -270,9 +269,3 @@ AZURE_TOKEN_CREDENTIALS=prod  # Required only if DefaultAzureCredential is used 
 - "streaming anomaly detection"
 - "change point detection"
 - "Azure AI Anomaly Detector"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-ai-anomalydetector-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

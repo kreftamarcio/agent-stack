@@ -1,24 +1,15 @@
 ---
-name: "streamdown"
-description: ">-"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: streamdown
+description: >-
+  Implement, configure, and customize Streamdown — a streaming-optimized React Markdown renderer
+  with syntax highlighting, Mermaid diagrams, math rendering, and CJK support. Use when working
+  with Streamdown setup, configuration, plugins, styling, security, or integration with AI
+  streaming (e.g., Vercel AI SDK). Triggers on: (1) Installing or setting up Streamdown,
+  (2) Configuring plugins (code, mermaid, math, cjk), (3) Styling or theming Streamdown output,
+  (4) Integrating with AI chat/streaming, (5) Configuring security, link safety, or custom HTML tags,
+  (6) Using carets, static mode, or custom components, (7) Troubleshooting Tailwind, Shiki, or Vite issues.
 ---
 
-# streamdown
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Streamdown
 
 Streaming-optimized React Markdown renderer. Drop-in replacement for `react-markdown` with built-in streaming support, security, and interactive controls.

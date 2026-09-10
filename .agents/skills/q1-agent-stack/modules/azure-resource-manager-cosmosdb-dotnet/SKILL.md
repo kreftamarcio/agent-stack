@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.ResourceManager.CosmosDB
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure.ResourceManager.CosmosDB (.NET)

@@ -1,7 +1,6 @@
 ---
 name: cloudflare
 description: Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation.
-category: "Coding, DevOps & Infra"
 ---
 
 # Discover and build with Cloudflare
@@ -136,9 +135,3 @@ Prefer [Workers Cache](https://developers.cloudflare.com/workers/cache/) for cac
 
 Cloudflare documentation: <https://developers.cloudflare.com/>
 Cloudflare changelog: <https://developers.cloudflare.com/changelog/>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Cloudflare**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

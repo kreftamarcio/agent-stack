@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: '@azure/playwright'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Playwright Workspaces SDK for TypeScript
@@ -312,9 +311,3 @@ export default defineConfig(
 4. **Scale workers** — Use `--workers=20` or higher for parallel execution
 5. **Region selection** — Choose region closest to your test targets
 6. **HTML reporter first** — When using Azure reporter, list HTML reporter before Azure reporter
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-microsoft-playwright-testing-ts** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

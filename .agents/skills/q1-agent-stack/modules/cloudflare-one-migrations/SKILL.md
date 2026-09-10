@@ -1,7 +1,6 @@
 ---
 name: cloudflare-one-migrations
 description: Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.
-category: "Security & Compliance"
 ---
 
 # Cloudflare One Migrations
@@ -109,9 +108,3 @@ Pilot plan:
 Validation:
 Rollback:
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloudflare-one-migrations** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Cloudflare).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

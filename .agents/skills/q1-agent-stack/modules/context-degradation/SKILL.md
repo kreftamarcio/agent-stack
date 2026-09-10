@@ -1,14 +1,7 @@
 ---
 name: context-degradation
 description: "This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern issues, and agent performance degradation caused by accumulated or conflicting context."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, attention-pattern issues, and agent performance degradation caused by accumulated or conflicting context**
-- **Tarefas relacionadas a context degradation no ecossistema de agentes**
-- **Aplicação prática de context degradation sob arquitetura de ia**
 
 # Context Degradation Patterns
 

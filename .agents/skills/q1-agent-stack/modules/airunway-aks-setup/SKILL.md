@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.1.1"
 argument-hint: "[skip-to-step N]"
-category: "Coding, DevOps & Infra"
 ---
 
 # AI Runway AKS Setup

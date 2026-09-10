@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-ai-translation-text
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure AI Text Translation SDK for Python

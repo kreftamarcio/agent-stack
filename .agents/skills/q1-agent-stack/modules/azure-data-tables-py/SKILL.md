@@ -8,7 +8,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: azure-data-tables
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Tables SDK for Python

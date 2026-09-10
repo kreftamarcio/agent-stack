@@ -1,7 +1,6 @@
 ---
 name: plugin-creator
 description: Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholders you can edit before publishing or testing. Use when Codex needs to create a new local plugin, add optional plugin structure, or generate or update repo-root `.agents/plugins/marketplace.json` entries for plugin ordering and availability metadata.
-category: "Coding, DevOps & Infra"
 ---
 
 # Plugin Creator
@@ -18,7 +17,7 @@ category: "Coding, DevOps & Infra"
 python3 .agents/skills/plugin-creator/scripts/create_basic_plugin.py <plugin-name>
 ```
 
-2. Open `<plugin-path>/.codex-plugin/plugin.json` and replace `[RESOLVED: [x] ...]` placeholders.
+2. Open `<plugin-path>/.codex-plugin/plugin.json` and replace `[TODO: ...]` placeholders.
 
 3. Generate or update the repo marketplace entry when the plugin should appear in Codex UI ordering:
 
@@ -114,9 +113,9 @@ python3 .agents/skills/plugin-creator/scripts/create_basic_plugin.py my-plugin -
 
 ```json
 {
-  "name": "[RESOLVED: [x] marketplace-name]",
+  "name": "[TODO: marketplace-name]",
   "interface": {
-    "displayName": "[RESOLVED: [x]arketplace Display Name]"
+    "displayName": "[TODO: Marketplace Display Name]"
   },
   "plugins": [
     {
@@ -159,9 +158,3 @@ After editing `SKILL.md`, run:
 ```bash
 python3 <path-to-skill-creator>/scripts/quick_validate.py .agents/skills/plugin-creator
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **plugin-creator** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -1,7 +1,6 @@
 ---
 name: netlify-deploy
 description: Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.
-category: "Coding, DevOps & Infra"
 ---
 
 # Netlify Deployment Skill
@@ -246,9 +245,3 @@ For secrets and configuration:
 - [CLI commands](references/cli-commands.md)
 - [Deployment patterns](references/deployment-patterns.md)
 - [netlify.toml guide](references/netlify-toml.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **netlify-deploy** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -6,7 +6,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: com.azure:azure-data-tables
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Tables SDK for Java
@@ -349,9 +348,3 @@ COSMOS_TABLE_ENDPOINT=https://<account>.table.cosmosdb.azure.com  # Alternative 
 - "NoSQL key-value storage"
 - "partition key row key"
 - "table entity CRUD"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-data-tables-java** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Microsoft).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

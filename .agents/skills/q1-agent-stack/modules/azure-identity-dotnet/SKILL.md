@@ -7,7 +7,6 @@ metadata:
   author: Microsoft
   version: "1.0.0"
   package: Azure.Identity
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Identity library for .NET

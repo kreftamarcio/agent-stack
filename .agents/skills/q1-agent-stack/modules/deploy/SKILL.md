@@ -1,24 +1,3 @@
----
-name: "deploy"
-description: "Habilidade corporativa deploy para pipelines e automações autônomas."
-category: "Coding, DevOps & Infra"
-score: 55.56
-rank: 1868
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
----
-
-# deploy
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Deploy — IaC Execution & Health Verification
 
 ## Quick Reference

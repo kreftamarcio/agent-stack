@@ -4,7 +4,6 @@ description: Deploy and manage projects on Vercel using token-based authenticati
 metadata:
   author: vercel
   version: "1.0.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Vercel CLI with Tokens
@@ -352,9 +351,3 @@ Common causes:
 ```bash
 npm install -g vercel
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **vercel-cli-with-tokens** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Vercel).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
