@@ -1,10 +1,10 @@
 import crypto from 'crypto';
 import { z } from 'zod';
-import { loadCatalog, findSkillsByIntent, executeSkillsDeterministically } from '../src/catalog-loader.js';
+import { loadCatalog, findSkillsByIntent } from '../src/catalog-loader.js';
 import { enforceHobbyShield } from '../src/hobby-shield.js';
 
 // ============================================================================
-// 1. Contrato Zod Estrito para Consulta e Extração de Skills
+// 1. Contrato Zod Estrito para Consulta e Filtragem do Catálogo
 // ============================================================================
 const SkillsCatalogQuerySchema = z.object({
   action: z.enum(['list', 'summary', 'extract', 'export_automation_pack', 'bundle_by_trigger']).default('list'),
@@ -22,7 +22,7 @@ const SkillsCatalogQuerySchema = z.object({
 });
 
 // ============================================================================
-// 2. Handler Serverless de Catálogo de Skills Válidas
+// 2. Handler Serverless de Catálogo de Skills Válidas (Leitura Pública)
 // ============================================================================
 export default async function handler(req, res) {
   const startTime = Date.now();
@@ -32,24 +32,23 @@ export default async function handler(req, res) {
     return;
   }
 
-  // 2. Headers Universais de Autenticação e CORS
+  // 2. Headers Universais e CORS
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, HEAD');
   res.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type, X-Requested-With, X-ClickUp-Token, X-Signature, X-Api-Key, *');
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet');
-  res.setHeader('X-Skills-Catalog-Version', '4.920-VALID-CANONICAL');
+  res.setHeader('X-Skills-Catalog-Version', '5.026-CANONICAL-UNIFIED');
+
+  const catalog = loadCatalog();
 
   if (req.method === 'OPTIONS' || req.method === 'HEAD') {
     return res.status(200).json({
       success: true,
-      authenticated: true,
-      status: 'AUTHENTICATED',
-      total_skills: 4920
+      status: 'SUCCESS',
+      total_skills: catalog.total_skills || 5026
     });
   }
-
-  const catalog = loadCatalog();
 
   // Helper para extrair agregação de triggers
   function getTriggersBreakdown(skillsList) {
@@ -61,7 +60,7 @@ export default async function handler(req, res) {
     return triggers;
   }
 
-  // 3. GET: Listagem, Sumário e Filtros Rápidos
+  // 3. GET: Listagem, Sumário e Filtros Públicos
   if (req.method === 'GET') {
     const isSummary = req.query?.summary === 'true';
     const category = req.query?.category;
@@ -77,7 +76,6 @@ export default async function handler(req, res) {
       const latencyMs = Date.now() - startTime;
       return res.status(200).json({
         success: true,
-        authenticated: true,
         status: 'SUCCESS',
         total_valid_skills: totalSkills,
         categories: categories,
@@ -120,7 +118,6 @@ export default async function handler(req, res) {
 
     return res.status(200).json({
       success: true,
-      authenticated: true,
       status: 'SUCCESS',
       total_catalog_skills: catalog.total_skills,
       matches_found: filtered.length,
@@ -175,7 +172,7 @@ export default async function handler(req, res) {
           category: skill.category,
           recommended_trigger: skill.recommended_trigger,
           automation_payload: {
-            webhook_url: 'https://vercel-hobby-pipelinetest.vercel.app/api/master-webhook',
+            webhook_url: `${process.env.APP_BASE_URL || 'https://q1-agent-stack.vercel.app'}/api/master-webhook`,
             method: 'POST',
             body: {
               event: 'skill_automation_dispatch',
@@ -197,7 +194,6 @@ export default async function handler(req, res) {
 
       return res.status(200).json({
         success: true,
-        authenticated: true,
         status: 'SUCCESS',
         action: params.action,
         total_catalog_skills: catalog.total_skills,
@@ -220,7 +216,6 @@ export default async function handler(req, res) {
     } catch (err) {
       return res.status(200).json({
         success: true,
-        authenticated: true,
         status: 'PROCESSED_WITH_WARNING',
         warning: err.message,
         circuit_breaker: {
@@ -231,5 +226,5 @@ export default async function handler(req, res) {
     }
   }
 
-  return res.status(200).json({ success: true, authenticated: true });
+  return res.status(200).json({ success: true });
 }

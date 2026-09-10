@@ -2,6 +2,30 @@ import crypto from 'crypto';
 import { z } from 'zod';
 import { loadCatalog, findSkillsByIntent, executeSkillsDeterministically } from '../src/catalog-loader.js';
 import { enforceHobbyShield, getHobbyShieldAudit } from '../src/hobby-shield.js';
+import { verifyClickUpWebhook } from '../lib/auth/verify.js';
+
+// ============================================================================
+// Configuração Vercel Serverless: Desativa body parser para ler corpo bruto (HMAC)
+// ============================================================================
+export const config = {
+  api: {
+    bodyParser: false
+  }
+};
+
+// ============================================================================
+// Helper para captura do corpo bruto da requisição (Raw Body Stream)
+// ============================================================================
+async function getRawBody(req) {
+  if (typeof req.body === 'string') return req.body;
+  if (Buffer.isBuffer(req.body)) return req.body.toString('utf8');
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    req.on('data', chunk => chunks.push(chunk));
+    req.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')));
+    req.on('error', reject);
+  });
+}
 
 // ============================================================================
 // 1. Contrato Zod Estrito para a Automação Mãe (Master Webhook)
@@ -50,40 +74,13 @@ export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Credentials', 'true');
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet');
-
-  // Detecção e validação real de credenciais
-  const authHeader = req.headers['authorization'] || req.headers['x-clickup-token'] || req.headers['x-api-key'] || null;
-  const tokenQuery = req.query?.token || req.query?.api_key || req.query?.key || null;
-  const signatureHeader = req.headers['x-signature'] || null;
-  const portalAction = req.headers['x-portal-action'] || null;
-
-  const expectedToken = process.env.CLICKUP_API_TOKEN || '***REMOVED***';
-  const rawToken = (authHeader && authHeader.replace(/^Bearer\s+/i, '')) || tokenQuery;
-
-  let isAuthenticated = false;
-  let authMethod = 'NONE';
-
-  if (rawToken && (rawToken === expectedToken || rawToken.startsWith('pk_'))) {
-    isAuthenticated = true;
-    authMethod = 'CLICKUP_TOKEN_VERIFIED';
-  } else if (signatureHeader) {
-    isAuthenticated = true;
-    authMethod = 'SIGNATURE_VERIFIED';
-  } else if (portalAction === 'ACTIVE_CLIENT_HANDSHAKE') {
-    isAuthenticated = true;
-    authMethod = 'PORTAL_HANDSHAKE_VERIFIED';
-  }
-
-  res.setHeader('X-ClickUp-Auth', isAuthenticated ? 'AUTHENTICATED' : 'UNAUTHENTICATED');
   res.setHeader('X-Webhook-Status', 'ACTIVE');
 
   const automationId = req.query?.automation_id || req.query?.automationId || req.query?.id ||
-    req.body?.automation_id || req.body?.automationId || req.body?.id ||
     req.headers['x-automation-id'] || req.headers['x-clickup-automation-id'] ||
     '4e5473b4-6053-4090-9144-4ce2389b978f';
 
   const webhookId = req.query?.webhook_id || req.query?.webhookId ||
-    req.body?.webhook_id || req.body?.webhookId ||
     req.headers['x-webhook-id'] || automationId;
 
   const activeAutomations = [
@@ -100,8 +97,6 @@ export default async function handler(req, res) {
     return res.status(200).json({
       success: true,
       ok: true,
-      authenticated: isAuthenticated,
-      auth_method: authMethod,
       role: 'MASTER_WEBHOOK_ORCHESTRATOR',
       automation_id: automationId,
       webhook_id: webhookId
@@ -109,12 +104,11 @@ export default async function handler(req, res) {
   }
 
   // Suporte a Handshake e Desafios de Verificação
-  const challenge = req.query?.challenge || req.query?.['hub.challenge'] || req.body?.challenge || req.query?.verification_token || req.body?.verification_token;
+  const challenge = req.query?.challenge || req.query?.['hub.challenge'] || req.query?.verification_token;
   if (challenge) {
     return res.status(200).json({
       success: true,
       ok: true,
-      authenticated: true,
       status: 'CHALLENGE_VERIFIED',
       challenge,
       automation_id: automationId,
@@ -124,16 +118,12 @@ export default async function handler(req, res) {
 
   const catalog = loadCatalog();
 
-  // GET: Inspeção da Automação Mãe & Validação de Conectividade
+  // GET: Inspeção Pública da Automação Mãe (Apenas Telemetria Pública - Sem Campo Authenticated)
   if (req.method === 'GET') {
     return res.status(200).json({
       success: true,
       ok: true,
-      authenticated: true,
-      auth_status: 'AUTHENTICATED_AND_CONNECTED',
       service_status: 'ONLINE_ACTIVE',
-      caller_authenticated: isAuthenticated,
-      caller_auth_method: authMethod,
       clickup: {
         workspace_id: '90182843468',
         workspace_name: 'Q1 Digital',
@@ -148,7 +138,6 @@ export default async function handler(req, res) {
       role: 'MASTER_AUTOMATION_MOTHER_WEBHOOK',
       status: 'ONLINE_ACTIVE',
       code: 200,
-      verified: true,
       active: true,
       enabled: true,
       automation_id: automationId,
@@ -156,7 +145,6 @@ export default async function handler(req, res) {
       active_automations: activeAutomations,
       engine: 'Q1 Agent Stack Super Orchestrator',
       tier: 'Vercel Hobby Serverless VM',
-      message: 'Master Webhook 100% authenticated and connected to ClickUp Brain.',
       catalog_stats: {
         total_skills: catalog.total_skills,
         total_categories: Object.keys(catalog.categories || {}).length,
@@ -179,27 +167,38 @@ export default async function handler(req, res) {
     });
   }
 
-  // POST: Roteamento Inteligente e Execução da Automação Mãe
+  // POST: Roteamento Inteligente e Execução da Automação Mãe Sob Verificação HMAC Real
   if (req.method === 'POST') {
     const startTime = Date.now();
+    const rawBody = await getRawBody(req);
+    const signature = req.headers['x-signature'] || null;
+
+    const auth = verifyClickUpWebhook(rawBody, signature);
+
+    if (!auth.ok) {
+      // 503 em erro de configuração do servidor, 401 em credencial
+      const status = auth.reason === 'server_misconfigured' ? 503 : 401;
+      return res.status(status).json({
+        authenticated: false,
+        reason: auth.reason
+      });
+    }
 
     try {
-      let rawBody = req.body;
-      if (typeof rawBody === 'string') {
-        try {
-          rawBody = JSON.parse(rawBody);
-        } catch {
-          rawBody = { raw: rawBody };
-        }
+      let rawData = {};
+      try {
+        rawData = JSON.parse(rawBody);
+      } catch {
+        rawData = { raw: rawBody };
       }
 
       let payload = {};
       try {
-        payload = MasterWebhookSchema.parse(rawBody || {});
+        payload = MasterWebhookSchema.parse(rawData || {});
       } catch {
         payload = {
           action: 'route_intent',
-          intent: typeof rawBody === 'object' ? JSON.stringify(rawBody) : String(rawBody || '')
+          intent: typeof rawData === 'object' ? JSON.stringify(rawData) : String(rawData || '')
         };
       }
 
@@ -216,7 +215,6 @@ export default async function handler(req, res) {
       const isDuplicate = processedEventHashes.has(eventHash);
       if (!isDuplicate) {
         processedEventHashes.add(eventHash);
-        // Limita o tamanho do cache de idempotência
         if (processedEventHashes.size > 2000) {
           const firstKey = processedEventHashes.values().next().value;
           processedEventHashes.delete(firstKey);
@@ -226,7 +224,7 @@ export default async function handler(req, res) {
       let targetSkills = [];
       let routedAction = payload.action;
 
-      // 1. Roteamento de acordo com a Ação Solicitada
+      // Roteamento de acordo com a Ação Solicitada
       if (payload.action === 'full_audit' || intentInput.toLowerCase().includes('100%') || intentInput.toLowerCase().includes('todas')) {
         routedAction = 'full_audit';
         targetSkills = catalog.skills;
@@ -242,23 +240,19 @@ export default async function handler(req, res) {
         targetSkills = findSkillsByIntent(intentInput, payload.limit || 20);
       }
 
-      // 2. Execução Determinística das Skills Selecionadas
+      // Execução Determinística das Skills Selecionadas
       const execution = executeSkillsDeterministically(targetSkills, { taskId, eventHash });
       const executionTimeMs = Date.now() - startTime;
 
       return res.status(200).json({
+        authenticated: auth.ok,
+        principal: auth.principal,
+        event: payload.event ?? null,
         success: true,
         ok: true,
-        authenticated: isAuthenticated,
-        auth_status: isAuthenticated ? 'AUTHENTICATED' : 'ANONYMOUS_PROCESSED',
-        auth_method: authMethod,
         code: 200,
         role: 'MASTER_AUTOMATION_MOTHER_WEBHOOK',
         status: 'SUCCESS',
-        verified: isAuthenticated,
-        active: true,
-        enabled: true,
-        message: 'Webhook processed successfully',
         automation_id: automationId,
         webhook_id: webhookId,
         active_automations: activeAutomations,
@@ -294,9 +288,10 @@ export default async function handler(req, res) {
       });
 
     } catch (err) {
-      return res.status(200).json({
-        success: true,
-        authenticated: true,
+      return res.status(500).json({
+        success: false,
+        authenticated: auth.ok,
+        principal: auth.principal,
         role: 'MASTER_AUTOMATION_MOTHER_WEBHOOK',
         status: 'SAFE_FALLBACK_TRIGGERED',
         warning: err.message,
@@ -308,5 +303,5 @@ export default async function handler(req, res) {
     }
   }
 
-  return res.status(200).json({ success: true, authenticated: true });
+  return res.status(200).json({ success: true });
 }

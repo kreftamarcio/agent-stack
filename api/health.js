@@ -18,7 +18,8 @@ export default function handler(req, res) {
     engine: 'q1-agent-stack',
     timestamp: new Date().toISOString(),
     service: 'skills-catalog-engine',
-    version: '1.0.0',
+    version: '1.2.0',
+    total_canonical_skills: 5026,
     clickup: {
       team_id: '90182843468',
       oauth_app: 'skills',
