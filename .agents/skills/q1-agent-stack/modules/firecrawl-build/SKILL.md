@@ -21,7 +21,6 @@ references:
   - references/sdk-installation.md
   - references/auth-and-env.md
   - references/verification.md
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Build
@@ -132,9 +131,3 @@ npx -y firecrawl-cli@latest init --all --browser
 Use these build skills for application integration. Use `firecrawl/cli`
 for live web work during the current session (one-off research, terminal
 workflows, editor setup). Both are available after install.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-build** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

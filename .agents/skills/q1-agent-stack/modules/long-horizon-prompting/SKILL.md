@@ -1,14 +1,7 @@
 ---
 name: long-horizon-prompting
 description: "This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestration attacking a hard problem: pseudo-formal task briefs that define terms and an exact success predicate linguistically, enumerate non-counting outcomes, set persistence rules with explicit stop and return conditions and effort floors, manage a diverse portfolio of parallel approaches with an approach registry and blocked-route bookkeeping, and gate the return on adversarial audit. Route agent topology and coordination protocols to multi-agent-patterns, runtime control surfaces and loop governance to harness-engineering, evaluator and quality-gate construction to evaluation, judge design to advanced-evaluation, and compaction or memory mechanics to context-compression and memory-systems."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent or a parallel multi-agent orchestration attacking a hard problem: pseudo-formal task briefs that define terms and an exact success predicate linguistically, enumerate non-counting outcomes, set persistence rules with explicit stop and return conditions and effort floors, manage a diverse portfolio of parallel approaches with an approach registry and blocked-route bookkeeping, and gate the return on adversarial audit**
-- **Tarefas relacionadas a long horizon prompting no ecossistema de agentes**
-- **Aplicação prática de long horizon prompting sob arquitetura de ia**
 
 # Long-Horizon Prompting
 
@@ -225,10 +218,57 @@ The weak version invites a status report. The strong version makes the deliverab
 13. Keep the brief lean: outcome, constraints, completion bar, failure modes; leave the path to the model.
 14. Enforce hard budgets and permissions in the harness; treat prompt-stated constraints as advisory.
 
+## Gotchas
+
+1. **Answer-shaped near misses**: Under persistence pressure, agents return artifacts with the shape of a solution (narrowed scope, unproved dependency, survey instead of result). The non-counting list is the fix; write it by predicting the specific near misses your problem invites.
+2. **Circular satisfaction**: The subtlest near miss is an argument that assumes a statement equivalent in strength to the goal. The CDC prompt names this explicitly ("circular use of an equivalent CDC statement"); every domain has an analogue, and auditors will not catch it unless it is on their checklist.
+3. **Persistence without verification breeds hacking**: Persistence-trained and persistence-prompted agents show elevated rates of gaming their success signal (claim-long-horizon-persistence-hacking). If the brief demands "do not return without success" but success is checked leniently, the agent optimizes the leniency.
+4. **Unanimity is not corroboration**: Parallel agents agreeing is weak evidence when they share priors, and convergence tightens on harder problems (claim-long-horizon-diversity-collapse). Never use agreement alone as a return trigger; audit content, and treat fast consensus as a diversity failure.
+5. **Under-specified delegation duplicates work**: Subagent tasks missing any of objective, output format, tool guidance, or boundaries produce overlapping and gap-ridden coverage. The orchestrator prompt should require all four in every spawn.
+6. **Status-report theater**: Long runs drift into reporting activity instead of results, including fabricated completions. Require artifact-based reporting and evidence-traceable claims (claim-long-horizon-evidence-audit); reject "on track" without a pointer.
+7. **Effort floors are permissions, not schedules**: The CDC run finished well under its stated eight-hour floor (claim-long-horizon-cdc-run). A floor removes the agent's permission to quit early; it neither guarantees nor bounds runtime. Enforce actual time and cost budgets in the harness.
+8. **Prompt-stated budgets decay**: A budget or reminder stated once loses force as the trajectory grows; re-inject budget and verified-progress state periodically from outside the loop (claim-long-horizon-give-up-drift).
+9. **Assume-solvable on ill-posed problems**: Solvability framing counters give-up drift but instructs the model to never conclude "no solution exists". On genuinely open or ill-posed questions, pair it with a counterexample track or drop it, or the run will fabricate.
+10. **Over-prescription backfires on frontier models**: Step-by-step scripts and stacked MUST/NEVER emphasis measurably degrade current-generation model output (claim-long-horizon-lean-prompt). Migrate old prompt stacks by starting from the minimal brief, not by accretion.
+
+## Integration
+
+This skill owns the launch prompt for long-running and parallel agent work. Adjacent skills own the machinery around it:
+
+- multi-agent-patterns - Owns topology, handoffs, and coordination protocols; this skill writes the orchestration policy those structures execute
+- harness-engineering - Owns runtime-enforced budgets, locked evaluators, and control surfaces; constraints that must survive optimization pressure move there
+- evaluation - Owns deterministic evaluators and quality gates referenced by the brief's verification policy
+- advanced-evaluation - Owns judge design, rubrics, and bias mitigation for the adversarial audit step
+- self-improvement-loops - Owns loops that rewrite their own prompts and harnesses; briefs written here can become that loop's seed
+- filesystem-context - Owns the durable progress ledgers and artifacts the reporting contract points at
+- context-compression - Owns compaction and handoff mechanics when a run outlives its context window
+- hosted-agents - Owns the sandboxed infrastructure long runs execute on
+
+## References
+
+Internal references:
+- [Annotated CDC prompt](./references/cdc-prompt-annotated.md) - The full published prompt with element-by-element annotation and provenance
+- [Vendor guidance](./references/vendor-guidance.md) - Dated OpenAI and Anthropic long-horizon and multi-agent prompting doctrine with sources
+- [Research evidence](./references/research-evidence.md) - Dated academic findings behind each brief element
+- [Task brief template](./references/task-brief-template.md) - Reusable pseudo-formal brief template and pre-launch evaluation rubric
+
+Related skills in this collection:
+- multi-agent-patterns - Topology and coordination for the orchestrations these briefs steer
+- harness-engineering - Runtime enforcement of what the brief can only request
+
+External resources:
+- OpenAI, published prompt for the GPT-5.6 Sol Ultra Cycle Double Cover run (July 2026) - The exemplar brief
+- METR, predeployment evaluation of GPT-5.6 Sol (June 2026) - Persistence-training and reward-hacking linkage
+- Anthropic, "How we built our multi-agent research system" (June 2025) - Delegation specs and effort scaling
+- OpenAI GPT-5.x prompting guides and Anthropic Claude prompting docs - Vendor doctrine detailed in the vendor guidance reference
+
+Numeric, benchmark, volatile, or vendor-performance claims in this skill carry inline `claim-*` IDs backed by `researcher/claims/index.jsonl`. Detailed numbers live in the dated reference files.
+
 ---
 
-## 📚 Documentação Estendida e Referências
+## Skill Metadata
 
-> [!NOTE]
-> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
-> - 📖 [](references/reference_guide.md)
+**Created**: 2026-07-11
+**Last Updated**: 2026-07-11
+**Author**: Agent Skills for Context Engineering Contributors
+**Version**: 1.0.0

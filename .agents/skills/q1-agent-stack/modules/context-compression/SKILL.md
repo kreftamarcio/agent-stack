@@ -1,14 +1,7 @@
 ---
 name: context-compression
 description: "This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durable handoff summaries that preserve decisions, files, risks, and next actions."
-category: "AI Agents & LLM Engineering"
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de this skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durable handoff summaries that preserve decisions, files, risks, and next actions**
-- **Tarefas relacionadas a context compression no ecossistema de agentes**
-- **Aplicação prática de context compression sob arquitetura de ia**
 
 # Context Compression Strategies
 

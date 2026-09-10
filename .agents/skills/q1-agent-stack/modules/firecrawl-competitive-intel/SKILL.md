@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Product, Growth & Communication"
 ---
 
 # Firecrawl Competitive Intel
@@ -75,9 +74,3 @@ When structured output is requested, include `generatedAt`, `competitors`, `pric
 - Extract real plan names, limits, and dates when available.
 - Note contact-sales or gated details instead of guessing.
 - Preserve sources for diffing future runs.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-competitive-intel** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

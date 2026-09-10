@@ -1,7 +1,6 @@
 ---
 name: firecrawl-developer-index
 description: Search issues, merged pull requests, READMEs, and documentation. Use when the question is how a library or API behaves, what an error means, or whether a bug was fixed; prefer this over a general web page.
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Developer Index
@@ -62,9 +61,3 @@ Only the HTTP surface takes these. On `GET`, pass `types=issue,pull_request` or 
 ## See also
 
 - [firecrawl-build-search](https://github.com/firecrawl/skills/tree/main/skills/build/firecrawl-build-search) — building the developer index into an app instead of querying it here
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-developer-index** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

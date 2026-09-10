@@ -26,7 +26,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Data, ML & Research"
 ---
 
 # Firecrawl Deep Research
@@ -143,9 +142,3 @@ output: [markdown/json/brief]
 - Prefer primary sources when available.
 - Flag uncertainty and conflicting evidence.
 - Synthesize instead of listing scrape summaries.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-deep-research** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
