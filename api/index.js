@@ -35,7 +35,13 @@ export default async function handler(req, res) {
     return masterHandler(req, res);
   }
 
-  // 3. Para GET: Entrega a página autenticada com Gateway de Acesso Seguro e Dashboard
+  // 3. Intercepta OAuth callback — se ClickUp redirecionou com ?code=, delega ao handler OAuth
+  if (req.query?.code) {
+    const { default: oauthCallback } = await import('./oauth/callback.js');
+    return oauthCallback(req, res);
+  }
+
+  // 4. Para GET: Entrega a página autenticada com Gateway de Acesso Seguro e Dashboard
   const html = loadPortalHtml();
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=10, stale-while-revalidate=60');
