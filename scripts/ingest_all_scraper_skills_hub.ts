@@ -169,18 +169,30 @@ async function run(): Promise<void> {
     }
   }
 
-  console.log(`[eval] Candidatas aprovadas na auditoria: ${validCandidates.length}`);
-  console.log(`[eval] Candidatas rejeitadas (score/tamanho insuficiente): ${rejectedCount}`);
+  // Deduplicate candidates strictly by cand.id (avoiding duplicate ID collisions)
+  const seenSkillIds = new Set<string>(existingIds);
+  const uniqueValidCandidates: any[] = [];
+
+  for (const cand of validCandidates) {
+    if (seenSkillIds.has(cand.id)) {
+      continue;
+    }
+    seenSkillIds.add(cand.id);
+    uniqueValidCandidates.push(cand);
+  }
+
+  console.log(`[eval] Candidatas aprovadas e deduplicadas para inserção: ${uniqueValidCandidates.length}`);
+  console.log(`[eval] Candidatas descartadas (duplicatas de ID ou já existentes): ${validCandidates.length - uniqueValidCandidates.length + rejectedCount}`);
 
   // 5. Ingestion to POSIX files and Registry
-  console.log(`\n[ingest] Gravando arquivos SKILL.md higienizados em ${MODULES_DIR}...`);
+  console.log(`\n[ingest] Gravando ${uniqueValidCandidates.length} arquivos SKILL.md higienizados em ${MODULES_DIR}...`);
   fs.mkdirSync(MODULES_DIR, { recursive: true });
 
   const nowMs = Date.now();
   const measuredAtIso = new Date(nowMs).toISOString();
   let filesWritten = 0;
 
-  for (const cand of validCandidates) {
+  for (const cand of uniqueValidCandidates) {
     const skillDir = path.join(MODULES_DIR, cand.id);
     fs.mkdirSync(skillDir, { recursive: true });
 
