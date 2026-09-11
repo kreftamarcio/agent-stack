@@ -65,8 +65,8 @@ export function enforceHobbyShield(req, res) {
   const urlPath = String(req.url || '');
   const method = String(req.method || 'GET').toUpperCase();
 
-  // 0. Bypass de Alta Prioridade para Automações Conectadas (ClickUp & GitHub)
-  const isAutomationPath = /^\/(api\/)?(webhook|master-webhook|clickup-webhook|skills-catalog|skills-extractor|skills-runner|health|shield-audit)(\/|\?|$)/i.test(urlPath);
+  // 0. Bypass de Alta Prioridade para Automações e Endpoints Públicos de Demonstração
+  const isAutomationPath = /^\/(api\/)?(webhook|master-webhook|clickup-webhook|skills-catalog|skills-extractor|skills-runner|health|shield-audit|nexor|rag|models|query|ingest)(\/|\?|$)/i.test(urlPath);
   const hasAutomationSignals = Boolean(
     req.headers['x-clickup-token'] ||
     req.headers['x-clickup-signature'] ||
