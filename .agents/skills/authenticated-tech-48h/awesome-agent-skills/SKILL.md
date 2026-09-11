@@ -1,8 +1,8 @@
 ---
 name: awesome-agent-skills
-description: Habilidade técnica canônica e autenticada para Awesome Agent Skills, cobrindo security_devsecops com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.
-domain: security
-category: SECURITY_DEVSECOPS
+description: Habilidade técnica canônica e autenticada para Awesome Agent Skills, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.
+domain: agents
+category: AI_AGENTS_ORCHESTRATION
 ---
 
 # 🧠 Awesome Agent Skills
@@ -10,10 +10,10 @@ category: SECURITY_DEVSECOPS
 ## 1. Visão Geral e Propósito
 Esta habilidade estabelece os procedimentos canônicos para **Awesome Agent Skills** no ecossistema de engenharia avançada. Implementada com foco em invariantes determinísticos, idempotência e observabilidade ponta a ponta.
 
-- **Domínio Canônico:** `security`
-- **Área Tecnológica:** `SECURITY_DEVSECOPS`
+- **Domínio Canônico:** `agents`
+- **Área Tecnológica:** `AI_AGENTS_ORCHESTRATION`
 - **Fonte Primária Indexada (Últimas 24h):** [https://github.com/JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills)
-- **Resumo Técnico:** Each skill contains a SKILL.md file that tells the AI how to use it. Skills work ... trailofbits/skills - Trail of Bits security research and audit Skills.
+- **Resumo Técnico:** Each skill contains a SKILL.md file that tells the AI how to use it. ... OpenAI Codex: Agent Skills - OpenAI official guide for using Agent Skills in ...
 
 ## 2. Quando Usar (Triggers Positivos)
 - Ative para arquitetar, implementar ou auditar soluções relativas a Awesome Agent Skills.
@@ -21,7 +21,7 @@ Esta habilidade estabelece os procedimentos canônicos para **Awesome Agent Skil
 - Utilize em pipelines de integração contínua (CI/CD) e orquestração de agentes autônomos.
 
 ## 3. Quando NÃO Usar (Anti-Hallucination Boundaries)
-- **NÃO use** para tarefas fora do escopo estrito de SECURITY_DEVSECOPS.
+- **NÃO use** para tarefas fora do escopo estrito de AI_AGENTS_ORCHESTRATION.
 - **NÃO use** quando não houver evidências verificáveis ou fontes primárias de execução.
 - Evite invocar se o ambiente de execução não possuir as credenciais ou ferramentas necessárias.
 
