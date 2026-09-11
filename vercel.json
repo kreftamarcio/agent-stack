@@ -4,39 +4,39 @@
   "rewrites": [
     {
       "source": "/.env(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/.git(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/wp-(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/phpmyadmin(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/admin(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/actuator(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/cgi-bin(.*)",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/setup.php",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/eval-stdin.php",
-      "destination": "/api/honeypot"
+      "destination": "/api/auth?action=honeypot"
     },
     {
       "source": "/api/auth/login",
@@ -96,35 +96,35 @@
     },
     {
       "source": "/models",
-      "destination": "/api/nexor-models"
+      "destination": "/api/nexor?action=models"
     },
     {
       "source": "/api/models",
-      "destination": "/api/nexor-models"
+      "destination": "/api/nexor?action=models"
     },
     {
       "source": "/query",
-      "destination": "/api/nexor-query"
+      "destination": "/api/nexor?action=query"
     },
     {
       "source": "/api/query",
-      "destination": "/api/nexor-query"
+      "destination": "/api/nexor?action=query"
     },
     {
       "source": "/ingest",
-      "destination": "/api/nexor-ingest"
+      "destination": "/api/nexor?action=ingest"
     },
     {
       "source": "/api/ingest",
-      "destination": "/api/nexor-ingest"
+      "destination": "/api/nexor?action=ingest"
     },
     {
       "source": "/ingest/status/(.*)",
-      "destination": "/api/nexor-status"
+      "destination": "/api/nexor?action=status&id=$1"
     },
     {
       "source": "/api/ingest/status/(.*)",
-      "destination": "/api/nexor-status"
+      "destination": "/api/nexor?action=status&id=$1"
     },
     {
       "source": "/callback",
@@ -152,11 +152,11 @@
     },
     {
       "source": "/shield-audit",
-      "destination": "/api/shield-audit"
+      "destination": "/api/auth?action=shield-audit"
     },
     {
       "source": "/api/shield-audit",
-      "destination": "/api/shield-audit"
+      "destination": "/api/auth?action=shield-audit"
     },
     {
       "source": "/webhook",
