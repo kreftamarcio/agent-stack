@@ -1,7 +1,6 @@
 ---
 name: remote-tests
 description: Testing against remote executors in integration tests.
-category: "Coding, DevOps & Infra"
 ---
 
 Remote executor tests exercise the app-server/exec-server split to ensure that agent features work
@@ -105,9 +104,3 @@ You can list devboxes via `applied_devbox ls`, pick the one with `codex` in the 
 Connect to devbox via `ssh <devbox_name>`.
 Reuse the same checkout of codex in `~/code/codex`. Reset files if needed. Multiple checkouts take longer to build and take up more space.
 Check whether the SHA and modified files are in sync between remote and local.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remote-tests** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

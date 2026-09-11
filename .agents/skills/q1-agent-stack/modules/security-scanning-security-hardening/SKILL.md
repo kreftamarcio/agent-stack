@@ -4,16 +4,16 @@ description: "Coordinate multi-layer security scanning and hardening across appl
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2890
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-hardening/SKILL.md"
+score: 14.21
+rank: 6815
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-hardening/SKILL.md"
 ---
 
 # security-scanning-security-hardening
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/security-scanning-security-hardening/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2890 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/security-scanning-security-hardening/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6815 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Coordinate multi-layer security scanning and hardening across application, infra
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/security-scanning-security-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-hardening/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-scanning-security-hardening** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/security-scanning-security-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-hardening/SKILL.md)

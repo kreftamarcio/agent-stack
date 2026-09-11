@@ -4,17 +4,17 @@ description: "\u5206\u6790\u5bb6\u65cf\u75c5\u53f2\u3001\u8bc4\u4f30\u9057\u4f20
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 52.36
-rank: 3523
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/family-health-analyzer/SKILL.md"
+score: 12.36
+rank: 8083
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/family-health-analyzer/SKILL.md"
 allowed_tools: "Read, Write, Grep, Glob"
 ---
 
 # family-health-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/family-health-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3523 | **Score:** 52.36/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/family-health-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8083 | **Score:** 12.36/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ allowed_tools: "Read, Write, Grep, Glob"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/family-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/family-health-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **family-health-analyzer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/family-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/family-health-analyzer/SKILL.md)

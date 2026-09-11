@@ -3,7 +3,6 @@ name: events
 description: "When the user wants to plan, run, sponsor, speak at, or get pipeline from events — webinars, conferences, trade shows, meetups, dinners, workshops, virtual summits, or user conferences. Also use when the user mentions 'event marketing,' 'field marketing,' 'run a webinar,' 'webinar funnel,' 'show-up rate,' 'should we sponsor,' 'sponsor a conference,' 'trade show booth,' 'booth strategy,' 'event ROI,' 'badge scans,' 'event follow-up,' 'speaking slot,' 'CFP,' 'conference talk,' 'host a dinner,' 'user conference,' or 'virtual summit.' Covers all four roles: hosting, sponsoring/exhibiting, speaking, and attending. For product launch moments, see launch. For the partnership side of joint webinars, see co-marketing. For ongoing community programs, see community-marketing. For podcast appearances, see public-relations. For the email sequences themselves, see emails."
 metadata:
   version: 1.0.0
-category: "Product, Growth & Communication"
 ---
 
 # Event Marketing
@@ -130,9 +129,3 @@ Events produce your highest-proof content — capture it deliberately:
 - **cold-email** — pre-event meeting-booking outreach
 - **revops** — routing, scoring, and source-tagging event leads
 - **attribution** — measuring multi-touch event influence honestly
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **events** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Corey Haines).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

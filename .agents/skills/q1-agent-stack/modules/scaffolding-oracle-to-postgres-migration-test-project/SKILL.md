@@ -1,7 +1,6 @@
 ---
 name: scaffolding-oracle-to-postgres-migration-test-project
 description: 'Scaffolds an xUnit integration test project targeting Oracle in .NET solutions. Creates the test project, transaction-rollback base class, and seed data manager. Use only during Phase 3, before writing Oracle baseline integration tests. Do not invoke during Phase 6 — the PostgreSQL test project is produced by migrating this project, not by running this skill again.'
-category: "Data, ML & Research"
 ---
 
 # Scaffolding an Integration Test Project for Oracle-to-PostgreSQL Migration
@@ -53,9 +52,3 @@ Build the test project and confirm it compiles with zero errors before finishing
 - Oracle is the golden behavior source — scaffold for Oracle only, not PostgreSQL.
 - Keep to existing .NET and C# versions; do not introduce newer language or runtime features.
 - Output is an empty test project with infrastructure only — no test cases.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **scaffolding-oracle-to-postgres-migration-test-project** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

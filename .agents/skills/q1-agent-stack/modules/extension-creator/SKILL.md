@@ -10,7 +10,6 @@ allowedTools:
   - glob
   - grep_search
   - ask_user_question
-category: "Evals, Testing & Quality"
 ---
 
 # Extension Creator
@@ -356,9 +355,3 @@ visible in the current session.
   extension.
 - Keep the scaffold focused on the requested capability; do not add folders or
   build tooling beyond what the requested capabilities require.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **extension-creator** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

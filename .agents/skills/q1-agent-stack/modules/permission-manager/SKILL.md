@@ -4,17 +4,17 @@ description: "Manage opencode permissions: review always-allow lists, suggest sa
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.6
-rank: 3477
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/permission-manager/SKILL.md"
+score: 12.6
+rank: 7987
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/permission-manager/SKILL.md"
 license: "MIT"
 ---
 
 # permission-manager
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/permission-manager/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3477 | **Score:** 52.6/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/permission-manager/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7987 | **Score:** 12.6/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Manage opencode permissions: review always-allow lists, suggest safe read-only c
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/permission-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/permission-manager/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **permission-manager** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/permission-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/permission-manager/SKILL.md)

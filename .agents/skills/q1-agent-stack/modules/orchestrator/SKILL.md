@@ -1,24 +1,8 @@
 ---
-name: "orchestrator"
-description: "Split complex tasks into sequential steps with parallel subtasks. Use for multi-step workflows needing dependency ordering and adaptive planning."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: orchestrator
+description: Split complex tasks into sequential steps with parallel subtasks. Use for multi-step workflows needing dependency ordering and adaptive planning.
 ---
 
-# orchestrator
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Orchestrator
 
 Split the following task into sequential steps with parallel subtasks: $ARGUMENTS

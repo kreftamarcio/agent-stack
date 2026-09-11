@@ -5,7 +5,6 @@ description: "飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未
 metadata:
   requires:
     bins: ["lark-cli"]
-category: "Coding, DevOps & Infra"
 ---
 
 # OpenAPI Explorer
@@ -152,9 +151,3 @@ lark-cli api PATCH /open-apis/im/v1/chats/oc_xxx/announcement \
 
 - [lark-shared](../lark-shared/SKILL.md) — 认证和全局参数
 - [lark-skill-maker](../lark-skill-maker/SKILL.md) — 如需将挖掘到的 API 固化为新 Skill
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-openapi-explorer** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

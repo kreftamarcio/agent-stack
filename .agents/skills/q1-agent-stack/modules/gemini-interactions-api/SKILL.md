@@ -4,17 +4,17 @@ description: "Build with the Gemini Interactions API for text, chat, multimodal 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1602
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gemini-interactions-api/SKILL.md"
+score: 17.21
+rank: 4146
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gemini-interactions-api/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # gemini-interactions-api
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/gemini-interactions-api/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1602 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/gemini-interactions-api/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4146 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Build with the Gemini Interactions API for text, chat, multimodal generation, st
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/gemini-interactions-api/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gemini-interactions-api/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gemini-interactions-api** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/gemini-interactions-api/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gemini-interactions-api/SKILL.md)

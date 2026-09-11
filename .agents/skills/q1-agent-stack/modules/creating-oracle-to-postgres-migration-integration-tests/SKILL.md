@@ -1,7 +1,6 @@
 ---
 name: creating-oracle-to-postgres-migration-integration-tests
 description: 'Creates integration test cases targeting Oracle for .NET data access artifacts. Tests capture Oracle expected behavior as the authoritative baseline; they are written once and later ported to PostgreSQL by migrating the test project in Phase 6. Use only during Phase 3, before any PostgreSQL migration work has begun. Do not invoke during Phase 6 or against a project that has already been migrated.'
-category: "Data, ML & Research"
 ---
 
 # Creating Integration Tests for Oracle-to-PostgreSQL Migration
@@ -65,9 +64,3 @@ Re-examine every assertion against non-null values. Confirm each is deterministi
 - **Seed only against Oracle** — the test project will be migrated to PostgreSQL in Phase 6; seed data and infrastructure stay Oracle-targeted until then.
 - **Scoped to one project** — do not create tests for artifacts outside the target project.
 - **Preserve existing data** — never rewrite or wipe pre-existing business or lookup rows.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **creating-oracle-to-postgres-migration-integration-tests** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "WordPress plugin development workflow covering plugin architecture
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.87
-rank: 2008
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-plugin-development/SKILL.md"
+score: 14.87
+rank: 4948
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-plugin-development/SKILL.md"
 ---
 
 # wordpress-plugin-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wordpress-plugin-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2008 | **Score:** 54.87/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wordpress-plugin-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4948 | **Score:** 14.87/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ WordPress plugin development workflow covering plugin architecture, hooks, admin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wordpress-plugin-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-plugin-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wordpress-plugin-development** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wordpress-plugin-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-plugin-development/SKILL.md)

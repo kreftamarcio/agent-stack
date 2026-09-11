@@ -1,9 +1,0 @@
-{
-  "name": "gemini-behavioral-evals",
-  "slug": "gemini-behavioral-evals",
-  "origin": "q1eval_sources",
-  "source_file": "gemini-behavioral-evals.md",
-  "description": "Guidance for creating, running, fixing, and promoting behavioral evaluations. Use when verifying agent decision logic, debugging failures, debugging prompt steering, or adding workspace regression tests.",
-  "size_bytes": 2497,
-  "tier": "eval"
-}

@@ -4,16 +4,16 @@ description: "Run autonomous research tasks that plan, search, read, and synthes
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.09
-rank: 3362
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/deep-research/SKILL.md"
+score: 13.09
+rank: 7747
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/deep-research/SKILL.md"
 ---
 
 # deep-research
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/deep-research/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3362 | **Score:** 53.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/deep-research/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7747 | **Score:** 13.09/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Run autonomous research tasks that plan, search, read, and synthesize informatio
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/deep-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/deep-research/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **deep-research** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/deep-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/deep-research/SKILL.md)

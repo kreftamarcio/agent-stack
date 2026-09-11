@@ -1,9 +1,0 @@
-{
-  "name": "vercel-web-design-guidelines",
-  "slug": "vercel-web-design-guidelines",
-  "origin": "q1eval_sources",
-  "source_file": "vercel-web-design-guidelines.md",
-  "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
-  "size_bytes": 1231,
-  "tier": "eval"
-}

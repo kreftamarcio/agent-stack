@@ -4,16 +4,16 @@ description: "Firebase gives you a complete backend in minutes - auth, database,
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.69
-rank: 1855
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firebase/SKILL.md"
+score: 15.69
+rank: 4650
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firebase/SKILL.md"
 ---
 
 # firebase
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/firebase/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1855 | **Score:** 55.69/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/firebase/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4650 | **Score:** 15.69/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Firebase gives you a complete backend in minutes - auth, database, storage, func
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/firebase/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firebase/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/firebase/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firebase/SKILL.md)

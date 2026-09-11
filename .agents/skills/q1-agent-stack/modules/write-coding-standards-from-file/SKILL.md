@@ -1,7 +1,6 @@
 ---
 name: write-coding-standards-from-file
 description: 'Write a coding standards document for a project using the coding styles from the file(s) and/or folder(s) passed as arguments in the prompt.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Write Coding Standards From File
@@ -315,9 +314,3 @@ Depending on the programming language, for each link in list below, run `#fetch 
     Propose improvements by opening an issue or sending a patch updating this document.
     ```
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **write-coding-standards-from-file** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

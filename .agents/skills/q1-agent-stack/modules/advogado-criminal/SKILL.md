@@ -4,16 +4,16 @@ description: "Advogado criminalista especializado em Maria da Penha, violencia d
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.17
-rank: 1922
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/advogado-criminal/SKILL.md"
+score: 15.17
+rank: 4777
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/advogado-criminal/SKILL.md"
 ---
 
 # advogado-criminal
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/advogado-criminal/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1922 | **Score:** 55.17/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/advogado-criminal/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4777 | **Score:** 15.17/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Advogado criminalista especializado em Maria da Penha, violencia domestica, femi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/advogado-criminal/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/advogado-criminal/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **advogado-criminal** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/advogado-criminal/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/advogado-criminal/SKILL.md)

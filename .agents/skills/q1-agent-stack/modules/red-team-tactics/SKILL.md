@@ -4,16 +4,16 @@ description: "Red team tactics principles based on MITRE ATT&CK. Attack phases, 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2841
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/red-team-tactics/SKILL.md"
+score: 14.21
+rank: 6708
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/red-team-tactics/SKILL.md"
 ---
 
 # red-team-tactics
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/red-team-tactics/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2841 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/red-team-tactics/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6708 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evas
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/red-team-tactics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/red-team-tactics/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **red-team-tactics** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/red-team-tactics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/red-team-tactics/SKILL.md)

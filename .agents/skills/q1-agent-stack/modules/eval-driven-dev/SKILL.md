@@ -10,7 +10,6 @@ metadata:
   version: 0.8.4
   pixie-qa-version: ">=0.8.4,<0.9.0"
   pixie-qa-source: https://github.com/yiouli/pixie-qa/
-category: "Evals, Testing & Quality"
 ---
 
 # Eval-Driven Development for Python LLM Applications
@@ -209,9 +208,3 @@ pixie stop
 IMPORTANT: after the web server is stopped, the web UI becomes inaccessible. So only stop the server if the user confirms they're done with all web UI features. If they want to keep using the web UI, do NOT stop the server.
 
 And whenever you restart the workflow, always run the setup.sh script in resources again to ensure the web server is running:
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **eval-driven-dev** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

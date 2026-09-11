@@ -20,7 +20,6 @@ description: |
   higgsfield-soul-id).
 argument-hint: "[--mode <mode>] [--count N] [prompt]"
 allowed-tools: Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Product Photoshoot
@@ -214,9 +213,3 @@ Print the image URLs as a short bulleted list. No JSON, no IDs, no internal mode
 - Calling `higgsfield generate create gpt_image_2 --prompt ...` directly instead of `higgsfield product-photoshoot create` — bypasses the prompt enhancer and produces noticeably worse output.
 - Pasting the assembled prompt back to the user — they want the URLs.
 - Using a `--mode` value not in the table above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-product-photoshoot** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

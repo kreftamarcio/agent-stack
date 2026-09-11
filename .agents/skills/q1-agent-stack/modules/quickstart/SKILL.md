@@ -14,7 +14,6 @@ allowed-tools:
   - Grep
   - Task
   - AskUserQuestion
-category: "AI Agents & LLM Engineering"
 ---
 
 # /quickstart
@@ -126,9 +125,3 @@ Don't answer from general knowledge when the repo has a specific answer.
 - If the repo doesn't answer the question, say so plainly and suggest the
   operator open a GitHub issue on this repo.
 - Keep the Q&A dry and cited. Save the warmth for Intro mode.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **quickstart** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

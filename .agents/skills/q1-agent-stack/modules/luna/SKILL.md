@@ -4,16 +4,16 @@ description: "Reviews code for objective correctness, security, and reliability.
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2645
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/luna/SKILL.md"
+score: 14.21
+rank: 6277
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/luna/SKILL.md"
 ---
 
 # luna
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-squad/luna/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2645 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-squad/luna/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6277 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Reviews code for objective correctness, security, and reliability.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-squad/luna/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/luna/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **luna** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-squad/luna/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/luna/SKILL.md)

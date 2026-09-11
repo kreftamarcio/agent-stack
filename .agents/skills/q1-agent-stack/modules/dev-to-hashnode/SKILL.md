@@ -4,17 +4,17 @@ description: "When the user wants to publish on Dev.to, Hashnode, or other devel
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2413
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dev-to-hashnode/SKILL.md"
+score: 14.21
+rank: 5766
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/dev-to-hashnode/SKILL.md"
 license: "MIT"
 ---
 
 # dev-to-hashnode
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/dev-to-hashnode/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2413 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/dev-to-hashnode/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5766 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ When the user wants to publish on Dev.to, Hashnode, or other developer blogging 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/dev-to-hashnode/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dev-to-hashnode/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dev-to-hashnode** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/dev-to-hashnode/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/dev-to-hashnode/SKILL.md)

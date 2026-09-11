@@ -1,7 +1,6 @@
 ---
 name: convex-env
 description: "Set and wire Convex deployment env vars / secrets for the app."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/env.json — do not edit by hand. -->
@@ -22,9 +21,3 @@ Store secrets as Convex deployment env vars (npx convex env set), read them with
 - Secrets live in Convex env vars, never in code or git.
 - process.env only in actions ('use node' if needed), not queries/mutations.
 - Different deployments need their own values.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-env** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

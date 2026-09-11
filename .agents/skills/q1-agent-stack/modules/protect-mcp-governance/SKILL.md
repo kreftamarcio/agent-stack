@@ -4,16 +4,16 @@ description: "Agent governance skill for MCP tool calls \u2014 Cedar policy auth
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2819
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/protect-mcp-governance/SKILL.md"
+score: 14.21
+rank: 6653
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/protect-mcp-governance/SKILL.md"
 ---
 
 # protect-mcp-governance
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/protect-mcp-governance/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2819 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/protect-mcp-governance/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6653 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/protect-mcp-governance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/protect-mcp-governance/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **protect-mcp-governance** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/protect-mcp-governance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/protect-mcp-governance/SKILL.md)

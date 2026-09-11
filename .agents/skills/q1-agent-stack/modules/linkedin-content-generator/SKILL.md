@@ -4,17 +4,17 @@ description: "AI-powered LinkedIn content suite: generate posts, carousels, news
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1638
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/linkedin-content-generator/SKILL.md"
+score: 17.21
+rank: 4224
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/linkedin-content-generator/SKILL.md"
 license: "MIT"
 ---
 
 # linkedin-content-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/linkedin-content-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1638 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/linkedin-content-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4224 | **Score:** 17.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ AI-powered LinkedIn content suite: generate posts, carousels, newsletters, and 3
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/linkedin-content-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/linkedin-content-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **linkedin-content-generator** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/linkedin-content-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/linkedin-content-generator/SKILL.md)

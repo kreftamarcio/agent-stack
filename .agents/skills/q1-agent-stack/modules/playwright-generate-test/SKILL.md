@@ -1,7 +1,6 @@
 ---
 name: playwright-generate-test
 description: 'Generate a Playwright test based on a scenario using Playwright MCP'
-category: "Evals, Testing & Quality"
 ---
 
 # Test Generation with Playwright MCP
@@ -16,9 +15,3 @@ Your goal is to generate a Playwright test based on the provided scenario after 
 - Only after all steps are completed, emit a Playwright TypeScript test that uses `@playwright/test` based on message history
 - Save generated test file in the tests directory
 - Execute the test file and iterate until the test passes
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **playwright-generate-test** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

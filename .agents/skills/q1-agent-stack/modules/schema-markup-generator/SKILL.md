@@ -4,16 +4,16 @@ description: "Generate and implement JSON-LD structured data for web apps, blogs
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2885
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/schema-markup-generator/SKILL.md"
+score: 14.21
+rank: 6803
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/schema-markup-generator/SKILL.md"
 ---
 
 # schema-markup-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/schema-markup-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2885 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/schema-markup-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6803 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and Sa
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/schema-markup-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/schema-markup-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **schema-markup-generator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/schema-markup-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/schema-markup-generator/SKILL.md)

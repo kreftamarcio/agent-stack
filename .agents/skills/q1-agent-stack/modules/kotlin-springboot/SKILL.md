@@ -1,7 +1,6 @@
 ---
 name: kotlin-springboot
 description: 'Get best practices for developing applications with Spring Boot and Kotlin.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Spring Boot with Kotlin Best Practices
@@ -69,9 +68,3 @@ Your goal is to help me write high-quality, idiomatic Spring Boot applications u
 
 - **`suspend` functions:** For non-blocking asynchronous code, use `suspend` functions in your controllers and services. Spring Boot has excellent support for coroutines.
 - **Structured Concurrency:** Use `coroutineScope` or `supervisorScope` to manage the lifecycle of coroutines.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kotlin-springboot** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

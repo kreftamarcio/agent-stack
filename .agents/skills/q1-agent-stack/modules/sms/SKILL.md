@@ -3,7 +3,6 @@ name: sms
 description: When the user wants to plan, build, or optimize SMS or MMS marketing — including welcome flows, abandoned cart texts, post-purchase, win-back, promotional sends, or transactional/auth SMS. Also use when the user mentions "SMS marketing," "text message campaigns," "SMS sequence," "SMS automation," "abandoned cart text," "post-purchase SMS," "Klaviyo SMS," "Postscript," "Attentive," "Twilio," "A2P 10DLC," "TCPA," "SMS compliance," "short code," "toll-free SMS," "MMS campaign," "should I do SMS," or "SMS vs email." For email sequences, see emails. For SMS copy framing, see copywriting. For opt-in popups that capture phone numbers, see popups.
 metadata:
   version: 1.0.0
-category: "Product, Growth & Communication"
 ---
 
 # SMS Marketing
@@ -337,9 +336,3 @@ For implementation, see the [tools registry](../../tools/REGISTRY.md). Key SMS t
 - **analytics**: For attribution and RPS measurement.
 - **ab-testing**: For SMS-specific test design.
 - **lead-magnets**: For incentivizing opt-in (the "10% off for joining" offer).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Sms**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

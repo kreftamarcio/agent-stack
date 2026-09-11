@@ -30,7 +30,6 @@ allowed-tools:
   - Bash(python3:*)
   - Bash(curl:*)
   - Bash(kill:*)
-category: "Coding, DevOps & Infra"
 ---
 
 # dnr-hunt
@@ -352,9 +351,3 @@ user their next moves (substitute the literal `{RUN}` path):
 - **Detection engineering follow-on:** every confirmed incident should end
   as a detection rule proposal in `/dnr-respond`'s plan — the hunt that
   doesn't improve the alert queue will be re-run by hand forever.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dnr-hunt** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

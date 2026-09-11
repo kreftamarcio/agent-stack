@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow --help"
-category: "Security & Compliance"
 ---
 
 # workflow (v1)
@@ -43,9 +42,3 @@ gws schema workflow.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-workflow** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

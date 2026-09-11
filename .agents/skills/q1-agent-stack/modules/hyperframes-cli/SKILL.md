@@ -7,7 +7,6 @@ description: >
   benchmark, telemetry, transcribe, auth, tts, and remove-background. Also use when diagnosing build
   or render failures. validate, inspect, and layout are deprecated aliases; use check. Covers local,
   HeyGen-hosted cloud, AWS Lambda, and Google Cloud Run rendering.
-category: "Coding, DevOps & Infra"
 ---
 
 # HyperFrames CLI
@@ -169,9 +168,3 @@ Two entries in `hyperframes --help` are not part of the authoring loop, and reac
 
 - `events` is the telemetry endpoint skills use to report their **own** invocation, ideally from a bundled script. It emits an anonymous event and exits 0 no matter what you pass it. It is not a way to read telemetry back, and an agent has no reason to call it by hand.
 - `validate`, `inspect`, and `layout` are deprecated aliases kept for old scripts. `check` is the one that is maintained, and it is what every reference in this skill assumes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Hyperframes Cli**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

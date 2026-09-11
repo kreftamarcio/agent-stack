@@ -31,9 +31,3 @@ Multi-source RSS news aggregation with Claude-powered sentiment analysis and str
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/news-sentiment-engine/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/news-sentiment-engine/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **news-sentiment-engine** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

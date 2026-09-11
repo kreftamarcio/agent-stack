@@ -1,7 +1,6 @@
 ---
 name: update-v8-version
 description: Update Codex's pinned `v8` / `rusty_v8` versions, validate the release-candidate path, and investigate failed V8 canary or artifact builds. Use when asked to bump V8, update `rusty_v8` artifacts, prepare or validate a V8 release candidate, check `v8-canary`, or diagnose why a V8 version update no longer builds.
-category: "Coding, DevOps & Infra"
 ---
 
 # Update V8 Version
@@ -71,9 +70,3 @@ Enter this path only when the canary or local build path fails.
 - Distinguish "version bump complete" from "release published".
 - When blocked, report the upstream delta that matters, the Codex file it hits,
   and the next concrete fix to try.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **update-v8-version** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

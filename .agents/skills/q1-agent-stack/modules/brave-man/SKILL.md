@@ -4,16 +4,16 @@ description: "Runs a structured clarifying interview for new project requests be
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2263
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brave-man/SKILL.md"
+score: 14.21
+rank: 5451
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brave-man/SKILL.md"
 ---
 
 # brave-man
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brave-man/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2263 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brave-man/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5451 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Runs a structured clarifying interview for new project requests before building.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brave-man/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brave-man/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brave-man** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brave-man/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brave-man/SKILL.md)

@@ -4,16 +4,16 @@ description: "Deep web scraping, screenshots, PDF parsing, and website crawling 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.04
-rank: 3592
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firecrawl-scraper/SKILL.md"
+score: 12.04
+rank: 8238
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firecrawl-scraper/SKILL.md"
 ---
 
 # firecrawl-scraper
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/firecrawl-scraper/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3592 | **Score:** 52.04/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/firecrawl-scraper/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8238 | **Score:** 12.04/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Deep web scraping, screenshots, PDF parsing, and website crawling using Firecraw
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/firecrawl-scraper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firecrawl-scraper/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-scraper** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/firecrawl-scraper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firecrawl-scraper/SKILL.md)

@@ -4,16 +4,16 @@ description: "Scan, audit, and fix web performance issues across all four Lighth
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 56.17
-rank: 1794
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pagespeed-enhancer/SKILL.md"
+score: 16.17
+rank: 4544
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pagespeed-enhancer/SKILL.md"
 ---
 
 # pagespeed-enhancer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pagespeed-enhancer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1794 | **Score:** 56.17/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/pagespeed-enhancer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4544 | **Score:** 16.17/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/pagespeed-enhancer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pagespeed-enhancer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pagespeed-enhancer** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/pagespeed-enhancer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pagespeed-enhancer/SKILL.md)

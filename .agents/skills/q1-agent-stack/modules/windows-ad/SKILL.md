@@ -4,17 +4,17 @@ description: "Authorized Active Directory and Windows identity attacks: Kerberos
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 56.06
-rank: 1820
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/windows-ad/SKILL.md"
+score: 16.06
+rank: 4573
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/windows-ad/SKILL.md"
 license: "MIT"
 ---
 
 # windows-ad
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/windows-ad/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1820 | **Score:** 56.06/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/windows-ad/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4573 | **Score:** 16.06/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/windows-ad/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/windows-ad/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **windows-ad** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/windows-ad/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/windows-ad/SKILL.md)

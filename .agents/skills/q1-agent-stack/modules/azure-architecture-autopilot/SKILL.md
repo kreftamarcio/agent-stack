@@ -10,7 +10,6 @@ description: >
   - "Foundry is slow", "I want to reduce costs", "Strengthen security" (natural language modification)
   - Azure resource deployment, Bicep template generation, IaC code generation
   - Microsoft Foundry, AI Search, OpenAI, Fabric, ADLS Gen2, Databricks, and all Azure services
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Architecture Builder

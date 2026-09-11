@@ -4,16 +4,16 @@ description: "Combine vector and keyword search for improved retrieval. Use when
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 51.99
-rank: 3605
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hybrid-search-implementation/SKILL.md"
+score: 11.99
+rank: 8267
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hybrid-search-implementation/SKILL.md"
 ---
 
 # hybrid-search-implementation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hybrid-search-implementation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3605 | **Score:** 51.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hybrid-search-implementation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8267 | **Score:** 11.99/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Combine vector and keyword search for improved retrieval. Use when implementing 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hybrid-search-implementation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hybrid-search-implementation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hybrid-search-implementation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hybrid-search-implementation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hybrid-search-implementation/SKILL.md)

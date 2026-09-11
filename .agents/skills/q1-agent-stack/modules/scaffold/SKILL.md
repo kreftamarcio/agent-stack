@@ -1,3 +1,14 @@
+---
+name: "scaffold"
+description: ""
+category: "Coding, DevOps & Infra"
+company: "Microsoft"
+tier: registry
+score: 17.07
+rank: 4433
+url: "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard/scaffold/SKILL.md"
+---
+
 # Azure App Onboard Scaffold — IaC Generation + Self-Review
 
 Generate deployment-ready infrastructure code from an architecture plan, verify it with adversarial self-review, and bridge to validation — all without deploying.

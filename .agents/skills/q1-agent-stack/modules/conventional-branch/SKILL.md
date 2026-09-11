@@ -1,7 +1,6 @@
 ---
 name: conventional-branch
 description: 'Create Git branches following the Conventional Branch specification (feature/, bugfix/, hotfix/, release/, chore/). Use when creating a new branch, naming a branch, or checking whether a branch name complies with the spec.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Conventional Branch
@@ -139,9 +138,3 @@ Conventional Branch complements [Conventional Commits](https://www.conventionalc
 | `release/v1.2.0` | `chore: release v1.2.0` |
 
 Align the branch type with commit types where possible (e.g., `feature/*` branches with `feat:` commits).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **conventional-branch** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

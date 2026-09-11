@@ -4,17 +4,17 @@ description: "Use DeepAPI for supported scraping, research, and email workflows 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.88
-rank: 2003
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/deepapi/SKILL.md"
+score: 14.88
+rank: 4938
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/deepapi/SKILL.md"
 license: "MIT"
 ---
 
 # deepapi
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/deepapi/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2003 | **Score:** 54.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/deepapi/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4938 | **Score:** 14.88/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use DeepAPI for supported scraping, research, and email workflows with explicit 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/deepapi/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/deepapi/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **deepapi** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/deepapi/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/deepapi/SKILL.md)

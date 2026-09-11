@@ -4,17 +4,17 @@ description: "Analyze existing XML sitemaps or generate new ones with industry t
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.98
-rank: 3166
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-sitemap/SKILL.md"
+score: 13.98
+rank: 7383
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-sitemap/SKILL.md"
 allowed_tools: ["Read", "Grep", "Glob", "Bash", "WebFetch", "Write"]
 ---
 
 # seo-sitemap
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-sitemap/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3166 | **Score:** 53.98/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-sitemap/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7383 | **Score:** 13.98/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Analyze existing XML sitemaps or generate new ones with industry templates. Vali
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-sitemap/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-sitemap/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-sitemap** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-sitemap/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-sitemap/SKILL.md)

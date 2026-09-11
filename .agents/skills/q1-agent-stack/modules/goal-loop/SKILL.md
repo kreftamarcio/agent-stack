@@ -4,17 +4,17 @@ description: "Draft and explain persistent goal-loop prompts for long-running ag
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2543
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/goal-loop/SKILL.md"
+score: 14.21
+rank: 6053
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/goal-loop/SKILL.md"
 license: "MIT"
 ---
 
 # goal-loop
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/goal-loop/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2543 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/goal-loop/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6053 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Draft and explain persistent goal-loop prompts for long-running agent work with 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/goal-loop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/goal-loop/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **goal-loop** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/goal-loop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/goal-loop/SKILL.md)

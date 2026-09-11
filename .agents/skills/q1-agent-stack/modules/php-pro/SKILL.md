@@ -4,16 +4,16 @@ description: "Write idiomatic PHP code with generators, iterators, SPL data\nstr
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.09
-rank: 3364
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/php-pro/SKILL.md"
+score: 13.09
+rank: 7751
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/php-pro/SKILL.md"
 ---
 
 # php-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/php-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3364 | **Score:** 53.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/php-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7751 | **Score:** 13.09/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -32,10 +32,4 @@ applications.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/php-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/php-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **php-pro** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/php-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/php-pro/SKILL.md)

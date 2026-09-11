@@ -6,7 +6,6 @@ compatibility: Requires git. The project must be a git repository. Requires term
 metadata:
   author: luiscantero
   inspired-by: https://github.com/karpathy/autoresearch
-category: "Coding, DevOps & Infra"
 ---
 
 # Autoresearch: Autonomous Iterative Experimentation
@@ -274,9 +273,3 @@ experiment	commit	metric	status	description
 3. **Stay autonomous**: Never stop to ask. Think harder if stuck.
 4. **Keep it simple**: Complexity is a cost. Weigh it against gains.
 5. **Log everything**: The TSV is the research journal.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **autoresearch** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

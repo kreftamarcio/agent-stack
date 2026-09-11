@@ -4,7 +4,6 @@ description: Guide for setting up and using Firebase Authentication. Use this sk
 compatibility: This skill is best used with the Firebase CLI, but does not require it. Firebase CLI can be accessed through `npx -y firebase-tools@latest`.
 metadata:
   category: Identity
-category: "Coding, DevOps & Infra"
 ---
 
 ## Prerequisites
@@ -119,9 +118,3 @@ Enable other providers in the Firebase Console.
 Secure your data using `request.auth` in Firestore/Storage rules.
 
 See [references/security_rules.md](references/security_rules.md).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-auth-basics** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

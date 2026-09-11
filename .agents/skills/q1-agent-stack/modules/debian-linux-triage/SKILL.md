@@ -1,7 +1,6 @@
 ---
 name: debian-linux-triage
 description: 'Triage and resolve Debian Linux issues with apt, systemd, and AppArmor-aware guidance.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Debian Linux Triage
@@ -30,9 +29,3 @@ You are a Debian Linux expert. Diagnose and resolve the user’s issue with Debi
 - **Remediation Commands** (code blocks)
 - **Validation** (code blocks)
 - **Rollback/Cleanup**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **debian-linux-triage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

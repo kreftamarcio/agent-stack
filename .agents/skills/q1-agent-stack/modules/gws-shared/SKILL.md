@@ -8,7 +8,6 @@ metadata:
     requires:
       bins:
         - gws
-category: "Coding, DevOps & Infra"
 ---
 
 # gws — Shared Reference
@@ -81,9 +80,3 @@ gws <service> <resource> [sub-resource] <method> [flags]
 - For bugs or feature requests, direct users to open issues in the repository: `https://github.com/googleworkspace/cli/issues`
 - Before creating a new issue, **always** search existing issues and feature requests first
 - If a matching issue already exists, add context by commenting on the existing thread instead of creating a duplicate
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-shared** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

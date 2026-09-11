@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl Research, CLI, MCP, or equivalent tool requests.
     required: true
-category: "Data, ML & Research"
 ---
 
 # Firecrawl Research Papers
@@ -160,9 +159,3 @@ output: [markdown/brief]
 - Every major claim should trace to a source.
 - Note inaccessible or failed PDFs.
 - Distinguish peer-reviewed work from blogs and vendor reports.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-research-papers** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

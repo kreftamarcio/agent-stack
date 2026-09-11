@@ -4,17 +4,17 @@ description: "Use when CrossFrame Suite routes explicit Chinese analysis of publ
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 58.12
-rank: 1515
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-public/SKILL.md"
+score: 18.12
+rank: 3972
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-public/SKILL.md"
 license: "MIT"
 ---
 
 # crossframe-public
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/crossframe-public/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1515 | **Score:** 58.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/crossframe-public/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3972 | **Score:** 18.12/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Use when CrossFrame Suite routes explicit Chinese analysis of public issues, pla
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/crossframe-public/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-public/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **crossframe-public** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/crossframe-public/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-public/SKILL.md)

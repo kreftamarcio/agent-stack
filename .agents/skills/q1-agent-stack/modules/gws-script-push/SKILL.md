@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws script +push --help"
-category: "Security & Compliance"
 ---
 
 # script +push
@@ -51,9 +50,3 @@ gws script +push --script SCRIPT_ID --dir ./src
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-script](../gws-script/SKILL.md) — All manage google apps script projects commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-script-push** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

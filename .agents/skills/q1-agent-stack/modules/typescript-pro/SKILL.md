@@ -4,16 +4,16 @@ description: "Master TypeScript with advanced types, generics, and strict type s
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.7
-rank: 3452
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/typescript-pro/SKILL.md"
+score: 12.7
+rank: 7939
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/typescript-pro/SKILL.md"
 ---
 
 # typescript-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/typescript-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3452 | **Score:** 52.7/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/typescript-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7939 | **Score:** 12.7/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master TypeScript with advanced types, generics, and strict type safety. Handles
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/typescript-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/typescript-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typescript-pro** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/typescript-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/typescript-pro/SKILL.md)

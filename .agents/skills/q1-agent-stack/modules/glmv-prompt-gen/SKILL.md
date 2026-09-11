@@ -13,7 +13,6 @@ metadata:
       primaryEnv: ZHIPU_API_KEY
       emoji: "✨"
       homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-prompt-gen
-category: "Design, Frontend & Creative"
 ---
 
 # GLM-V Prompt Generation Skill

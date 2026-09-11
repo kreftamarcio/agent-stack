@@ -4,16 +4,16 @@ description: "Codified expertise for production scheduling, job sequencing, line
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1676
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-scheduling/SKILL.md"
+score: 17.21
+rank: 4308
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-scheduling/SKILL.md"
 ---
 
 # production-scheduling
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/production-scheduling/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1676 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/production-scheduling/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4308 | **Score:** 17.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Codified expertise for production scheduling, job sequencing, line balancing, ch
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/production-scheduling/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-scheduling/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **production-scheduling** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/production-scheduling/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-scheduling/SKILL.md)

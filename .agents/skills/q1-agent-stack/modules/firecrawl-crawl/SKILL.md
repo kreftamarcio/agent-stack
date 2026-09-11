@@ -5,7 +5,6 @@ description: |
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)
-category: "Coding, DevOps & Infra"
 ---
 
 # firecrawl crawl
@@ -43,9 +42,3 @@ Run `firecrawl crawl --help` for the full option list.
 - [firecrawl-map](../firecrawl-map/SKILL.md) — discover URLs before deciding to crawl
 - [firecrawl-download](../firecrawl-download/SKILL.md) — download site to local files (uses map + scrape)
 - [firecrawl-build-scrape](https://github.com/firecrawl/skills/tree/main/skills/build/firecrawl-build-scrape) — building bulk extraction into an app instead of running it here
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-crawl** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Analyzes and optimizes content structure including header hierarch
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.09
-rank: 3365
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-structure-architect/SKILL.md"
+score: 13.09
+rank: 7754
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-seo-specialist/skills/seo-structure-architect/SKILL.md"
 ---
 
 # seo-structure-architect
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-structure-architect/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3365 | **Score:** 53.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-seo-specialist/skills/seo-structure-architect/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7754 | **Score:** 13.09/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Analyzes and optimizes content structure including header hierarchy, suggests sc
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (3263 bytes)
+- **Files in Skill Hierarchy:** 1 (3291 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-structure-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-structure-architect/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-structure-architect** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-seo-specialist/skills/seo-structure-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-seo-specialist/skills/seo-structure-architect/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: migrating-oracle-to-postgres-data-access-code
 description: 'Migrates .NET/C# data access code from Oracle to PostgreSQL (Npgsql). Replaces Oracle NuGet packages, rewrites OracleConnection/OracleCommand/OracleDataReader usage, fixes DbType mappings, updates stored procedure invocation patterns, and adapts connection string configuration. Use when migrating the application code layer of a .NET project during an Oracle-to-PostgreSQL database migration.'
-category: "Data, ML & Research"
 ---
 
 # Migrating .NET Data Access Code from Oracle to PostgreSQL
@@ -136,9 +135,3 @@ If the project uses `Oracle.EntityFrameworkCore`:
 - Keep to existing .NET and C# versions; do not introduce newer language or runtime features.
 - Preserve comments and application logic; change only what is necessary for PostgreSQL compatibility.
 - Oracle is the source of truth — behavioral differences must be documented as bug reports, not silently altered.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **migrating-oracle-to-postgres-data-access-code** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Makepad UI development skills for Rust apps: setup, patterns, shad
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 51.93
-rank: 3623
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-skills/SKILL.md"
+score: 11.93
+rank: 8309
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-skills/SKILL.md"
 ---
 
 # makepad-skills
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-skills/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3623 | **Score:** 51.93/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-skills/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8309 | **Score:** 11.93/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-skills/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **makepad-skills** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-skills/SKILL.md)

@@ -4,16 +4,16 @@ description: "Implement Command Query Responsibility Segregation for scalable ar
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.05
-rank: 3585
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cqrs-implementation/SKILL.md"
+score: 12.05
+rank: 8219
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-ddd-evented-architecture/skills/cqrs-implementation/SKILL.md"
 ---
 
 # cqrs-implementation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cqrs-implementation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3585 | **Score:** 52.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-ddd-evented-architecture/skills/cqrs-implementation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8219 | **Score:** 12.05/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Implement Command Query Responsibility Segregation for scalable architectures. U
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (17137 bytes)
+- **Files in Skill Hierarchy:** 2 (17163 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cqrs-implementation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cqrs-implementation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cqrs-implementation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-ddd-evented-architecture/skills/cqrs-implementation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-ddd-evented-architecture/skills/cqrs-implementation/SKILL.md)

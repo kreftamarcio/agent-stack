@@ -4,17 +4,17 @@ description: "Govern evidence-backed canonical project state across sessions, br
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1677
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/project-state-governor/SKILL.md"
+score: 17.21
+rank: 4310
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/project-state-governor/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # project-state-governor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/project-state-governor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1677 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/project-state-governor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4310 | **Score:** 17.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Govern evidence-backed canonical project state across sessions, branches, review
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/project-state-governor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/project-state-governor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **project-state-governor** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/project-state-governor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/project-state-governor/SKILL.md)

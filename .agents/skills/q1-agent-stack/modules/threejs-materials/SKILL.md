@@ -4,16 +4,16 @@ description: "Three.js materials - PBR, basic, phong, shader materials, material
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.79
-rank: 2024
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-materials/SKILL.md"
+score: 14.79
+rank: 4978
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-materials/SKILL.md"
 ---
 
 # threejs-materials
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threejs-materials/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2024 | **Score:** 54.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threejs-materials/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4978 | **Score:** 14.79/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Three.js materials - PBR, basic, phong, shader materials, material properties. U
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threejs-materials/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-materials/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threejs-materials** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threejs-materials/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-materials/SKILL.md)

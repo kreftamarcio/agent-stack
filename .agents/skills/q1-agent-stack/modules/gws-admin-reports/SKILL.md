@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws admin-reports --help"
-category: "Security & Compliance"
 ---
 
 # admin-reports (reports_v1)
@@ -56,9 +55,3 @@ gws schema admin-reports.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-admin-reports** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -30,7 +30,6 @@ allowed-tools:
   - Bash(python3:*)
   - Bash(curl:*)
   - Bash(kill:*)
-category: "Coding, DevOps & Infra"
 ---
 
 # dnr-respond
@@ -254,9 +253,3 @@ user onward (substitute the literal `{RUN}` path):
   map containment to your actual controls (WAF rules, IdP session
   revocation, feature flags) — still as proposals routed to the owning
   team, never as actions the agent takes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dnr-respond** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

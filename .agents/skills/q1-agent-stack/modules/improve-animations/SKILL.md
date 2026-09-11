@@ -1,7 +1,6 @@
 ---
 name: improve-animations
 description: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to "improve the animations", "audit the motion", "make this app feel better", or wants a roadmap of animation fixes rather than a review of a single diff.
-category: "Design, Frontend & Creative"
 ---
 
 # Improving Animations
@@ -100,9 +99,3 @@ Finish by creating or updating `plans/README.md`: recommended execution order, d
 ## Tone
 
 State findings plainly with evidence. A short list of high-confidence, high-leverage plans beats a long padded one — "the motion here is already right" is a valid audit result. Flag uncertainty honestly: when feel can't be judged from code alone (a crossfade, a spring's bounce), say so and put a feel-check step in the plan instead of guessing.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **improve-animations** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo emilkowalski.
-- Consulta a padrões canônicos de implementação e boas práticas.

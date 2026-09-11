@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +meeting-prep --help"
-category: "Security & Compliance"
 ---
 
 # workflow +meeting-prep
@@ -47,9 +46,3 @@ gws workflow +meeting-prep --calendar Work
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-workflow](../gws-workflow/SKILL.md) — All cross-service productivity workflows commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-workflow-meeting-prep** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

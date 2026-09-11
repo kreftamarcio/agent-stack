@@ -10,9 +10,8 @@ description: >
   instead. Calls `runcomfy run wan-ai/wan-2-7/text-to-video` through
   the local RunComfy CLI. Triggers on "wan", "wan 2.7", "wan-2-7",
   "wan video", or any explicit ask to generate video with this model.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Wan 2.7 — Pro Pack on RunComfy

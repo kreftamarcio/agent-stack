@@ -15,9 +15,8 @@ description: >
   audio to mouth", "dub video", "sync lips to voice", "Sync Labs",
   "voiceover sync", or any explicit ask to drive a face's mouth from
   an audio track.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Lipsync

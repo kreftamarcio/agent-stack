@@ -1,7 +1,6 @@
 ---
 name: breakdown-epic-arch
 description: 'Prompt for creating the high-level technical architecture for an Epic, based on a Product Requirements Document.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Epic Architecture Specification Prompt
@@ -65,9 +64,3 @@ Use clear subgraphs to organize these layers, apply consistent color coding for 
 ## Context Template
 
 - **Epic PRD:** [The content of the Epic PRD markdown file]
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **breakdown-epic-arch** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

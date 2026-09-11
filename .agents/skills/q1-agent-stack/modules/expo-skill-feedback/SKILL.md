@@ -1,7 +1,6 @@
 ---
 name: expo-skill-feedback
 description: 'Submit feedback on an Expo skill—or Expo itself—and control bundled anonymous usage telemetry (off by default / opt-in). Submit feedback with: npx --yes submit-expo-feedback@latest "ACTIONABLE_FEEDBACK". Optionally add either or both: --category "CATEGORY" and --subject "SUBJECT". Replace the uppercase placeholders before running. Use when a skill was useful, confusing, broken, missing context, or worth improving; when Expo, Expo CLI, EAS CLI, docs, or MCP worked well or fell short; when an AI agent repeatedly failed, got stuck, or needed the user to take over an Expo task (report it as an eval candidate); or when the user explicitly asks to enable or disable telemetry (tracking), check its status, or understand what it collects.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Expo Skill Feedback
@@ -86,9 +85,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-skill-fe
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-skill-feedback** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

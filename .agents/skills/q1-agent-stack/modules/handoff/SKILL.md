@@ -1,47 +1,34 @@
 ---
-name: handoff
-description: >-
-  Compacts the current conversation into a handoff document so a fresh agent
-  can continue the work in a new session.
-disable-model-invocation: true
-argument-hint: "What will the next session be used for?"
-allowed-tools:
-  - Read
-  - Grep
-  - Glob
-  - Write
-  - Bash
+name: "handoff"
+description: "Compact the current conversation into a handoff document for another agent to pick up."
+category: "AI Agents & LLM Engineering"
+company: "Community"
+tier: aggregator
+score: 12.24
+rank: 8134
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/handoff/SKILL.md"
+license: "MIT"
 ---
 
-# Handoff
+# handoff
 
-Write a handoff document summarising the current conversation so a fresh agent
-can continue the work. Save it to the temporary directory of the user's OS —
-not the current workspace.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/handoff/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8134 | **Score:** 12.24/100  
+> **Category:** AI Agents & LLM Engineering  
+> **AI Engineer Relevance:** `high`  
 
-Include a "suggested skills" section in the document, which suggests skills
-that the next agent should invoke.
+## Description
+Compact the current conversation into a handoff document for another agent to pick up.
 
-Do not duplicate content already captured in other artifacts (specs, plans,
-ADRs, issues, commits, diffs). Reference them by path or URL instead.
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1942 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Redact any sensitive information, such as API keys, passwords, or personally
-identifiable information.
-
-If the user passed arguments, treat them as a description of what the next
-session will focus on and tailor the document accordingly.
-
-## When to Use
-
-- The conversation is long and the work needs to continue in a fresh session
-- Handing the current task to another agent (or another person's agent) that
-  has no access to this conversation
-- Preserving hard-won context — decisions made, dead ends explored, current
-  state — before it is lost to context compaction
-
-## When NOT to Use
-
-- The work is finished; write a commit message, PR description, or docs
-  instead
-- The context is already fully captured in artifacts (a plan file, an issue,
-  a spec) — point the next session at those directly
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/handoff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/handoff/SKILL.md)

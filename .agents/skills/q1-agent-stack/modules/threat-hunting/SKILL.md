@@ -4,17 +4,17 @@ description: "Blue-team threat hunting: detection engineering with Sigma/YARA, S
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.14
-rank: 1937
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threat-hunting/SKILL.md"
+score: 15.14
+rank: 4796
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threat-hunting/SKILL.md"
 license: "MIT"
 ---
 
 # threat-hunting
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threat-hunting/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1937 | **Score:** 55.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threat-hunting/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4796 | **Score:** 15.14/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query desi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threat-hunting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threat-hunting/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threat-hunting** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threat-hunting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threat-hunting/SKILL.md)

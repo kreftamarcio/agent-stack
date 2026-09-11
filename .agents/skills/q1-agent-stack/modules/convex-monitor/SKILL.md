@@ -1,7 +1,6 @@
 ---
 name: convex-monitor
 description: "Watch for the next dev/prod error or request in a Convex app and react to it."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/monitor.json — do not edit by hand. -->
@@ -21,9 +20,3 @@ Block on the next typed event instead of polling. Races local error logs, deploy
 - Prefer the blocking tool; fall back to a poll loop only where blocking MCP is weak.
 - The event schema is fixed and versioned — the same trigger yields the same typed event.
 - Prod events (kind=prod_error) require a deployed cloud app plus Sentinel.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-monitor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

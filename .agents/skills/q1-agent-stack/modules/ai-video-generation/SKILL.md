@@ -17,9 +17,8 @@ description: >
   "text to video", "t2v", "image to video", "i2v", "animate", "AI video",
   "make X move", "video from prompt", "video from image", or any
   explicit ask to produce a video clip from prompt or still.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # AI Video Generation

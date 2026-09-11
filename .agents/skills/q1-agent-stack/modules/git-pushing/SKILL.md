@@ -4,16 +4,16 @@ description: "Safely stage, commit, and push intended git changes with conventio
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.73
-rank: 1756
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/git-pushing/SKILL.md"
+score: 16.73
+rank: 4484
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-essentials/skills/git-pushing/SKILL.md"
 ---
 
 # git-pushing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/git-pushing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1756 | **Score:** 56.73/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-essentials/skills/git-pushing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4484 | **Score:** 16.73/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Safely stage, commit, and push intended git changes with conventional commit mes
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (10881 bytes)
+- **Files in Skill Hierarchy:** 2 (10907 bytes)
 - **Embedded Scripts:** 1
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/git-pushing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/git-pushing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **git-pushing** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-essentials/skills/git-pushing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-essentials/skills/git-pushing/SKILL.md)

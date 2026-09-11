@@ -4,16 +4,16 @@ description: "Publish articles to X/Twitter"
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 51.76
-rank: 3644
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/x-article-publisher-skill/SKILL.md"
+score: 11.76
+rank: 8347
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/x-article-publisher-skill/SKILL.md"
 ---
 
 # x-article-publisher-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/x-article-publisher-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3644 | **Score:** 51.76/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/x-article-publisher-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8347 | **Score:** 11.76/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Publish articles to X/Twitter
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/x-article-publisher-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/x-article-publisher-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **x-article-publisher-skill** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/x-article-publisher-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/x-article-publisher-skill/SKILL.md)

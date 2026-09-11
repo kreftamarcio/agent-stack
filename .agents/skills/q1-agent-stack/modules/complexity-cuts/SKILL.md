@@ -4,17 +4,17 @@ description: "Lower Big-O on existing code via a one-transformation-at-a-time pl
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2339
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/complexity-cuts/SKILL.md"
+score: 14.21
+rank: 5607
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/complexity-cuts/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # complexity-cuts
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/complexity-cuts/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2339 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/complexity-cuts/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5607 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Lower Big-O on existing code via a one-transformation-at-a-time playbook with ve
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/complexity-cuts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/complexity-cuts/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **complexity-cuts** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/complexity-cuts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/complexity-cuts/SKILL.md)

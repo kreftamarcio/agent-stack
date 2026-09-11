@@ -4,16 +4,16 @@ description: "Expert skill for converting any codebase (React/HTML/Next.js) into
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.11
-rank: 3122
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-to-wordpress-converter/SKILL.md"
+score: 14.11
+rank: 7290
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter/SKILL.md"
 ---
 
 # codebase-to-wordpress-converter
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/codebase-to-wordpress-converter/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3122 | **Score:** 54.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7290 | **Score:** 14.11/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfe
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/codebase-to-wordpress-converter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-to-wordpress-converter/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codebase-to-wordpress-converter** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter/SKILL.md)

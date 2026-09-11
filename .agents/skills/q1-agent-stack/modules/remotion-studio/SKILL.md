@@ -2,7 +2,6 @@
 name: remotion-studio
 description: Preview a Remotion video
 version: 4.0.522
-category: "Coding, DevOps & Infra"
 ---
 
 Execute the following command:
@@ -23,9 +22,3 @@ Open the URL in the browser.
 | `--log=<level>`   | Set `error`, `warn`, `info` (default), or `verbose` logging.                                  |
 | `--port=<number>` | Request a Studio server port; otherwise Remotion finds a free port.                           |
 | `--force-new`     | Start another Studio instance even when one is already running for the same project and port. |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-studio** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

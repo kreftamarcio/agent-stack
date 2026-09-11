@@ -1,7 +1,6 @@
 ---
 name: seam-craft
 description: Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark films), when reasoning about why a transition opacity dip shows through, or when verifying the render-side mechanics of how overlapping scene wrappers blend. Covers the opaque stage-ground (#root background) white-flash guard and how the injector overlaps wrappers, holds final frames, ping-pongs tracks, and stamps lint-clean template code onto the master timeline. Does NOT contain the per-transition catalog — see the transition registry for individual transition entries.
-category: "Design, Frontend & Creative"
 ---
 
 # Seam Craft — render prerequisites for scene-to-scene transitions
@@ -67,9 +66,3 @@ The injector substitutes these tokens in each `gsap_template` line:
 (verified: `core/src/lint/rules/gsap.ts` has no per-property whitelist and scopes
 its checks to `data-composition-id` ranges; the x/y/scale/rotation/opacity
 whitelist is a _scene-worker_ prompt rule only — it does not bind index.html).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seam-craft** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo HeyGen.
-- Consulta a padrões canônicos de implementação e boas práticas.

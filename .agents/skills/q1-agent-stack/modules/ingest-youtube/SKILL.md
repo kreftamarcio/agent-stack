@@ -4,17 +4,17 @@ description: "Pull a YouTube video transcript into a queryable markdown vault wi
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2592
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ingest-youtube/SKILL.md"
+score: 14.21
+rank: 6157
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ingest-youtube/SKILL.md"
 license: "MIT"
 ---
 
 # ingest-youtube
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ingest-youtube/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2592 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ingest-youtube/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6157 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subt
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ingest-youtube/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ingest-youtube/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ingest-youtube** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ingest-youtube/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ingest-youtube/SKILL.md)

@@ -32,9 +32,3 @@ Compiled CLI covering all 52 endpoints of the Anytype local API — objects, pro
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/anywrite/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/anywrite/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **anywrite** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

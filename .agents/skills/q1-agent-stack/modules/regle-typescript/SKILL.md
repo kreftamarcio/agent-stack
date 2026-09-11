@@ -1,24 +1,13 @@
 ---
 name: "regle-typescript"
 description: "TypeScript support for type-safe Regle form validation, rules, and component props."
-category: "Documents, Automation & Office"
-score: 9.8
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/victorgarciaesgi/regle"
+trust_score: 9.8
+benchmark_score: 72
+matched_queries: ["typescript"]
 ---
 
-# regle-typescript
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # regle-typescript
 
 ## Descrição

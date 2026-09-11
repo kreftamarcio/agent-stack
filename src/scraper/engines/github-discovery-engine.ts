@@ -19,7 +19,7 @@ export class GitHubDiscoveryEngine {
 
   constructor(token?: string) {
     this.config = GitHubDiscoveryConfigSchema.parse({
-      token: token || process.env.GITHUB_TOKEN || "***REMOVED***",
+      token: token || process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "ghp_mock_token_for_offline_validation",
     });
   }
 

@@ -1,7 +1,6 @@
 ---
 name: mvvm-toolkit-di
 description: 'Wire CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection. Covers the .NET Generic Host composition root, constructor injection, service lifetimes (Singleton / Transient / Scoped), IMessenger registration, resolving ViewModels in Views, keyed services, testing seams, and the legacy Ioc.Default escape hatch. Use across WPF, WinUI 3, .NET MAUI, Uno, and Avalonia.'
-category: "Coding, DevOps & Infra"
 ---
 
 # CommunityToolkit.Mvvm + `Microsoft.Extensions.DependencyInjection`

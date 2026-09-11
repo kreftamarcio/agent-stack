@@ -4,17 +4,17 @@ description: "Use Expo DOM components to run web code in a webview on native and
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3049
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/use-dom/SKILL.md"
+score: 14.21
+rank: 7144
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/use-dom/SKILL.md"
 license: "MIT"
 ---
 
 # use-dom
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/use-dom/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3049 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/use-dom/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7144 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use Expo DOM components to run web code in a webview on native and as-is on web.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/use-dom/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/use-dom/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **use-dom** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/use-dom/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/use-dom/SKILL.md)

@@ -4,16 +4,16 @@ description: "You are an expert in Nest.js with deep knowledge of enterprise-gra
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.4
-rank: 1891
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nestjs-expert/SKILL.md"
+score: 15.4
+rank: 4709
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nestjs-expert/SKILL.md"
 ---
 
 # nestjs-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/nestjs-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1891 | **Score:** 55.4/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/nestjs-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4709 | **Score:** 15.4/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are an expert in Nest.js with deep knowledge of enterprise-grade Node.js app
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/nestjs-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nestjs-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nestjs-expert** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/nestjs-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nestjs-expert/SKILL.md)

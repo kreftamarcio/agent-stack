@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad packaging and deployment. Triggers on:\n
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2659
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-deployment/SKILL.md"
+score: 14.21
+rank: 6308
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-deployment/SKILL.md"
 ---
 
 # makepad-deployment
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-deployment/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2659 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-makepad-builder/skills/makepad-deployment/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6308 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -27,11 +27,11 @@ GitHub Actions, CI, action, marketplace
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (12114 bytes)
+- **Files in Skill Hierarchy:** 1 (12148 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-deployment/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-deployment/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-makepad-builder/skills/makepad-deployment/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-deployment/SKILL.md)

@@ -4,17 +4,17 @@ description: "Answers questions about a past agent run from its recording rather
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2757
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/orca-replay/SKILL.md"
+score: 14.21
+rank: 6514
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/orca-replay/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # orca-replay
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/orca-replay/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2757 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/orca-replay/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6514 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Answers questions about a past agent run from its recording rather than from mem
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/orca-replay/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/orca-replay/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **orca-replay** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/orca-replay/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/orca-replay/SKILL.md)

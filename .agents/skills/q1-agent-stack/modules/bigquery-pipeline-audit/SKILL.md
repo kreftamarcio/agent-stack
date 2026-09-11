@@ -1,7 +1,6 @@
 ---
 name: bigquery-pipeline-audit
 description: 'Audits Python + BigQuery pipelines for cost safety, idempotency, and production readiness. Returns a structured report with exact patch locations.'
-category: "Data, ML & Research"
 ---
 
 # BigQuery Pipeline Audit: Cost, Safety and Production Readiness
@@ -128,9 +127,3 @@ If `run_id` is missing, propose a one-line fix:
 **2. Patch list** ordered by risk, referencing exact functions to change.
 **3. If FAIL: Top 3 cost risks** with a rough worst-case estimate
 (e.g., "loop over 90 dates x 3 retries = 270 BQ jobs").
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bigquery-pipeline-audit** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

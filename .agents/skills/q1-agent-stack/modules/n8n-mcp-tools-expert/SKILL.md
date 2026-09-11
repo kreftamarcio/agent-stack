@@ -4,16 +4,16 @@ description: "Expert guide for using n8n-mcp MCP tools effectively. Use when sea
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 56.66
-rank: 1761
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-mcp-tools-expert/SKILL.md"
+score: 16.66
+rank: 4492
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert/SKILL.md"
 ---
 
 # n8n-mcp-tools-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/n8n-mcp-tools-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1761 | **Score:** 56.66/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4492 | **Score:** 16.66/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nod
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/n8n-mcp-tools-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-mcp-tools-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **n8n-mcp-tools-expert** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert/SKILL.md)

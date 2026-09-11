@@ -5,7 +5,6 @@ description: "日程待办摘要：编排 calendar +agenda 和 task +get-my-task
 metadata:
   requires:
     bins: ["lark-cli"]
-category: "Coding, DevOps & Infra"
 ---
 
 # 日程待办摘要工作流
@@ -121,9 +120,3 @@ lark-cli task +get-my-tasks --complete=false --page-all
 - [lark-shared](../lark-shared/SKILL.md) — 认证、权限（必读）
 - [lark-calendar](../lark-calendar/SKILL.md) — `+agenda` 详细用法
 - [lark-task](../lark-task/SKILL.md) — `+get-my-tasks` 详细用法
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-workflow-standup-report** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -4,17 +4,17 @@ description: "Create folder-scoped CLAUDE.md and AGENTS.md guidance for future a
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2496
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/folder-specific-claude-and-agents-md/SKILL.md"
+score: 14.21
+rank: 5948
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/folder-specific-claude-and-agents-md/SKILL.md"
 license: "MIT"
 ---
 
 # folder-specific-claude-and-agents-md
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/folder-specific-claude-and-agents-md/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2496 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/folder-specific-claude-and-agents-md/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5948 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/folder-specific-claude-and-agents-md/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/folder-specific-claude-and-agents-md/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **folder-specific-claude-and-agents-md** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/folder-specific-claude-and-agents-md/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/folder-specific-claude-and-agents-md/SKILL.md)

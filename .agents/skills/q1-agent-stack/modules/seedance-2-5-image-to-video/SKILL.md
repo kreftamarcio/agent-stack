@@ -14,9 +14,8 @@ description: >
   with seedance", "bytedance image to video", or any explicit ask to turn
   a still into video with Seedance 2.5.
 allowed-tools: Bash(runcomfy *)
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Seedance 2.5 Image to Video

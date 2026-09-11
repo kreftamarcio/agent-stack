@@ -1,7 +1,6 @@
 ---
 name: path-types
 description: Choose Rust types for operating system paths across the Codex repository. Use when defining new path-bearing types or explicitly migrating existing ones.
-category: "Coding, DevOps & Infra"
 ---
 
 # Path Types
@@ -42,9 +41,3 @@ thing for real users.
 
 Migrating to URIs should not add significant new failure modes. We will need to surface errors in
 some places that were previously infallible but it should be kept to a minimum.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **path-types** (security).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

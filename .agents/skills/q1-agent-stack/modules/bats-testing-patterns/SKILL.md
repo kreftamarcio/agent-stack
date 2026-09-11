@@ -4,16 +4,16 @@ description: "Master Bash Automated Testing System (Bats) for comprehensive shel
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.16
-rank: 3558
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bats-testing-patterns/SKILL.md"
+score: 12.16
+rank: 8156
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bats-testing-patterns/SKILL.md"
 ---
 
 # bats-testing-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bats-testing-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3558 | **Score:** 52.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bats-testing-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8156 | **Score:** 12.16/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master Bash Automated Testing System (Bats) for comprehensive shell script testi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bats-testing-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bats-testing-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bats-testing-patterns** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bats-testing-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bats-testing-patterns/SKILL.md)

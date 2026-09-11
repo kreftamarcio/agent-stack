@@ -4,17 +4,17 @@ description: "Mask, redact, anonymize and censor sensitive information (PII) in 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.09
-rank: 3131
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/privacy-mask/SKILL.md"
+score: 14.09
+rank: 7309
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/privacy-mask/SKILL.md"
 license: "MIT"
 ---
 
 # privacy-mask
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/privacy-mask/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3131 | **Score:** 54.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/privacy-mask/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7309 | **Score:** 14.09/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Mask, redact, anonymize and censor sensitive information (PII) in screenshots an
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/privacy-mask/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/privacy-mask/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **privacy-mask** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/privacy-mask/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/privacy-mask/SKILL.md)

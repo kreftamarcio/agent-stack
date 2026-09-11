@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws slides --help"
-category: "Security & Compliance"
 ---
 
 # slides (v1)
@@ -42,9 +41,3 @@ gws schema slides.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-slides** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

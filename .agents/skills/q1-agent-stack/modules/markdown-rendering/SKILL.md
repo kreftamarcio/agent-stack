@@ -4,17 +4,17 @@ description: "Open Markdown reliably in cmux panes and recover from blank render
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.32
-rank: 3316
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markdown-rendering/SKILL.md"
+score: 13.32
+rank: 7646
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markdown-rendering/SKILL.md"
 license: "MIT"
 ---
 
 # markdown-rendering
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/markdown-rendering/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3316 | **Score:** 53.32/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/markdown-rendering/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7646 | **Score:** 13.32/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Open Markdown reliably in cmux panes and recover from blank rendered surfaces.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/markdown-rendering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markdown-rendering/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **markdown-rendering** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/markdown-rendering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markdown-rendering/SKILL.md)

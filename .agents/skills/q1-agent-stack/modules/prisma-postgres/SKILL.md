@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: prisma
   version: "7.9.1"
-category: "Coding, DevOps & Infra"
 ---
 
 # Prisma Postgres
@@ -144,9 +143,3 @@ references/management-api-sdk.md
 ## How to Use
 
 Start with `references/create-db-cli.md` for fast setup, then switch to `references/management-api.md` or `references/management-api-sdk.md` when you need programmatic provisioning.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **prisma-postgres** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (prisma).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "WooCommerce store development workflow covering store setup, payme
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.86
-rank: 2014
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-woocommerce-development/SKILL.md"
+score: 14.86
+rank: 4960
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development/SKILL.md"
 ---
 
 # wordpress-woocommerce-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wordpress-woocommerce-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2014 | **Score:** 54.86/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4960 | **Score:** 14.86/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ WooCommerce store development workflow covering store setup, payment integration
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wordpress-woocommerce-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-woocommerce-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wordpress-woocommerce-development** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development/SKILL.md)

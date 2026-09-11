@@ -1,7 +1,6 @@
 ---
 name: power-bi-model-design-review
 description: 'Comprehensive Power BI data model design review prompt for evaluating model architecture, relationships, and optimization opportunities.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Power BI Data Model Design Review
@@ -402,9 +401,3 @@ To request a data model review, provide:
 - Available time/resource constraints for implementation
 
 I'll conduct a thorough review following this framework and provide specific, actionable recommendations tailored to your model and requirements.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-bi-model-design-review** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

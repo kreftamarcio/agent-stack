@@ -4,7 +4,6 @@ description: 'A comprehensive guide for GitHub Copilot to craft immersive, high-
 metadata:
   author: 'Utkarsh Patrikar'
   author_url: 'https://github.com/utkarsh232005'
-category: "Design, Frontend & Creative"
 ---
 
 # Immersive Frontend UI Craftsmanship
@@ -112,9 +111,3 @@ Whenever you receive a prompt to "Build a premium landing page," "Create an Awww
 3. Integrate sweeping, staggered component entrances.
 4. Elevate the typography using fluid scales.
 5. Create an intentional, memorable aesthetic footprint.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **premium-frontend-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

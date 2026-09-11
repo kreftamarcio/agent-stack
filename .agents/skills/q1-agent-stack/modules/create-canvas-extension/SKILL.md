@@ -2,7 +2,6 @@
 name: create-canvas-extension
 description: 'Create or register a canvas extension in the awesome-copilot repository. Use when asked to scaffold a new canvas extension, create its plugin.json, add a reusable extension to one or more plugins, or migrate extension metadata. Extensions are reusable source under extensions/; shippable plugin manifests belong under plugins/.'
 argument-hint: '[optional extension name or description]'
-category: "Design, Frontend & Creative"
 ---
 
 # Create a canvas extension
@@ -123,9 +122,3 @@ When migrating an existing extension:
 3. Remove the old manifest from `extensions/<extension-id>`.
 4. Register the extension in any parent plugin's `extensions.com.github.awesome-copilot.extensions`.
 5. Run the validation and build commands above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-canvas-extension** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

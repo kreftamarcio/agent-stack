@@ -4,16 +4,16 @@ description: "This skill should be used when the user asks to convert an academi
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.09
-rank: 3129
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/latex-paper-conversion/SKILL.md"
+score: 14.09
+rank: 7304
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/latex-paper-conversion/SKILL.md"
 ---
 
 # latex-paper-conversion
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/latex-paper-conversion/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3129 | **Score:** 54.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/latex-paper-conversion/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7304 | **Score:** 14.09/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ This skill should be used when the user asks to convert an academic paper in LaT
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/latex-paper-conversion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/latex-paper-conversion/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **latex-paper-conversion** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/latex-paper-conversion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/latex-paper-conversion/SKILL.md)

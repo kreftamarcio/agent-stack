@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Design, Frontend & Creative"
 ---
 
 # Firecrawl Dashboard Reporting
@@ -74,9 +73,3 @@ Use `reportedAt`, `dateRange`, `dashboards[]`, `metrics[]`, `tables[]`, `exports
 - Extract actual numbers, not just chart labels.
 - Note when a chart cannot be read precisely.
 - Preserve date ranges and source URLs.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-dashboard-reporting** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

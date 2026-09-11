@@ -2,7 +2,6 @@
 name: acreadiness-assess
 description: 'Run the AgentRC readiness assessment on the current repository and produce a static HTML dashboard at reports/index.html. Wraps `npx github:microsoft/agentrc readiness` and hands off rendering to the @ai-readiness-reporter custom agent. Supports policies (--policy) for org-specific scoring. Use when asked to assess, audit, or score the AI readiness of a repo.'
 argument-hint: "[--policy <path-or-pkg>] [--per-area] — e.g. /acreadiness-assess, /acreadiness-assess --policy ./policies/strict.json"
-category: "Design, Frontend & Creative"
 ---
 
 # /acreadiness-assess — AI-readiness assessment
@@ -45,9 +44,3 @@ This skill is the *Measure* step in AgentRC's **Measure → Generate → Maintai
 - AgentRC also has a built-in HTML renderer (`--visual` / `--output report.html`) but its output is intentionally generic. This skill produces a tailored, opinionated dashboard via the custom agent — closer to a code review than a metrics dump.
 - For CI gating, recommend `agentrc readiness --fail-level <n>` (1–5).
 - The skill never modifies repository files other than creating `reports/index.html`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **acreadiness-assess** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

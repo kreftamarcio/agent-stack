@@ -2,7 +2,6 @@
 name: to-spec
 description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
 disable-model-invocation: true
-category: "Evals, Testing & Quality"
 ---
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
@@ -74,9 +73,3 @@ A description of the things that are out of scope for this spec.
 Any further notes about the feature.
 
 </spec-template>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **to-spec** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.

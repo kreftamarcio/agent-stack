@@ -4,16 +4,16 @@ description: "Use when working with tdd workflows tdd cycle (Alias for tdd-workf
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.08
-rank: 3581
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows/SKILL.md"
+score: 12.08
+rank: 8212
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows/SKILL.md"
 ---
 
 # tdd-workflows
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tdd-workflows/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3581 | **Score:** 52.08/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tdd-workflows/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8212 | **Score:** 12.08/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tdd-workflows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tdd-workflows** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tdd-workflows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows/SKILL.md)

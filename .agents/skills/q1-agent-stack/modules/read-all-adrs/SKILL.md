@@ -4,17 +4,17 @@ description: "Read every ADR in a project before summarizing architectural conte
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 51.8
-rank: 3639
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/read-all-adrs/SKILL.md"
+score: 11.8
+rank: 8339
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/read-all-adrs/SKILL.md"
 license: "MIT"
 ---
 
 # read-all-adrs
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/read-all-adrs/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3639 | **Score:** 51.8/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/read-all-adrs/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8339 | **Score:** 11.8/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Read every ADR in a project before summarizing architectural context or decision
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/read-all-adrs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/read-all-adrs/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **read-all-adrs** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/read-all-adrs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/read-all-adrs/SKILL.md)

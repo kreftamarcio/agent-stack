@@ -1,7 +1,6 @@
 ---
 name: hf-cloud-sagemaker-iam-preflight
 description: 'Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` — always check for existing roles first. This skill prevents the most common SageMaker deployment failure: trying to create IAM resources from an SSO principal that has no IAM write permissions.'
-category: "Coding, DevOps & Infra"
 ---
 
 # SageMaker IAM Preflight
@@ -101,9 +100,3 @@ aws iam get-role --role-name <role-name> --query "Role.[RoleLastUsed.LastUsedDat
 ```
 
 Pick the most-recently-used role whose trust policy contains `sagemaker.amazonaws.com`. Use the resulting ARN exactly as if `check_role.py` had returned it. Bash/macOS/Linux use the same commands.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hf-cloud-sagemaker-iam-preflight** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Hugging Face).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: ef-core
 description: 'Get best practices for Entity Framework Core'
-category: "Design, Frontend & Creative"
 ---
 
 # Entity Framework Core Best Practices
@@ -74,9 +73,3 @@ Your goal is to help me follow best practices when working with Entity Framework
 - Consider snapshot testing for model changes
 
 When reviewing my EF Core code, identify issues and suggest improvements that follow these best practices.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ef-core** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

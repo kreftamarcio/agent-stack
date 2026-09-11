@@ -4,16 +4,16 @@ description: "Crypto wallet management across 7 blockchains via EmblemAI Agent H
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 52.75
-rank: 3442
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/emblemai-crypto-wallet/SKILL.md"
+score: 12.75
+rank: 7920
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/emblemai-crypto-wallet/SKILL.md"
 ---
 
 # emblemai-crypto-wallet
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/emblemai-crypto-wallet/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3442 | **Score:** 52.75/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/emblemai-crypto-wallet/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7920 | **Score:** 12.75/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Crypto wallet management across 7 blockchains via EmblemAI Agent Hustle API. Bal
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/emblemai-crypto-wallet/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/emblemai-crypto-wallet/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **emblemai-crypto-wallet** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/emblemai-crypto-wallet/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/emblemai-crypto-wallet/SKILL.md)

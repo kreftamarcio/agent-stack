@@ -4,16 +4,16 @@ description: "Automatically fetch latest library/framework documentation for Cla
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.11
-rank: 3569
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context7-auto-research/SKILL.md"
+score: 12.11
+rank: 8183
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/context7-auto-research/SKILL.md"
 ---
 
 # context7-auto-research
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/context7-auto-research/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3569 | **Score:** 52.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/context7-auto-research/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8183 | **Score:** 12.11/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automatically fetch latest library/framework documentation for Claude Code via C
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/context7-auto-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context7-auto-research/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **context7-auto-research** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/context7-auto-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/context7-auto-research/SKILL.md)

@@ -4,16 +4,16 @@ description: "Master Rust async programming with Tokio, async traits, error hand
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 51.99
-rank: 3606
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md"
+score: 11.99
+rank: 8269
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rust-async-patterns/SKILL.md"
 ---
 
 # rust-async-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/rust-async-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3606 | **Score:** 51.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/rust-async-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8269 | **Score:** 11.99/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master Rust async programming with Tokio, async traits, error handling, and conc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/rust-async-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **rust-async-patterns** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/rust-async-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rust-async-patterns/SKILL.md)

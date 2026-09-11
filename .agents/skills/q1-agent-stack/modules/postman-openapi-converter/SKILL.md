@@ -4,17 +4,17 @@ description: "Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into compl
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2794
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postman-openapi-converter/SKILL.md"
+score: 14.21
+rank: 6593
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/postman-openapi-converter/SKILL.md"
 license: "MIT"
 ---
 
 # postman-openapi-converter
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/postman-openapi-converter/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2794 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/postman-openapi-converter/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6593 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-re
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/postman-openapi-converter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postman-openapi-converter/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **postman-openapi-converter** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/postman-openapi-converter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/postman-openapi-converter/SKILL.md)

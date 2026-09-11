@@ -4,16 +4,16 @@ description: "This category provides reference materials for debugging, code qua
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.55
-rank: 3484
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-reference/SKILL.md"
+score: 12.55
+rank: 7998
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-reference/SKILL.md"
 ---
 
 # makepad-reference
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-reference/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3484 | **Score:** 52.55/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-reference/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7998 | **Score:** 12.55/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ This category provides reference materials for debugging, code quality, and adva
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-reference/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-reference/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **makepad-reference** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-reference/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-reference/SKILL.md)

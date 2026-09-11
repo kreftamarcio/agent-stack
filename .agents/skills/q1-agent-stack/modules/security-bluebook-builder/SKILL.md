@@ -4,16 +4,16 @@ description: "Build a minimal but real security policy for sensitive apps. The o
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.02
-rank: 3384
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-bluebook-builder/SKILL.md"
+score: 13.02
+rank: 7786
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-bluebook-builder/SKILL.md"
 ---
 
 # security-bluebook-builder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/security-bluebook-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3384 | **Score:** 53.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/security-bluebook-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7786 | **Score:** 13.02/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Build a minimal but real security policy for sensitive apps. The output is a sin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/security-bluebook-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-bluebook-builder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-bluebook-builder** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/security-bluebook-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-bluebook-builder/SKILL.md)

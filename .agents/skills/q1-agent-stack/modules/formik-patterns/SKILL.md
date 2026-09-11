@@ -4,17 +4,17 @@ description: "Formik form handling with validation patterns. Use when building f
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2498
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/formik-patterns/SKILL.md"
+score: 14.21
+rank: 5954
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/formik-patterns/SKILL.md"
 license: "MIT"
 ---
 
 # formik-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/formik-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2498 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/formik-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5954 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Formik form handling with validation patterns. Use when building forms, implemen
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/formik-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/formik-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **formik-patterns** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/formik-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/formik-patterns/SKILL.md)

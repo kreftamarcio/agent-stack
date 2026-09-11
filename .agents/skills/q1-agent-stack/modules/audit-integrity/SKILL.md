@@ -4,7 +4,6 @@ description: 'Shared audit integrity framework for all AppSec agents — enforce
 compatibility: 'Cross-platform. Works with any language or framework analyzed by AppSec agents.'
 metadata:
   version: '1.0'
-category: "Security & Compliance"
 ---
 
 # Audit Integrity Skill

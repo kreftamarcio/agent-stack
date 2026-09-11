@@ -4,17 +4,17 @@ description: "Deterministic search across arXiv, PubMed/PMC, and US policy corpo
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.03
-rank: 3144
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ii-commons/SKILL.md"
+score: 14.03
+rank: 7338
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ii-commons/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # ii-commons
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ii-commons/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3144 | **Score:** 54.03/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ii-commons/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7338 | **Score:** 14.03/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ii-commons/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ii-commons/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ii-commons** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ii-commons/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ii-commons/SKILL.md)

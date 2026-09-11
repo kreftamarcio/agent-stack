@@ -4,16 +4,16 @@ description: "Agente que simula Ilya Sutskever \u2014 co-fundador da OpenAI, ex-
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.16
-rank: 1925
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ilya-sutskever/SKILL.md"
+score: 15.16
+rank: 4783
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ilya-sutskever/SKILL.md"
 ---
 
 # ilya-sutskever
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ilya-sutskever/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1925 | **Score:** 55.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ilya-sutskever/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4783 | **Score:** 15.16/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ilya-sutskever/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ilya-sutskever/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ilya-sutskever** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ilya-sutskever/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ilya-sutskever/SKILL.md)

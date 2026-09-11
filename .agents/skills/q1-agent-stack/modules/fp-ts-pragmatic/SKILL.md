@@ -4,16 +4,16 @@ description: "A practical, jargon-free guide to fp-ts functional programming - t
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.44
-rank: 1772
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-ts-pragmatic/SKILL.md"
+score: 16.44
+rank: 4518
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-ts-pragmatic/SKILL.md"
 ---
 
 # fp-ts-pragmatic
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fp-ts-pragmatic/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1772 | **Score:** 56.44/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fp-ts-pragmatic/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4518 | **Score:** 16.44/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ A practical, jargon-free guide to fp-ts functional programming - the 80/20 appro
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fp-ts-pragmatic/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-ts-pragmatic/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fp-ts-pragmatic** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fp-ts-pragmatic/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-ts-pragmatic/SKILL.md)

@@ -4,16 +4,16 @@ description: "Audit a live page for accessibility issues, locate each WCAG viola
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.48
-rank: 3494
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accesslint-scan/SKILL.md"
+score: 12.48
+rank: 8022
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan/SKILL.md"
 ---
 
 # accesslint-scan
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/accesslint-scan/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3494 | **Score:** 52.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8022 | **Score:** 12.48/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Audit a live page for accessibility issues, locate each WCAG violation precisely
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (1990 bytes)
+- **Files in Skill Hierarchy:** 1 (2014 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/accesslint-scan/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accesslint-scan/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **accesslint-scan** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan/SKILL.md)

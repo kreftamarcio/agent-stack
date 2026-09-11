@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Design, Frontend & Creative"
 ---
 
 # Firecrawl Demo Walkthrough
@@ -76,9 +75,3 @@ focus: [full/signup/pricing/docs/dashboard]
 - Be specific about screens, CTAs, forms, and transitions.
 - Separate observation from opinion.
 - Preserve every page visited.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-demo-walkthrough** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

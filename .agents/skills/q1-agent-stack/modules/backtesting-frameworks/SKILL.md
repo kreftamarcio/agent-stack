@@ -4,16 +4,16 @@ description: "Build robust, production-grade backtesting systems that avoid comm
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.14
-rank: 3562
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/backtesting-frameworks/SKILL.md"
+score: 12.14
+rank: 8166
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/backtesting-frameworks/SKILL.md"
 ---
 
 # backtesting-frameworks
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/backtesting-frameworks/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3562 | **Score:** 52.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/backtesting-frameworks/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8166 | **Score:** 12.14/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build robust, production-grade backtesting systems that avoid common pitfalls an
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/backtesting-frameworks/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/backtesting-frameworks/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **backtesting-frameworks** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/backtesting-frameworks/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/backtesting-frameworks/SKILL.md)

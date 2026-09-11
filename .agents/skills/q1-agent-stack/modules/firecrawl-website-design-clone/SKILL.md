@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests when the workflow runs through the CLI or API.
     required: true
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Website Design Clone
@@ -143,9 +142,3 @@ If the user asks to implement, first produce or update `DESIGN.md`, then use it 
 - Distinguish observed facts from inferred approximations.
 - Keep the output compact enough that another agent can paste it into context and build from it.
 - Preserve source URLs and scrape artifacts for review.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-website-design-clone** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

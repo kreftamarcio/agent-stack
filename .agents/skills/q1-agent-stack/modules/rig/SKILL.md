@@ -1,24 +1,13 @@
 ---
 name: "rig"
 description: "Build LLM-powered applications with Rig, the Rust AI framework. Use when creating agents, RAG pipelines, tool-calling workflows, structured extraction, or streaming completions. Covers all providers with a unified API."
-category: "Documents, Automation & Office"
-score: 9.2
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/0xplaygrounds/rig"
+trust_score: 9.2
+benchmark_score: 72
+matched_queries: ["rag"]
 ---
 
-# rig
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # rig
 
 ## Descrição

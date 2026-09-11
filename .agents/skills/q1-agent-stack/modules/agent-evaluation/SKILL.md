@@ -4,16 +4,16 @@ description: "Evaluate agent behavior with versioned cases and explicit verifier
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1531
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-evaluation/SKILL.md"
+score: 17.21
+rank: 4005
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-agent-architect/skills/agent-evaluation/SKILL.md"
 ---
 
 # agent-evaluation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-evaluation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1531 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-agent-architect/skills/agent-evaluation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4005 | **Score:** 17.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Evaluate agent behavior with versioned cases and explicit verifiers. Use when co
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (44679 bytes)
+- **Files in Skill Hierarchy:** 2 (44707 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-evaluation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-evaluation** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-agent-architect/skills/agent-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-agent-architect/skills/agent-evaluation/SKILL.md)

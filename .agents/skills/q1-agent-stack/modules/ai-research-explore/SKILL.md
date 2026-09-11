@@ -1,7 +1,6 @@
 ---
 name: ai-research-explore
 description: Rigor Explore compatible skill slug for meaningful and potentially novel deep learning research candidates. Use when the researcher has chosen the task family, dataset, benchmark, evaluation method, provided SOTA references, and wants candidate-only exploration on top of `current_research` with auditable repo understanding, idea gating, fair comparison, and governed experiments written to `explore_outputs/`. Do not use for README-first trusted reproduction, open-ended direction finding, narrow code-only or run-only exploration, passive repo analysis, verified novelty claims, or implicit experimentation.
-category: "Data, ML & Research"
 ---
 
 # ai-research-explore
@@ -123,9 +122,3 @@ schema and artifact expectations.
   evaluation, baseline, ablation, metric, checkpoint, or dataset details matter.
 - Use `scripts/orchestrate_explore.py` and `scripts/write_outputs.py` for the
   existing deterministic artifact workflow.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-research-explore** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo lllllllama.
-- Consulta a padrões canônicos de implementação e boas práticas.

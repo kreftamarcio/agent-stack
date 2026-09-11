@@ -4,17 +4,17 @@ description: "When the user wants to establish or update their developer audienc
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1583
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-audience-context/SKILL.md"
+score: 17.21
+rank: 4106
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-audience-context/SKILL.md"
 license: "MIT"
 ---
 
 # developer-audience-context
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/developer-audience-context/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1583 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/developer-audience-context/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4106 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ When the user wants to establish or update their developer audience context. Als
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/developer-audience-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-audience-context/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **developer-audience-context** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/developer-audience-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-audience-context/SKILL.md)

@@ -4,17 +4,17 @@ description: "Design and build interactive playgrounds that let developers exper
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.21
-rank: 1781
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-sandbox/SKILL.md"
+score: 16.21
+rank: 4540
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-sandbox/SKILL.md"
 license: "MIT"
 ---
 
 # developer-sandbox
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/developer-sandbox/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1781 | **Score:** 56.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/developer-sandbox/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4540 | **Score:** 16.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Design and build interactive playgrounds that let developers experience your pro
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/developer-sandbox/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-sandbox/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **developer-sandbox** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/developer-sandbox/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-sandbox/SKILL.md)

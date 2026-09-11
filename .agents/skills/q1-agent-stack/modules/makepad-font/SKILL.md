@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad font and text rendering. Triggers on:\nm
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2661
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-font/SKILL.md"
+score: 14.21
+rank: 6313
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-font/SKILL.md"
 ---
 
 # makepad-font
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-font/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2661 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-font/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6313 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ makepad 字体, makepad 文字, makepad 排版, makepad 字形
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-font/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-font/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-font/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-font/SKILL.md)

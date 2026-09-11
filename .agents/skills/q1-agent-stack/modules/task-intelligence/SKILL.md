@@ -4,16 +4,16 @@ description: "Protocolo de Intelig\u00eancia Pr\u00e9-Tarefa \u2014 ativa TODOS 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1706
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/task-intelligence/SKILL.md"
+score: 17.21
+rank: 4373
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/task-intelligence/SKILL.md"
 ---
 
 # task-intelligence
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/task-intelligence/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1706 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/task-intelligence/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4373 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Protocolo de Inteligência Pré-Tarefa — ativa TODOS os agentes relevantes do 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/task-intelligence/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/task-intelligence/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **task-intelligence** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/task-intelligence/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/task-intelligence/SKILL.md)

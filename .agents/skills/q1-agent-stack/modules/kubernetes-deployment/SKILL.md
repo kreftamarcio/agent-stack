@@ -4,16 +4,16 @@ description: "Kubernetes deployment workflow for container orchestration, Helm c
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.36
-rank: 3307
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/kubernetes-deployment/SKILL.md"
+score: 13.36
+rank: 7626
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kubernetes-deployment/SKILL.md"
 ---
 
 # kubernetes-deployment
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/kubernetes-deployment/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3307 | **Score:** 53.36/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/kubernetes-deployment/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7626 | **Score:** 13.36/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Kubernetes deployment workflow for container orchestration, Helm charts, service
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/kubernetes-deployment/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/kubernetes-deployment/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kubernetes-deployment** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/kubernetes-deployment/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kubernetes-deployment/SKILL.md)

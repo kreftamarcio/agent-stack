@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-drive
-category: "Documents & Office"
 ---
 
 # Find Largest Files in Drive
@@ -24,9 +23,3 @@ Identify large Google Drive files consuming storage quota.
 
 1. List files sorted by size: `gws drive files list --params '{"orderBy": "quotaBytesUsed desc", "pageSize": 20, "fields": "files(id,name,size,mimeType,owners)"}' --format table`
 2. Review the output and identify files to archive or move
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-find-large-files** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

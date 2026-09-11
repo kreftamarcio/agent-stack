@@ -4,16 +4,16 @@ description: "Postgres performance optimization and best practices from Supabase
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.48
-rank: 3500
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postgres-best-practices/SKILL.md"
+score: 12.48
+rank: 8037
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/postgres-best-practices/SKILL.md"
 ---
 
 # postgres-best-practices
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/postgres-best-practices/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3500 | **Score:** 52.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-analytics/skills/postgres-best-practices/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8037 | **Score:** 12.48/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Postgres performance optimization and best practices from Supabase. Use this ski
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 37 (101711 bytes)
+- **Files in Skill Hierarchy:** 37 (101737 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/postgres-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postgres-best-practices/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **postgres-best-practices** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-analytics/skills/postgres-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/postgres-best-practices/SKILL.md)

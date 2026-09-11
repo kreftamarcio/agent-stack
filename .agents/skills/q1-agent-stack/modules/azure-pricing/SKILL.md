@@ -5,7 +5,6 @@ compatibility: Requires internet access to prices.azure.com and learn.microsoft.
 metadata:
   author: anthonychu
   version: "1.2"
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Pricing Skill

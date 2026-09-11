@@ -4,17 +4,17 @@ description: "Guide agent-driven parameter optimization for configurable systems
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.73
-rank: 3225
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/optim-agent/SKILL.md"
+score: 13.73
+rank: 7490
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/optim-agent/SKILL.md"
 license: "MIT"
 ---
 
 # optim-agent
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/optim-agent/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3225 | **Score:** 53.73/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/optim-agent/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7490 | **Score:** 13.73/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Guide agent-driven parameter optimization for configurable systems with measurab
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/optim-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/optim-agent/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **optim-agent** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/optim-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/optim-agent/SKILL.md)

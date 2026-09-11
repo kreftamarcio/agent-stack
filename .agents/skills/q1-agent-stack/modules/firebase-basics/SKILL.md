@@ -4,7 +4,6 @@ description: >-
   Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`), CLI login (including --no-localhost), project creation, project selection (`firebase use`), and app config file downloads (`google-services.json`, `GoogleService-Info.plist`). Use ONLY for CLI login, project creation/switching, or downloading app config files. Don't use for Firebase Hosting deploy, Firestore, Auth, App Hosting, Data Connect, Crashlytics, or Remote Config.
 metadata:
   category: CloudInfrastructureAndServices
-category: "Coding, DevOps & Infra"
 ---
 
 # Prerequisites
@@ -147,9 +146,3 @@ Adhere to these principles:
   ```bash
   npx skills add genkit-ai/skills
   ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-basics** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

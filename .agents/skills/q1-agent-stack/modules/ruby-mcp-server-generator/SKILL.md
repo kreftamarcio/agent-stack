@@ -1,7 +1,6 @@
 ---
 name: ruby-mcp-server-generator
 description: 'Generate a complete Model Context Protocol server project in Ruby using the official MCP Ruby SDK gem.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Ruby MCP Server Generator
@@ -659,9 +658,3 @@ MIT
 8. **Follow Ruby conventions** (snake_case, modules, frozen_string_literal)
 9. **Add proper error handling** with is_error flag
 10. **Provide both stdio and HTTP** usage examples
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ruby-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

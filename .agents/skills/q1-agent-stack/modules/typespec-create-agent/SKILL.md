@@ -1,7 +1,6 @@
 ---
 name: typespec-create-agent
 description: 'Generate a complete TypeSpec declarative agent with instructions, capabilities, and conversation starters for Microsoft 365 Copilot'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Create TypeSpec Declarative Agent
@@ -90,9 +89,3 @@ Ask the user:
 4. What are typical user interactions?
 
 Then generate the complete TypeSpec agent definition.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typespec-create-agent** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

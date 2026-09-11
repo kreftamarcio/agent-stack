@@ -8,7 +8,6 @@ description: >
   ⚠️ 需要多模态主模型支持（如 glm-5v-turbo），主模型需能读取图片。
 openclaw:
   emoji: "🔮"
-category: "Coding, DevOps & Infra"
 ---
 
 # stock-analyst v3.2
@@ -423,9 +422,3 @@ open {output_dir}/report.pdf
 12. **HTML 由 md2html 生成** — 不要手写 HTML（会被安全策略拦截长命令）
 13. **report.md 是核心产物** — HTML 和 PDF 都从它派生
 14. **执行顺序：report.md → HTML → 回复用户 → 打开浏览器** — report.md 和 HTML 先完成，浏览器打开不能漏
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **glmv-stock-analyst** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Z.ai (GLM)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

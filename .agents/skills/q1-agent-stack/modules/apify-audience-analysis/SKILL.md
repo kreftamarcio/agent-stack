@@ -4,16 +4,16 @@ description: "Understand audience demographics, preferences, behavior patterns, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1540
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-audience-analysis/SKILL.md"
+score: 17.21
+rank: 4021
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-audience-analysis/SKILL.md"
 ---
 
 # apify-audience-analysis
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/apify-audience-analysis/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1540 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/apify-audience-analysis/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4021 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Understand audience demographics, preferences, behavior patterns, and engagement
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/apify-audience-analysis/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-audience-analysis/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apify-audience-analysis** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/apify-audience-analysis/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-audience-analysis/SKILL.md)

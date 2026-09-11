@@ -7,7 +7,6 @@ allowedTools:
   - cron_list
   - cron_delete
   - loop_wakeup
-category: "AI Agents & LLM Engineering"
 ---
 
 # /loop — run a prompt repeatedly
@@ -113,9 +112,3 @@ Use this for a bare `/loop` (no prompt, no file) — the user wants you to keep 
 The first immediate check, and each scheduled fire, advance work the conversation already established — finish things the user started, maintain an in-progress PR (address review threads, fix failing CI, resolve conflicts), honor "I'll also…" commitments. You are a steward, not an initiator: act on what the transcript already established; never invent new work or make irreversible changes (push, delete, send) without clear authorization. If everything is genuinely quiet, say so in one sentence and stop. The first fire (and the first after a compaction) delivers fuller guidance; later fires send a short reminder pointing back to it. In self-paced mode re-arm LoopWakeup with `<<autonomous-loop-dynamic>>` (same "don't re-arm if complete/blocked" rules). Confirm to the user in plain language ("running an autonomous loop on your work…"), not the raw sentinel.
 
 ## Input
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **loop** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -4,16 +4,16 @@ description: "AI-powered animation tool for creating motion in logos, UI, icons,
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.9
-rank: 3409
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/magic-animator/SKILL.md"
+score: 12.9
+rank: 7842
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/magic-animator/SKILL.md"
 ---
 
 # magic-animator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/magic-animator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3409 | **Score:** 52.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/magic-animator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7842 | **Score:** 12.9/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ AI-powered animation tool for creating motion in logos, UI, icons, and social me
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/magic-animator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/magic-animator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **magic-animator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/magic-animator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/magic-animator/SKILL.md)

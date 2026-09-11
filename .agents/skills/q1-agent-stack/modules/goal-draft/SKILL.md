@@ -7,7 +7,6 @@ allowedTools:
   - read_file
   - glob
   - grep_search
-category: "Coding, DevOps & Infra"
 ---
 
 # /goal-draft — write a Goal the verifier can judge
@@ -122,9 +121,3 @@ Then hand off, and nothing else:
 3. One sentence explaining that the draft has not been applied and the user must run the command to apply it; include any `[ASSUMPTION]` items. Do not promise a dialog in Web Shell or other ACP sessions.
 
 Do not run /goal yourself. Do not begin the task. Stop and wait for the user.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **goal-draft** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

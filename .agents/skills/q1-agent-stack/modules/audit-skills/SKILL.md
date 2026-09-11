@@ -31,9 +31,3 @@ Expert security auditor for AI Skills and Bundles. Performs non-intrusive static
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/audit-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/audit-skills/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **audit-skills** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

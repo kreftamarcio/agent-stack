@@ -4,17 +4,17 @@ description: "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managi
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2569
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-cli/SKILL.md"
+score: 14.21
+rank: 6110
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-cli/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-cli
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-cli/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2569 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-cli/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6110 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, dat
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-cli/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-cli** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-cli/SKILL.md)

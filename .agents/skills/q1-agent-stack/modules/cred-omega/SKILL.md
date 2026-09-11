@@ -4,16 +4,16 @@ description: "CISO operacional enterprise para gestao total de credenciais e seg
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.94
-rank: 1982
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cred-omega/SKILL.md"
+score: 14.94
+rank: 4895
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cred-omega/SKILL.md"
 ---
 
 # cred-omega
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cred-omega/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1982 | **Score:** 54.94/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cred-omega/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4895 | **Score:** 14.94/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ CISO operacional enterprise para gestao total de credenciais e segredos.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cred-omega/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cred-omega/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cred-omega** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cred-omega/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cred-omega/SKILL.md)

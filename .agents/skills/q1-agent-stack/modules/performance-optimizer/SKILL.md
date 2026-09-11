@@ -4,16 +4,16 @@ description: "Identifies and fixes performance bottlenecks in code, databases, a
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2774
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/performance-optimizer/SKILL.md"
+score: 14.21
+rank: 6553
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/performance-optimizer/SKILL.md"
 ---
 
 # performance-optimizer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/performance-optimizer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2774 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/performance-optimizer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6553 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Identifies and fixes performance bottlenecks in code, databases, and APIs. Measu
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/performance-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/performance-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **performance-optimizer** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/performance-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/performance-optimizer/SKILL.md)

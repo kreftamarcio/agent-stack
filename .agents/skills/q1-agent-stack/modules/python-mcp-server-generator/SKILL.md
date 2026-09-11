@@ -1,7 +1,6 @@
 ---
 name: python-mcp-server-generator
 description: 'Generate a complete MCP server project in Python with tools, resources, and proper configuration'
-category: "Coding, DevOps & Infra"
 ---
 
 # Generate Python MCP Server
@@ -104,9 +103,3 @@ Create a complete Model Context Protocol (MCP) server in Python with the followi
 - Test tools independently before LLM integration
 
 Generate a complete, production-ready MCP server with type safety, proper error handling, and comprehensive documentation.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **python-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

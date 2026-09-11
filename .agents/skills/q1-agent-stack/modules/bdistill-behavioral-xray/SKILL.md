@@ -4,16 +4,16 @@ description: "X-ray any AI model's behavioral patterns \u2014 refusal boundaries
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.37
-rank: 3305
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bdistill-behavioral-xray/SKILL.md"
+score: 13.37
+rank: 7622
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray/SKILL.md"
 ---
 
 # bdistill-behavioral-xray
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bdistill-behavioral-xray/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3305 | **Score:** 53.37/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7622 | **Score:** 13.37/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ X-ray any AI model's behavioral patterns — refusal boundaries, hallucination t
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bdistill-behavioral-xray/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bdistill-behavioral-xray/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bdistill-behavioral-xray** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray/SKILL.md)

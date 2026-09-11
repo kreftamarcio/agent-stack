@@ -1,7 +1,6 @@
 ---
 name: conventional-commit
 description: 'Prompt and workflow for generating conventional commit messages using a structured XML format. Guides users to create standardized, descriptive commit messages in line with the Conventional Commits specification, including instructions, examples, and validation.'
-category: "Coding, DevOps & Infra"
 ---
 
 ### Instructions
@@ -71,9 +70,3 @@ git commit -m "type(scope): description"
 	<note>Replace with your constructed message. Include body and footer if needed.</note>
 </final-step>
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **conventional-commit** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

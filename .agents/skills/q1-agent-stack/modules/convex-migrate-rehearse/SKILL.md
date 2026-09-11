@@ -1,7 +1,6 @@
 ---
 name: convex-migrate-rehearse
 description: "Rehearse a live-app schema change + backfill on a snapshot-seeded preview deployment, verify, then promote the proven change to prod with the snapshot as rollback."
-category: "Data, ML & Research"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/migrate-rehearse.json — do not edit by hand. -->
@@ -30,9 +29,3 @@ A schema push on Convex validates every existing document against the new schema
 - Treat the exported snapshot as sensitive real data: delete it locally when finished; never commit it.
 - Backfills go through @convex-dev/migrations (batched, resumable, dry-runnable), not ad-hoc one-shot mutations over a whole table.
 - This is the rehearsal-and-promote flow; for the plain 'explain optional-then-tighten' guidance with no live data, that's migrate.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-migrate-rehearse** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

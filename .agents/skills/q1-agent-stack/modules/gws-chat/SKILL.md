@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws chat --help"
-category: "Security & Compliance"
 ---
 
 # chat (v1)
@@ -73,9 +72,3 @@ gws schema chat.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-chat** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

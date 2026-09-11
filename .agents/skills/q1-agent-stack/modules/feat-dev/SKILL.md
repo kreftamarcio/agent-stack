@@ -4,7 +4,6 @@ description: End-to-end workflow for implementing a non-trivial qwen-code
   feature. Covers requirements investigation, design, E2E test planning,
   baseline dry-run, implementation, verification, self-audit, code review,
   and iteration.
-category: "Evals, Testing & Quality"
 ---
 
 # Feature Development Workflow
@@ -145,9 +144,3 @@ separate PR comment when applicable.
   and re-run the self-audit.
 - Do not loop more than 3 times between Phases 5-7 without asking the user.
 - If the test plan is inaccurate, update it and document why.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **feat-dev** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

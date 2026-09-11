@@ -15,9 +15,8 @@ description: >
   "remove from image", "fill region", "mask-driven edit", "remove
   watermark", "remove object", "patch the photo", "fill the hole",
   or any explicit ask to edit a specific masked region of a still.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Image Inpainting

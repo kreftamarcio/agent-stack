@@ -4,17 +4,17 @@ description: "Use only when the user explicitly names crossframe-critical for a 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1496
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-critical/SKILL.md"
+score: 18.21
+rank: 3937
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-critical/SKILL.md"
 license: "MIT"
 ---
 
 # crossframe-critical
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/crossframe-critical/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1496 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/crossframe-critical/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3937 | **Score:** 18.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Use only when the user explicitly names crossframe-critical for a Chinese struct
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/crossframe-critical/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-critical/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **crossframe-critical** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/crossframe-critical/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-critical/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: what-context-needed
 description: 'Ask Copilot what files it needs to see before answering a question'
-category: "Documents & Office"
 ---
 
 # What Context Do You Need?
@@ -38,9 +37,3 @@ Before answering my question, tell me what files you need to see.
 ```
 
 After I provide these files, I'll ask my question again.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **what-context-needed** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

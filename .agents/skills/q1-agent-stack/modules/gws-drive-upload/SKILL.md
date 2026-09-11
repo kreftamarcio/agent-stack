@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws drive +upload --help"
-category: "Security & Compliance"
 ---
 
 # drive +upload
@@ -52,9 +51,3 @@ gws drive +upload ./data.csv --name 'Sales Data.csv'
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-drive](../gws-drive/SKILL.md) — All manage files, folders, and shared drives commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-drive-upload** (integration).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -1,7 +1,6 @@
 ---
 name: animate-expo
 description: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.
-category: "Design, Frontend & Creative"
 ---
 
 # Building Animations in Expo
@@ -254,9 +253,3 @@ The code is the deliverable. Don't pad it into a report.
 ## Tone
 
 Opinionated and brief. When the honest answer is "this shouldn't animate," or "this needs a real device before I can tell you if it's right," give it.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **animate-expo** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (emilkowalski).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

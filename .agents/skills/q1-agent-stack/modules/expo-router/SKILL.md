@@ -3,7 +3,6 @@ name: expo-router
 description: Framework (OSS). Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.
 version: 1.0.1
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # Expo Router Navigation
@@ -237,9 +236,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-router" 
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-router** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

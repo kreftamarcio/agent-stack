@@ -1,24 +1,13 @@
 ---
 name: "create-prompt"
 description: "Create a reusable prompt file (.prompt.md) for a common task."
-category: "Documents, Automation & Office"
-score: 9.9
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/microsoft/vscode"
+trust_score: 9.9
+benchmark_score: 100
+matched_queries: ["prompt"]
 ---
 
-# create-prompt
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # create-prompt
 
 ## Descrição

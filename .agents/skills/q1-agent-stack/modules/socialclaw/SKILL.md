@@ -32,9 +32,3 @@ Agent-first social media publishing skill — schedule and publish posts across 
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/socialclaw/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/socialclaw/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **socialclaw** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

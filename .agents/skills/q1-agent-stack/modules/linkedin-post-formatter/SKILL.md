@@ -1,7 +1,6 @@
 ---
 name: linkedin-post-formatter
 description: 'Format and draft compelling LinkedIn posts using Unicode bold/italic styling, visual separators, structured sections, and engagement-optimized patterns. USE FOR: draft LinkedIn post, format text for LinkedIn, create social media post, write thought leadership post, convert content to LinkedIn format, LinkedIn carousel text, Unicode bold italic formatting.'
-category: "Coding, DevOps & Infra"
 ---
 
 # LinkedIn Post Formatter
@@ -170,9 +169,3 @@ Use these characters to create visual structure:
 6. Write a compelling hook for the opening.
 7. Add a CTA and hashtags at the end.
 8. Verify the post is copy-paste ready for LinkedIn.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **linkedin-post-formatter** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

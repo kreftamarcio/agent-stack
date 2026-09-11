@@ -1,21 +1,34 @@
 ---
-name: resolving-merge-conflicts
+name: "resolving-merge-conflicts"
 description: "Use when you need to resolve an in-progress git merge/rebase conflict."
 category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 12.27
+rank: 8128
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/resolving-merge-conflicts/SKILL.md"
+license: "MIT"
 ---
 
-1. **See the current state** of the merge/rebase. Check git history, and the conflicting files.
+# resolving-merge-conflicts
 
-2. **Find the primary sources** for each conflict. Understand deeply why each change was made, and what the original intent was. Read the commit messages, check the PRs, check original issues/tickets.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/resolving-merge-conflicts/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8128 | **Score:** 12.27/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
 
-3. **Resolve each hunk.** Preserve both intents where possible. Where incompatible, pick the one matching the merge's stated goal and note the trade-off. Do **not** invent new behaviour. Always resolve; never `--abort`.
+## Description
+Use when you need to resolve an in-progress git merge/rebase conflict.
 
-4. Discover the project's **automated checks** and run them, typically typecheck, then tests, then format. Fix anything the merge broke.
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1809 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-5. **Finish the merge/rebase.** Stage everything and commit. If rebasing, continue the rebase process until all commits are rebased.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **resolving-merge-conflicts** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/resolving-merge-conflicts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/resolving-merge-conflicts/SKILL.md)

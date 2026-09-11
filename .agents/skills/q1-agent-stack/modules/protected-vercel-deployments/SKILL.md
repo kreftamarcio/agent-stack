@@ -1,8 +1,7 @@
 ---
 name: protected-vercel-deployments
 description: Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection with agent-browser. Use when a preview or production URL redirects to a Vercel login page, returns a protection 401 or 403, or needs short-lived Trusted Sources OIDC authentication instead of a static bypass secret or public exception.
-allowed-tools: "Bash(agent-browser:*), Bash(npx agent-browser:*), Bash(vc:*), Bash(vercel:*)"
-category: "Coding, DevOps & Infra"
+allowed-tools: Bash(agent-browser:*), Bash(npx agent-browser:*), Bash(vc:*), Bash(vercel:*)
 ---
 
 # Protected Vercel deployments
@@ -109,9 +108,3 @@ The cookie directive creates a reusable `_vercel_jwt` cookie. Treat saved browse
 - `vercel curl` is useful for HTTP requests, but it cannot render and interact with a page.
 - Deployment Protection Exceptions make the domain public. Do not use them merely to unblock an agent.
 - Do not expose OIDC tokens, bypass secrets, authenticated URLs, or saved state in logs, screenshots, source files, or user-facing output.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **protected-vercel-deployments** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Vercel).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

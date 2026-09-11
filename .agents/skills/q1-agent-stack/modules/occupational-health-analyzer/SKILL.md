@@ -4,17 +4,17 @@ description: "\u5206\u6790\u804c\u4e1a\u5065\u5eb7\u6570\u636e\u3001\u8bc6\u522b
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2742
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/occupational-health-analyzer/SKILL.md"
+score: 14.21
+rank: 6481
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/occupational-health-analyzer/SKILL.md"
 allowed_tools: "Read, Grep, Glob, Write, Edit"
 ---
 
 # occupational-health-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/occupational-health-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2742 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/occupational-health-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6481 | **Score:** 14.21/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ allowed_tools: "Read, Grep, Glob, Write, Edit"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/occupational-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/occupational-health-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **occupational-health-analyzer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/occupational-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/occupational-health-analyzer/SKILL.md)

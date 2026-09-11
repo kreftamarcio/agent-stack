@@ -4,16 +4,16 @@ description: "Automate Zendesk tasks via Rube MCP (Composio): tickets, users, or
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3094
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/zendesk-automation/SKILL.md"
+score: 14.21
+rank: 7232
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-revops-crm-automation/skills/zendesk-automation/SKILL.md"
 ---
 
 # zendesk-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/zendesk-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3094 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-revops-crm-automation/skills/zendesk-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7232 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, r
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (8535 bytes)
+- **Files in Skill Hierarchy:** 1 (8563 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/zendesk-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/zendesk-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **zendesk-automation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-revops-crm-automation/skills/zendesk-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-revops-crm-automation/skills/zendesk-automation/SKILL.md)

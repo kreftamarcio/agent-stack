@@ -4,17 +4,17 @@ description: "Reviews UI/frontend code and tells you exactly why it \"looks AI-g
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2972
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/styleseed-design-review/SKILL.md"
+score: 14.21
+rank: 6982
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/styleseed-design-review/SKILL.md"
 license: "MIT"
 ---
 
 # styleseed-design-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/styleseed-design-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2972 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/styleseed-design-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6982 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — t
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/styleseed-design-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/styleseed-design-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **styleseed-design-review** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/styleseed-design-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/styleseed-design-review/SKILL.md)

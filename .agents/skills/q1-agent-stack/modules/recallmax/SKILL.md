@@ -4,16 +4,16 @@ description: "FREE \u2014 God-tier long-context memory for AI agents. Injects 50
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.11
-rank: 3357
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/recallmax/SKILL.md"
+score: 13.11
+rank: 7739
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/recallmax/SKILL.md"
 ---
 
 # recallmax
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/recallmax/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3357 | **Score:** 53.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/recallmax/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7739 | **Score:** 13.11/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ FREE — God-tier long-context memory for AI agents. Injects 500K-1M clean token
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/recallmax/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/recallmax/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recallmax** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/recallmax/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/recallmax/SKILL.md)

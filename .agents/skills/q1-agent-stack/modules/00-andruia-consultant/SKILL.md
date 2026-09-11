@@ -4,16 +4,16 @@ description: "Arquitecto de Soluciones Principal y Consultor Tecnol\u00f3gico de
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.31
-rank: 3319
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/00-andruia-consultant/SKILL.md"
+score: 13.31
+rank: 7653
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/00-andruia-consultant/SKILL.md"
 ---
 
 # 00-andruia-consultant
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/00-andruia-consultant/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3319 | **Score:** 53.31/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/00-andruia-consultant/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7653 | **Score:** 13.31/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Arquitecto de Soluciones Principal y Consultor Tecnológico de Andru.ia. Diagnos
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/00-andruia-consultant/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/00-andruia-consultant/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **00-andruia-consultant** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/00-andruia-consultant/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/00-andruia-consultant/SKILL.md)

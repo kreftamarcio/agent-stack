@@ -4,17 +4,17 @@ description: "Locate the root cause of a CONFIRMED failure via backward-then-for
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.86
-rank: 3191
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logic-locate/SKILL.md"
+score: 13.86
+rank: 7425
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logic-locate/SKILL.md"
 license: "MIT"
 ---
 
 # logic-locate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/logic-locate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3191 | **Score:** 53.86/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/logic-locate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7425 | **Score:** 13.86/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Locate the root cause of a CONFIRMED failure via backward-then-forward semi-form
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/logic-locate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logic-locate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **logic-locate** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/logic-locate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logic-locate/SKILL.md)

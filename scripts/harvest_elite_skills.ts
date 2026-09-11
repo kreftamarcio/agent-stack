@@ -26,7 +26,7 @@ const TARGET_REPOS: TargetRepo[] = [
   { repo: "Shubhamsaboo/awesome-llm-apps", branch: "main", prefix: "" },
 ];
 
-const GITHUB_TOKEN = process.env.GITHUB_TOKEN || "***REMOVED***";
+const GITHUB_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
 
 async function fetchRepoTree(repo: string, branch: string): Promise<string[]> {
   const url = `https://api.github.com/repos/${repo}/git/trees/${branch}?recursive=1`;

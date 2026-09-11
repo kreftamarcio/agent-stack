@@ -1,7 +1,6 @@
 ---
 name: browser-use
 description: Control browser pages using the Playwright MCP server. Use when the user asks to open, inspect, navigate, click, type, test, or automate websites, localhost web apps, browser tabs, forms, and web UI.
-category: "Coding, DevOps & Infra"
 ---
 
 # Browser Use
@@ -30,9 +29,3 @@ If the Playwright MCP tools are not available in the current tool list, stop and
 ## Safety
 
 Ask for confirmation before destructive, privacy-sensitive, or externally visible actions, including deleting data, sending messages, submitting forms, making purchases, changing security settings, or entering credentials.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **browser-use** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Alibaba (Qwen)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

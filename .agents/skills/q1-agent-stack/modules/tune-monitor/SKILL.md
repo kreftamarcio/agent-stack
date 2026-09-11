@@ -4,17 +4,17 @@ description: "Analyze a Monte Carlo monitor and recommend config changes to redu
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3024
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tune-monitor/SKILL.md"
+score: 14.21
+rank: 7094
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tune-monitor/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # tune-monitor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tune-monitor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3024 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tune-monitor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7094 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tune-monitor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tune-monitor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tune-monitor** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tune-monitor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tune-monitor/SKILL.md)

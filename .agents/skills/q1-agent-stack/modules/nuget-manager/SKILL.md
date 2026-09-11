@@ -1,7 +1,6 @@
 ---
 name: nuget-manager
 description: 'Manage NuGet packages in .NET projects/solutions. Use this skill when adding, removing, or updating NuGet package versions. It enforces using `dotnet` CLI for package management and provides strict procedures for direct file edits only when updating versions.'
-category: "Coding, DevOps & Infra"
 ---
 
 # NuGet Manager
@@ -67,9 +66,3 @@ When updating a version, follow these steps:
 2. Find where it's defined (e.g., `Directory.Packages.props`).
 3. Edit the file to update the version.
 4. Run `dotnet restore`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nuget-manager** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

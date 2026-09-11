@@ -4,17 +4,17 @@ description: "Route n8n MCP workflow design, editing, validation, testing, deplo
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3051
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/using-n8n-mcp-skills/SKILL.md"
+score: 14.21
+rank: 7146
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/using-n8n-mcp-skills/SKILL.md"
 license: "MIT"
 ---
 
 # using-n8n-mcp-skills
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/using-n8n-mcp-skills/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3051 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/using-n8n-mcp-skills/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7146 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Route n8n MCP workflow design, editing, validation, testing, deployment, credent
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/using-n8n-mcp-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/using-n8n-mcp-skills/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **using-n8n-mcp-skills** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/using-n8n-mcp-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/using-n8n-mcp-skills/SKILL.md)

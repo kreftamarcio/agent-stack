@@ -1,7 +1,6 @@
 ---
 name: convex-domains
 description: "Point a domain you already own at your Convex app (DNS records, custom-domain attach, auth-origin rebind)."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/domains.json — do not edit by hand. -->
@@ -25,9 +24,3 @@ Walk the user's own registrar through pointing their domain at the Convex app: i
 - DNS changes on a live domain are user-visible: show the exact commands and confirm before running them; verify afterwards with dig.
 - Always include the TXT verification record, not just the CNAME.
 - Rebinding the domain changes the auth origin — re-publish after, or sign-in breaks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-domains** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

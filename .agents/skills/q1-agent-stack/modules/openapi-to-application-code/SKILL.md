@@ -1,7 +1,6 @@
 ---
 name: openapi-to-application-code
 description: 'Generate a complete, production-ready application from an OpenAPI specification'
-category: "Evals, Testing & Quality"
 ---
 
 # Generate Application from OpenAPI Spec
@@ -111,9 +110,3 @@ After generation:
 - Do you need integration tests or just unit tests?
 - Any specific database technology preferences?
 - Should the API include pagination, filtering, and sorting examples?
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **openapi-to-application-code** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Specialized skill for building production-ready serverless applica
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.07
-rank: 1950
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aws-serverless/SKILL.md"
+score: 15.07
+rank: 4829
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-devops-cloud/skills/aws-serverless/SKILL.md"
 ---
 
 # aws-serverless
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/aws-serverless/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1950 | **Score:** 55.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-devops-cloud/skills/aws-serverless/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4829 | **Score:** 15.07/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Specialized skill for building production-ready serverless applications on AWS. 
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (33081 bytes)
+- **Files in Skill Hierarchy:** 2 (33107 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/aws-serverless/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aws-serverless/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-serverless** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-devops-cloud/skills/aws-serverless/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-devops-cloud/skills/aws-serverless/SKILL.md)

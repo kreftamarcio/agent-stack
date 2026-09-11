@@ -1,7 +1,6 @@
 ---
 name: tiny-stepping
 description: Incremental development workflow that makes the smallest meaningful change per step and pauses for feedback, so the direction gets validated early before continuing. Use for careful, iterative implementation with continuous validation.
-category: "Coding, DevOps & Infra"
 ---
 
 # Tiny Stepping
@@ -29,9 +28,3 @@ Drive implementation in the smallest possible meaningful increments, pausing for
 - Prefer compiling/working state after each step
 - Don't anticipate future steps — wait for feedback first
 - If a step feels too big, split it further
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tiny-stepping** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

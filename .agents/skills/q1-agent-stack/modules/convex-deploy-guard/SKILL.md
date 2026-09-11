@@ -1,7 +1,6 @@
 ---
 name: convex-deploy-guard
 description: "Classify + announce the target Convex deployment before any deployment-affecting command; fresh explicit consent for prod actions; session read-only mode."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/deploy-guard.json — do not edit by hand. -->
@@ -28,9 +27,3 @@ Deployments are not interchangeable, and most incidents start with a command aim
 - Read-only mode, once requested, is absolute for the session — including 'harmless' mutations.
 - A deploy that seemed to do nothing means the WRONG deployment changed — diagnose the target, don't re-run.
 - This guard composes: ship, env, migrate, and seed run it as their step 0; it is not itself a deploy tool.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-deploy-guard** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

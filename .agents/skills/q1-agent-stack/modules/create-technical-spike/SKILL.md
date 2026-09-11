@@ -1,7 +1,6 @@
 ---
 name: create-technical-spike
 description: 'Create time-boxed technical spike documents for researching and resolving critical development decisions before implementation.'
-category: "Documents & Office"
 ---
 
 # Create Technical Spike Document
@@ -229,9 +228,3 @@ Use descriptive, kebab-case names that indicate the category and specific unknow
 - **vscodeAPI:** Test VS Code extension capabilities and limitations
 
 Focus on time-boxed research that resolves critical technical decisions and unblocks development progress.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-technical-spike** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

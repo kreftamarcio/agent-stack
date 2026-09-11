@@ -1,7 +1,6 @@
 ---
 name: aspnet-minimal-api-openapi
 description: 'Create ASP.NET Minimal API endpoints with proper OpenAPI documentation'
-category: "Coding, DevOps & Infra"
 ---
 
 # ASP.NET Minimal API with OpenAPI
@@ -40,9 +39,3 @@ Your goal is to help me create well-structured ASP.NET Minimal API endpoints wit
 - Set proper content types for requests and responses
 - Use document transformers to add elements like servers, tags, and security schemes
 - Use schema transformers to apply customizations to OpenAPI schemas
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aspnet-minimal-api-openapi** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

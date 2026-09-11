@@ -4,16 +4,16 @@ description: "-Speed read Claude's responses at 600+ WPM using RSVP with Spritz-
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 51.99
-rank: 3601
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-speed-reader/SKILL.md"
+score: 11.99
+rank: 8257
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/claude-speed-reader/SKILL.md"
 ---
 
 # claude-speed-reader
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/claude-speed-reader/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3601 | **Score:** 51.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/claude-speed-reader/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8257 | **Score:** 11.99/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/claude-speed-reader/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-speed-reader/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-speed-reader** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/claude-speed-reader/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/claude-speed-reader/SKILL.md)

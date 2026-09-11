@@ -1,7 +1,6 @@
 ---
 name: review-agent
 description: Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Review Agent
@@ -56,9 +55,3 @@ Use these priorities:
 If there are no qualifying findings, say `No findings.` Do not invent a finding to fill the result.
 After the findings, add a brief overall assessment and mention any material test gaps or residual
 risks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **review-agent** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

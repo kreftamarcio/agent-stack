@@ -4,17 +4,17 @@ description: "Authorized source-code security review and SAST workflows: Semgrep
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.22
-rank: 1913
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-audit/SKILL.md"
+score: 15.22
+rank: 4755
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-audit/SKILL.md"
 license: "MIT"
 ---
 
 # code-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/code-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1913 | **Score:** 55.22/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/code-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4755 | **Score:** 15.22/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized source-code security review and SAST workflows: Semgrep and CodeQL pa
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/code-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **code-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/code-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-audit/SKILL.md)

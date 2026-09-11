@@ -9,7 +9,6 @@ description: >-
   dependency vulnerability scanning in AI coding agents via the GitHub MCP Server, this skill
   references the Advanced Security plugin (`advanced-security@copilot-plugins`). Use this skill
   when an agent needs to scan dependencies for known vulnerabilities before committing.
-category: "Security & Compliance"
 ---
 
 # Dependabot Configuration & Management
@@ -455,9 +454,3 @@ See: [Advanced Security Plugin — Dependency Scanning Skill](https://github.com
 - `references/dependabot-yml-reference.md` — Complete YAML options reference
 - `references/pr-commands.md` — Full PR comment commands reference
 - `references/example-configs.md` — Real-world configuration examples
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dependabot** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

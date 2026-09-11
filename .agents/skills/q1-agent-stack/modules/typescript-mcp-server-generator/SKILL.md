@@ -1,7 +1,6 @@
 ---
 name: typescript-mcp-server-generator
 description: 'Generate a complete MCP server project in TypeScript using the MCP TypeScript SDK v2 (@modelcontextprotocol/server) with tools, resources, and proper configuration'
-category: "Coding, DevOps & Infra"
 ---
 
 # Generate TypeScript MCP Server
@@ -112,9 +111,3 @@ Create a complete Model Context Protocol (MCP) server in TypeScript using the **
 - Resource links for efficient data references
 
 Generate a complete, production-ready MCP server with comprehensive documentation, type safety, and error handling.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typescript-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

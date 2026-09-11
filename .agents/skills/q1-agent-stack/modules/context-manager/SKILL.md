@@ -4,16 +4,16 @@ description: "Elite AI context engineering specialist mastering dynamic context 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2354
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context-manager/SKILL.md"
+score: 14.21
+rank: 5636
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/context-manager/SKILL.md"
 ---
 
 # context-manager
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/context-manager/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2354 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/context-manager/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5636 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Elite AI context engineering specialist mastering dynamic context management, ve
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/context-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context-manager/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **context-manager** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/context-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/context-manager/SKILL.md)

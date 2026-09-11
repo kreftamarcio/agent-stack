@@ -4,16 +4,16 @@ description: "Scaffold, build, sign, and package SwiftPM macOS apps without Xcod
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1505
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/macos-spm-app-packaging/SKILL.md"
+score: 18.21
+rank: 3952
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/macos-spm-app-packaging/SKILL.md"
 ---
 
 # macos-spm-app-packaging
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/macos-spm-app-packaging/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1505 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/macos-spm-app-packaging/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3952 | **Score:** 18.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/macos-spm-app-packaging/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/macos-spm-app-packaging/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **macos-spm-app-packaging** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/macos-spm-app-packaging/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/macos-spm-app-packaging/SKILL.md)

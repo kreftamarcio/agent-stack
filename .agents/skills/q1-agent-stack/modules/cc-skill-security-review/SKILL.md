@@ -4,16 +4,16 @@ description: "This skill ensures all code follows security best practices and id
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1560
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-security-review/SKILL.md"
+score: 17.21
+rank: 4061
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-security-developer/skills/cc-skill-security-review/SKILL.md"
 ---
 
 # cc-skill-security-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cc-skill-security-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1560 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-security-developer/skills/cc-skill-security-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4061 | **Score:** 17.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ This skill ensures all code follows security best practices and identifies poten
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (13294 bytes)
+- **Files in Skill Hierarchy:** 2 (13320 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cc-skill-security-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-security-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cc-skill-security-review** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-security-developer/skills/cc-skill-security-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-security-developer/skills/cc-skill-security-review/SKILL.md)

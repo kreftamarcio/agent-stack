@@ -4,16 +4,16 @@ description: "Main agent orchestrator that coordinates a specialized squad of ag
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2063
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/SKILL.md"
+score: 14.21
+rank: 5041
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/SKILL.md"
 ---
 
 # agent-squad
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-squad/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2063 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-squad/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5041 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Main agent orchestrator that coordinates a specialized squad of agents
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-squad/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-squad** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-squad/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/SKILL.md)

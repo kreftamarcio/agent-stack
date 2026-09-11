@@ -1,3 +1,14 @@
+---
+name: "deploy"
+description: ""
+category: "Coding, DevOps & Infra"
+company: "Microsoft"
+tier: registry
+score: 14.07
+rank: 7322
+url: "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard/deploy/SKILL.md"
+---
+
 # Deploy — IaC Execution & Health Verification
 
 ## Quick Reference

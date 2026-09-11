@@ -4,16 +4,16 @@ description: "Identify and exploit file path traversal (directory traversal) vul
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2482
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/file-path-traversal/SKILL.md"
+score: 14.21
+rank: 5916
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/file-path-traversal/SKILL.md"
 ---
 
 # file-path-traversal
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/file-path-traversal/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2482 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/file-path-traversal/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5916 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Identify and exploit file path traversal (directory traversal) vulnerabilities t
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/file-path-traversal/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/file-path-traversal/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **file-path-traversal** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/file-path-traversal/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/file-path-traversal/SKILL.md)

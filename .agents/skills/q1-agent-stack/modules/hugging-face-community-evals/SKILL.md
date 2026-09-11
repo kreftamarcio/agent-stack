@@ -4,17 +4,17 @@ description: "Run evaluations for Hugging Face Hub models using inspect-ai and l
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1620
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-community-evals/SKILL.md"
+score: 17.21
+rank: 4189
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-community-evals/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-community-evals
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-community-evals/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1620 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-community-evals/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4189 | **Score:** 17.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on lo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-community-evals/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-community-evals/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-community-evals** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-community-evals/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-community-evals/SKILL.md)

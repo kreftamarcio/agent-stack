@@ -7,7 +7,6 @@ allowed-tools:
   - "Write"
   - "Bash"
   - "web_fetch"
-category: "Design, Frontend & Creative"
 ---
 
 # Stitch to React + Vite Dashboard
@@ -86,9 +85,3 @@ src/
 ## Stitch docs note
 
 When following links on [stitch.withgoogle.com/docs](https://stitch.withgoogle.com/docs/), use the full `https://stitch.withgoogle.com/docs/...` URL if relative navigation redirects incorrectly.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react-vite-dashboard** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

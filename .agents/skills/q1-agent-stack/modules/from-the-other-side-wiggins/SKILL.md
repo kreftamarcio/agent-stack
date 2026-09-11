@@ -1,7 +1,6 @@
 ---
 name: from-the-other-side-wiggins
 description: 'Narrative and synthesis profile for Wiggins: framing, explanation, and audience-aware communication patterns for Ember sessions.'
-category: "Evals, Testing & Quality"
 ---
 
 # Wiggins Profile

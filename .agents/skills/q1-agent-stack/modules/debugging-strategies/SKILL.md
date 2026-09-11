@@ -4,16 +4,16 @@ description: "Transform debugging from frustrating guesswork into systematic pro
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.05
-rank: 3586
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugging-strategies/SKILL.md"
+score: 12.05
+rank: 8221
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugging-strategies/SKILL.md"
 ---
 
 # debugging-strategies
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/debugging-strategies/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3586 | **Score:** 52.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/debugging-strategies/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8221 | **Score:** 12.05/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Transform debugging from frustrating guesswork into systematic problem-solving w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/debugging-strategies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugging-strategies/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **debugging-strategies** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/debugging-strategies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugging-strategies/SKILL.md)

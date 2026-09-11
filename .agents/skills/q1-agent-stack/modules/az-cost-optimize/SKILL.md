@@ -1,7 +1,6 @@
 ---
 name: az-cost-optimize
 description: 'Analyze Azure resources used in the app (IaC files and/or resources in a target rg) and optimize costs - creating GitHub issues for identified optimizations.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Cost Optimize
@@ -304,9 +303,3 @@ This workflow analyzes Infrastructure-as-Code (IaC) files and Azure resources to
 - ✅ Priority scoring enables ROI-focused implementation
 - ✅ Architecture diagram accurately represents current state
 - ✅ User confirmation prevents unwanted issue creation
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **az-cost-optimize** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: convex-insights
 description: "Query a running Convex app's logs + health in natural language (official MCP): failures, slow/expensive functions, deploy causality — scoped, evidence-backed, with a dashboard deep link."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-insights.json — do not edit by hand. -->
@@ -31,9 +30,3 @@ The deployment already records what happened; the agent just has to ask well. Th
 - No tool returns a dashboard link — construct it from the deployment name + function when possible for human verification; never answer with a raw log dump.
 - Read-only always: an insights pass runs no mutation and never enables prod mutation flags (deploy-guard discipline).
 - Stay a reader and defer perf/cost fixes to convex-advisor: emit primarily `observability`, route perf/cost as POINTER findings so advisor uniquely owns the perf-fix framing; forward-looking reaction goes to monitor/sentinel.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-insights** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

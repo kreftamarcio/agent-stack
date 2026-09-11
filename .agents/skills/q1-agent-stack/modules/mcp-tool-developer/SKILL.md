@@ -4,16 +4,16 @@ description: "Build Model Context Protocol (MCP) servers and tools from scratch.
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.19
-rank: 3103
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mcp-tool-developer/SKILL.md"
+score: 14.19
+rank: 7252
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-agent-mcp-builder/skills/mcp-tool-developer/SKILL.md"
 ---
 
 # mcp-tool-developer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mcp-tool-developer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3103 | **Score:** 54.19/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-agent-mcp-builder/skills/mcp-tool-developer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7252 | **Score:** 14.19/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MC
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (4867 bytes)
+- **Files in Skill Hierarchy:** 1 (4945 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mcp-tool-developer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mcp-tool-developer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-tool-developer** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-agent-mcp-builder/skills/mcp-tool-developer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-agent-mcp-builder/skills/mcp-tool-developer/SKILL.md)

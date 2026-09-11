@@ -4,17 +4,17 @@ description: "Triage acc's open promises and close them with honest real-world v
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.16
-rank: 3557
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accint-commitments/SKILL.md"
+score: 12.16
+rank: 8154
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/accint-commitments/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # accint-commitments
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/accint-commitments/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3557 | **Score:** 52.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/accint-commitments/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8154 | **Score:** 12.16/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Triage acc's open promises and close them with honest real-world verdicts via ac
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/accint-commitments/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accint-commitments/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **accint-commitments** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/accint-commitments/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/accint-commitments/SKILL.md)

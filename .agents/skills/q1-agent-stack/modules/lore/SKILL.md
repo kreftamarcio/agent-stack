@@ -4,17 +4,17 @@ description: "Markdown project memory for AI agents. Use for decisions, architec
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1449
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lore/SKILL.md"
+score: 20.21
+rank: 3860
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lore/SKILL.md"
 license: "MIT"
 ---
 
 # lore
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/lore/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1449 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/lore/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3860 | **Score:** 20.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Markdown project memory for AI agents. Use for decisions, architecture, conventi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/lore/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lore/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lore** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/lore/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lore/SKILL.md)

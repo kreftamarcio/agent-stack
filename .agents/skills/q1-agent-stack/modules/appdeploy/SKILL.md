@@ -4,16 +4,16 @@ description: "Deploy web apps with backend APIs, database, and file storage. Use
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2105
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/appdeploy/SKILL.md"
+score: 14.21
+rank: 5137
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/appdeploy/SKILL.md"
 ---
 
 # appdeploy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/appdeploy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2105 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/appdeploy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5137 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Deploy web apps with backend APIs, database, and file storage. Use when the user
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/appdeploy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/appdeploy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **appdeploy** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/appdeploy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/appdeploy/SKILL.md)

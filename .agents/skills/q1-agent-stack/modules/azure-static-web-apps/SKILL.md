@@ -1,7 +1,6 @@
 ---
 name: azure-static-web-apps
 description: Helps create, configure, and deploy Azure Static Web Apps using the SWA CLI. Use when deploying static sites to Azure, setting up SWA local development, configuring staticwebapp.config.json, adding Azure Functions APIs to SWA, or setting up GitHub Actions CI/CD for Static Web Apps.
-category: "Coding, DevOps & Infra"
 ---
 
 ## Overview
@@ -314,9 +313,3 @@ swa start --verbose log        # Verbose output
 swa deploy --dry-run           # Preview deployment
 swa --print-config             # Show resolved configuration
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-static-web-apps** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

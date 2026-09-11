@@ -1,9 +1,0 @@
-{
-  "name": "C1-calibracao-claude-opus-5",
-  "slug": "c1-calibracao-claude-opus-5",
-  "origin": "q1eval_skills",
-  "source_file": "C1-calibracao-claude-opus-5.md",
-  "description": "**Quando usar:** você selecionou **Claude (Opus 5)** no seletor do Brain e vai pedir análise, código, revisão ou tarefa agêntica. Invoque po",
-  "size_bytes": 4740,
-  "tier": "eval"
-}

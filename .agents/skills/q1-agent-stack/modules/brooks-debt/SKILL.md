@@ -4,17 +4,17 @@ description: "Tech debt assessment that identifies, classifies, and prioritizes 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.48
-rank: 3495
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-debt/SKILL.md"
+score: 12.48
+rank: 8024
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-debt/SKILL.md"
 license: "MIT"
 ---
 
 # brooks-debt
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brooks-debt/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3495 | **Score:** 52.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brooks-debt/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8024 | **Score:** 12.48/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Tech debt assessment that identifies, classifies, and prioritizes maintainabilit
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brooks-debt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-debt/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brooks-debt** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brooks-debt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-debt/SKILL.md)

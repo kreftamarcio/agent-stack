@@ -1,7 +1,6 @@
 ---
 name: csharp-async
 description: 'Get best practices for C# async programming'
-category: "Coding, DevOps & Infra"
 ---
 
 # C# Async Programming Best Practices
@@ -48,9 +47,3 @@ Your goal is to help me follow best practices for asynchronous programming in C#
 - Consider the task-based asynchronous pattern (TAP) for public APIs
 
 When reviewing my C# code, identify these issues and suggest improvements that follow these best practices.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-async** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

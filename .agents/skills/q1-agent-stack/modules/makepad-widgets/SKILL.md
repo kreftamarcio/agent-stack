@@ -4,16 +4,16 @@ description: "Version: makepad-widgets (dev branch) | Last Updated: 2026-01-19 >
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2664
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-widgets/SKILL.md"
+score: 14.21
+rank: 6321
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-widgets/SKILL.md"
 ---
 
 # makepad-widgets
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-widgets/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2664 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-makepad-builder/skills/makepad-widgets/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6321 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Version: makepad-widgets (dev branch) | Last Updated: 2026-01-19 > > Check for u
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (6773 bytes)
+- **Files in Skill Hierarchy:** 1 (6801 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-widgets/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-widgets/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **makepad-widgets** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-makepad-builder/skills/makepad-widgets/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-widgets/SKILL.md)

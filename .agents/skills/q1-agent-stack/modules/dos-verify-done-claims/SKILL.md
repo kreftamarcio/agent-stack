@@ -32,9 +32,3 @@ Before accepting an agent's 'done / shipped / fixed' claim, verify it against gr
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/dos-verify-done-claims/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dos-verify-done-claims/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dos-verify-done-claims** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

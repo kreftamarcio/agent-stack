@@ -1,7 +1,6 @@
 ---
 name: repo-story-time
 description: 'Generate a comprehensive repository summary and narrative story from commit history'
-category: "Data, ML & Research"
 ---
 
 ## Role
@@ -153,9 +152,3 @@ Where the repository stands today and future implications.
 **DO NOT** output markdown content in the chat. **DO** use the `editFiles` tool to create both files with complete content. The deliverables are the actual files, not chat output.
 
 Remember: Every repository tells a story. Your job is to uncover that story through systematic analysis and present it in a way that both technical and non-technical audiences can appreciate.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **repo-story-time** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

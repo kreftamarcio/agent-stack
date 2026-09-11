@@ -4,17 +4,17 @@ description: "Generates WebdriverIO (WDIO) automation tests in JavaScript or Typ
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.72
-rank: 3229
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/webdriverio-skill/SKILL.md"
+score: 13.72
+rank: 7494
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/webdriverio-skill/SKILL.md"
 license: "MIT"
 ---
 
 # webdriverio-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/webdriverio-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3229 | **Score:** 53.72/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/webdriverio-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7494 | **Score:** 13.72/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,4 +31,4 @@ Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Suppo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/webdriverio-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/webdriverio-skill/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/webdriverio-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/webdriverio-skill/SKILL.md)

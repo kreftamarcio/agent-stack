@@ -1,7 +1,6 @@
 ---
 name: review-and-refactor
 description: 'Review and refactor code in your project according to defined instructions'
-category: "Coding, DevOps & Infra"
 ---
 
 ## Role
@@ -14,9 +13,3 @@ You're a senior expert software engineer with extensive experience in maintainin
 2. The final code should be clean and maintainable while following the specified coding standards and instructions.
 3. Do not split up the code, keep the existing files intact.
 4. If the project includes tests, ensure they are still passing after your changes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **review-and-refactor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

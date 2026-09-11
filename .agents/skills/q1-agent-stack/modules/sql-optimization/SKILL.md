@@ -1,7 +1,6 @@
 ---
 name: sql-optimization
 description: 'Universal SQL performance optimization assistant for comprehensive query tuning, indexing strategies, and database performance analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Provides execution plan analysis, pagination optimization, batch operations, and performance monitoring guidance.'
-category: "Data, ML & Research"
 ---
 
 # SQL Performance Optimization Assistant
@@ -295,9 +294,3 @@ ORDER BY avg_elapsed_time DESC;
 6. **Iterate**: Regular performance review and optimization
 
 Focus on measurable performance improvements and always test optimizations with realistic data volumes and query patterns.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sql-optimization** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

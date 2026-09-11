@@ -4,16 +4,16 @@ description: "You are a code refactoring expert specializing in clean code princ
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.46
-rank: 3502
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-cleanup-refactor-clean/SKILL.md"
+score: 12.46
+rank: 8041
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-cleanup-refactor-clean/SKILL.md"
 ---
 
 # codebase-cleanup-refactor-clean
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/codebase-cleanup-refactor-clean/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3502 | **Score:** 52.46/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/codebase-cleanup-refactor-clean/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8041 | **Score:** 12.46/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are a code refactoring expert specializing in clean code principles, SOLID d
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/codebase-cleanup-refactor-clean/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-cleanup-refactor-clean/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codebase-cleanup-refactor-clean** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/codebase-cleanup-refactor-clean/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-cleanup-refactor-clean/SKILL.md)

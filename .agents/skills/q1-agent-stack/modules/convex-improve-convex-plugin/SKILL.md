@@ -1,7 +1,6 @@
 ---
 name: convex-improve-convex-plugin
 description: "Send this coding session's transcript to the Convex team for an AI post-mortem that improves the quickstart system."
-category: "AI Agents & LLM Engineering"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/improve-convex-plugin.json — do not edit by hand. -->
@@ -23,9 +22,3 @@ Sends the current coding session transcript to the anteater POST /review endpoin
 - REVIEW_NO_TRANSCRIPT means no Claude/Codex .jsonl was found — tell the user.
 - Never paste raw secrets back — the script redacts keys/tokens before upload; keep the summary system-focused.
 - This is a system-improvement loop, not end-user feature feedback.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-improve-convex-plugin** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -14,9 +14,8 @@ description: >
   RunComfy CLI. Triggers on "nano banana", "nano-banana-2", "nano banana 2",
   "google image gen", "gemini image", or any explicit ask to generate
   with this model.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Nano Banana 2 — Pro Pack on RunComfy

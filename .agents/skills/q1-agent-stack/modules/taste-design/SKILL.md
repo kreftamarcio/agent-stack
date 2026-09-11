@@ -5,7 +5,6 @@ allowed-tools:
   - "StitchMCP"
   - "Read"
   - "Write"
-category: "Design, Frontend & Creative"
 ---
 
 # Stitch Design Taste — Semantic Design System Skill
@@ -190,9 +189,3 @@ no generic placeholder names, no broken image links.)
 - Being too vague in atmosphere descriptions
 - Ignoring the anti-pattern list — these are what make the output premium
 - Defaulting to generic "safe" designs instead of enforcing the curated aesthetic
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **taste-design** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

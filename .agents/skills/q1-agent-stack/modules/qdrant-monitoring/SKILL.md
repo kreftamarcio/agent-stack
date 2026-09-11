@@ -5,7 +5,6 @@ allowed-tools:
   - Read
   - Grep
   - Glob
-category: "Coding, DevOps & Infra"
 ---
 
 # Qdrant Monitoring
@@ -23,9 +22,3 @@ Prometheus scraping, health probes, Hybrid Cloud specifics, alerting, and log ce
 ## Debugging with Metrics
 
 Optimizer stuck, memory growth, slow requests. Using metrics to diagnose active production issues. [Debugging with Metrics](debugging/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-monitoring** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

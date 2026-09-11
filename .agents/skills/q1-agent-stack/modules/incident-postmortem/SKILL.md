@@ -1,7 +1,6 @@
 ---
 name: incident-postmortem
 description: 'Use when an outage, production incident, or significant service degradation has occurred and the team needs to write a structured blameless post-mortem. Triggers on phrases like "write a post-mortem", "incident review", "what went wrong", "outage report", "root cause analysis", or "RCA". Covers timeline reconstruction, contributing factor analysis, impact quantification, and action item generation with owners.'
-category: "Documents & Office"
 ---
 
 # Incident Post-Mortem

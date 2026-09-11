@@ -1,7 +1,6 @@
 ---
 name: napkin
 description: 'Visual whiteboard collaboration for Copilot CLI. Creates an interactive whiteboard that opens in your browser — draw, sketch, add sticky notes, then share everything back with Copilot. Copilot sees your drawings and text, and responds with analysis, suggestions, and ideas.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Napkin — Visual Whiteboard for Copilot CLI
@@ -154,9 +153,3 @@ It looks like we haven't started a napkin yet. Want me to open one for you?
 - The HTML template is located at `assets/napkin.html` relative to this SKILL.md file.
 - The walkthrough images `assets/step1-activate.svg`, `assets/step2-whiteboard.svg`, `assets/step3-draw.svg`, `assets/step4-share.svg`, and `assets/step5-response.svg` are documentation illustrations, not runtime inputs.
 - If the noob-mode skill is also active, use its risk indicator format (green/yellow/red) when requesting file or bash permissions.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **napkin** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2632
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/llm-ops/SKILL.md"
+score: 14.21
+rank: 6251
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/llm-ops/SKILL.md"
 ---
 
 # llm-ops
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/llm-ops/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2632 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/llm-ops/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6251 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt enginee
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/llm-ops/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/llm-ops/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **llm-ops** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/llm-ops/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/llm-ops/SKILL.md)

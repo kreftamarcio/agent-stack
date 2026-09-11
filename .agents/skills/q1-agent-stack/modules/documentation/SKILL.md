@@ -4,16 +4,16 @@ description: "Documentation generation workflow covering API docs, architecture 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2436
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/documentation/SKILL.md"
+score: 14.21
+rank: 5816
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/documentation/SKILL.md"
 ---
 
 # documentation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/documentation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2436 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/documentation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5816 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Documentation generation workflow covering API docs, architecture docs, README f
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/documentation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/documentation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **documentation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/documentation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/documentation/SKILL.md)

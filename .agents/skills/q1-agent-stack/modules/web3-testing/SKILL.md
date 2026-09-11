@@ -4,16 +4,16 @@ description: "Master comprehensive testing strategies for smart contracts using 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3071
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web3-testing/SKILL.md"
+score: 14.21
+rank: 7185
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web3-testing/SKILL.md"
 ---
 
 # web3-testing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/web3-testing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3071 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/web3-testing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7185 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Master comprehensive testing strategies for smart contracts using Hardhat, Found
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/web3-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web3-testing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **web3-testing** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/web3-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web3-testing/SKILL.md)

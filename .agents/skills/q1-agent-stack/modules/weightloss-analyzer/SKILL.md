@@ -4,16 +4,16 @@ description: "\u5206\u6790\u51cf\u80a5\u6570\u636e\u3001\u8ba1\u7b97\u4ee3\u8c22
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3073
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weightloss-analyzer/SKILL.md"
+score: 14.21
+rank: 7189
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/weightloss-analyzer/SKILL.md"
 ---
 
 # weightloss-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/weightloss-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3073 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/weightloss-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7189 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weightl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/weightloss-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weightloss-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **weightloss-analyzer** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/weightloss-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/weightloss-analyzer/SKILL.md)

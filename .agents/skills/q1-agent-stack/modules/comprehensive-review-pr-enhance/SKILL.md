@@ -4,16 +4,16 @@ description: "Generate structured PR descriptions from diffs, add review checkli
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.98
-rank: 3390
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/comprehensive-review-pr-enhance/SKILL.md"
+score: 12.98
+rank: 7798
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance/SKILL.md"
 ---
 
 # comprehensive-review-pr-enhance
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/comprehensive-review-pr-enhance/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3390 | **Score:** 52.98/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7798 | **Score:** 12.98/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Generate structured PR descriptions from diffs, add review checklists, risk asse
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/comprehensive-review-pr-enhance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/comprehensive-review-pr-enhance/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **comprehensive-review-pr-enhance** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance/SKILL.md)

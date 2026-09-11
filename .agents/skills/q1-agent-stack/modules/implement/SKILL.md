@@ -1,22 +1,34 @@
 ---
-name: implement
-description: "Implement a piece of work based on a spec or set of tickets."
-disable-model-invocation: true
+name: "implement"
+description: "Implement a piece of work based on a PRD or set of issues."
 category: "Evals, Testing & Quality"
+company: "Community"
+tier: aggregator
+score: 11.91
+rank: 8313
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/implement/SKILL.md"
+license: "MIT"
 ---
 
-Implement the work described by the user in the spec or tickets.
+# implement
 
-Use /tdd where possible, at pre-agreed seams.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/implement/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8313 | **Score:** 11.91/100  
+> **Category:** Evals, Testing & Quality  
+> **AI Engineer Relevance:** `medium`  
 
-Run typechecking regularly, single test files regularly, and the full test suite once at the end.
+## Description
+Implement a piece of work based on a PRD or set of issues.
 
-Once done, use /code-review to review the work.
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1224 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Commit your work to the current branch.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **implement** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/implement/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/implement/SKILL.md)

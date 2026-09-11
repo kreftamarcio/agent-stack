@@ -1,7 +1,6 @@
 ---
 name: convex-reviewer
 description: "Convex code reviewer — security, auth, validators, performance, and pattern checks for code in a convex/ directory. Use to review or audit Convex functions before shipping."
-category: "Security & Compliance"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-reviewer.json — do not edit by hand. -->
@@ -25,9 +24,3 @@ Structured review of Convex code for security, authorization, validators, perfor
 - Flag missing args or returns validators as Important.
 - Flag scheduling to api.* (not internal.*) as Important.
 - Always explain why a change is needed, not just what to change.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-reviewer** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

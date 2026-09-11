@@ -4,16 +4,16 @@ description: "Apple HIG guidance for presentation components including alerts, a
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 57.0
-rank: 1738
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-components-dialogs/SKILL.md"
+score: 17.0
+rank: 4441
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-components-dialogs/SKILL.md"
 ---
 
 # hig-components-dialogs
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hig-components-dialogs/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1738 | **Score:** 57.0/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hig-components-dialogs/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4441 | **Score:** 17.0/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Apple HIG guidance for presentation components including alerts, action sheets, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hig-components-dialogs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-components-dialogs/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hig-components-dialogs** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hig-components-dialogs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-components-dialogs/SKILL.md)

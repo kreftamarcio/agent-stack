@@ -1,7 +1,6 @@
 ---
 name: diagnose
 description: "Perform a systematic diagnostic scan of an AI workflow across 5 quality dimensions — prompt quality, context efficiency, tool health, architecture fitness, and safety — producing a scored report with prioritized remediation actions."
-category: "AI Agents & LLM Engineering"
 ---
 
 # AI Workflow Diagnostics
@@ -105,9 +104,3 @@ Invoke this skill when you want to:
 - Health-check a workflow after significant changes
 
 Provide the workflow description, prompt text, tool list, or agent configuration as context. The more detail you provide, the more precise the findings.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **diagnose** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

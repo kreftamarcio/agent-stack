@@ -1,14 +1,34 @@
 ---
-name: grill-with-docs
-description: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
-disable-model-invocation: true
+name: "grill-with-docs"
+description: "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go."
 category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 11.83
+rank: 8333
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grill-with-docs/SKILL.md"
+license: "MIT"
 ---
 
-Call the Skill tool twice, for "grilling" and "domain-modeling".
+# grill-with-docs
 
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/grill-with-docs/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8333 | **Score:** 11.83/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `low`  
 
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **grill-with-docs** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.
+## Description
+A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1357 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/grill-with-docs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grill-with-docs/SKILL.md)

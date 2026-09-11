@@ -4,16 +4,16 @@ description: "Step-by-step guidance for creating production-ready Kubernetes man
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.14
-rank: 1798
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/k8s-manifest-generator/SKILL.md"
+score: 16.14
+rank: 4550
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/k8s-manifest-generator/SKILL.md"
 ---
 
 # k8s-manifest-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/k8s-manifest-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1798 | **Score:** 56.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/k8s-manifest-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4550 | **Score:** 16.14/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Step-by-step guidance for creating production-ready Kubernetes manifests includi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/k8s-manifest-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/k8s-manifest-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **k8s-manifest-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/k8s-manifest-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/k8s-manifest-generator/SKILL.md)

@@ -4,16 +4,16 @@ description: "Step-by-step guide for migrating Odoo custom modules between versi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.65
-rank: 3252
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-migration-helper/SKILL.md"
+score: 13.65
+rank: 7531
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-migration-helper/SKILL.md"
 ---
 
 # odoo-migration-helper
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-migration-helper/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3252 | **Score:** 53.65/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-migration-helper/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7531 | **Score:** 13.65/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Step-by-step guide for migrating Odoo custom modules between versions (v14→v15
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-migration-helper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-migration-helper/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-migration-helper** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-migration-helper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-migration-helper/SKILL.md)

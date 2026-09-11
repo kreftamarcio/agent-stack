@@ -4,17 +4,17 @@ description: "Register custom Pi Agent model slugs so saved OpenRouter variants 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.81
-rank: 3202
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pi-custom-model/SKILL.md"
+score: 13.81
+rank: 7445
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pi-custom-model/SKILL.md"
 license: "MIT"
 ---
 
 # pi-custom-model
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pi-custom-model/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3202 | **Score:** 53.81/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/pi-custom-model/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7445 | **Score:** 13.81/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Register custom Pi Agent model slugs so saved OpenRouter variants resolve correc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/pi-custom-model/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pi-custom-model/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pi-custom-model** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/pi-custom-model/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pi-custom-model/SKILL.md)

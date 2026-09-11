@@ -4,16 +4,16 @@ description: "Frontend development patterns for React, Next.js, state management
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.83
-rank: 2020
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-frontend-patterns/SKILL.md"
+score: 14.83
+rank: 4972
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cc-skill-frontend-patterns/SKILL.md"
 ---
 
 # cc-skill-frontend-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cc-skill-frontend-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2020 | **Score:** 54.83/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cc-skill-frontend-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4972 | **Score:** 14.83/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Frontend development patterns for React, Next.js, state management, performance 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cc-skill-frontend-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-frontend-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cc-skill-frontend-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cc-skill-frontend-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cc-skill-frontend-patterns/SKILL.md)

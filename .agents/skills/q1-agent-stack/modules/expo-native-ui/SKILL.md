@@ -3,7 +3,6 @@ name: expo-native-ui
 description: Framework (OSS). Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, animations, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill.
 version: 1.1.1
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # Expo Native UI Guidelines
@@ -191,9 +190,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-native-u
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-native-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

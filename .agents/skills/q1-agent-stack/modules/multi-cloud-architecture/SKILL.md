@@ -4,16 +4,16 @@ description: "Decision framework and patterns for architecting applications acro
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2715
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/multi-cloud-architecture/SKILL.md"
+score: 14.21
+rank: 6419
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/multi-cloud-architecture/SKILL.md"
 ---
 
 # multi-cloud-architecture
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/multi-cloud-architecture/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2715 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/multi-cloud-architecture/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6419 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Decision framework and patterns for architecting applications across AWS, Azure,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/multi-cloud-architecture/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/multi-cloud-architecture/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **multi-cloud-architecture** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/multi-cloud-architecture/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/multi-cloud-architecture/SKILL.md)

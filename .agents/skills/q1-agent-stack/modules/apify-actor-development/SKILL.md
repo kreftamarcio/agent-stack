@@ -4,16 +4,16 @@ description: "Important: Before you begin, fill in the generatedBy property in t
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1538
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-actor-development/SKILL.md"
+score: 17.21
+rank: 4017
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-actor-development/SKILL.md"
 ---
 
 # apify-actor-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/apify-actor-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1538 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/apify-actor-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4017 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Important: Before you begin, fill in the generatedBy property in the meta sectio
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/apify-actor-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-actor-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apify-actor-development** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/apify-actor-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-actor-development/SKILL.md)

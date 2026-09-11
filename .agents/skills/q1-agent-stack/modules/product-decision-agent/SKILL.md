@@ -4,17 +4,17 @@ description: "\u4e2d\u6587\u4ea7\u54c1\u51b3\u7b56 Agent\u3002\u7528\u4e8e\u9700
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 58.69
-rank: 1487
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/product-decision-agent/SKILL.md"
+score: 18.69
+rank: 3930
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/product-decision-agent/SKILL.md"
 license: "MIT"
 ---
 
 # product-decision-agent
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/product-decision-agent/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1487 | **Score:** 58.69/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/product-decision-agent/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3930 | **Score:** 18.69/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ license: "MIT"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/product-decision-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/product-decision-agent/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **product-decision-agent** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/product-decision-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/product-decision-agent/SKILL.md)

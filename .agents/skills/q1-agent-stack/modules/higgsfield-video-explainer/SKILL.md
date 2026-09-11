@@ -14,7 +14,6 @@ description: |
   one-off clips without narration, or editing a finished video.
 argument-hint: "[topic or source files] [duration] [language] [aspect ratio]"
 allowed-tools: Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Higgsfield Video Explainer
@@ -280,9 +279,3 @@ Do not use local ffmpeg, the legacy assembly scripts, or the monolithic `video_e
 ## Deliver
 
 Return the final assembled video URL, exact duration, aspect, narration language, selected style, narrator, subtitle status, and a Sources list for researched topics. Keep intermediate job IDs and loose asset URLs internal unless requested.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-video-explainer** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

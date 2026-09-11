@@ -4,7 +4,6 @@ description: Safely modifies Xcode projects (.pbxproj) to add Swift Packages and
 compatibility: Requires Swift to be installed locally and macOS environment.
 metadata:
   category: ApplicationDevelopment
-category: "Coding, DevOps & Infra"
 ---
 
 # Xcode Project Setup
@@ -141,9 +140,3 @@ swift run --package-path /Users/foo/.agents/skills/xcode-project-setup/scripts/x
 
 *Note: The script is idempotent. It will automatically skip linking files or
 packages that are already present in the project.*
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **xcode-project-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

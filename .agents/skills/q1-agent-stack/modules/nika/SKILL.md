@@ -4,17 +4,17 @@ description: "Runs repeatable AI work as checked, budgeted workflow files."
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2733
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nika/SKILL.md"
+score: 14.21
+rank: 6457
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nika/SKILL.md"
 license: "MIT"
 ---
 
 # nika
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/nika/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2733 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/nika/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6457 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Runs repeatable AI work as checked, budgeted workflow files.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/nika/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nika/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nika** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/nika/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nika/SKILL.md)

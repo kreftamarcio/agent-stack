@@ -4,17 +4,17 @@ description: "Algorithm-first discipline: state Big-O, data structure, and algor
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2624
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lemmaly/SKILL.md"
+score: 14.21
+rank: 6234
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lemmaly/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # lemmaly
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/lemmaly/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2624 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/lemmaly/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6234 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Algorithm-first discipline: state Big-O, data structure, and algorithm family BE
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/lemmaly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lemmaly/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lemmaly** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/lemmaly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lemmaly/SKILL.md)

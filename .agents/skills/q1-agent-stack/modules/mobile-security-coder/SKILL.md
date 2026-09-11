@@ -4,16 +4,16 @@ description: "Expert in secure mobile coding practices specializing in input val
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2694
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mobile-security-coder/SKILL.md"
+score: 14.21
+rank: 6379
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mobile-security-coder/SKILL.md"
 ---
 
 # mobile-security-coder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mobile-security-coder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2694 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mobile-security-coder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6379 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert in secure mobile coding practices specializing in input validation, WebVi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mobile-security-coder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mobile-security-coder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mobile-security-coder** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mobile-security-coder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mobile-security-coder/SKILL.md)

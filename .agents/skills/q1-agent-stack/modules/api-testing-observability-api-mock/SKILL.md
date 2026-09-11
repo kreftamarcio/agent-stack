@@ -4,16 +4,16 @@ description: "You are an API mocking expert specializing in realistic mock servi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.52
-rank: 3487
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-testing-observability-api-mock/SKILL.md"
+score: 12.52
+rank: 8004
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-testing-observability-api-mock/SKILL.md"
 ---
 
 # api-testing-observability-api-mock
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/api-testing-observability-api-mock/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3487 | **Score:** 52.52/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/api-testing-observability-api-mock/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8004 | **Score:** 12.52/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are an API mocking expert specializing in realistic mock services for develo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/api-testing-observability-api-mock/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-testing-observability-api-mock/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **api-testing-observability-api-mock** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/api-testing-observability-api-mock/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-testing-observability-api-mock/SKILL.md)

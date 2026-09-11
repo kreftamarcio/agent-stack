@@ -13,7 +13,6 @@ description: >-
   such as focus, menus, dialogs, coordinates, or screenshots. Use `orca-cli` for
   Orca's embedded pages and a page-automation tool such as Playwright or CDP for
   external pages.
-category: "Coding, DevOps & Infra"
 ---
 
 # Orca Orchestration
@@ -68,9 +67,3 @@ Prefer `--json`. Use the selected executable's `--help` for commands or flags th
 not cover. If a command reports that Orca is not running, start it with `ORCA open --json`
 and retry. If `skills get` is unknown, explain that updating Orca restores the guide; use
 `--help` for read-only discovery and do not guess unsupported commands.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **orchestration** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stablyai.
-- Consulta a padrões canônicos de implementação e boas práticas.

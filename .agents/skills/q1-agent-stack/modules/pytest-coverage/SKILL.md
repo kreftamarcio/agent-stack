@@ -1,7 +1,6 @@
 ---
 name: pytest-coverage
 description: 'Run pytest tests with coverage, discover lines missing coverage, and increase coverage to 100%.'
-category: "Evals, Testing & Quality"
 ---
 
 The goal is for the tests to cover all lines of code.
@@ -27,9 +26,3 @@ If a line starts with a ! (exclamation mark), it means that the line is not cove
 Add tests to cover the missing lines.
 
 Keep running the tests and improving coverage until all lines are covered.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pytest-coverage** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

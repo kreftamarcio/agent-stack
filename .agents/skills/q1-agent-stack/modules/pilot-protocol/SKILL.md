@@ -4,17 +4,17 @@ description: "Give an AI agent a permanent network address, encrypted P2P messag
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2777
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pilot-protocol/SKILL.md"
+score: 14.21
+rank: 6559
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pilot-protocol/SKILL.md"
 license: "AGPL-3.0"
 ---
 
 # pilot-protocol
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pilot-protocol/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2777 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/pilot-protocol/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6559 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Give an AI agent a permanent network address, encrypted P2P messaging, and an in
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/pilot-protocol/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pilot-protocol/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pilot-protocol** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/pilot-protocol/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pilot-protocol/SKILL.md)

@@ -8,7 +8,6 @@ allowed-tools:
   - "Write"
   - "Bash"
   - "web_fetch"
-category: "Design, Frontend & Creative"
 ---
 
 # shadcn/ui Component Integration
@@ -325,9 +324,3 @@ See the `examples/` directory for:
 - Dashboard layouts
 - Authentication flows
 - Data table implementations
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Shadcn Ui**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

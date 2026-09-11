@@ -3,7 +3,6 @@ name: expo-project-structure
 description: Framework (OSS). Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or deciding where a file should live in one. For new projects only — never restructure an existing app to match.
 version: 1.0.0
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Expo Project Structure
@@ -113,9 +112,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-project-
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-project-structure** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

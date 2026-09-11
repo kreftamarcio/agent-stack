@@ -2,7 +2,6 @@
 name: synonyms
 description: Generate synonyms for words or phrases. Use this skill when the user needs alternative words with similar meanings, wants to expand vocabulary, or seeks varied expressions for writing.
 license: Complete terms in LICENSE.txt
-category: "Coding, DevOps & Infra"
 ---
 
 This skill helps generate synonyms and alternative expressions for given words or phrases. It provides contextually appropriate alternatives to enhance vocabulary and improve writing variety.
@@ -47,9 +46,3 @@ For each input word or phrase, provide:
   - _content_ - peaceful satisfaction
   - _ecstatic_ - intense, overwhelming happiness
   - _cheerful_ - outwardly expressing happiness
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **synonyms** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

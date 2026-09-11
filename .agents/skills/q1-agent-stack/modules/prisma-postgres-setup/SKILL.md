@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: prisma
   version: "1.1.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Prisma Postgres Setup
@@ -262,9 +261,3 @@ references/api-basics.md       — Base URL, envelope, IDs, errors, pagination
 references/endpoints.md        — Endpoint details for projects, databases, connections, regions
 references/prisma7-client.md   — Prisma 7 client instantiation and usage patterns
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **prisma-postgres-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (prisma).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

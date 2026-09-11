@@ -4,17 +4,17 @@ description: "Run Bumblebee supply-chain inventory and exposure scans on macOS/L
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1558
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bumblebee/SKILL.md"
+score: 17.21
+rank: 4054
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bumblebee/SKILL.md"
 license: "MIT"
 ---
 
 # bumblebee
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bumblebee/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1558 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bumblebee/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4054 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bumblebee/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bumblebee/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bumblebee** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bumblebee/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bumblebee/SKILL.md)

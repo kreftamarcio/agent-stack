@@ -4,16 +4,16 @@ description: "Comprehensive guide for creating and managing skills in Claude Cod
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2930
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-developer/SKILL.md"
+score: 14.21
+rank: 6896
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-developer/SKILL.md"
 ---
 
 # skill-developer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/skill-developer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2930 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/skill-developer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6896 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Comprehensive guide for creating and managing skills in Claude Code with auto-ac
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/skill-developer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-developer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **skill-developer** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/skill-developer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-developer/SKILL.md)

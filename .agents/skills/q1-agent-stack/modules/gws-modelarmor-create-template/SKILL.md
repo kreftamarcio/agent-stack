@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws modelarmor +create-template --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # modelarmor +create-template
@@ -53,9 +52,3 @@ gws modelarmor +create-template --project P --location us-central1 --template-id
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-modelarmor](../gws-modelarmor/SKILL.md) — All filter user-generated content for safety commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-modelarmor-create-template** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

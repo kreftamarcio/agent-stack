@@ -1,7 +1,6 @@
 ---
 name: computer-use-hybrid
 description: Control native macOS, Windows, and Linux desktop apps through the `open-computer-use` MCP server. Use when the user asks to operate local apps with accessibility-tree context plus screenshots, inspect the screen, click UI, type text, press shortcuts, scroll, drag, or interact with OS-level GUI software.
-category: "Coding, DevOps & Infra"
 ---
 
 # Computer Use Hybrid
@@ -35,9 +34,3 @@ On macOS, the first run may require Accessibility and Screen Recording permissio
 Ask for confirmation before destructive, privacy-sensitive, or externally visible actions, including deleting files, sending messages, submitting forms, making purchases, changing security settings, or entering credentials.
 
 Do not assume the user wants the whole desktop automated. Operate only the app, window, or workflow they asked for.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **computer-use-hybrid** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Alibaba (Qwen)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

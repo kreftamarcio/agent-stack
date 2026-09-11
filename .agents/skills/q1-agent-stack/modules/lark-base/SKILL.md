@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli base --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # Base
@@ -283,9 +282,3 @@ Folder Block 只承担 Base 目录分组和层级组织。用 `+base-block-list 
 - 认证、初始化、scope、身份切换和授权恢复 → `lark-shared`
 - Excel、CSV、`.base` 等本地文件与 Base 之间的导入/导出转 `lark-drive`；在线复制走 `+base-copy`
 - Base 内嵌 Docx 的正文编辑 → `lark-doc`；电子表格内容操作 → `lark-sheets`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-base** (integration).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

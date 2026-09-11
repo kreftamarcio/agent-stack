@@ -4,17 +4,17 @@ description: "Use when implementing or debugging ANY network request, API call, 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.83
-rank: 1835
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/native-data-fetching/SKILL.md"
+score: 15.83
+rank: 4605
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/native-data-fetching/SKILL.md"
 license: "MIT"
 ---
 
 # native-data-fetching
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/native-data-fetching/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1835 | **Score:** 55.83/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/native-data-fetching/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4605 | **Score:** 15.83/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use when implementing or debugging ANY network request, API call, or data fetchi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/native-data-fetching/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/native-data-fetching/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **native-data-fetching** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/native-data-fetching/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/native-data-fetching/SKILL.md)

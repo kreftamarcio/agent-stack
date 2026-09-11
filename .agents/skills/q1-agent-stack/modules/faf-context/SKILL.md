@@ -4,17 +4,17 @@ description: "Get your project to 100% \u272a AI-readiness, fast \u2014 the AI a
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2473
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-context/SKILL.md"
+score: 14.21
+rank: 5896
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-context/SKILL.md"
 license: "MIT"
 ---
 
 # faf-context
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/faf-context/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2473 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/faf-context/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5896 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your sta
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/faf-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-context/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **faf-context** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/faf-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-context/SKILL.md)

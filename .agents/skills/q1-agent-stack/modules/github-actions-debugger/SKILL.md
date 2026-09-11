@@ -4,16 +4,16 @@ description: "Specialized skill for diagnosing, analyzing, and fixing failing Gi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2534
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/github-actions-debugger/SKILL.md"
+score: 14.21
+rank: 6034
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/github-actions-debugger/SKILL.md"
 ---
 
 # github-actions-debugger
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/github-actions-debugger/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2534 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/github-actions-debugger/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6034 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Specialized skill for diagnosing, analyzing, and fixing failing GitHub Actions w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/github-actions-debugger/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/github-actions-debugger/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **github-actions-debugger** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/github-actions-debugger/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/github-actions-debugger/SKILL.md)

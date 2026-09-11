@@ -2,7 +2,6 @@
 name: remotion-docs
 description: Search Remotion documentation
 version: 4.0.522
-category: "Coding, DevOps & Infra"
 ---
 
 This skill teaches you how to discover and read current Remotion documentation.
@@ -45,9 +44,3 @@ https://www.remotion.dev/docs/lambda/rendermediaonlambda.md
 2. Pick the most relevant URL(s) from the results.
 3. Fetch each URL with the `.md` suffix.
 4. Implement using the current documentation rather than memorized API knowledge.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-docs** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

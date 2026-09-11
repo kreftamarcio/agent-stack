@@ -4,16 +4,16 @@ description: "\u26a0\ufe0f AUTHORIZED USE ONLY > This skill is for educational p
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2681
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/metasploit-framework/SKILL.md"
+score: 14.21
+rank: 6351
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/metasploit-framework/SKILL.md"
 ---
 
 # metasploit-framework
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/metasploit-framework/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2681 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/metasploit-framework/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6351 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/metaspl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/metasploit-framework/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/metasploit-framework/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **metasploit-framework** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/metasploit-framework/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/metasploit-framework/SKILL.md)

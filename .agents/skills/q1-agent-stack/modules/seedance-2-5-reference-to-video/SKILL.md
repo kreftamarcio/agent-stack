@@ -19,9 +19,8 @@ description: >
   video", "reference-to-video", "seedance 1080p", "ByteDance Seedance
   2.5", "consistent character video", "style-locked video", or any
   explicit ask to generate video from reference images and clips.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # Seedance 2.5 Reference to Video

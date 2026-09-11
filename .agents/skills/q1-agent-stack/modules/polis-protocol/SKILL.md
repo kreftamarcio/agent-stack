@@ -32,9 +32,3 @@ Coordinate multi-vendor AI agents as a self-improving team — a learning router
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/polis-protocol/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/polis-protocol/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **polis-protocol** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

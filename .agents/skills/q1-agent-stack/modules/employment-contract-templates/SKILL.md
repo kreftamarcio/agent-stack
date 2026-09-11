@@ -4,16 +4,16 @@ description: "Templates and patterns for creating legally sound employment docum
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 52.09
-rank: 3577
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/employment-contract-templates/SKILL.md"
+score: 12.09
+rank: 8201
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/employment-contract-templates/SKILL.md"
 ---
 
 # employment-contract-templates
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/employment-contract-templates/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3577 | **Score:** 52.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/employment-contract-templates/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8201 | **Score:** 12.09/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Templates and patterns for creating legally sound employment documentation inclu
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/employment-contract-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/employment-contract-templates/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **employment-contract-templates** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/employment-contract-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/employment-contract-templates/SKILL.md)

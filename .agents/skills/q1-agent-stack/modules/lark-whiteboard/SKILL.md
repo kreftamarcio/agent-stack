@@ -8,7 +8,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli whiteboard --help"
-category: "Coding, DevOps & Infra"
 ---
 
 > [!IMPORTANT]
@@ -54,9 +53,3 @@ category: "Coding, DevOps & Infra"
 - 文档内容编辑 → lark-doc [lark-doc](../lark-doc/SKILL.md)
 - 在文档中创建画板 → [lark-doc-whiteboard.md](../lark-doc/references/lark-doc-whiteboard.md)
 - 表格 / Base 操作 → [lark-sheets](../lark-sheets/SKILL.md) / [lark-base](../lark-base/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-whiteboard** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -5,7 +5,6 @@ allowed-tools:
   - Read
   - Grep
   - Glob
-category: "Documents & Office"
 ---
 
 
@@ -36,9 +35,3 @@ Vector search can be memory intensive, especially when dealing with large datase
 Qdrant has a flexible memory management system, which allows you to precisely control which parts of storage are kept in memory and which are stored on disk. This can help you optimize memory usage without sacrificing performance.
 
 More on memory usage optimization can be found in the [Memory Usage Optimization](memory-usage-optimization/SKILL.md) skill.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-performance-optimization** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

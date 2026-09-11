@@ -4,16 +4,16 @@ description: "Use when automating LinkedIn via CLI: fetch profiles, search peopl
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.22
-rank: 1915
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/linkedin-cli/SKILL.md"
+score: 15.22
+rank: 4759
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/linkedin-cli/SKILL.md"
 ---
 
 # linkedin-cli
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/linkedin-cli/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1915 | **Score:** 55.22/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/linkedin-cli/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4759 | **Score:** 15.22/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Use when automating LinkedIn via CLI: fetch profiles, search people/companies, s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/linkedin-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/linkedin-cli/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **linkedin-cli** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/linkedin-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/linkedin-cli/SKILL.md)

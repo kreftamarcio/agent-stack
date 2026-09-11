@@ -4,17 +4,17 @@ description: "Discover, inspect, and invoke 2,000+ AI models and APIs through Sa
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2876
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sandbase-mcp/SKILL.md"
+score: 14.21
+rank: 6780
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sandbase-mcp/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # sandbase-mcp
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/sandbase-mcp/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2876 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/sandbase-mcp/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6780 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/sandbase-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sandbase-mcp/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sandbase-mcp** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/sandbase-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sandbase-mcp/SKILL.md)

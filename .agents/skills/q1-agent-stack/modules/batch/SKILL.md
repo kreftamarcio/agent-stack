@@ -11,7 +11,6 @@ allowedTools:
   - write_file
   - run_shell_command
   - ask_user_question
-category: "Coding, DevOps & Infra"
 ---
 
 # /batch - Parallel Batch Operations
@@ -309,9 +308,3 @@ If the user wants to preview what will be changed without actually modifying fil
 
 Proceed? (y/n)
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **batch** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

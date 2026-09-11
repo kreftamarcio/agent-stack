@@ -4,17 +4,17 @@ description: "Machine learning in Python with scikit-learn. Use for classificati
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.5
-rank: 1886
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/scikit-learn/SKILL.md"
+score: 15.5
+rank: 4698
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/scikit-learn/SKILL.md"
 license: "BSD-3-Clause license"
 ---
 
 # scikit-learn
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/scikit-learn/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1886 | **Score:** 55.5/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/scikit-learn/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4698 | **Score:** 15.5/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Machine learning in Python with scikit-learn. Use for classification, regression
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/scikit-learn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/scikit-learn/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **scikit-learn** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/scikit-learn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/scikit-learn/SKILL.md)

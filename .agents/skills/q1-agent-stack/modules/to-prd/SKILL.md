@@ -4,17 +4,17 @@ description: "Turn the current conversation into a PRD and publish it to the pro
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.09
-rank: 3133
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/to-prd/SKILL.md"
+score: 14.09
+rank: 7313
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/to-prd/SKILL.md"
 license: "MIT"
 ---
 
 # to-prd
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/to-prd/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3133 | **Score:** 54.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/to-prd/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7313 | **Score:** 14.09/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Turn the current conversation into a PRD and publish it to the project issue tra
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/to-prd/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/to-prd/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **to-prd** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/to-prd/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/to-prd/SKILL.md)

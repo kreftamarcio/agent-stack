@@ -4,16 +4,16 @@ description: "Secure-by-default environment variable management for Claude Code 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3056
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/varlock/SKILL.md"
+score: 14.21
+rank: 7155
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/varlock/SKILL.md"
 ---
 
 # varlock
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/varlock/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3056 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/varlock/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7155 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Secure-by-default environment variable management for Claude Code sessions.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/varlock/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/varlock/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **varlock** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/varlock/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/varlock/SKILL.md)

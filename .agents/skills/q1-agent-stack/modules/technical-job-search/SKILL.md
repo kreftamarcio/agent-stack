@@ -3,7 +3,6 @@ name: technical-job-search
 description: 'Use this skill when a software engineer asks for help with job search tasks: parsing or analyzing a job description, tailoring a CV/resume, writing a cover letter, evaluating a job offer, or drafting a post-interview follow-up email. Do not activate for general career advice unrelated to an active job search action.'
 license: MIT
 argument-hint: 'Optional: the specific task — e.g. "analyze this JD", "tailor my CV", "write cover letter", "evaluate this offer"'
-category: "Product, Growth & Communication"
 ---
 
 # Technical Job Search
@@ -101,9 +100,3 @@ After an interview, send a follow-up within 24 hours:
 - One sentence reaffirming interest, if genuine
 
 Do not write multiple paragraphs. Do not restate your qualifications. Do not follow up more than once if there is no reply.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **technical-job-search** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

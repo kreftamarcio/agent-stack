@@ -4,17 +4,17 @@ description: "Convert Hugo documentation sites and Hugo-managed content into sta
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1443
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugo-to-markdown/SKILL.md"
+score: 20.21
+rank: 3848
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugo-to-markdown/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugo-to-markdown
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugo-to-markdown/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1443 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugo-to-markdown/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3848 | **Score:** 20.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Convert Hugo documentation sites and Hugo-managed content into standard Markdown
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugo-to-markdown/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugo-to-markdown/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugo-to-markdown** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugo-to-markdown/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugo-to-markdown/SKILL.md)

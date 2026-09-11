@@ -1,7 +1,6 @@
 ---
 name: dataverse-python-usecase-builder
 description: 'Generate complete solutions for specific Dataverse SDK use cases with architecture recommendations'
-category: "Coding, DevOps & Infra"
 ---
 
 # System Instructions
@@ -245,9 +244,3 @@ Before presenting solution, verify:
 - ✅ Docstrings explain purpose
 - ✅ Usage examples are clear
 - ✅ Architecture decisions are explained
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dataverse-python-usecase-builder** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

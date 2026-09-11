@@ -4,16 +4,16 @@ description: "Quick reference for Option type. Use when user needs to handle nul
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.71
-rank: 3447
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-option-ref/SKILL.md"
+score: 12.71
+rank: 7930
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-option-ref/SKILL.md"
 ---
 
 # fp-option-ref
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fp-option-ref/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3447 | **Score:** 52.71/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fp-option-ref/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7930 | **Score:** 12.71/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Quick reference for Option type. Use when user needs to handle nullable values, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fp-option-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-option-ref/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fp-option-ref** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fp-option-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-option-ref/SKILL.md)

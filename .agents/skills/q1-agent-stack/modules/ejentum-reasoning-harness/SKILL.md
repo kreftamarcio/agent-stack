@@ -32,9 +32,3 @@ MCP server exposing four cognitive harness modes (reasoning, code, anti-deceptio
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/ejentum-reasoning-harness/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ejentum-reasoning-harness/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ejentum-reasoning-harness** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

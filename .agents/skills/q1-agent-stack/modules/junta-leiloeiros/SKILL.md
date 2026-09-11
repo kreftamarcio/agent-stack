@@ -4,16 +4,16 @@ description: "Coleta e consulta dados de leiloeiros oficiais de todas as 27 Junt
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1445
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/junta-leiloeiros/SKILL.md"
+score: 20.21
+rank: 3852
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/junta-leiloeiros/SKILL.md"
 ---
 
 # junta-leiloeiros
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/junta-leiloeiros/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1445 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/junta-leiloeiros/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3852 | **Score:** 20.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Coleta e consulta dados de leiloeiros oficiais de todas as 27 Juntas Comerciais 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/junta-leiloeiros/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/junta-leiloeiros/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **junta-leiloeiros** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/junta-leiloeiros/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/junta-leiloeiros/SKILL.md)

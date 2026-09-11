@@ -4,16 +4,16 @@ description: "You are a code migration expert specializing in transitioning code
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.63
-rank: 3469
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/framework-migration-code-migrate/SKILL.md"
+score: 12.63
+rank: 7971
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/framework-migration-code-migrate/SKILL.md"
 ---
 
 # framework-migration-code-migrate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/framework-migration-code-migrate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3469 | **Score:** 52.63/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/framework-migration-code-migrate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7971 | **Score:** 12.63/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are a code migration expert specializing in transitioning codebases between 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/framework-migration-code-migrate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/framework-migration-code-migrate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **framework-migration-code-migrate** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/framework-migration-code-migrate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/framework-migration-code-migrate/SKILL.md)

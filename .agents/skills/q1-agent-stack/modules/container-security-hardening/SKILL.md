@@ -4,16 +4,16 @@ description: "Harden Docker/container images and runtime deployments with secure
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 56.57
-rank: 1765
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/container-security-hardening/SKILL.md"
+score: 16.57
+rank: 4500
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/container-security-hardening/SKILL.md"
 ---
 
 # container-security-hardening
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/container-security-hardening/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1765 | **Score:** 56.57/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/container-security-hardening/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4500 | **Score:** 16.57/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Harden Docker/container images and runtime deployments with secure base images, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/container-security-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/container-security-hardening/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **container-security-hardening** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/container-security-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/container-security-hardening/SKILL.md)

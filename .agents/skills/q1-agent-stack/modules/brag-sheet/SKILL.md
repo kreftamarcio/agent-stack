@@ -17,7 +17,6 @@ compatibility: 'Cross-platform (Windows, macOS, Linux). Works with any GitHub Co
 metadata:
   version: "1.1"
 argument-hint: 'Optional: time range ("last 2 weeks", "this half"), category ("infrastructure"), "backfill", or "review prep"'
-category: "Coding, DevOps & Infra"
 ---
 
 # Brag Sheet — Work Impact Writer
@@ -247,9 +246,3 @@ If multiple authors appear on the same commits, ask: "Should I credit this as yo
 ## Automatic Session Tracking (Optional)
 
 For automatic background tracking of every Copilot CLI session (files edited, PRs created, git actions), install the [copilot-brag-sheet](https://github.com/microsoft/copilot-brag-sheet) extension. It adds `save_to_brag_sheet`, `review_brag_sheet`, and `generate_work_log` tools to every session.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brag-sheet** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

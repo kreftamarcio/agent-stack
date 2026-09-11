@@ -1,7 +1,10 @@
 import urllib from "node:https";
 import assert from "node:assert/strict";
 
-const CLICKUP_TOKEN = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || "***REMOVED***";
+const CLICKUP_TOKEN = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || "";
+if (!CLICKUP_TOKEN) {
+  throw new Error("CLICKUP_API_TOKEN ou CLICKUP_API_KEY é obrigatório no ambiente");
+}
 const WORKSPACE_ID = "90182843468";
 const SPACE_ID = "1101030000000328";
 const LIST_ID = "1101030000000390";

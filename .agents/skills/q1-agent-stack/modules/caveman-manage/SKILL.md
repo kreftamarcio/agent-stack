@@ -4,7 +4,6 @@ description: >
   Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use
   when asked to start, approve, cancel, promote or roll back a Caveman
   experiment.
-category: "Coding, DevOps & Infra"
 ---
 
 # Manage eval-gated experiments
@@ -111,9 +110,3 @@ After: <re-read state>
 Basis: experiment evidence only. Verified savings unchanged unless the signed
 ledger independently records active, provider-causal real-traffic savings.
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-manage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

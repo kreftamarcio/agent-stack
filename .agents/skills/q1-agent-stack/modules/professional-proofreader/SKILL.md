@@ -4,16 +4,16 @@ description: "Use when a user asks to \"proofread\", \"review and correct\", \"f
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 56.08
-rank: 1805
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/professional-proofreader/SKILL.md"
+score: 16.08
+rank: 4566
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/professional-proofreader/SKILL.md"
 ---
 
 # professional-proofreader
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/professional-proofreader/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1805 | **Score:** 56.08/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/professional-proofreader/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4566 | **Score:** 16.08/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Use when a user asks to "proofread", "review and correct", "fix grammar", "impro
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/professional-proofreader/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/professional-proofreader/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **professional-proofreader** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/professional-proofreader/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/professional-proofreader/SKILL.md)

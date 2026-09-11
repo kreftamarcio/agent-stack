@@ -1,7 +1,6 @@
 ---
 name: convex-authz
 description: "Audit and harden a Convex app's authorization: identity-from-arg impersonation, missing per-document ownership checks, public queries leaking data by a client-supplied id, and writes into a parent/container the caller doesn't own. Scans for the 4 shapes, applies requireIdentity/requireOwner, verifies with tsc. TRIGGER on 'secure my app', 'audit auth/authz', 'who can access this data'. SKIP when there is no convex/ directory."
-category: "Security & Compliance"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-authz.json — do not edit by hand. -->
@@ -35,9 +34,3 @@ A focused authz specialist, not a general reviewer: it finds and fixes the four 
 - Always verify with tsc after hardening; a fix that doesn't typecheck is not shipped.
 - This is a targeted authz pass, not a general code review — do not expand scope into performance/schema/validator findings; hand those to convex-reviewer.
 - SKIP entirely when there is no convex/ directory in the project.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-authz** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

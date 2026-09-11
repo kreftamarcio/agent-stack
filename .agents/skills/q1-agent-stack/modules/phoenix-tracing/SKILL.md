@@ -7,7 +7,6 @@ metadata:
   author: oss@arize.com
   version: "1.0.0"
   languages: "Python, TypeScript"
-category: "Coding, DevOps & Infra"
 ---
 
 # Phoenix Tracing
@@ -134,9 +133,3 @@ references/*-typescript.md      # TypeScript implementations
 **TypeScript API Documentation:**
 
 - [TypeScript Packages](https://arize-ai.github.io/phoenix/) - `@arizeai/phoenix-otel`, `@arizeai/phoenix-client`, and other TypeScript packages
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **phoenix-tracing** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

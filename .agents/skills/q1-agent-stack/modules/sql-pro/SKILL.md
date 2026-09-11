@@ -4,16 +4,16 @@ description: "Master modern SQL with cloud-native databases, OLTP/OLAP optimizat
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2955
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sql-pro/SKILL.md"
+score: 14.21
+rank: 6945
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/sql-pro/SKILL.md"
 ---
 
 # sql-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/sql-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2955 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-analytics/skills/sql-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6945 | **Score:** 14.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advan
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (8084 bytes)
+- **Files in Skill Hierarchy:** 1 (8113 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/sql-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sql-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sql-pro** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-analytics/skills/sql-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/sql-pro/SKILL.md)

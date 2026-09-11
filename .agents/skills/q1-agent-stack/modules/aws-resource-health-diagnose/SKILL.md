@@ -1,7 +1,6 @@
 ---
 name: aws-resource-health-diagnose
 description: 'Analyze AWS resource health, diagnose issues from CloudWatch logs and metrics, and create a remediation plan for identified problems.'
-category: "Coding, DevOps & Infra"
 ---
 
 # AWS Resource Health & Issue Diagnosis
@@ -178,9 +177,3 @@ Then generate a full markdown report covering: health metrics, issues with root 
 - ✅ Actionable remediation plan with AWS CLI commands
 - ✅ CloudWatch monitoring recommendations included
 - ✅ Implementation steps include validation and rollback procedures
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-resource-health-diagnose** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

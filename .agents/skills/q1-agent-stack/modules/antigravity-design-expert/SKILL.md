@@ -4,16 +4,16 @@ description: "Core UI/UX engineering skill for building highly interactive, spat
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.46
-rank: 3291
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/antigravity-design-expert/SKILL.md"
+score: 13.46
+rank: 7595
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/antigravity-design-expert/SKILL.md"
 ---
 
 # antigravity-design-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/antigravity-design-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3291 | **Score:** 53.46/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/antigravity-design-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7595 | **Score:** 13.46/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Core UI/UX engineering skill for building highly interactive, spatial, weightles
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/antigravity-design-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/antigravity-design-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **antigravity-design-expert** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/antigravity-design-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/antigravity-design-expert/SKILL.md)

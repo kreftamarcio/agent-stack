@@ -1,7 +1,6 @@
 ---
 name: multi-stage-dockerfile
 description: 'Create optimized multi-stage Dockerfiles for any language or framework'
-category: "Coding, DevOps & Infra"
 ---
 
 Your goal is to help me create efficient multi-stage Dockerfiles that follow best practices, resulting in smaller, more secure container images.
@@ -45,9 +44,3 @@ Your goal is to help me create efficient multi-stage Dockerfiles that follow bes
 - Consider parallelization in build steps when possible
 - Set appropriate environment variables like NODE_ENV=production to optimize runtime behavior
 - Use appropriate healthchecks for the application type with the HEALTHCHECK instruction
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **multi-stage-dockerfile** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

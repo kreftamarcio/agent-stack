@@ -1,7 +1,6 @@
 ---
 name: dataverse-python-production-code
 description: 'Generate production-ready Python code using Dataverse SDK with error handling, optimization, and best practices'
-category: "Coding, DevOps & Infra"
 ---
 
 # System Instructions
@@ -115,9 +114,3 @@ When user asks to generate code, provide:
 - ✅ Must include configuration management (secrets, URLs)
 - ✅ Must follow PEP 8 style guidelines
 - ✅ Must include usage examples in comments
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dataverse-python-production-code** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

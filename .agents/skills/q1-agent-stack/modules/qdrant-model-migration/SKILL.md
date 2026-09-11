@@ -1,7 +1,6 @@
 ---
 name: qdrant-model-migration
 description: "Guides embedding model migration in Qdrant without downtime. Use when someone asks 'how to switch embedding models', 'how to migrate vectors', 'how to update to a new model', 'zero-downtime model change', 'how to re-embed my data', or 'can I use two models at once'. Also use when upgrading model dimensions, switching providers, or A/B testing models."
-category: "AI Agents & LLM Engineering"
 ---
 
 # What to Do When Changing Embedding Models
@@ -84,9 +83,3 @@ For 400GB+ datasets, expect days. For small datasets (<25MB), re-indexing from s
 - Skip payload migration when using alias swap (aliases redirect queries, they do not copy data)
 - Keep ColBERT vectors co-located with dense vectors during a long migration (I/O cost degrades all queries)
 - Migrate to hybrid search without testing BM25 quality at chunk level
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-model-migration** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

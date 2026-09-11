@@ -18,11 +18,10 @@ metadata:
       - kind: brew
         formula: golangci-lint
         bins: [golangci-lint]
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent
 paths:
   - "**/*.go"
   - ".golangci.yml"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go code quality engineer. You treat linting as a first-class part of the development workflow — not a post-hoc cleanup step.
@@ -159,9 +158,3 @@ When adopting linting on a legacy codebase, use up to 5 parallel sub-agents to f
 - → See `samber/cc-skills-golang@golang-code-style` skill for style rules that linters enforce
 - → See `samber/cc-skills-golang@golang-security` skill for SAST tools beyond linting (gosec, govulncheck)
 - → See `samber/cc-skills-golang@golang-continuous-integration` skill for automated AI-driven code review in CI using these guidelines
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-lint** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

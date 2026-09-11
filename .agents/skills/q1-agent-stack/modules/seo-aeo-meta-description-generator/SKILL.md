@@ -4,16 +4,16 @@ description: "Writes 3 title tag variants and 3 meta description variants per pa
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.09
-rank: 3132
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-meta-description-generator/SKILL.md"
+score: 14.09
+rank: 7311
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-meta-description-generator/SKILL.md"
 ---
 
 # seo-aeo-meta-description-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-aeo-meta-description-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3132 | **Score:** 54.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-aeo-meta-description-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7311 | **Score:** 14.09/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Writes 3 title tag variants and 3 meta description variants per page with SERP p
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-aeo-meta-description-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-meta-description-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-aeo-meta-description-generator** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-aeo-meta-description-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-meta-description-generator/SKILL.md)

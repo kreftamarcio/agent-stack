@@ -1,24 +1,8 @@
 ---
-name: "agent-authentication"
-description: "Agent skill for authentication - invoke with $agent-authentication"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: agent-authentication
+description: Agent skill for authentication - invoke with $agent-authentication
 ---
 
-# agent-authentication
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 ---
 name: flow-nexus-auth
 description: Flow Nexus authentication and user management specialist. Handles login, registration, session management, and user account operations using Flow Nexus MCP tools.

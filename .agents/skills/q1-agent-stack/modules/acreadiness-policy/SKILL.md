@@ -2,7 +2,6 @@
 name: acreadiness-policy
 description: 'Help the user pick, write, or apply an AgentRC policy. Policies customise readiness scoring by disabling irrelevant checks, overriding impact/level, setting pass-rate thresholds, or chaining org baselines with team overrides. Use when the user asks about strict mode, AI-only scoring, custom weights, CI gating, or wants org-wide standardisation.'
 argument-hint: "[show | new <name> | apply <path-or-pkg>] — e.g. /acreadiness-policy show, /acreadiness-policy new strict-frontend"
-category: "Coding, DevOps & Infra"
 ---
 
 # /acreadiness-policy — AgentRC policies
@@ -95,9 +94,3 @@ JSON policies can disable, override, and set thresholds — but **cannot add new
 - **Prefer overriding `impact` over disabling.** Disabling hides the gap entirely; overriding lets it still appear in the report.
 - **Recommend extras stay enabled.** They cost nothing — they don't affect the score.
 - **Suggest layering** — most orgs want a baseline policy + per-team overrides chained with `--policy a.json,b.json`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **acreadiness-policy** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

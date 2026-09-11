@@ -196,9 +196,3 @@ expect(wrapper.emitted("save")?.[0]?.[0]).toBe("Agent Violet");
 - `references/pinia-patterns.md`
 - Pinia testing cookbook: <https://pinia.vuejs.org/cookbook/testing.html>
 - Vue Test Utils guide: <https://test-utils.vuejs.org/guide/>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unit-test-vue-pinia** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

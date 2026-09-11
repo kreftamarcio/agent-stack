@@ -9,7 +9,6 @@ description: |
   - Generating a compliance report for security review or audit
   - Comparing agent framework security features against the standard
   - Any request like "is my agent OWASP compliant?", "check ASI compliance", or "agentic security audit"
-category: "AI Agents & LLM Engineering"
 ---
 
 # Agent OWASP ASI Compliance Check
@@ -322,9 +321,3 @@ If you answer "no" to any of these, that's a gap to address.
 - [OWASP Agentic AI Threats](https://owasp.org/www-project-agentic-ai-threats/)
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) — Reference implementation covering 10/10 ASI controls
 - [agent-governance skill](https://github.com/github/awesome-copilot/tree/main/skills/agent-governance) — Governance patterns for agent systems
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-owasp-compliance** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

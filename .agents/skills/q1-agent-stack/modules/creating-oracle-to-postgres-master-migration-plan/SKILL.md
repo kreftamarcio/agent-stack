@@ -1,7 +1,6 @@
 ---
 name: creating-oracle-to-postgres-master-migration-plan
 description: 'Discovers all projects in a .NET solution, classifies each for Oracle-to-PostgreSQL migration eligibility, and produces a persistent master migration plan. Use when starting a multi-project Oracle-to-PostgreSQL migration, creating a migration inventory, or assessing which .NET projects contain Oracle dependencies.'
-category: "Data, ML & Research"
 ---
 
 # Creating an Oracle-to-PostgreSQL Master Migration Plan
@@ -87,9 +86,3 @@ Use this exact template — downstream consumers depend on the structure:
 ````
 
 Order projects so that shared/foundational libraries are migrated before their dependents.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **creating-oracle-to-postgres-master-migration-plan** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Robius widget patterns. Triggers on:\napply_over
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2864
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-widget-patterns/SKILL.md"
+score: 14.21
+rank: 6754
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-widget-patterns/SKILL.md"
 ---
 
 # robius-widget-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/robius-widget-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2864 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/robius-widget-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6754 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ pageflip, 组件设计, 组件模式
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/robius-widget-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-widget-patterns/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/robius-widget-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-widget-patterns/SKILL.md)

@@ -4,16 +4,16 @@ description: "Use when working with debugging toolkit smart debug (Alias for deb
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.09
-rank: 3576
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugging-toolkit/SKILL.md"
+score: 12.09
+rank: 8199
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugging-toolkit/SKILL.md"
 ---
 
 # debugging-toolkit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/debugging-toolkit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3576 | **Score:** 52.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/debugging-toolkit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8199 | **Score:** 12.09/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Use when working with debugging toolkit smart debug (Alias for debugging-toolkit
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/debugging-toolkit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugging-toolkit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **debugging-toolkit** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/debugging-toolkit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugging-toolkit/SKILL.md)

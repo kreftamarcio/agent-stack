@@ -14,7 +14,6 @@ metadata:
         - gws-gmail
         - gws-chat
         - gws-slides
-category: "AI Agents & LLM Engineering"
 ---
 
 # Content Creator
@@ -37,9 +36,3 @@ Create, organize, and distribute content across Workspace.
 - Use `gws docs +write` for quick content updates — it handles the Docs API formatting.
 - Keep a 'Content Calendar' in a shared Sheet for tracking publication schedules.
 - Use `--format yaml` for human-readable output when debugging API responses.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-content-creator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

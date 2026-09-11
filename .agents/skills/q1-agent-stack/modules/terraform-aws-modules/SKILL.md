@@ -4,16 +4,16 @@ description: "Terraform module creation for AWS \u2014 reusable modules, state m
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.92
-rank: 3400
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-aws-modules/SKILL.md"
+score: 12.92
+rank: 7820
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-aws-modules/SKILL.md"
 ---
 
 # terraform-aws-modules
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/terraform-aws-modules/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3400 | **Score:** 52.92/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/terraform-aws-modules/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7820 | **Score:** 12.92/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Terraform module creation for AWS — reusable modules, state management, and HC
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/terraform-aws-modules/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-aws-modules/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **terraform-aws-modules** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/terraform-aws-modules/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-aws-modules/SKILL.md)

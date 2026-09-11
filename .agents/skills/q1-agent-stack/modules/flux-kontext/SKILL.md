@@ -14,9 +14,8 @@ description: >
   local RunComfy CLI. Triggers on "flux kontext", "flux-kontext",
   "flux 1 kontext", "kontext", "BFL kontext", or any explicit ask to
   edit with this model.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Flux Kontext Pro — Pro Pack on RunComfy

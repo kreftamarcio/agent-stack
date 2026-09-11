@@ -4,17 +4,17 @@ description: "Manage citations systematically throughout the research and writin
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.16
-rank: 1726
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/citation-management/SKILL.md"
+score: 17.16
+rank: 4417
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/citation-management/SKILL.md"
 license: "MIT License"
 ---
 
 # citation-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/citation-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1726 | **Score:** 57.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/citation-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4417 | **Score:** 17.16/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Manage citations systematically throughout the research and writing process.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/citation-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/citation-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **citation-management** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/citation-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/citation-management/SKILL.md)

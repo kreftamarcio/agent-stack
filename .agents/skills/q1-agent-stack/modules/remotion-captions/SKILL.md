@@ -2,7 +2,6 @@
 name: remotion-captions
 description: Transcribing, displaying and animating captions
 version: 4.0.522
-category: "Design, Frontend & Creative"
 ---
 
 All captions must be processed in JSON. The captions must use the [`Caption`](https://www.remotion.dev/docs/captions/caption.md) type which is the following:
@@ -35,9 +34,3 @@ To display captions in your video, load the [display-captions.md](display-captio
 ## Importing captions
 
 To import captions from a .srt file, load the [import-srt-captions.md](import-srt-captions.md) file for more instructions.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-captions** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

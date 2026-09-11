@@ -4,16 +4,16 @@ description: "13-phase production QA for fullstack Next.js apps: build verificat
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3062
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vibecode-production-qa-validator/SKILL.md"
+score: 14.21
+rank: 7167
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vibecode-production-qa-validator/SKILL.md"
 ---
 
 # vibecode-production-qa-validator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/vibecode-production-qa-validator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3062 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/vibecode-production-qa-validator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7167 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vibecod
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/vibecode-production-qa-validator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vibecode-production-qa-validator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **vibecode-production-qa-validator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/vibecode-production-qa-validator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vibecode-production-qa-validator/SKILL.md)

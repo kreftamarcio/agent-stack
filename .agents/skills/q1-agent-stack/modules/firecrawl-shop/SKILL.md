@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Data, ML & Research"
 ---
 
 # Firecrawl Shop
@@ -67,9 +66,3 @@ sites: [preferred sites]
 - Be specific with model numbers, prices, and sellers.
 - Do not purchase or check out without explicit approval.
 - Note affiliate, sponsored, or unreliable sources when visible.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-shop** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

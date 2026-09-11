@@ -17,9 +17,8 @@ description: >
   "audio inpaint", "extend music", "audio outpaint", "lengthen
   track", "music with tags", or any explicit ask to generate or edit
   music with ACE Step.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # ACE Step — Pro Pack on RunComfy

@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws forms --help"
-category: "Security & Compliance"
 ---
 
 # forms (v1)
@@ -44,9 +43,3 @@ gws schema forms.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-forms** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

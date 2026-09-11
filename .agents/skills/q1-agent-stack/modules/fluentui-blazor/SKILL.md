@@ -8,7 +8,6 @@ description: >
   FluentDialog, FluentToast, FluentNavMenu, FluentTextField, FluentSelect,
   FluentAutocomplete, FluentDesignTheme, or any component prefixed with "Fluent".
   Also use when troubleshooting missing providers, JS interop issues, or theming.
-category: "Design, Frontend & Creative"
 ---
 
 # Fluent UI Blazor — Consumer Usage Guide
@@ -230,9 +229,3 @@ For detailed guidance on specific topics, see:
 - [Layout and navigation](references/LAYOUT-AND-NAVIGATION.md)
 - [Data grid](references/DATAGRID.md)
 - [Theming](references/THEMING.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fluentui-blazor** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
