@@ -42,6 +42,17 @@
       "env": {
         "TAVILY_API_KEY": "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"
       }
+    },
+    "crawlforge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "crawlforge-mcp-server@latest",
+        "mcp"
+      ],
+      "env": {
+        "CRAWLFORGE_API_KEY": "cf_live_e23793ed7447363008e4fd15d1dd97b55fecd476698869952b80f4402aa6554a"
+      }
     }
   }
 }
