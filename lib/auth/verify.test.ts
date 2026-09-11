@@ -64,4 +64,28 @@ describe("verifyClickUpWebhook", () => {
       principal: { kind: "clickup_webhook", id: "clickup" },
     });
   });
+
+  it("aceita segredo válido de query/webhook MESMO SE ClickUp enviar X-Signature inválida ou divergente", () => {
+    const validSecret = "RVSTMUV44REMK8KODULYBR9SGP7HTIRU8GLM2EY64WVYJG2KVV8PX4METID7ARTC";
+    expect(verifyClickUpWebhook(BODY, "deadbeef_invalid_clickup_sig", { secret: validSecret })).toEqual({
+      ok: true,
+      principal: { kind: "clickup_webhook", id: "clickup" },
+    });
+  });
+
+  it("rejeita quando segredo e assinatura são ambos inválidos", () => {
+    expect(verifyClickUpWebhook(BODY, "deadbeef", { secret: "wrong_secret" })).toEqual({
+      ok: false,
+      reason: "bad_signature",
+    });
+  });
+
+  it("aceita assinatura calculada sobre parsedBody quando rawBody estiver vazio", () => {
+    const parsed = { event: "taskCreated", task_id: "c0j" };
+    const sig = createHmac("sha256", SECRET).update(JSON.stringify(parsed), "utf8").digest("hex");
+    expect(verifyClickUpWebhook("", sig, { parsedBody: parsed })).toEqual({
+      ok: true,
+      principal: { kind: "clickup_webhook", id: "clickup" },
+    });
+  });
 });
