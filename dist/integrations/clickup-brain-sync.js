@@ -139,15 +139,20 @@ export class ClickUpBrainSyncEngine {
             content += `| **GPT-6 Astra** | \`/astra-calibrate\` | [\`z9c630k3qm\`](https://app.clickup.com/t/z9c630k3qm) | Lógica explícita, delimitação XML, reasoning causal de limites |\n`;
             content += `| **Gemini 3.8 Flash** | \`/flash-calibrate\` | [\`z9c630k3qn\`](https://app.clickup.com/t/z9c630k3qn) | Few-shot idêntico, alta velocidade multimodal, esquemas Zod estritos |\n\n`;
             content += `---\n\n`;
-            content += `## 🤖 SUPER AGENTS & INTEGRAÇÕES ATIVAS\n\n`;
-            content += `| ID | Nome | Domínio | Status |\n|---|---|---|---|\n`;
-            // Inclui skills representativas e Super Agents principais
-            const coreSkills = (reg.skills || []).slice(0, 150);
-            for (const s of coreSkills) {
-                content += `| \`${s.id}\` | ${s.name} | ${s.domain} | \`${s.status}\` |\n`;
+            // Catálogo Completo de Todas as Skills por Domínio
+            const skillsByDomain = {};
+            for (const s of reg.skills || []) {
+                const dom = s.domain || "other";
+                if (!skillsByDomain[dom])
+                    skillsByDomain[dom] = [];
+                skillsByDomain[dom].push(s);
             }
-            if (total > 150) {
-                content += `\n> *...e mais ${total - 150} skills indexadas no repositório canônico GitLab / GitHub.*\n`;
+            for (const [dom, list] of Object.entries(skillsByDomain).sort((a, b) => b[1].length - a[1].length)) {
+                content += `\n### 🌐 Domínio: ${dom.toUpperCase()} (${list.length} Habilidades)\n\n`;
+                content += `| ID da Skill | Nome Canônico | Status |\n|---|---|---|\n`;
+                for (const s of list) {
+                    content += `| \`${s.id}\` | ${s.name} | \`${s.status || "verified"}\` |\n`;
+                }
             }
             content += `\n---\n`;
         }
@@ -217,17 +222,30 @@ export class ClickUpBrainSyncEngine {
                 content_edit_mode: isFirst ? "replace" : "append",
                 content_format: "text/md",
             };
-            const response = await this.requestWithRetry(url, {
-                method: "PUT",
-                headers: {
-                    Authorization: this.config.clickupApiKey,
-                    "Content-Type": "application/json",
-                },
-                body: JSON.stringify(payload),
-            });
-            if (!response.ok) {
-                const errorText = await response.text().catch(() => "");
-                throw new Error(`Falha ao sincronizar chunk ${i + 1}/${chunks.length} no ClickUp (status ${response.status}): ${errorText}`);
+            let response;
+            let errorText = "";
+            for (let attempt = 1; attempt <= this.config.maxAttempts; attempt++) {
+                response = await this.requestWithRetry(url, {
+                    method: "PUT",
+                    headers: {
+                        Authorization: this.config.clickupApiKey,
+                        "Content-Type": "application/json",
+                    },
+                    body: JSON.stringify(payload),
+                });
+                if (response.ok) {
+                    break;
+                }
+                errorText = await response.text().catch(() => "");
+                // Se for erro transitório do servidor ClickUp (5xx) ou limite de taxa (429), tenta novamente com backoff
+                if ((response.status >= 500 || response.status === 429) && attempt < this.config.maxAttempts) {
+                    await new Promise((r) => setTimeout(r, attempt * 2000));
+                    continue;
+                }
+                break;
+            }
+            if (!response || !response.ok) {
+                throw new Error(`Falha ao sincronizar chunk ${i + 1}/${chunks.length} no ClickUp (status ${response?.status || "unknown"}): ${errorText}`);
             }
             // Intervalo de segurança para respeitar rate limits (exceto no último chunk)
             if (i < chunks.length - 1 && this.config.rateLimitDelayMs > 0) {
