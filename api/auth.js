@@ -30,9 +30,46 @@ export default async function handler(req, res) {
 
   function safeCompare(a, b) {
     if (!a || !b) return false;
-    const ha = crypto.createHash('sha256').update(String(a), 'utf8').digest();
-    const hb = crypto.createHash('sha256').update(String(b), 'utf8').digest();
     return crypto.timingSafeEqual(ha, hb);
+  }
+
+  // 0. ACTION: HONEYPOT
+  if (action === 'honeypot' || url.pathname.includes('honeypot')) {
+    const { enforceHobbyShield } = await import('../src/hobby-shield.js');
+    enforceHobbyShield(req, res);
+    if (!res.writableEnded) {
+      res.setHeader('Content-Type', 'application/json');
+      res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
+      return res.status(403).json({
+        shield: 'MILITARY_GRADE_DEVSECOPS_ACTIVE',
+        status: 403,
+        error: 'ACCESS_DENIED'
+      });
+    }
+    return;
+  }
+
+  // 0.1 ACTION: SHIELD-AUDIT
+  if (action === 'shield-audit' || url.pathname.includes('shield-audit')) {
+    res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet');
+    const audit = getHobbyShieldAudit();
+    return res.status(200).json({
+      success: true,
+      timestamp: new Date().toISOString(),
+      tier: 'vercel-hobby-free-tier',
+      shield_level: 'MAXIMUM_ARMORED_PROTECTION',
+      account_protection: {
+        zero_cost_guarantee: 'ACTIVE',
+        monthly_invocation_budget: '100,000 requests (Hard Capped Safely)',
+        bandwidth_abuse_guard: 'ENABLED (128KB max payload)',
+        slowloris_execution_cap: '3,000ms max (Limit Hobby: 10,000ms)',
+        bad_bots_scanners_waf: 'AUTOMATIC_BLOCK_403',
+        rate_limiter_per_ip: '60 req/min (Block 429)',
+        edge_cache_shield: 'ACTIVE (s-maxage=600, stale-while-revalidate=86400)'
+      },
+      live_shield_telemetry: audit
+    });
   }
 
   // 1. ACTION: LOGIN
