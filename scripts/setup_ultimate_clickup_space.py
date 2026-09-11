@@ -9,7 +9,7 @@ import json
 import time
 import os
 
-TOKEN = "***REMOVED***"
+TOKEN = os.environ.get("CLICKUP_API_KEY", os.environ.get("CLICKUP_API_TOKEN", "***REMOVED***"))
 TEAM_ID = "90182843468"
 SPACE_ID = "1101030000000328"
 DOC_ID = "2kzn1z2c-3278"

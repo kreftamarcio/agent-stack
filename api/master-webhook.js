@@ -137,12 +137,9 @@ export default async function handler(req, res) {
       clickup: {
         workspace_id: '90182843468',
         workspace_name: 'Q1 Digital',
-        app_name: 'skills',
-        client_id: 'E1MQOLT9EEWV8JF1OFLJKTP4UG5RGE1A',
-        brain_ready: true,
+        mode: 'deterministic_webhook_automations',
         webhooks_active: [
-          'cf0ebfc8-d71c-4cff-a0f4-71afc9334afc',
-          '7c631b30-dce8-43c4-a12a-8fe7ab4c6ed1'
+          '88e1a492-cf56-4809-85c8-89d2042c7c04'
         ]
       },
       role: 'MASTER_AUTOMATION_MOTHER_WEBHOOK',
