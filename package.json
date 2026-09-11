@@ -22,6 +22,7 @@
     "auth:github:info": "node --env-file=.env scripts/github-pat/read.mjs info",
     "extract:hyperagent": "python3 scripts/extract_hyperagent_folder.py",
     "scrape:skills": "npx tsx scripts/run-extreme-scraper.ts",
+    "scrape:extreme": "npx tsx scripts/extreme_scraper_hub.ts",
     "gate:no-fake-auth": "! rg -n '\\\"?authenticated\\\"?\\\\s*:\\\\s*true' app/ lib/ api/ src/ --glob '!*.test.ts'",
     "jobs:hunt": "node --env-file=.env node_modules/.bin/tsx scripts/run-serper-job-hunter.ts",
     "skills:scrape:serper": "npx tsx scripts/run-serper-skill-scraper.ts",
