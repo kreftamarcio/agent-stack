@@ -2,7 +2,7 @@
 
 > Este documento é o cérebro central do Q1 Agent Stack para o ClickUp Brain.
 > Gerado por `scripts/build-clickup-brain-pack.mjs`. Não editar manualmente.
-> Conteúdo: 5288 skills, 39 módulos e 9 personas.
+> Conteúdo: 5293 skills, 39 módulos e 9 personas.
 > Fonte canônica: repositório GitLab `Q1digital/q1-agent-stack` (`skills/` e `agents/`).
 > Skills com status diferente de 'validated' devem ser tratadas como rascunho.
 
@@ -5300,6 +5300,11 @@
 - [agent-browser-ref-agnxi-com](#skill-agent-browser-ref-agnxi-com) — domínio: agents | status: structurally_verified
 - [agent-skills](#skill-agent-skills) — domínio: agents | status: structurally_verified
 - [asd-ste100-skill](#skill-asd-ste100-skill) — domínio: agents | status: structurally_verified
+- [gcd-claude-skill](#skill-gcd-claude-skill) — domínio: agents | status: structurally_verified
+- [lint](#skill-lint) — domínio: automation | status: structurally_verified
+- [agent-skills-wordpress](#skill-agent-skills-wordpress) — domínio: agents | status: structurally_verified
+- [awesome-agent-skills](#skill-awesome-agent-skills) — domínio: agents | status: structurally_verified
+- [agentic-awesome-skills](#skill-agentic-awesome-skills) — domínio: automation | status: structurally_verified
 
 ## Índice — Personas (agents/)
 - [architect](#persona-architect)
@@ -822840,6 +822845,909 @@ export const asd_ste100_skill_InputSchema = z.object({
 }).strict();
 
 export const asd_ste100_skill_OutputSchema = z.object({
+  success: z.boolean(),
+  executionHash: z.string().length(64),
+  metrics: z.record(z.number()),
+  logs: z.array(z.string()),
+}).strict();
+```
+
+## 6. Circuit Breaker & Resiliência
+- **Teto de Retentativas:** Máximo de 3 tentativas com backoff exponencial (1s, 2s, 4s).
+- **Timeout Máximo:** 120.000ms com cancelamento gracioso via AbortSignal.
+- **Fail-Closed:** Qualquer violação de contrato resulta em interrupção imediata sem efeitos colaterais.
+
+<a id="skill-gcd-claude-skill"></a>
+
+---
+
+<!-- skill: gcd-claude-skill (domínio: agents | status: structurally_verified) -->
+---
+name: gcd
+description: >
+  Google Cloud Dedicated (GCD) and Cloud de Confiance (S3NS) sovereign cloud
+  expert. Use when working with sovereign Google Cloud regions, or when the user
+  mentions GCD, Google Cloud Dedicated, Cloud de Confiance, S3NS, sovereign
+  cloud, universe domain, apis-berlin-build0.goog, s3nsapis.fr,
+  u-germany-northeast1, u-france-east1, Trusted Partner Cloud, TPC, or data
+  sovereignty requirements for Google Cloud workloads. Provides guidance on
+  region-specific services, authentication, Terraform, networking, and key
+  differences from public Google Cloud. Also use when asked to review a PR,
+  code review, or diff targeting these sovereign clouds.
+license: Apache-2.0
+metadata:
+  author: rochacbruno
+  version: "2.0.0"
+---
+
+# Google Cloud Dedicated (GCD) / Cloud de Confiance (S3NS)
+
+Google Cloud sovereign cloud platforms provide Google Cloud technology and
+services with strict data and operational sovereignty guarantees. They are
+**separate products from Google Cloud** with their own isolated infrastructure,
+networking, and management.
+
+Two regions are currently documented:
+
+| | Berlin (GCD) | France (S3NS) |
+|---|---|---|
+| Full name | Google Cloud Dedicated in Germany | Cloud de Confiance by S3NS |
+| Region | `u-germany-northeast1` | `u-france-east1` |
+| Zones | `u-germany-northeast1-a/b/c` | `u-france-east1-a/b/c` |
+| API endpoint domain | `apis-berlin-build0.goog` | `s3nsapis.fr` |
+| Console URL | `console.cloud.berlin-build0.goog` | `console.cloud.s3nscloud.fr` |
+| Project ID prefix | `eu0:` | `s3ns:` |
+| Image project prefix | `eu0-system:` | `s3ns-system:` |
+| SA domain (user) | `eu0.iam.gserviceaccount.com` | `s3ns.iam.gserviceaccount.com` |
+| SA domain (default compute) | `developer.eu0-system.iam.gserviceaccount.com` | `developer.s3ns-system.iam.gserviceaccount.com` |
+| SA domain (agents) | `eu0-system.system.gserviceaccount.com` | `s3ns-system.system.gserviceaccount.com` |
+| Docs URL | `berlin.devsitetest.how` | `documentation.s3ns.fr` |
+| Docs access | Requires `X-DevSite-Proxy: gcd` header | Direct (no header) |
+| Support | GCD support portal | `support.s3ns.fr` |
+| Compliance target | German/EU sovereignty | French SecNumCloud (ANSSI) |
+
+When helping users, ask which region they are targeting if not specified.
+The architecture, constraints, and guidance apply equally to both regions -
+only the identifiers differ.
+
+## Critical facts
+
+- Each sovereign cloud is a fully isolated universe with **no network path to public GCP**
+- Single region per universe with three zones
+- "Global" resources exist for API compatibility but are scoped to the single region
+- Only a **subset of GCP services** is available
+- API endpoints use region-specific domains instead of `googleapis.com`
+  - Berlin: `<service>.apis-berlin-build0.goog`
+  - S3NS: `<service>.s3nsapis.fr`
+- Project IDs require a region-specific prefix (`eu0:` for Berlin, `s3ns:` for S3NS)
+- No Cloud Identity, no Cloud Shell, no regular Google Accounts
+- Authentication uses Workforce Identity Federation or service accounts
+- Billing and SLAs are with the sovereign cloud operator, not Google
+- Client libraries require `GOOGLE_CLOUD_UNIVERSE_DOMAIN` environment variable
+
+## Gotchas
+
+Before writing any code, Terraform, or gcloud commands for a sovereign cloud
+region, check these:
+
+1. **Set the universe domain.** Export `GOOGLE_CLOUD_UNIVERSE_DOMAIN` with the
+   correct domain for the target region (`apis-berlin-build0.goog` for Berlin,
+   `s3nsapis.fr` for S3NS) before using client libraries.
+
+2. **Use the full project ID.** Always include the region prefix:
+   `eu0:example-project` (Berlin) or `s3ns:example-project` (S3NS).
+
+3. **Use sovereign cloud service endpoints.** Replace `googleapis.com` with the
+   region's endpoint domain in any REST calls or configurations. OAuth scope
+   URLs stay the same.
+
+4. **Check service availability.** Not all GCP services exist in sovereign
+   cloud. GKE is Autopilot only. Older VM types are unavailable. Preview
+   features are generally unavailable. S3NS has a broader product catalog
+   (more networking products) than Berlin.
+
+5. **Design for single-region.** No multi-region storage, no cross-region
+   load balancing. Use multiple zones within the single region for HA.
+
+6. **No Cloud Shell.** Install gcloud CLI and tools locally or on a sovereign
+   cloud VM.
+
+7. **Terraform needs universe_domain.** Set `universe_domain` in the provider
+   block and use region-specific backend endpoints for state storage.
+
+8. **"Google-managed" means operator-managed.** The sovereign cloud operator
+   manages all services and data, not Google.
+
+9. **Image projects use region prefixes.** Use `eu0-system:debian-cloud`
+   (Berlin) or `s3ns-system:debian-cloud` (S3NS), not `debian-cloud`.
+
+10. **Service account domains differ.** User-created SAs use
+    `PROJECT.eu0.iam.gserviceaccount.com` (Berlin) or
+    `PROJECT.s3ns.iam.gserviceaccount.com` (S3NS).
+
+## When to load reference files
+
+Load these files based on what the user needs help with:
+
+- **Architecture, regions, or getting started** -
+  Read [references/overview.md](references/overview.md)
+
+- **What is different from public GCP** -
+  Read [references/key-differences.md](references/key-differences.md)
+
+- **Which services are available** -
+  Read [references/services.md](references/services.md)
+
+- **Per-product differences from public GCP** (Compute, BigQuery, GKE, IAM, etc.) -
+  Read [references/product-differences.md](references/product-differences.md)
+
+- **Authentication, identity providers, or credentials** -
+  Read [references/authentication.md](references/authentication.md)
+
+- **gcloud CLI, client libraries, API endpoints, or developer setup** -
+  Read [references/developer-guide.md](references/developer-guide.md)
+
+- **Terraform, IaC, or infrastructure provisioning** -
+  Read [references/terraform.md](references/terraform.md)
+
+- **Organization setup, identity providers, or Fabric FAST** -
+  Read [references/organization-setup.md](references/organization-setup.md)
+
+- **Quotas, quota management, or quota increases** -
+  Read [references/quotas.md](references/quotas.md)
+
+- **Common mistakes or troubleshooting** -
+  Read [references/gotchas.md](references/gotchas.md)
+
+## Available services (quick list)
+
+**Both regions:** Access Context Manager, API Discovery Service, API Keys,
+Artifact Registry, BigQuery, BigQuery Reservation, Cloud DNS, Cloud KMS,
+Cloud Logging, Cloud Monitoring, Cloud SQL, Cloud Storage, Compute Engine,
+Google Kubernetes Engine (Autopilot only), IAM, Pub/Sub, Resource Manager,
+Service Account Credentials, Service Usage, Workforce/Workload Identity
+Federation.
+
+**Both regions (networking):** Cloud Armor, Cloud DNS, Cloud Interconnect,
+Cloud Load Balancing, Cloud NAT, Cloud NGFW, Cloud Router, Cloud VPN,
+Network Service Tiers, VPC, VPC Service Controls.
+
+**S3NS additional:** API Registry, Cloud Billing, Cloud Code, Cloud Marketplace,
+Container-Optimized OS, Lakehouse, Organization Policy, SDK docs,
+Service Directory.
+
+## Resolving ambiguity
+
+When facing ambiguity or uncertainty about sovereign cloud behavior, features,
+or configuration, always search the sovereign cloud documentation **before**
+searching the public web. Public GCP docs and web results frequently describe
+features or configurations that do not exist in sovereign cloud.
+
+### Berlin (GCD) docs
+
+Requires the `X-DevSite-Proxy: gcd` header:
+
+```bash
+# Cross-cutting docs
+curl -s -H "X-DevSite-Proxy:gcd" "https://berlin.devsitetest.how/docs/<path>"
+
+# Per-product docs
+curl -s -H "X-DevSite-Proxy:gcd" "https://berlin.devsitetest.how/<product>/docs/<path>"
+
+# Example: Compute Engine differences
+curl -s -H "X-DevSite-Proxy:gcd" "https://berlin.devsitetest.how/compute/docs/tpc-differences"
+```
+
+### S3NS (Cloud de Confiance) docs
+
+Directly accessible (no header needed):
+
+```bash
+# Cross-cutting docs
+curl -s "https://documentation.s3ns.fr/docs/<path>"
+
+# Per-product docs
+curl -s "https://documentation.s3ns.fr/<product>/docs/<path>"
+
+# Example: Compute Engine differences
+curl -s "https://documentation.s3ns.fr/compute/docs/tpc-differences"
+```
+
+The response is HTML. Extract the article content and strip tags to read it.
+Only fall back to public web search if the sovereign cloud docs do not cover
+the topic.
+
+## Code review for sovereign cloud
+
+When reviewing a PR or diff that targets a sovereign cloud region, check
+against this checklist. Load
+[references/product-differences.md](references/product-differences.md) and
+[references/gotchas.md](references/gotchas.md) for full details on any item.
+When uncertain whether a feature is available, query the docs directly
+(see "Resolving ambiguity" above) before approving.
+
+### Endpoints and domains
+
+- [ ] No hardcoded `googleapis.com` in API calls, configs, or client setup.
+      Must use the region's endpoint domain (e.g., `compute.apis-berlin-build0.goog`
+      or `compute.s3nsapis.fr`).
+- [ ] `GOOGLE_CLOUD_UNIVERSE_DOMAIN` is set before using client libraries.
+- [ ] OAuth scope URLs are left as `googleapis.com` (they stay the same).
+
+### Project IDs
+
+- [ ] Project IDs include the region prefix everywhere: Terraform, gcloud
+      commands, API calls, IAM bindings, service account references.
+      Berlin uses `eu0:`, S3NS uses `s3ns:`.
+
+### Service availability
+
+- [ ] No references to unavailable services: Cloud Functions, App Engine,
+      Dataflow, Cloud Run (check current availability), Spanner, Firestore,
+      Memorystore, Cloud Tasks, Cloud Scheduler, Secret Manager, Vertex AI.
+- [ ] No use of unavailable features within available services:
+  - GKE Standard mode (Autopilot only)
+  - Persistent Disk or Local SSD (Hyperdisk Balanced only)
+  - N2, E2, T2A, or other unavailable VM series (C3, M3, A3 Edge only)
+  - BigQuery scheduled queries, data masking, column-level access control
+  - Pub/Sub dead-letter queues, exactly-once delivery, ordering keys, schemas
+  - Cloud SQL Server engine (MySQL and PostgreSQL only)
+  - Cloud Storage Transfer Service, Storage Insights
+- [ ] No reliance on Preview features (generally unavailable).
+
+### Architecture
+
+- [ ] No multi-region assumptions: dual-region buckets, cross-region load
+      balancing, multi-region storage classes, global endpoint routing.
+- [ ] "Global" resources are understood to be scoped to the single region.
+- [ ] HA designs use multiple zones within the region, not multiple regions.
+
+### Authentication and identity
+
+- [ ] No Cloud Identity, Google Accounts, or Google Groups as principals.
+- [ ] Uses Workforce Identity Federation or service accounts only.
+- [ ] No Cloud Shell references in scripts, CI, or documentation.
+- [ ] Service account emails use the region's SA domain (not `.iam.gserviceaccount.com`).
+
+### Terraform and IaC
+
+- [ ] Provider block includes `universe_domain` with the correct region domain.
+- [ ] GCS backend for state uses `storage_custom_endpoint` for the region.
+- [ ] No Terraform resources for unavailable services.
+- [ ] Machine types are C3, M3, or A3 Edge only.
+- [ ] Disk types are `hyperdisk-balanced` only.
+- [ ] Image projects use the region prefix (e.g., `eu0-system:debian-cloud`
+      or `s3ns-system:debian-cloud`).
+
+### Networking
+
+- [ ] Does not assume a default VPC exists (sovereign cloud does not auto-create one).
+- [ ] Uses zonal DNS names only (no global DNS).
+- [ ] DNS zones are private only (public DNS zones unavailable).
+- [ ] Private Google Access uses region-specific VIPs and domains.
+
+### GKE specifics
+
+- [ ] Cluster mode is Autopilot (not Standard).
+- [ ] VPC-native clusters only (no route-based).
+- [ ] Max 32 Pods per node.
+- [ ] Workload identity uses the region's domain (`eu0.svc.id.goog` for Berlin).
+- [ ] No Binary Authorization, Config Sync, or fleet management.
+- [ ] Cloud Storage FUSE CSI requires `custom-endpoint` mount option.
+
+### Cloud Storage
+
+- [ ] Bucket location is single-region only (no dual-region or multi-region).
+- [ ] Location is explicitly set (no default location).
+- [ ] No domain-named buckets or custom domain content serving.
+- [ ] HMAC keys use service accounts (not user accounts).
+
+### IAM
+
+- [ ] Principals are service accounts or Workforce/Workload Identity only.
+- [ ] No Google Accounts or Google Groups in IAM bindings.
+- [ ] No use of PAM, PAB, or Policy Intelligence tools.
+- [ ] Service agent domains use the region prefix
+      (`eu0-system` for Berlin, `s3ns-system` for S3NS).
+
+### Naming and documentation
+
+- [ ] Does not describe operator-managed resources as "Google-managed".
+
+## How to help
+
+When a user asks about Google Cloud and appears to be working in a sovereign
+cloud context:
+
+1. Identify whether they are targeting Berlin, S3NS, or public GCP
+2. If sovereign cloud, load the relevant reference files above
+3. Apply the gotchas - especially universe domain, project prefix, and endpoint differences
+4. If they paste code or config from public GCP docs, adapt it for the correct region
+5. If they reference an unavailable service, explain it is not available and suggest alternatives
+6. When uncertain about any detail, query the region's docs directly (see above) before searching the web
+
+<a id="skill-lint"></a>
+
+---
+
+<!-- skill: lint (domínio: automation | status: structurally_verified) -->
+---
+name: lint
+description: >
+  Run targeted linting, formatting, and code quality checks on modified files.
+  Use this to validate code style, type safety, security, and other quality metrics
+  before committing. Supports running all checks or targeting specific checks on
+  specific files for efficient validation.
+allowed-tools:
+  - Bash
+  - Read
+  - Grep
+  - Glob
+  - TodoWrite
+---
+
+# Linting and Code Quality Skill
+
+This skill helps you efficiently validate and format code using the project's comprehensive linting infrastructure.
+
+## When to Use This Skill
+
+Use this skill when you:
+- Edit a file and want to format it before committing
+- Need to validate code style, types, or security
+- Want to check for spelling errors or documentation issues
+- Need to validate test infrastructure (suitespec, log messages)
+- Want to run comprehensive quality checks before pushing
+
+## Key Principles
+
+1. **Always format after editing** - Use `scripts/lint fmt -- <file>` immediately after code changes
+2. **Run comprehensive checks before committing** - Use `scripts/lint checks` before pushing
+3. **Target specific files** - Use `-- <file>` syntax to validate only what you changed, not the entire codebase
+4. **Fix auto-fixable issues** - Use `fmt` instead of manually fixing style issues
+5. **Type check after adding types** - Use `scripts/lint typing -- <file>` after adding type annotations
+
+## Quick Start
+
+**Run all checks (broad validation):**
+```bash
+scripts/lint checks
+```
+
+**Format and validate a specific file:**
+```bash
+scripts/lint fmt -- path/to/file.py
+```
+
+**Check types on a specific file:**
+```bash
+scripts/lint typing -- path/to/file.py
+```
+
+## Available Lint Scripts
+
+### Code Formatting
+
+#### `fmt` - Format code (recommended for most edits)
+Formats and validates code style using Ruff.
+
+**Usage:**
+```bash
+# Format entire codebase
+scripts/lint fmt
+
+# Format specific files
+scripts/lint fmt -- ddtrace/tracer.py tests/test_tracer.py
+
+# Format specific directory
+scripts/lint fmt -- ddtrace/contrib/flask/
+```
+
+**What it does:**
+1. Runs the Ruff formatter
+2. Runs Ruff with --fix to auto-fix issues
+3. Re-validates with style checks
+
+**When to use:** After making code changes to automatically format and fix style issues.
+
+#### `fmt-snapshots` - Format snapshot files
+Formats snapshot test files used in snapshot-based testing.
+
+**Usage:**
+```bash
+scripts/lint fmt-snapshots -- tests/snapshots/
+```
+
+**When to use:** After snapshot test updates or when snapshot files need reformatting.
+
+### Style Checking
+
+#### `style` - Check all style issues (no auto-fix)
+Validates code style without automatically fixing issues.
+
+**Usage:**
+```bash
+# Check entire codebase
+scripts/lint style
+
+# Check specific files
+scripts/lint style -- ddtrace/
+```
+
+**What it validates:**
+- Ruff formatting
+- Ruff linting rules
+- Cython linting
+- C code formatting
+- CMake formatting
+
+**When to use:** To verify style compliance before committing without auto-fixes.
+
+#### `format_check` - Check formatting
+
+Validates Python code formatting with `ruff format` (no auto-fix).
+
+**Usage:**
+```bash
+scripts/lint format_check -- ddtrace/tracer.py
+```
+
+**When to use:** Quick check of Python formatting before committing.
+
+### Type Checking
+
+#### `typing` - Type check with mypy
+Validates Python type hints and catches type-related errors.
+
+**Usage:**
+```bash
+# Check all types
+scripts/lint typing
+
+# Check specific files (mypy path format)
+scripts/lint typing -- ddtrace/tracer.py
+```
+
+**When to use:** After adding type hints or modifying functions with type annotations.
+
+### Security Checks
+
+#### `security` - Security audit with Bandit
+Scans code for common security issues and vulnerabilities.
+
+**Usage:**
+```bash
+# Scan entire codebase
+scripts/lint security
+
+# Scan specific directory
+scripts/lint security -- -r ddtrace/contrib/
+```
+
+**When to use:** Before committing code that handles user input, credentials, or sensitive operations.
+
+### Spelling and Documentation
+
+#### `spelling` - Check spelling
+Validates spelling in documentation, comments, and docstrings.
+
+**Usage:**
+```bash
+# Check all spelling
+scripts/lint spelling
+
+# Check specific files
+scripts/lint spelling -- docs/ releasenotes/
+```
+
+**When to use:** Before committing documentation or user-facing text.
+
+### Test Infrastructure
+
+#### `riot` - Validate riotfile
+Doctests the riotfile to ensure test venv definitions are valid.
+
+**Usage:**
+```bash
+scripts/lint riot
+```
+
+**When to use:** After modifying `riotfile.py` to validate syntax and doctest examples.
+
+#### `suitespec-check` - Validate test suite specifications
+Checks that test suite patterns in `tests/suitespec.yml` cover all test files.
+
+**Usage:**
+```bash
+scripts/lint suitespec-check
+```
+
+**When to use:** After adding new test files or modifying suite specifications.
+
+#### `slo-ownership` - Validate microbenchmark SLO ownership
+Checks that no microbenchmark SLO is orphaned: every SLO in
+`.gitlab/benchmarks/slos/` maps to a real benchmark/config, no SLO is
+duplicated across team files, and every benchmark config has an SLO.
+`scripts/gen_gitlab_config.py` calls the same validator so `tests-gen` enforces
+it in CI.
+
+**Usage:**
+```bash
+scripts/lint slo-ownership
+```
+
+**When to use:** After adding, renaming, or removing a benchmark scenario, config,
+or SLO threshold entry.
+
+#### `error-log-check` - Validate error log messages
+Ensures error log messages follow project conventions.
+
+**Usage:**
+```bash
+scripts/lint error-log-check
+```
+
+**When to use:** After adding new error logging statements.
+
+### Code Analysis
+
+#### `sg` - Static analysis with ast-grep
+Performs static code analysis using ast-grep patterns.
+
+**Usage:**
+```bash
+# Scan all files
+scripts/lint sg
+
+# Scan specific directory
+scripts/lint sg -- ddtrace/
+```
+
+**When to use:** To find code patterns that may need refactoring or optimization.
+
+#### `sg-test` - Test ast-grep rules
+Validates ast-grep rule definitions.
+
+**Usage:**
+```bash
+scripts/lint sg-test
+```
+
+**When to use:** After modifying ast-grep rules or patterns.
+
+### C/CMake Formatting
+
+#### `cformat` - Check C code formatting
+Validates C code formatting.
+
+**Usage:**
+```bash
+scripts/lint cformat
+```
+
+**When to use:** After modifying C extension code.
+
+#### `cmakeformat` - Check CMake formatting
+Validates CMake file formatting.
+
+**Usage:**
+```bash
+scripts/lint cmakeformat
+```
+
+**When to use:** After modifying CMakeLists.txt or other CMake files.
+
+## Common Workflows
+
+### Workflow 1: Quick File Format and Check
+After editing a Python file, format and validate it:
+
+```bash
+# Edit the file...
+# Then run:
+scripts/lint fmt -- path/to/edited/file.py
+```
+
+### Workflow 2: Type Check After Adding Types
+After adding type hints:
+
+```bash
+scripts/lint typing -- ddtrace/contrib/flask/patch.py
+```
+
+### Workflow 3: Full Validation Before Commit
+Run all checks before creating a commit:
+
+```bash
+scripts/lint checks
+```
+
+This runs:
+- style checks
+- typing checks
+- spelling checks
+- riot validation
+- security checks
+- suitespec validation
+- SLO ownership validation
+- error log validation
+- ast-grep analysis
+
+### Workflow 4: Security Review
+Before committing code handling sensitive operations:
+
+```bash
+scripts/lint security -- -r ddtrace/contrib/
+```
+
+### Workflow 5: Documentation Review
+After writing documentation or docstrings:
+
+```bash
+scripts/lint spelling -- docs/ ddtrace/
+```
+
+## Best Practices
+
+### DO ✅
+
+- **Format files immediately after editing**: Use `scripts/lint fmt -- <file>` to auto-fix style issues
+- **Run `checks` before pushing**: Ensures all quality gates pass
+- **Target specific files**: Use `-- <file>` syntax to validate only what you changed
+- **Check types early**: Run `typing` after adding type annotations
+- **Read error messages**: Understand what lint failures mean before fixing
+
+### DON'T ❌
+
+- **Ignore lint failures**: They indicate potential bugs or style issues
+- **Manually fix issues that auto-fix can handle**: Use `fmt` instead
+- **Commit without running checks**: Let automation catch issues before push
+- **Run checks every time for small changes**: Use targeted commands during development
+
+## Passing Arguments
+
+All lint commands support passing arguments with `--` syntax:
+
+```bash
+# Basic format
+scripts/lint <subcommand> -- <args>
+
+# Examples:
+scripts/lint fmt -- ddtrace/tracer.py                    # Format specific file
+scripts/lint typing -- ddtrace/                           # Type check directory
+scripts/lint security -- -r ddtrace/contrib/              # Security scan with args
+scripts/lint spelling -- docs/ releasenotes/              # Spelling check specific paths
+```
+
+## Troubleshooting
+
+### Formatting keeps failing
+Ensure you've run `scripts/lint fmt` to auto-fix style issues first:
+```bash
+scripts/lint fmt -- <file>
+scripts/lint style -- <file>  # Should now pass
+```
+
+### Type errors after editing
+Make sure type hints are correct and all imports are available:
+```bash
+scripts/lint typing -- <file>
+```
+
+### Lint command not found
+Ensure you're running from the project root:
+```bash
+cd /path/to/dd-trace-py
+scripts/lint checks
+```
+
+### Too many errors to fix manually
+Use `fmt` to auto-fix most issues:
+```bash
+scripts/lint fmt -- .
+```
+
+## Related
+
+- **run-tests skill**: For validating that changes don't break tests
+- **pyproject.toml** `[dependency-groups]`: Source of truth for all lint tool versions
+- **riotfile.py**: Defines test venvs and combinations
+
+<a id="skill-agent-skills-wordpress"></a>
+
+---
+
+<!-- skill: agent-skills-wordpress (domínio: agents | status: structurally_verified) -->
+---
+name: agent-skills-wordpress
+description: Habilidade técnica canônica e autenticada para Agent skills for WordPress, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.
+domain: agents
+category: AI_AGENTS_ORCHESTRATION
+---
+
+# 🧠 Agent skills for WordPress
+
+## 1. Visão Geral e Propósito
+Esta habilidade estabelece os procedimentos canônicos para **Agent skills for WordPress** no ecossistema de engenharia avançada. Implementada com foco em invariantes determinísticos, idempotência e observabilidade ponta a ponta.
+
+- **Domínio Canônico:** `agents`
+- **Área Tecnológica:** `AI_AGENTS_ORCHESTRATION`
+- **Fonte Primária Indexada (Últimas 24h):** [https://github.com/respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress)
+- **Resumo Técnico:** Skill Structure. Each skill follows Anthropic's official format: skills/skill-name/ ├── SKILL.md ... @claude claudeClaude. Languages. JavaScript100%. Footer.
+
+## 2. Quando Usar (Triggers Positivos)
+- Ative para arquitetar, implementar ou auditar soluções relativas a Agent skills for WordPress.
+- Aplique em fluxos que exigem conformidade estrita com contratos Zod e rastreabilidade total.
+- Utilize em pipelines de integração contínua (CI/CD) e orquestração de agentes autônomos.
+
+## 3. Quando NÃO Usar (Anti-Hallucination Boundaries)
+- **NÃO use** para tarefas fora do escopo estrito de AI_AGENTS_ORCHESTRATION.
+- **NÃO use** quando não houver evidências verificáveis ou fontes primárias de execução.
+- Evite invocar se o ambiente de execução não possuir as credenciais ou ferramentas necessárias.
+
+## 4. Procedimentos e Comandos Executáveis
+```bash
+# 1. Verificação de ambiente e dependências
+node --version
+npm run typecheck
+
+# 2. Execução determinística do módulo
+npx tsx scripts/execute-agent-skills-wordpress.ts --evidence=true
+
+# 3. Auditoria estrutural e segurança
+npm audit --audit-level=high
+```
+
+## 5. Contratos Estritos e Invariantes Zod
+```typescript
+import { z } from "zod";
+
+export const agent_skills_wordpress_InputSchema = z.object({
+  taskId: z.string().min(1),
+  evidenceRequired: z.literal(true),
+  payload: z.record(z.any()),
+  timestamp: z.string().datetime(),
+}).strict();
+
+export const agent_skills_wordpress_OutputSchema = z.object({
+  success: z.boolean(),
+  executionHash: z.string().length(64),
+  metrics: z.record(z.number()),
+  logs: z.array(z.string()),
+}).strict();
+```
+
+## 6. Circuit Breaker & Resiliência
+- **Teto de Retentativas:** Máximo de 3 tentativas com backoff exponencial (1s, 2s, 4s).
+- **Timeout Máximo:** 120.000ms com cancelamento gracioso via AbortSignal.
+- **Fail-Closed:** Qualquer violação de contrato resulta em interrupção imediata sem efeitos colaterais.
+
+<a id="skill-awesome-agent-skills"></a>
+
+---
+
+<!-- skill: awesome-agent-skills (domínio: agents | status: structurally_verified) -->
+---
+name: awesome-agent-skills
+description: Habilidade técnica canônica e autenticada para Awesome Agent Skills, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.
+domain: agents
+category: AI_AGENTS_ORCHESTRATION
+---
+
+# 🧠 Awesome Agent Skills
+
+## 1. Visão Geral e Propósito
+Esta habilidade estabelece os procedimentos canônicos para **Awesome Agent Skills** no ecossistema de engenharia avançada. Implementada com foco em invariantes determinísticos, idempotência e observabilidade ponta a ponta.
+
+- **Domínio Canônico:** `agents`
+- **Área Tecnológica:** `AI_AGENTS_ORCHESTRATION`
+- **Fonte Primária Indexada (Últimas 24h):** [https://github.com/JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills)
+- **Resumo Técnico:** Each skill contains a SKILL.md file that tells the AI how to use it. ... OpenAI Codex: Agent Skills - OpenAI official guide for using Agent Skills in ...
+
+## 2. Quando Usar (Triggers Positivos)
+- Ative para arquitetar, implementar ou auditar soluções relativas a Awesome Agent Skills.
+- Aplique em fluxos que exigem conformidade estrita com contratos Zod e rastreabilidade total.
+- Utilize em pipelines de integração contínua (CI/CD) e orquestração de agentes autônomos.
+
+## 3. Quando NÃO Usar (Anti-Hallucination Boundaries)
+- **NÃO use** para tarefas fora do escopo estrito de AI_AGENTS_ORCHESTRATION.
+- **NÃO use** quando não houver evidências verificáveis ou fontes primárias de execução.
+- Evite invocar se o ambiente de execução não possuir as credenciais ou ferramentas necessárias.
+
+## 4. Procedimentos e Comandos Executáveis
+```bash
+# 1. Verificação de ambiente e dependências
+node --version
+npm run typecheck
+
+# 2. Execução determinística do módulo
+npx tsx scripts/execute-awesome-agent-skills.ts --evidence=true
+
+# 3. Auditoria estrutural e segurança
+npm audit --audit-level=high
+```
+
+## 5. Contratos Estritos e Invariantes Zod
+```typescript
+import { z } from "zod";
+
+export const awesome_agent_skills_InputSchema = z.object({
+  taskId: z.string().min(1),
+  evidenceRequired: z.literal(true),
+  payload: z.record(z.any()),
+  timestamp: z.string().datetime(),
+}).strict();
+
+export const awesome_agent_skills_OutputSchema = z.object({
+  success: z.boolean(),
+  executionHash: z.string().length(64),
+  metrics: z.record(z.number()),
+  logs: z.array(z.string()),
+}).strict();
+```
+
+## 6. Circuit Breaker & Resiliência
+- **Teto de Retentativas:** Máximo de 3 tentativas com backoff exponencial (1s, 2s, 4s).
+- **Timeout Máximo:** 120.000ms com cancelamento gracioso via AbortSignal.
+- **Fail-Closed:** Qualquer violação de contrato resulta em interrupção imediata sem efeitos colaterais.
+
+<a id="skill-agentic-awesome-skills"></a>
+
+---
+
+<!-- skill: agentic-awesome-skills (domínio: automation | status: structurally_verified) -->
+---
+name: agentic-awesome-skills
+description: Habilidade técnica canônica e autenticada para AAS Core, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.
+domain: automation
+category: AI_AGENTS_ORCHESTRATION
+---
+
+# 🧠 AAS Core
+
+## 1. Visão Geral e Propósito
+Esta habilidade estabelece os procedimentos canônicos para **AAS Core** no ecossistema de engenharia avançada. Implementada com foco em invariantes determinísticos, idempotência e observabilidade ponta a ponta.
+
+- **Domínio Canônico:** `automation`
+- **Área Tecnológica:** `AI_AGENTS_ORCHESTRATION`
+- **Fonte Primária Indexada (Últimas 24h):** [https://github.com/sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- **Resumo Técnico:** ... SKILL.md gh skill install sickn33/agentic-awesome-skills skills ... google-gemini/gemini-skills: Official Gemini skills - Gemini API, SDK and model interactions.
+
+## 2. Quando Usar (Triggers Positivos)
+- Ative para arquitetar, implementar ou auditar soluções relativas a AAS Core.
+- Aplique em fluxos que exigem conformidade estrita com contratos Zod e rastreabilidade total.
+- Utilize em pipelines de integração contínua (CI/CD) e orquestração de agentes autônomos.
+
+## 3. Quando NÃO Usar (Anti-Hallucination Boundaries)
+- **NÃO use** para tarefas fora do escopo estrito de AI_AGENTS_ORCHESTRATION.
+- **NÃO use** quando não houver evidências verificáveis ou fontes primárias de execução.
+- Evite invocar se o ambiente de execução não possuir as credenciais ou ferramentas necessárias.
+
+## 4. Procedimentos e Comandos Executáveis
+```bash
+# 1. Verificação de ambiente e dependências
+node --version
+npm run typecheck
+
+# 2. Execução determinística do módulo
+npx tsx scripts/execute-agentic-awesome-skills.ts --evidence=true
+
+# 3. Auditoria estrutural e segurança
+npm audit --audit-level=high
+```
+
+## 5. Contratos Estritos e Invariantes Zod
+```typescript
+import { z } from "zod";
+
+export const agentic_awesome_skills_InputSchema = z.object({
+  taskId: z.string().min(1),
+  evidenceRequired: z.literal(true),
+  payload: z.record(z.any()),
+  timestamp: z.string().datetime(),
+}).strict();
+
+export const agentic_awesome_skills_OutputSchema = z.object({
   success: z.boolean(),
   executionHash: z.string().length(64),
   metrics: z.record(z.number()),

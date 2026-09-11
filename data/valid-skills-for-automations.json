@@ -1,13 +1,13 @@
 {
-  "total_valid_skills": 5288,
-  "total_skills": 5288,
-  "timestamp": "2026-09-11T05:10:23.364Z",
+  "total_valid_skills": 5293,
+  "total_skills": 5293,
+  "timestamp": "2026-09-11T05:14:51.580Z",
   "canonical_version": "5.026-CANONICAL-UNIFIED",
   "categories": {
     "Product, Growth & Business Ops": 276,
-    "Documents, Automation & Office": 1409,
+    "Documents, Automation & Office": 1411,
     "Security & Compliance": 283,
-    "AI Agents & LLM Engineering": 740,
+    "AI Agents & LLM Engineering": 743,
     "Design, Frontend & UI/UX": 538,
     "Evals, Quality Assurance & Testing": 315,
     "Coding, DevOps & Infra": 1593,
@@ -15,9 +15,9 @@
   },
   "macro_categories": {
     "Product, Growth & Business Ops": 276,
-    "Documents, Automation & Office": 1409,
+    "Documents, Automation & Office": 1411,
     "Security & Compliance": 283,
-    "AI Agents & LLM Engineering": 740,
+    "AI Agents & LLM Engineering": 743,
     "Design, Frontend & UI/UX": 538,
     "Evals, Quality Assurance & Testing": 315,
     "Coding, DevOps & Infra": 1593,
@@ -8059,6 +8059,19 @@
       "path": "skills/q1-agent-stack/modules/agent-skills-skill-md-specification-and-authoring-rules/SKILL.md"
     },
     {
+      "id": "agent-skills-wordpress",
+      "name": "agent-skills-wordpress",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para Agent skills for WordPress, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/agent-skills-wordpress/SKILL.md"
+    },
+    {
       "id": "agent-specification",
       "name": "agent-specification",
       "category": "Documents, Automation & Office",
@@ -8252,6 +8265,19 @@
       "automation_ready": true,
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/agentic-actions-auditor/SKILL.md"
+    },
+    {
+      "id": "agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "category": "Documents, Automation & Office",
+      "original_category": "Documents, Automation & Office",
+      "description": "Habilidade técnica canônica e autenticada para AAS Core, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "automation",
+      "path": "skills/authenticated-tech-48h/agentic-awesome-skills/SKILL.md"
     },
     {
       "id": "agentic-coding-workflow",
@@ -11697,6 +11723,19 @@
       "automation_ready": true,
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/awareness-stage-mapper/SKILL.md"
+    },
+    {
+      "id": "awesome-agent-skills",
+      "name": "awesome-agent-skills",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para Awesome Agent Skills, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/awesome-agent-skills/SKILL.md"
     },
     {
       "id": "aws-advisor",
@@ -30978,6 +31017,19 @@
       "path": "skills/q1-agent-stack/modules/game-engine/SKILL.md"
     },
     {
+      "id": "gcd-claude-skill",
+      "name": "gcd",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": ">",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/gcd-claude-skill/SKILL.md"
+    },
+    {
       "id": "gcloud-auth-verification",
       "name": "gcloud-auth-verification",
       "category": "Documents, Automation & Office",
@@ -40362,6 +40414,19 @@
       "automation_ready": true,
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/linkerd-patterns/SKILL.md"
+    },
+    {
+      "id": "lint",
+      "name": "lint",
+      "category": "Documents, Automation & Office",
+      "original_category": "Documents, Automation & Office",
+      "description": ">",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "automation",
+      "path": "skills/authenticated-tech-48h/lint/SKILL.md"
     },
     {
       "id": "lint-and-validate",
