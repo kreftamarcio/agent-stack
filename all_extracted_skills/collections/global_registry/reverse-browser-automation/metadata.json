@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:reverse-browser-automation",
+  "name": "reverse-browser-automation",
+  "slug": "reverse-browser-automation",
+  "full_slug": "global_registry__reverse-browser-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workflows, and network observation during analysis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1687_24a909e968f4_reverse-browser-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1687_24a909e968f4_reverse-browser-automation/SKILL.md",
+  "size_bytes": 1558,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

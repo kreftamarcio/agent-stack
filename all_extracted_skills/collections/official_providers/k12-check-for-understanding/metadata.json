@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:k12-check-for-understanding",
+  "name": "k12-check-for-understanding",
+  "slug": "k12-check-for-understanding",
+  "full_slug": "official_providers__k12-check-for-understanding",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.8,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/k12-teacher-skills/k12-check-for-understanding_197b6faca414/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/k12-teacher-skills/k12-check-for-understanding_197b6faca414/SKILL.md",
+  "size_bytes": 8286,
+  "word_count": 1316,
+  "has_frontmatter": true,
+  "tags": []
+}

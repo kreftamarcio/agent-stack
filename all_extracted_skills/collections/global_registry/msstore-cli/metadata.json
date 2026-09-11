@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:msstore-cli",
+  "name": "msstore-cli",
+  "slug": "msstore-cli",
+  "full_slug": "global_registry__msstore-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Microsoft Store Developer CLI (msstore) for publishing Windows applications to the Microsoft Store. Use when asked to configure Store credentials, list Store apps, check submission status, publish submissions, manage pac",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0839_d71a1123d60f_msstore-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0839_d71a1123d60f_msstore-cli/SKILL.md",
+  "size_bytes": 16293,
+  "word_count": 2240,
+  "has_frontmatter": true,
+  "tags": []
+}

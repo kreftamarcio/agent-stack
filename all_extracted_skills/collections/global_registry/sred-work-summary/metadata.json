@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sred-work-summary",
+  "name": "sred-work-summary",
+  "slug": "sred-work-summary",
+  "full_slug": "global_registry__sred-work-summary",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2960_d3ba27698a31_sred-work-summary/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2960_d3ba27698a31_sred-work-summary/SKILL.md",
+  "size_bytes": 1410,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

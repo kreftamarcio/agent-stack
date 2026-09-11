@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:debate-review",
+  "name": "debate-review",
+  "slug": "debate-review",
+  "full_slug": "global_registry__debate-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 18.21,
+  "description": "Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local working tree, posted as inline comments or printed. Use for any PR/MR review request, or a local review before a PR exists.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3944_46ad8ccbf151_debate-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3944_46ad8ccbf151_debate-review/SKILL.md",
+  "size_bytes": 1840,
+  "word_count": 206,
+  "has_frontmatter": true,
+  "tags": []
+}

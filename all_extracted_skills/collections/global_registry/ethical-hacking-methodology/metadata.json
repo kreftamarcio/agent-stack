@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ethical-hacking-methodology",
+  "name": "ethical-hacking-methodology",
+  "slug": "ethical-hacking-methodology",
+  "full_slug": "global_registry__ethical-hacking-methodology",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five stages of ethical hacking methodology, essential tools, attack techniques, and professional reporting fo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2462_672828d1c7ed_ethical-hacking-methodology/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2462_672828d1c7ed_ethical-hacking-methodology/SKILL.md",
+  "size_bytes": 1675,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

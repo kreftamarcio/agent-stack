@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tools",
+  "name": "tools",
+  "slug": "tools",
+  "full_slug": "global_registry__tools",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.88,
+  "description": "Invoke a registered skill from the current skill listing. BLOCKING REQUIREMENT: when a skill from the listing matches the user's request, you MUST cal",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1325_b93efc150031_tools/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1325_b93efc150031_tools/SKILL.md",
+  "size_bytes": 821,
+  "word_count": 115,
+  "has_frontmatter": true,
+  "tags": []
+}

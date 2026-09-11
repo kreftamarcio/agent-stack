@@ -1,0 +1,16 @@
+{
+  "name": "code-review",
+  "description": "Pake project adapter for Waza check/code-review. Use for TypeScript CLI, Rust/Tauri, release artifact, and CI review.",
+  "url": "https://raw.githubusercontent.com/tw93/pake/refs/heads/main/.agents/skills/code-review/SKILL.md",
+  "project": "/tw93/pake",
+  "verified": true,
+  "versionCommitSha": "aceb23f",
+  "benchmarkScore": 92,
+  "relevance": 255.5654296875,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 6589
+}

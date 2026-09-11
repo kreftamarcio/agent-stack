@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:case-review",
+  "name": "case-review",
+  "slug": "case-review",
+  "full_slug": "global_registry__case-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path traceability, work-item coverage, timeline consistency, and artifact hashes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5517_a4d9af21f167_case-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5517_a4d9af21f167_case-review/SKILL.md",
+  "size_bytes": 1619,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

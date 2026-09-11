@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wordpress",
+  "name": "wordpress",
+  "slug": "wordpress",
+  "full_slug": "global_registry__wordpress",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.88,
+  "description": "Complete WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening. Includes WordPress 7.0 features: Real-Time Collaboration, AI",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2007_320c3899b81f_wordpress/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2007_320c3899b81f_wordpress/SKILL.md",
+  "size_bytes": 1617,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

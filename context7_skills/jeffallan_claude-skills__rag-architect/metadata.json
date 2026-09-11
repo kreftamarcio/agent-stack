@@ -1,0 +1,15 @@
+{
+  "name": "rag-architect",
+  "description": "Designs and implements production-grade RAG systems by chunking documents, generating embeddings, configuring vector stores, building hybrid search pipelines, applying reranking, and evaluating retrieval quality. Use when building RAG systems, vector databases, or knowledge-grounded AI applications requiring semantic search, document retrieval, context augmentation, similarity search, or embedding-based indexing.",
+  "url": "https://raw.githubusercontent.com/jeffallan/claude-skills/refs/heads/main/skills/rag-architect/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "c7afefb",
+  "benchmarkScore": 93,
+  "installCount": 6,
+  "project": "/jeffallan/claude-skills",
+  "relevance": 60.89852523803711,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "rag"
+  ]
+}

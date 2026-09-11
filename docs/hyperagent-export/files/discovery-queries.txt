@@ -1,0 +1,59 @@
+DISCOVERY QUERIES LOG — Q1 Stack Agent Skills Research
+Run at: 2026-09-07T18:27:00Z – 18:45:00Z (approx)
+
+GITHUB INTEGRATION (authenticated, read-only actions only)
+1.  search_repositories q="SKILL.md agent skills" perPage=10 → 1859 total_count
+2.  search_repositories q="claude skills collection agent instructions" perPage=10 → 22 total_count
+3.  search_repositories q="awesome copilot instructions cursor rules collection" perPage=8 → 1 total_count
+4.  search_repositories q="repo:openai/openai-cookbook OR repo:google-gemini/cookbook OR repo:github/awesome-copilot" → ERROR (only logical operators)
+5.  search_repositories q="repo:promptfoo/promptfoo" → 1 result (promptfoo)
+6.  search_repositories q="promptfoo OR openai/evals OR deepeval evaluation methodology prompts" → 5 low-relevance results
+7.  get_file_contents anthropics/skills / → 7 root items
+8.  get_file_contents anthropics/skills /skills → 19 skill dirs
+9.  get_file_contents anthropics/skills /spec → 1 file (agent-skills-spec.md)
+10. get_file_contents anthropics/skills README.md → Apache-2.0 stated
+11. get_file_contents anthropics/skills THIRD_PARTY_NOTICES.md → third-party deps only
+12. list_commits anthropics/skills main perPage=1 → sha 41bbe19d 2026-09-03
+13. get_file_contents bergside/awesome-design-skills / → 4 root items
+14. get_file_contents bergside/awesome-design-skills LICENSE → MIT confirmed
+15. list_commits bergside/awesome-design-skills main perPage=1 → sha f631a09b 2026-06-28
+16. get_file_contents softaworks/agent-toolkit / → 13 root items
+17. get_file_contents softaworks/agent-toolkit LICENSE → MIT confirmed
+18. list_commits softaworks/agent-toolkit main perPage=1 → sha 3027f20f 2026-03-05
+19. get_file_contents openai/openai-cookbook / → 12 root items
+20. get_file_contents openai/openai-cookbook LICENSE → MIT confirmed
+21. list_commits openai/openai-cookbook main perPage=1 → sha a78f3f37 2026-09-01
+22. get_file_contents microsoft/SkillOpt / → 25 root items
+23. get_file_contents microsoft/SkillOpt LICENSE → MIT confirmed
+24. list_commits microsoft/SkillOpt main perPage=1 → sha 79124b37 2026-09-05
+25. get_file_contents mxyhi/ok-skills / → 45+ items (30+ skill dirs)
+26. get_file_contents mxyhi/ok-skills LICENSE → Apache-2.0 confirmed
+27. list_commits mxyhi/ok-skills main perPage=1 → sha 0375d017 2026-09-05
+28. get_file_contents google-gemini/cookbook / → 11 root items
+29. get_file_contents google-gemini/cookbook LICENSE → Apache-2.0 confirmed
+30. list_commits google-gemini/cookbook main perPage=1 → sha 29f8ee21 2026-09-04
+31. list_commits promptfoo/promptfoo main perPage=1 → sha eb18c53d 2026-09-07
+32. get_file_contents promptfoo/promptfoo LICENSE → MIT confirmed
+33. get_file_contents abdullahkhawer/devops-skills / → 7 root items (skills/ dir confirmed)
+
+EXA SEARCH (1 call, file too large to read fully)
+34. ExaSearch q="agentskills.io agent skills specification SKILL.md" → >25k tokens, file saved; partial read only
+
+GITLAB PUBLIC API (unauthenticated curl)
+35. GET /api/v4/projects?search=agent+skills&visibility=public&per_page=20 → 8 results shown
+    Notable: jscheer/agent-skills (2026-09-04), ChristophBluem/agent-skills (2026-09-02),
+             civitas-connect/.../agent-skills (2026-09-04), Sas/grfsas-skills (2026-09-03)
+    All: no license field in API response
+
+SEARCHES NOT ATTEMPTED (budget exhausted or not required)
+- GitLab searches 2-4: "SKILL.md", "claude skills", "ai agent playbook"
+- github/awesome-copilot direct repo fetch
+- openai/evals direct repo fetch
+- confident-ai/deepeval direct repo fetch
+- Anthropic evaluation docs page fetch
+- EverMind-AI/SkillCorpus license/commit fetch
+
+TOTAL GITHUB INTEGRATION CALLS: 33
+TOTAL EXA CALLS: 1
+TOTAL GITLAB API CALLS: 1 (Bash curl)
+GRAND TOTAL: 35 of 45-request budget used

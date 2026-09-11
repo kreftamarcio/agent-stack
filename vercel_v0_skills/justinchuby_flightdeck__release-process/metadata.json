@@ -1,0 +1,14 @@
+{
+  "name": "release-process",
+  "description": "Step-by-step release process for Flightdeck, based on v0.3.0. Covers code cleanup, versioning, changelog, testing, and publishing.",
+  "url": "https://raw.githubusercontent.com/justinchuby/flightdeck/refs/heads/main/.github/skills/release-process/SKILL.md",
+  "project": "/justinchuby/flightdeck",
+  "verified": true,
+  "versionCommitSha": "51d4221",
+  "benchmarkScore": 98,
+  "relevance": 21.11200714111328,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "v0"
+  ]
+}

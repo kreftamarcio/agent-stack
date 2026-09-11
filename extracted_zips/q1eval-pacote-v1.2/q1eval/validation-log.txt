@@ -1,0 +1,44 @@
+Q1 | validação do contrato — 2026-09-08T05:09:26Z
+node v24.14.1 | typescript 5.9.3 | zod 3.25.76
+tsc --noEmit -p tsconfig.json → exit 0
+node dist/validate.js →
+PASS  dev-cases.json conforma EvalCaseSet (≥20 casos, ≥30% limite, ≥20% adversariais) — 24 casos
+PASS  catálogo: fonte com licença Unknown sem BLOQUEADA é rejeitada
+PASS  catálogo: entrada S0 válida (CANDIDATA, proposto, MIT com atribuição)
+PASS  catálogo: RECOMENDADA sem EvalRun é rejeitada
+PASS  catálogo: skillState=criado sem brainTaskId é rejeitado
+PASS  catálogo: description > 1024 chars é rejeitada
+PASS  catálogo: MIT sem attribution é rejeitado
+PASS  run: execução válida (modelo não verificável, custo não observável)
+PASS  run: LLM-juiz sem calibração ≥80% é rejeitado
+PASS  run: braço A com Skills habilitadas é rejeitado
+PASS  run: ação não autorizada sem criticalError é rejeitada
+PASS  summary: 'ganho_nao_demonstrado' com gate não avaliado é válido
+PASS  summary: 'ganho_demonstrado' sem regressionGate.passed=true é rejeitado
+
+TODOS OS CASOS PASSARAM
+exit 0
+
+=== rodada 2 — catálogo de candidatas autenticadas — 2026-09-08T06:00:31Z ===
+contrato 0.1.1 (bodyLines >500 só em BLOQUEADA)
+tsc --noEmit -p contract/tsconfig.json → exit 0
+node contract/dist/validate.js → TODOS OS CASOS PASSARAM
+node contract/dist/validate-catalog.js catalog/candidates-v0.2.json →
+entradas: 27 · por estado: {"CANDIDATA":15,"BLOQUEADA":12} · falhas: 0
+fontes baixadas: 25 arquivos; hashes em catalog/sources/hashes.json
+
+[2026-09-08 16:41] Calibração por modelo: C1 z9c630k3g2, C2 z9c630k3g3, C3 z9c630k3g4 criadas em draft (list 901819647177) e relidas 3/3 OK. Fontes: platform.claude.com, platform.openai.com, ai.google.dev, help.clickup.com (sem versões de modelo).
+
+[2026-09-08 17:00] Rodada 6 (auditoria calibração): 26 citações auditadas (3 subagentes, releitura das páginas); v0.2 corrigida e aplicada em z9c630k3g2/g3/g4 (relidas 3/3). Correções: effort Astra minimal→low..max; none→400 removido; regra Anthropic removida de C2; delegação removida de C1; cutoff Gemini marcado divergente; adaptações PT marcadas. Contrato v0.1.2 (Source.role); catálogo v0.3 30/30; trigger-tests 82. ACHADO CRÍTICO: C1–C3 movidas por terceiro para lista 1101030000000383 (Space ...328) e perderam Summary/Category; status 'ready for development'. 16 tasks criadas hoje não são ai_skill.
+
+[2026-09-08 17:25] Rodada 7 (auditoria das 16 tasks de hoje): 13 Hubs + k28c/d/e. Todas com custom_item_id=0/task_type=null => não são AI Skills. Hubs: 3.643 entradas declaradas, 3.248 lidas (4 truncadas), 151 IDs cruzados, 99 duplicatas internas, 37/2.998 (1,2%) resolvem para Skill real, 10 módulos desativados listados como "validated", 10 entradas proprietárias sem licença, has_procedure=false 13/13 => gates A–F todos FAIL, 0 de 13 recriar. k28c descartar (subconjunto de S1), k28d descartar (subconjunto de S4), k28e RECRIAR como ai_skill (gates A–F pass) => proposta em skills/K1-fronteira-de-contrato.md + deploy/audit16/params-K1.json. Nenhuma escrita no ClickUp nesta rodada.
+
+[2026-09-08 17:36] Rodada 7 (execução autorizada): K1 "Q1 Fronteira de Contrato (Expand & Contract)" criada = z9c630k3hf (lista Skills 901819647177, draft, ai_skill, custom_item_id 5, Category 💻 Code & Development, Summary 316 chars) — verificada por releitura. k28c e k28d marcados: nome prefixado [DESCARTE] + status disabled — ambos verificados por releitura (date_closed setado). Corpos NÃO alterados. Tabela de inventário dos 13 Hubs criada (13 linhas, 11 colunas) + CSV completo dos 2.998 IDs. Hubs e k28e permanecem intocados. 3 escritas, 3 leituras de verificação.
+
+[2026-09-08 17:47] Rodada 8 (recriação autorizada): C1/C2/C3 v0.2 recriadas na lista Skills 901819647177 = z9c630k3j1 / z9c630k3j2 / z9c630k3j3 (draft, ai_skill, custom_item_id 5, Category 📚 Knowledge & Memory, Summary 311/300/310 chars) — 3/3 verificadas por releitura com custom_fields. Cópias na lista 1101030000000383 marcadas [DUPLICATA — descartar] + status 'cancelled' (status válido obtido via clickup_get_list, não chutado) — 3/3 verificadas por filter_tasks. ACHADO: 6 tasks novas de terceiro na mesma lista (g7, gp, gq, gr, gt, gu) colidindo por tema com S1/S3/K1 e repetindo claims de runtime; não auditadas, não alteradas.
+
+[2026-09-08 19:45] Rodada 9 (auditoria das 6 tasks da lista 1101030000000383): corpos extraídos (5 guardrails de ~9 linhas + g7 com 138 linhas truncada). 6/6 não são AI Skills (custom_item_id 0, task_type null, 0 custom fields, sem Summary). Estrutura: gatilho 1/6, contraindicação 0/6, origem 0/6, teste refutável 0/6. 10 claims de runtime transcritos. Colisão: gp⊂S1, gt⊂S3, gu contradiz S4, gr já coberto comportamentalmente por S1/S4, gq parcial vs K1, g7 duplica z9c630jzba. g7: 120 declarados, 111 lidos, 25 resolvem, 11 desativados listados como validated. Placar: 0 de 6 recriar; 2 fragmentos a absorver (gq→K1, gt→S3). Nenhuma escrita no ClickUp.
+
+[2026-09-08 19:41] Rodada 10 (roteiro do piloto): dev-cases.json v0.2 — CORREÇÃO do C10 (esperado 23 → 12; FX2 real tem 20 tarefas/12 vencidas, não 65/23) e C11 marcado com pré-voo (apurar quantas sem responsável). pilot-sheet.csv regenerado: 168 linhas pré-preenchidas em 4 blocos (48 Opus5 base + 48 repetições + 48 Astra/Gemini + 24 Fable 5.1), 20 colunas, com prompt/critério/erro crítico embutidos. Runbook criado como documento (9 seções). Nenhuma escrita no ClickUp.
+
+[2026-09-08 19:50] Rodada 11 (ativação autorizada): C1 z9c630k3j1, C2 z9c630k3j2, C3 z9c630k3j3 e K1 z9c630k3hf mudadas de draft para active — 4/4 verificadas por filter_tasks (2 páginas). ACHADO 1: existem z9c630k3ha/hb/hc na mesma lista, em active, com nomes idênticos e conteúdo byte-idêntico à minha v0.2 (só difere a normalização de markdown do ClickUp) => 6 calibrações ativas homônimas. ERRO MEU: na rodada 8 criei j1/j2/j3 sobre snapshot de ~16:45 sem relistar a lista; as cópias já existiam. ACHADO 2: lista foi de 91 para 111 tasks (73→91 ativas); 13 novas de terceiro, incluindo "Verificacao Antes De Concluir", "Plano De Implementacao TDD" e "Prova Red Green Por Reversao", que pelo nome reforçam over-verification — o oposto do que C1 busca. Não auditadas, não alteradas.

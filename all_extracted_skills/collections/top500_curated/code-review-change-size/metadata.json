@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:code-review-change-size",
+  "name": "code-review-change-size",
+  "slug": "code-review-change-size",
+  "full_slug": "top500_curated__code-review-change-size",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 79.55,
+  "description": "Change size guidance (800 lines)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/190_code-review-change-size/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/190_code-review-change-size/SKILL.md",
+  "size_bytes": 466,
+  "word_count": 73,
+  "has_frontmatter": true,
+  "tags": []
+}

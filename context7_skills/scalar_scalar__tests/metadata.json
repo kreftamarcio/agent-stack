@@ -1,0 +1,15 @@
+{
+  "name": "tests",
+  "description": "Write clear, maintainable Vitest and Playwright tests with precise assertions, consistent structure, and strong behavioral coverage.",
+  "url": "https://raw.githubusercontent.com/scalar/scalar/refs/heads/main/.agents/skills/tests/SKILL.md",
+  "project": "/scalar/scalar",
+  "verified": true,
+  "versionCommitSha": "5220557",
+  "benchmarkScore": 82,
+  "installCount": 2,
+  "relevance": 45.53601837158203,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "testing"
+  ]
+}

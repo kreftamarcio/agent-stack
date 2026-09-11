@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:calc",
+  "name": "calc",
+  "slug": "calc",
+  "full_slug": "global_registry__calc",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2288_379c3be03170_calc/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2288_379c3be03170_calc/SKILL.md",
+  "size_bytes": 1278,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

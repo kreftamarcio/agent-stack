@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:test-guard",
+  "name": "test-guard",
+  "slug": "test-guard",
+  "full_slug": "global_registry__test-guard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 17.21,
+  "description": "Review generated or changed test code against universal testing rules before it ships or is presented for approval.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4376_b9f6e3c4c3f3_test-guard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4376_b9f6e3c4c3f3_test-guard/SKILL.md",
+  "size_bytes": 1451,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

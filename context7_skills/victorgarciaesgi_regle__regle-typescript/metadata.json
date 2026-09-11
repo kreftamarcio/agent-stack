@@ -1,0 +1,17 @@
+{
+  "name": "regle-typescript",
+  "description": "TypeScript support for type-safe Regle form validation, rules, and component props.",
+  "url": "https://raw.githubusercontent.com/victorgarciaesgi/regle/refs/heads/main/skills/regle-typescript/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "1a33b4d",
+  "benchmarkScore": 72,
+  "project": "/victorgarciaesgi/regle",
+  "installCount": 3,
+  "relevance": 59.48004150390625,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 783
+}

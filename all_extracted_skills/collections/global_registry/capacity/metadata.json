@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:capacity",
+  "name": "capacity",
+  "slug": "capacity",
+  "full_slug": "global_registry__capacity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 49.07,
+  "description": "Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal deployment locations based on capacity requirements. USE FOR: find capacit",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3674_b35dac5d7001_capacity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3674_b35dac5d7001_capacity/SKILL.md",
+  "size_bytes": 7011,
+  "word_count": 986,
+  "has_frontmatter": true,
+  "tags": []
+}

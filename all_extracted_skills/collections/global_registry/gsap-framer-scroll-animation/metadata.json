@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gsap-framer-scroll-animation",
+  "name": "gsap-framer-scroll-animation",
+  "slug": "gsap-framer-scroll-animation",
+  "full_slug": "global_registry__gsap-framer-scroll-animation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0579_fe71fce36d8c_gsap-framer-scroll-animation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0579_fe71fce36d8c_gsap-framer-scroll-animation/SKILL.md",
+  "size_bytes": 6398,
+  "word_count": 918,
+  "has_frontmatter": true,
+  "tags": []
+}

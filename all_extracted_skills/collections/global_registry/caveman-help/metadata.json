@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:caveman-help",
+  "name": "caveman-help",
+  "slug": "caveman-help",
+  "full_slug": "global_registry__caveman-help",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0297_d4bc394540c6_caveman-help/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0297_d4bc394540c6_caveman-help/SKILL.md",
+  "size_bytes": 2205,
+  "word_count": 309,
+  "has_frontmatter": true,
+  "tags": []
+}

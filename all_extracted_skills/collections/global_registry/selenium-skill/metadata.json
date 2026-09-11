@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:selenium-skill",
+  "name": "selenium-skill",
+  "slug": "selenium-skill",
+  "full_slug": "global_registry__selenium-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generates production-grade Selenium WebDriver automation scripts and tests in Java, Python, JavaScript, C#, Ruby, or PHP. Supports local execution and TestMu AI cloud with 3000+ browser/OS combinations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6818_db19c32286c3_selenium-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6818_db19c32286c3_selenium-skill/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

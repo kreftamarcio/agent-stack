@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bench-read",
+  "name": "bench-read",
+  "slug": "bench-read",
+  "full_slug": "global_registry__bench-read",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.04,
+  "description": "Read artifacts from the shared bench — the workspace where desks leave findings, verdicts, and work products for each other and the operator.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0960_30f7f4947f13_bench-read/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0960_30f7f4947f13_bench-read/SKILL.md",
+  "size_bytes": 3013,
+  "word_count": 471,
+  "has_frontmatter": true,
+  "tags": []
+}

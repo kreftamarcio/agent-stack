@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-app-onboard",
+  "name": "azure-app-onboard",
+  "slug": "azure-app-onboard",
+  "full_slug": "top500_curated__azure-app-onboard",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.28,
+  "description": "End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Analyzes your app, auto-detects the right Azure services, scaffolds infras",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/493_azure-app-onboard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/493_azure-app-onboard/SKILL.md",
+  "size_bytes": 6544,
+  "word_count": 919,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,92 @@
+{
+ "id": "7ba18b6f43e3",
+ "company": "larksuite",
+ "tier": "registry",
+ "official": false,
+ "owner": "larksuite",
+ "repo": "cli",
+ "repo_full": "larksuite/cli",
+ "branch": "main",
+ "skill_path": "skills/lark-okr/SKILL.md",
+ "skill_dir": "skills/lark-okr",
+ "dir_name": "lark-okr",
+ "url": "https://github.com/larksuite/cli/blob/main/skills/lark-okr/SKILL.md",
+ "name": "lark-okr",
+ "description": "飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看对齐关系时使用。不负责：待办任务管理（lark-task）、日程/会议安排（lark-calendar）、绩效评估",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "requires": {
+   "bins": [
+    "lark-cli"
+   ]
+  },
+  "cliHelp": "lark-cli okr --help"
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name",
+  "version"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 25,
+ "n_files": 26,
+ "total_bytes": 163192,
+ "body_words": 932,
+ "n_headings": 21,
+ "n_code_blocks": 2,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra"
+ ],
+ "ai_engineer_relevance": "medium",
+ "ai_keyword_hits": 0,
+ "repo_stars": 17049,
+ "repo_forks": 1381,
+ "repo_pushed_at": "2026-09-07T16:29:43Z",
+ "repo_pushed_days_ago": 0,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
+ "meta_source": "api.github.com",
+ "registry_installs": 367924,
+ "registry_weekly_installs": 88777,
+ "registry_installs_24h": null,
+ "registry_rank": 133,
+ "registry_official_badge": false,
+ "content_sha1": "013ef9176dd9de73",
+ "body_sha1": "d317d35e7b3b5afe",
+ "body_chars": 7566,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 78.43,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 20.15,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 6,
+  "adoption": 9.28
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 266
+}

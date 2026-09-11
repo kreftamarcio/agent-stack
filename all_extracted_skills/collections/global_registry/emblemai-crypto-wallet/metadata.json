@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:emblemai-crypto-wallet",
+  "name": "emblemai-crypto-wallet",
+  "slug": "emblemai-crypto-wallet",
+  "full_slug": "global_registry__emblemai-crypto-wallet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.75,
+  "description": "Crypto wallet management across 7 blockchains via EmblemAI Agent Hustle API. Balance checks, token swaps, portfolio analysis, and transaction execution for Solana, Ethereum, Base, BSC, Polygon, Hedera, and Bitcoin.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7919_cff5e9410eaa_emblemai-crypto-wallet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7919_cff5e9410eaa_emblemai-crypto-wallet/SKILL.md",
+  "size_bytes": 1726,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

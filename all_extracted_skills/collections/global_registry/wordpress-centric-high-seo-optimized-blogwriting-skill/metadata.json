@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "name": "wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "slug": "wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "full_slug": "global_registry__wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7201_839ba817c2b7_wordpress-centric-high-seo-optimized-blogwriting-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7201_839ba817c2b7_wordpress-centric-high-seo-optimized-blogwriting-skill/SKILL.md",
+  "size_bytes": 1820,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

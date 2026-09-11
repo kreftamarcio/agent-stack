@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ios-developer",
+  "name": "ios-developer",
+  "slug": "ios-developer",
+  "full_slug": "global_registry__ios-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6169_7f605093a8c6_ios-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6169_7f605093a8c6_ios-developer/SKILL.md",
+  "size_bytes": 1499,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

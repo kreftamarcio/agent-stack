@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-auth",
+  "name": "convex-auth",
+  "slug": "convex-auth",
+  "full_slug": "global_registry__convex-auth",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.54,
+  "description": "Add authentication (passkeys/OAuth) to the current Convex app, including the auth.config.ts wiring.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3276_3b9f4600c1d4_convex-auth/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3276_3b9f4600c1d4_convex-auth/SKILL.md",
+  "size_bytes": 2995,
+  "word_count": 388,
+  "has_frontmatter": true,
+  "tags": []
+}

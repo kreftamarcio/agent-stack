@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:nextjs",
+  "name": "nextjs",
+  "slug": "nextjs",
+  "full_slug": "vercel_v0__nextjs",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Next.js App Router expert guidance. Use when building, debugging, or architecting Next.js applications — routing, Server Components, Server Actions, Cache Components, layouts, middleware/proxy, data fetching, rendering s",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/leonvanzyl_agentic-coding-starter-kit__nextjs/SKILL.md",
+  "relative_path": "vercel_v0_skills/leonvanzyl_agentic-coding-starter-kit__nextjs/SKILL.md",
+  "size_bytes": 17983,
+  "word_count": 1862,
+  "has_frontmatter": true,
+  "tags": []
+}

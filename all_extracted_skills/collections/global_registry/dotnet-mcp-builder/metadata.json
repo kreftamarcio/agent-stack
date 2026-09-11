@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dotnet-mcp-builder",
+  "name": "dotnet-mcp-builder",
+  "slug": "dotnet-mcp-builder",
+  "full_slug": "global_registry__dotnet-mcp-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Build Model Context Protocol (MCP) servers in C#/.NET against the current ModelContextProtocol 2.x NuGet packages. Helps with cases the model gets wrong without guidance — stale versions (0.x preview or 1.x-era defaults)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0561_8056708d53e0_dotnet-mcp-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0561_8056708d53e0_dotnet-mcp-builder/SKILL.md",
+  "size_bytes": 8614,
+  "word_count": 1121,
+  "has_frontmatter": true,
+  "tags": []
+}

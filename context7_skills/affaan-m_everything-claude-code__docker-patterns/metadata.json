@@ -1,0 +1,15 @@
+{
+  "name": "docker-patterns",
+  "description": "Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration. Use when setting up containerized development environments or reviewing Docker configurations.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.kiro/skills/docker-patterns/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "535120d",
+  "benchmarkScore": 82,
+  "installCount": 45,
+  "relevance": 63.633766174316406,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "docker"
+  ]
+}

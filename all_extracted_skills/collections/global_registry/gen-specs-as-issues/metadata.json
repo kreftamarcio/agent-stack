@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gen-specs-as-issues",
+  "name": "gen-specs-as-issues",
+  "slug": "gen-specs-as-issues",
+  "full_slug": "global_registry__gen-specs-as-issues",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "This workflow guides you through a systematic approach to identify missing features, prioritize them, and create detailed specifications for implementation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0802_7bc29a29c1a6_gen-specs-as-issues/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0802_7bc29a29c1a6_gen-specs-as-issues/SKILL.md",
+  "size_bytes": 5870,
+  "word_count": 811,
+  "has_frontmatter": true,
+  "tags": []
+}

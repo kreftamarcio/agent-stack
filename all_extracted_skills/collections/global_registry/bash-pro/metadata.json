@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bash-pro",
+  "name": "bash-pro",
+  "slug": "bash-pro",
+  "full_slug": "global_registry__bash-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master of defensive Bash scripting for production automation, CI/CD\\npipelines, and system utilities. Expert in safe, portable, and testable shell\\nscripts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5419_4ee84f0fc036_bash-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5419_4ee84f0fc036_bash-pro/SKILL.md",
+  "size_bytes": 1487,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

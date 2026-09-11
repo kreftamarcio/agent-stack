@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-docs-write",
+  "name": "gws-docs-write",
+  "slug": "gws-docs-write",
+  "full_slug": "top500_curated__gws-docs-write",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 72.71,
+  "description": "Google Docs: Append text to a document.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/475_gws-docs-write/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/475_gws-docs-write/SKILL.md",
+  "size_bytes": 1137,
+  "word_count": 170,
+  "has_frontmatter": true,
+  "tags": []
+}

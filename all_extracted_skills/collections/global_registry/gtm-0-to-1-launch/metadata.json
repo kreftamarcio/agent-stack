@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-0-to-1-launch",
+  "name": "gtm-0-to-1-launch",
+  "slug": "gtm-0-to-1-launch",
+  "full_slug": "global_registry__gtm-0-to-1-launch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Launch new products from idea to first customers. Use when launching products, finding early adopters, building launch week playbooks, diagnosing why adoption stalls, or learning that press coverage does not equal growth",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0807_2561766045d2_gtm-0-to-1-launch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0807_2561766045d2_gtm-0-to-1-launch/SKILL.md",
+  "size_bytes": 12885,
+  "word_count": 1912,
+  "has_frontmatter": true,
+  "tags": []
+}

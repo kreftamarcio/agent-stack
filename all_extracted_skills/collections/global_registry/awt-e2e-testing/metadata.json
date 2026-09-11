@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:awt-e2e-testing",
+  "name": "awt-e2e-testing",
+  "slug": "awt-e2e-testing",
+  "full_slug": "global_registry__awt-e2e-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.59,
+  "description": "AI-powered E2E web testing \\u2014 eyes and hands for AI coding tools. Declarative YAML scenarios, Playwright execution, visual matching (OpenCV + OCR), platform auto-detection (Flutter/React/Vue), learning DB. Install: n",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3479_c85ba2fc68cb_awt-e2e-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3479_c85ba2fc68cb_awt-e2e-testing/SKILL.md",
+  "size_bytes": 1631,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

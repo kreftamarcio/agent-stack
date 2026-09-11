@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tailwind-patterns",
+  "name": "tailwind-patterns",
+  "slug": "tailwind-patterns",
+  "full_slug": "global_registry__tailwind-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7008_11aa9d341c7f_tailwind-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7008_11aa9d341c7f_tailwind-patterns/SKILL.md",
+  "size_bytes": 1498,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

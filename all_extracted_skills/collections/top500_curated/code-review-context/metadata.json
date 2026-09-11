@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:code-review-context",
+  "name": "code-review-context",
+  "slug": "code-review-context",
+  "full_slug": "top500_curated__code-review-context",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 79.71,
+  "description": "Model visible context",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/171_code-review-context/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/171_code-review-context/SKILL.md",
+  "size_bytes": 662,
+  "word_count": 106,
+  "has_frontmatter": true,
+  "tags": []
+}

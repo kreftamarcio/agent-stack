@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:breakdown-plan",
+  "name": "breakdown-plan",
+  "slug": "breakdown-plan",
+  "full_slug": "global_registry__breakdown-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Issue Planning and Automation prompt that generates comprehensive project plans with Epic > Feature > Story/Enabler > Test hierarchy, dependencies, priorities, and automated tracking.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0767_348c8a1a7964_breakdown-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0767_348c8a1a7964_breakdown-plan/SKILL.md",
+  "size_bytes": 15050,
+  "word_count": 1976,
+  "has_frontmatter": true,
+  "tags": []
+}

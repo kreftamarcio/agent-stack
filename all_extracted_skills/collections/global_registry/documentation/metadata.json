@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:documentation",
+  "name": "documentation",
+  "slug": "documentation",
+  "full_slug": "global_registry__documentation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 54.21,
+  "description": "Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2436_c69a7ec285e5_documentation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2436_c69a7ec285e5_documentation/SKILL.md",
+  "size_bytes": 1328,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

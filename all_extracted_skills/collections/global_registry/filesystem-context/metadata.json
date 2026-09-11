@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:filesystem-context",
+  "name": "filesystem-context",
+  "slug": "filesystem-context",
+  "full_slug": "global_registry__filesystem-context",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context to files for just-in-time loading.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2484_1d02800a6b91_filesystem-context/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2484_1d02800a6b91_filesystem-context/SKILL.md",
+  "size_bytes": 1425,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

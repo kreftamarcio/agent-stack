@@ -1,0 +1,14 @@
+{
+  "name": "llm",
+  "description": "Guidelines for implementing LLM (Language Model) functionality in the application",
+  "url": "https://raw.githubusercontent.com/elie222/inbox-zero/refs/heads/main/.claude/skills/llm/SKILL.md",
+  "project": "/elie222/inbox-zero",
+  "verified": true,
+  "versionCommitSha": "99b6782",
+  "benchmarkScore": 97,
+  "relevance": 70.19095611572266,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "llm"
+  ]
+}

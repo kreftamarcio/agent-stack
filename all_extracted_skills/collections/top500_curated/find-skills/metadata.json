@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:find-skills",
+  "name": "find-skills",
+  "slug": "find-skills",
+  "full_slug": "top500_curated__find-skills",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.36,
+  "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/296_find-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/296_find-skills/SKILL.md",
+  "size_bytes": 5472,
+  "word_count": 846,
+  "has_frontmatter": true,
+  "tags": []
+}

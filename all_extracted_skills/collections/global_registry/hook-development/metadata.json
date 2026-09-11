@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hook-development",
+  "name": "hook-development",
+  "slug": "hook-development",
+  "full_slug": "global_registry__hook-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.7,
+  "description": "This skill should be used when the user asks to \"create a hook\", \"add a PreToolUse/PostToolUse/Stop hook\", \"validate tool use\", \"implement prompt-based hooks\", \"use ${CLAUDE_PLUGIN_ROOT}\", \"set up event-driven automation",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0627_6e337de2f477_hook-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0627_6e337de2f477_hook-development/SKILL.md",
+  "size_bytes": 16246,
+  "word_count": 2104,
+  "has_frontmatter": true,
+  "tags": []
+}

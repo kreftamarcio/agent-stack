@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-scrape",
+  "name": "firecrawl-scrape",
+  "slug": "firecrawl-scrape",
+  "full_slug": "global_registry__firecrawl-scrape",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 39.44,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3725_89e3b0583a0c_firecrawl-scrape/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3725_89e3b0583a0c_firecrawl-scrape/SKILL.md",
+  "size_bytes": 2840,
+  "word_count": 385,
+  "has_frontmatter": true,
+  "tags": []
+}

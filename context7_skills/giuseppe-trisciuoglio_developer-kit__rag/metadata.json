@@ -1,0 +1,14 @@
+{
+  "name": "rag",
+  "description": "Implements document chunking, embedding generation, vector storage, and retrieval pipelines for Retrieval-Augmented Generation systems. Use when building RAG applications, creating document Q&A systems, or integrating AI with knowledge bases.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-ai/skills/rag/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a02e282",
+  "benchmarkScore": 98,
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "relevance": 75.97124481201172,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "rag"
+  ]
+}

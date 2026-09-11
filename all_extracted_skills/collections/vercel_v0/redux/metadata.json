@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:redux",
+  "name": "redux",
+  "slug": "redux",
+  "full_slug": "vercel_v0__redux",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Redux adapter for json-render's StateStore interface. Use when integrating json-render with Redux or Redux Toolkit for state management via @json-render/redux.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/redux/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/redux/SKILL.md",
+  "size_bytes": 2023,
+  "word_count": 276,
+  "has_frontmatter": true,
+  "tags": []
+}

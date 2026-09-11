@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:jobgpt",
+  "name": "jobgpt",
+  "slug": "jobgpt",
+  "full_slug": "global_registry__jobgpt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Job search automation, auto apply, resume generation, application tracking, salary intelligence, and recruiter outreach using the JobGPT MCP server.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6189_a0c1f4d3ead9_jobgpt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6189_a0c1f4d3ead9_jobgpt/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

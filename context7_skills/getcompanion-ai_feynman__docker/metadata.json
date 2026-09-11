@@ -1,0 +1,15 @@
+{
+  "name": "docker",
+  "description": "Execute research code inside isolated Docker containers for safe replication, experiments, and benchmarks. Use when the user selects Docker as the execution environment or asks to run code safely, in isolation, or in a sandbox.",
+  "url": "https://raw.githubusercontent.com/getcompanion-ai/feynman/refs/heads/main/skills/docker/SKILL.md",
+  "project": "/getcompanion-ai/feynman",
+  "verified": false,
+  "versionCommitSha": "9b1e04f",
+  "benchmarkScore": 98,
+  "installCount": 9,
+  "relevance": 67.39371490478516,
+  "trustScore": 7,
+  "matched_queries": [
+    "docker"
+  ]
+}

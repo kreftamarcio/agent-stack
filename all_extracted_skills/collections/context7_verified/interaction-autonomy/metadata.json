@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:interaction-autonomy",
+  "name": "interaction-autonomy",
+  "slug": "interaction-autonomy",
+  "full_slug": "context7_verified__interaction-autonomy",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Control agent autonomy with durable human-in-the-loop approval gates, agent-initiated user-input pauses, and runtime pause/resume/stop controls.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tylerjrbuell_reactive-agents-ts__interaction-autonomy/SKILL.md",
+  "relative_path": "context7_skills/tylerjrbuell_reactive-agents-ts__interaction-autonomy/SKILL.md",
+  "size_bytes": 8000,
+  "word_count": 1038,
+  "has_frontmatter": true,
+  "tags": []
+}

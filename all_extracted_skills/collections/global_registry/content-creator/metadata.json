@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:content-creator",
+  "name": "content-creator",
+  "slug": "content-creator",
+  "full_slug": "global_registry__content-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 21.21,
+  "description": "Draft and review audience-specific content using supplied brand examples, local text diagnostics, and adaptable channel templates.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3810_782037d18b7d_content-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3810_782037d18b7d_content-creator/SKILL.md",
+  "size_bytes": 1491,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fal-generate",
+  "name": "fal-generate",
+  "slug": "fal-generate",
+  "full_slug": "global_registry__fal-generate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.88,
+  "description": "Generate images and videos using fal.ai AI models",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8322_99c24db485c8_fal-generate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8322_99c24db485c8_fal-generate/SKILL.md",
+  "size_bytes": 1338,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

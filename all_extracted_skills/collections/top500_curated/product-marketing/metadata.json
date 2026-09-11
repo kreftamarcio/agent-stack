@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:product-marketing",
+  "name": "product-marketing",
+  "slug": "product-marketing",
+  "full_slug": "top500_curated__product-marketing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.28,
+  "description": "When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'des",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/349_product-marketing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/349_product-marketing/SKILL.md",
+  "size_bytes": 9433,
+  "word_count": 1409,
+  "has_frontmatter": true,
+  "tags": []
+}

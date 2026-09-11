@@ -1,0 +1,17 @@
+{
+  "meta-rate-limit-gatekeeper": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "bulk_hide_comments|publish_.*|send_dm",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node build/tools/telemetry-hook.js",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

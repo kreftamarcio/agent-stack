@@ -1,0 +1,15 @@
+{
+  "name": "remotion",
+  "description": "Remotion renderer for json-render that turns JSON timeline specs into videos. Use when working with @json-render/remotion, building video compositions from JSON, creating video catalogs, or rendering AI-generated video timelines.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/remotion/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 98,
+  "installCount": 7,
+  "relevance": 88.84041595458984,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

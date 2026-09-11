@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:batch-files",
+  "name": "batch-files",
+  "slug": "batch-files",
+  "full_slug": "global_registry__batch-files",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.85,
+  "description": "Expert-level Windows batch file (.bat/.cmd) skill for writing, debugging, and maintaining CMD scripts. Use when asked to \"create a batch file\", \"write a .bat script\", \"automate a Windows task\", \"CMD scripting\", \"batch au",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0510_989be33f1324_batch-files/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0510_989be33f1324_batch-files/SKILL.md",
+  "size_bytes": 17286,
+  "word_count": 2776,
+  "has_frontmatter": true,
+  "tags": []
+}

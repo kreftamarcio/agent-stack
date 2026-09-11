@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo",
+  "name": "seo",
+  "slug": "seo",
+  "full_slug": "global_registry__seo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and GEO. Use as the umbrella skill when the user asks for a full SEO analysis or strategy.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4340_b87ab13e3b0f_seo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4340_b87ab13e3b0f_seo/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

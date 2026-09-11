@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:tailwind-configuration",
+  "name": "tailwind-configuration",
+  "slug": "tailwind-configuration",
+  "full_slug": "vercel_v0__tailwind-configuration",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Use when setting up or customizing Tailwind CSS configuration, theme customization, plugins, and build setup. Covers tailwind.config.js setup and content paths.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/thebushidocollective_han__tailwind-configuration/SKILL.md",
+  "relative_path": "vercel_v0_skills/thebushidocollective_han__tailwind-configuration/SKILL.md",
+  "size_bytes": 11358,
+  "word_count": 1265,
+  "has_frontmatter": true,
+  "tags": []
+}

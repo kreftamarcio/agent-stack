@@ -1,0 +1,4 @@
+1f9d1386e27c75f21bc641ac8bfdffec39234eada856b3eb5438ac0e5d09bcb8  scripts/lib.mjs
+6272a66ad48c36e9a84739e499d15cad1df685e09454c669e5e7307ec4edc668  scripts/verify-access.mjs
+906dcf9fcdc1f4384ace6d1e5f61a386b4cb1d4dae7484b9d8d9770e1f89f4f1  scripts/read.mjs
+95f671e54a5b1088cd6df825e5396831bbecb174eee0fdfc178fd9b348b1daea  scripts/write.mjs

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:magic-ui-generator",
+  "name": "magic-ui-generator",
+  "slug": "magic-ui-generator",
+  "full_slug": "global_registry__magic-ui-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.28,
+  "description": "Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7655_cb8e16e10c8f_magic-ui-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7655_cb8e16e10c8f_magic-ui-generator/SKILL.md",
+  "size_bytes": 1474,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

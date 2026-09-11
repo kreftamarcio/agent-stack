@@ -1,0 +1,20 @@
+{
+  "id": "q1_canonical:tacoclip-eval",
+  "name": "tacoclip-eval",
+  "slug": "tacoclip-eval",
+  "full_slug": "q1_canonical__tacoclip-eval",
+  "collection_id": "q1_canonical",
+  "collection_name": "Q1 Canonical Stack",
+  "tier": "enterprise_q1",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.9,
+  "description": "Avaliação contínua de fidelidade, medição de taxa livre de alucinações e benchmark de qualidade do clipping de mídia.",
+  "file_path": "/home/marcio/Downloads/Hyper/q1stack/src/skills/tacoclip-eval/SKILL.md",
+  "relative_path": "q1stack/src/skills/tacoclip-eval/SKILL.md",
+  "size_bytes": 1587,
+  "word_count": 220,
+  "has_frontmatter": true,
+  "tags": []
+}

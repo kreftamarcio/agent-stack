@@ -1,0 +1,15 @@
+{
+  "name": "code-change-verification",
+  "description": "Run the mandatory verification stack when changes affect runtime code, tests, or build/test behavior in the OpenAI Agents JS monorepo.",
+  "url": "https://raw.githubusercontent.com/openai/openai-agents-js/refs/heads/main/.agents/skills/code-change-verification/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "78df492",
+  "benchmarkScore": 96,
+  "project": "/openai/openai-agents-js",
+  "installCount": 5,
+  "relevance": 55.487892150878906,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "verification"
+  ]
+}

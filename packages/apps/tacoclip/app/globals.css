@@ -1,0 +1,306 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-positive: var(--positive);
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 6px;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+  --font-serif: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/*
+  ════════════════════════════════════════════════════════════════════════
+  IDENTIDADE VISUAL TACO — tema claro institucional (padrão)
+  ════════════════════════════════════════════════════════════════════════
+  Paleta extraída por amostragem de pixel da logomarca oficial
+  (WhatsApp Image 2026-07-30, 1600x900), não estimada a olho:
+
+    #FC9700 / #FE9900  arco do "C" e ponto central  → #FF9900
+    #323232            letras T, A, O (grafite, NÃO preto)
+    #F7F7F7            fundo da logomarca (65,2% dos pixels)
+    #E5E4E4            2º tom dominante (7,9%)
+
+  O "C" da marca é um ALVO: arco aberto com ponto ao centro, terminais
+  cortados a 90°. Para um produto de clipagem isso não é ornamento — é a
+  promessa: acertar a menção certa. O motivo governa estado ativo,
+  alertas e indicadores de cobertura.
+
+  Antes desta versão o app era dark-only (#000 void), o que INVERTIA a
+  identidade da marca. Relatório entregue a cliente é claro, não escuro.
+  O tema escuro segue disponível em .dark para operação noturna.
+  ════════════════════════════════════════════════════════════════════════
+*/
+:root {
+  color-scheme: light;
+
+  --brand-orange: #ff9900;
+  --brand-orange-deep: #e07f00;
+  --brand-graphite: #323232;
+
+  --bg-void: #f7f7f7;
+  --bg-base: #ffffff;
+  --bg-raised: #ffffff;
+  --bg-sunken: #f1f1f1;
+  --bg-hover: #fafafa;
+
+  --background: #f7f7f7;
+  --foreground: #323232;
+  --card: #ffffff;
+  --card-foreground: #323232;
+  --popover: #ffffff;
+  --popover-foreground: #323232;
+  --primary: #e07f00;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f1f1;
+  --secondary-foreground: #323232;
+  --muted: #f1f1f1;
+  /* #595959 sobre #F7F7F7 = 6.4:1 — passa WCAG AA para texto normal.
+     O #787878 anterior dava 4.12:1 e falhava (achado E1 da auditoria). */
+  --muted-foreground: #595959;
+  --accent: #fff4e3;
+  --accent-foreground: #e07f00;
+  --destructive: #b4342a;
+  --positive: #2e7d5b;
+  --border: #e5e4e4;
+  --input: #d9d6d2;
+  --ring: #e07f00;
+  --chart-1: #ff9900;
+  --chart-2: #323232;
+  --chart-3: #9a9a9a;
+  --chart-4: #f2c48a;
+  --chart-5: #d9d6d2;
+  --radius: 4px;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #595959;
+  --sidebar-primary: #e07f00;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #fff4e3;
+  --sidebar-accent-foreground: #e07f00;
+  --sidebar-border: #e5e4e4;
+  --sidebar-ring: #e07f00;
+}
+
+/* Tema escuro — preservado para operação/monitoramento noturno. */
+.dark {
+  color-scheme: dark;
+
+  --brand-orange: #ff9900;
+  --brand-orange-deep: #ffab2e;
+  --brand-graphite: #323232;
+
+  --bg-void: #1a1a1a;
+  --bg-base: #262626;
+  --bg-raised: #303030;
+  --bg-sunken: #141414;
+  --bg-hover: #303030;
+
+  --background: #1a1a1a;
+  --foreground: #f7f7f7;
+  --card: #262626;
+  --card-foreground: #f7f7f7;
+  --popover: #262626;
+  --popover-foreground: #f7f7f7;
+  --primary: #ff9900;
+  --primary-foreground: #1a1a1a;
+  --secondary: #303030;
+  --secondary-foreground: #f7f7f7;
+  --muted: #303030;
+  --muted-foreground: #a8a8a8;
+  --accent: rgba(255, 153, 0, 0.16);
+  --accent-foreground: #ffab2e;
+  --destructive: #ff6b5e;
+  --positive: #5ecf9a;
+  --border: #3d3d3d;
+  --input: #3d3d3d;
+  --ring: #ff9900;
+  --chart-1: #ff9900;
+  --chart-2: #f7f7f7;
+  --chart-3: #a8a8a8;
+  --chart-4: rgba(255, 153, 0, 0.5);
+  --chart-5: #3d3d3d;
+  --sidebar: #141414;
+  --sidebar-foreground: #a8a8a8;
+  --sidebar-primary: #ff9900;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: rgba(255, 153, 0, 0.16);
+  --sidebar-accent-foreground: #ffab2e;
+  --sidebar-border: #3d3d3d;
+  --sidebar-ring: #ff9900;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply bg-background;
+  }
+  body {
+    @apply bg-background text-foreground font-sans text-[13px] leading-normal antialiased;
+  }
+  ::selection {
+    background: rgba(255, 153, 0, 0.24);
+    color: var(--foreground);
+  }
+  /* Foco visível — corrige o achado E2 (navegação inacessível por teclado). */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .mc-shell {
+    @apply min-h-svh bg-background text-foreground;
+  }
+  .mc-rail {
+    @apply flex h-svh w-[220px] shrink-0 flex-col border-r border-border bg-sidebar;
+  }
+  .mc-topbar {
+    @apply sticky top-0 z-30 flex h-12 items-center gap-3 border-b border-border bg-card px-4;
+  }
+  .mc-main {
+    @apply min-h-0 flex-1 overflow-auto bg-background;
+  }
+  .mc-page {
+    @apply mx-auto w-full max-w-[1400px] px-4 py-5 md:px-6;
+  }
+
+  .mc-panel {
+    @apply rounded-[4px] border border-border bg-card text-card-foreground;
+  }
+  .mc-panel-header {
+    @apply flex items-center justify-between gap-3 border-b border-border px-4 py-3;
+  }
+  .mc-panel-title {
+    @apply text-[13px] font-semibold tracking-tight text-foreground;
+  }
+  /* Rótulos em caixa alta com tracking largo citam a assinatura
+     "ASSESSORIA DE COMUNICAÇÃO" da logomarca. */
+  .mc-panel-meta {
+    @apply font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground;
+  }
+
+  .mc-metric {
+    @apply font-mono text-[28px] font-bold tabular-nums leading-none tracking-tight text-foreground;
+  }
+  .mc-metric-sm {
+    @apply font-mono text-lg font-bold tabular-nums text-foreground;
+  }
+  .mc-label {
+    @apply mt-1.5 text-[11px] text-muted-foreground;
+  }
+
+  .mc-nav-item {
+    @apply flex items-center gap-2.5 rounded-[4px] border-l-2 border-transparent px-2.5 py-2 text-[13px] font-medium text-muted-foreground transition-colors duration-150;
+  }
+  .mc-nav-item:hover {
+    background: var(--bg-hover);
+    @apply text-foreground;
+  }
+  .mc-nav-item[data-active='true'] {
+    @apply border-l-primary bg-accent font-semibold text-primary;
+  }
+
+  .mc-ai {
+    @apply rounded-[4px] border border-border bg-muted p-3;
+  }
+  .mc-ai-head {
+    @apply mb-1.5 flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-primary;
+  }
+
+  .mc-bar-track {
+    @apply h-1 w-full overflow-hidden rounded-[2px] bg-muted;
+  }
+  .mc-bar-fill {
+    @apply h-full rounded-[2px] bg-primary;
+  }
+
+  .mc-live {
+    @apply inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-primary;
+  }
+  .mc-live::before {
+    content: '';
+    @apply size-1.5 rounded-full bg-primary;
+  }
+
+  .mc-crumb {
+    @apply font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground;
+  }
+
+  /* Estado vazio declarado, não "—" (achado E: vazio disfarçado de dado). */
+  .mc-empty {
+    @apply text-[12px] italic text-muted-foreground/70;
+  }
+
+  .mc-fade {
+    animation: mc-fade 150ms ease-out both;
+  }
+}
+
+@keyframes mc-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dash-fade-in {
+  animation: mc-fade 150ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-fade,
+  .dash-fade-in {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}

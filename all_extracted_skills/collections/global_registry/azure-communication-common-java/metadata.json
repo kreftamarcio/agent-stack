@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-communication-common-java",
+  "name": "azure-communication-common-java",
+  "slug": "azure-communication-common-java",
+  "full_slug": "global_registry__azure-communication-common-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCredential, user identifiers, token refresh, or shared authentication across ACS services.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5266_b41ee9ff8f89_azure-communication-common-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5266_b41ee9ff8f89_azure-communication-common-java/SKILL.md",
+  "size_bytes": 1705,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

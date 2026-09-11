@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:payment-integration",
+  "name": "payment-integration",
+  "slug": "payment-integration",
+  "full_slug": "global_registry__payment-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.67,
+  "description": "Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payments, billing, or subscription features.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7523_c88800459c84_payment-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7523_c88800459c84_payment-integration/SKILL.md",
+  "size_bytes": 1664,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

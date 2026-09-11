@@ -1,0 +1,15 @@
+{
+  "name": "vercel-deployment",
+  "description": "Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/vercel-deployment/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 67,
+  "installCount": 4,
+  "relevance": 59.966609954833984,
+  "trustScore": 10,
+  "matched_queries": [
+    "vercel"
+  ]
+}

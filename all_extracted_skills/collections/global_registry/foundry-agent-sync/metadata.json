@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:foundry-agent-sync",
+  "name": "foundry-agent-sync",
+  "slug": "foundry-agent-sync",
+  "full_slug": "global_registry__foundry-agent-sync",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create and synchronize prompt-based AI agents directly within Azure AI Foundry via REST API, from a local JSON manifest. Unlike scaffolding skills that only generate local code, this skill registers agents in the Foundry",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0801_4b542309459e_foundry-agent-sync/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0801_4b542309459e_foundry-agent-sync/SKILL.md",
+  "size_bytes": 8422,
+  "word_count": 1107,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hugging-face-dataset-viewer",
+  "name": "hugging-face-dataset-viewer",
+  "slug": "hugging-face-dataset-viewer",
+  "full_slug": "global_registry__hugging-face-dataset-viewer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Hugging Face Dataset Viewer",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2570_b6a0fc21773c_hugging-face-dataset-viewer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2570_b6a0fc21773c_hugging-face-dataset-viewer/SKILL.md",
+  "size_bytes": 1236,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

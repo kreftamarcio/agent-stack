@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:occupational-health-analyzer",
+  "name": "occupational-health-analyzer",
+  "slug": "occupational-health-analyzer",
+  "full_slug": "global_registry__occupational-health-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "\\u5206\\u6790\\u804c\\u4e1a\\u5065\\u5eb7\\u6570\\u636e\\u3001\\u8bc6\\u522b\\u5de5\\u4f5c\\u76f8\\u5173\\u5065\\u5eb7\\u98ce\\u9669\\u3001\\u8bc4\\u4f30\\u804c\\u4e1a\\u5065\\u5eb7\\u72b6\\u51b5\\u3001\\u63d0\\u4f9b\\u4e2a\\u6027\\u5316\\u804c\\u4e1a\\u50",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6481_a4c845030b90_occupational-health-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6481_a4c845030b90_occupational-health-analyzer/SKILL.md",
+  "size_bytes": 1937,
+  "word_count": 113,
+  "has_frontmatter": true,
+  "tags": []
+}

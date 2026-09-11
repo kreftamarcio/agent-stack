@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:code-change-verification",
+  "name": "code-change-verification",
+  "slug": "code-change-verification",
+  "full_slug": "context7_verified__code-change-verification",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.1,
+  "description": "Run the required final install, build, type, lint, test, and format checks after eligible SDK changes pass review.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/openai_openai-agents-js__code-change-verification/SKILL.md",
+  "relative_path": "context7_skills/openai_openai-agents-js__code-change-verification/SKILL.md",
+  "size_bytes": 4211,
+  "word_count": 584,
+  "has_frontmatter": true,
+  "tags": []
+}

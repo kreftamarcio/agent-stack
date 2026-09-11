@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-geo",
+  "name": "seo-geo",
+  "slug": "seo-geo",
+  "full_slug": "global_registry__seo-geo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-level citability.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6854_ddb61dcb3ff5_seo-geo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6854_ddb61dcb3ff5_seo-geo/SKILL.md",
+  "size_bytes": 1658,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

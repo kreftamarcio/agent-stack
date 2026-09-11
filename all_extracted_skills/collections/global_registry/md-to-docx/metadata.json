@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:md-to-docx",
+  "name": "md-to-docx",
+  "slug": "md-to-docx",
+  "full_slug": "global_registry__md-to-docx",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 69.62,
+  "description": "Convert Markdown files to professionally formatted Word (.docx) documents with embedded PNG images — pure JavaScript, no external tools required",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0680_9b259a48f366_md-to-docx/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0680_9b259a48f366_md-to-docx/SKILL.md",
+  "size_bytes": 2771,
+  "word_count": 396,
+  "has_frontmatter": true,
+  "tags": []
+}

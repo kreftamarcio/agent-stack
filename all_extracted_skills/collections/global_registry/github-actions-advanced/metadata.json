@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-actions-advanced",
+  "name": "github-actions-advanced",
+  "slug": "github-actions-advanced",
+  "full_slug": "global_registry__github-actions-advanced",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.06,
+  "description": "Design, debug, and harden GitHub Actions CI/CD workflows, including reusable workflows, matrix builds, self-hosted runners, OIDC authentication, caching, environments, secrets, and release automation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1734_2b13626072ae_github-actions-advanced/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1734_2b13626072ae_github-actions-advanced/SKILL.md",
+  "size_bytes": 1545,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

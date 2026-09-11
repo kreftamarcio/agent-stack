@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-memory-usage-optimization",
+  "name": "qdrant-memory-usage-optimization",
+  "slug": "qdrant-memory-usage-optimization",
+  "full_slug": "global_registry__qdrant-memory-usage-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.85,
+  "description": "Diagnoses and reduces Qdrant memory usage. Use when someone reports 'memory too high', 'RAM keeps growing', 'node crashed', 'out of memory', 'memory leak', or asks 'why is memory usage so high?', 'how to reduce RAM?'. Al",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1045_00b908fd087c_qdrant-memory-usage-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1045_00b908fd087c_qdrant-memory-usage-optimization/SKILL.md",
+  "size_bytes": 4858,
+  "word_count": 619,
+  "has_frontmatter": true,
+  "tags": []
+}

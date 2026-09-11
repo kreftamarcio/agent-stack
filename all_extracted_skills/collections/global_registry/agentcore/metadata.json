@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agentcore",
+  "name": "agentcore",
+  "slug": "agentcore",
+  "full_slug": "global_registry__agentcore",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.35,
+  "description": "Run agent-browser on AWS Bedrock AgentCore cloud browsers. Use when the user wants to use AgentCore, run browser automation on AWS, use a cloud browser with AWS credentials, or needs a managed browser session backed by A",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0937_97387d90c623_agentcore/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0937_97387d90c623_agentcore/SKILL.md",
+  "size_bytes": 4006,
+  "word_count": 498,
+  "has_frontmatter": true,
+  "tags": []
+}

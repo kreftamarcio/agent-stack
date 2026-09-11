@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convertkit-automation",
+  "name": "convertkit-automation",
+  "slug": "convertkit-automation",
+  "full_slug": "global_registry__convertkit-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2358_e35228d5d3fe_convertkit-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2358_e35228d5d3fe_convertkit-automation/SKILL.md",
+  "size_bytes": 1472,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sequence-psychologist",
+  "name": "sequence-psychologist",
+  "slug": "sequence-psychologist",
+  "full_slug": "global_registry__sequence-psychologist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "One sentence - what this skill does and when to invoke it",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6869_00a7c43ccd7a_sequence-psychologist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6869_00a7c43ccd7a_sequence-psychologist/SKILL.md",
+  "size_bytes": 1386,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

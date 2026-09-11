@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:delegating-to-agents",
+  "name": "delegating-to-agents",
+  "slug": "delegating-to-agents",
+  "full_slug": "global_registry__delegating-to-agents",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.07,
+  "description": "Delegate bounded work to other AI agents while preserving context, ownership, and progress checks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3136_d6e4143890f9_delegating-to-agents/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3136_d6e4143890f9_delegating-to-agents/SKILL.md",
+  "size_bytes": 1345,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

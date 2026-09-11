@@ -1,0 +1,33 @@
+---
+name: "react-flow-architect"
+description: "Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management."
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 56.02
+rank: 1828
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-flow-architect/SKILL.md"
+---
+
+# react-flow-architect
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/react-flow-architect/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1828 | **Score:** 56.02/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `low`  
+
+## Description
+Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 2 (16817 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 1
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/react-flow-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-flow-architect/SKILL.md)

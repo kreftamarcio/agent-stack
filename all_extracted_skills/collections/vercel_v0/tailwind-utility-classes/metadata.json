@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:tailwind-utility-classes",
+  "name": "tailwind-utility-classes",
+  "slug": "tailwind-utility-classes",
+  "full_slug": "vercel_v0__tailwind-utility-classes",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Use when working with Tailwind CSS utility classes for layout, spacing, typography, colors, and visual effects. Covers utility-first CSS patterns and class composition.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/thebushidocollective_han__tailwind-utility-classes/SKILL.md",
+  "relative_path": "vercel_v0_skills/thebushidocollective_han__tailwind-utility-classes/SKILL.md",
+  "size_bytes": 9407,
+  "word_count": 1033,
+  "has_frontmatter": true,
+  "tags": []
+}

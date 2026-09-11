@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:worktree-status",
+  "name": "worktree-status",
+  "slug": "worktree-status",
+  "full_slug": "global_registry__worktree-status",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.23,
+  "description": "Audit all git worktrees in the current project. Use when the user asks about worktree status, which branches are merged, which have uncommitted changes, or which worktrees can be safely cleaned up.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0303_1ab742186ce5_worktree-status/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0303_1ab742186ce5_worktree-status/SKILL.md",
+  "size_bytes": 4261,
+  "word_count": 656,
+  "has_frontmatter": true,
+  "tags": []
+}

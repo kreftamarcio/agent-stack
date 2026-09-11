@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "clickup": {
+      "disabled": false,
+      "disabledTools": [
+        "clickup_delete_task",
+        "clickup_merge_document"
+      ],
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwia2lkIjoiMSJ9..GyxzIdlWAd0i7dJT.Qc6LKN2GiagXoZYBHac-ocj_cKIc7OUKBKsVc0HJUgSZyl6sfpZZJ1LQJkOrVoVtYJ294nENu0LOsOPWPHGEeYe47RskXmJzRnkYA6lj1kYEw3VnHkq0Ze1s48yo9zOVHkUwwVDl5lMJDCXAJPW6BeUOaETSwpcq4DwshkKXZbk1F-yGGLG0MReH_UBfH09eQXhcoiKFZUKQivO4pBWuN1sttDFPobRfo9ERR0-Lhy93ffWBjv4UzUdtzsj-03Cqy8mLOSnNEH9ocKWO1OYqKe-FXWlqk5T8M-Cb_xKGyhqhLjPW_sYh8DDvjBM3in3d-hFHzEGlCBUiuHk0GKXH-uAUohUBF6bt8CyBryo.8PXCcB4i7nAG9LxnIGswiQ"
+      },
+      "serverUrl": "https://mcp.clickup.com/mcp"
+    },
+    "hyperagent": {
+      "serverUrl": "https://hyperagent.com/api/mcp"
+    },
+    "firecrawl": {
+      "serverUrl": "https://mcp.firecrawl.dev/v2/mcp-oauth",
+      "headers": {
+        "Authorization": "Bearer fc-137090d12c1947a8a6037d39ceffa93e",
+        "Accept": "application/json, text/event-stream"
+      },
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-137090d12c1947a8a6037d39ceffa93e"
+      }
+    },
+    "firecrawl-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-137090d12c1947a8a6037d39ceffa93e"
+      }
+    },
+    "tavily": {
+      "serverUrl": "https://mcp.tavily.com/mcp/?tavilyApiKey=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",
+      "headers": {
+        "Accept": "application/json, text/event-stream"
+      },
+      "env": {
+        "TAVILY_API_KEY": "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"
+      }
+    }
+  }
+}

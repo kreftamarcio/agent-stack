@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:event-store-design",
+  "name": "event-store-design",
+  "slug": "event-store-design",
+  "full_slug": "global_registry__event-store-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technologies, or implementing event persistence patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5877_494fc8e4304f_event-store-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5877_494fc8e4304f_event-store-design/SKILL.md",
+  "size_bytes": 1653,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

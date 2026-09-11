@@ -1,0 +1,121 @@
+{
+ "id": "5dc081f4f077",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-refactoring/SKILL.md",
+ "skill_dir": "skills/golang-refactoring",
+ "dir_name": "golang-refactoring",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-refactoring/SKILL.md",
+ "name": "golang-refactoring",
+ "description": "Golang refactoring — safe, at-scale restructuring of existing Go code: a coverage-adaptive safety net, behavior-preserving transforms (gopls Rename/Extract, `gofmt -r`, `gopatch`), the Fowler catalog mapped to Go, breaking import cycles, and small stacked PRs. Apply when a function or type has grown too large, a code smell blocks a feature, or the user asks to refactor Go code — also for renaming at scale, extracting functions or interfaces, moving code between packages, or planning a multi-step refactor. Target styles owned elsewhere → See `samber/cc-skills-golang@golang-naming` (renames), `samber/cc-skills-golang@golang-project-layout` (splits), `samber/cc-skills-golang@golang-modernize` (idioms), `samber/cc-skills-golang@golang-code-style` (control flow), `samber/cc-skills-golang@golang-design-patterns` (patterns/DI).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang. Requires gopls and git.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Bash(gh:*) Bash(gopls:*) Bash(benchstat:*) LSP mcp__gopls__* Agent AskUserQuestion EnterWorktree ExitWorktree WebFetch WebSearch",
+ "metadata": {
+  "author": "samber",
+  "version": "1.1.1",
+  "openclaw": {
+   "emoji": "♻️",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go",
+     "gopls"
+    ]
+   },
+   "install": [
+    {
+     "kind": "go",
+     "package": "golang.org/x/tools/gopls@latest",
+     "bins": [
+      "gopls"
+     ]
+    },
+    {
+     "kind": "go",
+     "package": "golang.org/x/perf/cmd/benchstat@latest",
+     "bins": [
+      "benchstat"
+     ]
+    }
+   ],
+   "skill-library-version": "0.20.0"
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "paths",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 5,
+ "n_files": 6,
+ "total_bytes": 94394,
+ "body_words": 2204,
+ "n_headings": 8,
+ "n_code_blocks": 0,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Evals, Testing & Quality",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 10,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "cfc5c0bca3ace200",
+ "body_sha1": "cd3f3c9f82b96f5e",
+ "body_chars": 14424,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 65.69,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 6,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 1073
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:moodle-external-api-development",
+  "name": "moodle-external-api-development",
+  "slug": "moodle-external-api-development",
+  "full_slug": "global_registry__moodle-external-api-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.81,
+  "description": "This skill guides you through creating custom external web service APIs for Moodle LMS, following Moodle's external API framework and coding standards.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4612_5d72247b161a_moodle-external-api-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4612_5d72247b161a_moodle-external-api-development/SKILL.md",
+  "size_bytes": 1647,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

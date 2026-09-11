@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-simplifier",
+  "name": "code-simplifier",
+  "slug": "code-simplifier",
+  "full_slug": "global_registry__code-simplifier",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.97,
+  "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to \\\"simplify code\\\", \\\"clean up code\\\", \\\"refactor for clarity\\\", \\\"improve readability\\\", or ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7386_bb21210050cc_code-simplifier/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7386_bb21210050cc_code-simplifier/SKILL.md",
+  "size_bytes": 1852,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,505 @@
+{
+  "queries": [
+    {
+      "q": "site:linkedin.com/jobs (\"pcd\" OR \"afirmativa\") (\"desenvolvedor\" OR \"software\" OR \"ti\")",
+      "gl": "br",
+      "hl": "pt-br",
+      "tbs": "qdr:d",
+      "page": 1,
+      "num": 10
+    },
+    {
+      "q": "site:linkedin.com/jobs (\"typescript\" OR \"react\" OR \"node.js\" OR \"full stack\") (\"remoto\" OR \"brasil\")",
+      "gl": "br",
+      "hl": "pt-br",
+      "tbs": "qdr:d",
+      "page": 1,
+      "num": 10
+    },
+    {
+      "q": "(site:gupy.io OR site:job-boards.greenhouse.io) (\"typescript\" OR \"react\" OR \"node\") (\"remoto\")",
+      "gl": "br",
+      "hl": "pt-br",
+      "tbs": "qdr:d",
+      "page": 1,
+      "num": 10
+    }
+  ],
+  "rawCount": 27,
+  "deduplicatedCount": 26,
+  "qualifiedCount": 26,
+  "discardedCount": 1,
+  "jobs": [
+    {
+      "id": "ac64743cfcf2",
+      "title": "Banco de Tecnologia - Afirmativo PCD",
+      "cleanTitle": "Banco de Tecnologia",
+      "company": "Afirmativo PCD",
+      "url": "https://br.linkedin.com/jobs/view/banco-de-tecnologia-afirmativo-pcd-at-dxc-technology-4464508112",
+      "publishedDate": "há 18 horas",
+      "snippet": "A DXC Technology ajuda empresas globais em seus sistemas e operações de missão crítica, modernizando TI ... Analista em Dados de Mercado | Vaga Afirmativa PCD.",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "fc8bdf541c24",
+      "title": "Engenheiro (a) de Dados Júnior (Vaga Exclusiva PCD) - LinkedIn",
+      "cleanTitle": "Engenheiro (a) de Dados Júnior (Vaga Exclusiva PCD)",
+      "company": "Confidencial / Não especificada",
+      "url": "https://br.linkedin.com/jobs/view/engenheiro-a-de-dados-j%C3%BAnior-vaga-exclusiva-pcd-banco-de-talentos-at-ey-4464570951",
+      "publishedDate": "há 10 horas",
+      "snippet": "Analista Júnior de Folha de Pagamento I Afirmativa para Pessoas com Deficiência (PcD) - Recife ... Vagas de Desenvolvedor C · Vagas de Engenheiro de software ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "80a4ee2ff95e",
+      "title": "RDT&E Technical Support Specialist - AERMOR - LinkedIn",
+      "cleanTitle": "RDT&E Technical Support Specialist",
+      "company": "AERMOR",
+      "url": "https://www.linkedin.com/jobs/view/rdt-e-technical-support-specialist-at-aermor-4464508939",
+      "publishedDate": "há 15 horas",
+      "snippet": "This role includes installing, upgrading, configuring, and troubleshooting hardware and software components within the NSWC PCD Network community. The ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "56e0d357afcb",
+      "title": "Engenheiro(a) de Software na empresa LEVTY — Juiz de Fora, MG",
+      "cleanTitle": "Engenheiro(a) de Software",
+      "company": "LEVTY",
+      "url": "https://br.linkedin.com/jobs/view/engenheiro-a-de-software-at-levty-4465862254",
+      "publishedDate": "há 9 horas",
+      "snippet": "As pessoas também visualizaram. Engenheiro(a) de Software (PCD). Engenheiro(a) de Software (PCD) ... Desenvolvedor(a) (PCD). LEVTY. Juiz de Fora, MG Há 2 meses.",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "fffac3dd786e",
+      "title": "PCD (Pessoa com Deficiência) - Várias áreas na empresa RedeFlex ...",
+      "cleanTitle": "PCD (Pessoa com Deficiência) - Várias áreas",
+      "company": "RedeFlex ...",
+      "url": "https://br.linkedin.com/jobs/view/pcd-pessoa-com-defici%C3%AAncia-v%C3%A1rias-%C3%A1reas-at-redeflex-com%C3%A9rcio-e-servi%C3%A7o-de-telefonia-ltda-4465677306",
+      "publishedDate": "há 15 horas",
+      "snippet": "Vagas de Analista de qualidade de software · Vagas de Desenvolvedor · Vagas de ... Vagas de Analista de TI · Vagas de Engenheiro · Vagas de Accenture Brasil ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "48cca853e7df",
+      "title": "Senior Software Engineer - LanceSoft, Inc. - LinkedIn",
+      "cleanTitle": "Senior Software Engineer",
+      "company": "LanceSoft, Inc.",
+      "url": "https://br.linkedin.com/jobs/view/senior-software-engineer-at-lancesoft-inc-4464501654",
+      "publishedDate": "há 19 horas",
+      "snippet": "Senior Backend Software Engineer (Vaga Afirmativa para Mulheres). iFood ... Vagas de Desenvolvedor .Net. 1.707 vagas · Vagas de Desenvolvedor Javascript.",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa",
+        "JavaScript",
+        ".NET/C#"
+      ]
+    },
+    {
+      "id": "bccad62dcdb8",
+      "title": "Analista (a) de Atendimento ao Cliente (Vaga afirmativa PcD) - Híbrido",
+      "cleanTitle": "Analista (a) de Atendimento ao Cliente (Vaga afirmativa PcD)",
+      "company": "Híbrido",
+      "url": "https://br.linkedin.com/jobs/view/analista-a-de-atendimento-ao-cliente-vaga-afirmativa-pcd-h%C3%ADbrido-at-hcltech-4464549117",
+      "publishedDate": "há 14 horas",
+      "snippet": "Analista (a) de Atendimento ao Cliente (Vaga afirmativa PcD) - Híbrido ... Vagas de Desenvolvedor C · Vagas de Desenvolvedor .Net · Vagas de Consultor SAP ABAP ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa",
+        ".NET/C#"
+      ]
+    },
+    {
+      "id": "6368fd6b8b9a",
+      "title": "Software Engineer na empresa LEVTY — Lavras, MG | LinkedIn Jobs",
+      "cleanTitle": "Software Engineer",
+      "company": "LEVTY",
+      "url": "https://br.linkedin.com/jobs/view/software-engineer-at-levty-4465863237",
+      "publishedDate": "há 9 horas",
+      "snippet": "Desenvolvedor(a). Desenvolvedor(a). LEVTY. Lavras, MG Há 2 meses. Engenheiro(a) de Software (PCD). Engenheiro(a) de Software (PCD). LEVTY. Lavras, MG Há 2 meses.",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "aef3e81434b4",
+      "title": "Business Tech Analyst I (E-commerce) - Vaga Afirmativa ... - LinkedIn",
+      "cleanTitle": "Business Tech Analyst I (E-commerce)",
+      "company": "Vaga Afirmativa ...",
+      "url": "https://br.linkedin.com/jobs/view/business-tech-analyst-i-e-commerce-vaga-afirmativa-para-mulheres-at-jobgether-4461383215",
+      "publishedDate": "há 8 horas",
+      "snippet": "Vagas de Consultor de TI · Vagas de Desenvolvedor Delphi · Vagas de Qualicorp · Vagas de PetroReconcavo · Vagas de Zallpy Digital · Vagas de Analista de testes ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "d4734feaac3e",
+      "title": "Analista de Segurança da Informação Júnior | Exclusiva para PCD",
+      "cleanTitle": "Analista de Segurança da Informação Júnior | Exclusiva para PCD",
+      "company": "Confidencial / Não especificada",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-seguran%C3%A7a-da-informa%C3%A7%C3%A3o-j%C3%BAnior-exclusiva-para-pcd-at-genial-investimentos-4464499890",
+      "publishedDate": "há 8 horas",
+      "snippet": "Vagas de Desenvolvedor de aplicativos · Vagas de Gerente de projetos de TI ... Vagas de Testador de software · Vagas de Oracle · Vagas de Safra · Vagas de ...",
+      "source": "LINKEDIN",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": false,
+      "tags": [
+        "PCD/Afirmativa"
+      ]
+    },
+    {
+      "id": "efdac129d933",
+      "title": "Desenvolvedor(a) Fullstack (Node/React) - Sênior - FCamara - Gupy",
+      "cleanTitle": "Desenvolvedor(a) Fullstack (Node/React) - Sênior",
+      "company": "FCamara",
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI0NTc2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "publishedDate": "há 8 horas",
+      "snippet": "Desenvolvedor(a) Fullstack (Node/React) - Sênior. Copiar link. Erro ao copiar ... Remoto ícone Remoto. Vaga também para PcD. Ícone de accessibilidade Vaga ...",
+      "source": "GUPY",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": true,
+      "tags": [
+        "PCD/Afirmativa",
+        "Remoto",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "f08a0f25460e",
+      "title": "Especialista FrontEnd – Design System - Caju - Gupy",
+      "cleanTitle": "Especialista FrontEnd – Design System",
+      "company": "Caju",
+      "url": "https://caju.gupy.io/job/eyJqb2JJZCI6MTIyMTM3ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "publishedDate": "há 11 horas",
+      "snippet": "... Remoto ícone Remoto. Vaga também para PcD. Ícone de accessibilidade Vaga ... Garantir alta adoção do Design System, do design ao código, em Figma, React e Flutter ...",
+      "source": "GUPY",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": true,
+      "tags": [
+        "PCD/Afirmativa",
+        "Remoto",
+        "React",
+        "Design System"
+      ]
+    },
+    {
+      "id": "85e26a79cd5c",
+      "title": "Página da Vaga | Senior IT Analyst | Sustentação e Integrações",
+      "cleanTitle": "Senior IT Analyst | Sustentação e Integrações",
+      "company": "Confidencial / Não especificada",
+      "url": "https://dasatecnologia.gupy.io/job/eyJqb2JJZCI6MTIyMDIxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "publishedDate": "há 10 horas",
+      "snippet": "... Remoto ícone Remoto. Vaga também para PcD. Ícone de accessibilidade Vaga ... React, Angular e Node.js;; Experiência com Spring Boot;; Conhecimento em ...",
+      "source": "GUPY",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": true,
+      "tags": [
+        "PCD/Afirmativa",
+        "Remoto",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Angular"
+      ]
+    },
+    {
+      "id": "d8c79924a8c8",
+      "title": "Desenvolvedor Frontend Angular - Sênior - FCamara - Gupy",
+      "cleanTitle": "Desenvolvedor Frontend Angular - Sênior",
+      "company": "FCamara",
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI0NTI3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "publishedDate": "há 8 horas",
+      "snippet": "... Remoto ícone Remoto. Vaga também para PcD. Ícone de accessibilidade Vaga ... Domínio de HTML5, CSS3, TypeScript e JavaScript moderno (ES6+). Conhecimento ...",
+      "source": "GUPY",
+      "category": "PCD_AFIRMATIVA",
+      "isPcd": true,
+      "isRemote": true,
+      "tags": [
+        "PCD/Afirmativa",
+        "Remoto",
+        "TypeScript",
+        "JavaScript",
+        "Angular"
+      ]
+    },
+    {
+      "id": "d39f6fe9369e",
+      "title": "G-KT do Brasil hiring Full Stack Engineer in United States | LinkedIn",
+      "cleanTitle": "G-KT do Brasil hiring Full Stack Engineer in United States",
+      "company": "Confidencial / Não especificada",
+      "url": "https://www.linkedin.com/jobs/view/full-stack-engineer-at-g-kt-do-brasil-4464522502",
+      "publishedDate": "há 16 horas",
+      "snippet": "Role Description This part-time remote Full Stack Engineer role at G-KT do Brasil focuses on building, maintaining, and optimizing web applications across ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "213b487e2bcb",
+      "title": "Pessoa Desenvolvedora Fullstack Node/React III - Venda Direta",
+      "cleanTitle": "Pessoa Desenvolvedora Fullstack Node/React III",
+      "company": "Venda Direta",
+      "url": "https://br.linkedin.com/jobs/view/pessoa-desenvolvedora-fullstack-node-react-iii-venda-direta-at-jobgether-4464501759",
+      "publishedDate": "há 19 horas",
+      "snippet": "Desenvolvedor Full Stack Pleno (Node/Typescript/React). Pessoalize RH. São ... Desenvolvedor Fullstack SR (React + Node.js) - Remoto. Foursys. Brasil Há 3 ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "f54485d85861",
+      "title": "Freelance Full Stack Developer na empresa Jobgether - LinkedIn",
+      "cleanTitle": "Freelance Full Stack Developer",
+      "company": "Jobgether",
+      "url": "https://br.linkedin.com/jobs/view/freelance-full-stack-developer-at-jobgether-4464565040",
+      "publishedDate": "há 13 horas",
+      "snippet": "Desenvolvedor(a) Full Stack React. BRQ Digital Solutions. Brasil Há 1 ... Desenvolvedor Fullstack Node.js React. Jobbol. Goiânia, GO Há 1 semana. Full ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": false,
+      "tags": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "8a0c34a88da1",
+      "title": "Desenvolvedor(a) Fullstack (Node/React) - Sênior",
+      "cleanTitle": "Desenvolvedor(a) Fullstack (Node/React)",
+      "company": "Sênior",
+      "url": "https://br.linkedin.com/jobs/view/desenvolvedor-a-fullstack-node-react-s%C3%AAnior-at-fcamara-4465873184",
+      "publishedDate": "há 7 horas",
+      "snippet": "Pessoa Desenvolvedora Fullstack Sênior – Node.js | React | AWS (REMOTO) ... Senior Software Engineer (Full Stack | Node.js & React | AI Focus). Oowlish.",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "3cd534545f0e",
+      "title": "A empresa BuscarVagas - Vagas Disponíveis em: Natal, RN | LinkedIn",
+      "cleanTitle": "A empresa BuscarVagas",
+      "company": "Vagas Disponíveis em: Natal, RN",
+      "url": "https://br.linkedin.com/jobs/view/programador-full-stack-ruby-remoto-%E2%80%93-remotamente-%E2%80%93-rn-vagas-dispon%C3%ADveis-at-buscarvagas-empregos-brasil-4462293101",
+      "publishedDate": "há 21 horas",
+      "snippet": "BuscarVagas - Empregos Brasil. Programador Full Stack Ruby (Remoto) – Remotamente – RN - Vagas Disponíveis. BuscarVagas - Empregos Brasil Natal, RN. Há 2 dias ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "d7aefb4a75c4",
+      "title": "Mid-level SWE - .NET (C#) and React/JavaScript at Think Us",
+      "cleanTitle": "Mid-level SWE - .NET (C#) and React/JavaScript",
+      "company": "Think Us",
+      "url": "https://www.linkedin.com/jobs/view/mid-level-swe-net-c%23-and-react-javascript-at-think-us-it-staff-augmentation-4465864945",
+      "publishedDate": "há 7 horas",
+      "snippet": "Avalara Brasil. Brazil 1 week ago ... Desenvolvedor full stack .Net | React. FOURSYS. Brazil 3 weeks ago. People also viewed. Desenvolvedor .NET Pleno - Remoto ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "JavaScript",
+        "React",
+        ".NET/C#",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "a5c15966c077",
+      "title": "Desenvolvedor FullStack Web | Sênior | Remoto - LinkedIn",
+      "cleanTitle": "Desenvolvedor FullStack Web | Sênior | Remoto",
+      "company": "Confidencial / Não especificada",
+      "url": "https://br.linkedin.com/jobs/view/desenvolvedor-fullstack-web-s%C3%AAnior-remoto-at-csp-tech-4458912200",
+      "publishedDate": "há 10 horas",
+      "snippet": "Senior Full Stack Software Engineer | React, Next.js & NestJS. Tech6 Group ... Pessoa Desenvolvedora Fullstack Sênior – Node.js | React | AWS (REMOTO).",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Next.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "8a923f591c57",
+      "title": "Desenvolvimento Full-Stack (Front-End) Sênior - LinkedIn",
+      "cleanTitle": "Desenvolvimento Full-Stack (Front-End) Sênior",
+      "company": "Confidencial / Não especificada",
+      "url": "https://br.linkedin.com/jobs/view/desenvolvimento-full-stack-front-end-s%C3%AAnior-at-dbc-company-4464569987",
+      "publishedDate": "há 9 horas",
+      "snippet": "Desenvolvedor React Frontend Sênior [100% remoto]. CashMe. Brasil Há 1 dia. CAS ... Senior Full-Stack Engineer (React) - Brazil. Codurance. Brasil Há 1 mês.",
+      "source": "LINKEDIN",
+      "category": "FRONTEND_REACT",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "React"
+      ]
+    },
+    {
+      "id": "446c08a6e0a2",
+      "title": "Product Engineer (Full Stack) na empresa NG SOLUTIONS - LinkedIn",
+      "cleanTitle": "Product Engineer (Full Stack)",
+      "company": "NG SOLUTIONS",
+      "url": "https://br.linkedin.com/jobs/view/product-engineer-full-stack-at-ng-solutions-4463481338",
+      "publishedDate": "há 15 horas",
+      "snippet": "Candidate-se à vaga de Product Engineer (Full Stack) da empresa NG SOLUTIONS em Brasil ... Pessoa Desenvolvedora Fullstack Node.js/React.js Especialista I (Tech ...",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": false,
+      "tags": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "9faa911184e6",
+      "title": "Desenvolvedor full stack Sênior - LinkedIn",
+      "cleanTitle": "Desenvolvedor full stack Sênior",
+      "company": "Confidencial / Não especificada",
+      "url": "https://br.linkedin.com/jobs/view/desenvolvedor-full-stack-s%C3%AAnior-at-instituto-de-pesquisas-eldorado-4459985598",
+      "publishedDate": "há 10 horas",
+      "snippet": "Brasil Há 1 mês. Pessoa Desenvolvedora Fullstack Sênior – Node.js | React | AWS (REMOTO). Pessoa Desenvolvedora Fullstack Sênior – Node.js | React | AWS (REMOTO).",
+      "source": "LINKEDIN",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Full Stack"
+      ]
+    },
+    {
+      "id": "f3b722e48ac8",
+      "title": "Job Application for Desenvolvedor Backend Pleno - Remoto at Capco",
+      "cleanTitle": "Job Application for Desenvolvedor Backend Pleno - Remoto",
+      "company": "Capco",
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8190978",
+      "publishedDate": "há 4 horas",
+      "snippet": "Desenvolvedor Backend Pleno - COM INGLÊS - Remoto. Brazil - Sao Paulo. Apply ... Frameworks: React, Spring Boot e Node.js, incluindo experiência com ...",
+      "source": "GREENHOUSE",
+      "category": "FULLSTACK_NODE_TS",
+      "isPcd": false,
+      "isRemote": true,
+      "tags": [
+        "Remoto",
+        "JavaScript",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "0f79b93d8777",
+      "title": "Página da Vaga | Desenvolvedor FrontEnd React - Sênior - FCamara",
+      "cleanTitle": "Desenvolvedor FrontEnd React - Sênior",
+      "company": "FCamara",
+      "url": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI0NTgyNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "publishedDate": "há 8 horas",
+      "snippet": "Obrigatórios: • Experiência de 3 anos ou mais com React Native e/ou React em ambiente de produção;. • Domínio de TypeScript, incluindo tipagem avançada, ...",
+      "source": "GUPY",
+      "category": "FRONTEND_REACT",
+      "isPcd": false,
+      "isRemote": false,
+      "tags": [
+        "TypeScript",
+        "React"
+      ]
+    }
+  ],
+  "timestamp": "2026-09-11T04:13:10.130Z"
+}

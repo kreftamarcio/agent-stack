@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:ai-sdk-5",
+  "name": "ai-sdk-5",
+  "slug": "ai-sdk-5",
+  "full_slug": "vercel_v0__ai-sdk-5",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.8,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/prowler-cloud_prowler__ai-sdk-5/SKILL.md",
+  "relative_path": "vercel_v0_skills/prowler-cloud_prowler__ai-sdk-5/SKILL.md",
+  "size_bytes": 5620,
+  "word_count": 686,
+  "has_frontmatter": true,
+  "tags": []
+}

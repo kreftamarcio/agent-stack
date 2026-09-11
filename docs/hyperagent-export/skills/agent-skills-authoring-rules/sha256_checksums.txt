@@ -1,0 +1,1 @@
+616b31564e9f88352fea640b631cedca27c17bf7876a2897b0a1c93b0a157744  scripts/validate_skill.py

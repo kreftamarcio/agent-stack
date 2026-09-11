@@ -1,0 +1,14 @@
+{
+  "name": "review",
+  "description": "Autonomous PR review \u2014 reads diff, cross-references knowledge base, posts inline comments, and leaves an overall verdict.",
+  "url": "https://raw.githubusercontent.com/microsoft/powerplatform-build-tools/refs/heads/main/.claude/skills/review/SKILL.md",
+  "project": "/microsoft/powerplatform-build-tools",
+  "verified": true,
+  "versionCommitSha": "2bf8e59",
+  "benchmarkScore": 83,
+  "relevance": 19.19974708557129,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

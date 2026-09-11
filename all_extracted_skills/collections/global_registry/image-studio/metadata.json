@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:image-studio",
+  "name": "image-studio",
+  "slug": "image-studio",
+  "full_slug": "global_registry__image-studio",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Studio de geracao de imagens inteligente \\u2014 roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de imagem solicitada e escolhe o modelo ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6135_338d51c8a484_image-studio/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6135_338d51c8a484_image-studio/SKILL.md",
+  "size_bytes": 1719,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

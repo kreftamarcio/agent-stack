@@ -1,0 +1,14 @@
+{
+  "name": "docker hub automation",
+  "description": "Automate Docker Hub operations -- manage organizations, repositories, teams, members, and webhooks via the Composio MCP integration.",
+  "url": "https://raw.githubusercontent.com/composiohq/awesome-claude-skills/refs/heads/master/composio-skills/docker-hub-automation/SKILL.md",
+  "project": "/composiohq/awesome-claude-skills",
+  "verified": true,
+  "versionCommitSha": "2790447",
+  "benchmarkScore": 93,
+  "relevance": 58.1400260925293,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sql-sentinel",
+  "name": "sql-sentinel",
+  "slug": "sql-sentinel",
+  "full_slug": "global_registry__sql-sentinel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, Redshift, and Postgres.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2956_39ca8858c1c9_sql-sentinel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2956_39ca8858c1c9_sql-sentinel/SKILL.md",
+  "size_bytes": 1495,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

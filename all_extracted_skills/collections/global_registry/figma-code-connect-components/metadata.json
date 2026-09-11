@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-code-connect-components",
+  "name": "figma-code-connect-components",
+  "slug": "figma-code-connect-components",
+  "full_slug": "global_registry__figma-code-connect-components",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.03,
+  "description": "Connects Figma design components to code components using Code Connect mapping tools. Use when user says \"code connect\", \"connect this component to code\", \"map this component\", \"link component to code\", \"create code conn",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0067_0ed32e570f75_figma-code-connect-components/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0067_0ed32e570f75_figma-code-connect-components/SKILL.md",
+  "size_bytes": 16763,
+  "word_count": 2231,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "python-sdk",
+  "description": "Python SDK patterns for Opik. Use when working in sdks/python, on SDK APIs, integrations, or message processing.",
+  "url": "https://raw.githubusercontent.com/comet-ml/opik/refs/heads/main/.agents/skills/python-sdk/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "4ce99da",
+  "benchmarkScore": 92,
+  "installCount": 51,
+  "project": "/comet-ml/opik",
+  "relevance": 53.777862548828125,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "python"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2750
+}

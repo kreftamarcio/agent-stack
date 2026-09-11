@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:screenshot",
+  "name": "screenshot",
+  "slug": "screenshot",
+  "full_slug": "global_registry__screenshot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.03,
+  "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0159_49a491b21676_screenshot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0159_49a491b21676_screenshot/SKILL.md",
+  "size_bytes": 7754,
+  "word_count": 983,
+  "has_frontmatter": true,
+  "tags": []
+}

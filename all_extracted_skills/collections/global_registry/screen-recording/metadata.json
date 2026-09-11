@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:screen-recording",
+  "name": "screen-recording",
+  "slug": "screen-recording",
+  "full_slug": "global_registry__screen-recording",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create annotated animated GIF demos and screen recordings for pull requests and documentation. Covers frame capture, timing, imageio-based GIF creation, and per-frame annotation workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0871_f290e0290134_screen-recording/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0871_f290e0290134_screen-recording/SKILL.md",
+  "size_bytes": 8067,
+  "word_count": 1058,
+  "has_frontmatter": true,
+  "tags": []
+}

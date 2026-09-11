@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hosted-agents-v2-py",
+  "name": "hosted-agents-v2-py",
+  "slug": "hosted-agents-v2-py",
+  "full_slug": "global_registry__hosted-agents-v2-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6102_07c1b3048175_hosted-agents-v2-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6102_07c1b3048175_hosted-agents-v2-py/SKILL.md",
+  "size_bytes": 1565,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

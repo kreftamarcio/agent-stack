@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:workorai",
+  "name": "workorai",
+  "slug": "workorai",
+  "full_slug": "global_registry__workorai",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "WorkorAI talent-marketplace skill: candidates search jobs and manage applications; employers run the job lifecycle and get ranked candidate matches with white-box fit explanations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7205_3bbcb177085b_workorai/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7205_3bbcb177085b_workorai/SKILL.md",
+  "size_bytes": 1561,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

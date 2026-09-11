@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:environment-setup-guide",
+  "name": "environment-setup-guide",
+  "slug": "environment-setup-guide",
+  "full_slug": "global_registry__environment-setup-guide",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Guide developers through setting up development environments with proper tools, dependencies, and configurations",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5861_51c30ea9f47d_environment-setup-guide/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5861_51c30ea9f47d_environment-setup-guide/SKILL.md",
+  "size_bytes": 1521,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

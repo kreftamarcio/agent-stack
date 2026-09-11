@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-reliability",
+  "name": "azure-reliability",
+  "slug": "azure-reliability",
+  "full_slug": "global_registry__azure-reliability",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 50.56,
+  "description": "Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy, ZRS storage, health probes, and multi-region failover. Presents a fea",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3657_c5d7957dfcf6_azure-reliability/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3657_c5d7957dfcf6_azure-reliability/SKILL.md",
+  "size_bytes": 25045,
+  "word_count": 3366,
+  "has_frontmatter": true,
+  "tags": []
+}

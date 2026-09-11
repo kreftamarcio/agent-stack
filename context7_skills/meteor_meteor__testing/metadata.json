@@ -1,0 +1,17 @@
+{
+  "name": "testing",
+  "description": "Use when writing tests, debugging test failures, running the test suite, or setting up test infrastructure. Covers self-test, package tests, and modern E2E tests.",
+  "url": "https://raw.githubusercontent.com/meteor/meteor/refs/heads/devel/.github/skills/testing/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cec38c4",
+  "benchmarkScore": 89,
+  "project": "/meteor/meteor",
+  "installCount": 3,
+  "relevance": 44.926090240478516,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 5343
+}

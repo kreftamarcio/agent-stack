@@ -1,0 +1,15 @@
+{
+  "name": "vercel",
+  "description": "Vercel Platform and API Documentation",
+  "url": "https://raw.githubusercontent.com/rawveg/skillsforge-marketplace/refs/heads/main/vercel/SKILL.md",
+  "verified": true,
+  "installCount": 37,
+  "project": "/rawveg/skillsforge-marketplace",
+  "versionCommitSha": "078f4aa",
+  "benchmarkScore": 98,
+  "relevance": 71.14385223388672,
+  "trustScore": 9,
+  "matched_queries": [
+    "vercel"
+  ]
+}

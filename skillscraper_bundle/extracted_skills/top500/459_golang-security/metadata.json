@@ -1,0 +1,113 @@
+{
+ "id": "9c3f21a10ca4",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-security/SKILL.md",
+ "skill_dir": "skills/golang-security",
+ "dir_name": "golang-security",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-security/SKILL.md",
+ "name": "golang-security",
+ "description": "Security best practices and vulnerability prevention for Golang — injection (SQL, command, XSS), cryptography, path traversal, SSRF and HTTP security headers, cookies, secrets management, memory safety, PII in logs, STRIDE/DREAD threat modeling, plus `gosec` SAST, race detection, and fuzz testing. Apply when writing, reviewing, or auditing Go code for security, or when touching crypto, file or network I/O, secrets, user input, or authentication. Not for non-exploitable defensive bugs such as nil panics or slice aliasing (→ See `samber/cc-skills-golang@golang-safety` skill), dependency vulnerability scanning with govulncheck (→ See `samber/cc-skills-golang@golang-dependency-management` skill), or wiring security scanners into CI pipelines (→ See `samber/cc-skills-golang@golang-continuous-integration` skill).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch Bash(govulncheck:*) WebSearch AskUserQuestion EnterWorktree ExitWorktree",
+ "metadata": {
+  "author": "samber",
+  "version": "1.2.2",
+  "openclaw": {
+   "emoji": "🔒",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go",
+     "govulncheck"
+    ]
+   },
+   "install": [
+    {
+     "kind": "go",
+     "package": "golang.org/x/vuln/cmd/govulncheck@latest",
+     "bins": [
+      "govulncheck"
+     ]
+    }
+   ]
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "paths",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 12,
+ "n_files": 14,
+ "total_bytes": 143905,
+ "body_words": 1729,
+ "n_headings": 20,
+ "n_code_blocks": 2,
+ "n_links": 4,
+ "category": "Security & Compliance",
+ "categories": [
+  "Security & Compliance",
+  "Coding, DevOps & Infra",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 9,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": 38733,
+ "registry_weekly_installs": 5046,
+ "registry_installs_24h": null,
+ "registry_rank": 599,
+ "registry_official_badge": false,
+ "content_sha1": "e517b73e8d9d3b1e",
+ "body_sha1": "07578ce927ae9dff",
+ "body_chars": 12689,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 73.34,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 6,
+  "adoption": 7.65
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 459
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:llm-security",
+  "name": "llm-security",
+  "slug": "llm-security",
+  "full_slug": "global_registry__llm-security",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory poisoning, system-prompt extraction, and agent-compliance engineering per OWASP LLM/ASI Top 10.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1640_219bbae7f7d8_llm-security/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1640_219bbae7f7d8_llm-security/SKILL.md",
+  "size_bytes": 1526,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

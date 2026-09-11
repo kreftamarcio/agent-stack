@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review",
+  "name": "code-review",
+  "slug": "code-review",
+  "full_slug": "global_registry__code-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 80.51,
+  "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating iss",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0138_ac9a962e5ebe_code-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0138_ac9a962e5ebe_code-review/SKILL.md",
+  "size_bytes": 6589,
+  "word_count": 1064,
+  "has_frontmatter": true,
+  "tags": []
+}

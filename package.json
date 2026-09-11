@@ -1,0 +1,44 @@
+{
+  "name": "ski",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "SKI - Infraestrutura corporativa de agentes autônomos, MCP servers, skills auditadas e pacotes unificados",
+  "type": "module",
+  "workspaces": [
+    "packages/*/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
+    "audit:security": "npm audit --audit-level=high",
+    "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
+    "consolidate:all": "python3 scripts/consolidate.py --all",
+    "auto-update": "node scripts/run-autonomous-update.mjs",
+    "validate:webhooks": "node --env-file=.env node_modules/.bin/tsx scripts/validate-clickup-gitlab-webhooks.ts",
+    "auth:github": "node --env-file=.env scripts/github-pat/verify-access.mjs",
+    "auth:github:info": "node --env-file=.env scripts/github-pat/read.mjs info",
+    "extract:hyperagent": "python3 scripts/extract_hyperagent_folder.py",
+    "scrape:skills": "npx tsx scripts/run-extreme-scraper.ts",
+    "gate:no-fake-auth": "! rg -n '\\\"?authenticated\\\"?\\\\s*:\\\\s*true' app/ lib/ api/ src/ --glob '!*.test.ts'",
+    "jobs:hunt": "node --env-file=.env node_modules/.bin/tsx scripts/run-serper-job-hunter.ts",
+    "skills:scrape:serper": "npx tsx scripts/run-serper-skill-scraper.ts",
+    "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.5",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}

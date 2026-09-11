@@ -1,0 +1,15 @@
+{
+  "name": "a11y-audit",
+  "description": "Audit a component for WCAG AA accessibility compliance",
+  "url": "https://raw.githubusercontent.com/sap/fundamental-ngx/refs/heads/main/.claude/skills/a11y-audit/SKILL.md",
+  "project": "/sap/fundamental-ngx",
+  "verified": true,
+  "versionCommitSha": "ede2a94",
+  "benchmarkScore": 72,
+  "installCount": 2,
+  "relevance": 53.124507904052734,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "audit"
+  ]
+}

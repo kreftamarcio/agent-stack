@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vitest-skill",
+  "name": "vitest-skill",
+  "slug": "vitest-skill",
+  "full_slug": "global_registry__vitest-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.75,
+  "description": "Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions \\\"Vitest\\\", \\\"vi.mock\\\", \\\"vitest.config\\\". Triggers on: \\\"Vitest\\\", \\\"vi.mock\\",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7488_e569873be2ae_vitest-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7488_e569873be2ae_vitest-skill/SKILL.md",
+  "size_bytes": 1739,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

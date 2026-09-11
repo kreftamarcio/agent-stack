@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-find-large-files",
+  "name": "recipe-find-large-files",
+  "slug": "recipe-find-large-files",
+  "full_slug": "global_registry__recipe-find-large-files",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.67,
+  "description": "Identify large Google Drive files consuming storage quota.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1316_bf194bd69ef2_recipe-find-large-files/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1316_bf194bd69ef2_recipe-find-large-files/SKILL.md",
+  "size_bytes": 699,
+  "word_count": 86,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:theme-factory",
+  "name": "theme-factory",
+  "slug": "theme-factory",
+  "full_slug": "official_providers__theme-factory",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 90.27,
+  "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creatin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/skills/theme-factory_0fce23e2dbfd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/skills/theme-factory_0fce23e2dbfd/SKILL.md",
+  "size_bytes": 3124,
+  "word_count": 486,
+  "has_frontmatter": true,
+  "tags": []
+}

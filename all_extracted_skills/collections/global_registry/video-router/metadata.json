@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:video-router",
+  "name": "video-router",
+  "slug": "video-router",
+  "full_slug": "global_registry__video-router",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7173_ebbabef9fc61_video-router/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7173_ebbabef9fc61_video-router/SKILL.md",
+  "size_bytes": 1541,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

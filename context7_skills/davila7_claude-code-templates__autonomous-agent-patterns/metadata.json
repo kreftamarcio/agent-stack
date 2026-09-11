@@ -1,0 +1,17 @@
+{
+  "name": "autonomous-agent-patterns",
+  "description": "Design patterns for building autonomous coding agents. Covers tool integration, permission systems, browser automation, and human-in-the-loop workflows. Use when building AI agents, designing tool APIs, implementing permission systems, or creating autonomous coding assistants.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/autonomous-agent-patterns/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 89,
+  "installCount": 1,
+  "relevance": 65.51886749267578,
+  "trustScore": 10,
+  "matched_queries": [
+    "autonomous"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 23086
+}

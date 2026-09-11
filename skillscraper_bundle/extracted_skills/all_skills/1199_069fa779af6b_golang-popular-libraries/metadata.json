@@ -1,0 +1,103 @@
+{
+ "id": "069fa779af6b",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-popular-libraries/SKILL.md",
+ "skill_dir": "skills/golang-popular-libraries",
+ "dir_name": "golang-popular-libraries",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-popular-libraries/SKILL.md",
+ "name": "golang-popular-libraries",
+ "description": "Golang library and framework selection — vetted production-ready options by category (web, database, testing, logging, messaging), new and experimental stdlib packages, standard-library-first tradeoffs, and maturity signals (maintenance, license, importer counts). Apply when the user asks for library suggestions, wants to compare alternatives, needs to choose a library for a specific task, or when a new dependency is being added to the project. Not for a specific library's API once chosen (→ See that library's dedicated skill, e.g. `samber/cc-skills-golang@golang-samber-lo`), nor for go.mod mechanics, upgrades, or vulnerability audits (→ See `samber/cc-skills-golang@golang-dependency-management` skill).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch WebSearch AskUserQuestion mcp__context7__resolve-library-id mcp__context7__query-docs Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*",
+ "metadata": {
+  "author": "samber",
+  "version": "1.2.2",
+  "openclaw": {
+   "emoji": "📚",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go"
+    ]
+   },
+   "install": []
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 3,
+ "n_files": 5,
+ "total_bytes": 34772,
+ "body_words": 536,
+ "n_headings": 6,
+ "n_code_blocks": 0,
+ "n_links": 0,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Evals, Testing & Quality",
+  "Security & Compliance"
+ ],
+ "ai_engineer_relevance": "medium",
+ "ai_keyword_hits": 0,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "e37f7a9ec599f85c",
+ "body_sha1": "57cc6b525bb4a1bc",
+ "body_chars": 3820,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 65.37,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 5.68,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 1199
+}

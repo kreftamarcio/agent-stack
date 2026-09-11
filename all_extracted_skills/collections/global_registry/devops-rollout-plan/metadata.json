@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:devops-rollout-plan",
+  "name": "devops-rollout-plan",
+  "slug": "devops-rollout-plan",
+  "full_slug": "global_registry__devops-rollout-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.06,
+  "description": "Generate comprehensive rollout plans with preflight checks, step-by-step deployment, verification signals, rollback procedures, and communication plans for infrastructure and application changes",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0957_034192809d5b_devops-rollout-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0957_034192809d5b_devops-rollout-plan/SKILL.md",
+  "size_bytes": 3994,
+  "word_count": 519,
+  "has_frontmatter": true,
+  "tags": []
+}

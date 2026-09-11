@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unit-testing-test-generate",
+  "name": "unit-testing-test-generate",
+  "slug": "unit-testing-test-generate",
+  "full_slug": "global_registry__unit-testing-test-generate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7124_878acd9c9f95_unit-testing-test-generate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7124_878acd9c9f95_unit-testing-test-generate/SKILL.md",
+  "size_bytes": 1531,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

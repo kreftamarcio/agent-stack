@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:cloudflare-deploy",
+  "name": "cloudflare-deploy",
+  "slug": "cloudflare-deploy",
+  "full_slug": "official_providers__cloudflare-deploy",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 80.03,
+  "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/skills/cloudflare-deploy_efa37ef55320/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/skills/cloudflare-deploy_efa37ef55320/SKILL.md",
+  "size_bytes": 7377,
+  "word_count": 972,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:design-orchestration",
+  "name": "design-orchestration",
+  "slug": "design-orchestration",
+  "full_slug": "global_registry__design-orchestration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.63,
+  "description": "Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7532_64ee058eb3d8_design-orchestration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7532_64ee058eb3d8_design-orchestration/SKILL.md",
+  "size_bytes": 1554,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

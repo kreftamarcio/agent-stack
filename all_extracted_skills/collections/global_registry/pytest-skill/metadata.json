@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pytest-skill",
+  "name": "pytest-skill",
+  "slug": "pytest-skill",
+  "full_slug": "global_registry__pytest-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions \\\"pytest\\\", \\\"conftest\\\", \\\"@pytest.fixture\\\", \\\"@pytest.mark\\\", \\\"Python test",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4316_3f2b131501cf_pytest-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4316_3f2b131501cf_pytest-skill/SKILL.md",
+  "size_bytes": 1658,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:energy-procurement",
+  "name": "energy-procurement",
+  "slug": "energy-procurement",
+  "full_slug": "global_registry__energy-procurement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Codified expertise for electricity and gas procurement, tariff optimisation, demand charge management, renewable PPA evaluation, and multi-facility energy cost management.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4127_2bedb0f6afd9_energy-procurement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4127_2bedb0f6afd9_energy-procurement/SKILL.md",
+  "size_bytes": 1628,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

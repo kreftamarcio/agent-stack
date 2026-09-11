@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:10-andruia-skill-smith",
+  "name": "10-andruia-skill-smith",
+  "slug": "10-andruia-skill-smith",
+  "full_slug": "global_registry__10-andruia-skill-smith",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.9,
+  "description": "Ingeniero de Sistemas de Andru.ia. Dise\\u00f1a, redacta y despliega nuevas habilidades (skills) dentro del repositorio siguiendo el Est\\u00e1ndar de Diamante.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7831_49f09c61d646_10-andruia-skill-smith/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7831_49f09c61d646_10-andruia-skill-smith/SKILL.md",
+  "size_bytes": 1606,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

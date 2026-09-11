@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:maintain-codex-wiki",
+  "name": "maintain-codex-wiki",
+  "slug": "maintain-codex-wiki",
+  "full_slug": "global_registry__maintain-codex-wiki",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and deterministic checks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2656_292f0c5d9dd4_maintain-codex-wiki/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2656_292f0c5d9dd4_maintain-codex-wiki/SKILL.md",
+  "size_bytes": 1404,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

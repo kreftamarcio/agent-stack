@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:production-audit",
+  "name": "production-audit",
+  "slug": "production-audit",
+  "full_slug": "global_registry__production-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile UX, and deployment health.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2809_335b27d1c788_production-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2809_335b27d1c788_production-audit/SKILL.md",
+  "size_bytes": 1402,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

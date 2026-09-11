@@ -1,0 +1,33 @@
+---
+name: "kaizen"
+description: "Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 14.86
+rank: 4956
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kaizen/SKILL.md"
+---
+
+# kaizen
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/kaizen/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4956 | **Score:** 14.86/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 2 (18471 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 1
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/kaizen/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kaizen/SKILL.md)

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:shipping-and-launch",
+  "name": "shipping-and-launch",
+  "slug": "shipping-and-launch",
+  "full_slug": "global_registry__shipping-and-launch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2923_65bf173c349e_shipping-and-launch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2923_65bf173c349e_shipping-and-launch/SKILL.md",
+  "size_bytes": 1562,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

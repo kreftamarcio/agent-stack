@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:error-debugging-multi-agent-review",
+  "name": "error-debugging-multi-agent-review",
+  "slug": "error-debugging-multi-agent-review",
+  "full_slug": "global_registry__error-debugging-multi-agent-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 53.12,
+  "description": "Use when working with error debugging multi agent review",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3353_1d1a3b6c3606_error-debugging-multi-agent-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3353_1d1a3b6c3606_error-debugging-multi-agent-review/SKILL.md",
+  "size_bytes": 1330,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

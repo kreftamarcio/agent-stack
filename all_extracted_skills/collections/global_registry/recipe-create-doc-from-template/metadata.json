@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-doc-from-template",
+  "name": "recipe-create-doc-from-template",
+  "slug": "recipe-create-doc-from-template",
+  "full_slug": "global_registry__recipe-create-doc-from-template",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 64.88,
+  "description": "Copy a Google Docs template, fill in content, and share with collaborators.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1275_1ed3e51878ce_recipe-create-doc-from-template/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1275_1ed3e51878ce_recipe-create-doc-from-template/SKILL.md",
+  "size_bytes": 1024,
+  "word_count": 136,
+  "has_frontmatter": true,
+  "tags": []
+}

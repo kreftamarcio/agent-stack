@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scoutqa-test",
+  "name": "scoutqa-test",
+  "slug": "scoutqa-test",
+  "full_slug": "global_registry__scoutqa-test",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "This skill should be used when the user asks to \"test this website\", \"run exploratory testing\", \"check for accessibility issues\", \"verify the login flow works\", \"find bugs on this page\", or requests automated QA testing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0870_b7b6cb782096_scoutqa-test/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0870_b7b6cb782096_scoutqa-test/SKILL.md",
+  "size_bytes": 13914,
+  "word_count": 1976,
+  "has_frontmatter": true,
+  "tags": []
+}

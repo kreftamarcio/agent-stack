@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hugging-face-papers",
+  "name": "hugging-face-papers",
+  "slug": "hugging-face-papers",
+  "full_slug": "global_registry__hugging-face-papers",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2572_9f96843e9851_hugging-face-papers/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2572_9f96843e9851_hugging-face-papers/SKILL.md",
+  "size_bytes": 1492,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

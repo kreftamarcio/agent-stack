@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mobile-design",
+  "name": "mobile-design",
+  "slug": "mobile-design",
+  "full_slug": "global_registry__mobile-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "(Mobile-First \\u00b7 Touch-First \\u00b7 Platform-Respectful)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1648_7d728e94dc7b_mobile-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1648_7d728e94dc7b_mobile-design/SKILL.md",
+  "size_bytes": 1209,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

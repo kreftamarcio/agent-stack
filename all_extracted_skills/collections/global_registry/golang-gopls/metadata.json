@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-gopls",
+  "name": "golang-gopls",
+  "slug": "golang-gopls",
+  "full_slug": "global_registry__golang-gopls",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang semantic code intelligence via `gopls`, the official Go language server — go-to-definition, find references, call/implementation hierarchy, workspace symbol search, package API discovery, diagnostics, safe rename,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1066_4f72a6a9ef97_golang-gopls/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1066_4f72a6a9ef97_golang-gopls/SKILL.md",
+  "size_bytes": 9795,
+  "word_count": 1314,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wiki-ado-convert",
+  "name": "wiki-ado-convert",
+  "slug": "wiki-ado-convert",
+  "full_slug": "global_registry__wiki-ado-convert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "Converts VitePress/GFM wiki markdown to Azure DevOps Wiki-compatible format. Generates a Node.js build script that transforms Mermaid syntax, strips front matter, fixes links, and outputs ADO-compatible copies to dist/ad",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1394_ce138803ff6e_wiki-ado-convert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1394_ce138803ff6e_wiki-ado-convert/SKILL.md",
+  "size_bytes": 9364,
+  "word_count": 1310,
+  "has_frontmatter": true,
+  "tags": []
+}

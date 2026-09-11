@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:datanalysis-credit-risk",
+  "name": "datanalysis-credit-risk",
+  "slug": "datanalysis-credit-risk",
+  "full_slug": "top500_curated__datanalysis-credit-risk",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Credit risk data cleaning and variable screening pipeline for pre-loan modeling. Use when working with raw credit data that needs quality assessment,  missing value analysis, or variable selection before modeling. it cov",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/426_datanalysis-credit-risk/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/426_datanalysis-credit-risk/SKILL.md",
+  "size_bytes": 6301,
+  "word_count": 830,
+  "has_frontmatter": true,
+  "tags": []
+}

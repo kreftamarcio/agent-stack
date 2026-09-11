@@ -1,0 +1,51 @@
+{
+ "verifiedAt": "2026-09-08T16:41",
+ "method": "clickup_get_task include custom_fields, releitura após create",
+ "results": [
+  {
+   "task_id": "z9c630k3g2",
+   "name_ok": true,
+   "status": "draft",
+   "task_type": "ai_skill",
+   "custom_item_id": 5,
+   "category_value": 13,
+   "category_name": "📚 Knowledge & Memory",
+   "summary_ok": true,
+   "description_starts": "# Q1 Calibração — Claude Opus 5 no ClickUp Brain (v0.1)",
+   "description_ends": "anti-hallucination-provider-playbook` (Q1).",
+   "date_created": "1788895618083"
+  },
+  {
+   "task_id": "z9c630k3g3",
+   "name_ok": true,
+   "status": "draft",
+   "task_type": "ai_skill",
+   "custom_item_id": 5,
+   "category_value": 13,
+   "category_name": "📚 Knowledge & Memory",
+   "summary_ok": true,
+   "description_starts": "# Q1 Calibração — GPT-6 Astra no ClickUp Brain (v0.1)",
+   "description_ends": "anti-hallucination-provider-playbook` (Q1).",
+   "date_created": "1788895620551"
+  },
+  {
+   "task_id": "z9c630k3g4",
+   "name_ok": true,
+   "status": "draft",
+   "task_type": "ai_skill",
+   "custom_item_id": 5,
+   "category_value": 13,
+   "category_name": "📚 Knowledge & Memory",
+   "summary_ok": true,
+   "description_starts": "# Q1 Calibração — Gemini 3.8 Flash no ClickUp Brain (v0.1)",
+   "description_ends": "anti-hallucination-provider-playbook` (Q1).",
+   "date_created": "1788895622797"
+  }
+ ],
+ "cosmetic": "ClickUp converte '- ' em '*   ' e autolinka domínios; conteúdo idêntico.",
+ "passed": "3/3",
+ "mcp_calls": {
+  "writes": 3,
+  "reads": 3
+ }
+}

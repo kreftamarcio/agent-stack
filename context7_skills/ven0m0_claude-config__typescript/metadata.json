@@ -1,0 +1,17 @@
+{
+  "name": "typescript",
+  "description": "TypeScript specialist for strict typing, React/Next.js patterns, schema validation, and type-safe API workflows. Use when implementing or refactoring TypeScript codebases.",
+  "url": "https://raw.githubusercontent.com/ven0m0/claude-config/refs/heads/main/claude/skills/typescript/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "9f681fe",
+  "benchmarkScore": 100,
+  "project": "/ven0m0/claude-config",
+  "installCount": 6,
+  "relevance": 62.745243072509766,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1372
+}

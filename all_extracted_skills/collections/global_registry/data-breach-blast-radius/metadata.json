@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:data-breach-blast-radius",
+  "name": "data-breach-blast-radius",
+  "slug": "data-breach-blast-radius",
+  "full_slug": "global_registry__data-breach-blast-radius",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Pre-breach impact analysis: inventories sensitive data (PII, PHI, PCI-DSS, credentials), traces data flows, scores exposure vectors, and produces a regulatory blast radius report with fine ranges sourced verbatim from GD",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0557_32504ac5fbeb_data-breach-blast-radius/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0557_32504ac5fbeb_data-breach-blast-radius/SKILL.md",
+  "size_bytes": 14320,
+  "word_count": 2026,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:executor",
+  "name": "executor",
+  "slug": "executor",
+  "full_slug": "context7_verified__executor",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.8,
+  "description": "Orquestrador de operacoes autonomas. Executa acoes no ClickUp, N8N e Google Drive baseado em decisoes dos agentes.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thiagofinch_mega-brain__executor/SKILL.md",
+  "relative_path": "context7_skills/thiagofinch_mega-brain__executor/SKILL.md",
+  "size_bytes": 823,
+  "word_count": 106,
+  "has_frontmatter": true,
+  "tags": []
+}

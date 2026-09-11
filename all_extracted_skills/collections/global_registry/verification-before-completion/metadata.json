@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:verification-before-completion",
+  "name": "verification-before-completion",
+  "slug": "verification-before-completion",
+  "full_slug": "global_registry__verification-before-completion",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.06,
+  "description": "Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of success/completion claims, ANY expression of satisfaction, or ANY positive statement about work state.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7333_7e5f35b7ab31_verification-before-completion/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7333_7e5f35b7ab31_verification-before-completion/SKILL.md",
+  "size_bytes": 1724,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

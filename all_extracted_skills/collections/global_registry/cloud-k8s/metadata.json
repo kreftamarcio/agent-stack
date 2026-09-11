@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cloud-k8s",
+  "name": "cloud-k8s",
+  "slug": "cloud-k8s",
+  "full_slug": "global_registry__cloud-k8s",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.14,
+  "description": "Authorized cloud, container, and Kubernetes security assessment: metadata SSRF, IAM misconfiguration, container escape paths, and cluster RBAC review.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4547_df947ba5ef8e_cloud-k8s/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4547_df947ba5ef8e_cloud-k8s/SKILL.md",
+  "size_bytes": 1527,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:atlas-contract",
+  "name": "atlas-contract",
+  "slug": "atlas-contract",
+  "full_slug": "global_registry__atlas-contract",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Goal-integrity skill. Use for backend/API/persistence, preserve/do-not-change, tests/validation, mocks, rework, multi-part requests. Emits Goal Contracts, Deviation Notices, Phase Checks, Final Audits. Skip for Q&A or tr",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1551_6dd6b73c0f3a_atlas-contract/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1551_6dd6b73c0f3a_atlas-contract/SKILL.md",
+  "size_bytes": 1574,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

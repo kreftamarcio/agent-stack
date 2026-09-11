@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-authority-builder",
+  "name": "seo-authority-builder",
+  "slug": "seo-authority-builder",
+  "full_slug": "global_registry__seo-authority-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.47,
+  "description": "Analyzes content for E-E-A-T signals and suggests improvements to\\nbuild authority and trust. Identifies missing credibility elements. Use\\nPROACTIVELY for YMYL topics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7593_86d0c7c78b89_seo-authority-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7593_86d0c7c78b89_seo-authority-builder/SKILL.md",
+  "size_bytes": 1590,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

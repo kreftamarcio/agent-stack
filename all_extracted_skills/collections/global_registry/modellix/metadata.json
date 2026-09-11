@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:modellix",
+  "name": "modellix",
+  "slug": "modellix",
+  "full_slug": "global_registry__modellix",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.13,
+  "description": "Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7274_4c6258deb362_modellix/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7274_4c6258deb362_modellix/SKILL.md",
+  "size_bytes": 1453,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

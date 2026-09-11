@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:gemini-omni-flash-api",
+  "name": "gemini-omni-flash-api",
+  "slug": "gemini-omni-flash-api",
+  "full_slug": "official_providers__gemini-omni-flash-api",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.15,
+  "description": "Use this skill for generative video editing, text-to-video, image-referenced video generation, first-frame-to-video, first-and-last-frame transitions, and video extensions using Gemini Omni 1.1 Flash (gemini-omni-1.1-fla",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/gemini-skills/gemini-omni-flash-api_4abc4e55cbb8/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/gemini-skills/gemini-omni-flash-api_4abc4e55cbb8/SKILL.md",
+  "size_bytes": 25791,
+  "word_count": 3519,
+  "has_frontmatter": true,
+  "tags": []
+}

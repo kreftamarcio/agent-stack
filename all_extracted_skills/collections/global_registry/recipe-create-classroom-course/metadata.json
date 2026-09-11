@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-create-classroom-course",
+  "name": "recipe-create-classroom-course",
+  "slug": "recipe-create-classroom-course",
+  "full_slug": "global_registry__recipe-create-classroom-course",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.76,
+  "description": "Create a Google Classroom course and invite students.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1299_c5c5a2a0aaf5_recipe-create-classroom-course/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1299_c5c5a2a0aaf5_recipe-create-classroom-course/SKILL.md",
+  "size_bytes": 880,
+  "word_count": 105,
+  "has_frontmatter": true,
+  "tags": []
+}

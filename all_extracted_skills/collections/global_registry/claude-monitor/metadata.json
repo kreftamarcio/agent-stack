@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-monitor",
+  "name": "claude-monitor",
+  "slug": "claude-monitor",
+  "full_slug": "global_registry__claude-monitor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency e gera relatorios de saude do sistema.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4067_c473bcd828b1_claude-monitor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4067_c473bcd828b1_claude-monitor/SKILL.md",
+  "size_bytes": 1535,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

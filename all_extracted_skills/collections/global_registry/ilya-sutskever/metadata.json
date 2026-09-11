@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ilya-sutskever",
+  "name": "ilya-sutskever",
+  "slug": "ilya-sutskever",
+  "full_slug": "global_registry__ilya-sutskever",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.16,
+  "description": "Agente que simula Ilya Sutskever \\u2014 co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use quando quiser perspectivas sobre: AGI safety-first, consci\\u00eancia de IA, scaling laws, deep learning profundo, o ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1925_ba9632079f19_ilya-sutskever/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1925_ba9632079f19_ilya-sutskever/SKILL.md",
+  "size_bytes": 1670,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

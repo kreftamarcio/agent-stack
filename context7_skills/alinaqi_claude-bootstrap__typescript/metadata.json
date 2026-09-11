@@ -1,0 +1,17 @@
+{
+  "name": "typescript",
+  "description": "TypeScript strict mode with eslint and jest",
+  "url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/refs/heads/main/skills/typescript/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a273e93",
+  "benchmarkScore": 73,
+  "installCount": 89,
+  "project": "/alinaqi/claude-bootstrap",
+  "relevance": 69.93864440917969,
+  "trustScore": 8.7,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 5176
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cpp-pro",
+  "name": "cpp-pro",
+  "slug": "cpp-pro",
+  "full_slug": "global_registry__cpp-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.59,
+  "description": "Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4666_355cfed00ee6_cpp-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4666_355cfed00ee6_cpp-pro/SKILL.md",
+  "size_bytes": 1511,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

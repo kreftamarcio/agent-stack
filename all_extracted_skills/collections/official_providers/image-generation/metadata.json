@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:image-generation",
+  "name": "image-generation",
+  "slug": "image-generation",
+  "full_slug": "official_providers__image-generation",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.68,
+  "description": "Image generation skill based on Alibaba Cloud DashScope, supporting the creation of high-quality hand-drawn or standard images from user descriptions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/image-generation_29868142b0ae/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code-examples/image-generation_29868142b0ae/SKILL.md",
+  "size_bytes": 2269,
+  "word_count": 294,
+  "has_frontmatter": true,
+  "tags": []
+}

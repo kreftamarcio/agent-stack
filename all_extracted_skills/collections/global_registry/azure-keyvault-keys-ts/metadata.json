@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-keyvault-keys-ts",
+  "name": "azure-keyvault-keys-ts",
+  "slug": "azure-keyvault-keys-ts",
+  "full_slug": "global_registry__azure-keyvault-keys-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript (@azure/keyvault-keys). Use when creating, encrypting/decrypting, signing, or rotating keys.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5303_8563e0a234cc_azure-keyvault-keys-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5303_8563e0a234cc_azure-keyvault-keys-ts/SKILL.md",
+  "size_bytes": 1618,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

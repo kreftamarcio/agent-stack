@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fastapi-pro",
+  "name": "fastapi-pro",
+  "slug": "fastapi-pro",
+  "full_slug": "global_registry__fastapi-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5903_e115d2b22a0a_fastapi-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5903_e115d2b22a0a_fastapi-pro/SKILL.md",
+  "size_bytes": 1520,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-reviewer",
+  "name": "agent-reviewer",
+  "slug": "agent-reviewer",
+  "full_slug": "context7_verified__agent-reviewer",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.3,
+  "description": "Agent skill for reviewer - invoke with $agent-reviewer",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__agent-reviewer/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__agent-reviewer/SKILL.md",
+  "size_bytes": 7975,
+  "word_count": 1072,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "executor",
+  "description": "Orquestrador de operacoes autonomas. Executa acoes no ClickUp, N8N e Google Drive baseado em decisoes dos agentes.",
+  "url": "https://raw.githubusercontent.com/thiagofinch/mega-brain/refs/heads/main/.claude/skills/executor/SKILL.md",
+  "project": "/thiagofinch/mega-brain",
+  "verified": false,
+  "versionCommitSha": "8cbd9aa",
+  "benchmarkScore": 91,
+  "relevance": 24.088274002075195,
+  "trustScore": 7.8,
+  "matched_queries": [
+    "clickup"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 823
+}

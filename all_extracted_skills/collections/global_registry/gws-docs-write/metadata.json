@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-docs-write",
+  "name": "gws-docs-write",
+  "slug": "gws-docs-write",
+  "full_slug": "global_registry__gws-docs-write",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 72.71,
+  "description": "Google Docs: Append text to a document.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0475_a3b058e5c6fe_gws-docs-write/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0475_a3b058e5c6fe_gws-docs-write/SKILL.md",
+  "size_bytes": 1137,
+  "word_count": 170,
+  "has_frontmatter": true,
+  "tags": []
+}

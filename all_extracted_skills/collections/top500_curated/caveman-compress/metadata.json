@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:caveman-compress",
+  "name": "caveman-compress",
+  "slug": "caveman-compress",
+  "full_slug": "top500_curated__caveman-compress",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.1,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/100_caveman-compress/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/100_caveman-compress/SKILL.md",
+  "size_bytes": 4697,
+  "word_count": 703,
+  "has_frontmatter": true,
+  "tags": []
+}

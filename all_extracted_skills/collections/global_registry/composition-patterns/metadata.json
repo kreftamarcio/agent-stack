@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:composition-patterns",
+  "name": "composition-patterns",
+  "slug": "composition-patterns",
+  "full_slug": "global_registry__composition-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.89,
+  "description": "Use when working with composition-patterns tasks or workflows",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3412_68c963546acb_composition-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3412_68c963546acb_composition-patterns/SKILL.md",
+  "size_bytes": 1260,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

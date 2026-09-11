@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:yann-lecun-tecnico",
+  "name": "yann-lecun-tecnico",
+  "slug": "yann-lecun-tecnico",
+  "full_slug": "global_registry__yann-lecun-tecnico",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.93,
+  "description": "Sub-skill t\\u00e9cnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Machinery of Intelligence), Self-Supervised Learning (SimCLR, MAE, BYOL), Energy-Based Models (EBMs)",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1991_80b50498881b_yann-lecun-tecnico/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1991_80b50498881b_yann-lecun-tecnico/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

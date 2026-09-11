@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:breakdown-epic-arch",
+  "name": "breakdown-epic-arch",
+  "slug": "breakdown-epic-arch",
+  "full_slug": "global_registry__breakdown-epic-arch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.69,
+  "description": "Prompt for creating the high-level technical architecture for an Epic, based on a Product Requirements Document.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0989_c94def7d380d_breakdown-epic-arch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0989_c94def7d380d_breakdown-epic-arch/SKILL.md",
+  "size_bytes": 2846,
+  "word_count": 399,
+  "has_frontmatter": true,
+  "tags": []
+}

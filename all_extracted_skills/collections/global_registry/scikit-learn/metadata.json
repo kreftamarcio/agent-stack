@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scikit-learn",
+  "name": "scikit-learn",
+  "slug": "scikit-learn",
+  "full_slug": "global_registry__scikit-learn",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.5,
+  "description": "Machine learning in Python with scikit-learn. Use for classification, regression, clustering, model evaluation, and ML pipelines.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4697_3b4b4ac57ae9_scikit-learn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4697_3b4b4ac57ae9_scikit-learn/SKILL.md",
+  "size_bytes": 1517,
+  "word_count": 142,
+  "has_frontmatter": true,
+  "tags": []
+}

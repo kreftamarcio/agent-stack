@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:obsidian-bases",
+  "name": "obsidian-bases",
+  "slug": "obsidian-bases",
+  "full_slug": "global_registry__obsidian-bases",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.02,
+  "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card view",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1827_2e9a017615c1_obsidian-bases/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1827_2e9a017615c1_obsidian-bases/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 185,
+  "has_frontmatter": true,
+  "tags": []
+}

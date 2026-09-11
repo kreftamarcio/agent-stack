@@ -1,0 +1,15 @@
+{
+  "name": "security",
+  "description": "Secure coding practices for agent-native apps: input validation, SQL injection, XSS, secrets, data scoping, and auth. Use when writing any action, route, or component that touches user data or external input.",
+  "url": "https://raw.githubusercontent.com/builderio/agent-native/refs/heads/main/.agents/skills/security/SKILL.md",
+  "project": "/builderio/agent-native",
+  "verified": false,
+  "versionCommitSha": "a623ab6",
+  "benchmarkScore": 98,
+  "installCount": 1,
+  "relevance": 53.389469146728516,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "security"
+  ]
+}

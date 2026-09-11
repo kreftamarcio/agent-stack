@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:readme-blueprint-generator",
+  "name": "readme-blueprint-generator",
+  "slug": "readme-blueprint-generator",
+  "full_slug": "global_registry__readme-blueprint-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.37,
+  "description": "Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive repository documentation. Scans .github/copilot directory files and copilot-instructions.md to extract proje",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1022_2fc83278ac31_readme-blueprint-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1022_2fc83278ac31_readme-blueprint-generator/SKILL.md",
+  "size_bytes": 2914,
+  "word_count": 395,
+  "has_frontmatter": true,
+  "tags": []
+}

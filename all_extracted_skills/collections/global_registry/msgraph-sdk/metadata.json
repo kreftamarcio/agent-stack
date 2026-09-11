@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:msgraph-sdk",
+  "name": "msgraph-sdk",
+  "slug": "msgraph-sdk",
+  "full_slug": "global_registry__msgraph-sdk",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Integrate Microsoft Graph SDK into any project — .NET, TypeScript/JavaScript, or Python. Covers auth patterns (client credentials, OBO, managed identity), SDK setup, calling Graph APIs, batching, delta queries, change no",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0589_8214d443ee7c_msgraph-sdk/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0589_8214d443ee7c_msgraph-sdk/SKILL.md",
+  "size_bytes": 8250,
+  "word_count": 1205,
+  "has_frontmatter": true,
+  "tags": []
+}

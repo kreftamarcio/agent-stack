@@ -1,0 +1,16 @@
+{
+  "name": "audit-performance",
+  "description": "Audit hot paths for performance inefficiencies (allocations, contention, layout)",
+  "url": "https://raw.githubusercontent.com/ben-manes/caffeine/refs/heads/master/.claude/skills/audit-performance/SKILL.md",
+  "project": "/ben-manes/caffeine",
+  "verified": true,
+  "versionCommitSha": "fbadda6",
+  "benchmarkScore": 72,
+  "relevance": 52.83213424682617,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2237
+}

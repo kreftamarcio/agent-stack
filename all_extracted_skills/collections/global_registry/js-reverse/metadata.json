@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:js-reverse",
+  "name": "js-reverse",
+  "slug": "js-reverse",
+  "full_slug": "global_registry__js-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Front-end JavaScript reverse engineering: locate signature chains, analyze encrypted request parameters, sample runtime behavior, and reproduce logic locally in Node for evidence-based output.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4217_af6bdc154998_js-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4217_af6bdc154998_js-reverse/SKILL.md",
+  "size_bytes": 1600,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

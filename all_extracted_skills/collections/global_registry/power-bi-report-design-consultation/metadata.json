@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:power-bi-report-design-consultation",
+  "name": "power-bi-report-design-consultation",
+  "slug": "power-bi-report-design-consultation",
+  "full_slug": "global_registry__power-bi-report-design-consultation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Power BI report visualization design prompt for creating effective, user-friendly, and accessible reports with optimal chart selection and layout design.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0850_4f8226cecd38_power-bi-report-design-consultation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0850_4f8226cecd38_power-bi-report-design-consultation/SKILL.md",
+  "size_bytes": 11727,
+  "word_count": 1462,
+  "has_frontmatter": true,
+  "tags": []
+}

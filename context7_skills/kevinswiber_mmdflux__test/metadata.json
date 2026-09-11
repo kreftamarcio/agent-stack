@@ -1,0 +1,15 @@
+{
+  "name": "test",
+  "description": "Run tests with optional nextest filter expression",
+  "url": "https://raw.githubusercontent.com/kevinswiber/mmdflux/refs/heads/main/.claude/skills/test/SKILL.md",
+  "project": "/kevinswiber/mmdflux",
+  "verified": true,
+  "versionCommitSha": "9f25df9",
+  "benchmarkScore": 96,
+  "installCount": 2,
+  "relevance": 46.46699905395508,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "testing"
+  ]
+}

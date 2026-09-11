@@ -1,0 +1,15 @@
+{
+  "name": "agent-authentication",
+  "description": "Agent skill for authentication - invoke with $agent-authentication",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/.agents/skills/agent-authentication/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b65f27e",
+  "benchmarkScore": 88,
+  "installCount": 3,
+  "relevance": 44.13082504272461,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "agent"
+  ]
+}

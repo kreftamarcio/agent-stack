@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react-container-presentation-component",
+  "name": "react-container-presentation-component",
+  "slug": "react-container-presentation-component",
+  "full_slug": "global_registry__react-container-presentation-component",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.41,
+  "description": "Create a React component using the Container/Presentation pattern in src/components by asking for the component name and type (ui or features), then scaffold files that follow this repository's TypeScript, Storybook, and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0643_51ab086b5b02_react-container-presentation-component/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0643_51ab086b5b02_react-container-presentation-component/SKILL.md",
+  "size_bytes": 4135,
+  "word_count": 551,
+  "has_frontmatter": true,
+  "tags": []
+}

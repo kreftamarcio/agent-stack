@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:stride-analysis-patterns",
+  "name": "stride-analysis-patterns",
+  "slug": "stride-analysis-patterns",
+  "full_slug": "global_registry__stride-analysis-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.95,
+  "description": "Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8302_2a4a993e0cd6_stride-analysis-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8302_2a4a993e0cd6_stride-analysis-patterns/SKILL.md",
+  "size_bytes": 1639,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

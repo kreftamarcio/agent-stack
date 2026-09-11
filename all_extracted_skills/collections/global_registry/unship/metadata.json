@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unship",
+  "name": "unship",
+  "slug": "unship",
+  "full_slug": "global_registry__unship",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary code.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3042_2faf45f9a98e_unship/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3042_2faf45f9a98e_unship/SKILL.md",
+  "size_bytes": 1277,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

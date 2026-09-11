@@ -1,0 +1,14 @@
+{
+  "name": "hamilton-llm",
+  "description": "LLM and AI workflow patterns for Hamilton including RAG pipelines, embeddings, vector databases, and prompt engineering. Use for building AI applications with Hamilton.",
+  "url": "https://raw.githubusercontent.com/apache/hamilton/refs/heads/main/.claude-plugin/skills/llm/SKILL.md",
+  "project": "/apache/hamilton",
+  "verified": true,
+  "versionCommitSha": "402f2ac",
+  "benchmarkScore": 88,
+  "relevance": 59.60274887084961,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "llm"
+  ]
+}

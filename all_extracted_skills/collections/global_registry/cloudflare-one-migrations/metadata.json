@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cloudflare-one-migrations",
+  "name": "cloudflare-one-migrations",
+  "slug": "cloudflare-one-migrations",
+  "full_slug": "global_registry__cloudflare-one-migrations",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.2,
+  "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0655_0d000080ed98_cloudflare-one-migrations/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0655_0d000080ed98_cloudflare-one-migrations/SKILL.md",
+  "size_bytes": 12315,
+  "word_count": 1510,
+  "has_frontmatter": true,
+  "tags": []
+}

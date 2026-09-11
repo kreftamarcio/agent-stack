@@ -1,0 +1,17 @@
+{
+  "name": "typescript",
+  "description": "TypeScript project conventions: derived types, type placement, acronym casing, imports, generics, factories, and runtime schema patterns. Use when editing `.ts` files, defining exported types, reviewing type names, or organizing type tests.",
+  "url": "https://raw.githubusercontent.com/epicenterhq/epicenter/refs/heads/main/.agents/skills/typescript/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "038e8a1",
+  "benchmarkScore": 72,
+  "project": "/epicenterhq/epicenter",
+  "installCount": 7,
+  "relevance": 61.94782638549805,
+  "trustScore": 7.4,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1372
+}

@@ -1,0 +1,9 @@
+{
+  "name": "superpowers-verification-before-completion",
+  "slug": "superpowers-verification-before-completion",
+  "origin": "q1eval_sources",
+  "source_file": "superpowers-verification-before-completion.md",
+  "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+  "size_bytes": 3646,
+  "tier": "eval"
+}

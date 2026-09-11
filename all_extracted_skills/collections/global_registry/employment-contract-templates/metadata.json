@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:employment-contract-templates",
+  "name": "employment-contract-templates",
+  "slug": "employment-contract-templates",
+  "full_slug": "global_registry__employment-contract-templates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.09,
+  "description": "Templates and patterns for creating legally sound employment documentation including contracts, offer letters, and HR policies.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8201_c1f9607da2b7_employment-contract-templates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8201_c1f9607da2b7_employment-contract-templates/SKILL.md",
+  "size_bytes": 1548,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

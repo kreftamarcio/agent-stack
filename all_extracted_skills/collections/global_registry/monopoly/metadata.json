@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monopoly",
+  "name": "monopoly",
+  "slug": "monopoly",
+  "full_slug": "global_registry__monopoly",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, and scaling systems. Triggers on requests involving architecture, databases, scaling, microservices, or infrastructure design. Proactively en",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6388_50639bbe3a4b_monopoly/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6388_50639bbe3a4b_monopoly/SKILL.md",
+  "size_bytes": 1731,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

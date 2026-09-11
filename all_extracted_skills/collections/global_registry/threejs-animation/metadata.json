@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-animation",
+  "name": "threejs-animation",
+  "slug": "threejs-animation",
+  "full_slug": "global_registry__threejs-animation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.91,
+  "description": "Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or blending animations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4916_09591aa63fb1_threejs-animation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4916_09591aa63fb1_threejs-animation/SKILL.md",
+  "size_bytes": 1664,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

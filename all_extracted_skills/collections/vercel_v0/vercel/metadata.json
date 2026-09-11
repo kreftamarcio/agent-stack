@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel",
+  "name": "vercel",
+  "slug": "vercel",
+  "full_slug": "vercel_v0__vercel",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Vercel Platform and API Documentation",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/rawveg_skillsforge-marketplace__vercel/SKILL.md",
+  "relative_path": "vercel_v0_skills/rawveg_skillsforge-marketplace__vercel/SKILL.md",
+  "size_bytes": 10941,
+  "word_count": 1419,
+  "has_frontmatter": true,
+  "tags": []
+}

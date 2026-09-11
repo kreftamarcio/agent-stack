@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:liuguang-banlan-ui",
+  "name": "liuguang-banlan-ui",
+  "slug": "liuguang-banlan-ui",
+  "full_slug": "global_registry__liuguang-banlan-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 61.21,
+  "description": "Builds two parameterized UI modes\\u2014\\u6d41\\u5149\\u6ea2\\u5f69\\u767d (iridescent white) and \\u4e94\\u5f69\\u6591\\u6593\\u9ed1 (colorful black)\\u2014with OKLCH, WebGL/CSS fallback, vision gating, screenshot QA, and total/pe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1418_3f3ba243cc82_liuguang-banlan-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1418_3f3ba243cc82_liuguang-banlan-ui/SKILL.md",
+  "size_bytes": 1735,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

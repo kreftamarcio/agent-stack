@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:quit-sponsor",
+  "name": "quit-sponsor",
+  "slug": "quit-sponsor",
+  "full_slug": "global_registry__quit-sponsor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented tracking, craving check-ins, and escalation to human or clinical help. Not medical care.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6678_0571a1531cce_quit-sponsor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6678_0571a1531cce_quit-sponsor/SKILL.md",
+  "size_bytes": 1631,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "core",
+  "description": "Core package for defining schemas, catalogs, and AI prompt generation for json-render. Use when working with @json-render/core, defining schemas, creating catalogs, or building JSON specs for UI/video generation.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/core/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "dc48960",
+  "benchmarkScore": 72,
+  "installCount": 10,
+  "relevance": 89.7035140991211,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

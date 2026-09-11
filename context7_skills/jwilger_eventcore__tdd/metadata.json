@@ -1,0 +1,16 @@
+{
+  "name": "tdd",
+  "description": "Adaptive test-driven development cycle. Detects harness capabilities and routes to guided (manual phase control) or automated (orchestrated) mode. Invoke with /tdd for automated or /tdd red|domain|green|commit for guided.",
+  "url": "https://raw.githubusercontent.com/jwilger/eventcore/refs/heads/main/.agents/skills/tdd/SKILL.md",
+  "project": "/jwilger/eventcore",
+  "verified": true,
+  "versionCommitSha": "90f14ac",
+  "benchmarkScore": 72,
+  "relevance": 70.77605438232422,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 3549
+}

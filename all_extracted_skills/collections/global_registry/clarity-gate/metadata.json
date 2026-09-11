@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:clarity-gate",
+  "name": "clarity-gate",
+  "slug": "clarity-gate",
+  "full_slug": "global_registry__clarity-gate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.52,
+  "description": "Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before entering knowledge bases. Produces CGD (Clarity-Gated Documents) and validates SOT (Source of Truth) files.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4689_37e6d24e4b3f_clarity-gate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4689_37e6d24e4b3f_clarity-gate/SKILL.md",
+  "size_bytes": 1700,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

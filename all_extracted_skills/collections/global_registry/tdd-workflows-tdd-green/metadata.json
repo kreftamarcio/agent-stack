@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tdd-workflows-tdd-green",
+  "name": "tdd-workflows-tdd-green",
+  "slug": "tdd-workflows-tdd-green",
+  "full_slug": "global_registry__tdd-workflows-tdd-green",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.57,
+  "description": "Implement the minimal code needed to make failing tests pass in the TDD green phase.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7995_e3be2fb9570c_tdd-workflows-tdd-green/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7995_e3be2fb9570c_tdd-workflows-tdd-green/SKILL.md",
+  "size_bytes": 1465,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "agent-pseudocode",
+  "description": "Agent skill for pseudocode - invoke with $agent-pseudocode",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/.agents/skills/agent-pseudocode/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b65f27e",
+  "benchmarkScore": 72,
+  "installCount": 3,
+  "relevance": 44.13082504272461,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "agent"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 703
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unity-developer",
+  "name": "unity-developer",
+  "slug": "unity-developer",
+  "full_slug": "global_registry__unity-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3041_e4cbc8287f35_unity-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3041_e4cbc8287f35_unity-developer/SKILL.md",
+  "size_bytes": 1439,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

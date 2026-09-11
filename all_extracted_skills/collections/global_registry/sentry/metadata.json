@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sentry",
+  "name": "sentry",
+  "slug": "sentry",
+  "full_slug": "global_registry__sentry",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.59,
+  "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0331_301c65d7aee2_sentry/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0331_301c65d7aee2_sentry/SKILL.md",
+  "size_bytes": 3810,
+  "word_count": 548,
+  "has_frontmatter": true,
+  "tags": []
+}

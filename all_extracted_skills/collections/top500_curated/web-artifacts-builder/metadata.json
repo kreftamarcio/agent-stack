@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:web-artifacts-builder",
+  "name": "web-artifacts-builder",
+  "slug": "web-artifacts-builder",
+  "full_slug": "top500_curated__web-artifacts-builder",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 93.29,
+  "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/008_web-artifacts-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/008_web-artifacts-builder/SKILL.md",
+  "size_bytes": 3088,
+  "word_count": 446,
+  "has_frontmatter": true,
+  "tags": []
+}

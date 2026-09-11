@@ -1,0 +1,17 @@
+{
+  "name": "llm-ops",
+  "description": "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/llm-ops/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 70,
+  "installCount": 1,
+  "relevance": 59.60274887084961,
+  "trustScore": 10,
+  "matched_queries": [
+    "llm"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 7987
+}

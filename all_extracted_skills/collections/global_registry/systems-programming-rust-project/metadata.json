@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:systems-programming-rust-project",
+  "name": "systems-programming-rust-project",
+  "slug": "systems-programming-rust-project",
+  "full_slug": "global_registry__systems-programming-rust-project",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooling, proper module organization, testing",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2983_0e0d1f056d24_systems-programming-rust-project/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2983_0e0d1f056d24_systems-programming-rust-project/SKILL.md",
+  "size_bytes": 1596,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

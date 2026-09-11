@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-interactivity",
+  "name": "remotion-interactivity",
+  "slug": "remotion-interactivity",
+  "full_slug": "global_registry__remotion-interactivity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.45,
+  "description": "Structure Remotion markup for interactivity",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0487_258ecf034b32_remotion-interactivity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0487_258ecf034b32_remotion-interactivity/SKILL.md",
+  "size_bytes": 7490,
+  "word_count": 962,
+  "has_frontmatter": true,
+  "tags": []
+}

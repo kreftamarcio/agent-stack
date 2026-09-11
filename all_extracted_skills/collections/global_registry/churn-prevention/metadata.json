@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:churn-prevention",
+  "name": "churn-prevention",
+  "slug": "churn-prevention",
+  "full_slug": "global_registry__churn-prevention",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed payments are rising, or subscription retention needs improve",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1561_280ec78e5dad_churn-prevention/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1561_280ec78e5dad_churn-prevention/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

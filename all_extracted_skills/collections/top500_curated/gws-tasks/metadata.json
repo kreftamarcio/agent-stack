@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-tasks",
+  "name": "gws-tasks",
+  "slug": "gws-tasks",
+  "full_slug": "top500_curated__gws-tasks",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.3,
+  "description": "Google Tasks: Manage task lists and tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/410_gws-tasks/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/410_gws-tasks/SKILL.md",
+  "size_bytes": 3014,
+  "word_count": 496,
+  "has_frontmatter": true,
+  "tags": []
+}

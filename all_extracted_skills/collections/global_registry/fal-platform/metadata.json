@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fal-platform",
+  "name": "fal-platform",
+  "slug": "fal-platform",
+  "full_slug": "global_registry__fal-platform",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 51.9,
+  "description": "Platform APIs for model management, pricing, and usage tracking",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3627_880b28f169f7_fal-platform/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3627_880b28f169f7_fal-platform/SKILL.md",
+  "size_bytes": 1206,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

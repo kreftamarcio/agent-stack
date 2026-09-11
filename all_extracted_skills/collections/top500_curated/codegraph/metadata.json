@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:codegraph",
+  "name": "codegraph",
+  "slug": "codegraph",
+  "full_slug": "top500_curated__codegraph",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.15,
+  "description": "Analyze indexed codebases via graph database (neug) and vector index (zvec). Covers call graphs, dependencies, dead code, hotspots, module coupling, architecture reports, semantic search, impact analysis, bug root cause ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/304_codegraph/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/304_codegraph/SKILL.md",
+  "size_bytes": 37147,
+  "word_count": 4099,
+  "has_frontmatter": true,
+  "tags": []
+}

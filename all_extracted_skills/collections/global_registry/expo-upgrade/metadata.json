@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-upgrade",
+  "name": "expo-upgrade",
+  "slug": "expo-upgrade",
+  "full_slug": "global_registry__expo-upgrade",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Guidelines for upgrading Expo SDK versions and fixing dependency issues",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1237_6cc621cd1bea_expo-upgrade/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1237_6cc621cd1bea_expo-upgrade/SKILL.md",
+  "size_bytes": 7683,
+  "word_count": 1060,
+  "has_frontmatter": true,
+  "tags": []
+}

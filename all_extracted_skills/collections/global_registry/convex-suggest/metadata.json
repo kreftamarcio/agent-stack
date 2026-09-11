@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-suggest",
+  "name": "convex-suggest",
+  "slug": "convex-suggest",
+  "full_slug": "global_registry__convex-suggest",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.93,
+  "description": "Suggest the matching Convex component when the user hand-rolls a pattern it already solves (crons, sharded-counter, rate-limiter, storage, search, presence, workflow, RAG, prosemirror-sync). Passive — suggest after the t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3397_4ccb86675f99_convex-suggest/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3397_4ccb86675f99_convex-suggest/SKILL.md",
+  "size_bytes": 2540,
+  "word_count": 360,
+  "has_frontmatter": true,
+  "tags": []
+}

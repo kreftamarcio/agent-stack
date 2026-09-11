@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:uxui-principles",
+  "name": "uxui-principles",
+  "slug": "uxui-principles",
+  "full_slug": "global_registry__uxui-principles",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.44,
+  "description": "Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8056_04ec7ba7f2e0_uxui-principles/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8056_04ec7ba7f2e0_uxui-principles/SKILL.md",
+  "size_bytes": 1494,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

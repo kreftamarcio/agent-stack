@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:exploring-llm-clusters",
+  "name": "exploring-llm-clusters",
+  "slug": "exploring-llm-clusters",
+  "full_slug": "context7_verified__exploring-llm-clusters",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Investigate AI observability clusters \\u2014 understand usage patterns in AI/LLM traffic, compare cluster behavior, compute cost/latency metrics, and drill into individual traces within clusters.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/posthog_posthog__exploring-llm-clusters/SKILL.md",
+  "relative_path": "context7_skills/posthog_posthog__exploring-llm-clusters/SKILL.md",
+  "size_bytes": 988,
+  "word_count": 120,
+  "has_frontmatter": true,
+  "tags": []
+}

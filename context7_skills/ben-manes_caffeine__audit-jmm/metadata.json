@@ -1,0 +1,14 @@
+{
+  "name": "audit-jmm",
+  "description": "Java Memory Model audit of all VarHandle/volatile field access modes",
+  "url": "https://raw.githubusercontent.com/ben-manes/caffeine/refs/heads/master/.claude/skills/audit-jmm/SKILL.md",
+  "project": "/ben-manes/caffeine",
+  "verified": true,
+  "versionCommitSha": "66b8ca8",
+  "benchmarkScore": 100,
+  "relevance": 52.513797760009766,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "audit"
+  ]
+}

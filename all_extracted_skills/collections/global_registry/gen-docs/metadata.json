@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gen-docs",
+  "name": "gen-docs",
+  "slug": "gen-docs",
+  "full_slug": "global_registry__gen-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 74.54,
+  "description": "Update Kimi Code CLI user documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0405_80604fc47847_gen-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0405_80604fc47847_gen-docs/SKILL.md",
+  "size_bytes": 766,
+  "word_count": 35,
+  "has_frontmatter": true,
+  "tags": []
+}

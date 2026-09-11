@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:videodb-skills",
+  "name": "videodb-skills",
+  "slug": "videodb-skills",
+  "full_slug": "global_registry__videodb-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.42,
+  "description": "Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3297_83d8339472be_videodb-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3297_83d8339472be_videodb-skills/SKILL.md",
+  "size_bytes": 1292,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

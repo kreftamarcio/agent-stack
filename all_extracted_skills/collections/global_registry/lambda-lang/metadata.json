@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lambda-lang",
+  "name": "lambda-lang",
+  "slug": "lambda-lang",
+  "full_slug": "global_registry__lambda-lang",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Native agent-to-agent language for compact multi-agent messaging. A shared tongue agents speak directly, not a translation layer. 340+ atoms across 7 domains; 3x smaller than natural language.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2616_089e7888cd1f_lambda-lang/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2616_089e7888cd1f_lambda-lang/SKILL.md",
+  "size_bytes": 1464,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

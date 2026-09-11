@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:test-gap-audit",
+  "name": "test-gap-audit",
+  "slug": "test-gap-audit",
+  "full_slug": "global_registry__test-gap-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 70.85,
+  "description": "Run a read-only audit for missing, weak, stale, or mis-scoped test coverage. If the user does not name a scope, audit the full repository and identify important code paths, routes, features, services, workflows, and cont",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0614_ed19f20d5880_test-gap-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0614_ed19f20d5880_test-gap-audit/SKILL.md",
+  "size_bytes": 13585,
+  "word_count": 2091,
+  "has_frontmatter": true,
+  "tags": []
+}

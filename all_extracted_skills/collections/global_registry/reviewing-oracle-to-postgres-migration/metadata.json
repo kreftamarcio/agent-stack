@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:reviewing-oracle-to-postgres-migration",
+  "name": "reviewing-oracle-to-postgres-migration",
+  "slug": "reviewing-oracle-to-postgres-migration",
+  "full_slug": "global_registry__reviewing-oracle-to-postgres-migration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 69.66,
+  "description": "Identifies Oracle-to-PostgreSQL migration risks by cross-referencing code against known behavioral differences (empty strings, refcursors, type coercion, sorting/collations, UNION ALL planner risks, materialized-view ref",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0678_353f72dc3c50_reviewing-oracle-to-postgres-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0678_353f72dc3c50_reviewing-oracle-to-postgres-migration/SKILL.md",
+  "size_bytes": 3194,
+  "word_count": 422,
+  "has_frontmatter": true,
+  "tags": []
+}

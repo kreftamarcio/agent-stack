@@ -1,0 +1,16 @@
+{
+  "name": "git-worktree",
+  "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
+  "url": "https://raw.githubusercontent.com/alexanderop/workoutTracker/refs/heads/main/.claude/skills/git-worktree/SKILL.md",
+  "project": "/alexanderop/workouttracker",
+  "verified": true,
+  "versionCommitSha": "badf420",
+  "benchmarkScore": 97,
+  "relevance": 55.42726516723633,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "git"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1009
+}

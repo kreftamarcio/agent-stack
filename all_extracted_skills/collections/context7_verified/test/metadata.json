@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:test",
+  "name": "test",
+  "slug": "test",
+  "full_slug": "context7_verified__test",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.2,
+  "description": "Use when you need to run tests for React core. Supports source, www, stable, and experimental channels.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/facebook_react__test/SKILL.md",
+  "relative_path": "context7_skills/facebook_react__test/SKILL.md",
+  "size_bytes": 2093,
+  "word_count": 302,
+  "has_frontmatter": true,
+  "tags": []
+}

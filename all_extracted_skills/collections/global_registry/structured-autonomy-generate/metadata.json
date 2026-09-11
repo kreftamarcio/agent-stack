@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:structured-autonomy-generate",
+  "name": "structured-autonomy-generate",
+  "slug": "structured-autonomy-generate",
+  "full_slug": "global_registry__structured-autonomy-generate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.49,
+  "description": "Structured Autonomy Implementation Generator Prompt",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0923_c49a4b2c3bd7_structured-autonomy-generate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0923_c49a4b2c3bd7_structured-autonomy-generate/SKILL.md",
+  "size_bytes": 4129,
+  "word_count": 603,
+  "has_frontmatter": true,
+  "tags": []
+}

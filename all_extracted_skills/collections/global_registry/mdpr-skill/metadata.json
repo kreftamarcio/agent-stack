@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mdpr-skill",
+  "name": "mdpr-skill",
+  "slug": "mdpr-skill",
+  "full_slug": "global_registry__mdpr-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6342_a3a8ac52410e_mdpr-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6342_a3a8ac52410e_mdpr-skill/SKILL.md",
+  "size_bytes": 1459,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

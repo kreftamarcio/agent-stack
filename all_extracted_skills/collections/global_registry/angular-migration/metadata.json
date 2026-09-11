@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:angular-migration",
+  "name": "angular-migration",
+  "slug": "angular-migration",
+  "full_slug": "global_registry__angular-migration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injection changes, and routing migration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2087_35173b5d4fdd_angular-migration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2087_35173b5d4fdd_angular-migration/SKILL.md",
+  "size_bytes": 1381,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

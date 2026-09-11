@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:claude-md-improver",
+  "name": "claude-md-improver",
+  "slug": "claude-md-improver",
+  "full_slug": "top500_curated__claude-md-improver",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/081_claude-md-improver/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/081_claude-md-improver/SKILL.md",
+  "size_bytes": 6028,
+  "word_count": 869,
+  "has_frontmatter": true,
+  "tags": []
+}

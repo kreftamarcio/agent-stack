@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swiftui-expert-skill",
+  "name": "swiftui-expert-skill",
+  "slug": "swiftui-expert-skill",
+  "full_slug": "global_registry__swiftui-expert-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instruments traces.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1463_85109933fa49_swiftui-expert-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1463_85109933fa49_swiftui-expert-skill/SKILL.md",
+  "size_bytes": 1528,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

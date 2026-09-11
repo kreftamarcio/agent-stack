@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:langchain4j-rag-implementation-patterns",
+  "name": "langchain4j-rag-implementation-patterns",
+  "slug": "langchain4j-rag-implementation-patterns",
+  "full_slug": "context7_verified__langchain4j-rag-implementation-patterns",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Provides Retrieval-Augmented Generation (RAG) implementation patterns with LangChain4j for Java. Generates document ingestion pipelines, embedding stores, vector search, and semantic search capabilities. Use when buildin",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/giuseppe-trisciuoglio_developer-kit__langchain4j-rag-implementation-patterns/SKILL.md",
+  "relative_path": "context7_skills/giuseppe-trisciuoglio_developer-kit__langchain4j-rag-implementation-patterns/SKILL.md",
+  "size_bytes": 13063,
+  "word_count": 1263,
+  "has_frontmatter": true,
+  "tags": []
+}

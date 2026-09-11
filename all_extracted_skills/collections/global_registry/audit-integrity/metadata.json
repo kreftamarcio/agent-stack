@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:audit-integrity",
+  "name": "audit-integrity",
+  "slug": "audit-integrity",
+  "full_slug": "global_registry__audit-integrity",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 69.67,
+  "description": "Shared audit integrity framework for all AppSec agents — enforces output quality, intellectual honesty, and continuous improvement through anti-rationalization guards, self-critique loops, retry protocols, non-negotiable",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0677_46e56192d210_audit-integrity/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0677_46e56192d210_audit-integrity/SKILL.md",
+  "size_bytes": 3343,
+  "word_count": 401,
+  "has_frontmatter": true,
+  "tags": []
+}

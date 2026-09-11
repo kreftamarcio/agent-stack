@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-trackio",
+  "name": "huggingface-trackio",
+  "slug": "huggingface-trackio",
+  "full_slug": "global_registry__huggingface-trackio",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time da",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0729_cb14139ad5f8_huggingface-trackio/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0729_cb14139ad5f8_huggingface-trackio/SKILL.md",
+  "size_bytes": 5128,
+  "word_count": 651,
+  "has_frontmatter": true,
+  "tags": []
+}

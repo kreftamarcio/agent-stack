@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:oral-health-analyzer",
+  "name": "oral-health-analyzer",
+  "slug": "oral-health-analyzer",
+  "full_slug": "global_registry__oral-health-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.77,
+  "description": "\\u5206\\u6790\\u53e3\\u8154\\u5065\\u5eb7\\u6570\\u636e\\u3001\\u8bc6\\u522b\\u53e3\\u8154\\u95ee\\u9898\\u6a21\\u5f0f\\u3001\\u8bc4\\u4f30\\u53e3\\u8154\\u5065\\u5eb7\\u72b6\\u51b5\\u3001\\u63d0\\u4f9b\\u4e2a\\u6027\\u5316\\u53e3\\u8154\\u5065\\u5eb7\\u5e",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2027_cefef192e7a7_oral-health-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2027_cefef192e7a7_oral-health-analyzer/SKILL.md",
+  "size_bytes": 1692,
+  "word_count": 107,
+  "has_frontmatter": true,
+  "tags": []
+}

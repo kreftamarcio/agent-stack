@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-search-documents-py",
+  "name": "azure-search-documents-py",
+  "slug": "azure-search-documents-py",
+  "full_slug": "global_registry__azure-search-documents-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 14.84,
+  "description": "Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4967_8a567fadcecf_azure-search-documents-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4967_8a567fadcecf_azure-search-documents-py/SKILL.md",
+  "size_bytes": 1505,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

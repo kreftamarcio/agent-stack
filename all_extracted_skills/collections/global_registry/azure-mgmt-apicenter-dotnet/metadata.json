@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-mgmt-apicenter-dotnet",
+  "name": "azure-mgmt-apicenter-dotnet",
+  "slug": "azure-mgmt-apicenter-dotnet",
+  "full_slug": "global_registry__azure-mgmt-apicenter-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and discovery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5313_a0877800fd0b_azure-mgmt-apicenter-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5313_a0877800fd0b_azure-mgmt-apicenter-dotnet/SKILL.md",
+  "size_bytes": 1543,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

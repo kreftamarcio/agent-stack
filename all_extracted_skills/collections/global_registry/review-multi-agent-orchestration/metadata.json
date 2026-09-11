@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review-multi-agent-orchestration",
+  "name": "review-multi-agent-orchestration",
+  "slug": "review-multi-agent-orchestration",
+  "full_slug": "global_registry__review-multi-agent-orchestration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, branch joins, retries, cancellation, context handoffs, budgets, deadlocks, or human e",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6736_671eda871848_review-multi-agent-orchestration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6736_671eda871848_review-multi-agent-orchestration/SKILL.md",
+  "size_bytes": 1879,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

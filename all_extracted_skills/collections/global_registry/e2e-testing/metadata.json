@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:e2e-testing",
+  "name": "e2e-testing",
+  "slug": "e2e-testing",
+  "full_slug": "global_registry__e2e-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.52,
+  "description": "End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3278_d6414832579a_e2e-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3278_d6414832579a_e2e-testing/SKILL.md",
+  "size_bytes": 1338,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

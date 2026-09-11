@@ -1,0 +1,15 @@
+{
+  "name": "python-review",
+  "description": "Python code review guidelines for the Cog SDK",
+  "url": "https://raw.githubusercontent.com/replicate/cog/refs/heads/main/.opencode/skills/python-review/SKILL.md",
+  "project": "/replicate/cog",
+  "verified": true,
+  "versionCommitSha": "72570cb",
+  "benchmarkScore": 72,
+  "installCount": 27,
+  "relevance": 55.0158576965332,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "python"
+  ]
+}

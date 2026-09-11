@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:planning-and-task-breakdown",
+  "name": "planning-and-task-breakdown",
+  "slug": "planning-and-task-breakdown",
+  "full_slug": "global_registry__planning-and-task-breakdown",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2780_e182ee97cd9f_planning-and-task-breakdown/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2780_e182ee97cd9f_planning-and-task-breakdown/SKILL.md",
+  "size_bytes": 1655,
+  "word_count": 195,
+  "has_frontmatter": true,
+  "tags": []
+}

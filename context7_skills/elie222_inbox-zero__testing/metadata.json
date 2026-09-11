@@ -1,0 +1,15 @@
+{
+  "name": "testing",
+  "description": "Guidelines for testing the application with Vitest, including unit tests, integration tests (emulator), AI tests, and eval suites for LLM features",
+  "url": "https://raw.githubusercontent.com/elie222/inbox-zero/refs/heads/main/.claude/skills/testing/SKILL.md",
+  "project": "/elie222/inbox-zero",
+  "verified": true,
+  "versionCommitSha": "cc7e750",
+  "benchmarkScore": 98,
+  "installCount": 2,
+  "relevance": 45.121131896972656,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "testing"
+  ]
+}

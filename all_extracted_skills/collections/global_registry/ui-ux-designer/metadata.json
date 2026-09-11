@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-ux-designer",
+  "name": "ui-ux-designer",
+  "slug": "ui-ux-designer",
+  "full_slug": "global_registry__ui-ux-designer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7117_181eeeb340a5_ui-ux-designer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7117_181eeeb340a5_ui-ux-designer/SKILL.md",
+  "size_bytes": 1482,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

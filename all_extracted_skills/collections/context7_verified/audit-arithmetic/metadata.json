@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:audit-arithmetic",
+  "name": "audit-arithmetic",
+  "slug": "audit-arithmetic",
+  "full_slug": "context7_verified__audit-arithmetic",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.2,
+  "description": "Audit for arithmetic and boundary bugs (overflow, off-by-one, drift)",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ben-manes_caffeine__audit-arithmetic/SKILL.md",
+  "relative_path": "context7_skills/ben-manes_caffeine__audit-arithmetic/SKILL.md",
+  "size_bytes": 735,
+  "word_count": 90,
+  "has_frontmatter": true,
+  "tags": []
+}

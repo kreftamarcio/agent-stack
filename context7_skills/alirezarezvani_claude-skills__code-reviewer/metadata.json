@@ -1,0 +1,17 @@
+{
+  "name": "code-reviewer",
+  "description": "Code review automation for TypeScript, JavaScript, Python, Go, Swift, Kotlin. Analyzes PRs for complexity and risk, checks code quality for SOLID violations and code smells, generates review reports. Use when reviewing pull requests, analyzing code quality, identifying issues, generating review checklists.",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/engineering-team/code-reviewer/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8902ba7",
+  "benchmarkScore": 95,
+  "installCount": 433,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 250.89964294433594,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1360
+}

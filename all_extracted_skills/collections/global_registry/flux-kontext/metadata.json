@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:flux-kontext",
+  "name": "flux-kontext",
+  "slug": "flux-kontext",
+  "full_slug": "global_registry__flux-kontext",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 34.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3757_e1e82676b938_flux-kontext/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3757_e1e82676b938_flux-kontext/SKILL.md",
+  "size_bytes": 8087,
+  "word_count": 1147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:community-marketing",
+  "name": "community-marketing",
+  "slug": "community-marketing",
+  "full_slug": "top500_curated__community-marketing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.36,
+  "description": "Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, grow a Discord or Slack community, manage a forum or subreddit, build brand advocat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/200_community-marketing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/200_community-marketing/SKILL.md",
+  "size_bytes": 9826,
+  "word_count": 1454,
+  "has_frontmatter": true,
+  "tags": []
+}

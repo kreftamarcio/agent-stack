@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:defi-protocol-templates",
+  "name": "defi-protocol-templates",
+  "slug": "defi-protocol-templates",
+  "full_slug": "global_registry__defi-protocol-templates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and lending systems. Use when building decentralized finance applications or smart contract protocols.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5738_8948c6e7a0e0_defi-protocol-templates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5738_8948c6e7a0e0_defi-protocol-templates/SKILL.md",
+  "size_bytes": 1685,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

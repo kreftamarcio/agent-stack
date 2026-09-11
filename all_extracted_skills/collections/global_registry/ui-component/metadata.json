@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-component",
+  "name": "ui-component",
+  "slug": "ui-component",
+  "full_slug": "global_registry__ui-component",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.16,
+  "description": "Generate a new UI component following the StyleSeed design conventions",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3346_5a664833af3e_ui-component/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3346_5a664833af3e_ui-component/SKILL.md",
+  "size_bytes": 1241,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

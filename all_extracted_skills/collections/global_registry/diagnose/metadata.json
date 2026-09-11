@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:diagnose",
+  "name": "diagnose",
+  "slug": "diagnose",
+  "full_slug": "global_registry__diagnose",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.08,
+  "description": "Perform a systematic diagnostic scan of an AI workflow across 5 quality dimensions — prompt quality, context efficiency, tool health, architecture fitness, and safety — producing a scored report with prioritized remediat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0956_1bcf4c3ec130_diagnose/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0956_1bcf4c3ec130_diagnose/SKILL.md",
+  "size_bytes": 4442,
+  "word_count": 550,
+  "has_frontmatter": true,
+  "tags": []
+}

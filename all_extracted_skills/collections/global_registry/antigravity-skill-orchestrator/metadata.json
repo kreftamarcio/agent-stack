@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:antigravity-skill-orchestrator",
+  "name": "antigravity-skill-orchestrator",
+  "slug": "antigravity-skill-orchestrator",
+  "full_slug": "global_registry__antigravity-skill-orchestrator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent-memory-mcp, and prevents skill overuse for simple tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2090_fd3e2415a6ae_antigravity-skill-orchestrator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2090_fd3e2415a6ae_antigravity-skill-orchestrator/SKILL.md",
+  "size_bytes": 1582,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

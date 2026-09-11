@@ -1,0 +1,113 @@
+{
+ "id": "458d3ed0058a",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-testing/SKILL.md",
+ "skill_dir": "skills/golang-testing",
+ "dir_name": "golang-testing",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-testing/SKILL.md",
+ "name": "golang-testing",
+ "description": "Production-ready Golang tests — table-driven tests, testify suites and mocks, parallel tests, fuzzing, fixtures, goroutine leak detection with goleak, snapshot testing, code coverage, integration tests, idiomatic test naming. Use when writing or reviewing Go tests, choosing a testing approach, setting up Go test CI, or debugging flaky/slow tests. For testify-specific APIs see `samber/cc-skills-golang@golang-stretchr-testify`; for measurement methodology see `samber/cc-skills-golang@golang-benchmark`.",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent Bash(gotests:*) AskUserQuestion",
+ "metadata": {
+  "author": "samber",
+  "version": "1.4.0",
+  "openclaw": {
+   "emoji": "🧪",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go",
+     "gotests"
+    ]
+   },
+   "install": [
+    {
+     "kind": "go",
+     "package": "github.com/cweill/gotests/gotests@latest",
+     "bins": [
+      "gotests"
+     ]
+    }
+   ]
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "paths",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 7,
+ "n_files": 9,
+ "total_bytes": 58172,
+ "body_words": 2304,
+ "n_headings": 24,
+ "n_code_blocks": 15,
+ "n_links": 0,
+ "category": "Evals, Testing & Quality",
+ "categories": [
+  "Evals, Testing & Quality",
+  "Coding, DevOps & Infra",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 11,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": 39540,
+ "registry_weekly_installs": 5658,
+ "registry_installs_24h": null,
+ "registry_rank": 592,
+ "registry_official_badge": false,
+ "content_sha1": "af32a1ee0ca0efe0",
+ "body_sha1": "eabb00c5b253ddb8",
+ "body_chars": 15557,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 73.35,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 6,
+  "adoption": 7.66
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 457
+}

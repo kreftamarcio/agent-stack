@@ -1,0 +1,15 @@
+{
+  "name": "react",
+  "description": "Use when writing or editing any `.tsx` under `src/**`. Triggers: createStaticStyles, createStyles, cssVar, antd-style, Flexbox, Center, Select, Modal, Drawer, Button, Tooltip, DropdownMenu, Popover, Switch, ScrollArea, Link, useNavigate, react-router-dom, next/link, desktopRouter, componentMap.desktop, .desktop.tsx, new component, new page, edit layout, add styles, zustand selector, @lobehub/ui, antd import.",
+  "url": "https://raw.githubusercontent.com/lobehub/lobehub/refs/heads/canary/.agents/skills/react/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "9075d5d",
+  "benchmarkScore": 77,
+  "installCount": 83,
+  "project": "/lobehub/lobehub",
+  "relevance": 55.960201263427734,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "react"
+  ]
+}

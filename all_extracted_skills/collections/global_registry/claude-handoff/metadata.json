@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-handoff",
+  "name": "claude-handoff",
+  "slug": "claude-handoff",
+  "full_slug": "global_registry__claude-handoff",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.83,
+  "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0282_17ba40a27ce0_claude-handoff/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0282_17ba40a27ce0_claude-handoff/SKILL.md",
+  "size_bytes": 1301,
+  "word_count": 199,
+  "has_frontmatter": true,
+  "tags": []
+}

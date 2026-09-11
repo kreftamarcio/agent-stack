@@ -1,0 +1,17 @@
+{
+  "name": "modern-python",
+  "description": "Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black.",
+  "url": "https://raw.githubusercontent.com/trailofbits/skills/refs/heads/main/plugins/modern-python/skills/modern-python/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "bb5c353",
+  "benchmarkScore": 82,
+  "installCount": 89,
+  "project": "/trailofbits/skills",
+  "relevance": 53.41728973388672,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "python"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 10015
+}

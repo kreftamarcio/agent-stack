@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ssma-console",
+  "name": "ssma-console",
+  "slug": "ssma-console",
+  "full_slug": "global_registry__ssma-console",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Use when: SSMA console operations — create project, generate assessment report, convert schema, migrate data, Oracle to SQL Server migration, schema conversion, data migration",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0877_96b0be7db706_ssma-console/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0877_96b0be7db706_ssma-console/SKILL.md",
+  "size_bytes": 7176,
+  "word_count": 641,
+  "has_frontmatter": true,
+  "tags": []
+}

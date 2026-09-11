@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:network-101",
+  "name": "network-101",
+  "slug": "network-101",
+  "full_slug": "global_registry__network-101",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice with service enumeration, log analysis, and security testing against properly configu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2725_330baaab15b7_network-101/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2725_330baaab15b7_network-101/SKILL.md",
+  "size_bytes": 1550,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fastapi-router-py",
+  "name": "fastapi-router-py",
+  "slug": "fastapi-router-py",
+  "full_slug": "global_registry__fastapi-router-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.27,
+  "description": "Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3545_6d593de1f926_fastapi-router-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3545_6d593de1f926_fastapi-router-py/SKILL.md",
+  "size_bytes": 1350,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

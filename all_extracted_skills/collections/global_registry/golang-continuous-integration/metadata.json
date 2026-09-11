@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-continuous-integration",
+  "name": "golang-continuous-integration",
+  "slug": "golang-continuous-integration",
+  "full_slug": "global_registry__golang-continuous-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.69,
+  "description": "GitHub Actions CI/CD pipeline configuration for Golang projects — workflow files for test, lint, SAST, coverage and vulnerability-scan jobs, Dependabot and Renovate config files, GoReleaser release pipelines, Docker buil",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0991_70acfb6f557a_golang-continuous-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0991_70acfb6f557a_golang-continuous-integration/SKILL.md",
+  "size_bytes": 14817,
+  "word_count": 1906,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:i18n-localization",
+  "name": "i18n-localization",
+  "slug": "i18n-localization",
+  "full_slug": "global_registry__i18n-localization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.12,
+  "description": "Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4555_9476be481c9a_i18n-localization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4555_9476be481c9a_i18n-localization/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

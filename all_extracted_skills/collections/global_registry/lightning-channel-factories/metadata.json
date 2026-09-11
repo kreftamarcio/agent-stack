@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lightning-channel-factories",
+  "name": "lightning-channel-factories",
+  "slug": "lightning-channel-factories",
+  "full_slug": "global_registry__lightning-channel-factories",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.71,
+  "description": "Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, timeout trees, MuSig2 key aggregation, HTLC/",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7932_308d1c312bf3_lightning-channel-factories/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7932_308d1c312bf3_lightning-channel-factories/SKILL.md",
+  "size_bytes": 1834,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

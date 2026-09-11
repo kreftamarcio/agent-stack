@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:react-performance",
+  "name": "react-performance",
+  "slug": "react-performance",
+  "full_slug": "context7_verified__react-performance",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Use when React performance optimization including memoization, lazy loading, and virtualization. Use when optimizing React applications.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thebushidocollective_han__react-performance/SKILL.md",
+  "relative_path": "context7_skills/thebushidocollective_han__react-performance/SKILL.md",
+  "size_bytes": 21624,
+  "word_count": 2392,
+  "has_frontmatter": true,
+  "tags": []
+}

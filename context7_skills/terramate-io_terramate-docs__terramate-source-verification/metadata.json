@@ -1,0 +1,17 @@
+{
+  "name": "terramate-source-verification",
+  "description": "Ask-first verification of docs against Terramate CLI and Catalyst source code to ensure accuracy and completeness.",
+  "url": "https://raw.githubusercontent.com/terramate-io/terramate-docs/refs/heads/main/.cursor/skills/terramate-source-verification/SKILL.md",
+  "project": "/terramate-io/terramate-docs",
+  "verified": true,
+  "versionCommitSha": "0fd9377",
+  "benchmarkScore": 78,
+  "installCount": 1,
+  "relevance": 55.714298248291016,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "verification"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 885
+}

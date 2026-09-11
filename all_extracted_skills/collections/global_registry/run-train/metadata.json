@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:run-train",
+  "name": "run-train",
+  "slug": "run-train",
+  "full_slug": "global_registry__run-train",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.27,
+  "description": "Rigor Train skill for deep learning research repositories. Use when a documented or selected training command should be run conservatively for startup verification, short-run verification, full kickoff, or resume, with c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0495_74a65ba181df_run-train/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0495_74a65ba181df_run-train/SKILL.md",
+  "size_bytes": 2529,
+  "word_count": 315,
+  "has_frontmatter": true,
+  "tags": []
+}

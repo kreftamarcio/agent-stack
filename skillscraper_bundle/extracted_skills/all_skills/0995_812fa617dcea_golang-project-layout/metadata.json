@@ -1,0 +1,103 @@
+{
+ "id": "812fa617dcea",
+ "company": "samber",
+ "tier": "registry",
+ "official": false,
+ "owner": "samber",
+ "repo": "cc-skills-golang",
+ "repo_full": "samber/cc-skills-golang",
+ "branch": "main",
+ "skill_path": "skills/golang-project-layout/SKILL.md",
+ "skill_dir": "skills/golang-project-layout",
+ "dir_name": "golang-project-layout",
+ "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-project-layout/SKILL.md",
+ "name": "golang-project-layout",
+ "description": "Golang project layout and workspace setup — cmd/internal/pkg directory conventions, module and package naming, go.work workspaces, and essential configuration files. Use when starting a new Go project, organizing an existing codebase, setting up a monorepo with multiple packages, creating CLI tools with multiple main packages, or discussing package restructuring, package splits, or module splits. Not for restructuring existing code without a layout change (→ See `samber/cc-skills-golang@golang-refactoring` skill).",
+ "license": "MIT",
+ "compatibility": "Designed for Claude Code, Codex or similar harness, and for projects using Golang.",
+ "allowed_tools": "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent AskUserQuestion",
+ "metadata": {
+  "author": "samber",
+  "version": "1.4.2",
+  "openclaw": {
+   "emoji": "📁",
+   "homepage": "https://github.com/samber/cc-skills-golang",
+   "requires": {
+    "bins": [
+     "go"
+    ]
+   },
+   "install": []
+  }
+ },
+ "frontmatter_keys": [
+  "allowed-tools",
+  "compatibility",
+  "description",
+  "license",
+  "metadata",
+  "name",
+  "user-invocable"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": true,
+ "has_assets": true,
+ "n_scripts": 0,
+ "n_references": 4,
+ "n_files": 8,
+ "total_bytes": 37328,
+ "body_words": 889,
+ "n_headings": 14,
+ "n_code_blocks": 1,
+ "n_links": 1,
+ "category": "Coding, DevOps & Infra",
+ "categories": [
+  "Coding, DevOps & Infra",
+  "Evals, Testing & Quality",
+  "AI Agents & LLM Engineering"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 4,
+ "repo_stars": 3201,
+ "repo_forks": 208,
+ "repo_pushed_at": "2026-09-07T01:45:19Z",
+ "repo_pushed_days_ago": 1,
+ "repo_license": "MIT",
+ "repo_archived": false,
+ "repo_description": "🧑‍🎨 A collection of Golang agentic skills that works",
+ "meta_source": "api.github.com",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "4a64f91990ef0a12",
+ "body_sha1": "3118e41a8e689ad2",
+ "body_chars": 6291,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 66.69,
+ "score_parts": {
+  "provenance": 18,
+  "popularity": 16.69,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 7,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 995
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:rag-engineer",
+  "name": "rag-engineer",
+  "slug": "rag-engineer",
+  "full_slug": "context7_verified__rag-engineer",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM applications. Use when: building RAG, vector search, embeddin",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/davila7_claude-code-templates__rag-engineer/SKILL.md",
+  "relative_path": "context7_skills/davila7_claude-code-templates__rag-engineer/SKILL.md",
+  "size_bytes": 2924,
+  "word_count": 410,
+  "has_frontmatter": true,
+  "tags": []
+}

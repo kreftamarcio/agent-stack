@@ -1,0 +1,15 @@
+{
+  "name": "typescript-write",
+  "description": "Write TypeScript and JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TypeScript/JavaScript code.",
+  "url": "https://raw.githubusercontent.com/metabase/metabase/refs/heads/master/.claude/skills/typescript-write/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "2f8cc0f",
+  "benchmarkScore": 100,
+  "installCount": 32,
+  "project": "/metabase/metabase",
+  "relevance": 59.15522384643555,
+  "trustScore": 9,
+  "matched_queries": [
+    "typescript"
+  ]
+}

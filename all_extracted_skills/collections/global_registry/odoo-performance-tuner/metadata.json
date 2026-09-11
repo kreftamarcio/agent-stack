@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-performance-tuner",
+  "name": "odoo-performance-tuner",
+  "slug": "odoo-performance-tuner",
+  "full_slug": "global_registry__odoo-performance-tuner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert guide for diagnosing and fixing Odoo performance issues: slow queries, worker configuration, memory limits, PostgreSQL tuning, and profiling tools.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6494_0d173d618534_odoo-performance-tuner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6494_0d173d618534_odoo-performance-tuner/SKILL.md",
+  "size_bytes": 1598,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

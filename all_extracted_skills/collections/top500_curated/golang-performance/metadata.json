@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:golang-performance",
+  "name": "golang-performance",
+  "slug": "golang-performance",
+  "full_slug": "top500_curated__golang-performance",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.34,
+  "description": "Golang performance optimization patterns and methodology - if X bottleneck, then apply Y. Covers allocation reduction, CPU efficiency, memory layout, GC tuning, pooling, caching, and hot-path optimization. Use when profi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/409_golang-performance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/409_golang-performance/SKILL.md",
+  "size_bytes": 9527,
+  "word_count": 1229,
+  "has_frontmatter": true,
+  "tags": []
+}

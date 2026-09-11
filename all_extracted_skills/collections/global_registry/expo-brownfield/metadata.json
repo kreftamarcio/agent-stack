@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-brownfield",
+  "name": "expo-brownfield",
+  "slug": "expo-brownfield",
+  "full_slug": "global_registry__expo-brownfield",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.84,
+  "description": "Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or adding Expo to an existing Kotlin/Swift proje",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4466_cf73f0e24c18_expo-brownfield/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4466_cf73f0e24c18_expo-brownfield/SKILL.md",
+  "size_bytes": 1836,
+  "word_count": 197,
+  "has_frontmatter": true,
+  "tags": []
+}

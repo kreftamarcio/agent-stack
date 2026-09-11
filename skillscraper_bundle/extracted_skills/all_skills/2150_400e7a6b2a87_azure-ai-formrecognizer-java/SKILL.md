@@ -1,0 +1,33 @@
+---
+name: "azure-ai-formrecognizer-java"
+description: "Build document analysis applications using the Azure AI Document Intelligence SDK for Java."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 54.21
+rank: 2150
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/azure-ai-formrecognizer-java/SKILL.md"
+---
+
+# azure-ai-formrecognizer-java
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/azure-ai-formrecognizer-java/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2150 | **Score:** 54.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Build document analysis applications using the Azure AI Document Intelligence SDK for Java.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (10568 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/azure-ai-formrecognizer-java/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/azure-ai-formrecognizer-java/SKILL.md)

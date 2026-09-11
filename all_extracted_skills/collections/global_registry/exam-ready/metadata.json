@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:exam-ready",
+  "name": "exam-ready",
+  "slug": "exam-ready",
+  "full_slug": "global_registry__exam-ready",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0796_70055fcf65b4_exam-ready/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0796_70055fcf65b4_exam-ready/SKILL.md",
+  "size_bytes": 3954,
+  "word_count": 677,
+  "has_frontmatter": true,
+  "tags": []
+}

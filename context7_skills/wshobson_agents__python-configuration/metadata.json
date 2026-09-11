@@ -1,0 +1,17 @@
+{
+  "name": "python-configuration",
+  "description": "Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementing environment-specific behavior.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/python-development/skills/python-configuration/SKILL.md",
+  "project": "/wshobson/agents",
+  "verified": true,
+  "versionCommitSha": "cbb6049",
+  "benchmarkScore": 95,
+  "installCount": 34,
+  "relevance": 52.90516662597656,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1009
+}

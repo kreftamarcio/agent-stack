@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-improver",
+  "name": "skill-improver",
+  "slug": "skill-improver",
+  "full_slug": "global_registry__skill-improver",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when improving a skill with multiple quality issues, iterating on a new skill until it meets standards, or auto",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2931_d1b8c72c6ee4_skill-improver/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2931_d1b8c72c6ee4_skill-improver/SKILL.md",
+  "size_bytes": 1638,
+  "word_count": 191,
+  "has_frontmatter": true,
+  "tags": []
+}

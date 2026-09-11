@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:metasploit-framework",
+  "name": "metasploit-framework",
+  "slug": "metasploit-framework",
+  "full_slug": "global_registry__metasploit-framework",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "\\u26a0\\ufe0f AUTHORIZED USE ONLY > This skill is for educational purposes or authorized security assessments only. > You must have explicit, written permission from the system owner before using this tool. > Misuse of th",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2681_27ba7d78f510_metasploit-framework/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2681_27ba7d78f510_metasploit-framework/SKILL.md",
+  "size_bytes": 1645,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

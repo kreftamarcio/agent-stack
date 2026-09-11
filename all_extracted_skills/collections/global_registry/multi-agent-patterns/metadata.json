@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:multi-agent-patterns",
+  "name": "multi-agent-patterns",
+  "slug": "multi-agent-patterns",
+  "full_slug": "global_registry__multi-agent-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "This skill should be used when the user asks to \\\"design multi-agent system\\\", \\\"implement supervisor pattern\\\", \\\"create swarm architecture\\\", \\\"coordinate multiple agents\\\", or mentions multi-agent patterns, context is",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2713_1b3b9edb468b_multi-agent-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2713_1b3b9edb468b_multi-agent-patterns/SKILL.md",
+  "size_bytes": 1697,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:typescript",
+  "name": "typescript",
+  "slug": "typescript",
+  "full_slug": "context7_verified__typescript",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "TypeScript coding standards — apply when writing, reviewing, or refactoring .ts/.tsx, or naming/renaming .ts files (camelCase casing).",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/forcedotcom_salesforcedx-vscode__typescript/SKILL.md",
+  "relative_path": "context7_skills/forcedotcom_salesforcedx-vscode__typescript/SKILL.md",
+  "size_bytes": 1710,
+  "word_count": 245,
+  "has_frontmatter": true,
+  "tags": []
+}

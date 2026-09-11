@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-skills-root",
+  "name": "ui-skills-root",
+  "slug": "ui-skills-root",
+  "full_slug": "global_registry__ui-skills-root",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.66,
+  "description": "Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7961_97c74ccdd88a_ui-skills-root/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7961_97c74ccdd88a_ui-skills-root/SKILL.md",
+  "size_bytes": 1441,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

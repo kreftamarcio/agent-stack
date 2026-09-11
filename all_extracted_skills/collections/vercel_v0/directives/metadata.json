@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:directives",
+  "name": "directives",
+  "slug": "directives",
+  "full_slug": "vercel_v0__directives",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Pre-built custom directives for json-render — formatting, math, string manipulation, and i18n. Use when working with @json-render/directives, defining custom directives with defineDirective, or adding $format, $math, $co",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/directives/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/directives/SKILL.md",
+  "size_bytes": 6613,
+  "word_count": 832,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmv-stock-analyst",
+  "name": "glmv-stock-analyst",
+  "slug": "glmv-stock-analyst",
+  "full_slug": "global_registry__glmv-stock-analyst",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.75,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0673_f25981aae1bb_glmv-stock-analyst/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0673_f25981aae1bb_glmv-stock-analyst/SKILL.md",
+  "size_bytes": 18952,
+  "word_count": 1220,
+  "has_frontmatter": true,
+  "tags": []
+}

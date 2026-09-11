@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-v16",
+  "description": "Next.js 16 migration guide (async request APIs, \"use cache\", Turbopack)",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/nextjs/nextjs-v16/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "ac34eb9",
+  "benchmarkScore": 62,
+  "installCount": 2,
+  "relevance": 50.906776428222656,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:the-honoured-one",
+  "name": "the-honoured-one",
+  "slug": "the-honoured-one",
+  "full_slug": "global_registry__the-honoured-one",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugging. Prevents acting on assumptions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3006_5e28db1dd064_the-honoured-one/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3006_5e28db1dd064_the-honoured-one/SKILL.md",
+  "size_bytes": 1446,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

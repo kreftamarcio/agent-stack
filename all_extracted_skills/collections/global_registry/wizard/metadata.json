@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wizard",
+  "name": "wizard",
+  "slug": "wizard",
+  "full_slug": "global_registry__wizard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.18,
+  "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or runn",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0144_ba5d2bf5854d_wizard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0144_ba5d2bf5854d_wizard/SKILL.md",
+  "size_bytes": 4123,
+  "word_count": 673,
+  "has_frontmatter": true,
+  "tags": []
+}

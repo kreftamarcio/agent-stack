@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:eas-app-stores",
+  "name": "eas-app-stores",
+  "slug": "eas-app-stores",
+  "full_slug": "global_registry__eas-app-stores",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.11,
+  "description": "EAS service (paid). Deploy Expo apps to the app stores with EAS - build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and submit profiles, manage app versions and build numb",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1246_25785e35a638_eas-app-stores/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1246_25785e35a638_eas-app-stores/SKILL.md",
+  "size_bytes": 4995,
+  "word_count": 700,
+  "has_frontmatter": true,
+  "tags": []
+}

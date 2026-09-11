@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:playwright-interactive",
+  "name": "playwright-interactive",
+  "slug": "playwright-interactive",
+  "full_slug": "top500_curated__playwright-interactive",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.03,
+  "description": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/310_playwright-interactive/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/310_playwright-interactive/SKILL.md",
+  "size_bytes": 31711,
+  "word_count": 4388,
+  "has_frontmatter": true,
+  "tags": []
+}

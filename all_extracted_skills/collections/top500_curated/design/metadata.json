@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:design",
+  "name": "design",
+  "slug": "design",
+  "full_slug": "top500_curated__design",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.28,
+  "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.j",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/347_design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/347_design/SKILL.md",
+  "size_bytes": 13415,
+  "word_count": 1740,
+  "has_frontmatter": true,
+  "tags": []
+}

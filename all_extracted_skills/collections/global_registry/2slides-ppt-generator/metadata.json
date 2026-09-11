@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:2slides-ppt-generator",
+  "name": "2slides-ppt-generator",
+  "slug": "2slides-ppt-generator",
+  "full_slug": "global_registry__2slides-ppt-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 19.43,
+  "description": "AI-powered presentation generation via the 2slides API \\u2014 create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use for any \\\"make sli",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3921_a91f1cc46b5e_2slides-ppt-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3921_a91f1cc46b5e_2slides-ppt-generator/SKILL.md",
+  "size_bytes": 1843,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

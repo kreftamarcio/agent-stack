@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:outlook-automation",
+  "name": "outlook-automation",
+  "slug": "outlook-automation",
+  "full_slug": "global_registry__outlook-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2759_f541feee4585_outlook-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2759_f541feee4585_outlook-automation/SKILL.md",
+  "size_bytes": 1418,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

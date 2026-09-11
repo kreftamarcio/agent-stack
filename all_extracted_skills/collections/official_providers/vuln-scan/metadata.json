@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:vuln-scan",
+  "name": "vuln-scan",
+  "slug": "vuln-scan",
+  "full_slug": "official_providers__vuln-scan",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/vuln-scan_5926b07a2ce6/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/defending-code-reference-harness/vuln-scan_5926b07a2ce6/SKILL.md",
+  "size_bytes": 12126,
+  "word_count": 1687,
+  "has_frontmatter": true,
+  "tags": []
+}

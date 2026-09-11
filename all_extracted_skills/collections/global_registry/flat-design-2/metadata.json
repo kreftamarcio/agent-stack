@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:flat-design-2",
+  "name": "flat-design-2",
+  "slug": "flat-design-2",
+  "full_slug": "global_registry__flat-design-2",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Flat Design 2.0 (Semi-Flat). Trigger when the user wants flat design with subtle shadows and improved usability.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5938_1dc24140d236_flat-design-2/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5938_1dc24140d236_flat-design-2/SKILL.md",
+  "size_bytes": 1553,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

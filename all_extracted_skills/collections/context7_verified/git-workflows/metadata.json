@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:git-workflows",
+  "name": "git-workflows",
+  "slug": "git-workflows",
+  "full_slug": "context7_verified__git-workflows",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Reusable git delivery workflows derived from local slash commands (commit, push, PR, release notes, and GitHub Actions failure triage with worktree-based fixes).",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tencentcloudbase_cloudbase-mcp__git-workflows/SKILL.md",
+  "relative_path": "context7_skills/tencentcloudbase_cloudbase-mcp__git-workflows/SKILL.md",
+  "size_bytes": 1593,
+  "word_count": 229,
+  "has_frontmatter": true,
+  "tags": []
+}

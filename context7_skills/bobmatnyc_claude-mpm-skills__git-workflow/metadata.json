@@ -1,0 +1,15 @@
+{
+  "name": "git-workflow",
+  "description": "Essential Git patterns for effective version control, eliminating redundant Git guidance per agent.",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/universal/collaboration/git-workflow/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 75,
+  "installCount": 19,
+  "relevance": 58.27865219116211,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "git"
+  ]
+}

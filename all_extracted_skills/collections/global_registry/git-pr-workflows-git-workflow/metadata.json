@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-pr-workflows-git-workflow",
+  "name": "git-pr-workflows-git-workflow",
+  "slug": "git-pr-workflows-git-workflow",
+  "full_slug": "global_registry__git-pr-workflows-git-workflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Orchestrate review, tests, commits, branch pushes, and pull-request creation with parallel agents. Use when completed changes must move through validation into a PR or guarded merge.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6028_d05314970c2a_git-pr-workflows-git-workflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6028_d05314970c2a_git-pr-workflows-git-workflow/SKILL.md",
+  "size_bytes": 1666,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

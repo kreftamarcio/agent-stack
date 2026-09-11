@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:javascript-typescript-jest",
+  "name": "javascript-typescript-jest",
+  "slug": "javascript-typescript-jest",
+  "full_slug": "global_registry__javascript-typescript-jest",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.14,
+  "description": "Best practices for writing JavaScript/TypeScript tests using Jest, including mocking strategies, test structure, and common patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1035_0f792203da9f_javascript-typescript-jest/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1035_0f792203da9f_javascript-typescript-jest/SKILL.md",
+  "size_bytes": 2235,
+  "word_count": 265,
+  "has_frontmatter": true,
+  "tags": []
+}

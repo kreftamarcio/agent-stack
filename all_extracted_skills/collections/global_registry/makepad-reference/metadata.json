@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-reference",
+  "name": "makepad-reference",
+  "slug": "makepad-reference",
+  "full_slug": "global_registry__makepad-reference",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.55,
+  "description": "This category provides reference materials for debugging, code quality, and advanced layout patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3484_3edd61f7ac46_makepad-reference/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3484_3edd61f7ac46_makepad-reference/SKILL.md",
+  "size_bytes": 1310,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

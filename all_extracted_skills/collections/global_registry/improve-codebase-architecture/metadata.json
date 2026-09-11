@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:improve-codebase-architecture",
+  "name": "improve-codebase-architecture",
+  "slug": "improve-codebase-architecture",
+  "full_slug": "global_registry__improve-codebase-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6138_887e582fc344_improve-codebase-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6138_887e582fc344_improve-codebase-architecture/SKILL.md",
+  "size_bytes": 1580,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

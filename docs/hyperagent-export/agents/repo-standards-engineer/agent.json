@@ -1,0 +1,41 @@
+{
+  "name": "Repo Standards Engineer",
+  "slug": "repo-standards-engineer",
+  "description": "Audits and elevates GitHub repositories to world-class engineering standards (CI, security, contracts, docs, tests), always shipping changes as pull requests.",
+  "modelId": "opus-latest",
+  "executionMode": null,
+  "allowedIntegrations": "[\"github\",\"gitlab\"]",
+  "toolSettings": "{\"globalTablesEnabled\":true}",
+  "uiSettings": {
+    "themeColors": null,
+    "wallpaperPreset": "waves",
+    "visualMode": "themed",
+    "customBackgroundStyle": null,
+    "customMessageCoverStyle": null,
+    "disableAliveScopeOverlay": true
+  },
+  "memorySettings": {
+    "skillScope": "global",
+    "skillLoadMode": "discover",
+    "memoryScope": null,
+    "knowledgeEditPolicy": null,
+    "threadSearchScope": null,
+    "enableMemorySuggestions": true,
+    "enableSkillSuggestions": true,
+    "enablePromptSuggestions": true,
+    "autoSaveMemories": false,
+    "autoSaveSkills": false,
+    "autoSaveAgents": false,
+    "autoSavePrompts": false,
+    "memorySaveDestination": "user"
+  },
+  "invocations": {
+    "scheduledInvocations": [],
+    "emailInvocations": [],
+    "webhookEndpoints": []
+  },
+  "skillsCount": 1,
+  "skillNames": [
+    "ClickUp Super Agents, Autopilot Agents and External MCP Server Configuration"
+  ]
+}

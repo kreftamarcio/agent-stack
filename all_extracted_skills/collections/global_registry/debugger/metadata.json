@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:debugger",
+  "name": "debugger",
+  "slug": "debugger",
+  "full_slug": "global_registry__debugger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.31,
+  "description": "Debugging specialist for errors, test failures, and unexpected\\nbehavior. Use proactively when encountering any issues.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8105_2e6f83212dfb_debugger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8105_2e6f83212dfb_debugger/SKILL.md",
+  "size_bytes": 1415,
+  "word_count": 136,
+  "has_frontmatter": true,
+  "tags": []
+}

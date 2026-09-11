@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:php",
+  "name": "php",
+  "slug": "php",
+  "full_slug": "global_registry__php",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Language-specific super-code guidelines for php.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6557_6391eb99e253_php/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6557_6391eb99e253_php/SKILL.md",
+  "size_bytes": 1287,
+  "word_count": 115,
+  "has_frontmatter": true,
+  "tags": []
+}

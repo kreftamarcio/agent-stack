@@ -1,0 +1,17 @@
+{
+  "name": "verification-loop",
+  "description": "A comprehensive verification system for Claude Code sessions.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.agents/skills/verification-loop/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "d89f8d8",
+  "benchmarkScore": 68,
+  "installCount": 18,
+  "relevance": 64.23301696777344,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "verification"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2559
+}

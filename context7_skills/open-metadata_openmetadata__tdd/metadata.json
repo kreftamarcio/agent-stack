@@ -1,0 +1,16 @@
+{
+  "name": "tdd",
+  "description": "Use when implementing new features or fixing bugs to enforce test-driven development. Guides the RED-GREEN-REFACTOR cycle for Java (JUnit), Python (pytest), and TypeScript (Jest/Playwright) in OpenMetadata.",
+  "url": "https://raw.githubusercontent.com/open-metadata/openmetadata/refs/heads/main/skills/tdd/SKILL.md",
+  "project": "/open-metadata/openmetadata",
+  "verified": true,
+  "versionCommitSha": "e9c87c6",
+  "benchmarkScore": 95,
+  "relevance": 57.966552734375,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 4818
+}

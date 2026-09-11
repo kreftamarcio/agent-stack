@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:javascript-typescript-typescript-scaffold",
+  "name": "javascript-typescript-typescript-scaffold",
+  "slug": "javascript-typescript-typescript-scaffold",
+  "full_slug": "global_registry__javascript-typescript-typescript-scaffold",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "You are a TypeScript project architecture expert specializing in scaffolding production-ready Node.js and frontend applications. Generate complete project structures with modern tooling (pnpm, Vite, N",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6185_cd46063be05e_javascript-typescript-typescript-scaffold/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6185_cd46063be05e_javascript-typescript-typescript-scaffold/SKILL.md",
+  "size_bytes": 1776,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

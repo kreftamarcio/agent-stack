@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:carrier-relationship-management",
+  "name": "carrier-relationship-management",
+  "slug": "carrier-relationship-management",
+  "full_slug": "global_registry__carrier-relationship-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4055_c533f2fac4e0_carrier-relationship-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4055_c533f2fac4e0_carrier-relationship-management/SKILL.md",
+  "size_bytes": 1698,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

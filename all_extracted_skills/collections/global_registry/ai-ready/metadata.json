@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-ready",
+  "name": "ai-ready",
+  "slug": "ai-ready",
+  "full_slug": "global_registry__ai-ready",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.75,
+  "description": "Make any repo AI-ready — analyzes your codebase and generates AGENTS.md, copilot-instructions.md, CI workflows, issue templates, and more. Mines your PR review patterns and creates files customized to your stack. USE THI",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1055_3144595b5c4e_ai-ready/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1055_3144595b5c4e_ai-ready/SKILL.md",
+  "size_bytes": 1457,
+  "word_count": 212,
+  "has_frontmatter": true,
+  "tags": []
+}

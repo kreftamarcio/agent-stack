@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seam-craft",
+  "name": "seam-craft",
+  "slug": "seam-craft",
+  "full_slug": "global_registry__seam-craft",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 35.69,
+  "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.htm",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3747_1f96e62a24e6_seam-craft/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3747_1f96e62a24e6_seam-craft/SKILL.md",
+  "size_bytes": 4838,
+  "word_count": 599,
+  "has_frontmatter": true,
+  "tags": []
+}

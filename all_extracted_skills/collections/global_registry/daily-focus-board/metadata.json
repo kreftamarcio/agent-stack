@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:daily-focus-board",
+  "name": "daily-focus-board",
+  "slug": "daily-focus-board",
+  "full_slug": "global_registry__daily-focus-board",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.85,
+  "description": "Spin up a personal, motivating daily focus board that renders in a browser canvas and that the user drives by talking to their AI partner. Tasks track status (to-do → in progress → done) with timestamped progress notes a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0390_0e9223c0623d_daily-focus-board/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0390_0e9223c0623d_daily-focus-board/SKILL.md",
+  "size_bytes": 11984,
+  "word_count": 1852,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web-games",
+  "name": "web-games",
+  "slug": "web-games",
+  "full_slug": "global_registry__web-games",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.8,
+  "description": "Web browser game development. Framework selection (Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js), hybrid DOM+canvas, WebGPU, optimization, PWA, audio unlock. Use when building HTML5/WebGL/WebGPU games or ch",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7455_40af095de4ce_web-games/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7455_40af095de4ce_web-games/SKILL.md",
+  "size_bytes": 1750,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

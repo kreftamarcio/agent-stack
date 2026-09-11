@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:windows-privilege-escalation",
+  "name": "windows-privilege-escalation",
+  "slug": "windows-privilege-escalation",
+  "full_slug": "global_registry__windows-privilege-escalation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.06,
+  "description": "Provide systematic methodologies for discovering and exploiting privilege escalation vulnerabilities on Windows systems during penetration testing engagements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1735_b7599312b31c_windows-privilege-escalation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1735_b7599312b31c_windows-privilege-escalation/SKILL.md",
+  "size_bytes": 1491,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

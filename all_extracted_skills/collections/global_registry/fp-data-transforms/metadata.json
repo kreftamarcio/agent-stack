@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-data-transforms",
+  "name": "fp-data-transforms",
+  "slug": "fp-data-transforms",
+  "full_slug": "global_registry__fp-data-transforms",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-safe access",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4142_c0922ceb5afc_fp-data-transforms/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4142_c0922ceb5afc_fp-data-transforms/SKILL.md",
+  "size_bytes": 1493,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

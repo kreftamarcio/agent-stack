@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:search-specialist",
+  "name": "search-specialist",
+  "slug": "search-specialist",
+  "full_slug": "global_registry__search-specialist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.86,
+  "description": "Expert web researcher using advanced search techniques and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3420_00a5ad91609b_search-specialist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3420_00a5ad91609b_search-specialist/SKILL.md",
+  "size_bytes": 1228,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

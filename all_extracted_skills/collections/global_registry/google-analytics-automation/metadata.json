@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:google-analytics-automation",
+  "name": "google-analytics-automation",
+  "slug": "google-analytics-automation",
+  "full_slug": "global_registry__google-analytics-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6057_8e5f1372e4d6_google-analytics-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6057_8e5f1372e4d6_google-analytics-automation/SKILL.md",
+  "size_bytes": 1652,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dataverse-python-production-code",
+  "name": "dataverse-python-production-code",
+  "slug": "dataverse-python-production-code",
+  "full_slug": "global_registry__dataverse-python-production-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.01,
+  "description": "Generate production-ready Python code using Dataverse SDK with error handling, optimization, and best practices",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0961_a04d7fceefb2_dataverse-python-production-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0961_a04d7fceefb2_dataverse-python-production-code/SKILL.md",
+  "size_bytes": 3670,
+  "word_count": 453,
+  "has_frontmatter": true,
+  "tags": []
+}

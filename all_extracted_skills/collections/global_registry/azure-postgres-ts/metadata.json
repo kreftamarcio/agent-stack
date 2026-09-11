@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-postgres-ts",
+  "name": "azure-postgres-ts",
+  "slug": "azure-postgres-ts",
+  "full_slug": "global_registry__azure-postgres-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5352_d95834fca09b_azure-postgres-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5352_d95834fca09b_azure-postgres-ts/SKILL.md",
+  "size_bytes": 1495,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

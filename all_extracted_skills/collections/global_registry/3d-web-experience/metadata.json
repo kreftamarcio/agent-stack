@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:3d-web-experience",
+  "name": "3d-web-experience",
+  "slug": "3d-web-experience",
+  "full_slug": "global_registry__3d-web-experience",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product configurators, 3D portfolios, immersive websites, and bringing depth to web experience",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5006_cdb617e3265b_3d-web-experience/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5006_cdb617e3265b_3d-web-experience/SKILL.md",
+  "size_bytes": 1706,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

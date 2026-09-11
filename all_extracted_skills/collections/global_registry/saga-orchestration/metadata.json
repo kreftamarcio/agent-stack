@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:saga-orchestration",
+  "name": "saga-orchestration",
+  "slug": "saga-orchestration",
+  "full_slug": "global_registry__saga-orchestration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.99,
+  "description": "Patterns for managing distributed transactions and long-running business processes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4871_56e0d7e6c2a5_saga-orchestration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4871_56e0d7e6c2a5_saga-orchestration/SKILL.md",
+  "size_bytes": 1483,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

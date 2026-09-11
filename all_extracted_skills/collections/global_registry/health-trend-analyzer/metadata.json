@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:health-trend-analyzer",
+  "name": "health-trend-analyzer",
+  "slug": "health-trend-analyzer",
+  "full_slug": "global_registry__health-trend-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "\\u5206\\u6790\\u4e00\\u6bb5\\u65f6\\u95f4\\u5185\\u5065\\u5eb7\\u6570\\u636e\\u7684\\u8d8b\\u52bf\\u548c\\u6a21\\u5f0f\\u3002\\u5173\\u8054\\u836f\\u7269\\u3001\\u75c7\\u72b6\\u3001\\u751f\\u547d\\u4f53\\u5f81\\u3001\\u5316\\u9a8c\\u7ed3\\u679c\\u548c\\u51",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6080_6271e96e074e_health-trend-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6080_6271e96e074e_health-trend-analyzer/SKILL.md",
+  "size_bytes": 2836,
+  "word_count": 112,
+  "has_frontmatter": true,
+  "tags": []
+}

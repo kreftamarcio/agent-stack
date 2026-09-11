@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:email-drafter",
+  "name": "email-drafter",
+  "slug": "email-drafter",
+  "full_slug": "global_registry__email-drafter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Draft and review professional emails that match your personal writing style. Analyzes your sent emails for tone, greeting, structure, and sign-off patterns via WorkIQ, then generates context-aware drafts for any recipien",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0794_83fe1ac49b29_email-drafter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0794_83fe1ac49b29_email-drafter/SKILL.md",
+  "size_bytes": 4603,
+  "word_count": 701,
+  "has_frontmatter": true,
+  "tags": []
+}

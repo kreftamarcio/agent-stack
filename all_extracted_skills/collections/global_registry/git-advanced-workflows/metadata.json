@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-advanced-workflows",
+  "name": "git-advanced-workflows",
+  "slug": "git-advanced-workflows",
+  "full_slug": "global_registry__git-advanced-workflows",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6024_94b85dd9f481_git-advanced-workflows/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6024_94b85dd9f481_git-advanced-workflows/SKILL.md",
+  "size_bytes": 1550,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

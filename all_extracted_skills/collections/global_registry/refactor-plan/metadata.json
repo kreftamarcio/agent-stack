@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:refactor-plan",
+  "name": "refactor-plan",
+  "slug": "refactor-plan",
+  "full_slug": "global_registry__refactor-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.29,
+  "description": "Create a concrete plan before starting a multi-file refactor. Use when the user asks to plan, sequence, scope, or safely execute a refactor across multiple files; always investigate first, output the plan, and wait for c",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1030_71dd406ad251_refactor-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1030_71dd406ad251_refactor-plan/SKILL.md",
+  "size_bytes": 2289,
+  "word_count": 373,
+  "has_frontmatter": true,
+  "tags": []
+}

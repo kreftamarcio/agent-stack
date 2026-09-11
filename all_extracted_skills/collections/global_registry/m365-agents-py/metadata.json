@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:m365-agents-py",
+  "name": "m365-agents-py",
+  "slug": "m365-agents-py",
+  "full_slug": "global_registry__m365-agents-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Microsoft 365 Agents SDK for Python. Build multichannel agents for Teams/M365/Copilot Studio with aiohttp hosting, AgentApplication routing, streaming responses, and MSAL-based auth.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6280_13519834a3e4_m365-agents-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6280_13519834a3e4_m365-agents-py/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

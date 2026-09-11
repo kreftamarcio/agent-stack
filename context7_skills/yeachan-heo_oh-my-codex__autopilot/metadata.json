@@ -1,0 +1,15 @@
+{
+  "name": "autopilot",
+  "description": "[OMX] Strict autonomous loop: $ralplan -> $ralph -> $code-review",
+  "url": "https://raw.githubusercontent.com/yeachan-heo/oh-my-codex/refs/heads/main/skills/autopilot/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "0bf1832",
+  "benchmarkScore": 98,
+  "project": "/yeachan-heo/oh-my-codex",
+  "installCount": 10,
+  "relevance": 21.827299118041992,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "testing",
+  "description": "How to write tests, when to use each type of test, and how to run them. Contains information about conversion of `.test` to `.sqltest`, and how to write `.sqltest` and rust tests",
+  "url": "https://raw.githubusercontent.com/tursodatabase/turso/refs/heads/main/.claude/skills/testing/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "12edd8b",
+  "benchmarkScore": 93,
+  "project": "/tursodatabase/turso",
+  "installCount": 7,
+  "relevance": 44.73918151855469,
+  "trustScore": 9,
+  "matched_queries": [
+    "testing"
+  ]
+}

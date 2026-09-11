@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:shopify-review-triage",
+  "name": "shopify-review-triage",
+  "slug": "shopify-review-triage",
+  "full_slug": "global_registry__shopify-review-triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, feature requests, and an explicit needs-human-read bucket.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6886_1be2fb8d30a2_shopify-review-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6886_1be2fb8d30a2_shopify-review-triage/SKILL.md",
+  "size_bytes": 1651,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

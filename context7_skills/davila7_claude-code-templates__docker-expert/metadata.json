@@ -1,0 +1,15 @@
+{
+  "name": "docker-expert",
+  "description": "Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker Compose orchestration, and production deployment patterns. Use PROACTIVELY for Dockerfile optimization, container issues, image size problems, security hardening, networking, and orchestration challenges.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/docker-expert/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 72,
+  "installCount": 10,
+  "relevance": 61.9677619934082,
+  "trustScore": 10,
+  "matched_queries": [
+    "docker"
+  ]
+}

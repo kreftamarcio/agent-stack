@@ -1,0 +1,15 @@
+{
+  "name": "act-docker-setup",
+  "description": "Use when configuring Docker environments for act, selecting runner images, managing container resources, or troubleshooting Docker-related issues with local GitHub Actions testing.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/act/skills/act-docker-setup/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 72,
+  "project": "/thebushidocollective/han",
+  "installCount": 5,
+  "relevance": 57.33119201660156,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "tailwind",
+  "description": "Audit and fix Tailwind CSS anti-patterns. Enforces spacing direction (bottom-only), size-* usage, gap preference, 8px grid, and other best practices.",
+  "url": "https://raw.githubusercontent.com/ruchernchong/claude-kit/refs/heads/main/skills/tailwind/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "1519a15",
+  "benchmarkScore": 100,
+  "installCount": 71,
+  "project": "/ruchernchong/claude-kit",
+  "relevance": 71.57156372070312,
+  "trustScore": 8.8,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

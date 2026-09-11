@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:last30days",
+  "name": "last30days",
+  "slug": "last30days",
+  "full_slug": "global_registry__last30days",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 58.21,
+  "description": "Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1504_afb4644151cb_last30days/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1504_afb4644151cb_last30days/SKILL.md",
+  "size_bytes": 1360,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

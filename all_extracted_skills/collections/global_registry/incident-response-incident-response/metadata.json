@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:incident-response-incident-response",
+  "name": "incident-response-incident-response",
+  "slug": "incident-response-incident-response",
+  "full_slug": "global_registry__incident-response-incident-response",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when working with incident response incident response",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6145_9ea5fd0f302a_incident-response-incident-response/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6145_9ea5fd0f302a_incident-response-incident-response/SKILL.md",
+  "size_bytes": 1463,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

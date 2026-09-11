@@ -1,0 +1,15 @@
+{
+  "name": "epic-security",
+  "description": "Guide on security practices including CSP, rate limiting, and session security",
+  "url": "https://raw.githubusercontent.com/epicweb-dev/epic-stack/refs/heads/main/docs/skills/epic-security/SKILL.md",
+  "project": "/epicweb-dev/epic-stack",
+  "verified": true,
+  "versionCommitSha": "f533988",
+  "benchmarkScore": 100,
+  "installCount": 1,
+  "relevance": 52.51713180541992,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "security"
+  ]
+}

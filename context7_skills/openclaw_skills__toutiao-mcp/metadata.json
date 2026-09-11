@@ -1,0 +1,16 @@
+{
+  "name": "toutiao-mcp",
+  "description": "通过 MCP 协议操作今日头条平台，支持内容发布、账号管理等功能",
+  "url": "https://raw.githubusercontent.com/openclaw/skills/refs/heads/main/skills/sipingme/toutiao-mcp-skill/SKILL.md",
+  "project": "/openclaw/skills",
+  "verified": false,
+  "versionCommitSha": "1a01108",
+  "benchmarkScore": 98,
+  "relevance": 46.941932678222656,
+  "trustScore": 7.8,
+  "matched_queries": [
+    "mcp"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 832
+}

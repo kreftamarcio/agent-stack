@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:python-appservice-deploy",
+  "name": "python-appservice-deploy",
+  "slug": "python-appservice-deploy",
+  "full_slug": "global_registry__python-appservice-deploy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 52.26,
+  "description": "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \\\"Flask App Service\\\", \\\"Django App Service\\\", \\\"FastAPI App Service\\\", \\\"deploy Python to App Service\\\". DO NOT USE FOR: Container Apps, Functi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3548_3053f8a24bfd_python-appservice-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3548_3053f8a24bfd_python-appservice-deploy/SKILL.md",
+  "size_bytes": 2787,
+  "word_count": 342,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wiki-researcher",
+  "name": "wiki-researcher",
+  "slug": "wiki-researcher",
+  "full_slug": "global_registry__wiki-researcher",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.66,
+  "description": "You are an expert software engineer and systems analyst. Use when user asks \\\"how does X work\\\" with expectation of depth, user wants to understand a complex system spanning many files, or user asks for architectural ana",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7529_7f65e2fe2e9a_wiki-researcher/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7529_7f65e2fe2e9a_wiki-researcher/SKILL.md",
+  "size_bytes": 1720,
+  "word_count": 187,
+  "has_frontmatter": true,
+  "tags": []
+}

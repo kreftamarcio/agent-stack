@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review-checklist",
+  "name": "code-review-checklist",
+  "slug": "code-review-checklist",
+  "full_slug": "global_registry__code-review-checklist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5567_c97d6bff6194_code-review-checklist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5567_c97d6bff6194_code-review-checklist/SKILL.md",
+  "size_bytes": 1537,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

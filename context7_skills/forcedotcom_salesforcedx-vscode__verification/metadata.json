@@ -1,0 +1,14 @@
+{
+  "name": "verification",
+  "description": "Verification steps for code changes. Use after ANY code change to ensure quality, or when creating plans because those should include verification steps.",
+  "url": "https://raw.githubusercontent.com/forcedotcom/salesforcedx-vscode/refs/heads/develop/.claude/skills/verification/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "be6c3dc",
+  "benchmarkScore": 100,
+  "project": "/forcedotcom/salesforcedx-vscode",
+  "relevance": 69.68301391601562,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "verification"
+  ]
+}

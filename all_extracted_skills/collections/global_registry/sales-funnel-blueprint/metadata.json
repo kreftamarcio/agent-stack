@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sales-funnel-blueprint",
+  "name": "sales-funnel-blueprint",
+  "slug": "sales-funnel-blueprint",
+  "full_slug": "global_registry__sales-funnel-blueprint",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.15,
+  "description": "Turn an offer into a concrete multi-step sales funnel spec - page-by-page structure, price ladder, copy outline and the metrics each step must hit. Use when asked to build a sales funnel, marketing funnel, landing page f",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1930_a4a681129308_sales-funnel-blueprint/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1930_a4a681129308_sales-funnel-blueprint/SKILL.md",
+  "size_bytes": 7567,
+  "word_count": 1253,
+  "has_frontmatter": true,
+  "tags": []
+}

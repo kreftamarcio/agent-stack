@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-reviewer",
+  "name": "convex-reviewer",
+  "slug": "convex-reviewer",
+  "full_slug": "global_registry__convex-reviewer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 52.36,
+  "description": "Convex code reviewer — security, auth, validators, performance, and pattern checks for code in a convex/ directory. Use to review or audit Convex functions before shipping.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3526_80b259b4c63b_convex-reviewer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3526_80b259b4c63b_convex-reviewer/SKILL.md",
+  "size_bytes": 1761,
+  "word_count": 258,
+  "has_frontmatter": true,
+  "tags": []
+}

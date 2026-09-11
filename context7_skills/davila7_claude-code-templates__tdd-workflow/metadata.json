@@ -1,0 +1,15 @@
+{
+  "name": "tdd-workflow",
+  "description": "Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/tdd-workflow/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "1deb97c",
+  "benchmarkScore": 96,
+  "installCount": 1,
+  "relevance": 48.97435760498047,
+  "trustScore": 10,
+  "matched_queries": [
+    "workflow"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:graceful-shutdown",
+  "name": "graceful-shutdown",
+  "slug": "graceful-shutdown",
+  "full_slug": "global_registry__graceful-shutdown",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, release resources, and exit cleanly on SIGTERM/SIGINT.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6068_791281ed4bf2_graceful-shutdown/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6068_791281ed4bf2_graceful-shutdown/SKILL.md",
+  "size_bytes": 1572,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

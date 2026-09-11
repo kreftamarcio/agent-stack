@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codex-delegate",
+  "name": "codex-delegate",
+  "slug": "codex-delegate",
+  "full_slug": "global_registry__codex-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Delegate coding tasks to the OpenAI Codex CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4078_a25c3dae8995_codex-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4078_a25c3dae8995_codex-delegate/SKILL.md",
+  "size_bytes": 1828,
+  "word_count": 194,
+  "has_frontmatter": true,
+  "tags": []
+}

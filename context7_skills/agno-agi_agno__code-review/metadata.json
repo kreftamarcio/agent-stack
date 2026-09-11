@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "description": "Code review assistance with linting, style checking, and best practices",
+  "url": "https://raw.githubusercontent.com/agno-agi/agno/refs/heads/main/cookbook/02_agents/16_skills/sample_skills/code-review/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "ca13a6c",
+  "benchmarkScore": 88,
+  "installCount": 195,
+  "project": "/agno-agi/agno",
+  "relevance": 263.9336853027344,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "code-review"
+  ]
+}

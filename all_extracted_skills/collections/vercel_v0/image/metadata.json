@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:image",
+  "name": "image",
+  "slug": "image",
+  "full_slug": "vercel_v0__image",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Image renderer for json-render that turns JSON specs into SVG and PNG images via Satori. Use when working with @json-render/image, generating OG images from JSON, creating social cards, or rendering AI-generated image sp",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/image/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/image/SKILL.md",
+  "size_bytes": 2875,
+  "word_count": 402,
+  "has_frontmatter": true,
+  "tags": []
+}

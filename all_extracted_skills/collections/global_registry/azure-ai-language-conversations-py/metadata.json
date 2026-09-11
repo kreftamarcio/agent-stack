@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-language-conversations-py",
+  "name": "azure-ai-language-conversations-py",
+  "slug": "azure-ai-language-conversations-py",
+  "full_slug": "global_registry__azure-ai-language-conversations-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Implement Conversational Language Understanding (CLU) using the azure-ai-language-conversations Python SDK. Use when working with ConversationAnalysisClient to analyze conversation intent and entities, building NLP featu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2151_c067ef062a7c_azure-ai-language-conversations-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2151_c067ef062a7c_azure-ai-language-conversations-py/SKILL.md",
+  "size_bytes": 1785,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

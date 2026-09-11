@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-search-quality-diagnosis",
+  "name": "qdrant-search-quality-diagnosis",
+  "slug": "qdrant-search-quality-diagnosis",
+  "full_slug": "global_registry__qdrant-search-quality-diagnosis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.24,
+  "description": "Diagnoses Qdrant search quality issues. Use when someone reports 'results are bad', 'wrong results', 'not relevant results', 'missing matches', 'recall is low', 'approximate search worse than exact', 'which embedding mod",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1220_ad2b7c0354b6_qdrant-search-quality-diagnosis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1220_ad2b7c0354b6_qdrant-search-quality-diagnosis/SKILL.md",
+  "size_bytes": 3710,
+  "word_count": 433,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "verification",
+  "description": "Use before claiming any task is complete. Requires running actual verification commands and showing evidence \u2014 no \"should work\" claims without proof.",
+  "url": "https://raw.githubusercontent.com/open-metadata/openmetadata/refs/heads/main/skills/verification/SKILL.md",
+  "project": "/open-metadata/openmetadata",
+  "verified": true,
+  "versionCommitSha": "e9c87c6",
+  "benchmarkScore": 78,
+  "relevance": 69.95570373535156,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "verification"
+  ]
+}

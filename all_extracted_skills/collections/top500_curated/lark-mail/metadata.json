@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-mail",
+  "name": "lark-mail",
+  "slug": "lark-mail",
+  "full_slug": "top500_curated__lark-mail",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.54,
+  "description": "飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系人、监听新邮件、邮件收信规则等；use for mail/email intent only. Do not use for docs/sheets/calendar/auth setup/pure contact lookup/IM chat tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/191_lark-mail/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/191_lark-mail/SKILL.md",
+  "size_bytes": 25921,
+  "word_count": 1793,
+  "has_frontmatter": true,
+  "tags": []
+}

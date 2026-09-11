@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:asana-automation",
+  "name": "asana-automation",
+  "slug": "asana-automation",
+  "full_slug": "global_registry__asana-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5156_838718ae4f6a_asana-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5156_838718ae4f6a_asana-automation/SKILL.md",
+  "size_bytes": 1510,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aider-delegate",
+  "name": "aider-delegate",
+  "slug": "aider-delegate",
+  "full_slug": "global_registry__aider-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Delegate coding tasks to Aider (`aider`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4010_adce22847e79_aider-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4010_adce22847e79_aider-delegate/SKILL.md",
+  "size_bytes": 2069,
+  "word_count": 227,
+  "has_frontmatter": true,
+  "tags": []
+}

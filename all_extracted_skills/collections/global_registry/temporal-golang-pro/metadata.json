@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:temporal-golang-pro",
+  "name": "temporal-golang-pro",
+  "slug": "temporal-golang-pro",
+  "full_slug": "global_registry__temporal-golang-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker configs, and advanced patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7035_5507330ad99d_temporal-golang-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7035_5507330ad99d_temporal-golang-pro/SKILL.md",
+  "size_bytes": 1539,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

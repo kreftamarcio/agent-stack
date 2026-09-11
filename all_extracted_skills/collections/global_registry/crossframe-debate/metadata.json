@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:crossframe-debate",
+  "name": "crossframe-debate",
+  "slug": "crossframe-debate",
+  "full_slug": "global_registry__crossframe-debate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.6,
+  "description": "Use when CrossFrame Suite routes explicit Chinese proposition testing, debate analysis, hidden-premise review, rebuttal design, or withdrawal condition checks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3984_d6b79ee4ee4c_crossframe-debate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3984_d6b79ee4ee4c_crossframe-debate/SKILL.md",
+  "size_bytes": 1566,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gdpr-compliant",
+  "name": "gdpr-compliant",
+  "slug": "gdpr-compliant",
+  "full_slug": "global_registry__gdpr-compliant",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Apply GDPR-compliant engineering practices across your codebase. Use this skill whenever you are designing APIs, writing data models, building authentication flows, implementing logging, handling user data, writing reten",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0572_833f48d07d5f_gdpr-compliant/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0572_833f48d07d5f_gdpr-compliant/SKILL.md",
+  "size_bytes": 11923,
+  "word_count": 1854,
+  "has_frontmatter": true,
+  "tags": []
+}

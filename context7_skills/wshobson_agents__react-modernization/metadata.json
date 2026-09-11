@@ -1,0 +1,15 @@
+{
+  "name": "react-modernization",
+  "description": "Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing React codebases, migrating to React Hooks, or upgrading to latest React versions.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/framework-migration/skills/react-modernization/SKILL.md",
+  "verified": true,
+  "installCount": 262,
+  "project": "/wshobson/agents",
+  "versionCommitSha": "47a5dbc",
+  "benchmarkScore": 87,
+  "relevance": 51.14764404296875,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "react"
+  ]
+}

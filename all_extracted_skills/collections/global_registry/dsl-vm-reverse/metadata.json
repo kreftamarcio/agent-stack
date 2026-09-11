@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dsl-vm-reverse",
+  "name": "dsl-vm-reverse",
+  "slug": "dsl-vm-reverse",
+  "full_slug": "global_registry__dsl-vm-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Reverse JavaScript-based custom DSL/VM interpreters and risk-control engines: identify IIFE/switch-based opcode dispatch, extract opcode tables, and capture runtime semantics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2446_d9320579303b_dsl-vm-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2446_d9320579303b_dsl-vm-reverse/SKILL.md",
+  "size_bytes": 1536,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

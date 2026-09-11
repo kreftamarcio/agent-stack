@@ -1,0 +1,33 @@
+{
+  "partition": "dev",
+  "synthetic": true,
+  "provisional": true,
+  "fixtures": [
+    {
+      "id": "fix-dev-01",
+      "event_group": "infra_expansion",
+      "candidate": {
+        "title": "Expansão da rede de fibra óptica atinge 50 novos municípios",
+        "url": "https://gazetadopovo.exemplo.com.br/fibra-expansao",
+        "client_id": "cliente-telecom",
+        "published_at": { "iso": "2026-09-05T09:00:00Z", "source": "veiculo_original", "precision": "exact" },
+        "channel": "EARNED"
+      },
+      "expected": "ACCEPT",
+      "rationale": "Caso positivo limpo dentro do período com precisão exata."
+    },
+    {
+      "id": "fix-dev-02",
+      "event_group": "homonym_conflict",
+      "candidate": {
+        "title": "Empresa de tratores anuncia recall de colheitadeiras",
+        "url": "https://agronews.exemplo.com.br/tratores-recall",
+        "client_id": "cliente-telecom",
+        "published_at": { "iso": "2026-09-05T10:00:00Z", "source": "feed_rss", "precision": "day" },
+        "channel": "EARNED"
+      },
+      "expected": "REJECT",
+      "rationale": "Homônimo e contexto fora da entidade-alvo."
+    }
+  ]
+}

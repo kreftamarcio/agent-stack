@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:spatial-design",
+  "name": "spatial-design",
+  "slug": "spatial-design",
+  "full_slug": "global_registry__spatial-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Spatial Design. Trigger when user wants environment-aware layouts, Apple Vision Pro inspiration, and mixed reality aesthetics.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6932_1a6ac5397c1a_spatial-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6932_1a6ac5397c1a_spatial-design/SKILL.md",
+  "size_bytes": 1591,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

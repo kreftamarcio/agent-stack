@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:cloudflare",
+  "name": "cloudflare",
+  "slug": "cloudflare",
+  "full_slug": "top500_curated__cloudflare",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.6,
+  "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare produ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/437_cloudflare/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/437_cloudflare/SKILL.md",
+  "size_bytes": 23233,
+  "word_count": 2970,
+  "has_frontmatter": true,
+  "tags": []
+}

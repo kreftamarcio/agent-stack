@@ -1,0 +1,15 @@
+{
+  "name": "git-master",
+  "description": "Git expert for atomic commits, rebasing, and history management",
+  "url": "https://raw.githubusercontent.com/yeachan-heo/oh-my-codex/refs/heads/main/skills/git-master/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "0d2115c",
+  "benchmarkScore": 75,
+  "project": "/yeachan-heo/oh-my-codex",
+  "installCount": 21,
+  "relevance": 59.06697463989258,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "git"
+  ]
+}

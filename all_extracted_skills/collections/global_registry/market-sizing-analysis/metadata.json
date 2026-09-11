@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:market-sizing-analysis",
+  "name": "market-sizing-analysis",
+  "slug": "market-sizing-analysis",
+  "full_slug": "global_registry__market-sizing-analysis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for startup opportunities.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4237_05f1fadcca58_market-sizing-analysis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4237_05f1fadcca58_market-sizing-analysis/SKILL.md",
+  "size_bytes": 1690,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

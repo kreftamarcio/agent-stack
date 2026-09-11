@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:canva-automation",
+  "name": "canva-automation",
+  "slug": "canva-automation",
+  "full_slug": "global_registry__canva-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5509_6555d0dd173a_canva-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5509_6555d0dd173a_canva-automation/SKILL.md",
+  "size_bytes": 1526,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

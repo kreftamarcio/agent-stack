@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-best-practices",
+  "name": "security-best-practices",
+  "slug": "security-best-practices",
+  "full_slug": "global_registry__security-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.03,
+  "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-def",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0245_24f5297fd6b8_security-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0245_24f5297fd6b8_security-best-practices/SKILL.md",
+  "size_bytes": 8612,
+  "word_count": 1431,
+  "has_frontmatter": true,
+  "tags": []
+}

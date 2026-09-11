@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:zipai-optimizer",
+  "name": "zipai-optimizer",
+  "slug": "zipai-optimizer",
+  "full_slug": "global_registry__zipai-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7235_eef5f226b8af_zipai-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7235_eef5f226b8af_zipai-optimizer/SKILL.md",
+  "size_bytes": 1488,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

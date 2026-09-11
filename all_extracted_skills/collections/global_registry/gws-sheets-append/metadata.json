@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-sheets-append",
+  "name": "gws-sheets-append",
+  "slug": "gws-sheets-append",
+  "full_slug": "global_registry__gws-sheets-append",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.96,
+  "description": "Google Sheets: Append a row to a spreadsheet.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0469_cb941d4af0c2_gws-sheets-append/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0469_cb941d4af0c2_gws-sheets-append/SKILL.md",
+  "size_bytes": 1576,
+  "word_count": 225,
+  "has_frontmatter": true,
+  "tags": []
+}

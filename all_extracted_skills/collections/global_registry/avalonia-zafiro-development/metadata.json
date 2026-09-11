@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:avalonia-zafiro-development",
+  "name": "avalonia-zafiro-development",
+  "slug": "avalonia-zafiro-development",
+  "full_slug": "global_registry__avalonia-zafiro-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.54,
+  "description": "Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8001_b1b30360d09c_avalonia-zafiro-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8001_b1b30360d09c_avalonia-zafiro-development/SKILL.md",
+  "size_bytes": 1537,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

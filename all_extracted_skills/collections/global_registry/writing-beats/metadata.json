@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:writing-beats",
+  "name": "writing-beats",
+  "slug": "writing-beats",
+  "full_slug": "global_registry__writing-beats",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.16,
+  "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0147_d01f4cf633aa_writing-beats/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0147_d01f4cf633aa_writing-beats/SKILL.md",
+  "size_bytes": 4855,
+  "word_count": 852,
+  "has_frontmatter": true,
+  "tags": []
+}

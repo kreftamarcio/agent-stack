@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-multi-instance",
+  "name": "n8n-multi-instance",
+  "slug": "n8n-multi-instance",
+  "full_slug": "global_registry__n8n-multi-instance",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Select, verify, and safely switch n8n MCP instances across production, staging, teams, or clients, especially before credential writes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6424_2667fa9c8013_n8n-multi-instance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6424_2667fa9c8013_n8n-multi-instance/SKILL.md",
+  "size_bytes": 1532,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

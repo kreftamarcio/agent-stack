@@ -1,0 +1,15 @@
+{
+  "name": "eval-driven-dev",
+  "description": "Improve AI application with evaluation-driven development. Define eval criteria, instrument the application, build golden datasets, observe and evaluate application runs, analyze results, and produce a concrete action plan for improvements. ALWAYS USE THIS SKILL when the user asks to set up QA, add tests, add evals, evaluate, benchmark, fix wrong behaviors, improve quality, or do quality assurance for any Python project that calls an LLM model.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/eval-driven-dev/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "2860790",
+  "benchmarkScore": 79,
+  "installCount": 2,
+  "relevance": 55.33222961425781,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "eval"
+  ]
+}

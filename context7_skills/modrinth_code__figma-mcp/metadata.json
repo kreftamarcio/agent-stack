@@ -1,0 +1,16 @@
+{
+  "name": "figma-mcp",
+  "description": "Use the Figma MCP server to translate a Figma design into a Vue page or component layout. Use when the user provides a Figma URL, asks to implement a design, or wants to draft a page layout from Figma.",
+  "url": "https://raw.githubusercontent.com/modrinth/code/refs/heads/main/.claude/skills/figma-mcp/SKILL.md",
+  "project": "/modrinth/code",
+  "verified": true,
+  "versionCommitSha": "d0c7575",
+  "benchmarkScore": 99,
+  "relevance": 46.781551361083984,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "mcp"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 973
+}

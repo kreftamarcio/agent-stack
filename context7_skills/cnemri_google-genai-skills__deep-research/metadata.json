@@ -1,0 +1,15 @@
+{
+  "name": "deep-research",
+  "description": "Perform autonomous, multi-step research using the Gemini Deep Research Agent (Interactions API). Supports web search, file/directory context, and resilient streaming.",
+  "url": "https://raw.githubusercontent.com/cnemri/google-genai-skills/refs/heads/main/skills/deep-research/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "b91bdfe",
+  "benchmarkScore": 95,
+  "project": "/cnemri/google-genai-skills",
+  "installCount": 19,
+  "relevance": 19.13909912109375,
+  "trustScore": 9,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

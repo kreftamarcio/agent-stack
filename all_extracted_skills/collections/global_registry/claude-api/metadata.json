@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-api",
+  "name": "claude-api",
+  "slug": "claude-api",
+  "full_slug": "global_registry__claude-api",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 87.97,
+  "description": "|-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0022_098ed11c2ebe_claude-api/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0022_098ed11c2ebe_claude-api/SKILL.md",
+  "size_bytes": 85701,
+  "word_count": 11698,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:startup-financial-modeling",
+  "name": "startup-financial-modeling",
+  "slug": "startup-financial-modeling",
+  "full_slug": "global_registry__startup-financial-modeling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6966_b41972013891_startup-financial-modeling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6966_b41972013891_startup-financial-modeling/SKILL.md",
+  "size_bytes": 1650,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

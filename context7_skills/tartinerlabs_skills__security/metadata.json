@@ -1,0 +1,15 @@
+{
+  "name": "security",
+  "description": "Use when auditing security, checking for vulnerabilities, scanning for secrets, or reviewing dependencies. OWASP Top 10 audit with GitLeaks and dependency checks.",
+  "url": "https://raw.githubusercontent.com/tartinerlabs/skills/refs/heads/main/skills/security/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8552b5f",
+  "benchmarkScore": 100,
+  "installCount": 226,
+  "project": "/tartinerlabs/skills",
+  "relevance": 59.95368194580078,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "security"
+  ]
+}

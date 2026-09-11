@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-seo",
+  "name": "ai-seo",
+  "slug": "ai-seo",
+  "full_slug": "global_registry__ai-seo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.77,
+  "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generati",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0169_2a128b67a5ab_ai-seo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0169_2a128b67a5ab_ai-seo/SKILL.md",
+  "size_bytes": 29455,
+  "word_count": 4290,
+  "has_frontmatter": true,
+  "tags": []
+}

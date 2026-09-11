@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-pkg-go-dev",
+  "name": "golang-pkg-go-dev",
+  "slug": "golang-pkg-go-dev",
+  "full_slug": "global_registry__golang-pkg-go-dev",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang package and module lookup via `godig`, a pkg.go.dev API client (CLI + MCP server). Use for any Go/Golang library's documentation, API signatures, symbols, usage examples, which versions exist, licenses, whether a ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1072_58a73d5c7edd_golang-pkg-go-dev/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1072_58a73d5c7edd_golang-pkg-go-dev/SKILL.md",
+  "size_bytes": 12561,
+  "word_count": 1728,
+  "has_frontmatter": true,
+  "tags": []
+}

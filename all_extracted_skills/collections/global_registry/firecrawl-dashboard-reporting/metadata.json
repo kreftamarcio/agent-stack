@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-dashboard-reporting",
+  "name": "firecrawl-dashboard-reporting",
+  "slug": "firecrawl-dashboard-reporting",
+  "full_slug": "global_registry__firecrawl-dashboard-reporting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.72,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3230_3f7b75f664c4_firecrawl-dashboard-reporting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3230_3f7b75f664c4_firecrawl-dashboard-reporting/SKILL.md",
+  "size_bytes": 2360,
+  "word_count": 311,
+  "has_frontmatter": true,
+  "tags": []
+}

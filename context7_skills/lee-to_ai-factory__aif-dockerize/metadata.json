@@ -1,0 +1,15 @@
+{
+  "name": "aif-dockerize",
+  "description": "Analyze project and generate Docker configuration: Dockerfile (multi-stage dev/prod), compose.yml, compose.override.yml (dev), compose.production.yml (hardened), and .dockerignore. Includes production security audit. Use when user says \"dockerize\", \"add docker\", \"docker compose\", \"containerize\", or \"setup docker\".",
+  "url": "https://raw.githubusercontent.com/lee-to/ai-factory/refs/heads/2.x/skills/aif-dockerize/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "21b70d2",
+  "benchmarkScore": 92,
+  "project": "/lee-to/ai-factory",
+  "installCount": 9,
+  "relevance": 61.620094299316406,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "docker"
+  ]
+}

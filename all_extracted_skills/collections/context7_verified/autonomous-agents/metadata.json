@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:autonomous-agents",
+  "name": "autonomous-agents",
+  "slug": "autonomous-agents",
+  "full_slug": "context7_verified__autonomous-agents",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making them capable - it's making them reliable.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/davila7_claude-code-templates__autonomous-agents/SKILL.md",
+  "relative_path": "context7_skills/davila7_claude-code-templates__autonomous-agents/SKILL.md",
+  "size_bytes": 2221,
+  "word_count": 329,
+  "has_frontmatter": true,
+  "tags": []
+}

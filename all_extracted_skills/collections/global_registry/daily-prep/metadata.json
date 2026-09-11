@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:daily-prep",
+  "name": "daily-prep",
+  "slug": "daily-prep",
+  "full_slug": "global_registry__daily-prep",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Prepare for tomorrow''s meetings and tasks. Pulls calendar from Outlook via WorkIQ, cross-references open tasks and workspace context, classifies meetings, detects conflicts and day-fit issues, finds learning and deep-wo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0790_1f7d930b24bd_daily-prep/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0790_1f7d930b24bd_daily-prep/SKILL.md",
+  "size_bytes": 8626,
+  "word_count": 1339,
+  "has_frontmatter": true,
+  "tags": []
+}

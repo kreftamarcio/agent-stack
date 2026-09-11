@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vcpkg",
+  "name": "vcpkg",
+  "slug": "vcpkg",
+  "full_slug": "global_registry__vcpkg",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Guide for setting up vcpkg in C++ projects, managing dependency versions, and cross-compiling. Covers manifest initialization, CMake and Visual Studio integration, classic-to-manifest migration, version pinning, baseline",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0617_c4dc0ac65644_vcpkg/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0617_c4dc0ac65644_vcpkg/SKILL.md",
+  "size_bytes": 10323,
+  "word_count": 1274,
+  "has_frontmatter": true,
+  "tags": []
+}

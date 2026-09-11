@@ -1,0 +1,14 @@
+{
+  "name": "orchestrating-agents",
+  "description": "Orchestrates parallel API instances, delegated sub-tasks, and multi-agent workflows with streaming and tool-enabled delegation patterns. Use for parallel analysis, multi-perspective reviews, or complex task decomposition.",
+  "url": "https://raw.githubusercontent.com/oaustegard/claude-skills/refs/heads/main/orchestrating-agents/SKILL.md",
+  "project": "/oaustegard/claude-skills",
+  "verified": true,
+  "versionCommitSha": "4111e61",
+  "benchmarkScore": 85,
+  "relevance": 59.80404281616211,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "orchestrator"
+  ]
+}

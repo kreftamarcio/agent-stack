@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wordpress-plugin-development",
+  "name": "wordpress-plugin-development",
+  "slug": "wordpress-plugin-development",
+  "full_slug": "global_registry__wordpress-plugin-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.87,
+  "description": "WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real-Time Collaboration, AI Connectors, Abilities API, DataViews",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4948_7ab5d9c9fdf9_wordpress-plugin-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4948_7ab5d9c9fdf9_wordpress-plugin-development/SKILL.md",
+  "size_bytes": 1783,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

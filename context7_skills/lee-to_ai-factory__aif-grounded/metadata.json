@@ -1,0 +1,15 @@
+{
+  "name": "aif-grounded",
+  "description": "Reliability gate for answers. Forces evidence-based reasoning, explicit uncertainty, and \u201cinsufficient information\u201d instead of guesses. Use when user says \u201cbe 100% sure\u201d, \u201cno hallucinations\u201d, \u201conly if verified\u201d, \u201cgrounded answer\u201d, or when stakes are high.",
+  "url": "https://raw.githubusercontent.com/lee-to/ai-factory/refs/heads/2.x/skills/aif-grounded/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "21b70d2",
+  "benchmarkScore": 100,
+  "project": "/lee-to/ai-factory",
+  "installCount": 2,
+  "relevance": 19.635391235351562,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

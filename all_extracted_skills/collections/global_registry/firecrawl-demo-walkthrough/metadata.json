@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-demo-walkthrough",
+  "name": "firecrawl-demo-walkthrough",
+  "slug": "firecrawl-demo-walkthrough",
+  "full_slug": "global_registry__firecrawl-demo-walkthrough",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.68,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3243_56d5d47d1f4c_firecrawl-demo-walkthrough/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3243_56d5d47d1f4c_firecrawl-demo-walkthrough/SKILL.md",
+  "size_bytes": 2217,
+  "word_count": 303,
+  "has_frontmatter": true,
+  "tags": []
+}

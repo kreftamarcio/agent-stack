@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-skill-maker",
+  "name": "lark-skill-maker",
+  "slug": "lark-skill-maker",
+  "full_slug": "global_registry__lark-skill-maker",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.69,
+  "description": "创建 lark-cli 的自定义 Skill。当用户需要把飞书 API 操作封装成可复用的 Skill（包装原子 API 或编排多步流程）时使用。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0432_f8d20f29b638_lark-skill-maker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0432_f8d20f29b638_lark-skill-maker/SKILL.md",
+  "size_bytes": 2460,
+  "word_count": 219,
+  "has_frontmatter": true,
+  "tags": []
+}

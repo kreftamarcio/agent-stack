@@ -1,0 +1,15 @@
+{
+  "name": "shadcn-ui",
+  "description": "shadcn/ui component library for React with Tailwind CSS - copy-paste accessible components with full code ownership",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ui/components/shadcn/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 88,
+  "installCount": 15,
+  "relevance": 69.2486801147461,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "shadcn"
+  ]
+}

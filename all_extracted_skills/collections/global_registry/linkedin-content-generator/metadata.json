@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linkedin-content-generator",
+  "name": "linkedin-content-generator",
+  "slug": "linkedin-content-generator",
+  "full_slug": "global_registry__linkedin-content-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "AI-powered LinkedIn content suite: generate posts, carousels, newsletters, and 30-day calendars with niche-specific SEO rules and a reinforcement-learning personal memory system.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4224_7677a95698f8_linkedin-content-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4224_7677a95698f8_linkedin-content-generator/SKILL.md",
+  "size_bytes": 1676,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:axiom",
+  "name": "axiom",
+  "slug": "axiom",
+  "full_slug": "global_registry__axiom",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility \\u00d7 impact, and rebuilds conclusions from verified premises. Bilingual: auto-de",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4043_f847d3ab477f_axiom/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4043_f847d3ab477f_axiom/SKILL.md",
+  "size_bytes": 1670,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

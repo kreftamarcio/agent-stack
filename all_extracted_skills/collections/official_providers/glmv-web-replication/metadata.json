@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:glmv-web-replication",
+  "name": "glmv-web-replication",
+  "slug": "glmv-web-replication",
+  "full_slug": "official_providers__glmv-web-replication",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.75,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Z.ai_GLM/GLM-skills/glmv-web-replication_ca12d07573bb/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Z.ai_GLM/GLM-skills/glmv-web-replication_ca12d07573bb/SKILL.md",
+  "size_bytes": 19446,
+  "word_count": 2634,
+  "has_frontmatter": true,
+  "tags": []
+}

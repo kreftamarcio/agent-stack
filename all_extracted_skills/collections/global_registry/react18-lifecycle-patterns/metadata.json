@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react18-lifecycle-patterns",
+  "name": "react18-lifecycle-patterns",
+  "slug": "react18-lifecycle-patterns",
+  "full_slug": "global_registry__react18-lifecycle-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.59,
+  "description": "Provides exact before/after migration patterns for the three unsafe class component lifecycle methods - componentWillMount, componentWillReceiveProps, and componentWillUpdate - targeting React 18.3.1. Use this skill when",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0681_bebd36050bba_react18-lifecycle-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0681_bebd36050bba_react18-lifecycle-patterns/SKILL.md",
+  "size_bytes": 3653,
+  "word_count": 457,
+  "has_frontmatter": true,
+  "tags": []
+}

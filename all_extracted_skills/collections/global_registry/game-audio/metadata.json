@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:game-audio",
+  "name": "game-audio",
+  "slug": "game-audio",
+  "full_slug": "global_registry__game-audio",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Game audio principles. Sound design, music integration, adaptive audio systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2520_e14fc59a16e0_game-audio/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2520_e14fc59a16e0_game-audio/SKILL.md",
+  "size_bytes": 1302,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow-file-announce",
+  "name": "gws-workflow-file-announce",
+  "slug": "gws-workflow-file-announce",
+  "full_slug": "global_registry__gws-workflow-file-announce",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.17,
+  "description": "Google Workflow: Announce a Drive file in a Chat space.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1241_34310bdeb29a_gws-workflow-file-announce/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1241_34310bdeb29a_gws-workflow-file-announce/SKILL.md",
+  "size_bytes": 1488,
+  "word_count": 213,
+  "has_frontmatter": true,
+  "tags": []
+}

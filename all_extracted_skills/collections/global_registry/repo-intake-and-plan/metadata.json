@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:repo-intake-and-plan",
+  "name": "repo-intake-and-plan",
+  "slug": "repo-intake-and-plan",
+  "full_slug": "global_registry__repo-intake-and-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.36,
+  "description": "Rigor Intake helper for README-first deep learning repo reproduction. Use when the task is specifically to scan a repository, read the README and common project files, extract documented commands, classify inference, eva",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0491_c9e1e630c795_repo-intake-and-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0491_c9e1e630c795_repo-intake-and-plan/SKILL.md",
+  "size_bytes": 2123,
+  "word_count": 311,
+  "has_frontmatter": true,
+  "tags": []
+}

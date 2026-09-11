@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:find-animation-opportunities",
+  "name": "find-animation-opportunities",
+  "slug": "find-animation-opportunities",
+  "full_slug": "global_registry__find-animation-opportunities",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.06,
+  "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be ani",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0362_f4d395eb98c7_find-animation-opportunities/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0362_f4d395eb98c7_find-animation-opportunities/SKILL.md",
+  "size_bytes": 9491,
+  "word_count": 1430,
+  "has_frontmatter": true,
+  "tags": []
+}

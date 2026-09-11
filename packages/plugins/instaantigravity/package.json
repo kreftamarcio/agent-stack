@@ -1,0 +1,31 @@
+{
+  "name": "@q1digital/instaantigravity",
+  "version": "2.0.0",
+  "description": "State-of-the-art Instagram Automation & Growth Suite for Google Antigravity",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "instagram",
+    "mcp",
+    "antigravity",
+    "meta-graph-api"
+  ],
+  "author": "Marcio Krefta",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.2.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "private": true
+}

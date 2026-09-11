@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:score-eval",
+  "name": "score-eval",
+  "slug": "score-eval",
+  "full_slug": "global_registry__score-eval",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 49.69,
+  "description": "Score the eval diff at $ARGUMENTS against the eval rubric.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3667_d452e5e051c0_score-eval/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3667_d452e5e051c0_score-eval/SKILL.md",
+  "size_bytes": 517,
+  "word_count": 85,
+  "has_frontmatter": true,
+  "tags": []
+}

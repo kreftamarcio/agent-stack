@@ -1,0 +1,860 @@
+{
+  "total_identified": 146,
+  "total_curated": 87,
+  "total_extracted": 57,
+  "skills": [
+    {
+      "name": "vercel",
+      "description": "Vercel Platform and API Documentation",
+      "url": "https://raw.githubusercontent.com/rawveg/skillsforge-marketplace/refs/heads/main/vercel/SKILL.md",
+      "verified": true,
+      "installCount": 37,
+      "project": "/rawveg/skillsforge-marketplace",
+      "versionCommitSha": "078f4aa",
+      "benchmarkScore": 98,
+      "relevance": 71.14385223388672,
+      "trustScore": 9,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel",
+      "description": "Emulated Vercel REST API for local development and testing. Use when the user needs to interact with Vercel API endpoints locally, test Vercel integrations, emulate projects/deployments/domains, set up Vercel OAuth flows, manage environment variables, create API keys, configure protection bypass, or test without hitting the real Vercel API. Triggers include \"Vercel API\", \"emulate Vercel\", \"mock Vercel\", \"test Vercel OAuth\", \"Vercel integration\", \"local Vercel\", or any task requiring a local Vercel API.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/emulate/refs/heads/main/skills/vercel/SKILL.md",
+      "project": "/vercel-labs/emulate",
+      "verified": true,
+      "versionCommitSha": "7ff0a60",
+      "benchmarkScore": 95,
+      "installCount": 2,
+      "relevance": 61.71969223022461,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-deployment",
+      "description": "Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production.",
+      "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/development/vercel-deployment/SKILL.md",
+      "project": "/davila7/claude-code-templates",
+      "verified": true,
+      "versionCommitSha": "1deb97c",
+      "benchmarkScore": 67,
+      "installCount": 4,
+      "relevance": 59.966609954833984,
+      "trustScore": 10,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-ai",
+      "description": "Vercel AI platform guidance covering AI SDK, AI Gateway, Vercel Agent, and MCP. Use when building AI-powered or agentic workloads on Vercel.",
+      "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/platforms/deployment/vercel-ai/SKILL.md",
+      "project": "/bobmatnyc/claude-mpm-skills",
+      "verified": true,
+      "versionCommitSha": "94b4c6c",
+      "benchmarkScore": 62,
+      "installCount": 4,
+      "relevance": 58.738529205322266,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "vercel",
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "vercel-observability",
+      "description": "Vercel observability for Web Analytics, Speed Insights, logs, tracing, alerts, and observability tooling. Use when monitoring performance or debugging production behavior on Vercel.",
+      "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/platforms/deployment/vercel-observability/SKILL.md",
+      "project": "/bobmatnyc/claude-mpm-skills",
+      "verified": true,
+      "versionCommitSha": "94b4c6c",
+      "benchmarkScore": 62,
+      "installCount": 4,
+      "relevance": 58.738529205322266,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-deploy",
+      "description": "Deploy applications and websites to Vercel. Use this skill when the user requests deployment actions such as \"Deploy my app\", \"Deploy this to production\", \"Create a preview deployment\", \"Deploy and give me the link\", or \"Push this live\". No authentication required - returns preview URL and claimable deployment link.",
+      "url": "https://raw.githubusercontent.com/bytedance/deer-flow/refs/heads/main/skills/public/vercel-deploy-claimable/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "efd56fd",
+      "benchmarkScore": 100,
+      "project": "/bytedance/deer-flow",
+      "installCount": 3,
+      "relevance": 55.708984375,
+      "trustScore": 9.2,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-cli",
+      "description": "Deploy, manage, inspect, and troubleshoot Vercel projects from the command line. Use for Vercel deployments, projects and teams, environment variables, domains and DNS, logs, metrics, usage, activity, alerts, firewall rules, cache, cron jobs, deploy hooks, Edge Config, feature flags, integrations, connectors, Blob storage, microfrontends, rolling releases, custom environments, Sandbox, agent/MCP setup, preview access, local development, or `vercel api` fallback.",
+      "url": "https://raw.githubusercontent.com/vercel/vercel/refs/heads/main/skills/vercel-cli/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "0477fc0",
+      "benchmarkScore": 98,
+      "installCount": 14,
+      "project": "/vercel/vercel",
+      "relevance": 55.27533721923828,
+      "trustScore": 10,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-sandbox",
+      "description": "Run agent-browser + Chrome inside Vercel Sandbox microVMs for browser automation from any Vercel-deployed app. Use when the user needs browser automation in a Vercel app (Next.js, SvelteKit, Nuxt, Remix, Astro, etc.), wants to run headless Chrome without binary size limits, needs persistent browser sessions across commands, or wants ephemeral isolated browser environments. Triggers include \"Vercel Sandbox browser\", \"microVM Chrome\", \"agent-browser in sandbox\", \"browser automation on Vercel\", or any task requiring Chrome in a Vercel Sandbox.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/agent-browser/refs/heads/main/skill-data/vercel-sandbox/SKILL.md",
+      "project": "/vercel-labs/agent-browser",
+      "verified": true,
+      "versionCommitSha": "7c2ff0a",
+      "benchmarkScore": 72,
+      "installCount": 6,
+      "relevance": 54.00126266479492,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "deploy-to-vercel",
+      "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+      "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/refs/heads/main/skills/deploy-to-vercel/SKILL.md",
+      "project": "/vercel-labs/agent-skills",
+      "verified": true,
+      "versionCommitSha": "aed32ad",
+      "benchmarkScore": 89,
+      "installCount": 293,
+      "relevance": 53.90635681152344,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "vercel-design",
+      "description": "Vercel \u8bbe\u8ba1\u6307\u5357 - \u6784\u5efa\u9ad8\u8d28\u91cf Web \u5e94\u7528\u7684\u6700\u4f73\u5b9e\u8df5\uff0c\u5305\u542b\u73b0\u4ee3 UI/UX \u539f\u5219\u3001\u6027\u80fd\u4f18\u5316\u548c\u65e0\u969c\u788d\u6807\u51c6\u3002",
+      "url": "https://raw.githubusercontent.com/dwsy/agent/refs/heads/main/skills/vercel-design/SKILL.md",
+      "project": "/dwsy/agent",
+      "verified": false,
+      "versionCommitSha": "cbe652b",
+      "benchmarkScore": 72,
+      "installCount": 2,
+      "relevance": 57.34925079345703,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "vercel"
+      ]
+    },
+    {
+      "name": "v0-automation",
+      "description": "Automate V0 tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+      "url": "https://raw.githubusercontent.com/composiohq/awesome-claude-skills/refs/heads/master/composio-skills/v0-automation/SKILL.md",
+      "project": "/composiohq/awesome-claude-skills",
+      "verified": true,
+      "versionCommitSha": "2790447",
+      "benchmarkScore": 98,
+      "relevance": 89.3892822265625,
+      "trustScore": 9.5,
+      "matched_queries": [
+        "v0"
+      ]
+    },
+    {
+      "name": "release-process",
+      "description": "Step-by-step release checklist for Squad \u2014 prevents v0.8.22 and v0.9.4-style disasters",
+      "url": "https://raw.githubusercontent.com/bradygaster/squad/refs/heads/dev/.copilot/skills/release-process/SKILL.md",
+      "project": "/bradygaster/squad",
+      "verified": true,
+      "versionCommitSha": "4b36064",
+      "benchmarkScore": 98,
+      "relevance": 21.823902130126953,
+      "trustScore": 9.5,
+      "matched_queries": [
+        "v0"
+      ]
+    },
+    {
+      "name": "release-process",
+      "description": "Step-by-step release process for Flightdeck, based on v0.3.0. Covers code cleanup, versioning, changelog, testing, and publishing.",
+      "url": "https://raw.githubusercontent.com/justinchuby/flightdeck/refs/heads/main/.github/skills/release-process/SKILL.md",
+      "project": "/justinchuby/flightdeck",
+      "verified": true,
+      "versionCommitSha": "51d4221",
+      "benchmarkScore": 98,
+      "relevance": 21.11200714111328,
+      "trustScore": 9.3,
+      "matched_queries": [
+        "v0"
+      ]
+    },
+    {
+      "name": "browser-scrape",
+      "description": "DEPRECATED in v0.2.0 -- use browser-extract instead; this is a thin shim for backward compatibility, removed in v0.3.0",
+      "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-browser/skills/browser-scrape/SKILL.md",
+      "project": "/ruvnet/ruflo",
+      "verified": true,
+      "versionCommitSha": "b5b6fb3",
+      "benchmarkScore": 85,
+      "installCount": 2,
+      "relevance": 20.79541778564453,
+      "trustScore": 9.3,
+      "matched_queries": [
+        "v0"
+      ]
+    },
+    {
+      "name": "nuxthub",
+      "description": "Use when building NuxtHub v0.10.6 applications - provides database (Drizzle ORM with sqlite/postgresql/mysql), KV storage, blob storage, and cache APIs. Covers configuration, schema definition, migrations, multi-cloud deployment (Cloudflare, Vercel), and the new hub:db, hub:kv, hub:blob virtual module imports.",
+      "url": "https://raw.githubusercontent.com/onmax/nuxt-skills/refs/heads/main/skills/nuxthub/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "9b5f595",
+      "benchmarkScore": 98,
+      "project": "/onmax/nuxt-skills",
+      "installCount": 26,
+      "relevance": 18.026872634887695,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "v0"
+      ]
+    },
+    {
+      "name": "ai-sdk",
+      "description": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents, chatbots, RAG systems, or text generation features, (3) Have questions about AI providers (OpenAI, Anthropic, Google, etc.), streaming, tool calling, structured output, or embeddings, (4) Use React hooks like useChat or useCompletion. Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"add AI to my app\", \"build an agent\", \"tool calling\", \"structured output\", \"useChat\".",
+      "url": "https://raw.githubusercontent.com/vercel/ai/refs/heads/main/skills/use-ai-sdk/SKILL.md",
+      "project": "/vercel/ai",
+      "verified": true,
+      "versionCommitSha": "d14f0aa",
+      "benchmarkScore": 95,
+      "installCount": 15,
+      "relevance": 314.2544250488281,
+      "trustScore": 10,
+      "matched_queries": [
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "ai-sdk-development",
+      "description": "TRIGGER when working with ai-sdk which is Laravel official first-party AI SDK. Activate when building, editing AI agents, chatbots, text generation, image generation, audio/TTS, transcription/STT, embeddings, RAG, vector stores, reranking, structured output, streaming, conversation memory, tools, queueing, broadcasting, and provider failover across OpenAI, Anthropic, Gemini, Azure, Groq, xAI, DeepSeek, Mistral, Ollama, ElevenLabs, Cohere, Jina, and VoyageAI. Invoke when the user references ai-sdk, the `Laravel\\Ai\\` namespace, or this project's AI features \u2014 not for other AI packages used directly.",
+      "url": "https://raw.githubusercontent.com/laravel/ai/refs/heads/0.x/resources/boost/skills/ai-sdk-development/SKILL.md",
+      "project": "/laravel/ai",
+      "verified": true,
+      "versionCommitSha": "b81ec13",
+      "benchmarkScore": 85,
+      "installCount": 5,
+      "relevance": 271.9640197753906,
+      "trustScore": 9.4,
+      "matched_queries": [
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "develop-ai-functions-example",
+      "description": "Develop examples for AI SDK functions. Use when creating, running, or modifying examples under examples/ai-functions/src to validate provider support, demonstrate features, or create test fixtures.",
+      "url": "https://raw.githubusercontent.com/vercel/ai/refs/heads/main/skills/develop-ai-functions-example/SKILL.md",
+      "project": "/vercel/ai",
+      "verified": true,
+      "versionCommitSha": "fd133e0",
+      "benchmarkScore": 82,
+      "installCount": 5,
+      "relevance": 85.83610534667969,
+      "trustScore": 10,
+      "matched_queries": [
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "ai-elements",
+      "description": "Create new AI chat interface components for the ai-elements library following established composable patterns, shadcn/ui integration, and Vercel AI SDK conventions. Use when creating new components in packages/elements/src or when the user asks to add a new component to ai-elements.",
+      "url": "https://raw.githubusercontent.com/xiaoiver/infinite-canvas-tutorial/refs/heads/master/.cursor/skills/ai-elements/SKILL.md",
+      "project": "/xiaoiver/infinite-canvas-tutorial",
+      "verified": true,
+      "versionCommitSha": "4fbfb04",
+      "benchmarkScore": 72,
+      "relevance": 84.03506469726562,
+      "trustScore": 9.2,
+      "matched_queries": [
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "ai-sdk-5",
+      "description": "Vercel AI SDK 5 patterns. Trigger: When building AI features with AI SDK v5 (chat, streaming, tools/function calling, UIMessage parts), including migration from v4.",
+      "url": "https://raw.githubusercontent.com/prowler-cloud/prowler/refs/heads/master/skills/ai-sdk-5/SKILL.md",
+      "installCount": 16,
+      "project": "/prowler-cloud/prowler",
+      "verified": false,
+      "versionCommitSha": "c8fab49",
+      "benchmarkScore": 62,
+      "relevance": 285.6576232910156,
+      "trustScore": 7.8,
+      "matched_queries": [
+        "ai-sdk"
+      ]
+    },
+    {
+      "name": "next.js security scan",
+      "description": "Comprehensive security vulnerability scanner for Next.js and TypeScript/JavaScript projects. Detects OWASP Top 10 vulnerabilities, XSS, injection flaws, authentication issues, hardcoded secrets, and Next.js-specific security problems. Audits dependencies for known CVEs and generates actionable security reports.",
+      "url": "https://raw.githubusercontent.com/sugarforever/01coder-agent-skills/refs/heads/main/skills/nextjs-security-scan/SKILL.md",
+      "project": "/sugarforever/01coder-agent-skills",
+      "verified": false,
+      "versionCommitSha": "d957e45",
+      "benchmarkScore": 97,
+      "installCount": 119,
+      "relevance": 325.36822509765625,
+      "trustScore": 8.6,
+      "matched_queries": [
+        "next.js"
+      ]
+    },
+    {
+      "name": "next",
+      "description": "Next.js renderer for json-render that turns JSON specs into full Next.js applications with routes, layouts, SSR, and metadata. Use when working with @json-render/next, building Next.js apps from JSON specs, or creating AI-generated multi-page applications.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/next/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "a99d68c",
+      "benchmarkScore": 95,
+      "installCount": 63,
+      "relevance": 139.96109008789062,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "next.js"
+      ]
+    },
+    {
+      "name": "nextjs",
+      "description": "Next.js App Router expert guidance. Use when building, debugging, or architecting Next.js applications \u2014 routing, Server Components, Server Actions, Cache Components, layouts, middleware/proxy, data fetching, rendering strategies, and deployment on Vercel.",
+      "url": "https://raw.githubusercontent.com/leonvanzyl/agentic-coding-starter-kit/refs/heads/master/create-agentic-app/template/.claude/skills/nextjs/SKILL.md",
+      "project": "/leonvanzyl/agentic-coding-starter-kit",
+      "verified": true,
+      "versionCommitSha": "1f4df15",
+      "benchmarkScore": 98,
+      "installCount": 1,
+      "relevance": 59.67938232421875,
+      "trustScore": 9.5,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-turbopack",
+      "description": "Next.js 16+ and Turbopack \u2014 incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.",
+      "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/.agents/skills/nextjs-turbopack/SKILL.md",
+      "project": "/affaan-m/everything-claude-code",
+      "verified": true,
+      "versionCommitSha": "d89f8d8",
+      "benchmarkScore": 72,
+      "installCount": 22,
+      "relevance": 51.68492889404297,
+      "trustScore": 9.4,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-performance",
+      "description": "Expert Next.js performance optimization skill covering Core Web Vitals, image/font optimization, caching strategies, streaming, bundle optimization, and Server Components best practices. Use when optimizing Next.js applications for Core Web Vitals (LCP, INP, CLS), implementing next/image and next/font, configuring caching with unstable_cache and revalidateTag, converting Client Components to Server Components, implementing Suspense streaming, or analyzing and reducing bundle size. Supports Next.js 16 + React 19 patterns.",
+      "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/nextjs-performance/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "91dc3c4",
+      "benchmarkScore": 95,
+      "project": "/giuseppe-trisciuoglio/developer-kit",
+      "installCount": 19,
+      "relevance": 51.62693786621094,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-deployment",
+      "description": "Provides comprehensive patterns for deploying Next.js applications to production. Use when configuring Docker containers, setting up GitHub Actions CI/CD pipelines, managing environment variables, implementing preview deployments, or setting up monitoring and logging for Next.js applications. Covers standalone output, multi-stage Docker builds, health checks, OpenTelemetry instrumentation, and production best practices.",
+      "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/nextjs-deployment/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "a02e282",
+      "benchmarkScore": 95,
+      "project": "/giuseppe-trisciuoglio/developer-kit",
+      "installCount": 13,
+      "relevance": 51.48080825805664,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-expert",
+      "description": "Use this skill when you need expert guidance on Next.js development, including App Router implementation, Server/Client Components, data fetching strategies, routing patterns, performance optimization, and modern React best practices. Handles complex data requirements, server-side rendering, caching strategies, migrations from Pages Router to App Router, API routes, metadata configuration, and SEO optimization.",
+      "url": "https://raw.githubusercontent.com/raisiqueira/claude-code-plugins/refs/heads/main/plugins/next-js-expert/.claude/skills/nextjs-expert/SKILL.md",
+      "project": "/raisiqueira/claude-code-plugins",
+      "verified": true,
+      "versionCommitSha": "c8c83f2",
+      "benchmarkScore": 85,
+      "installCount": 3,
+      "relevance": 51.00368881225586,
+      "trustScore": 9.3,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-ssr",
+      "description": "Integrate Turnstile with Next.js, handle SSR, hydration, and App Router. Activate when building Next.js applications with App Router or Pages Router, or when encountering SSR-related errors.",
+      "url": "https://raw.githubusercontent.com/marsidev/react-turnstile/refs/heads/main/packages/lib/skills/nextjs-ssr/SKILL.md",
+      "project": "/marsidev/react-turnstile",
+      "verified": true,
+      "versionCommitSha": "bd0769e",
+      "benchmarkScore": 96,
+      "installCount": 3,
+      "relevance": 51.00368881225586,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nextjs-v16",
+      "description": "Next.js 16 migration guide (async request APIs, \"use cache\", Turbopack)",
+      "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/nextjs/nextjs-v16/SKILL.md",
+      "project": "/bobmatnyc/claude-mpm-skills",
+      "verified": true,
+      "versionCommitSha": "ac34eb9",
+      "benchmarkScore": 62,
+      "installCount": 2,
+      "relevance": 50.906776428222656,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "material-ui-nextjs",
+      "description": "Integrates Material\u00a0UI with Next.js App and Pages routers using @mui/material-nextjs, Emotion cache providers, next/font, CSS layers with Tailwind/CSS\u00a0Modules, Link component prop patterns, CSS theme variables SSR notes, and App Router useSearchParams + Suspense. Use when setting up or debugging MUI in a Next.js app.",
+      "url": "https://raw.githubusercontent.com/mui/material-ui/refs/heads/master/skills/material-ui-nextjs/SKILL.md",
+      "project": "/mui/material-ui",
+      "verified": false,
+      "versionCommitSha": "91a3c34",
+      "benchmarkScore": 100,
+      "installCount": 4,
+      "relevance": 54.11577224731445,
+      "trustScore": 8,
+      "matched_queries": [
+        "nextjs"
+      ]
+    },
+    {
+      "name": "shadcn",
+      "description": "Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems.",
+      "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/web-development/shadcn/SKILL.md",
+      "project": "/davila7/claude-code-templates",
+      "verified": true,
+      "versionCommitSha": "e72ce06",
+      "benchmarkScore": 100,
+      "installCount": 6,
+      "relevance": 78.48558807373047,
+      "trustScore": 10,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn",
+      "description": "shadcn/ui component library patterns with Radix UI primitives and Tailwind CSS. Use when creating tables, forms, dialogs, cards, buttons, or any UI component using shadcn/ui, installing shadcn components, or styling with shadcn patterns.",
+      "url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/refs/heads/main/cli/kits/shadcn/skills/shadcn/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "5600635",
+      "benchmarkScore": 78,
+      "installCount": 144,
+      "project": "/blencorp/claude-code-kit",
+      "relevance": 76.82746887207031,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn",
+      "description": "Pre-built shadcn/ui components for json-render. Use when working with @json-render/shadcn, adding standard UI components to a catalog, or building web UIs with Radix UI + Tailwind CSS components.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/shadcn/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 100,
+      "installCount": 46,
+      "relevance": 76.74166107177734,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "shadcn",
+        "json-render"
+      ]
+    },
+    {
+      "name": "shadcn",
+      "description": "Manages shadcn components and projects \u2014 adding, searching, fixing, debugging, styling, and composing UI. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", or \"switch to --preset\".",
+      "url": "https://raw.githubusercontent.com/shadcn-ui/ui/refs/heads/main/skills/shadcn/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "7c63c46",
+      "benchmarkScore": 72,
+      "installCount": 200,
+      "project": "/shadcn-ui/ui",
+      "relevance": 74.98573303222656,
+      "trustScore": 10,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn-ui",
+      "description": "shadcn/ui component library for React with Tailwind CSS - copy-paste accessible components with full code ownership",
+      "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ui/components/shadcn/SKILL.md",
+      "project": "/bobmatnyc/claude-mpm-skills",
+      "verified": true,
+      "versionCommitSha": "94b4c6c",
+      "benchmarkScore": 88,
+      "installCount": 15,
+      "relevance": 69.2486801147461,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn-ui",
+      "description": "Provides complete shadcn/ui component library patterns including installation, configuration, and implementation of accessible React components. Use when setting up shadcn/ui, installing components, building forms with React Hook Form and Zod, customizing themes with Tailwind CSS, or implementing UI patterns like buttons, dialogs, dropdowns, tables, and complex form layouts.",
+      "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/shadcn-ui/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "a02e282",
+      "benchmarkScore": 78,
+      "project": "/giuseppe-trisciuoglio/developer-kit",
+      "installCount": 411,
+      "relevance": 66.08672332763672,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "shadcn-ui",
+      "description": "Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, customisation with semantic tokens, and common UI recipes (forms, data tables, navigation, modals). Use after tailwind-theme-builder has set up the theme infrastructure, when adding components, building forms, creating data tables, or setting up navigation.",
+      "url": "https://raw.githubusercontent.com/jezweb/claude-skills/refs/heads/main/plugins/frontend/skills/shadcn-ui/SKILL.md",
+      "project": "/jezweb/claude-skills",
+      "verified": true,
+      "versionCommitSha": "7f1f77b",
+      "benchmarkScore": 95,
+      "installCount": 3,
+      "relevance": 63.98893356323242,
+      "trustScore": 9.7,
+      "matched_queries": [
+        "shadcn"
+      ]
+    },
+    {
+      "name": "tailwind-css",
+      "description": "Tailwind CSS utility-first framework for rapid UI development with responsive design and dark mode",
+      "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ui/styling/tailwind/SKILL.md",
+      "project": "/bobmatnyc/claude-mpm-skills",
+      "verified": true,
+      "versionCommitSha": "94b4c6c",
+      "benchmarkScore": 90,
+      "installCount": 929,
+      "relevance": 68.42288970947266,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-components",
+      "description": "Use when building reusable component patterns with Tailwind CSS. Covers component extraction, @apply directive, and composable design patterns.",
+      "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-components/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "cc83b67",
+      "benchmarkScore": 88,
+      "installCount": 266,
+      "project": "/thebushidocollective/han",
+      "relevance": 67.31881713867188,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-performance",
+      "description": "Use when optimizing Tailwind CSS for production, reducing bundle size, and improving performance. Covers PurgeCSS, JIT mode, and build optimization.",
+      "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-performance/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "cc83b67",
+      "benchmarkScore": 87,
+      "installCount": 130,
+      "project": "/thebushidocollective/han",
+      "relevance": 66.66266632080078,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-configuration",
+      "description": "Use when setting up or customizing Tailwind CSS configuration, theme customization, plugins, and build setup. Covers tailwind.config.js setup and content paths.",
+      "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-configuration/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "cc83b67",
+      "benchmarkScore": 78,
+      "installCount": 123,
+      "project": "/thebushidocollective/han",
+      "relevance": 66.15203857421875,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-design-system",
+      "description": "Build production-ready design systems with Tailwind CSS, including design tokens, component variants, responsive patterns, and accessibility.",
+      "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/web-development/tailwind-design-system/SKILL.md",
+      "project": "/davila7/claude-code-templates",
+      "verified": true,
+      "versionCommitSha": "e72ce06",
+      "benchmarkScore": 85,
+      "installCount": 81,
+      "relevance": 60.63265609741211,
+      "trustScore": 10,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-utility-classes",
+      "description": "Use when working with Tailwind CSS utility classes for layout, spacing, typography, colors, and visual effects. Covers utility-first CSS patterns and class composition.",
+      "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-utility-classes/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "cc83b67",
+      "benchmarkScore": 100,
+      "installCount": 854,
+      "project": "/thebushidocollective/han",
+      "relevance": 60.474849700927734,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-css-patterns",
+      "description": "Provides comprehensive Tailwind CSS utility-first styling patterns including responsive design, layout utilities, flexbox, grid, spacing, typography, colors, and modern CSS best practices. Use when styling React/Vue/Svelte components, building responsive layouts, implementing design systems, or optimizing CSS workflow.",
+      "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/tailwind-css-patterns/SKILL.md",
+      "verified": true,
+      "versionCommitSha": "a02e282",
+      "benchmarkScore": 72,
+      "project": "/giuseppe-trisciuoglio/developer-kit",
+      "installCount": 973,
+      "relevance": 58.540287017822266,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-design-system",
+      "description": "Skill for creating and managing a Design System using Tailwind CSS and shadcn/ui. Use when defining design tokens, setting up theming with CSS variables, building a consistent UI component library, initializing a design system configuration, or wrapping shadcn/ui components into design system primitives.",
+      "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/tailwind-design-system/SKILL.md",
+      "project": "/giuseppe-trisciuoglio/developer-kit",
+      "verified": true,
+      "versionCommitSha": "a02e282",
+      "benchmarkScore": 80,
+      "installCount": 60,
+      "relevance": 56.95207977294922,
+      "trustScore": 7.5,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind",
+      "description": "Audit and fix Tailwind CSS anti-patterns. Enforces spacing direction (bottom-only), size-* usage, gap preference, 8px grid, and other best practices.",
+      "url": "https://raw.githubusercontent.com/ruchernchong/claude-kit/refs/heads/main/skills/tailwind/SKILL.md",
+      "verified": false,
+      "versionCommitSha": "1519a15",
+      "benchmarkScore": 100,
+      "installCount": 71,
+      "project": "/ruchernchong/claude-kit",
+      "relevance": 71.57156372070312,
+      "trustScore": 8.8,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "tailwind-4",
+      "description": "Tailwind CSS 4 patterns and best practices. Trigger: When styling with Tailwind (className, variants, cn()), especially when dynamic styling or CSS variables are involved (no var() in className).",
+      "url": "https://raw.githubusercontent.com/prowler-cloud/prowler/refs/heads/master/skills/tailwind-4/SKILL.md",
+      "installCount": 72,
+      "project": "/prowler-cloud/prowler",
+      "verified": false,
+      "versionCommitSha": "c8fab49",
+      "benchmarkScore": 98,
+      "relevance": 61.47337341308594,
+      "trustScore": 7.8,
+      "matched_queries": [
+        "tailwind"
+      ]
+    },
+    {
+      "name": "zustand",
+      "description": "Zustand adapter for json-render's StateStore interface. Use when integrating json-render with Zustand for state management via @json-render/zustand.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/zustand/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 92,
+      "installCount": 24,
+      "relevance": 106.36471557617188,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "jotai",
+      "description": "Jotai adapter for json-render's StateStore interface. Use when integrating json-render with Jotai for state management via @json-render/jotai.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/jotai/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 78,
+      "installCount": 7,
+      "relevance": 105.90398406982422,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "xstate",
+      "description": "XState Store adapter for json-render's StateStore interface. Use when integrating json-render with @xstate/store for state management via @json-render/xstate.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/xstate/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 100,
+      "installCount": 10,
+      "relevance": 104.46871185302734,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "solid",
+      "description": "SolidJS renderer for json-render. Use when building @json-render/solid catalogs/registries, wiring Renderer providers, implementing bindings/actions, or troubleshooting Solid-specific reactivity patterns.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/solid/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "9bb8260",
+      "benchmarkScore": 95,
+      "installCount": 18,
+      "relevance": 95.50750732421875,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "react-pdf",
+      "description": "React PDF renderer for json-render. Use when generating PDF documents from JSON specs, working with @json-render/react-pdf, or rendering specs to PDF buffers/streams/files.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/react-pdf/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 72,
+      "installCount": 47,
+      "relevance": 93.410888671875,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "react",
+      "description": "React renderer for json-render that turns JSON specs into React components. Use when working with @json-render/react, building React UIs from JSON, creating component catalogs, or rendering AI-generated specs.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/react/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 88,
+      "installCount": 65,
+      "relevance": 90.45040893554688,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "mcp",
+      "description": "MCP Apps integration for json-render. Use when building MCP servers that render interactive UIs in Claude, ChatGPT, Cursor, or VS Code, or when integrating json-render with the Model Context Protocol.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/mcp/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 90,
+      "installCount": 14,
+      "relevance": 89.82845306396484,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "core",
+      "description": "Core package for defining schemas, catalogs, and AI prompt generation for json-render. Use when working with @json-render/core, defining schemas, creating catalogs, or building JSON specs for UI/video generation.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/core/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "dc48960",
+      "benchmarkScore": 72,
+      "installCount": 10,
+      "relevance": 89.7035140991211,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "remotion",
+      "description": "Remotion renderer for json-render that turns JSON timeline specs into videos. Use when working with @json-render/remotion, building video compositions from JSON, creating video catalogs, or rendering AI-generated video timelines.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/remotion/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 98,
+      "installCount": 7,
+      "relevance": 88.84041595458984,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    },
+    {
+      "name": "svelte",
+      "description": "Svelte 5 renderer for json-render that turns JSON specs into Svelte component trees. Use when working with @json-render/svelte, building Svelte UIs from JSON, creating component catalogs, or rendering AI-generated specs.",
+      "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/svelte/SKILL.md",
+      "project": "/vercel-labs/json-render",
+      "verified": true,
+      "versionCommitSha": "c1a700d",
+      "benchmarkScore": 97,
+      "installCount": 11,
+      "relevance": 88.27552032470703,
+      "trustScore": 9.6,
+      "matched_queries": [
+        "json-render"
+      ]
+    }
+  ]
+}

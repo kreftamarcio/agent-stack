@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-wiki",
+  "name": "lark-wiki",
+  "slug": "lark-wiki",
+  "full_slug": "top500_curated__lark-wiki",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.55,
+  "description": "飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/260_lark-wiki/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/260_lark-wiki/SKILL.md",
+  "size_bytes": 12776,
+  "word_count": 872,
+  "has_frontmatter": true,
+  "tags": []
+}

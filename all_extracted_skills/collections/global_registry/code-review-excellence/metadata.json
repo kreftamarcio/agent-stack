@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review-excellence",
+  "name": "code-review-excellence",
+  "slug": "code-review-excellence",
+  "full_slug": "global_registry__code-review-excellence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 12.17,
+  "description": "Transform code reviews from gatekeeping to knowledge sharing through constructive feedback, systematic analysis, and collaborative improvement.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8150_370b4715c660_code-review-excellence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8150_370b4715c660_code-review-excellence/SKILL.md",
+  "size_bytes": 1549,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

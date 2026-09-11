@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:oversized-cursor",
+  "name": "oversized-cursor",
+  "slug": "oversized-cursor",
+  "full_slug": "top500_curated__oversized-cursor",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.13,
+  "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/360_oversized-cursor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/360_oversized-cursor/SKILL.md",
+  "size_bytes": 6598,
+  "word_count": 1012,
+  "has_frontmatter": true,
+  "tags": []
+}

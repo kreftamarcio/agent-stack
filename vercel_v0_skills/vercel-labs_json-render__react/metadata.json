@@ -1,0 +1,15 @@
+{
+  "name": "react",
+  "description": "React renderer for json-render that turns JSON specs into React components. Use when working with @json-render/react, building React UIs from JSON, creating component catalogs, or rendering AI-generated specs.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/react/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 88,
+  "installCount": 65,
+  "relevance": 90.45040893554688,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

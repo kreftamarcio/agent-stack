@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-developer-cli",
+  "name": "azure-developer-cli",
+  "slug": "azure-developer-cli",
+  "full_slug": "global_registry__azure-developer-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Design, create, review, migrate, or troubleshoot Azure Developer CLI (azd) projects using current Microsoft guidance. Use for azd, azure.yaml, AZD templates, Bicep or Terraform under infra, AZD environments and secrets, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0551_ae83ee99940b_azure-developer-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0551_ae83ee99940b_azure-developer-cli/SKILL.md",
+  "size_bytes": 7667,
+  "word_count": 1062,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:plugin-structure",
+  "name": "plugin-structure",
+  "slug": "plugin-structure",
+  "full_slug": "global_registry__plugin-structure",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.7,
+  "description": "This skill should be used when the user asks to \"create a plugin\", \"scaffold a plugin\", \"understand plugin structure\", \"organize plugin components\", \"set up plugin.json\", \"use ${CLAUDE_PLUGIN_ROOT}\", \"add commands/agents",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0912_0235eabb7f0d_plugin-structure/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0912_0235eabb7f0d_plugin-structure/SKILL.md",
+  "size_bytes": 13796,
+  "word_count": 1618,
+  "has_frontmatter": true,
+  "tags": []
+}

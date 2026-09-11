@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web-security-testing",
+  "name": "web-security-testing",
+  "slug": "web-security-testing",
+  "full_slug": "global_registry__web-security-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.77,
+  "description": "Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaws, and access control issues.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7479_3c1c29f01a2c_web-security-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7479_3c1c29f01a2c_web-security-testing/SKILL.md",
+  "size_bytes": 1550,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

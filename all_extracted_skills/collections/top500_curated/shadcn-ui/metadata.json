@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:shadcn-ui",
+  "name": "shadcn-ui",
+  "slug": "shadcn-ui",
+  "full_slug": "top500_curated__shadcn-ui",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 87.49,
+  "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/029_shadcn-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/029_shadcn-ui/SKILL.md",
+  "size_bytes": 9207,
+  "word_count": 1190,
+  "has_frontmatter": true,
+  "tags": []
+}

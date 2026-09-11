@@ -1,0 +1,9 @@
+{
+  "name": "S4-investigacao-tecnica-sem-executor",
+  "slug": "s4-investigacao-tecnica-sem-executor",
+  "origin": "q1eval_skills",
+  "source_file": "S4-investigacao-tecnica-sem-executor.md",
+  "description": "**Quando usar:** bug, falha de CI/workflow, revisão de PR/MR, regressão, log de erro — quando o Brain não pode executar o repositório. **Não",
+  "size_bytes": 4861,
+  "tier": "eval"
+}

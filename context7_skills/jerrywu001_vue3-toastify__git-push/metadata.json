@@ -1,0 +1,15 @@
+{
+  "name": "git-push",
+  "description": "\u81ea\u52a8\u5b8c\u6210\u5f53\u524d\u4ed3\u5e93\u7684\u62c9\u53d6\u3001\u63d0\u4ea4\u548c\u63a8\u9001\u6d41\u7a0b\u3002\u4ec5\u5f53\u7528\u6237\u660e\u786e\u8981\u6c42\u201c\u63d0\u4ea4\u5e76\u63a8\u9001\u201d\u201cgit push \u5f53\u524d\u6539\u52a8\u201d\u65f6\u89e6\u53d1\u3002",
+  "url": "https://raw.githubusercontent.com/jerrywu001/vue3-toastify/refs/heads/main/.agents/skills/git-push/SKILL.md",
+  "project": "/jerrywu001/vue3-toastify",
+  "verified": false,
+  "versionCommitSha": "60e37f8",
+  "benchmarkScore": 92,
+  "installCount": 4,
+  "relevance": 54.96405029296875,
+  "trustScore": 8.6,
+  "matched_queries": [
+    "git"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-react-native-skills",
+  "name": "vercel-react-native-skills",
+  "slug": "vercel-react-native-skills",
+  "full_slug": "vercel_v0__vercel-react-native-skills",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Comprehensive best practices for React Native and Expo applications. Contains\nrules across multiple categories covering performance, animations, UI pa",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/vercel-react-native-skills/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/vercel-react-native-skills/SKILL.md",
+  "size_bytes": 4439,
+  "word_count": 575,
+  "has_frontmatter": true,
+  "tags": []
+}

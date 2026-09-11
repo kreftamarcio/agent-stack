@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:simplify-code",
+  "name": "simplify-code",
+  "slug": "simplify-code",
+  "full_slug": "global_registry__simplify-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6890_7517c1d27e25_simplify-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6890_7517c1d27e25_simplify-code/SKILL.md",
+  "size_bytes": 1394,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

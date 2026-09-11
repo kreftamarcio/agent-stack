@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:terraform-module-library",
+  "name": "terraform-module-library",
+  "slug": "terraform-module-library",
+  "full_slug": "global_registry__terraform-module-library",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4374_d3a5113f0c02_terraform-module-library/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4374_d3a5113f0c02_terraform-module-library/SKILL.md",
+  "size_bytes": 1466,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

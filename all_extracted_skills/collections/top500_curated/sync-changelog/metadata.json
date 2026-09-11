@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:sync-changelog",
+  "name": "sync-changelog",
+  "slug": "sync-changelog",
+  "full_slug": "top500_curated__sync-changelog",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.4,
+  "description": "Use after a release succeeds, when maintainers need to sync apps/kimi-code/CHANGELOG.md into docs/en/release-notes/changelog.md and docs/zh/release-notes/changelog.md, then open a PR on a dedicated branch.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/342_sync-changelog/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/342_sync-changelog/SKILL.md",
+  "size_bytes": 36374,
+  "word_count": 5456,
+  "has_frontmatter": true,
+  "tags": []
+}

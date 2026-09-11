@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brooks-test",
+  "name": "brooks-test",
+  "slug": "brooks-test",
+  "full_slug": "global_registry__brooks-test",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.45,
+  "description": "Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow feedback, and maintenance risks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8047_41a7bdde5cfc_brooks-test/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8047_41a7bdde5cfc_brooks-test/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

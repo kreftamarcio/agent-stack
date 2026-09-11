@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:claude-automation-recommender",
+  "name": "claude-automation-recommender",
+  "slug": "claude-automation-recommender",
+  "full_slug": "global_registry__claude-automation-recommender",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude Code setup, mentions improving ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0080_06d3a4bdd9cb_claude-automation-recommender/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0080_06d3a4bdd9cb_claude-automation-recommender/SKILL.md",
+  "size_bytes": 10995,
+  "word_count": 1529,
+  "has_frontmatter": true,
+  "tags": []
+}

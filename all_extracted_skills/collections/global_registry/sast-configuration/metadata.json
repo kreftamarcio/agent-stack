@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sast-configuration",
+  "name": "sast-configuration",
+  "slug": "sast-configuration",
+  "full_slug": "global_registry__sast-configuration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming languages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6785_31de7a27bc6d_sast-configuration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6785_31de7a27bc6d_sast-configuration/SKILL.md",
+  "size_bytes": 1634,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

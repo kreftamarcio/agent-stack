@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:marketing-council",
+  "name": "marketing-council",
+  "slug": "marketing-council",
+  "full_slug": "global_registry__marketing-council",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.3,
+  "description": "When the user wants multiple expert perspectives on a marketing question — a simulated board of advisors staffed by legendary marketers (Seth Godin, David Ogilvy, Eugene Schwartz, April Dunford, Rory Sutherland, Alex Hor",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0524_1ce0faad148b_marketing-council/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0524_1ce0faad148b_marketing-council/SKILL.md",
+  "size_bytes": 12480,
+  "word_count": 1793,
+  "has_frontmatter": true,
+  "tags": []
+}

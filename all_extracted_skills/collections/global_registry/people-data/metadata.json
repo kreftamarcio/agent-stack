@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:people-data",
+  "name": "people-data",
+  "slug": "people-data",
+  "full_slug": "global_registry__people-data",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.17,
+  "description": "Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channel business-email discovery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4414_f610c28b7c34_people-data/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4414_f610c28b7c34_people-data/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

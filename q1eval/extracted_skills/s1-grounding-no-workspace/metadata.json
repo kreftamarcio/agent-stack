@@ -1,0 +1,9 @@
+{
+  "name": "S1-grounding-no-workspace",
+  "slug": "s1-grounding-no-workspace",
+  "origin": "q1eval_skills",
+  "source_file": "S1-grounding-no-workspace.md",
+  "description": "**Quando usar:** a resposta depende de tarefas, Docs, comentários, anexos, páginas do workspace ou da web — status, responsáveis, datas, con",
+  "size_bytes": 4090,
+  "tier": "eval"
+}

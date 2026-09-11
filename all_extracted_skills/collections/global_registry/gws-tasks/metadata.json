@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-tasks",
+  "name": "gws-tasks",
+  "slug": "gws-tasks",
+  "full_slug": "global_registry__gws-tasks",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.3,
+  "description": "Google Tasks: Manage task lists and tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0410_5502d0be37d5_gws-tasks/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0410_5502d0be37d5_gws-tasks/SKILL.md",
+  "size_bytes": 3014,
+  "word_count": 496,
+  "has_frontmatter": true,
+  "tags": []
+}

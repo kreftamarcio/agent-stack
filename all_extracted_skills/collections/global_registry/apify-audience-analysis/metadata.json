@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apify-audience-analysis",
+  "name": "apify-audience-analysis",
+  "slug": "apify-audience-analysis",
+  "full_slug": "global_registry__apify-audience-analysis",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram, YouTube, and TikTok.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4021_b1ee283b8cd3_apify-audience-analysis/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4021_b1ee283b8cd3_apify-audience-analysis/SKILL.md",
+  "size_bytes": 1551,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "docker_hub-automation",
+  "description": "Automate Docker Hub tasks via Rube MCP (Composio): repositories, images, tags, and container registry management. Always search tools first for current schemas.",
+  "url": "https://raw.githubusercontent.com/composiohq/awesome-claude-skills/refs/heads/master/composio-skills/docker_hub-automation/SKILL.md",
+  "project": "/composiohq/awesome-claude-skills",
+  "verified": true,
+  "versionCommitSha": "2790447",
+  "benchmarkScore": 100,
+  "relevance": 57.11727523803711,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "docker"
+  ]
+}

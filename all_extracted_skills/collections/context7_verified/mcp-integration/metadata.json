@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:mcp-integration",
+  "name": "mcp-integration",
+  "slug": "mcp-integration",
+  "full_slug": "context7_verified__mcp-integration",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "MCP client integration patterns for packages/tools/src/mcp/. Docker container lifecycle, transport auto-detection, two-phase container naming, and cleanup. Use when working on MCP server configuration, docker-based MCP t",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tylerjrbuell_reactive-agents-ts__mcp-integration/SKILL.md",
+  "relative_path": "context7_skills/tylerjrbuell_reactive-agents-ts__mcp-integration/SKILL.md",
+  "size_bytes": 4948,
+  "word_count": 652,
+  "has_frontmatter": true,
+  "tags": []
+}

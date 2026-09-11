@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:hatch-pet",
+  "name": "hatch-pet",
+  "slug": "hatch-pet",
+  "full_slug": "top500_curated__hatch-pet",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a l",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/102_hatch-pet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/102_hatch-pet/SKILL.md",
+  "size_bytes": 37296,
+  "word_count": 5028,
+  "has_frontmatter": true,
+  "tags": []
+}

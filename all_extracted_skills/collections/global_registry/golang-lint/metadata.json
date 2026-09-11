@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-lint",
+  "name": "golang-lint",
+  "slug": "golang-lint",
+  "full_slug": "global_registry__golang-lint",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.69,
+  "description": "Linting best practices and golangci-lint configuration for Golang projects — running linters, configuring .golangci.yml, suppressing warnings with nolint directives, interpreting lint output, and selecting linters. Use w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0994_2035fb102932_golang-lint/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0994_2035fb102932_golang-lint/SKILL.md",
+  "size_bytes": 7486,
+  "word_count": 972,
+  "has_frontmatter": true,
+  "tags": []
+}

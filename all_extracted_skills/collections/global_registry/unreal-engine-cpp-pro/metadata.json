@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:unreal-engine-cpp-pro",
+  "name": "unreal-engine-cpp-pro",
+  "slug": "unreal-engine-cpp-pro",
+  "full_slug": "global_registry__unreal-engine-cpp-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.02,
+  "description": "Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3152_7df894932304_unreal-engine-cpp-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3152_7df894932304_unreal-engine-cpp-pro/SKILL.md",
+  "size_bytes": 1370,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

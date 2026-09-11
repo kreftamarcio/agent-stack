@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dataverse-python-advanced-patterns",
+  "name": "dataverse-python-advanced-patterns",
+  "slug": "dataverse-python-advanced-patterns",
+  "full_slug": "global_registry__dataverse-python-advanced-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.48,
+  "description": "Generate production code for Dataverse SDK using advanced patterns, error handling, and optimization techniques.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1183_ec6547a829a2_dataverse-python-advanced-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1183_ec6547a829a2_dataverse-python-advanced-patterns/SKILL.md",
+  "size_bytes": 1177,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-identity-rust",
+  "name": "azure-identity-rust",
+  "slug": "azure-identity-rust",
+  "full_slug": "global_registry__azure-identity-rust",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.09,
+  "description": "Azure Identity SDK for Rust authentication. Use for DeveloperToolsCredential, ManagedIdentityCredential, ClientSecretCredential, and token-based authentication.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7740_736abfd2fc88_azure-identity-rust/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7740_736abfd2fc88_azure-identity-rust/SKILL.md",
+  "size_bytes": 1592,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

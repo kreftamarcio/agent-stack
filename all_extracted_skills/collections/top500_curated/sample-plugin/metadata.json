@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:sample-plugin",
+  "name": "sample-plugin",
+  "slug": "sample-plugin",
+  "full_slug": "top500_curated__sample-plugin",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.61,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/289_sample-plugin/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/289_sample-plugin/SKILL.md",
+  "size_bytes": 640,
+  "word_count": 103,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:customer-research",
+  "name": "customer-research",
+  "slug": "customer-research",
+  "full_slug": "global_registry__customer-research",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.56,
+  "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \"analyze transcripts,\" \"customer interviews,\" \"survey analysi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0189_b564a1c6e757_customer-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0189_b564a1c6e757_customer-research/SKILL.md",
+  "size_bytes": 14878,
+  "word_count": 2253,
+  "has_frontmatter": true,
+  "tags": []
+}

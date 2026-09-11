@@ -1,0 +1,139 @@
+{
+  "thread": {
+    "id": "cmts3iz0o1jde07adfmik4e5e",
+    "name": "Workspace AI Skill Engineering Protocol"
+  },
+  "messages": [
+    {
+      "role": "tool_results",
+      "content": "[2 tool results]",
+      "createdAt": "2026-09-08T22:45:53.421Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[2 tool calls]",
+      "createdAt": "2026-09-08T22:45:53.399Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[2 tool results]",
+      "createdAt": "2026-09-08T22:45:48.583Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[2 tool calls]",
+      "createdAt": "2026-09-08T22:45:48.559Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:45:39.979Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Ativação confirmada, mas a conferência mudou o quadro. Registrando os fatos.",
+      "createdAt": "2026-09-08T22:45:39.945Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:45:26.422Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:45:26.395Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:45:18.325Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:45:18.287Z"
+    },
+    {
+      "role": "assistant",
+      "content": "4/4 ativas — mas a conferência achou um problema sério",
+      "createdAt": "2026-09-08T22:45:13.735Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[2 tool results]",
+      "createdAt": "2026-09-08T22:45:11.858Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[3 tool results]",
+      "createdAt": "2026-09-08T22:44:43.277Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[3 tool calls]",
+      "createdAt": "2026-09-08T22:44:43.250Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:42:33.816Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:42:33.795Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:42:17.866Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:42:17.842Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:42:08.374Z"
+    },
+    {
+      "role": "assistant",
+      "content": "4/4 confirmadas em `active`. Mas a lista voltou 100 itens com `has_more: true`",
+      "createdAt": "2026-09-08T22:42:08.349Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:41:59.676Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:41:59.650Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[1 tool result]",
+      "createdAt": "2026-09-08T22:41:52.982Z"
+    },
+    {
+      "role": "assistant",
+      "content": "[1 tool call]",
+      "createdAt": "2026-09-08T22:41:52.957Z"
+    },
+    {
+      "role": "tool_results",
+      "content": "[4 tool results]",
+      "createdAt": "2026-09-08T22:41:47.290Z"
+    }
+  ],
+  "pagination": {
+    "totalCount": 845,
+    "offset": 50,
+    "limit": 25,
+    "hasMore": true
+  }
+}

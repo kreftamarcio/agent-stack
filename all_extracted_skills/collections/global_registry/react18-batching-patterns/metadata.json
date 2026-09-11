@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:react18-batching-patterns",
+  "name": "react18-batching-patterns",
+  "slug": "react18-batching-patterns",
+  "full_slug": "global_registry__react18-batching-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.2,
+  "description": "Provides exact patterns for diagnosing and fixing automatic batching regressions in React 18 class components. Use this skill whenever a class component has multiple setState calls in an async method, inside setTimeout, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0692_9382e3dbc2e2_react18-batching-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0692_9382e3dbc2e2_react18-batching-patterns/SKILL.md",
+  "size_bytes": 2489,
+  "word_count": 372,
+  "has_frontmatter": true,
+  "tags": []
+}

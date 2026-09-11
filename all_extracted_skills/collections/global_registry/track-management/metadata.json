@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:track-management",
+  "name": "track-management",
+  "slug": "track-management",
+  "full_slug": "global_registry__track-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.12,
+  "description": "Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8179_641af2380eb3_track-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8179_641af2380eb3_track-management/SKILL.md",
+  "size_bytes": 1613,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

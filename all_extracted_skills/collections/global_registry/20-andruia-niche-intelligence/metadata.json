@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:20-andruia-niche-intelligence",
+  "name": "20-andruia-niche-intelligence",
+  "slug": "20-andruia-niche-intelligence",
+  "full_slug": "global_registry__20-andruia-niche-intelligence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.77,
+  "description": "Estratega de Inteligencia de Dominio de Andru.ia. Analiza el nicho espec\\u00edfico de un proyecto para inyectar conocimientos, regulaciones y est\\u00e1ndares \\u00fanicos del sector. Act\\u00edvalo tras definir el nicho.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3217_7f8115994c07_20-andruia-niche-intelligence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3217_7f8115994c07_20-andruia-niche-intelligence/SKILL.md",
+  "size_bytes": 1607,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

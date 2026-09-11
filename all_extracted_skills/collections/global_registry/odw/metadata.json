@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odw",
+  "name": "odw",
+  "slug": "odw",
+  "full_slug": "global_registry__odw",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.9,
+  "description": "Dynamic multi-agent workflows \\u2014 plan first, then orchestrate parallel agents with adversarial verification via the local odw daemon. Use when the user asks for a \\\"workflow\\\", says \\\"ultracode\\\", or hands you a task",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3182_2a8d49de1229_odw/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3182_2a8d49de1229_odw/SKILL.md",
+  "size_bytes": 1602,
+  "word_count": 193,
+  "has_frontmatter": true,
+  "tags": []
+}

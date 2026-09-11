@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fda-medtech-compliance-auditor",
+  "name": "fda-medtech-compliance-auditor",
+  "slug": "fda-medtech-compliance-auditor",
+  "full_slug": "global_registry__fda-medtech-compliance-auditor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 13.44,
+  "description": "Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Part 820. Reviews DHFs, technical files, and software validation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7600_811c9d79060c_fda-medtech-compliance-auditor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7600_811c9d79060c_fda-medtech-compliance-auditor/SKILL.md",
+  "size_bytes": 1622,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

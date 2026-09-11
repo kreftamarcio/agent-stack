@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:k8s-security-policies",
+  "name": "k8s-security-policies",
+  "slug": "k8s-security-policies",
+  "full_slug": "global_registry__k8s-security-policies",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.21,
+  "description": "Comprehensive guide for implementing NetworkPolicy, PodSecurityPolicy, RBAC, and Pod Security Standards in Kubernetes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3948_2150c001759a_k8s-security-policies/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3948_2150c001759a_k8s-security-policies/SKILL.md",
+  "size_bytes": 1519,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

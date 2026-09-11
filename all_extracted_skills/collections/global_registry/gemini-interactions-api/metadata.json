@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gemini-interactions-api",
+  "name": "gemini-interactions-api",
+  "slug": "gemini-interactions-api",
+  "full_slug": "global_registry__gemini-interactions-api",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Build with the Gemini Interactions API for text, chat, multimodal generation, streaming, managed or background agents, function calling, structured output, and generateContent migrations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1602_f824d382da2d_gemini-interactions-api/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1602_f824d382da2d_gemini-interactions-api/SKILL.md",
+  "size_bytes": 1549,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

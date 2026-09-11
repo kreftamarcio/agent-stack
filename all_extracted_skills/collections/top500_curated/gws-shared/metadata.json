@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-shared",
+  "name": "gws-shared",
+  "slug": "gws-shared",
+  "full_slug": "top500_curated__gws-shared",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.89,
+  "description": "gws CLI: Shared patterns for authentication, global flags, and output formatting.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/418_gws-shared/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/418_gws-shared/SKILL.md",
+  "size_bytes": 2668,
+  "word_count": 379,
+  "has_frontmatter": true,
+  "tags": []
+}

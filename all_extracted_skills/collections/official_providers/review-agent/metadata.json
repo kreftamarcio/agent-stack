@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:review-agent",
+  "name": "review-agent",
+  "slug": "review-agent",
+  "full_slug": "official_providers__review-agent",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 81.13,
+  "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review inst",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/codex/review-agent_fd8e93cfdef6/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/codex/review-agent_fd8e93cfdef6/SKILL.md",
+  "size_bytes": 2661,
+  "word_count": 418,
+  "has_frontmatter": true,
+  "tags": []
+}

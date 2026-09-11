@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codebase-design",
+  "name": "codebase-design",
+  "slug": "codebase-design",
+  "full_slug": "global_registry__codebase-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when an",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2327_e3ca863cb7d4_codebase-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2327_e3ca863cb7d4_codebase-design/SKILL.md",
+  "size_bytes": 1646,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fastapi-templates",
+  "name": "fastapi-templates",
+  "slug": "fastapi-templates",
+  "full_slug": "global_registry__fastapi-templates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.05,
+  "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8222_639f8f4ba16e_fastapi-templates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8222_639f8f4ba16e_fastapi-templates/SKILL.md",
+  "size_bytes": 1653,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

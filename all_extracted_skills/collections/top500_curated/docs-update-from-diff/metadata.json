@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:docs-update-from-diff",
+  "name": "docs-update-from-diff",
+  "slug": "docs-update-from-diff",
+  "full_slug": "top500_curated__docs-update-from-diff",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 82.13,
+  "description": "Review local code changes with git diff and update the official",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/099_docs-update-from-diff/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/099_docs-update-from-diff/SKILL.md",
+  "size_bytes": 4269,
+  "word_count": 633,
+  "has_frontmatter": true,
+  "tags": []
+}

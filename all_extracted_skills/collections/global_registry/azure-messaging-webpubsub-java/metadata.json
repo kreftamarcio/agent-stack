@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-messaging-webpubsub-java",
+  "name": "azure-messaging-webpubsub-java",
+  "slug": "azure-messaging-webpubsub-java",
+  "full_slug": "global_registry__azure-messaging-webpubsub-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket-based messaging, live updates, chat applications, or server-to-client push notifications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2193_ed231b38c7c7_azure-messaging-webpubsub-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2193_ed231b38c7c7_azure-messaging-webpubsub-java/SKILL.md",
+  "size_bytes": 1564,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

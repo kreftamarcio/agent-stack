@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convert-excel-to-md",
+  "name": "convert-excel-to-md",
+  "slug": "convert-excel-to-md",
+  "full_slug": "global_registry__convert-excel-to-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Converts Excel (.xlsx) workbooks into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. Use this skill whenever the user shares, references, or asks about a .xlsx file — even",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0423_104be8ba4431_convert-excel-to-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0423_104be8ba4431_convert-excel-to-md/SKILL.md",
+  "size_bytes": 6768,
+  "word_count": 1011,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:python-observability",
+  "name": "python-observability",
+  "slug": "python-observability",
+  "full_slug": "context7_verified__python-observability",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.5,
+  "description": "Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging, implementing metrics collection, setting up tracing, or debugging production systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/wshobson_agents__python-observability/SKILL.md",
+  "relative_path": "context7_skills/wshobson_agents__python-observability/SKILL.md",
+  "size_bytes": 7098,
+  "word_count": 751,
+  "has_frontmatter": true,
+  "tags": []
+}

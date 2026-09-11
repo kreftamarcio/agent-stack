@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:chatgpt-apps",
+  "name": "chatgpt-apps",
+  "slug": "chatgpt-apps",
+  "full_slug": "global_registry__chatgpt-apps",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compati",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0101_d06709aa7e85_chatgpt-apps/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0101_d06709aa7e85_chatgpt-apps/SKILL.md",
+  "size_bytes": 19626,
+  "word_count": 2706,
+  "has_frontmatter": true,
+  "tags": []
+}

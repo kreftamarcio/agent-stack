@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:xcode-project-setup",
+  "name": "xcode-project-setup",
+  "slug": "xcode-project-setup",
+  "full_slug": "global_registry__xcode-project-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "ApplicationDevelopment",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.93,
+  "description": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill whenever an iOS project needs dependencies installed (e.g. Firebase, Alamofire).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0663_0a0ac2351965_xcode-project-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0663_0a0ac2351965_xcode-project-setup/SKILL.md",
+  "size_bytes": 6114,
+  "word_count": 797,
+  "has_frontmatter": true,
+  "tags": []
+}

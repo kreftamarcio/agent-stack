@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:orchestrate-batch-refactor",
+  "name": "orchestrate-batch-refactor",
+  "slug": "orchestrate-batch-refactor",
+  "full_slug": "global_registry__orchestrate-batch-refactor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.8,
+  "description": "Plan and execute large refactors with dependency-aware work packets and parallel analysis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4472_e09dd2923789_orchestrate-batch-refactor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4472_e09dd2923789_orchestrate-batch-refactor/SKILL.md",
+  "size_bytes": 1500,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

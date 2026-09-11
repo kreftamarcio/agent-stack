@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tool-use-guardian",
+  "name": "tool-use-guardian",
+  "slug": "tool-use-guardian",
+  "full_slug": "global_registry__tool-use-guardian",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 53.27,
+  "description": "FREE \\u2014 Intelligent tool-call reliability wrapper. Monitors, retries, fixes, and learns from tool failures. Auto-recovers from truncated JSON, timeouts, rate limits, and mid-chain failures.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3323_0f66b340562c_tool-use-guardian/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3323_0f66b340562c_tool-use-guardian/SKILL.md",
+  "size_bytes": 1499,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

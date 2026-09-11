@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:build-mcp-server",
+  "name": "build-mcp-server",
+  "slug": "build-mcp-server",
+  "full_slug": "global_registry__build-mcp-server",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.7,
+  "description": "This skill should be used when the user asks to \"build an MCP server\", \"create an MCP\", \"make an MCP integration\", \"wrap an API for Claude\", \"expose tools to Claude\", \"make an MCP app\", or discusses building something wi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0078_f7f8031fd58c_build-mcp-server/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0078_f7f8031fd58c_build-mcp-server/SKILL.md",
+  "size_bytes": 12084,
+  "word_count": 1807,
+  "has_frontmatter": true,
+  "tags": []
+}

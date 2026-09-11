@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-meta-optimizer",
+  "name": "seo-meta-optimizer",
+  "slug": "seo-meta-optimizer",
+  "full_slug": "global_registry__seo-meta-optimizer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.04,
+  "description": "Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich metadata. Use PROACTIVELY for new content.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3375_9d68147b18f0_seo-meta-optimizer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3375_9d68147b18f0_seo-meta-optimizer/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

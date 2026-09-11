@@ -1,0 +1,15 @@
+{
+  "name": "eval-writer",
+  "description": "Create new eval suites for the deepagentsjs monorepo. Handles dataset design, test case scaffolding, scoring logic, vitest configuration, and LangSmith integration. Use when the user asks to: (1) create an eval, (2) write an evaluation, (3) add a benchmark, (4) build an eval suite, (5) evaluate agent behaviour, (6) add test cases for a capability, or (7) implement an existing benchmark (e.g. oolong, AgentBench, SWE-bench). Trigger on phrases like 'create eval', 'new eval', 'add eval', 'benchmark', 'evaluate', 'eval suite', 'write evals for'.",
+  "url": "https://raw.githubusercontent.com/langchain-ai/deepagentsjs/refs/heads/main/.agents/skills/eval-creator/SKILL.md",
+  "project": "/langchain-ai/deepagentsjs",
+  "verified": true,
+  "versionCommitSha": "b30cdf9",
+  "benchmarkScore": 82,
+  "installCount": 4,
+  "relevance": 60.72817611694336,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "eval"
+  ]
+}

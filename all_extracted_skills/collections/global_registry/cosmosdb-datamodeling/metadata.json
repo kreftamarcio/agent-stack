@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cosmosdb-datamodeling",
+  "name": "cosmosdb-datamodeling",
+  "slug": "cosmosdb-datamodeling",
+  "full_slug": "global_registry__cosmosdb-datamodeling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Step-by-step guide for capturing key application requirements for NoSQL use-case and produce Azure Cosmos DB Data NoSQL Model design using best practices and common patterns, artifacts_produced: \"cosmosdb_requirements.md",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0779_47ccae6fc342_cosmosdb-datamodeling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0779_47ccae6fc342_cosmosdb-datamodeling/SKILL.md",
+  "size_bytes": 47868,
+  "word_count": 6508,
+  "has_frontmatter": true,
+  "tags": []
+}

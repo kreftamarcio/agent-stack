@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:youtube-notetaker",
+  "name": "youtube-notetaker",
+  "slug": "youtube-notetaker",
+  "full_slug": "global_registry__youtube-notetaker",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1469_a70b404ced4a_youtube-notetaker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1469_a70b404ced4a_youtube-notetaker/SKILL.md",
+  "size_bytes": 1374,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

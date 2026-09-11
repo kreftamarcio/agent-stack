@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:team-collaboration-standup-notes",
+  "name": "team-collaboration-standup-notes",
+  "slug": "team-collaboration-standup-notes",
+  "full_slug": "global_registry__team-collaboration-standup-notes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.62,
+  "description": "You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote team coordination patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7983_e94f33b8598b_team-collaboration-standup-notes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7983_e94f33b8598b_team-collaboration-standup-notes/SKILL.md",
+  "size_bytes": 1715,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

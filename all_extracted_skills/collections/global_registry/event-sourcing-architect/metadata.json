@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:event-sourcing-architect",
+  "name": "event-sourcing-architect",
+  "slug": "event-sourcing-architect",
+  "full_slug": "global_registry__event-sourcing-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.92,
+  "description": "Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consistency patterns. Use PROACTIVELY for event-sourced systems, a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7818_fccce7cfb681_event-sourcing-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7818_fccce7cfb681_event-sourcing-architect/SKILL.md",
+  "size_bytes": 1908,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

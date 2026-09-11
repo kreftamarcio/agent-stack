@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:finetuning",
+  "name": "finetuning",
+  "slug": "finetuning",
+  "full_slug": "global_registry__finetuning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 27.07,
+  "description": "Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders). Covers dataset preparation, training job submission, deployment, and evaluation. USE FOR: fine-tune, SF",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3799_b3474f4caed5_finetuning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3799_b3474f4caed5_finetuning/SKILL.md",
+  "size_bytes": 5509,
+  "word_count": 658,
+  "has_frontmatter": true,
+  "tags": []
+}

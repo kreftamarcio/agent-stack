@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-doc",
+  "name": "lark-doc",
+  "slug": "lark-doc",
+  "full_slug": "top500_curated__lark-doc",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 76.91,
+  "description": "飞书云文档（Docx / Wiki）内容操作：读取、创建、编辑文档，插入或下载图片附件，以及操作思维笔记。用户提供文档 URL/token（包括 doubao.com 的 /docx/、/wiki/）时使用；按 URL 路径/token 而非域名路由。文档内嵌资源按读取参考中的统一规则分流。独立评论操作走 lark-drive；随正文读取评论使用 docs +fetch。表格或 Base 内部数据操作不在本 skill。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/314_lark-doc/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/314_lark-doc/SKILL.md",
+  "size_bytes": 4009,
+  "word_count": 188,
+  "has_frontmatter": true,
+  "tags": []
+}

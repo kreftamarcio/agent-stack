@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:supply-chain-risk-auditor",
+  "name": "supply-chain-risk-auditor",
+  "slug": "supply-chain-risk-auditor",
+  "full_slug": "global_registry__supply-chain-risk-auditor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply chain attack surface, evaluating dependency health, or scoping security engagements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2977_aebd08b1e237_supply-chain-risk-auditor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2977_aebd08b1e237_supply-chain-risk-auditor/SKILL.md",
+  "size_bytes": 1573,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

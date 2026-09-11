@@ -1,0 +1,15 @@
+{
+  "name": "django-verification",
+  "description": "Verification loop for Django projects: migrations, linting, tests with coverage, security scans, and deployment readiness checks before release or PR.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/docs/ja-JP/skills/django-verification/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "866d9eb",
+  "benchmarkScore": 93,
+  "installCount": 12,
+  "relevance": 61.98759460449219,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "verification"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-containerregistry-py",
+  "name": "azure-containerregistry-py",
+  "slug": "azure-containerregistry-py",
+  "full_slug": "global_registry__azure-containerregistry-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Container Registry SDK for Python. Use for managing container images, artifacts, and repositories.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5271_28aed4f59a6c_azure-containerregistry-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5271_28aed4f59a6c_azure-containerregistry-py/SKILL.md",
+  "size_bytes": 1522,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

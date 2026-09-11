@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:youtube-automation",
+  "name": "youtube-automation",
+  "slug": "youtube-automation",
+  "full_slug": "global_registry__youtube-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and handle comments. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7224_f3d158a77e1e_youtube-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7224_f3d158a77e1e_youtube-automation/SKILL.md",
+  "size_bytes": 1632,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

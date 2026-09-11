@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:copy-editing",
+  "name": "copy-editing",
+  "slug": "copy-editing",
+  "full_slug": "top500_curated__copy-editing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.78,
+  "description": "When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/168_copy-editing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/168_copy-editing/SKILL.md",
+  "size_bytes": 15000,
+  "word_count": 2296,
+  "has_frontmatter": true,
+  "tags": []
+}

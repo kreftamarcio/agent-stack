@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agentflow",
+  "name": "agentflow",
+  "slug": "agentflow",
+  "full_slug": "global_registry__agentflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, adversarial review, per-task cost tracki",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2064_95d7c9be085f_agentflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2064_95d7c9be085f_agentflow/SKILL.md",
+  "size_bytes": 1586,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

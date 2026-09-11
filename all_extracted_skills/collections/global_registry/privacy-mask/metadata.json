@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:privacy-mask",
+  "name": "privacy-mask",
+  "slug": "privacy-mask",
+  "full_slug": "global_registry__privacy-mask",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.09,
+  "description": "Mask, redact, anonymize and censor sensitive information (PII) in screenshots and images \\u2014 phone numbers, emails, IDs, API keys, crypto wallets, credit cards, passwords, and more.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3131_cba08875d159_privacy-mask/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3131_cba08875d159_privacy-mask/SKILL.md",
+  "size_bytes": 1456,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

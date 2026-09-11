@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:release",
+  "name": "release",
+  "slug": "release",
+  "full_slug": "global_registry__release",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 77.31,
+  "description": "Execute the release workflow for Kimi Code CLI packages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0299_77de2d26a32a_release/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0299_77de2d26a32a_release/SKILL.md",
+  "size_bytes": 5582,
+  "word_count": 776,
+  "has_frontmatter": true,
+  "tags": []
+}

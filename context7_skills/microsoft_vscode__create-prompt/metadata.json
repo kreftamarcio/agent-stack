@@ -1,0 +1,17 @@
+{
+  "name": "create-prompt",
+  "description": "Create a reusable prompt file (.prompt.md) for a common task.",
+  "url": "https://raw.githubusercontent.com/microsoft/vscode/refs/heads/main/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md",
+  "project": "/microsoft/vscode",
+  "verified": true,
+  "versionCommitSha": "f006960",
+  "benchmarkScore": 100,
+  "installCount": 5,
+  "relevance": 60.81733322143555,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "prompt"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 715
+}

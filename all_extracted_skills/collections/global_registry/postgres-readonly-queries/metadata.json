@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:postgres-readonly-queries",
+  "name": "postgres-readonly-queries",
+  "slug": "postgres-readonly-queries",
+  "full_slug": "global_registry__postgres-readonly-queries",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.77,
+  "description": "Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1754_ef66d4da9658_postgres-readonly-queries/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1754_ef66d4da9658_postgres-readonly-queries/SKILL.md",
+  "size_bytes": 1443,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:cloudflare-deploy",
+  "name": "cloudflare-deploy",
+  "slug": "cloudflare-deploy",
+  "full_slug": "top500_curated__cloudflare-deploy",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 80.03,
+  "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/155_cloudflare-deploy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/155_cloudflare-deploy/SKILL.md",
+  "size_bytes": 7377,
+  "word_count": 972,
+  "has_frontmatter": true,
+  "tags": []
+}

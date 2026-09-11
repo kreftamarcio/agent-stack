@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-file-share-py",
+  "name": "azure-storage-file-share-py",
+  "slug": "azure-storage-file-share-py",
+  "full_slug": "global_registry__azure-storage-file-share-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "|-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1168_e31ea964a49c_azure-storage-file-share-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1168_e31ea964a49c_azure-storage-file-share-py/SKILL.md",
+  "size_bytes": 7257,
+  "word_count": 746,
+  "has_frontmatter": true,
+  "tags": []
+}

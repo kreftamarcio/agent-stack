@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:jest-skill",
+  "name": "jest-skill",
+  "slug": "jest-skill",
+  "full_slug": "global_registry__jest-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.12,
+  "description": "Generates Jest unit and integration tests in JavaScript or TypeScript. Covers mocking, snapshots, async testing, and React component testing. Use when user mentions \\\"Jest\\\", \\\"describe/it/expect\\\", \\\"jest.mock\\\", \\\"toMa",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7283_a53b7c2fe3de_jest-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7283_a53b7c2fe3de_jest-skill/SKILL.md",
+  "size_bytes": 1697,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

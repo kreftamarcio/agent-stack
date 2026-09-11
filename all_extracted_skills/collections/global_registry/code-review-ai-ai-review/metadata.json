@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-review-ai-ai-review",
+  "name": "code-review-ai-ai-review",
+  "slug": "code-review-ai-ai-review",
+  "full_slug": "global_registry__code-review-ai-ai-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 54.21,
+  "description": "You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognition, and modern DevOps practices. Leverage AI tools (GitHub Copilot, Qodo, GPT-5, C",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2317_214646b7e617_code-review-ai-ai-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2317_214646b7e617_code-review-ai-ai-review/SKILL.md",
+  "size_bytes": 1549,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

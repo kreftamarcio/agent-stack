@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:server-side-conversion-tracking",
+  "name": "server-side-conversion-tracking",
+  "slug": "server-side-conversion-tracking",
+  "full_slug": "global_registry__server-side-conversion-tracking",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.85,
+  "description": "Set up server-side conversion tracking so purchases are reported accurately to Facebook, TikTok, Google and Bing despite iOS restrictions, ad blockers and cookie loss. Use when conversions are under-reported, when platfo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3423_2297530c1b57_server-side-conversion-tracking/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3423_2297530c1b57_server-side-conversion-tracking/SKILL.md",
+  "size_bytes": 8170,
+  "word_count": 1296,
+  "has_frontmatter": true,
+  "tags": []
+}

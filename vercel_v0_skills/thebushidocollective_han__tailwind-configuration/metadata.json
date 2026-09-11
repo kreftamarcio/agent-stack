@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-configuration",
+  "description": "Use when setting up or customizing Tailwind CSS configuration, theme customization, plugins, and build setup. Covers tailwind.config.js setup and content paths.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-configuration/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 78,
+  "installCount": 123,
+  "project": "/thebushidocollective/han",
+  "relevance": 66.15203857421875,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

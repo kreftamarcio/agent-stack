@@ -1,0 +1,21 @@
+---
+name: instagram-moderation-sentinel
+description: >-
+  Automated moderation runbook to monitor, filter, and bulk-hide spam, offensive comments,
+  or harassment on Instagram posts in real-time.
+---
+
+# Instagram Moderation Sentinel
+
+Use this skill when the user asks to clean up comments, moderate toxic feedback, or protect an Instagram post.
+
+## Workflow
+
+1. **Identify Target Media**:
+   - Call `get_media_posts` or inspect the given `media_id`.
+
+2. **Run Moderation Scan**:
+   - Call `bulk_hide_comments` passing the target `media_id` and list of keywords/phrases to filter.
+
+3. **Report Audit**:
+   - Provide a clean summary table of scanned comments and hidden items without displaying toxic language verbatim to the user.

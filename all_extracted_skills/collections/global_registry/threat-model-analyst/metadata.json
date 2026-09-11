@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threat-model-analyst",
+  "name": "threat-model-analyst",
+  "slug": "threat-model-analyst",
+  "full_slug": "global_registry__threat-model-analyst",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Full STRIDE-A threat model analysis and incremental update skill for repositories and systems. Supports two modes: (1) Single analysis — full STRIDE-A threat model of a repository, producing architecture overviews, DFD d",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0615_115f0a97e4a8_threat-model-analyst/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0615_115f0a97e4a8_threat-model-analyst/SKILL.md",
+  "size_bytes": 5870,
+  "word_count": 748,
+  "has_frontmatter": true,
+  "tags": []
+}

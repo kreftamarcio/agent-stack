@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:write-tui",
+  "name": "write-tui",
+  "slug": "write-tui",
+  "full_slug": "top500_curated__write-tui",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.4,
+  "description": "Use when writing or modifying the kimi-code terminal UI in apps/kimi-code/src/tui — components, dialogs/selectors, slash commands, themes, streaming render, or the KimiTUI controllers. Covers the architecture, where new ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/343_write-tui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/343_write-tui/SKILL.md",
+  "size_bytes": 8441,
+  "word_count": 1051,
+  "has_frontmatter": true,
+  "tags": []
+}

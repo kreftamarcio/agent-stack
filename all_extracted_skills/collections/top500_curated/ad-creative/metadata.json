@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ad-creative",
+  "name": "ad-creative",
+  "slug": "ad-creative",
+  "full_slug": "top500_curated__ad-creative",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.69,
+  "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/126_ad-creative/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/126_ad-creative/SKILL.md",
+  "size_bytes": 23022,
+  "word_count": 3252,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "add-prompt",
+  "description": "Scaffold a new MCP prompt template. Use when the user asks to add a prompt, create a reusable message template, or define a prompt for LLM interactions.",
+  "url": "https://raw.githubusercontent.com/cyanheads/mcp-ts-core/refs/heads/main/skills/add-prompt/SKILL.md",
+  "project": "/cyanheads/mcp-ts-core",
+  "verified": true,
+  "versionCommitSha": "dfeb9ff",
+  "benchmarkScore": 98,
+  "relevance": 58.15800094604492,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "prompt"
+  ]
+}

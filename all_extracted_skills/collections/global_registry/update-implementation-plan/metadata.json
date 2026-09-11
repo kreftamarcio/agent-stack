@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:update-implementation-plan",
+  "name": "update-implementation-plan",
+  "slug": "update-implementation-plan",
+  "full_slug": "global_registry__update-implementation-plan",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Update an existing implementation plan file with new or update requirements to provide new features, refactoring existing code or upgrading packages, design, architecture or infrastructure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0890_96cabb9d60fc_update-implementation-plan/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0890_96cabb9d60fc_update-implementation-plan/SKILL.md",
+  "size_bytes": 6382,
+  "word_count": 904,
+  "has_frontmatter": true,
+  "tags": []
+}

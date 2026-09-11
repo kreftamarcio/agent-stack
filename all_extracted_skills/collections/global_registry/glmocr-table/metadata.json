@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmocr-table",
+  "name": "glmocr-table",
+  "slug": "glmocr-table",
+  "full_slug": "global_registry__glmocr-table",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Official skill for recognizing and extracting tables from images and PDFs into Markdown format using ZhiPu GLM-OCR API. Supports complex tables, merged cells, and multi-page documents. Use this skill when the user wants ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0978_c236927221d4_glmocr-table/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0978_c236927221d4_glmocr-table/SKILL.md",
+  "size_bytes": 7450,
+  "word_count": 870,
+  "has_frontmatter": true,
+  "tags": []
+}

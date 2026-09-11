@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:autonomous-delivery-pipeline",
+  "name": "autonomous-delivery-pipeline",
+  "slug": "autonomous-delivery-pipeline",
+  "full_slug": "context7_verified__autonomous-delivery-pipeline",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.2,
+  "description": "Use when the user wants end-to-end autonomous execution from a brief idea to working, verified code -- multi-phase work spanning requirements, planning, implementation, QA, and validation. Not for brainstorming, single f",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/yeaight7_agent-powerups__autonomous-delivery-pipeline/SKILL.md",
+  "relative_path": "context7_skills/yeaight7_agent-powerups__autonomous-delivery-pipeline/SKILL.md",
+  "size_bytes": 4477,
+  "word_count": 677,
+  "has_frontmatter": true,
+  "tags": []
+}

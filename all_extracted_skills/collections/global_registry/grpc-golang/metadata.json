@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:grpc-golang",
+  "name": "grpc-golang",
+  "slug": "grpc-golang",
+  "full_slug": "global_registry__grpc-golang",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.16,
+  "description": "Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transport.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7255_9302621d8d35_grpc-golang/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7255_9302621d8d35_grpc-golang/SKILL.md",
+  "size_bytes": 1591,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

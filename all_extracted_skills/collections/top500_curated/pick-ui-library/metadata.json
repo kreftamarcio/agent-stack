@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:pick-ui-library",
+  "name": "pick-ui-library",
+  "slug": "pick-ui-library",
+  "full_slug": "top500_curated__pick-ui-library",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.94,
+  "description": "Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state, styling, and more. Only runs when explicitly i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/365_pick-ui-library/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/365_pick-ui-library/SKILL.md",
+  "size_bytes": 4514,
+  "word_count": 658,
+  "has_frontmatter": true,
+  "tags": []
+}

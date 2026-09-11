@@ -1,0 +1,35 @@
+---
+name: "entropy-box"
+description: "Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control physical robots."
+category: "AI Agents & LLM Engineering"
+company: "Community"
+tier: aggregator
+score: 17.21
+rank: 4130
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md"
+license: "CC-BY-4.0"
+compatibility: "Public pages and REST API require network access to Entropy Box. No credentials are required. Direct API use needs an HTTP client; allow at least 180 seconds for /api/consult."
+---
+
+# entropy-box
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4130 | **Score:** 17.21/100  
+> **Category:** AI Agents & LLM Engineering  
+> **AI Engineer Relevance:** `high`  
+
+## Description
+Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control physical robots.
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 4 (35588 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 3
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md)

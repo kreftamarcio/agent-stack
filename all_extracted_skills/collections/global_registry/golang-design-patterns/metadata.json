@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-design-patterns",
+  "name": "golang-design-patterns",
+  "slug": "golang-design-patterns",
+  "full_slug": "global_registry__golang-design-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.34,
+  "description": "Idiomatic Golang design patterns — functional options, constructor APIs, `init()` and global-state avoidance, enums, panic vs error decisions, resource management and lifecycle, graceful shutdown, timeouts and retries, s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0458_5e8fc17deaec_golang-design-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0458_5e8fc17deaec_golang-design-patterns/SKILL.md",
+  "size_bytes": 12048,
+  "word_count": 1543,
+  "has_frontmatter": true,
+  "tags": []
+}

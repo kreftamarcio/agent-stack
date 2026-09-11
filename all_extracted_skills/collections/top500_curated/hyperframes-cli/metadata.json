@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:hyperframes-cli",
+  "name": "hyperframes-cli",
+  "slug": "hyperframes-cli",
+  "full_slug": "top500_curated__hyperframes-cli",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.71,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/125_hyperframes-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/125_hyperframes-cli/SKILL.md",
+  "size_bytes": 18291,
+  "word_count": 2468,
+  "has_frontmatter": true,
+  "tags": []
+}

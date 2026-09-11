@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-seo",
+  "name": "frontend-seo",
+  "slug": "frontend-seo",
+  "full_slug": "global_registry__frontend-seo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.55,
+  "description": "A portable, framework-agnostic SEO system for any React or React Native-for-web frontend.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4680_9e8c2153858f_frontend-seo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4680_9e8c2153858f_frontend-seo/SKILL.md",
+  "size_bytes": 1406,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

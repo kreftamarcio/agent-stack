@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:typescript",
+  "name": "typescript",
+  "slug": "typescript",
+  "full_slug": "global_registry__typescript",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Language-specific super-code guidelines for typescript.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7101_b59e29dcc84e_typescript/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7101_b59e29dcc84e_typescript/SKILL.md",
+  "size_bytes": 1372,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

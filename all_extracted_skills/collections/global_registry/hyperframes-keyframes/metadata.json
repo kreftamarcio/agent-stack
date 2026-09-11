@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hyperframes-keyframes",
+  "name": "hyperframes-keyframes",
+  "slug": "hyperframes-keyframes",
+  "full_slug": "global_registry__hyperframes-keyframes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.28,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0143_75c57502c981_hyperframes-keyframes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0143_75c57502c981_hyperframes-keyframes/SKILL.md",
+  "size_bytes": 15901,
+  "word_count": 1922,
+  "has_frontmatter": true,
+  "tags": []
+}

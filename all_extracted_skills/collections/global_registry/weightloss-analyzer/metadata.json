@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:weightloss-analyzer",
+  "name": "weightloss-analyzer",
+  "slug": "weightloss-analyzer",
+  "full_slug": "global_registry__weightloss-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "\\u5206\\u6790\\u51cf\\u80a5\\u6570\\u636e\\u3001\\u8ba1\\u7b97\\u4ee3\\u8c22\\u7387\\u3001\\u8ffd\\u8e2a\\u80fd\\u91cf\\u7f3a\\u53e3\\u3001\\u7ba1\\u7406\\u51cf\\u80a5\\u9636\\u6bb5",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3073_b0dbd34ffbf4_weightloss-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3073_b0dbd34ffbf4_weightloss-analyzer/SKILL.md",
+  "size_bytes": 1343,
+  "word_count": 107,
+  "has_frontmatter": true,
+  "tags": []
+}

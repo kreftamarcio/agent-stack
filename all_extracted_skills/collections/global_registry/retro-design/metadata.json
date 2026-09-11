@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:retro-design",
+  "name": "retro-design",
+  "slug": "retro-design",
+  "full_slug": "global_registry__retro-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Retro Design (60s-80s). Trigger when user wants vintage aesthetics, warm muted colors, and nostalgic layouts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6725_38462d4fc685_retro-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6725_38462d4fc685_retro-design/SKILL.md",
+  "size_bytes": 1569,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

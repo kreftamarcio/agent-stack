@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-postprocessing",
+  "name": "threejs-postprocessing",
+  "slug": "threejs-postprocessing",
+  "full_slug": "global_registry__threejs-postprocessing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.9,
+  "description": "Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4932_c2aeb43240ee_threejs-postprocessing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4932_c2aeb43240ee_threejs-postprocessing/SKILL.md",
+  "size_bytes": 1602,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

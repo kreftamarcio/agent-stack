@@ -1,0 +1,16 @@
+{
+  "name": "security-audit",
+  "description": "Run a comprehensive language-agnostic security & CVE audit, scored 0-100",
+  "url": "https://raw.githubusercontent.com/adolfousier/opencrabs/refs/heads/main/src/docs/reference/templates/skills/security-audit/SKILL.md",
+  "project": "/adolfousier/opencrabs",
+  "verified": true,
+  "versionCommitSha": "09a3f3d",
+  "benchmarkScore": 81,
+  "installCount": 5,
+  "relevance": 52.88177490234375,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "audit",
+    "security"
+  ]
+}

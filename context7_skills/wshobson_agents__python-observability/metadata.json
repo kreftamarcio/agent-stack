@@ -1,0 +1,15 @@
+{
+  "name": "python-observability",
+  "description": "Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging, implementing metrics collection, setting up tracing, or debugging production systems.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/python-development/skills/python-observability/SKILL.md",
+  "project": "/wshobson/agents",
+  "verified": true,
+  "versionCommitSha": "cbb6049",
+  "benchmarkScore": 100,
+  "installCount": 36,
+  "relevance": 52.92864990234375,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "python"
+  ]
+}

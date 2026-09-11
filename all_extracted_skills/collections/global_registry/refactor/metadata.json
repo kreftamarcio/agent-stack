@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:refactor",
+  "name": "refactor",
+  "slug": "refactor",
+  "full_slug": "global_registry__refactor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Surgical code refactoring to improve maintainability without changing behavior. Covers extracting functions, renaming variables, breaking down god functions, improving type safety, eliminating code smells, and applying d",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0859_c9079473b3f6_refactor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0859_c9079473b3f6_refactor/SKILL.md",
+  "size_bytes": 16843,
+  "word_count": 2511,
+  "has_frontmatter": true,
+  "tags": []
+}

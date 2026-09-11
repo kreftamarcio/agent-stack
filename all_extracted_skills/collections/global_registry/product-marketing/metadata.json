@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:product-marketing",
+  "name": "product-marketing",
+  "slug": "product-marketing",
+  "full_slug": "global_registry__product-marketing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "When the user wants to create or update their product marketing context document.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2807_fc464983a472_product-marketing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2807_fc464983a472_product-marketing/SKILL.md",
+  "size_bytes": 1302,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

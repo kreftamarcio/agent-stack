@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:design-taste-frontend",
+  "name": "design-taste-frontend",
+  "slug": "design-taste-frontend",
+  "full_slug": "top500_curated__design-taste-frontend",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.91,
+  "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/313_design-taste-frontend/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/313_design-taste-frontend/SKILL.md",
+  "size_bytes": 87253,
+  "word_count": 12853,
+  "has_frontmatter": true,
+  "tags": []
+}

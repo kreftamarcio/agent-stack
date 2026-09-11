@@ -1,0 +1,15 @@
+{
+  "name": "tailwind-performance",
+  "description": "Use when optimizing Tailwind CSS for production, reducing bundle size, and improving performance. Covers PurgeCSS, JIT mode, and build optimization.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/tools/tailwind/skills/tailwind-performance/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "cc83b67",
+  "benchmarkScore": 87,
+  "installCount": 130,
+  "project": "/thebushidocollective/han",
+  "relevance": 66.66266632080078,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "tailwind"
+  ]
+}

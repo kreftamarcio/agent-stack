@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:tensorrt-llm",
+  "name": "tensorrt-llm",
+  "slug": "tensorrt-llm",
+  "full_slug": "context7_verified__tensorrt-llm",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 10.0,
+  "description": "Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. Use for production deployment on NVIDIA GPUs (A100/H100), when you need 10-100x faster inference than PyTorch, or for serving models",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/davila7_claude-code-templates__tensorrt-llm/SKILL.md",
+  "relative_path": "context7_skills/davila7_claude-code-templates__tensorrt-llm/SKILL.md",
+  "size_bytes": 5039,
+  "word_count": 607,
+  "has_frontmatter": true,
+  "tags": []
+}

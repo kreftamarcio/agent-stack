@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aspnet-minimal-api-openapi",
+  "name": "aspnet-minimal-api-openapi",
+  "slug": "aspnet-minimal-api-openapi",
+  "full_slug": "global_registry__aspnet-minimal-api-openapi",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.94,
+  "description": "Create ASP.NET Minimal API endpoints with proper OpenAPI documentation",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1041_ba819192bd6e_aspnet-minimal-api-openapi/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1041_ba819192bd6e_aspnet-minimal-api-openapi/SKILL.md",
+  "size_bytes": 1754,
+  "word_count": 245,
+  "has_frontmatter": true,
+  "tags": []
+}

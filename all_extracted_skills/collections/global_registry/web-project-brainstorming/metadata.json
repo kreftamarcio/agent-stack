@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:web-project-brainstorming",
+  "name": "web-project-brainstorming",
+  "slug": "web-project-brainstorming",
+  "full_slug": "global_registry__web-project-brainstorming",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and SEO.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3070_4860b5f19998_web-project-brainstorming/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3070_4860b5f19998_web-project-brainstorming/SKILL.md",
+  "size_bytes": 1532,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

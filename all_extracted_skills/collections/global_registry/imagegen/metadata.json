@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:imagegen",
+  "name": "imagegen",
+  "slug": "imagegen",
+  "full_slug": "global_registry__imagegen",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 89.23,
+  "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0016_d2537fb95c8b_imagegen/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0016_d2537fb95c8b_imagegen/SKILL.md",
+  "size_bytes": 19201,
+  "word_count": 2761,
+  "has_frontmatter": true,
+  "tags": []
+}

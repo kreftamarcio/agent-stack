@@ -1,0 +1,17 @@
+{
+  "name": "security-review",
+  "description": "Security review checklist. Use when the conversation involves",
+  "url": "https://raw.githubusercontent.com/apicurio/apicurio-registry/refs/heads/main/.claude/skills/security-review/SKILL.md",
+  "project": "/apicurio/apicurio-registry",
+  "verified": true,
+  "versionCommitSha": "a208749",
+  "benchmarkScore": 100,
+  "installCount": 1,
+  "relevance": 52.9989128112793,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 899
+}

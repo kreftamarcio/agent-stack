@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:java-refactoring-extract-method",
+  "name": "java-refactoring-extract-method",
+  "slug": "java-refactoring-extract-method",
+  "full_slug": "global_registry__java-refactoring-extract-method",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.63,
+  "description": "Refactoring using Extract Methods in Java Language",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1003_b6cd758fd8b4_java-refactoring-extract-method/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1003_b6cd758fd8b4_java-refactoring-extract-method/SKILL.md",
+  "size_bytes": 3490,
+  "word_count": 393,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:glmv-resume-screen",
+  "name": "glmv-resume-screen",
+  "slug": "glmv-resume-screen",
+  "full_slug": "global_registry__glmv-resume-screen",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.75,
+  "description": "Screen and evaluate resumes against criteria using ZhiPu GLM-V multimodal model. Reads multiple resume files (PDF/DOCX/TXT), compares against user-defined screening criteria, and outputs a Markdown table with pass/fail a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0985_8a857d41356c_glmv-resume-screen/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0985_8a857d41356c_glmv-resume-screen/SKILL.md",
+  "size_bytes": 7291,
+  "word_count": 767,
+  "has_frontmatter": true,
+  "tags": []
+}

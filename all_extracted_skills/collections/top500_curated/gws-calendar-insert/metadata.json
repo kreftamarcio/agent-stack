@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-calendar-insert",
+  "name": "gws-calendar-insert",
+  "slug": "gws-calendar-insert",
+  "full_slug": "top500_curated__gws-calendar-insert",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.08,
+  "description": "Google Calendar: Create a new event.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/466_gws-calendar-insert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/466_gws-calendar-insert/SKILL.md",
+  "size_bytes": 1793,
+  "word_count": 266,
+  "has_frontmatter": true,
+  "tags": []
+}

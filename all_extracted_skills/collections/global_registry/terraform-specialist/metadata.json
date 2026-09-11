@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:terraform-specialist",
+  "name": "terraform-specialist",
+  "slug": "terraform-specialist",
+  "full_slug": "global_registry__terraform-specialist",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7040_eb54a86bf45d_terraform-specialist/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7040_eb54a86bf45d_terraform-specialist/SKILL.md",
+  "size_bytes": 1536,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bug-reproduction-brief",
+  "name": "bug-reproduction-brief",
+  "slug": "bug-reproduction-brief",
+  "full_slug": "global_registry__bug-reproduction-brief",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.8,
+  "description": "Turn a vague, intermittent, or environment-specific bug report into a minimal evidence-backed reproduction before proposing a fix.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0970_399a0c6a8bd6_bug-reproduction-brief/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0970_399a0c6a8bd6_bug-reproduction-brief/SKILL.md",
+  "size_bytes": 2958,
+  "word_count": 438,
+  "has_frontmatter": true,
+  "tags": []
+}

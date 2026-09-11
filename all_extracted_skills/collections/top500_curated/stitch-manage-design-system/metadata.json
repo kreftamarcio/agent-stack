@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:stitch-manage-design-system",
+  "name": "stitch::manage-design-system",
+  "slug": "stitch-manage-design-system",
+  "full_slug": "top500_curated__stitch-manage-design-system",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.65,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/401_stitch_manage-design-system/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/401_stitch_manage-design-system/SKILL.md",
+  "size_bytes": 5663,
+  "word_count": 745,
+  "has_frontmatter": true,
+  "tags": []
+}

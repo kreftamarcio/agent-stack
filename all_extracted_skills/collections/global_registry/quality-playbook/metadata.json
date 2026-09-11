@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:quality-playbook",
+  "name": "quality-playbook",
+  "slug": "quality-playbook",
+  "full_slug": "global_registry__quality-playbook",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Run a complete quality engineering audit on any codebase. Derives behavioral requirements from the code, generates spec-traced functional tests, runs a three-pass code review with regression tests, executes a multi-model",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0602_4dd66aa9e2eb_quality-playbook/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0602_4dd66aa9e2eb_quality-playbook/SKILL.md",
+  "size_bytes": 294426,
+  "word_count": 41795,
+  "has_frontmatter": true,
+  "tags": []
+}

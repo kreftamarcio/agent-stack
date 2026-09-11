@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vercel-react-best-practices",
+  "name": "vercel-react-best-practices",
+  "slug": "vercel-react-best-practices",
+  "full_slug": "global_registry__vercel-react-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.12,
+  "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on task",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0951_e11654321bca_vercel-react-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0951_e11654321bca_vercel-react-best-practices/SKILL.md",
+  "size_bytes": 7251,
+  "word_count": 948,
+  "has_frontmatter": true,
+  "tags": []
+}

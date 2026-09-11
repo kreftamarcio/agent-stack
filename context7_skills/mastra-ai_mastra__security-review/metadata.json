@@ -1,0 +1,15 @@
+{
+  "name": "security-review",
+  "description": "Security-focused code review checklist for identifying vulnerabilities",
+  "url": "https://raw.githubusercontent.com/mastra-ai/mastra/refs/heads/main/templates/template-github-review-agent/workspace/skills/security-review/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "75f8d62",
+  "benchmarkScore": 100,
+  "project": "/mastra-ai/mastra",
+  "installCount": 2,
+  "relevance": 53.12385177612305,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "security"
+  ]
+}

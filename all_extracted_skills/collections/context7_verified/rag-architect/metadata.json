@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:rag-architect",
+  "name": "rag-architect",
+  "slug": "rag-architect",
+  "full_slug": "context7_verified__rag-architect",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.1,
+  "description": "Designs and implements production-grade RAG systems by chunking documents, generating embeddings, configuring vector stores, building hybrid search pipelines, applying reranking, and evaluating retrieval quality. Use whe",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/jeffallan_claude-skills__rag-architect/SKILL.md",
+  "relative_path": "context7_skills/jeffallan_claude-skills__rag-architect/SKILL.md",
+  "size_bytes": 7873,
+  "word_count": 854,
+  "has_frontmatter": true,
+  "tags": []
+}

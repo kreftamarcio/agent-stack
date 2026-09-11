@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sdk-dx",
+  "name": "sdk-dx",
+  "slug": "sdk-dx",
+  "full_slug": "global_registry__sdk-dx",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.16,
+  "description": "Design SDKs that developers love to use\\u2014APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption through exceptional developer exper",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4785_08ab4d35a424_sdk-dx/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4785_08ab4d35a424_sdk-dx/SKILL.md",
+  "size_bytes": 1697,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

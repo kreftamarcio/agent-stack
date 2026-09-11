@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mvvm-toolkit-messenger",
+  "name": "mvvm-toolkit-messenger",
+  "slug": "mvvm-toolkit-messenger",
+  "full_slug": "global_registry__mvvm-toolkit-messenger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "CommunityToolkit.Mvvm Messenger pub/sub for decoupled communication between ViewModels (or any objects). Covers WeakReferenceMessenger vs StrongReferenceMessenger, IRecipient<TMessage>, RequestMessage<T> / AsyncRequestMe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0592_92ca9ddcce58_mvvm-toolkit-messenger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0592_92ca9ddcce58_mvvm-toolkit-messenger/SKILL.md",
+  "size_bytes": 8867,
+  "word_count": 928,
+  "has_frontmatter": true,
+  "tags": []
+}

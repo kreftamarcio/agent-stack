@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kusto-irql-graph",
+  "name": "azure-kusto-irql-graph",
+  "slug": "azure-kusto-irql-graph",
+  "full_slug": "global_registry__azure-kusto-irql-graph",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 49.07,
+  "description": "Apply IRQL graph functions to KQL or IRQL query results for Kusto Explorer visualization. Generates Lift_To_Graph mappings and composes Graph_Render_View, Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3673_ebb55d0f4e53_azure-kusto-irql-graph/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3673_ebb55d0f4e53_azure-kusto-irql-graph/SKILL.md",
+  "size_bytes": 19112,
+  "word_count": 2059,
+  "has_frontmatter": true,
+  "tags": []
+}

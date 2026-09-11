@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:airtable-automation",
+  "name": "airtable-automation",
+  "slug": "airtable-automation",
+  "full_slug": "global_registry__airtable-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2078_7ed8892718c9_airtable-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2078_7ed8892718c9_airtable-automation/SKILL.md",
+  "size_bytes": 1396,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

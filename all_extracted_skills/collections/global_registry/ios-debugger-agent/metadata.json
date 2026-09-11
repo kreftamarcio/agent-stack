@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ios-debugger-agent",
+  "name": "ios-debugger-agent",
+  "slug": "ios-debugger-agent",
+  "full_slug": "global_registry__ios-debugger-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.14,
+  "description": "Debug the current iOS project on a booted simulator with XcodeBuildMCP.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3350_aa00d3f4be23_ios-debugger-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3350_aa00d3f4be23_ios-debugger-agent/SKILL.md",
+  "size_bytes": 1264,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

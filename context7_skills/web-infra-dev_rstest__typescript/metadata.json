@@ -1,0 +1,15 @@
+{
+  "name": "typescript",
+  "description": "TypeScript anti-slop guardrails. Use when writing or reviewing .ts, .tsx, and .mts files. Covers patterns that Biome, tsc, and rslint do not catch.",
+  "url": "https://raw.githubusercontent.com/web-infra-dev/rstest/refs/heads/main/.agents/skills/typescript/SKILL.md",
+  "project": "/web-infra-dev/rstest",
+  "verified": true,
+  "versionCommitSha": "0bbba35",
+  "benchmarkScore": 96,
+  "installCount": 7,
+  "relevance": 66.40301513671875,
+  "trustScore": 9,
+  "matched_queries": [
+    "typescript"
+  ]
+}

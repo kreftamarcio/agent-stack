@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:avoid-ai-writing",
+  "name": "avoid-ai-writing",
+  "slug": "avoid-ai-writing",
+  "full_slug": "global_registry__avoid-ai-writing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.96,
+  "description": "Audit and rewrite content to remove 21 categories of AI writing patterns with a 43-entry replacement table",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3393_dacd46b10494_avoid-ai-writing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3393_dacd46b10494_avoid-ai-writing/SKILL.md",
+  "size_bytes": 1312,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

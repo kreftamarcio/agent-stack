@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:linear-tickets",
+  "name": "linear-tickets",
+  "slug": "linear-tickets",
+  "full_slug": "global_registry__linear-tickets",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.13,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0950_9e433435c7cc_linear-tickets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0950_9e433435c7cc_linear-tickets/SKILL.md",
+  "size_bytes": 2070,
+  "word_count": 313,
+  "has_frontmatter": true,
+  "tags": []
+}

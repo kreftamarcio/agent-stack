@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-anomalydetector-java",
+  "name": "azure-ai-anomalydetector-java",
+  "slug": "azure-ai-anomalydetector-java",
+  "full_slug": "global_registry__azure-ai-anomalydetector-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implementing univariate/multivariate anomaly detection, time-series analysis, or AI-powered monitoring.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5208_06bcf42fff0e_azure-ai-anomalydetector-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5208_06bcf42fff0e_azure-ai-anomalydetector-java/SKILL.md",
+  "size_bytes": 1718,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

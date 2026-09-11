@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:voice-ai-development",
+  "name": "voice-ai-development",
+  "slug": "voice-ai-development",
+  "full_slug": "global_registry__voice-ai-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.72,
+  "description": "Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers OpenAI Realtime API, Vapi for voice agents, Deepgram for transcription, ElevenLabs for synthesis, LiveKit for real-time",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4643_bb79b5eb27f1_voice-ai-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4643_bb79b5eb27f1_voice-ai-development/SKILL.md",
+  "size_bytes": 1809,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

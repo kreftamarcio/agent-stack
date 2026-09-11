@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-schedule-recurring-event",
+  "name": "recipe-schedule-recurring-event",
+  "slug": "recipe-schedule-recurring-event",
+  "full_slug": "global_registry__recipe-schedule-recurring-event",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.78,
+  "description": "Create a recurring Google Calendar event with attendees.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1295_837c500b8f4c_recipe-schedule-recurring-event/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1295_837c500b8f4c_recipe-schedule-recurring-event/SKILL.md",
+  "size_bytes": 922,
+  "word_count": 96,
+  "has_frontmatter": true,
+  "tags": []
+}

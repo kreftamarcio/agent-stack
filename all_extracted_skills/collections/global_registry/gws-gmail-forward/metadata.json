@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-gmail-forward",
+  "name": "gws-gmail-forward",
+  "slug": "gws-gmail-forward",
+  "full_slug": "global_registry__gws-gmail-forward",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.34,
+  "description": "Gmail: Forward a message to new recipients.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1026_0e42a9313c38_gws-gmail-forward/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1026_0e42a9313c38_gws-gmail-forward/SKILL.md",
+  "size_bytes": 3102,
+  "word_count": 465,
+  "has_frontmatter": true,
+  "tags": []
+}

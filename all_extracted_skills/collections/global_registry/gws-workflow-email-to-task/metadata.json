@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow-email-to-task",
+  "name": "gws-workflow-email-to-task",
+  "slug": "gws-workflow-email-to-task",
+  "full_slug": "global_registry__gws-workflow-email-to-task",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.03,
+  "description": "Google Workflow: Convert a Gmail message into a Google Tasks entry.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1253_91fd8c5be0c8_gws-workflow-email-to-task/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1253_91fd8c5be0c8_gws-workflow-email-to-task/SKILL.md",
+  "size_bytes": 1264,
+  "word_count": 170,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:site-architecture",
+  "name": "site-architecture",
+  "slug": "site-architecture",
+  "full_slug": "global_registry__site-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping pages, sections, and site structure, but not for XML sitemap auditing or schema markup.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4348_296d393a2e38_site-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4348_296d393a2e38_site-architecture/SKILL.md",
+  "size_bytes": 1687,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

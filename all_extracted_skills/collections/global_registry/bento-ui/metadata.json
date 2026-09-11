@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bento-ui",
+  "name": "bento-ui",
+  "slug": "bento-ui",
+  "full_slug": "global_registry__bento-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for Bento UI. Trigger when user wants modular grid cards, Apple-like dashboard style, or sections arranged like a bento box.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2251_c5856f835cc4_bento-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2251_c5856f835cc4_bento-ui/SKILL.md",
+  "size_bytes": 1416,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

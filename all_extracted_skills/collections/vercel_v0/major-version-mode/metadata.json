@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:major-version-mode",
+  "name": "major-version-mode",
+  "slug": "major-version-mode",
+  "full_slug": "vercel_v0__major-version-mode",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Context for working on the next AI SDK major release. Only use when explicitly invoked by the user (e.g. via '/major-version-mode'). Do NOT trigger autonomously based on task content.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/major-version-mode/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/major-version-mode/SKILL.md",
+  "size_bytes": 3209,
+  "word_count": 462,
+  "has_frontmatter": true,
+  "tags": []
+}

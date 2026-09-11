@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bugs-are-annoying",
+  "name": "bugs-are-annoying",
+  "slug": "bugs-are-annoying",
+  "full_slug": "global_registry__bugs-are-annoying",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correctness passes, not style reviews.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5476_9f0c89a87abf_bugs-are-annoying/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5476_9f0c89a87abf_bugs-are-annoying/SKILL.md",
+  "size_bytes": 1523,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

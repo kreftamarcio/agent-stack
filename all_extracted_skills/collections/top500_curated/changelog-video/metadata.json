@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:changelog-video",
+  "name": "changelog-video",
+  "slug": "changelog-video",
+  "full_slug": "top500_curated__changelog-video",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.14,
+  "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest mark",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/063_changelog-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/063_changelog-video/SKILL.md",
+  "size_bytes": 13421,
+  "word_count": 1624,
+  "has_frontmatter": true,
+  "tags": []
+}

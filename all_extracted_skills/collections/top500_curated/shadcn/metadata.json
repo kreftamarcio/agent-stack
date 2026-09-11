@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:shadcn",
+  "name": "shadcn",
+  "slug": "shadcn",
+  "full_slug": "top500_curated__shadcn",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.3,
+  "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/142_shadcn/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/142_shadcn/SKILL.md",
+  "size_bytes": 19527,
+  "word_count": 2430,
+  "has_frontmatter": true,
+  "tags": []
+}

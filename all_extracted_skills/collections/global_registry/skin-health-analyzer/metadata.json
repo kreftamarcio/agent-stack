@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skin-health-analyzer",
+  "name": "skin-health-analyzer",
+  "slug": "skin-health-analyzer",
+  "full_slug": "global_registry__skin-health-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.85,
+  "description": "Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2017_ecda183c3115_skin-health-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2017_ecda183c3115_skin-health-analyzer/SKILL.md",
+  "size_bytes": 1454,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

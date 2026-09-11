@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-meeting",
+  "name": "lark-meeting",
+  "slug": "lark-meeting",
+  "full_slug": "global_registry__lark-meeting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.15,
+  "description": "飞书视频会议：查询会议记录与会议产物(纪要/逐字稿/妙记)、妙记搜索/上传/下载/编辑、机器人参与会议；查询进行中的会议、实时会议内容(发言/聊天/共享文档)问答(会上/会里)、发送会中聊天/表情；基于 meeting_id、meeting_no、event_id、note_id、minute_token、vc-node-id 或妙记 URL 查询相关信息。预约会议、忙闲和会议室管理走 lark-calendar。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0693_6a5e3906dd2c_lark-meeting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0693_6a5e3906dd2c_lark-meeting/SKILL.md",
+  "size_bytes": 12141,
+  "word_count": 621,
+  "has_frontmatter": true,
+  "tags": []
+}

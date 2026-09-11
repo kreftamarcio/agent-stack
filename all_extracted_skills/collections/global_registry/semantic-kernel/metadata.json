@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:semantic-kernel",
+  "name": "semantic-kernel",
+  "slug": "semantic-kernel",
+  "full_slug": "global_registry__semantic-kernel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.83,
+  "description": "Create, update, refactor, explain, or review Semantic Kernel solutions using shared guidance plus language-specific references for .NET and Python.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0670_6eec694cfb88_semantic-kernel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0670_6eec694cfb88_semantic-kernel/SKILL.md",
+  "size_bytes": 3024,
+  "word_count": 408,
+  "has_frontmatter": true,
+  "tags": []
+}

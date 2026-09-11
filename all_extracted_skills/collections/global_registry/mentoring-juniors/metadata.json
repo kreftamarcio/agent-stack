@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mentoring-juniors",
+  "name": "mentoring-juniors",
+  "slug": "mentoring-juniors",
+  "full_slug": "global_registry__mentoring-juniors",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Socratic mentoring for junior developers and AI newcomers. Guides through questions, never answers. Triggers: \"help me understand\", \"explain this code\", \"I''m stuck\", \"Im stuck\", \"I''m confused\", \"Im confused\", \"I don''t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0836_520243d638b9_mentoring-juniors/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0836_520243d638b9_mentoring-juniors/SKILL.md",
+  "size_bytes": 14060,
+  "word_count": 2222,
+  "has_frontmatter": true,
+  "tags": []
+}

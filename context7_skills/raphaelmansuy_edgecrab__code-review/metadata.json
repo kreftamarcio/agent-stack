@@ -1,0 +1,16 @@
+{
+  "name": "code-review",
+  "description": "Guidelines for performing thorough code reviews with security and quality focus",
+  "url": "https://raw.githubusercontent.com/raphaelmansuy/edgecrab/refs/heads/main/skills/software-development/code-review/SKILL.md",
+  "project": "/raphaelmansuy/edgecrab",
+  "verified": true,
+  "versionCommitSha": "f50ead8",
+  "benchmarkScore": 100,
+  "relevance": 261.2926330566406,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2211
+}

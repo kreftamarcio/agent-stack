@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:game-engine",
+  "name": "game-engine",
+  "slug": "game-engine",
+  "full_slug": "global_registry__game-engine",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.85,
+  "description": "Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision detection, set up game l",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0512_b3a1d2acf93d_game-engine/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0512_b3a1d2acf93d_game-engine/SKILL.md",
+  "size_bytes": 6322,
+  "word_count": 949,
+  "has_frontmatter": true,
+  "tags": []
+}

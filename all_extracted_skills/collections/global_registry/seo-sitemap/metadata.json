@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-sitemap",
+  "name": "seo-sitemap",
+  "slug": "seo-sitemap",
+  "full_slug": "global_registry__seo-sitemap",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.98,
+  "description": "Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says \\\"sitemap\\\", \\\"generate sitemap\\\", \\\"sitemap issues\\\", or \\\"XML sitemap\\\".",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7383_f04fa49d5055_seo-sitemap/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7383_f04fa49d5055_seo-sitemap/SKILL.md",
+  "size_bytes": 1662,
+  "word_count": 168,
+  "has_frontmatter": true,
+  "tags": []
+}

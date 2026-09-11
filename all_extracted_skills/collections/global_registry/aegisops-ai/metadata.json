@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aegisops-ai",
+  "name": "aegisops-ai",
+  "slug": "aegisops-ai",
+  "full_slug": "global_registry__aegisops-ai",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit Linux Kernel patches, Terraform cost drifts, and K8s compliance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5026_c7b7190bc58b_aegisops-ai/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5026_c7b7190bc58b_aegisops-ai/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

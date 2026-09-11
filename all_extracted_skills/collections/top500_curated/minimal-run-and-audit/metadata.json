@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:minimal-run-and-audit",
+  "name": "minimal-run-and-audit",
+  "slug": "minimal-run-and-audit",
+  "full_slug": "top500_curated__minimal-run-and-audit",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 72.73,
+  "description": "Rigor Run skill for README-first deep learning repo reproduction. Use when the task is specifically to capture or normalize evidence from the selected smoke test or documented inference or evaluation command and write st",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/474_minimal-run-and-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/474_minimal-run-and-audit/SKILL.md",
+  "size_bytes": 2761,
+  "word_count": 375,
+  "has_frontmatter": true,
+  "tags": []
+}

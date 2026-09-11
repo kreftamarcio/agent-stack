@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sub-skill",
+  "name": "sub-skill",
+  "slug": "sub-skill",
+  "full_slug": "global_registry__sub-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.06,
+  "description": "Discover and reorganize the skill inventory into hierarchical sub-skill bundles. Use when the user asks to review, group, or consolidate skills into a parent bundle.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0415_f9d7eaa726de_sub-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0415_f9d7eaa726de_sub-skill/SKILL.md",
+  "size_bytes": 1128,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

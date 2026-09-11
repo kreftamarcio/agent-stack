@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-devops-cli",
+  "name": "azure-devops-cli",
+  "slug": "azure-devops-cli",
+  "full_slug": "global_registry__azure-devops-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.04,
+  "description": "Manage Azure DevOps resources via CLI including projects, repos, pipelines, builds, pull requests, work items, artifacts, and service endpoints. Use when working with Azure DevOps, az commands, devops automation, CI/CD, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0660_bb8acab1eb9b_azure-devops-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0660_bb8acab1eb9b_azure-devops-cli/SKILL.md",
+  "size_bytes": 4285,
+  "word_count": 528,
+  "has_frontmatter": true,
+  "tags": []
+}

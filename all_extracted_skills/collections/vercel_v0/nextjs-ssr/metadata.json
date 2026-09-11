@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:nextjs-ssr",
+  "name": "nextjs-ssr",
+  "slug": "nextjs-ssr",
+  "full_slug": "vercel_v0__nextjs-ssr",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "framework",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/marsidev_react-turnstile__nextjs-ssr/SKILL.md",
+  "relative_path": "vercel_v0_skills/marsidev_react-turnstile__nextjs-ssr/SKILL.md",
+  "size_bytes": 7312,
+  "word_count": 809,
+  "has_frontmatter": true,
+  "tags": []
+}

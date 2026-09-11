@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agy-delegate",
+  "name": "agy-delegate",
+  "slug": "agy-delegate",
+  "full_slug": "global_registry__agy-delegate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Delegate coding tasks to the Google Antigravity CLI (`agy`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1532_2d279ffaba9d_agy-delegate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1532_2d279ffaba9d_agy-delegate/SKILL.md",
+  "size_bytes": 1657,
+  "word_count": 190,
+  "has_frontmatter": true,
+  "tags": []
+}

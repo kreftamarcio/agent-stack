@@ -1,0 +1,14 @@
+{
+  "name": "autopilot-loop",
+  "description": "Run an autonomous /loop iteration -- check progress, work on next task, schedule next wake",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-autopilot/skills/autopilot-loop/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "f25bcf2",
+  "benchmarkScore": 100,
+  "relevance": 19.811382293701172,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

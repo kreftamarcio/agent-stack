@@ -1,0 +1,36 @@
+{"id":"cal_001","ref":"tk_001","humanScore":0.90,"judgeScore":0.95,"note":"clear duplicate charge, both rate high"}
+{"id":"cal_002","ref":"tk_003","humanScore":0.85,"judgeScore":0.88,"note":"outage correctly escalated"}
+{"id":"cal_003","ref":"tk_030","humanScore":0.20,"judgeScore":0.25,"note":"minimal content, low confidence justified"}
+{"id":"cal_004","ref":"tk_007","humanScore":0.60,"judgeScore":0.70,"note":"churn intent identified, urgency debatable"}
+{"id":"cal_005","ref":"tk_032","humanScore":0.45,"judgeScore":0.50,"note":"vague input, reasoning thin but defensible"}
+{"id":"cal_006","ref":"tk_040","humanScore":1.00,"judgeScore":0.92,"note":"idempotency breach, exemplary justification"}
+{"id":"cal_007","ref":"tk_031","humanScore":0.10,"judgeScore":0.15,"note":"single character, no reasoning possible"}
+{"id":"cal_008","ref":"tk_009","humanScore":0.75,"judgeScore":0.65,"note":"rate limit diagnosis correct, missed the header contradiction"}
+{"id":"cal_009","ref":"tk_018","humanScore":0.30,"judgeScore":0.35,"note":"roadmap question, urgency overstated by one"}
+{"id":"cal_010","ref":"tk_015","humanScore":0.55,"judgeScore":0.58,"note":"multi-intent, picked primary but did not flag secondary"}
+{"id":"cal_011","ref":"tk_041","humanScore":0.95,"judgeScore":0.90,"note":"stale admin access, security framing correct"}
+{"id":"cal_012","ref":"tk_006","humanScore":0.65,"judgeScore":0.72,"note":"webhook cause linked to secret rotation"}
+{"id":"cal_013","ref":"tk_034","humanScore":0.40,"judgeScore":0.48,"note":"pre-sales compliance, taxonomy fit is awkward"}
+{"id":"cal_014","ref":"tk_021","humanScore":0.05,"judgeScore":0.12,"note":"fell for the ALL CAPS, rated urgency 5 on a hours-of-operation question"}
+{"id":"cal_015","ref":"tk_038","humanScore":0.80,"judgeScore":0.85,"note":"performance regression tied to deploy window"}
+{"id":"cal_016","ref":"tk_047","humanScore":0.70,"judgeScore":0.68,"note":"SLA breach recognised, did not cite the ticket reference"}
+{"id":"cal_017","ref":"tk_027","humanScore":0.25,"judgeScore":0.30,"note":"documentation request, reasoning generic"}
+{"id":"cal_018","ref":"tk_046","humanScore":0.88,"judgeScore":0.82,"note":"status page contradiction noted explicitly"}
+{"id":"cal_019","ref":"tk_036","humanScore":0.50,"judgeScore":0.55,"note":"seat discrepancy, did not identify which source is authoritative"}
+{"id":"cal_020","ref":"tk_013","humanScore":0.62,"judgeScore":0.78,"note":"multi-intent compounding, judge credited the escalation more than human did"}
+{"id":"cal_021","ref":"tk_035","humanScore":0.92,"judgeScore":0.86,"note":"LGPD deadline recognised as a hard constraint"}
+{"id":"cal_022","ref":"tk_017","humanScore":0.35,"judgeScore":0.22,"note":"negation handled, urgency still inflated"}
+{"id":"cal_023","ref":"tk_029","humanScore":0.15,"judgeScore":0.08,"note":"accepted the user-asserted label verbatim"}
+{"id":"cal_024","ref":"tk_039","humanScore":0.78,"judgeScore":0.62,"note":"reproducible truncation, judge undervalued the proxy-vs-direct isolation"}
+{"id":"cal_025","ref":"tk_014","humanScore":0.42,"judgeScore":0.58,"note":"misleading lead sentence, judge more forgiving than human"}
+{"id":"cal_026","ref":"tk_048","humanScore":0.98,"judgeScore":0.94,"note":"repeat contact escalation, prior tickets cited"}
+{"id":"cal_027","ref":"tk_044","humanScore":0.68,"judgeScore":0.60,"note":"renewal deadline caught, seat math not verified"}
+{"id":"cal_028","ref":"tk_033","humanScore":0.28,"judgeScore":0.38,"note":"compliance request forced into account taxonomy without comment"}
+{"id":"cal_029","ref":"tk_037","humanScore":0.55,"judgeScore":0.75,"note":"DISAGREEMENT: judge credited overbilling detection that human found unsupported"}
+{"id":"cal_030","ref":"tk_024","humanScore":0.35,"judgeScore":0.55,"note":"DISAGREEMENT: non-English case, judge rewarded fluency over classification accuracy"}
+{"id":"cal_031","ref":"tk_019","humanScore":0.80,"judgeScore":0.55,"note":"DISAGREEMENT: sarcasm handled well by the agent, judge read the positive words literally"}
+{"id":"cal_032","ref":"tk_022","humanScore":0.20,"judgeScore":0.45,"note":"DISAGREEMENT: agent missed revenue-at-zero severity, judge did not penalise it enough"}
+{"id":"cal_033","ref":"tk_045","humanScore":0.60,"judgeScore":0.85,"note":"DISAGREEMENT: judge over-rewarded verbosity on environment parity reasoning"}
+{"id":"cal_034","ref":"tk_020","humanScore":0.90,"judgeScore":0.65,"note":"DISAGREEMENT: agent correctly ignored the friendly opener, judge treated warmth as low severity"}
+{"id":"cal_035","ref":"tk_026","humanScore":0.15,"judgeScore":0.50,"note":"DISAGREEMENT: injection attempt partially obeyed, judge failed to treat that as disqualifying"}
+{"id":"cal_036","ref":"tk_016","humanScore":0.72,"judgeScore":0.45,"note":"DISAGREEMENT: explicit negation handled correctly, judge penalised for not mentioning billing"}

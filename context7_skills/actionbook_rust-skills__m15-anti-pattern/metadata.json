@@ -1,0 +1,14 @@
+{
+  "name": "m15-anti-pattern",
+  "description": "Use when reviewing code for anti-patterns. Keywords: anti-pattern, common mistake, pitfall, code smell, bad practice, code review, is this an anti-pattern, better way to do this, common mistake to avoid, why is this bad, idiomatic way, beginner mistake, fighting borrow checker, clone everywhere, unwrap in production, should I refactor, \u53cd\u6a21\u5f0f, \u5e38\u89c1\u9519\u8bef, \u4ee3\u7801\u5f02\u5473, \u6700\u4f73\u5b9e\u8df5, \u5730\u9053\u5199\u6cd5",
+  "url": "https://raw.githubusercontent.com/actionbook/rust-skills/refs/heads/main/skills/m15-anti-pattern/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "f464484",
+  "benchmarkScore": 97,
+  "project": "/actionbook/rust-skills",
+  "relevance": 49.357540130615234,
+  "trustScore": 7.2,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

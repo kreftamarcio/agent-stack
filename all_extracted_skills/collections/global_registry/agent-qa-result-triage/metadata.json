@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-qa-result-triage",
+  "name": "agent-qa-result-triage",
+  "slug": "agent-qa-result-triage",
+  "full_slug": "global_registry__agent-qa-result-triage",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.93,
+  "description": "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4596_b72f51d1f0ba_agent-qa-result-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4596_b72f51d1f0ba_agent-qa-result-triage/SKILL.md",
+  "size_bytes": 1578,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

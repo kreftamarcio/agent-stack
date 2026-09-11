@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:server-management",
+  "name": "server-management",
+  "slug": "server-management",
+  "full_slug": "global_registry__server-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.48,
+  "description": "Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7591_3a3550b12f5d_server-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7591_3a3550b12f5d_server-management/SKILL.md",
+  "size_bytes": 1520,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

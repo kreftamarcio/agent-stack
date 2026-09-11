@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:deployment-validation-config-validate",
+  "name": "deployment-validation-config-validate",
+  "slug": "deployment-validation-config-validate",
+  "full_slug": "global_registry__deployment-validation-config-validate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 15.09,
+  "description": "You are a configuration management expert specializing in validating, testing, and ensuring the correctness of application configurations. Create comprehensive validation schemas, implement configurat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4816_70e1ec204c3f_deployment-validation-config-validate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4816_70e1ec204c3f_deployment-validation-config-validate/SKILL.md",
+  "size_bytes": 1785,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

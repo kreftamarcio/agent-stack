@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:gemini-live-api-dev",
+  "name": "gemini-live-api-dev",
+  "slug": "gemini-live-api-dev",
+  "full_slug": "official_providers__gemini-live-api-dev",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.15,
+  "description": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API. Covers WebSocket-based audio/video/text streaming, voice activity detection (VAD), native audio features, function ca",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/gemini-skills/gemini-live-api-dev_7a0ce9d665b3/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/gemini-skills/gemini-live-api-dev_7a0ce9d665b3/SKILL.md",
+  "size_bytes": 16960,
+  "word_count": 1850,
+  "has_frontmatter": true,
+  "tags": []
+}

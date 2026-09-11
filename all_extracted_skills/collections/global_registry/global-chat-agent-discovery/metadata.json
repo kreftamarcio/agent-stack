@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:global-chat-agent-discovery",
+  "name": "global-chat-agent-discovery",
+  "slug": "global-chat-agent-discovery",
+  "full_slug": "global_registry__global-chat-agent-discovery",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.13,
+  "description": "Discover and search 18K+ MCP servers and AI agents across 6+ registries using Global Chat's cross-protocol directory and MCP server.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7269_eb10c9dd1f95_global-chat-agent-discovery/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7269_eb10c9dd1f95_global-chat-agent-discovery/SKILL.md",
+  "size_bytes": 1592,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

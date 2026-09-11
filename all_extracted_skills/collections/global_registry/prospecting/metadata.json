@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prospecting",
+  "name": "prospecting",
+  "slug": "prospecting",
+  "full_slug": "global_registry__prospecting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.08,
+  "description": "When the user wants to find, qualify, and build a list of prospects to reach out to — across B2B SaaS, general B2B, or local small businesses. Also use when the user mentions \"prospecting,\" \"build a prospect list,\" \"find",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0242_e51b9d5d07aa_prospecting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0242_e51b9d5d07aa_prospecting/SKILL.md",
+  "size_bytes": 17022,
+  "word_count": 2433,
+  "has_frontmatter": true,
+  "tags": []
+}

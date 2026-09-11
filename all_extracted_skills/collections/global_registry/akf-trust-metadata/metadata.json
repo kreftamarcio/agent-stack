@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:akf-trust-metadata",
+  "name": "akf-trust-metadata",
+  "slug": "akf-trust-metadata",
+  "full_slug": "global_registry__akf-trust-metadata",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.29,
+  "description": "The AI native file format. EXIF for AI \\u2014 stamps every file with trust scores, source provenance, and compliance metadata. Embeds into 20+ formats (DOCX, PDF, images, code). EU AI Act, SOX, HIPAA auditing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8117_dc0c81d1cef9_akf-trust-metadata/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8117_dc0c81d1cef9_akf-trust-metadata/SKILL.md",
+  "size_bytes": 1679,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

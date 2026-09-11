@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tiktok-automation",
+  "name": "tiktok-automation",
+  "slug": "tiktok-automation",
+  "full_slug": "global_registry__tiktok-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7061_e787e231f016_tiktok-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7061_e787e231f016_tiktok-automation/SKILL.md",
+  "size_bytes": 1618,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

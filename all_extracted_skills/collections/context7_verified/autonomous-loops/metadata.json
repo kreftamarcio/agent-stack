@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:autonomous-loops",
+  "name": "autonomous-loops",
+  "slug": "autonomous-loops",
+  "full_slug": "context7_verified__autonomous-loops",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/affaan-m_everything-claude-code__autonomous-loops/SKILL.md",
+  "relative_path": "context7_skills/affaan-m_everything-claude-code__autonomous-loops/SKILL.md",
+  "size_bytes": 24726,
+  "word_count": 3321,
+  "has_frontmatter": true,
+  "tags": []
+}

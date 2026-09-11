@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:longbridge-fundamentals",
+  "name": "longbridge-fundamentals",
+  "slug": "longbridge-fundamentals",
+  "full_slug": "global_registry__longbridge-fundamentals",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry comparison, operating data, corporate actions, company and executive profiles, cross-stock comparison, and valuation ranking vi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6266_e89fe9c3249f_longbridge-fundamentals/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6266_e89fe9c3249f_longbridge-fundamentals/SKILL.md",
+  "size_bytes": 1769,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tiny-stepping",
+  "name": "tiny-stepping",
+  "slug": "tiny-stepping",
+  "full_slug": "global_registry__tiny-stepping",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.6,
+  "description": "Incremental development workflow that makes the smallest meaningful change per step and pauses for feedback, so the direction gets validated early before continuing. Use for careful, iterative implementation with continu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1096_501ab50b3737_tiny-stepping/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1096_501ab50b3737_tiny-stepping/SKILL.md",
+  "size_bytes": 1233,
+  "word_count": 197,
+  "has_frontmatter": true,
+  "tags": []
+}

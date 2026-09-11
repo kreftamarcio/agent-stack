@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:behavioral-modes",
+  "name": "behavioral-modes",
+  "slug": "behavioral-modes",
+  "full_slug": "global_registry__behavioral-modes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5429_f400d99bab00_behavioral-modes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5429_f400d99bab00_behavioral-modes/SKILL.md",
+  "size_bytes": 1480,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

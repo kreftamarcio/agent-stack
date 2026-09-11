@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:airunway-aks-setup",
+  "name": "airunway-aks-setup",
+  "slug": "airunway-aks-setup",
+  "full_slug": "top500_curated__airunway-aks-setup",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.78,
+  "description": "Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and first deployment. WHEN: \\\"setup AI Runway\\\", \\\"onboard AKS cluster\\\", \\\"i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/473_airunway-aks-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/473_airunway-aks-setup/SKILL.md",
+  "size_bytes": 4107,
+  "word_count": 607,
+  "has_frontmatter": true,
+  "tags": []
+}

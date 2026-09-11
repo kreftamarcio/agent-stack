@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:suggest-awesome-github-copilot-instructions",
+  "name": "suggest-awesome-github-copilot-instructions",
+  "slug": "suggest-awesome-github-copilot-instructions",
+  "full_slug": "global_registry__suggest-awesome-github-copilot-instructions",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Suggest relevant GitHub Copilot instruction files from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing instructions in this repository, and identifyi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0879_9935bff4a985_suggest-awesome-github-copilot-instructions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0879_9935bff4a985_suggest-awesome-github-copilot-instructions/SKILL.md",
+  "size_bytes": 7639,
+  "word_count": 895,
+  "has_frontmatter": true,
+  "tags": []
+}

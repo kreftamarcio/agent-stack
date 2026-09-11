@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-voicelive-py",
+  "name": "azure-ai-voicelive-py",
+  "slug": "azure-ai-voicelive-py",
+  "full_slug": "global_registry__azure-ai-voicelive-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Build real-time voice AI applications with bidirectional WebSocket communication.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2165_42628cbfe44e_azure-ai-voicelive-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2165_42628cbfe44e_azure-ai-voicelive-py/SKILL.md",
+  "size_bytes": 1294,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

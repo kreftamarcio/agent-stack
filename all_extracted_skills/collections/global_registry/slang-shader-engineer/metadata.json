@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:slang-shader-engineer",
+  "name": "slang-shader-engineer",
+  "slug": "slang-shader-engineer",
+  "full_slug": "global_registry__slang-shader-engineer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Use when working with Slang shaders, shader modules, HLSL-compatible GPU code, graphics pipelines, compute shaders, tessellation, ray tracing, parameter blocks, generics, interfaces, capabilities, cross-compilation, shad",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0610_5f73d0775736_slang-shader-engineer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0610_5f73d0775736_slang-shader-engineer/SKILL.md",
+  "size_bytes": 7276,
+  "word_count": 949,
+  "has_frontmatter": true,
+  "tags": []
+}

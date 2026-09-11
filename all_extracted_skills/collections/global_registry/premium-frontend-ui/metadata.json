@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:premium-frontend-ui",
+  "name": "premium-frontend-ui",
+  "slug": "premium-frontend-ui",
+  "full_slug": "global_registry__premium-frontend-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "A comprehensive guide for GitHub Copilot to craft immersive, high-performance web experiences with advanced motion, typography, and architectural craftsmanship.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0854_097a0f27cf18_premium-frontend-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0854_097a0f27cf18_premium-frontend-ui/SKILL.md",
+  "size_bytes": 7188,
+  "word_count": 960,
+  "has_frontmatter": true,
+  "tags": []
+}

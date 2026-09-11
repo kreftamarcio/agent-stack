@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bash-linux",
+  "name": "bash-linux",
+  "slug": "bash-linux",
+  "full_slug": "global_registry__bash-linux",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.12,
+  "description": "Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7277_8fac2ab52e80_bash-linux/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7277_8fac2ab52e80_bash-linux/SKILL.md",
+  "size_bytes": 1472,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:testing-qa",
+  "name": "testing-qa",
+  "slug": "testing-qa",
+  "full_slug": "global_registry__testing-qa",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3004_5b8efe2b6963_testing-qa/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3004_5b8efe2b6963_testing-qa/SKILL.md",
+  "size_bytes": 1342,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

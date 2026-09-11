@@ -1,0 +1,15 @@
+{
+  "name": "llm-evaluation",
+  "description": "Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B testing.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/llm-evaluation/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 72,
+  "installCount": 1,
+  "relevance": 60.43722915649414,
+  "trustScore": 10,
+  "matched_queries": [
+    "llm"
+  ]
+}

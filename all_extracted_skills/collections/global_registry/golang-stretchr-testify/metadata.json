@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-stretchr-testify",
+  "name": "golang-stretchr-testify",
+  "slug": "golang-stretchr-testify",
+  "full_slug": "global_registry__golang-stretchr-testify",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Comprehensive guide to stretchr/testify for Golang testing. Covers assert, require, mock, and suite packages in depth. Use when writing tests with testify, creating mocks, setting up test suites, or choosing between asse",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1084_0d9ae39e63e5_golang-stretchr-testify/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1084_0d9ae39e63e5_golang-stretchr-testify/SKILL.md",
+  "size_bytes": 7397,
+  "word_count": 804,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:privacy-by-design",
+  "name": "privacy-by-design",
+  "slug": "privacy-by-design",
+  "full_slug": "global_registry__privacy-by-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when building apps that collect user data. Ensures privacy protections are built in from the start\\u2014data minimization, consent, encryption.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6618_7d1db41b00ad_privacy-by-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6618_7d1db41b00ad_privacy-by-design/SKILL.md",
+  "size_bytes": 1521,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:access",
+  "name": "access",
+  "slug": "access",
+  "full_slug": "global_registry__access",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.7,
+  "description": "Manage iMessage channel access — approve pairings, edit allowlists, set DM/group policy. Use when the user asks to pair, approve someone, check who's allowed, or change policy for the iMessage channel.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0173_d0242d9bda0c_access/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0173_d0242d9bda0c_access/SKILL.md",
+  "size_bytes": 4754,
+  "word_count": 663,
+  "has_frontmatter": true,
+  "tags": []
+}

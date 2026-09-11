@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:docs-writer",
+  "name": "docs-writer",
+  "slug": "docs-writer",
+  "full_slug": "top500_curated__docs-writer",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 84.95,
+  "description": "Always use this skill when the task involves writing, reviewing, or editing files in the `/docs` directory or any `.md` files in the repository.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/044_docs-writer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/044_docs-writer/SKILL.md",
+  "size_bytes": 8790,
+  "word_count": 1269,
+  "has_frontmatter": true,
+  "tags": []
+}

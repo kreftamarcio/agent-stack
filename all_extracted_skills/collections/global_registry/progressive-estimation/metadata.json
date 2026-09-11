@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:progressive-estimation",
+  "name": "progressive-estimation",
+  "slug": "progressive-estimation",
+  "full_slug": "global_registry__progressive-estimation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.25,
+  "description": "Estimate AI-assisted and hybrid human+agent development work with research-backed PERT statistics and calibration feedback loops",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7671_180ef634638d_progressive-estimation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7671_180ef634638d_progressive-estimation/SKILL.md",
+  "size_bytes": 1554,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

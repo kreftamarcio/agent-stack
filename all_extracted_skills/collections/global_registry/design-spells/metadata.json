@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:design-spells",
+  "name": "design-spells",
+  "slug": "design-spells",
+  "full_slug": "global_registry__design-spells",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.02,
+  "description": "Curated micro-interactions and design details that add \\\"magic\\\" and personality to websites and apps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7781_3a83b63e42a9_design-spells/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7781_3a83b63e42a9_design-spells/SKILL.md",
+  "size_bytes": 1448,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "deep-research",
+  "description": "Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/deep-research/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "e72ce06",
+  "benchmarkScore": 95,
+  "installCount": 1,
+  "relevance": 19.811382293701172,
+  "trustScore": 10,
+  "matched_queries": [
+    "autonomous"
+  ]
+}

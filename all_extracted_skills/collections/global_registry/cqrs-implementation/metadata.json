@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cqrs-implementation",
+  "name": "cqrs-implementation",
+  "slug": "cqrs-implementation",
+  "full_slug": "global_registry__cqrs-implementation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.05,
+  "description": "Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-sourced systems.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8218_96750b08dd2e_cqrs-implementation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8218_96750b08dd2e_cqrs-implementation/SKILL.md",
+  "size_bytes": 1614,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

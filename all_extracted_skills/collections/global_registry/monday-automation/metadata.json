@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monday-automation",
+  "name": "monday-automation",
+  "slug": "monday-automation",
+  "full_slug": "global_registry__monday-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Composio). Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6381_b57848099ecc_monday-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6381_b57848099ecc_monday-automation/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}
