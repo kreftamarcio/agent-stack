@@ -1,0 +1,1568 @@
+[
+  {
+    "name": "test",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 55535,
+    "created": "2026-07-28",
+    "pushed": "2026-09-10",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "q1-agent-stack",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 54621,
+    "created": "2026-08-10",
+    "pushed": "2026-09-10",
+    "description": "Complete AI agent stack: Antigravity + Gemini + ClickUp integration. Skills, MCP servers, workflows, and automation for Q1 Digital."
+  },
+  {
+    "name": "clickup",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 46,
+    "created": "2026-09-09",
+    "pushed": "2026-09-09",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "vercel-hobby-pipeline",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 1327,
+    "created": "2026-09-09",
+    "pushed": "2026-09-09",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "q1-whatsapp-os",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 357,
+    "created": "2026-09-02",
+    "pushed": "2026-09-06",
+    "description": "Q1 WhatsApp OS — Sistema Operacional de Agentes Autônomos Conversacionais com Máquina de Estados, RAG e Governança Forense"
+  },
+  {
+    "name": "felabration",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 77183,
+    "created": "2026-06-26",
+    "pushed": "2026-08-31",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "tacoclip",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 929,
+    "created": "2026-07-16",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "davidmoveis",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 634,
+    "created": "2026-08-11",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "distributed-queue",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 57,
+    "created": "2026-08-16",
+    "pushed": "2026-08-24",
+    "description": "Lock-free distributed task queue: exactly-once delivery, dead-letter handling, priority lanes, backpressure, and consumer group management. TypeScript."
+  },
+  {
+    "name": "prompt-forge",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 149,
+    "created": "2026-07-17",
+    "pushed": "2026-08-24",
+    "description": "A systematic prompt engineering toolkit with evaluation pipelines, versioning, A/B testing, and regression detection for production LLM applications."
+  },
+  {
+    "name": "q1-agent-adversarial-bench",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 46,
+    "created": "2026-08-23",
+    "pushed": "2026-08-24",
+    "description": "Open, adapter-based adversarial benchmark for agent security, verification, replay, state, and bounded self-improvement. No winner without reproducible evidence."
+  },
+  {
+    "name": "agent-memory",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 51,
+    "created": "2026-08-16",
+    "pushed": "2026-08-24",
+    "description": "Long-term memory system for AI agents: episodic, semantic, and procedural stores with temporal decay, importance scoring, consolidation, and relevance-recency retrieval tradeoffs. TypeScript."
+  },
+  {
+    "name": "mcp-toolkit",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 44,
+    "created": "2026-08-16",
+    "pushed": "2026-08-24",
+    "description": "Framework for building MCP servers: automatic schema generation, auth middleware, rate limiting, health checks, and hot-reload dev mode. TypeScript-first."
+  },
+  {
+    "name": "q1jobs",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 453,
+    "created": "2026-06-26",
+    "pushed": "2026-08-24",
+    "description": "Job board platform for tech professionals · JavaScript"
+  },
+  {
+    "name": "rag-engine",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 121,
+    "created": "2026-08-16",
+    "pushed": "2026-08-24",
+    "description": "Production-grade RAG pipeline: hybrid search (dense + sparse), multi-strategy chunking, cross-encoder reranking, citation extraction, and hallucination scoring. TypeScript."
+  },
+  {
+    "name": "csuite-gerador",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 71,
+    "created": "2026-07-22",
+    "pushed": "2026-08-24",
+    "description": "AI sales-system generator with a validation loop: the LLM writes the copy, the server is the source of truth for all numbers, and a validator (judge) rejects any output outside the contract (auto-corrects, max 3x). Next.js 15 + TypeScript."
+  },
+  {
+    "name": "inference-gateway",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 82,
+    "created": "2026-08-16",
+    "pushed": "2026-08-24",
+    "description": "Multi-provider LLM routing with circuit breakers, cost-aware load balancing, streaming multiplexer, automatic fallback, and native OpenTelemetry observability. TypeScript."
+  },
+  {
+    "name": "kreftamarcio",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 52,
+    "created": "2026-07-14",
+    "pushed": "2026-08-24",
+    "description": "AI Orchestrator — Loop Engineering, multi-agent systems & prompt engineering · TypeScript · n8n · Student in continuous learning"
+  },
+  {
+    "name": "multi-agent-orchestrator",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 309,
+    "created": "2026-07-17",
+    "pushed": "2026-08-31",
+    "description": "A TypeScript framework for orchestrating cooperative LLM agents with fault tolerance, circuit breakers, and observable state machines."
+  },
+  {
+    "name": "kreftamarcio.github.io",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 44,
+    "created": "2026-08-31",
+    "pushed": "2026-08-31",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "agent-runtime",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 46,
+    "created": "2026-08-16",
+    "pushed": "2026-08-31",
+    "description": "Lightweight AI agent execution runtime: sandboxed tool calls, resource limits, execution traces, and graceful termination. TypeScript."
+  },
+  {
+    "name": "function-calling-engine",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 69,
+    "created": "2026-08-16",
+    "pushed": "2026-08-31",
+    "description": "Robust LLM tool-use orchestration: JSON schema validation, retry policies, parallel execution, timeout management, and result aggregation. TypeScript."
+  },
+  {
+    "name": "guardrails-core",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 59,
+    "created": "2026-08-16",
+    "pushed": "2026-08-31",
+    "description": "AI safety layer: I/O validation, PII redaction, prompt injection detection, topic boundary enforcement, structured output validation (Zod), and audit logging. TypeScript."
+  },
+  {
+    "name": "eval-harness",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 63,
+    "created": "2026-08-16",
+    "pushed": "2026-08-31",
+    "description": "LLM evaluation framework: automated benchmarks, human-in-the-loop scoring, regression detection, model comparison matrices, and Pareto cost-quality analysis. TypeScript."
+  },
+  {
+    "name": "q1-clinic-booking",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 418,
+    "created": "2026-08-11",
+    "pushed": "2026-08-27",
+    "description": "Healthcare SaaS: Patient appointment booking via WhatsApp link + OTP email auth + specialist selection + insurance validation. Powered by Q1 Agent Stack Golden Trio (Opus 5 + Sol + Gemini 3.1 Pro). Next.js 15, Prisma, PostgreSQL, Vercel."
+  },
+  {
+    "name": "imob-global",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 514,
+    "created": "2026-08-25",
+    "pushed": "2026-08-26",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "llm-cache-layer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Semantic caching for LLM responses: embedding-based similarity matching, TTL policies, cache warming, and hit-rate analytics. TypeScript."
+  },
+  {
+    "name": "agent-supply-chain-firewall",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 15,
+    "created": "2026-08-23",
+    "pushed": "2026-08-23",
+    "description": "TypeScript security gateway for scanning agent skills, MCP tools, prompts, manifests, provenance, and supply-chain risks."
+  },
+  {
+    "name": "mcp-observability-replay",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 16,
+    "created": "2026-08-23",
+    "pushed": "2026-08-23",
+    "description": "Security-first TypeScript MCP observability gateway with tracing, recording, deterministic replay, redaction, and incident analysis."
+  },
+  {
+    "name": "self-improving-agent-runtime",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 15,
+    "created": "2026-08-23",
+    "pushed": "2026-08-23",
+    "description": "TypeScript runtime for bounded self-improving agents with verifier-gated learning, rollback, budgets, and auditable evolution."
+  },
+  {
+    "name": "autonomous-verification-lab",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 15,
+    "created": "2026-08-23",
+    "pushed": "2026-08-23",
+    "description": "TypeScript laboratory for independent agent verification, adversarial tests, evidence gates, confidence calibration, and reproducible evals."
+  },
+  {
+    "name": "git-native-agent-state",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 14,
+    "created": "2026-08-23",
+    "pushed": "2026-08-23",
+    "description": "Git-native state, memory, identity, rules, skills, and deterministic change history for AI agents in TypeScript."
+  },
+  {
+    "name": "job-scheduler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "DAG-based job scheduler: dependency resolution, cron expressions, SLA monitoring, dead-letter queues, and distributed locking. TypeScript."
+  },
+  {
+    "name": "service-mesh-lite",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Lightweight service mesh: mutual TLS, circuit breaking, traffic splitting, retries, timeouts, and observability integration. TypeScript."
+  },
+  {
+    "name": "config-vault",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Encrypted configuration management: hot-reload, versioning, audit trail, environment promotion, and secret references. TypeScript."
+  },
+  {
+    "name": "gpu-scheduler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "GPU resource scheduler: fair-share allocation, preemption policies, multi-tenant isolation, utilization tracking, and spot instance integration. TypeScript."
+  },
+  {
+    "name": "backpressure-controller",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Adaptive backpressure: load shedding strategies, queue depth monitoring, producer throttling, and graceful degradation. TypeScript."
+  },
+  {
+    "name": "data-quality-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Statistical data validation: drift detection, automated profiling, rule engines, anomaly scoring, and data contracts enforcement. TypeScript."
+  },
+  {
+    "name": "leader-election",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Distributed leader election: fencing tokens, lease renewal, split-brain protection, and graceful handover. TypeScript."
+  },
+  {
+    "name": "health-monitor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Deep health checking: dependency graph analysis, degradation scoring, cascade failure prediction, and automated recovery actions. TypeScript."
+  },
+  {
+    "name": "artifact-store",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "ML artifact storage: content-addressable deduplication, metadata indexing, access control, lifecycle policies, and cross-experiment linking. TypeScript."
+  },
+  {
+    "name": "drift-detector",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Data and concept drift detection: statistical tests, population stability index, feature drift scoring, alerting, and automatic retraining triggers. TypeScript."
+  },
+  {
+    "name": "dataset-profiler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Statistical dataset profiling: distribution analysis, correlation detection, outlier identification, automated EDA reports, and data type inference. TypeScript."
+  },
+  {
+    "name": "connection-pool",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Adaptive connection pooling: health-aware routing, automatic sizing, connection recycling, and multi-backend support. TypeScript."
+  },
+  {
+    "name": "model-compressor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Model compression pipeline: structured pruning, weight quantization, knowledge distillation, architecture search, and inference benchmarking. TypeScript."
+  },
+  {
+    "name": "data-contracts",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Schema-as-contract enforcement: producer/consumer agreements, breaking change detection, versioning, and compatibility testing. TypeScript."
+  },
+  {
+    "name": "data-catalog",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated metadata extraction: column-level lineage, search indexing, data classification, ownership tracking, and access policies. TypeScript."
+  },
+  {
+    "name": "idempotency-layer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Request idempotency middleware: configurable key extraction, storage backends, TTL management, and conflict resolution. TypeScript."
+  },
+  {
+    "name": "etl-framework",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Type-safe ETL pipeline builder: lineage tracking, incremental processing, schema validation, error handling, and retry policies. TypeScript."
+  },
+  {
+    "name": "bulkhead-pattern",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Bulkhead isolation pattern: thread pool isolation, semaphore-based limiting, resource protection, and cascading failure prevention. TypeScript."
+  },
+  {
+    "name": "write-ahead-log",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Write-ahead log implementation: compaction, segment management, crash recovery, checksumming, and read-ahead optimization. TypeScript."
+  },
+  {
+    "name": "schema-registry",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 8,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Schema evolution management: forward/backward compatibility validation, Avro/JSON Schema/Protobuf support, and migration tooling. TypeScript."
+  },
+  {
+    "name": "partition-manager",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Consistent hashing with virtual nodes: partition rebalancing, hot-spot detection, ownership tracking, and split-brain handling. TypeScript."
+  },
+  {
+    "name": "consensus-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 8,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Raft consensus implementation: leader election, log replication, membership changes, snapshotting, and linearizable reads. TypeScript."
+  },
+  {
+    "name": "query-optimizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "SQL query plan analysis: cost estimation, index suggestions, join reordering, predicate pushdown, and execution plan visualization. TypeScript."
+  },
+  {
+    "name": "gossip-protocol",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Gossip-based membership and failure detection: protocol dissemination, protocol period tuning, suspicion mechanism, and protocol extensions. TypeScript."
+  },
+  {
+    "name": "batch-scheduler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Data batch processing scheduler: dependency resolution, resource-aware scheduling, SLA tracking, and failure recovery. TypeScript."
+  },
+  {
+    "name": "change-data-capture",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "CDC implementation: exactly-once semantics, schema evolution support, WAL parsing, outbox pattern, and consumer group management. TypeScript."
+  },
+  {
+    "name": "cert-manager",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "TLS certificate automation: ACME issuance, renewal scheduling, expiry monitoring, and multi-domain management. TypeScript."
+  },
+  {
+    "name": "data-generator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Realistic test data generation: referential integrity, custom distributions, locale-aware fakers, and schema-driven output. TypeScript."
+  },
+  {
+    "name": "sharding-proxy",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 10,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Transparent database sharding proxy: query routing, cross-shard joins, automatic rebalancing, and connection multiplexing. TypeScript."
+  },
+  {
+    "name": "zero-trust-proxy",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Zero-trust network proxy: policy-as-code, continuous verification, device posture checks, and microsegmentation enforcement. TypeScript."
+  },
+  {
+    "name": "encryption-at-rest",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Envelope encryption: KMS integration, key rotation policies, field-level encryption, and transparent data encryption. TypeScript."
+  },
+  {
+    "name": "jwt-toolkit",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "JWT lifecycle management: signing, key rotation, revocation lists, claim validation, and token introspection. TypeScript."
+  },
+  {
+    "name": "file-format-converter",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "High-performance format conversion: Parquet, Arrow, ORC, CSV, JSON with streaming, schema inference, and compression. TypeScript."
+  },
+  {
+    "name": "incremental-indexer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Real-time incremental index updates: change detection, zero-downtime reindexing, partial updates, and consistency verification. TypeScript."
+  },
+  {
+    "name": "experiment-tracker",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "ML experiment tracking: metric logging, hyperparameter comparison, artifact versioning, lineage graphs, and reproducibility guarantees. TypeScript."
+  },
+  {
+    "name": "access-control-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "ABAC/RBAC hybrid engine: policy evaluation, decision caching, hierarchical permissions, and audit decision logging. TypeScript."
+  },
+  {
+    "name": "hyperparameter-search",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Bayesian hyperparameter optimization: multi-fidelity scheduling, early stopping, Pareto frontier analysis, and distributed trials. TypeScript."
+  },
+  {
+    "name": "Projeto",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 6,
+    "created": "2026-03-25",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "honeypot-framework",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Configurable honeypots: intrusion detection, attacker behavior analysis, threat intelligence feeds, and alert correlation. TypeScript."
+  },
+  {
+    "name": "taco",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 3568,
+    "created": "2026-04-11",
+    "pushed": "2026-08-23",
+    "description": "site taco"
+  },
+  {
+    "name": "your-online-showcase",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 10442,
+    "created": "2026-06-08",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "oauth-server",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Full OAuth 2.1 and OIDC server: PKCE, DPoP, token exchange, dynamic client registration, and consent management. TypeScript."
+  },
+  {
+    "name": "vulnerability-scanner",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Dependency and container vulnerability scanning: SBOM generation, CVE matching, severity scoring, and remediation suggestions. TypeScript."
+  },
+  {
+    "name": "parent-child-retriever",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Hierarchical retrieval: child chunk matching with parent context injection, multi-level granularity, and window expansion. TypeScript."
+  },
+  {
+    "name": "threat-modeler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated STRIDE threat modeling: architecture diagram parsing, attack surface analysis, risk scoring, and mitigation suggestions. TypeScript."
+  },
+  {
+    "name": "data-reconciler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Cross-system data reconciliation: mismatch reporting, automated correction, drift tracking, and consistency scoring. TypeScript."
+  },
+  {
+    "name": "multimodal-rag",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "RAG for images, tables, and charts: visual understanding, table parsing, cross-modal retrieval, and unified response generation. TypeScript."
+  },
+  {
+    "name": "rag-benchmark-suite",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Standardized RAG evaluation: dataset management, configuration matrix, end-to-end metrics, ablation studies, and reproducible benchmarks. TypeScript."
+  },
+  {
+    "name": "model-serving",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Model serving framework: dynamic batching, GPU scheduling, auto-scaling, A/B routing, and shadow deployment. TypeScript."
+  },
+  {
+    "name": "model-explainer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 10,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Model interpretability toolkit: SHAP values, LIME explanations, attention-based attribution, counterfactual generation, and feature importance. TypeScript."
+  },
+  {
+    "name": "training-cluster",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Distributed training coordinator: data parallelism, gradient synchronization, fault tolerance, checkpointing, and resource allocation. TypeScript."
+  },
+  {
+    "name": "label-studio-sdk",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 10,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Programmatic labeling workflow: active learning selection, annotation quality scoring, inter-annotator agreement, and export pipelines. TypeScript."
+  },
+  {
+    "name": "source-freshness-tracker",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Document staleness detection: change monitoring, freshness scoring, re-indexing triggers, and version reconciliation. TypeScript."
+  },
+  {
+    "name": "conversational-retrieval",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-turn conversational retrieval: history compression, coreference resolution, context carryover, and follow-up query handling. TypeScript."
+  },
+  {
+    "name": "embedding-server",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "High-throughput embedding inference API with dynamic batching, LRU caching, model hot-swap, and OpenTelemetry instrumentation. TypeScript."
+  },
+  {
+    "name": "q1new",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 28348,
+    "created": "2026-06-26",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "model-monitor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Production model monitoring: data drift detection, performance degradation alerts, feature importance shifts, and automated retraining triggers. TypeScript."
+  },
+  {
+    "name": "data-versioning",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Dataset versioning system: diff computation, branch and merge operations, lineage tracking, and storage-efficient deduplication. TypeScript."
+  },
+  {
+    "name": "feature-store",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Online/offline feature store: point-in-time correctness, feature versioning, materialization pipelines, and serving layer with caching. TypeScript."
+  },
+  {
+    "name": "pipeline-orchestrator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "ML pipeline DAG orchestration: step caching, retry policies, conditional branching, artifact passing, and SLA tracking. TypeScript."
+  },
+  {
+    "name": "captaleads",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 59,
+    "created": "2026-06-26",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "radio",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 80,
+    "created": "2026-07-12",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "git-connect-hub",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 4159,
+    "created": "2026-06-28",
+    "pushed": "2026-08-23",
+    "description": "Developer networking platform connecting GitHub profiles · TypeScript"
+  },
+  {
+    "name": "ferreiradesentupidora",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 25179,
+    "created": "2026-06-26",
+    "pushed": "2026-08-23",
+    "description": "Commercial service booking interface and lead capture system for municipal contractors"
+  },
+  {
+    "name": "sitealessandro",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 333,
+    "created": "2026-04-11",
+    "pushed": "2026-08-23",
+    "description": "site alessandro"
+  },
+  {
+    "name": "rlhf-pipeline",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Reinforcement Learning from Human Feedback: reward model training, PPO optimization loop, KL-divergence constraints, and preference dataset management. TypeScript."
+  },
+  {
+    "name": "q1-landing-imoveis",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 21,
+    "created": "2026-08-13",
+    "pushed": "2026-08-23",
+    "description": "Landing pages para venda de imóveis em São José/SC — Google Ads campaigns. Integrado com q1-agent-stack."
+  },
+  {
+    "name": "synthetic-data-gen",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Structured synthetic data generation with schema validation, distribution matching, referential integrity, and privacy guarantees. TypeScript."
+  },
+  {
+    "name": "q1-sdr-agent",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 62,
+    "created": "2026-08-11",
+    "pushed": "2026-08-23",
+    "description": "AI SDR/BDR SaaS: Autonomous inbound + outbound sales agent. Anti-hallucination first. Built with Next.js, n8n, Gemini, Supabase, Vercel. Powered by Q1 Agent Stack."
+  },
+  {
+    "name": "bruxo-da-luz-",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 103,
+    "created": "2026-06-08",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "floripaprime",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 1773,
+    "created": "2026-06-26",
+    "pushed": "2026-08-23",
+    "description": "Regional real estate & concierge web showcase optimized for mobile performance"
+  },
+  {
+    "name": "batch-inference",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Offline batch inference engine: checkpoint resume, cost optimization, adaptive batching, progress tracking, and result validation. TypeScript."
+  },
+  {
+    "name": "vector-db-bench",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Vector database benchmarking suite: latency, recall@k, throughput comparison across Qdrant, Weaviate, Pinecone, Milvus, and pgvector. TypeScript."
+  },
+  {
+    "name": "model-router",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Intelligent LLM model selection: task complexity scoring, cost optimization, latency constraints, and automatic fallback routing. TypeScript."
+  },
+  {
+    "name": "q1-imoveis-sj",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 68146,
+    "created": "2026-08-13",
+    "pushed": "2026-08-23",
+    "description": "Landing pages imóveis São José/SC - Casa R$990k + Apartamento R$370k. Next.js + Tailwind. Deploy Vercel."
+  },
+  {
+    "name": "llm-quantizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Post-training quantization toolkit: GPTQ, AWQ, GGUF export, perplexity benchmarking, and calibration dataset management. TypeScript."
+  },
+  {
+    "name": "reflection-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Self-reflection loop for AI agents: output critique, error detection, self-correction, confidence calibration, and iterative refinement. TypeScript."
+  },
+  {
+    "name": "agent-debugger",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Step-through debugger for AI agent reasoning chains: breakpoints, state inspection, decision replay, and counterfactual analysis. TypeScript."
+  },
+  {
+    "name": "multimodal-router",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-modal input routing: text, image, audio, and video dispatch to specialized models with format detection and preprocessing. TypeScript."
+  },
+  {
+    "name": "distillation-kit",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Knowledge distillation pipeline: teacher-student training, temperature scaling, intermediate layer matching, and quality benchmarking. TypeScript."
+  },
+  {
+    "name": "llm-cost-calculator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Real-time LLM cost tracking: per-request attribution, budget alerts, provider price comparison, forecasting, and usage dashboards. TypeScript."
+  },
+  {
+    "name": "attention-visualizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Attention pattern extraction and interactive visualization for transformer models: head-level analysis, token attribution, and layer comparison. TypeScript."
+  },
+  {
+    "name": "model-registry",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "ML model versioning registry: A/B deployment tracking, rollback management, metadata storage, and promotion workflows. TypeScript."
+  },
+  {
+    "name": "plan-executor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Hierarchical task decomposition and execution engine: dependency resolution, parallel execution, rollback on failure, and progress reporting. TypeScript."
+  },
+  {
+    "name": "context-window-optimizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Token budget management for LLMs: priority-based truncation, context compression, sliding window strategies, and cost-aware allocation. TypeScript."
+  },
+  {
+    "name": "tokenizer-arena",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Comparative tokenizer analysis: BPE, WordPiece, Unigram. Custom vocabulary training, compression benchmarks, and multilingual evaluation. TypeScript."
+  },
+  {
+    "name": "tool-registry",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Dynamic tool registration and discovery for AI agents: capability matching, schema validation, version management, and health monitoring. TypeScript."
+  },
+  {
+    "name": "fine-tune-lab",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "LoRA and QLoRA fine-tuning pipeline with experiment tracking, checkpoint management, dataset preprocessing, and evaluation harness. TypeScript."
+  },
+  {
+    "name": "token-streaming-sdk",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Server-sent events streaming SDK for LLM token delivery: backpressure control, reconnection, buffering, and client-side parsing. TypeScript."
+  },
+  {
+    "name": "prompt-compiler",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Prompt template compilation with type-safe variable injection, conditional blocks, partial rendering, and version diffing. TypeScript."
+  },
+  {
+    "name": "document-parser",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-format document parsing: PDF, DOCX, HTML, Markdown with layout preservation, table extraction, and metadata enrichment. TypeScript."
+  },
+  {
+    "name": "agent-sandbox",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Secure agent execution environment: filesystem isolation, network policies, resource quotas, syscall filtering, and audit logging. TypeScript."
+  },
+  {
+    "name": "skill-composer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Composable agent skill modules: dependency injection, skill chaining, capability composition, and runtime skill loading. TypeScript."
+  },
+  {
+    "name": "logprobs-analyzer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Log probability analysis for LLMs: confidence scoring, calibration curves, uncertainty quantification, and token-level diagnostics. TypeScript."
+  },
+  {
+    "name": "decision-tree-agent",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Deterministic decision tree agent with LLM fallback: rule-based fast path, confidence thresholds, and hybrid execution. TypeScript."
+  },
+  {
+    "name": "agent-telemetry",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Full observability for AI agent runs: execution traces, token costs, decision trees, latency breakdown, and performance dashboards. TypeScript."
+  },
+  {
+    "name": "tool-synthesizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automatic tool generation from API specifications: OpenAPI to callable tools, parameter mapping, and response schema inference. TypeScript."
+  },
+  {
+    "name": "citation-extractor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Source attribution engine: citation generation from retrieved documents, span extraction, confidence scoring, and provenance tracking. TypeScript."
+  },
+  {
+    "name": "swarm-coordinator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-agent swarm coordination: consensus protocols, task allocation, conflict resolution, load balancing, and emergent behavior monitoring. TypeScript."
+  },
+  {
+    "name": "agent-handoff",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Inter-agent handoff protocol: context preservation, capability negotiation, state serialization, and graceful delegation. TypeScript."
+  },
+  {
+    "name": "agent-memory-index",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Hybrid memory indexing for AI agents: vector similarity, graph traversal, keyword search, and unified retrieval with relevance fusion. TypeScript."
+  },
+  {
+    "name": "conversation-state-machine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Finite state machine for multi-turn dialogue management: state transitions, guard conditions, context persistence, and recovery. TypeScript."
+  },
+  {
+    "name": "agent-evaluator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Agent performance scoring framework: task completion rate, efficiency metrics, safety violations, cost per task, and comparative analysis. TypeScript."
+  },
+  {
+    "name": "task-decomposer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated task decomposition: natural language to dependency DAG, subtask generation, complexity estimation, and execution ordering. TypeScript."
+  },
+  {
+    "name": "agent-persona-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Dynamic persona switching for AI agents: context-aware behavior adaptation, tone control, domain specialization, and consistency enforcement. TypeScript."
+  },
+  {
+    "name": "agent-marketplace",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Agent capability marketplace: versioned skill packages, dependency resolution, compatibility checking, and usage analytics. TypeScript."
+  },
+  {
+    "name": "agent-rate-controller",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Token and API rate management for multi-agent systems: per-agent budgets, shared pools, priority queuing, and throttle policies. TypeScript."
+  },
+  {
+    "name": "knowledge-graph-builder",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated knowledge graph construction from unstructured text: entity extraction, relation classification, graph merging, and ontology alignment. TypeScript."
+  },
+  {
+    "name": "doc-deduplicator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Near-duplicate document detection: MinHash, SimHash, cosine similarity, exact dedup, and cluster-based consolidation. TypeScript."
+  },
+  {
+    "name": "multi-index-router",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Query routing across multiple knowledge bases: intent classification, index selection, result merging, and relevance-weighted fusion. TypeScript."
+  },
+  {
+    "name": "hallucination-detector",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Factual grounding verification: claim extraction, source cross-referencing, entailment scoring, and hallucination classification. TypeScript."
+  },
+  {
+    "name": "chunk-optimizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Adaptive document chunking: semantic boundaries, recursive splitting, sliding window, overlap tuning, and quality scoring. TypeScript."
+  },
+  {
+    "name": "agent-replay",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Agent execution replay engine: time-travel debugging, counterfactual analysis, decision divergence detection, and regression testing. TypeScript."
+  },
+  {
+    "name": "metadata-enricher",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated metadata extraction: entity tagging, topic classification, language detection, sentiment scoring, and taxonomy mapping. TypeScript."
+  },
+  {
+    "name": "retrieval-evaluator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Retrieval quality metrics: MRR, NDCG, recall@k, precision@k benchmarking with dataset management and statistical significance testing. TypeScript."
+  },
+  {
+    "name": "query-rewriter",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Query expansion and rewriting: decomposition, HyDE generation, synonym injection, and multi-query strategies for improved retrieval. TypeScript."
+  },
+  {
+    "name": "index-optimizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Vector index tuning: HNSW parameter optimization, quantization selection, sharding strategies, and recall-latency tradeoff analysis. TypeScript."
+  },
+  {
+    "name": "graph-rag",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Graph-enhanced RAG: entity relationships for contextual retrieval, subgraph extraction, path-based reasoning, and community detection. TypeScript."
+  },
+  {
+    "name": "reranker-server",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Cross-encoder reranking microservice: model ensemble, score normalization, batch processing, and latency-optimized inference. TypeScript."
+  },
+  {
+    "name": "hybrid-search",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Dense + sparse + keyword hybrid retrieval: reciprocal rank fusion, weight tuning, query-adaptive strategy selection. TypeScript."
+  },
+  {
+    "name": "audit-chain",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Immutable audit log: cryptographic hash chain verification, tamper detection, event sourcing, and compliance reporting. TypeScript."
+  },
+  {
+    "name": "cache-invalidator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 8,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Distributed cache coherence: tag-based invalidation, event-driven purging, TTL management, and multi-layer cache coordination. TypeScript."
+  },
+  {
+    "name": "data-lakehouse",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Lakehouse abstraction layer: Iceberg and Delta format management, time travel, schema evolution, and partition optimization. TypeScript."
+  },
+  {
+    "name": "stream-processor",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Real-time event stream processing: backpressure management, windowed aggregations, watermarks, late event handling, and exactly-once semantics. TypeScript."
+  },
+  {
+    "name": "input-sanitizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-layer input sanitization: XSS prevention, SQL injection blocking, path traversal detection, and content security policies. TypeScript."
+  },
+  {
+    "name": "rate-limiter-pro",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 9,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Multi-algorithm rate limiting: token bucket, sliding window log, leaky bucket, adaptive throttling, and distributed coordination. TypeScript."
+  },
+  {
+    "name": "data-anonymizer",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Privacy-preserving data transformation: k-anonymity, l-diversity, differential privacy, PII masking, and compliance validation. TypeScript."
+  },
+  {
+    "name": "saga-orchestrator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Distributed saga pattern: orchestration and choreography modes, compensation logic, timeout handling, and partial failure recovery. TypeScript."
+  },
+  {
+    "name": "policy-engine",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "OPA-compatible policy engine: Rego evaluation, decision logging, policy bundling, and real-time policy updates. TypeScript."
+  },
+  {
+    "name": "secret-rotation",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Automated secret rotation: zero-downtime swaps, provider adapters (AWS, GCP, Vault), notification hooks, and compliance logging. TypeScript."
+  },
+  {
+    "name": "stream-joiner",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Real-time stream join: temporal windows, late arrival handling, watermark-based triggering, and exactly-once join semantics. TypeScript."
+  },
+  {
+    "name": "infra-modules",
+    "tier": "scaffold_library",
+    "recommendation": "REVIEW_FOR_DELETION",
+    "size_kb": 34,
+    "created": "2026-08-11",
+    "pushed": "2026-09-01",
+    "description": "Internal infrastructure modules"
+  },
+  {
+    "name": "data-sampling",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Statistical sampling strategies: stratified, reservoir, systematic, weighted sampling for large datasets with bias analysis. TypeScript."
+  },
+  {
+    "name": "jornada-interior",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 139,
+    "created": "2026-06-09",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "schema-migrator",
+    "tier": "MICRO_SCAFFOLD",
+    "recommendation": "CANDIDATE_FOR_DELETION",
+    "size_kb": 11,
+    "created": "2026-08-16",
+    "pushed": "2026-08-23",
+    "description": "Zero-downtime schema migration: expand-contract pattern, rollback safety, state verification, and migration DAG resolution. TypeScript."
+  },
+  {
+    "name": "q1b2b",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 1473,
+    "created": "2026-06-26",
+    "pushed": "2026-09-01",
+    "description": "Global B2B intelligence and lead enrichment platform with PostgreSQL RDS · Node.js & React"
+  },
+  {
+    "name": "vagas-radar",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 5666,
+    "created": "2026-07-17",
+    "pushed": "2026-09-01",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "q1-digital",
+    "tier": "CORE_PROTECTED",
+    "recommendation": "KEEP_SAFE",
+    "size_kb": 1749,
+    "created": "2026-06-28",
+    "pushed": "2026-09-01",
+    "description": "Digital agency landing page with modern UI · TypeScript, Next.js"
+  },
+  {
+    "name": "instaantigravity",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 44,
+    "created": "2026-08-19",
+    "pushed": "2026-08-23",
+    "description": "State-of-the-art Instagram Automation & Growth Suite for Google Antigravity 2.0"
+  },
+  {
+    "name": "botz",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 233,
+    "created": "2026-06-26",
+    "pushed": "2026-08-23",
+    "description": "bot automation"
+  },
+  {
+    "name": "q1ads",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 412,
+    "created": "2026-07-12",
+    "pushed": "2026-08-23",
+    "description": "(sem descrição)"
+  },
+  {
+    "name": "reservas",
+    "tier": "CLIENT_OR_PERSONAL",
+    "recommendation": "KEEP_OR_CONFIRM",
+    "size_kb": 256,
+    "created": "2026-07-08",
+    "pushed": "2026-08-23",
+    "description": "Reservation management system with real-time availability · TypeScript"
+  }
+]
