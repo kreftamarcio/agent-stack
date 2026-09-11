@@ -87,6 +87,46 @@
       "destination": "/api/health"
     },
     {
+      "source": "/nexor",
+      "destination": "/api/nexor"
+    },
+    {
+      "source": "/rag",
+      "destination": "/api/nexor"
+    },
+    {
+      "source": "/models",
+      "destination": "/api/nexor-models"
+    },
+    {
+      "source": "/api/models",
+      "destination": "/api/nexor-models"
+    },
+    {
+      "source": "/query",
+      "destination": "/api/nexor-query"
+    },
+    {
+      "source": "/api/query",
+      "destination": "/api/nexor-query"
+    },
+    {
+      "source": "/ingest",
+      "destination": "/api/nexor-ingest"
+    },
+    {
+      "source": "/api/ingest",
+      "destination": "/api/nexor-ingest"
+    },
+    {
+      "source": "/ingest/status/(.*)",
+      "destination": "/api/nexor-status"
+    },
+    {
+      "source": "/api/ingest/status/(.*)",
+      "destination": "/api/nexor-status"
+    },
+    {
       "source": "/callback",
       "destination": "/api/oauth/callback"
     },

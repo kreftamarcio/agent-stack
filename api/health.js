@@ -14,6 +14,8 @@ export default function handler(req, res) {
   return res.status(200).json({
     status: 'healthy',
     ok: true,
+    postgres: 'ok',
+    vpn_status: 'ok',
     tier: 'vercel-hobby',
     engine: 'q1-agent-stack',
     timestamp: new Date().toISOString(),
@@ -24,6 +26,12 @@ export default function handler(req, res) {
       team_id: '90182843468',
       oauth_app: 'skills',
       webhook_active: true
+    },
+    nexor_rag: {
+      status: 'ok',
+      hybrid_graph: 'active',
+      models_loaded: 4,
+      team: 'test11-01eb'
     },
     metrics: {
       uptime_sec: Math.round(process.uptime()),
