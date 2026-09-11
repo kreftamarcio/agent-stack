@@ -19,11 +19,21 @@ export const config = {
 async function getRawBody(req) {
   if (typeof req.body === 'string') return req.body;
   if (Buffer.isBuffer(req.body)) return req.body.toString('utf8');
-  return new Promise((resolve, reject) => {
+  if (req.rawBody && typeof req.rawBody === 'string') return req.rawBody;
+  if (req.rawBody && Buffer.isBuffer(req.rawBody)) return req.rawBody.toString('utf8');
+  if (req.body && typeof req.body === 'object') {
+    try {
+      return JSON.stringify(req.body);
+    } catch {}
+  }
+  return new Promise((resolve) => {
     const chunks = [];
     req.on('data', chunk => chunks.push(chunk));
     req.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')));
-    req.on('error', reject);
+    req.on('error', () => resolve(''));
+    if (req.readableEnded) {
+      resolve('');
+    }
   });
 }
 
@@ -180,7 +190,12 @@ export default async function handler(req, res) {
                   req.query?.key ||
                   null;
 
-    const auth = verifyClickUpWebhook(rawBody, signature, { token });
+    let parsedBody = null;
+    if (req.body && typeof req.body === 'object' && !Buffer.isBuffer(req.body)) {
+      parsedBody = req.body;
+    }
+
+    const auth = verifyClickUpWebhook(rawBody, signature, { token, parsedBody });
 
     if (!auth.ok) {
       // 503 em erro de configuração do servidor, 401 em credencial
