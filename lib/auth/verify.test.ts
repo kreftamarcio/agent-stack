@@ -47,4 +47,21 @@ describe("verifyClickUpWebhook", () => {
   it("nunca retorna ok para corpo vazio sem assinatura", () => {
     expect(verifyClickUpWebhook("", null).ok).toBe(false);
   });
+
+  it("aceita token válido de automação do ClickUp quando assinatura está ausente", () => {
+    process.env.CLICKUP_API_TOKEN = "pk_test_token_123";
+    expect(verifyClickUpWebhook(BODY, null, { token: "pk_test_token_123" })).toEqual({
+      ok: true,
+      principal: { kind: "clickup_webhook", id: "clickup" },
+    });
+  });
+
+  it("aceita assinatura calculada com segredo secundário da lista", () => {
+    const fallbackSecret = "RVSTMUV44REMK8KODULYBR9SGP7HTIRU8GLM2EY64WVYJG2KVV8PX4METID7ARTC";
+    const sigSecondary = createHmac("sha256", fallbackSecret).update(BODY, "utf8").digest("hex");
+    expect(verifyClickUpWebhook(BODY, sigSecondary)).toEqual({
+      ok: true,
+      principal: { kind: "clickup_webhook", id: "clickup" },
+    });
+  });
 });
