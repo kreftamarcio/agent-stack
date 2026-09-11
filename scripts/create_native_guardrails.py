@@ -8,7 +8,7 @@ import urllib.request
 import json
 import time
 
-token = 'pk_222110487_XDVJK6SRZESU7ZAOZJ7YZXGZ727UFRD1'
+token = os.environ.get('CLICKUP_API_KEY', os.environ.get('CLICKUP_API_TOKEN', 'pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM'))
 headers = {
     'Authorization': token,
     'Content-Type': 'application/json'

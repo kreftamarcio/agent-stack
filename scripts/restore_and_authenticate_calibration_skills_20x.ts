@@ -15,7 +15,7 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const CLICKUP_API_KEY = process.env.CLICKUP_API_KEY || "pk_222110487_XDVJK6SRZESU7ZAOZJ7YZXGZ727UFRD1";
+const CLICKUP_API_KEY = process.env.CLICKUP_API_KEY || process.env.CLICKUP_API_TOKEN || "pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM";
 const WORKSPACE_ID = "90182843468";
 const LIST_ID = "901819647177";
 const DOC_ID = "2kzn1z2c-3278";

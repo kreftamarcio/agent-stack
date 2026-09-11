@@ -1,7 +1,7 @@
 import urllib from "node:https";
 import assert from "node:assert/strict";
 
-const CLICKUP_TOKEN = "pk_222110487_XDVJK6SRZESU7ZAOZJ7YZXGZ727UFRD1";
+const CLICKUP_TOKEN = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || "pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM";
 const WORKSPACE_ID = "90182843468";
 const SPACE_ID = "1101030000000328";
 const LIST_ID = "1101030000000390";
