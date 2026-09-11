@@ -1,0 +1,33 @@
+---
+name: "finishing-a-development-branch"
+description: "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup"
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 14.21
+rank: 5921
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/finishing-a-development-branch/SKILL.md"
+---
+
+# finishing-a-development-branch
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/finishing-a-development-branch/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5921 | **Score:** 14.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (5466 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/finishing-a-development-branch/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/finishing-a-development-branch/SKILL.md)

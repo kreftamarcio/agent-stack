@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:stitch-react-components",
+  "name": "stitch::react-components",
+  "slug": "stitch-react-components",
+  "full_slug": "global_registry__stitch-react-components",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.65,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0402_0809bca47f4d_stitch_react-components/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0402_0809bca47f4d_stitch_react-components/SKILL.md",
+  "size_bytes": 8770,
+  "word_count": 1252,
+  "has_frontmatter": true,
+  "tags": []
+}

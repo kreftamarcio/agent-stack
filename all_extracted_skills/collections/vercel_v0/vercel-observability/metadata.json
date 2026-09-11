@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-observability",
+  "name": "vercel-observability",
+  "slug": "vercel-observability",
+  "full_slug": "vercel_v0__vercel-observability",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "Vercel observability for Web Analytics, Speed Insights, logs, tracing, alerts, and observability tooling. Use when monitoring performance or debugging production behavior on Vercel.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/bobmatnyc_claude-mpm-skills__vercel-observability/SKILL.md",
+  "relative_path": "vercel_v0_skills/bobmatnyc_claude-mpm-skills__vercel-observability/SKILL.md",
+  "size_bytes": 2473,
+  "word_count": 283,
+  "has_frontmatter": true,
+  "tags": []
+}

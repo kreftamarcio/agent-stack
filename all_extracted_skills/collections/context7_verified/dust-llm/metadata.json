@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:dust-llm",
+  "name": "dust-llm",
+  "slug": "dust-llm",
+  "full_slug": "context7_verified__dust-llm",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.4,
+  "description": "Step-by-step guide for adding support for a new LLM in Dust. Use when adding a new model, or updating a previous one.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/dust-tt_dust__dust-llm/SKILL.md",
+  "relative_path": "context7_skills/dust-tt_dust__dust-llm/SKILL.md",
+  "size_bytes": 801,
+  "word_count": 116,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:render-automation",
+  "name": "render-automation",
+  "slug": "render-automation",
+  "full_slug": "global_registry__render-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6719_ed4038b7026d_render-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6719_ed4038b7026d_render-automation/SKILL.md",
+  "size_bytes": 1510,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

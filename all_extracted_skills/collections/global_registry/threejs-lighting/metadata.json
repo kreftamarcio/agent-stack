@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-lighting",
+  "name": "threejs-lighting",
+  "slug": "threejs-lighting",
+  "full_slug": "global_registry__threejs-lighting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7060_d41d6d4b7b56_threejs-lighting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7060_d41d6d4b7b56_threejs-lighting/SKILL.md",
+  "size_bytes": 1546,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

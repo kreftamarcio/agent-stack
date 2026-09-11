@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:codex-worker",
+  "name": "codex-worker",
+  "slug": "codex-worker",
+  "full_slug": "top500_curated__codex-worker",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.31,
+  "description": "Spawn and manage multiple Codex CLI agents via tmux to work on tasks in parallel. Use whenever a task can be decomposed into independent subtasks (e.g. batch triage, parallel fixes, multi-file refactors). When codex and ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/298_codex-worker/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/298_codex-worker/SKILL.md",
+  "size_bytes": 5016,
+  "word_count": 683,
+  "has_frontmatter": true,
+  "tags": []
+}

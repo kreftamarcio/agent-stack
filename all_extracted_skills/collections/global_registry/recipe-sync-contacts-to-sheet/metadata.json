@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-sync-contacts-to-sheet",
+  "name": "recipe-sync-contacts-to-sheet",
+  "slug": "recipe-sync-contacts-to-sheet",
+  "full_slug": "global_registry__recipe-sync-contacts-to-sheet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.78,
+  "description": "Export Google Contacts directory to a Google Sheets spreadsheet.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1296_4953ffc53626_recipe-sync-contacts-to-sheet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1296_4953ffc53626_recipe-sync-contacts-to-sheet/SKILL.md",
+  "size_bytes": 994,
+  "word_count": 108,
+  "has_frontmatter": true,
+  "tags": []
+}

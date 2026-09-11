@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:microsoft-skill-creator",
+  "name": "microsoft-skill-creator",
+  "slug": "microsoft-skill-creator",
+  "full_slug": "global_registry__microsoft-skill-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Create agent skills for Microsoft technologies using Learn MCP tools. Use when users want to create a skill that teaches agents about any Microsoft technology, library, framework, or service (Azure, .NET, M365, VS Code, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0587_aa2d03caae4f_microsoft-skill-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0587_aa2d03caae4f_microsoft-skill-creator/SKILL.md",
+  "size_bytes": 8531,
+  "word_count": 1104,
+  "has_frontmatter": true,
+  "tags": []
+}

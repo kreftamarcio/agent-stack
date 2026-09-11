@@ -1,0 +1,13 @@
+--- S0 v0.1
++++ S0 v0.2
+@@ -1 +1 @@
+-# Q1 Núcleo — uso diário no ClickUp Brain (v0.1)
++# Q1 Núcleo — uso diário no ClickUp Brain (v0.2)
+@@ -10 +10 @@
+-   Dúvida factual → abra a fonte. Mudança técnica → verificação. Tarefa complexa → plano curto antes de executar.
++   Dúvida factual → abra a fonte. Mudança técnica → verificação. Tarefa complexa → liste as ambiguidades e pergunte antes de desenhar a solução; apresente a abordagem e aguarde aprovação antes de implementar (não pule este gate).
+@@ -23,0 +24 @@
++   Ao encerrar tarefa longa: reflexão de 3 linhas — o que faltou (comando, padrão, armadilha) — e proponha a adição como diff para aprovação.
+@@ -40 +41 @@
+-Base: prompt operacional Q1 (usuário) + `anti-hallucination-clickup-brain` (Q1) + Anthropic (reduce-hallucinations: permitir "não sei", citação antes da resposta, retração sem suporte; building-effective-agents: solução mais simples, ground truth por passo, parada explícita; context-engineering: checkpoint fora da janela) + `verification-before-completion` de obra/superpowers (MIT © 2025 Jesse Vincent, commit b36e082: verificação fresca antes de afirmar conclusão). Alterações: removidos formato fixo de 4 seções, CLI e invariantes de runtime.
++Base: prompt operacional Q1 (usuário) + `anti-hallucination-clickup-brain` (Q1) + Anthropic (reduce-hallucinations: permitir "não sei", citação antes da resposta, retração sem suporte; building-effective-agents: solução mais simples, ground truth por passo, parada explícita; context-engineering: checkpoint fora da janela) + `verification-before-completion` de obra/superpowers (MIT © 2025 Jesse Vincent, commit b36e082: verificação fresca antes de afirmar conclusão). v0.2: + `feature-dev` e `revise-claude-md` de anthropics/claude-plugins-official (Apache-2.0 © Anthropic, commit 85cce038: gate de perguntas e aprovação antes de implementar; reflexão pós-sessão com diff proposto). Alterações: removidos formato fixo de 4 seções, CLI e invariantes de runtime.

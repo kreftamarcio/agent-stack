@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:protocol-reverse",
+  "name": "protocol-reverse",
+  "slug": "protocol-reverse",
+  "full_slug": "global_registry__protocol-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.8,
+  "description": "Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, and PCAP-driven protocol recovery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4615_d8388bb3fa59_protocol-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4615_d8388bb3fa59_protocol-reverse/SKILL.md",
+  "size_bytes": 1505,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

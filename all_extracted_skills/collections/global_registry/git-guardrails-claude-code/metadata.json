@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-guardrails-claude-code",
+  "name": "git-guardrails-claude-code",
+  "slug": "git-guardrails-claude-code",
+  "full_slug": "global_registry__git-guardrails-claude-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 81.46,
+  "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git pus",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0114_b8cb2c33ce50_git-guardrails-claude-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0114_b8cb2c33ce50_git-guardrails-claude-code/SKILL.md",
+  "size_bytes": 2313,
+  "word_count": 302,
+  "has_frontmatter": true,
+  "tags": []
+}

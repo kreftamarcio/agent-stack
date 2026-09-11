@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apify-lead-generation",
+  "name": "apify-lead-generation",
+  "slug": "apify-lead-generation",
+  "full_slug": "global_registry__apify-lead-generation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Scrape leads from multiple platforms using Apify Actors.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1546_76468519f1d6_apify-lead-generation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1546_76468519f1d6_apify-lead-generation/SKILL.md",
+  "size_bytes": 1253,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

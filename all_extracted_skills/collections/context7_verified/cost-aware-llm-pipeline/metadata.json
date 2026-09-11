@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:cost-aware-llm-pipeline",
+  "name": "cost-aware-llm-pipeline",
+  "slug": "cost-aware-llm-pipeline",
+  "full_slug": "context7_verified__cost-aware-llm-pipeline",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "LLM APIの使用量のコスト最適化パターン — タスクの複雑さによるモデルルーティング、予算追跡、リトライロジック、プロンプトキャッシング。",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/affaan-m_everything-claude-code__cost-aware-llm-pipeline/SKILL.md",
+  "relative_path": "context7_skills/affaan-m_everything-claude-code__cost-aware-llm-pipeline/SKILL.md",
+  "size_bytes": 7147,
+  "word_count": 439,
+  "has_frontmatter": true,
+  "tags": []
+}

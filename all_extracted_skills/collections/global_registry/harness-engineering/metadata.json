@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:harness-engineering",
+  "name": "harness-engineering",
+  "slug": "harness-engineering",
+  "full_slug": "global_registry__harness-engineering",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Adopt repository-level harness engineering for coding agents. Use when a user wants to prevent repeated AI coding-agent mistakes by turning failures into durable instructions, drift checks, regression tests, failure memo",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0818_19aea48f363b_harness-engineering/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0818_19aea48f363b_harness-engineering/SKILL.md",
+  "size_bytes": 7884,
+  "word_count": 1183,
+  "has_frontmatter": true,
+  "tags": []
+}

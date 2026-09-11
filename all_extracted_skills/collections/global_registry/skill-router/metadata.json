@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-router",
+  "name": "skill-router",
+  "slug": "skill-router",
+  "full_slug": "global_registry__skill-router",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installed library for their goal.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6901_d2377e06dd45_skill-router/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6901_d2377e06dd45_skill-router/SKILL.md",
+  "size_bytes": 1598,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

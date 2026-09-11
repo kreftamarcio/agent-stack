@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-explain-app",
+  "name": "convex-explain-app",
+  "slug": "convex-explain-app",
+  "full_slug": "global_registry__convex-explain-app",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.25,
+  "description": "Explain an existing Convex app — data model + relationships, public vs internal functions, auth/ownership model, components, a request→data flow — read from the schema and function surface. Read-only.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2041_c674b35e34f2_convex-explain-app/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2041_c674b35e34f2_convex-explain-app/SKILL.md",
+  "size_bytes": 4174,
+  "word_count": 624,
+  "has_frontmatter": true,
+  "tags": []
+}

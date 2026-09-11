@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-qa",
+  "name": "firecrawl-qa",
+  "slug": "firecrawl-qa",
+  "full_slug": "global_registry__firecrawl-qa",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.76,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3220_5691a7d3329a_firecrawl-qa/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3220_5691a7d3329a_firecrawl-qa/SKILL.md",
+  "size_bytes": 2346,
+  "word_count": 323,
+  "has_frontmatter": true,
+  "tags": []
+}

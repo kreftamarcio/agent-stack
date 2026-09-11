@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dependency-management-deps-audit",
+  "name": "dependency-management-deps-audit",
+  "slug": "dependency-management-deps-audit",
+  "full_slug": "global_registry__dependency-management-deps-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 12.33,
+  "description": "You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, licensing issues, outdated packages, and",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8100_4892951aeae5_dependency-management-deps-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8100_4892951aeae5_dependency-management-deps-audit/SKILL.md",
+  "size_bytes": 1847,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

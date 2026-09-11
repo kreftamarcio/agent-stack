@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:temporal-python-pro",
+  "name": "temporal-python-pro",
+  "slug": "temporal-python-pro",
+  "full_slug": "global_registry__temporal-python-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers async/await, testing strategies, and production deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7037_a15fad104ca7_temporal-python-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7037_a15fad104ca7_temporal-python-pro/SKILL.md",
+  "size_bytes": 1637,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

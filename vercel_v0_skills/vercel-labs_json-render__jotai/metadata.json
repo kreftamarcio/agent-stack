@@ -1,0 +1,15 @@
+{
+  "name": "jotai",
+  "description": "Jotai adapter for json-render's StateStore interface. Use when integrating json-render with Jotai for state management via @json-render/jotai.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/jotai/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 78,
+  "installCount": 7,
+  "relevance": 105.90398406982422,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

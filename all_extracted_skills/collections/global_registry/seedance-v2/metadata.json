@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seedance-v2",
+  "name": "seedance-v2",
+  "slug": "seedance-v2",
+  "full_slug": "global_registry__seedance-v2",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 34.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3770_815a8e3ddc03_seedance-v2/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3770_815a8e3ddc03_seedance-v2/SKILL.md",
+  "size_bytes": 9044,
+  "word_count": 1289,
+  "has_frontmatter": true,
+  "tags": []
+}

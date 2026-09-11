@@ -1,0 +1,16 @@
+{
+  "name": "workflow",
+  "description": "Creates durable, resumable workflows using Vercel's Workflow DevKit. Use when building workflows that need to survive restarts, pause for external events, retry on failure, or coordinate multi-step operations over time. Triggers on mentions of \"workflow\", \"durable functions\", \"resumable\", \"workflow devkit\", or step-based orchestration.",
+  "url": "https://raw.githubusercontent.com/pedronauck/skills/refs/heads/main/skills/workflow/SKILL.md",
+  "project": "/pedronauck/skills",
+  "verified": true,
+  "versionCommitSha": "80584d4",
+  "benchmarkScore": 95,
+  "relevance": 53.76549530029297,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "workflow"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1269
+}

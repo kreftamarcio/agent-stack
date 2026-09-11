@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:create-prompt",
+  "name": "create-prompt",
+  "slug": "create-prompt",
+  "full_slug": "context7_verified__create-prompt",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.9,
+  "description": "Create a reusable prompt file (.prompt.md) for a common task.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/microsoft_vscode__create-prompt/SKILL.md",
+  "relative_path": "context7_skills/microsoft_vscode__create-prompt/SKILL.md",
+  "size_bytes": 715,
+  "word_count": 92,
+  "has_frontmatter": true,
+  "tags": []
+}

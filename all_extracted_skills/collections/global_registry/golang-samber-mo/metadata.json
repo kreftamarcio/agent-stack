@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-samber-mo",
+  "name": "golang-samber-mo",
+  "slug": "golang-samber-mo",
+  "full_slug": "global_registry__golang-samber-mo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Monadic types for Golang using samber/mo — Option, Result, Either, Future, IO, Task, and State types for type-safe nullable values, error handling, and functional composition with pipeline sub-packages. Apply when using ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1078_0eba007361ef_golang-samber-mo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1078_0eba007361ef_golang-samber-mo/SKILL.md",
+  "size_bytes": 11739,
+  "word_count": 1498,
+  "has_frontmatter": true,
+  "tags": []
+}

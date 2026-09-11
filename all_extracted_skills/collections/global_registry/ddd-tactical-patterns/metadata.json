@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ddd-tactical-patterns",
+  "name": "ddd-tactical-patterns",
+  "slug": "ddd-tactical-patterns",
+  "full_slug": "global_registry__ddd-tactical-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.09,
+  "description": "Apply DDD tactical patterns in code using entities, value objects, aggregates, repositories, and domain events with explicit invariants.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4814_77382bf10285_ddd-tactical-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4814_77382bf10285_ddd-tactical-patterns/SKILL.md",
+  "size_bytes": 1528,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

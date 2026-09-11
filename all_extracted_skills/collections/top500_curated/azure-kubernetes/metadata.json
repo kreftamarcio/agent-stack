@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:azure-kubernetes",
+  "name": "azure-kubernetes",
+  "slug": "azure-kubernetes",
+  "full_slug": "top500_curated__azure-kubernetes",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.4,
+  "description": "Plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters. Covers Day-0 checklist, SKU selection (Automatic vs Standard), networking options (private API server, Azure CNI Overlay, egress confi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/453_azure-kubernetes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/453_azure-kubernetes/SKILL.md",
+  "size_bytes": 10896,
+  "word_count": 1528,
+  "has_frontmatter": true,
+  "tags": []
+}

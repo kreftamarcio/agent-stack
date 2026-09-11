@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:similarity-search-patterns",
+  "name": "similarity-search-patterns",
+  "slug": "similarity-search-patterns",
+  "full_slug": "global_registry__similarity-search-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.95,
+  "description": "Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or optimizing retrieval performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8298_7ef622afa31f_similarity-search-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8298_7ef622afa31f_similarity-search-patterns/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

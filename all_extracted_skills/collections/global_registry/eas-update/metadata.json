@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:eas-update",
+  "name": "eas-update",
+  "slug": "eas-update",
+  "full_slug": "global_registry__eas-update",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.19,
+  "description": "EAS service (paid). Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, running eas update:configure or eas update, publishing to pre",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1404_9303005b3ede_eas-update/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1404_9303005b3ede_eas-update/SKILL.md",
+  "size_bytes": 9910,
+  "word_count": 1380,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:verify-pr",
+  "name": "verify-pr",
+  "slug": "verify-pr",
+  "full_slug": "top500_curated__verify-pr",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "This skill should be used to run a sandboxed deep verification of a qwen-code PR — \"/verify-pr <n>\", \"深度验证这个 PR\", A/B load-bearing proof against the base build, mock-free harnesses with wire oracles, and targeted gates —",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/239_verify-pr/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/239_verify-pr/SKILL.md",
+  "size_bytes": 60760,
+  "word_count": 9741,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mcp-builder",
+  "name": "mcp-builder",
+  "slug": "mcp-builder",
+  "full_slug": "global_registry__mcp-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3863_59b0f9ef0d8a_mcp-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3863_59b0f9ef0d8a_mcp-builder/SKILL.md",
+  "size_bytes": 1675,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

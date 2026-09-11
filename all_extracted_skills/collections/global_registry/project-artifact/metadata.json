@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:project-artifact",
+  "name": "project-artifact",
+  "slug": "project-artifact",
+  "full_slug": "global_registry__project-artifact",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.7,
+  "description": "Generate and publish a project status artifact — an opinionated, tabbed status page for a project too big for one update (overview & success criteria, the workstream sequence, next steps, plus background, plan, risks & o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0178_cbe7b90a0d63_project-artifact/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0178_cbe7b90a0d63_project-artifact/SKILL.md",
+  "size_bytes": 20425,
+  "word_count": 3237,
+  "has_frontmatter": true,
+  "tags": []
+}

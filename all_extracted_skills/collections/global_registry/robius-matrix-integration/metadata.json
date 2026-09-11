@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:robius-matrix-integration",
+  "name": "robius-matrix-integration",
+  "slug": "robius-matrix-integration",
+  "full_slug": "global_registry__robius-matrix-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on:\\nMatrix SDK, sliding sync, MatrixRequest, timeline,\\nmatrix-sdk, matrix client, robrix, matrix room,\\nMatrix \\u96c6\\u6210, \\u804a\\u5929\\u5ba2\\u6237\\u7ae",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6749_31a5d6730f31_robius-matrix-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6749_31a5d6730f31_robius-matrix-integration/SKILL.md",
+  "size_bytes": 1727,
+  "word_count": 154,
+  "has_frontmatter": true,
+  "tags": []
+}

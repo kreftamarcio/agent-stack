@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-design-review",
+  "name": "frontend-design-review",
+  "slug": "frontend-design-review",
+  "full_slug": "global_registry__frontend-design-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 65.56,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1176_8e9e25838621_frontend-design-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1176_8e9e25838621_frontend-design-review/SKILL.md",
+  "size_bytes": 6157,
+  "word_count": 746,
+  "has_frontmatter": true,
+  "tags": []
+}

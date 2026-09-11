@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:meeting-minutes",
+  "name": "meeting-minutes",
+  "slug": "meeting-minutes",
+  "full_slug": "global_registry__meeting-minutes",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Generate concise, actionable meeting minutes for internal meetings. Includes metadata, attendees, agenda, decisions, action items (owner + due date), and follow-up steps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0835_2e7fdfa0661a_meeting-minutes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0835_2e7fdfa0661a_meeting-minutes/SKILL.md",
+  "size_bytes": 7894,
+  "word_count": 1217,
+  "has_frontmatter": true,
+  "tags": []
+}

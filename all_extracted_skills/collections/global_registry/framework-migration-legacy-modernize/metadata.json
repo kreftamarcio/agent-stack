@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:framework-migration-legacy-modernize",
+  "name": "framework-migration-legacy-modernize",
+  "slug": "framework-migration-legacy-modernize",
+  "full_slug": "global_registry__framework-migration-legacy-modernize",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business operations through ex",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5955_2cffef73bd9c_framework-migration-legacy-modernize/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5955_2cffef73bd9c_framework-migration-legacy-modernize/SKILL.md",
+  "size_bytes": 1777,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

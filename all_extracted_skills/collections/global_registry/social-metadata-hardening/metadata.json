@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:social-metadata-hardening",
+  "name": "social-metadata-hardening",
+  "slug": "social-metadata-hardening",
+  "full_slug": "global_registry__social-metadata-hardening",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. Covers OG tags, Twitter cards, absolute image URLs, and debugging.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2942_e6b736eb8b7c_social-metadata-hardening/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2942_e6b736eb8b7c_social-metadata-hardening/SKILL.md",
+  "size_bytes": 1540,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

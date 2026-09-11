@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-subworkflows",
+  "name": "n8n-subworkflows",
+  "slug": "n8n-subworkflows",
+  "full_slug": "global_registry__n8n-subworkflows",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Build reusable n8n sub-workflows with typed inputs, all-vs-each execution, discoverable naming, and agent-tool exposure.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4262_e9e55e104146_n8n-subworkflows/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4262_e9e55e104146_n8n-subworkflows/SKILL.md",
+  "size_bytes": 1518,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

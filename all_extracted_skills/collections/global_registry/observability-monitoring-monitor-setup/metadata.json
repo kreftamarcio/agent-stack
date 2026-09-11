@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:observability-monitoring-monitor-setup",
+  "name": "observability-monitoring-monitor-setup",
+  "slug": "observability-monitoring-monitor-setup",
+  "full_slug": "global_registry__observability-monitoring-monitor-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.63,
+  "description": "You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up metrics collection, distributed tracing, log aggregation, and create insightful da",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7975_9224b4fe6aac_observability-monitoring-monitor-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7975_9224b4fe6aac_observability-monitoring-monitor-setup/SKILL.md",
+  "size_bytes": 1760,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

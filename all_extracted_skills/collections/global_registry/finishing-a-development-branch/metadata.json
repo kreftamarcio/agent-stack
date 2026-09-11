@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:finishing-a-development-branch",
+  "name": "finishing-a-development-branch",
+  "slug": "finishing-a-development-branch",
+  "full_slug": "global_registry__finishing-a-development-branch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5922_d0a13fe9e099_finishing-a-development-branch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5922_d0a13fe9e099_finishing-a-development-branch/SKILL.md",
+  "size_bytes": 1710,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

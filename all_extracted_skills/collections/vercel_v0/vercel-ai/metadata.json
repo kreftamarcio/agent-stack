@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-ai",
+  "name": "vercel-ai",
+  "slug": "vercel-ai",
+  "full_slug": "vercel_v0__vercel-ai",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.6,
+  "description": "Vercel AI platform guidance covering AI SDK, AI Gateway, Vercel Agent, and MCP. Use when building AI-powered or agentic workloads on Vercel.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/bobmatnyc_claude-mpm-skills__vercel-ai/SKILL.md",
+  "relative_path": "vercel_v0_skills/bobmatnyc_claude-mpm-skills__vercel-ai/SKILL.md",
+  "size_bytes": 2371,
+  "word_count": 309,
+  "has_frontmatter": true,
+  "tags": []
+}

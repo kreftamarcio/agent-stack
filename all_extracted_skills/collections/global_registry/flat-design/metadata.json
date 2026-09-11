@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:flat-design",
+  "name": "flat-design",
+  "slug": "flat-design",
+  "full_slug": "global_registry__flat-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for the Flat Design style. Trigger when the user wants no shadows, simple shapes, and bold colors.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2491_9ee04d9798a8_flat-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2491_9ee04d9798a8_flat-design/SKILL.md",
+  "size_bytes": 1381,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

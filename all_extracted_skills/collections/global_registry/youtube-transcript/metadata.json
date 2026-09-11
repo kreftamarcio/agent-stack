@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:youtube-transcript",
+  "name": "youtube-transcript",
+  "slug": "youtube-transcript",
+  "full_slug": "global_registry__youtube-transcript",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3093_7c025066f363_youtube-transcript/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3093_7c025066f363_youtube-transcript/SKILL.md",
+  "size_bytes": 1329,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

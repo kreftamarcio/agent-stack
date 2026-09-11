@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cron-doctor",
+  "name": "cron-doctor",
+  "slug": "cron-doctor",
+  "full_slug": "global_registry__cron-doctor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 17.21,
+  "description": "Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: impossible dates that never fire, OR-semantics that fire too often, midnight spikes, uneven step drift, and leap-year February",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4095_c3ef5944aff0_cron-doctor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4095_c3ef5944aff0_cron-doctor/SKILL.md",
+  "size_bytes": 1688,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

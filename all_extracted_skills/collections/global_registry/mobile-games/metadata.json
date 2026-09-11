@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mobile-games",
+  "name": "mobile-games",
+  "slug": "mobile-games",
+  "full_slug": "global_registry__mobile-games",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.71,
+  "description": "Mobile game development principles. Touch input, battery, performance, app stores.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7934_ab86f3909d10_mobile-games/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7934_ab86f3909d10_mobile-games/SKILL.md",
+  "size_bytes": 1444,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

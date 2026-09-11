@@ -1,0 +1,15 @@
+{
+  "name": "llm-finetuning",
+  "description": "LLM fine-tuning expert for LoRA, QLoRA, dataset preparation, and training optimization",
+  "url": "https://raw.githubusercontent.com/rightnow-ai/openfang/refs/heads/main/crates/openfang-skills/bundled/llm-finetuning/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "5692c96",
+  "benchmarkScore": 72,
+  "project": "/rightnow-ai/openfang",
+  "installCount": 1,
+  "relevance": 57.53371810913086,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "llm"
+  ]
+}

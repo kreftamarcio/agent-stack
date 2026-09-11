@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:browser-extension-reverse",
+  "name": "browser-extension-reverse",
+  "slug": "browser-extension-reverse",
+  "full_slug": "global_registry__browser-extension-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.71,
+  "description": "Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts, and extension-based credential or data-exposure research.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1853_e33d98d0ba81_browser-extension-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1853_e33d98d0ba81_browser-extension-reverse/SKILL.md",
+  "size_bytes": 1517,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

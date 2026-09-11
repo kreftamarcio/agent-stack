@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-calendar-agenda",
+  "name": "gws-calendar-agenda",
+  "slug": "gws-calendar-agenda",
+  "full_slug": "top500_curated__gws-calendar-agenda",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.92,
+  "description": "Google Calendar: Show upcoming events across all calendars.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/470_gws-calendar-agenda/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/470_gws-calendar-agenda/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 234,
+  "has_frontmatter": true,
+  "tags": []
+}

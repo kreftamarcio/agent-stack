@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:cra-to-next-migration",
+  "name": "cra-to-next-migration",
+  "slug": "cra-to-next-migration",
+  "full_slug": "vercel_v0__cra-to-next-migration",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Comprehensive guide for migrating Create React App (CRA) projects to Next.js. Use when migrating a CRA app, converting React Router to file-based routing, or adopting Next.js patterns like Server Components, App Router, ",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/cra-to-next-migration/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/cra-to-next-migration/SKILL.md",
+  "size_bytes": 16349,
+  "word_count": 2168,
+  "has_frontmatter": true,
+  "tags": []
+}

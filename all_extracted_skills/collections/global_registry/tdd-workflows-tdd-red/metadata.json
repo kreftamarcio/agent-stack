@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tdd-workflows-tdd-red",
+  "name": "tdd-workflows-tdd-red",
+  "slug": "tdd-workflows-tdd-red",
+  "full_slug": "global_registry__tdd-workflows-tdd-red",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.11,
+  "description": "Generate failing tests for the TDD red phase to define expected behavior and edge cases.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3126_8f83f82156a5_tdd-workflows-tdd-red/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3126_8f83f82156a5_tdd-workflows-tdd-red/SKILL.md",
+  "size_bytes": 1310,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

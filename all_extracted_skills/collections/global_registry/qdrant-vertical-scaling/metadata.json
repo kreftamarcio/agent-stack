@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-vertical-scaling",
+  "name": "qdrant-vertical-scaling",
+  "slug": "qdrant-vertical-scaling",
+  "full_slug": "global_registry__qdrant-vertical-scaling",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.85,
+  "description": "Guides Qdrant vertical scaling decisions. Use when someone asks 'how to scale up a node', 'need more RAM', 'upgrade node size', 'vertical scaling', 'resize cluster', 'scale up vs scale out', or when memory/CPU is insuffi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1049_dff902fecd41_qdrant-vertical-scaling/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1049_dff902fecd41_qdrant-vertical-scaling/SKILL.md",
+  "size_bytes": 4378,
+  "word_count": 637,
+  "has_frontmatter": true,
+  "tags": []
+}

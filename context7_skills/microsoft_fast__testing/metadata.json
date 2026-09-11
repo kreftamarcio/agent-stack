@@ -1,0 +1,17 @@
+{
+  "name": "testing",
+  "description": "Use this skill when running or writing tests in the FAST monorepo — local test execution, CI workflows, Playwright fixtures, and WebUI integration testing.",
+  "url": "https://raw.githubusercontent.com/microsoft/fast/refs/heads/main/.github/skills/testing/SKILL.md",
+  "project": "/microsoft/fast",
+  "verified": true,
+  "versionCommitSha": "6d0928f",
+  "benchmarkScore": 95,
+  "installCount": 2,
+  "relevance": 44.97114181518555,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 6219
+}

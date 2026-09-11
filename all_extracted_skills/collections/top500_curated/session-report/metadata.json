@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:session-report",
+  "name": "session-report",
+  "slug": "session-report",
+  "full_slug": "top500_curated__session-report",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.97,
+  "description": "Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive prompts) from ~/.claude/projects transcripts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/248_session-report/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/248_session-report/SKILL.md",
+  "size_bytes": 3149,
+  "word_count": 437,
+  "has_frontmatter": true,
+  "tags": []
+}

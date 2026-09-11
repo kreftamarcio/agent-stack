@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:color-blocking",
+  "name": "color-blocking",
+  "slug": "color-blocking",
+  "full_slug": "global_registry__color-blocking",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Color Blocking. Trigger when user wants large color sections, striking layout divisions, and Mondrian-style grids.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5592_690af047eac1_color-blocking/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5592_690af047eac1_color-blocking/SKILL.md",
+  "size_bytes": 1563,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

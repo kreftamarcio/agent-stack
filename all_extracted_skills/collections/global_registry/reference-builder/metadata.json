@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:reference-builder",
+  "name": "reference-builder",
+  "slug": "reference-builder",
+  "full_slug": "global_registry__reference-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materials.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6715_3c149256f0d6_reference-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6715_3c149256f0d6_reference-builder/SKILL.md",
+  "size_bytes": 1588,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

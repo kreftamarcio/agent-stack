@@ -1,0 +1,33 @@
+---
+name: "web-artifacts-builder"
+description: "To build powerful frontend claude.ai artifacts, follow these steps:"
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 56.52
+rank: 1767
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web-artifacts-builder/SKILL.md"
+---
+
+# web-artifacts-builder
+
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/web-artifacts-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1767 | **Score:** 56.52/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
+To build powerful frontend claude.ai artifacts, follow these steps:
+
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 5 (46075 bytes)
+- **Embedded Scripts:** 3
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
+
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/web-artifacts-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web-artifacts-builder/SKILL.md)

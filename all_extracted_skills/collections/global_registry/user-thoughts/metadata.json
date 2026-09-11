@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:user-thoughts",
+  "name": "user-thoughts",
+  "slug": "user-thoughts",
+  "full_slug": "global_registry__user-thoughts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 21.21,
+  "description": "Persist user decisions and project constraints to mdbase across sessions. Trigger on /user-thoughts or /ustht, or when the user discusses architecture, tech stack, rules, UI/UX, or project memory.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3820_38a9f211ecb5_user-thoughts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3820_38a9f211ecb5_user-thoughts/SKILL.md",
+  "size_bytes": 1648,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

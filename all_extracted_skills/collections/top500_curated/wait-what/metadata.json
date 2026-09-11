@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:wait-what",
+  "name": "wait-what",
+  "slug": "wait-what",
+  "full_slug": "top500_curated__wait-what",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.14,
+  "description": "Stop. That last message did not land: re-pitch it.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/305_wait-what/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/305_wait-what/SKILL.md",
+  "size_bytes": 394,
+  "word_count": 60,
+  "has_frontmatter": true,
+  "tags": []
+}

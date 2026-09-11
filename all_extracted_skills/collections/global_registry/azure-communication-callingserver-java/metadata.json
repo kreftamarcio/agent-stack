@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-communication-callingserver-java",
+  "name": "azure-communication-callingserver-java",
+  "slug": "azure-communication-callingserver-java",
+  "full_slug": "global_registry__azure-communication-callingserver-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.68,
+  "description": "\\u26a0\\ufe0f DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation instead. This skill is for maintaining legacy code only.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7942_f3ac28e57281_azure-communication-callingserver-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7942_f3ac28e57281_azure-communication-callingserver-java/SKILL.md",
+  "size_bytes": 1748,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

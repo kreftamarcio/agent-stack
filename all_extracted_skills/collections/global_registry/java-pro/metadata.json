@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:java-pro",
+  "name": "java-pro",
+  "slug": "java-pro",
+  "full_slug": "global_registry__java-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project Loom, and cloud-native patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6182_c73d042f849d_java-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6182_c73d042f849d_java-pro/SKILL.md",
+  "size_bytes": 1592,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "xcode-mcp",
+  "description": "Guidelines for using the Xcode MCP server tools effectively in this project. Auto-triggers when working with Xcode builds, previews, tests, or project file management. Covers all 20 Xcode MCP tools: project discovery, file management, building, testing, previews, and documentation search.",
+  "url": "https://raw.githubusercontent.com/datlechin/tablepro/refs/heads/main/.claude/skills/xcode-mcp/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "4f02230",
+  "benchmarkScore": 95,
+  "project": "/datlechin/tablepro",
+  "installCount": 1,
+  "relevance": 46.728572845458984,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "mcp"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1159
+}

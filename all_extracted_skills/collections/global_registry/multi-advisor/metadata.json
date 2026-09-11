@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:multi-advisor",
+  "name": "multi-advisor",
+  "slug": "multi-advisor",
+  "full_slug": "global_registry__multi-advisor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Conselho de especialistas \\u2014 consulta multiplos agentes do ecossistema em paralelo para analise multi-perspectiva de qualquer topico. Ativa personas, especialistas e agentes tecnicos simultaneamente, cada um pela sua",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6408_f51b0f062251_multi-advisor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6408_f51b0f062251_multi-advisor/SKILL.md",
+  "size_bytes": 1787,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

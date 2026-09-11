@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:docker-compose-networking",
+  "name": "docker-compose-networking",
+  "slug": "docker-compose-networking",
+  "full_slug": "context7_verified__docker-compose-networking",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 7.5,
+  "description": "Use when configuring networks and service communication in Docker Compose including bridge networks, overlay networks, service discovery, and inter-service communication.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thebushidocollective_han__docker-compose-networking/SKILL.md",
+  "relative_path": "context7_skills/thebushidocollective_han__docker-compose-networking/SKILL.md",
+  "size_bytes": 20421,
+  "word_count": 2048,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:image-manipulation-image-magick",
+  "name": "image-manipulation-image-magick",
+  "slug": "image-manipulation-image-magick",
+  "full_slug": "global_registry__image-manipulation-image-magick",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Process and manipulate images using ImageMagick. Supports resizing, format conversion, batch processing, and retrieving image metadata. Use when working with images, creating thumbnails, resizing wallpapers, or performin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0820_5984ba4b4b8f_image-manipulation-image-magick/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0820_5984ba4b4b8f_image-manipulation-image-magick/SKILL.md",
+  "size_bytes": 6963,
+  "word_count": 904,
+  "has_frontmatter": true,
+  "tags": []
+}

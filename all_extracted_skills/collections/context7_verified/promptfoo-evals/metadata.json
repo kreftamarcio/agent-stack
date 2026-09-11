@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:promptfoo-evals",
+  "name": "promptfoo-evals",
+  "slug": "promptfoo-evals",
+  "full_slug": "context7_verified__promptfoo-evals",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.9,
+  "description": "Write, refine, run, and QA promptfoo evaluation suites: promptfooconfig.yaml, prompts, providers, vars, tests, assertions, model-graded rubrics, transforms, datasets, exports, and CI gates. Use for non-redteam eval cover",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/promptfoo_promptfoo__promptfoo-evals/SKILL.md",
+  "relative_path": "context7_skills/promptfoo_promptfoo__promptfoo-evals/SKILL.md",
+  "size_bytes": 1247,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

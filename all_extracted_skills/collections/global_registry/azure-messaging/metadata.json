@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-messaging",
+  "name": "azure-messaging",
+  "slug": "azure-messaging",
+  "full_slug": "global_registry__azure-messaging",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 28.94,
+  "description": "Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures, authentication errors, message processing issues, and SDK configuration problems. WHEN: event hub SDK ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3798_68e4dad97375_azure-messaging/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3798_68e4dad97375_azure-messaging/SKILL.md",
+  "size_bytes": 3283,
+  "word_count": 450,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "testing",
+  "description": "Complete testing setup with Neon database branching, Playwright browser tests, integration tests, and unit tests. Isolated branches with automatic TTL cleanup.",
+  "url": "https://raw.githubusercontent.com/andrelandgraf/fullstackrecipes/refs/heads/main/skills/testing/SKILL.md",
+  "project": "/andrelandgraf/fullstackrecipes",
+  "verified": true,
+  "versionCommitSha": "fbb154e",
+  "benchmarkScore": 98,
+  "relevance": 44.996192932128906,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 927
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pr-dashboard",
+  "name": "pr-dashboard",
+  "slug": "pr-dashboard",
+  "full_slug": "global_registry__pr-dashboard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.23,
+  "description": "Open a GitHub PR dashboard in the browser. Use when the user asks to see their pull requests, open the PR dashboard, show PRs for a date range, or check PR status. Trigger phrases include \"show my PRs\", \"open PR dashboar",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0653_e050aabe77e8_pr-dashboard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0653_e050aabe77e8_pr-dashboard/SKILL.md",
+  "size_bytes": 2104,
+  "word_count": 358,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:vercel-cli-with-tokens",
+  "name": "vercel-cli-with-tokens",
+  "slug": "vercel-cli-with-tokens",
+  "full_slug": "vercel_v0__vercel-cli-with-tokens",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment varia",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/vercel-cli-with-tokens/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/vercel-cli-with-tokens/SKILL.md",
+  "size_bytes": 10476,
+  "word_count": 1540,
+  "has_frontmatter": true,
+  "tags": []
+}

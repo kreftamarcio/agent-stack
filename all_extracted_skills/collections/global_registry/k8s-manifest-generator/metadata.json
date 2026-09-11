@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:k8s-manifest-generator",
+  "name": "k8s-manifest-generator",
+  "slug": "k8s-manifest-generator",
+  "full_slug": "global_registry__k8s-manifest-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.14,
+  "description": "Step-by-step guidance for creating production-ready Kubernetes manifests including Deployments, Services, ConfigMaps, Secrets, and PersistentVolumeClaims.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4550_593409e67f3c_k8s-manifest-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4550_593409e67f3c_k8s-manifest-generator/SKILL.md",
+  "size_bytes": 1571,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

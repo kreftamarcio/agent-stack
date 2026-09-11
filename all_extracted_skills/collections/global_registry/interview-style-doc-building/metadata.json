@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:interview-style-doc-building",
+  "name": "interview-style-doc-building",
+  "slug": "interview-style-doc-building",
+  "full_slug": "global_registry__interview-style-doc-building",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 14.21,
+  "description": "Build structured strategy documents by asking one question at a time and patching the file.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6164_770888e47b11_interview-style-doc-building/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6164_770888e47b11_interview-style-doc-building/SKILL.md",
+  "size_bytes": 1523,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

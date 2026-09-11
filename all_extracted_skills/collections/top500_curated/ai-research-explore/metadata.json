@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ai-research-explore",
+  "name": "ai-research-explore",
+  "slug": "ai-research-explore",
+  "full_slug": "top500_curated__ai-research-explore",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.95,
+  "description": "Rigor Explore compatible skill slug for meaningful and potentially novel deep learning research candidates. Use when the researcher has chosen the task family, dataset, benchmark, evaluation method, provided SOTA referen",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/416_ai-research-explore/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/416_ai-research-explore/SKILL.md",
+  "size_bytes": 6700,
+  "word_count": 778,
+  "has_frontmatter": true,
+  "tags": []
+}

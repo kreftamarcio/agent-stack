@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agents-cli-langchain",
+  "name": "agents-cli-langchain",
+  "slug": "agents-cli-langchain",
+  "full_slug": "global_registry__agents-cli-langchain",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.43,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0267_8dbdfc783f51_agents-cli-langchain/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0267_8dbdfc783f51_agents-cli-langchain/SKILL.md",
+  "size_bytes": 3979,
+  "word_count": 513,
+  "has_frontmatter": true,
+  "tags": []
+}

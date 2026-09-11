@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:macos-reverse",
+  "name": "macos-reverse",
+  "slug": "macos-reverse",
+  "full_slug": "global_registry__macos-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.14,
+  "description": "Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, endpoint-security surfaces, and Apple-platform malware analysis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4793_952ea879012e_macos-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4793_952ea879012e_macos-reverse/SKILL.md",
+  "size_bytes": 1575,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

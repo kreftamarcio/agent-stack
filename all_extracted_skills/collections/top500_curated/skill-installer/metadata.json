@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:skill-installer",
+  "name": "skill-installer",
+  "slug": "skill-installer",
+  "full_slug": "top500_curated__skill-installer",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.18,
+  "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private re",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/221_skill-installer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/221_skill-installer/SKILL.md",
+  "size_bytes": 3240,
+  "word_count": 431,
+  "has_frontmatter": true,
+  "tags": []
+}

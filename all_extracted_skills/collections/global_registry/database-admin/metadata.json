@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:database-admin",
+  "name": "database-admin",
+  "slug": "database-admin",
+  "full_slug": "global_registry__database-admin",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert database administrator specializing in modern cloud databases, automation, and reliability engineering.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5717_ea578633d5c5_database-admin/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5717_ea578633d5c5_database-admin/SKILL.md",
+  "size_bytes": 1435,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

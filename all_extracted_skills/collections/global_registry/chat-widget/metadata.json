@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:chat-widget",
+  "name": "chat-widget",
+  "slug": "chat-widget",
+  "full_slug": "global_registry__chat-widget",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.99,
+  "description": "Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer support chat, real-time messaging, or in-app support.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4868_9be41946ba39_chat-widget/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4868_9be41946ba39_chat-widget/SKILL.md",
+  "size_bytes": 1614,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

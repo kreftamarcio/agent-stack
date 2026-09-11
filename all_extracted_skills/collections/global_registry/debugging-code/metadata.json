@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:debugging-code",
+  "name": "debugging-code",
+  "slug": "debugging-code",
+  "full_slug": "global_registry__debugging-code",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Interactively debug source code \\u2014 set breakpoints, step through execution line by line, inspect live variable state, evaluate expressions against the running program, and navigate the call stack to trace root causes",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1437_accc5a7a4075_debugging-code/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1437_accc5a7a4075_debugging-code/SKILL.md",
+  "size_bytes": 1543,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

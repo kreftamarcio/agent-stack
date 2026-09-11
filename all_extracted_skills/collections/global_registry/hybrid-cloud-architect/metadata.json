@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hybrid-cloud-architect",
+  "name": "hybrid-cloud-architect",
+  "slug": "hybrid-cloud-architect",
+  "full_slug": "global_registry__hybrid-cloud-architect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6122_25342d051ecf_hybrid-cloud-architect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6122_25342d051ecf_hybrid-cloud-architect/SKILL.md",
+  "size_bytes": 1532,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

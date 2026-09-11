@@ -1,0 +1,15 @@
+{
+  "name": "python-development",
+  "description": "Guides Python SDK development in Apache Beam, including environment setup, testing, building, and running pipelines. Use when working with Python code in sdks/python/.",
+  "url": "https://raw.githubusercontent.com/apache/beam/refs/heads/master/.agent/skills/python-development/SKILL.md",
+  "project": "/apache/beam",
+  "verified": true,
+  "versionCommitSha": "a7c7786",
+  "benchmarkScore": 72,
+  "installCount": 37,
+  "relevance": 52.9399299621582,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "python"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:arize-annotation",
+  "name": "arize-annotation",
+  "slug": "arize-annotation",
+  "full_slug": "global_registry__arize-annotation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Creates and manages annotation configs (categorical, continuous, freeform label schemas) and annotation queues (human review workflows) on Arize. Applies human annotations to project spans via the Python SDK. Use when th",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0542_6f4b09a20d6e_arize-annotation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0542_6f4b09a20d6e_arize-annotation/SKILL.md",
+  "size_bytes": 10807,
+  "word_count": 1479,
+  "has_frontmatter": true,
+  "tags": []
+}

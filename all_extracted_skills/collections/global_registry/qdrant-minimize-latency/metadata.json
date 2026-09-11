@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:qdrant-minimize-latency",
+  "name": "qdrant-minimize-latency",
+  "slug": "qdrant-minimize-latency",
+  "full_slug": "global_registry__qdrant-minimize-latency",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.49,
+  "description": "Guides Qdrant query latency optimization. Use when someone asks 'search is slow', 'how to reduce latency', 'p99 is too high', 'tail latency', 'single query too slow', 'how to make search faster', or 'latency spikes'.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1319_34b646c42f67_qdrant-minimize-latency/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1319_34b646c42f67_qdrant-minimize-latency/SKILL.md",
+  "size_bytes": 2574,
+  "word_count": 326,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:xss-html-injection",
+  "name": "xss-html-injection",
+  "slug": "xss-html-injection",
+  "full_slug": "global_registry__xss-html-injection",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.0,
+  "description": "Execute comprehensive client-side injection vulnerability assessments on web applications to identify XSS and HTML injection flaws, demonstrate exploitation techniques for session hijacking and credential theft, and vali",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1739_a6319a538629_xss-html-injection/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1739_a6319a538629_xss-html-injection/SKILL.md",
+  "size_bytes": 1661,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

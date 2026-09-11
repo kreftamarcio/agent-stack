@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:m365-agent-evaluator",
+  "name": "m365-agent-evaluator",
+  "slug": "m365-agent-evaluator",
+  "full_slug": "global_registry__m365-agent-evaluator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1178_eff5c9c184cb_m365-agent-evaluator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1178_eff5c9c184cb_m365-agent-evaluator/SKILL.md",
+  "size_bytes": 8124,
+  "word_count": 1037,
+  "has_frontmatter": true,
+  "tags": []
+}

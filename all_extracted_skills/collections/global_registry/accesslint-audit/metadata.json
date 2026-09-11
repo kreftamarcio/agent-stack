@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:accesslint-audit",
+  "name": "accesslint-audit",
+  "slug": "accesslint-audit",
+  "full_slug": "global_registry__accesslint-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Find and fix WCAG 2.2 accessibility issues. Two modes \\u2014 report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit\\u2192edit\\u2192verify loop on a target). Prefers direct-CDP li",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5016_c61857857e60_accesslint-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5016_c61857857e60_accesslint-audit/SKILL.md",
+  "size_bytes": 1903,
+  "word_count": 191,
+  "has_frontmatter": true,
+  "tags": []
+}

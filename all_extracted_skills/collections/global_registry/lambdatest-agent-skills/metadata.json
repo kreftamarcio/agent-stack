@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lambdatest-agent-skills",
+  "name": "lambdatest-agent-skills",
+  "slug": "lambdatest-agent-skills",
+  "full_slug": "global_registry__lambdatest-agent-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in 15+ languages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2617_77f894c41db2_lambdatest-agent-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2617_77f894c41db2_lambdatest-agent-skills/SKILL.md",
+  "size_bytes": 1426,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:signup",
+  "name": "signup",
+  "slug": "signup",
+  "full_slug": "top500_curated__signup",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.18,
+  "description": "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions \"signup conversions,\" \"registration friction,\" \"signup form optimization,\" \"free trial si",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/354_signup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/354_signup/SKILL.md",
+  "size_bytes": 10382,
+  "word_count": 1602,
+  "has_frontmatter": true,
+  "tags": []
+}

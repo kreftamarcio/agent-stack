@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:continual-learning",
+  "name": "continual-learning",
+  "slug": "continual-learning",
+  "full_slug": "global_registry__continual-learning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.96,
+  "description": "Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructure for agents.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1426_2ff470a919ce_continual-learning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1426_2ff470a919ce_continual-learning/SKILL.md",
+  "size_bytes": 2592,
+  "word_count": 332,
+  "has_frontmatter": true,
+  "tags": []
+}

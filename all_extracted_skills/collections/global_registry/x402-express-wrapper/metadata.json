@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:x402-express-wrapper",
+  "name": "x402-express-wrapper",
+  "slug": "x402-express-wrapper",
+  "full_slug": "global_registry__x402-express-wrapper",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.12,
+  "description": "Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetizaci\\u00f3n m\\u00e1quina a m\\u00e1quina.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7735_7694470fbbbe_x402-express-wrapper/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7735_7694470fbbbe_x402-express-wrapper/SKILL.md",
+  "size_bytes": 1668,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

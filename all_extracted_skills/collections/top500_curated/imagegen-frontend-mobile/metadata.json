@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:imagegen-frontend-mobile",
+  "name": "imagegen-frontend-mobile",
+  "slug": "imagegen-frontend-mobile",
+  "full_slug": "top500_curated__imagegen-frontend-mobile",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.52,
+  "description": "Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/265_imagegen-frontend-mobile/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/265_imagegen-frontend-mobile/SKILL.md",
+  "size_bytes": 40326,
+  "word_count": 6552,
+  "has_frontmatter": true,
+  "tags": []
+}

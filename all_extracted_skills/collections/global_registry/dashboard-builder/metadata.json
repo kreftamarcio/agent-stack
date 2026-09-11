@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:dashboard-builder",
+  "name": "dashboard-builder",
+  "slug": "dashboard-builder",
+  "full_slug": "global_registry__dashboard-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.26,
+  "description": "Build full-stack dashboard applications using React/Next.js + shadcn/ui + Tailwind CSS + Recharts + Express with customizable data sources. Use when creating data visualization dashboards, business intelligence interface",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1322_e1809ce3bdcc_dashboard-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1322_e1809ce3bdcc_dashboard-builder/SKILL.md",
+  "size_bytes": 13454,
+  "word_count": 1418,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-manufacturing-advisor",
+  "name": "odoo-manufacturing-advisor",
+  "slug": "odoo-manufacturing-advisor",
+  "full_slug": "global_registry__odoo-manufacturing-advisor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.02,
+  "description": "Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3149_a401adf50315_odoo-manufacturing-advisor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3149_a401adf50315_odoo-manufacturing-advisor/SKILL.md",
+  "size_bytes": 1415,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

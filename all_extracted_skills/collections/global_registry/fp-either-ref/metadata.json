@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-either-ref",
+  "name": "fp-either-ref",
+  "slug": "fp-either-ref",
+  "full_slug": "global_registry__fp-either-ref",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.84,
+  "description": "Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typed errors.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7872_d0ddd399c54a_fp-either-ref/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7872_d0ddd399c54a_fp-either-ref/SKILL.md",
+  "size_bytes": 1490,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

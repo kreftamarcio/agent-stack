@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:browser-scrape",
+  "name": "browser-scrape",
+  "slug": "browser-scrape",
+  "full_slug": "vercel_v0__browser-scrape",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "DEPRECATED in v0.2.0 -- use browser-extract instead; this is a thin shim for backward compatibility, removed in v0.3.0",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/ruvnet_ruflo__browser-scrape/SKILL.md",
+  "relative_path": "vercel_v0_skills/ruvnet_ruflo__browser-scrape/SKILL.md",
+  "size_bytes": 1625,
+  "word_count": 220,
+  "has_frontmatter": true,
+  "tags": []
+}

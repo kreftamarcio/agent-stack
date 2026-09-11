@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ssh-penetration-testing",
+  "name": "ssh-penetration-testing",
+  "slug": "ssh-penetration-testing",
+  "full_slug": "global_registry__ssh-penetration-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerability exploitation, tunneling techniques, and post-exploitation activities. This skill covers the complete methodology for",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6955_faa72bbaedf8_ssh-penetration-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6955_faa72bbaedf8_ssh-penetration-testing/SKILL.md",
+  "size_bytes": 1767,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

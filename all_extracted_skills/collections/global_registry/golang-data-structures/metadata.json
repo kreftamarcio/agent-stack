@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-data-structures",
+  "name": "golang-data-structures",
+  "slug": "golang-data-structures",
+  "full_slug": "global_registry__golang-data-structures",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang data structures — slices (internals, capacity growth, preallocation, slices package), maps (internals, hash buckets, maps package), arrays, container/list/heap/ring, strings.Builder vs bytes.Buffer, generic collec",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1061_3810cf841c4e_golang-data-structures/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1061_3810cf841c4e_golang-data-structures/SKILL.md",
+  "size_bytes": 10620,
+  "word_count": 1423,
+  "has_frontmatter": true,
+  "tags": []
+}

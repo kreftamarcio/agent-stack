@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:drizzle-migration-conflict",
+  "name": "drizzle-migration-conflict",
+  "slug": "drizzle-migration-conflict",
+  "full_slug": "global_registry__drizzle-migration-conflict",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, merge queues, and team workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1438_244787932d06_drizzle-migration-conflict/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1438_244787932d06_drizzle-migration-conflict/SKILL.md",
+  "size_bytes": 1467,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

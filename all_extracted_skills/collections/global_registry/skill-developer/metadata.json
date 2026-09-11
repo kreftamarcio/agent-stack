@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-developer",
+  "name": "skill-developer",
+  "slug": "skill-developer",
+  "full_slug": "global_registry__skill-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic's official best practices including the 500-line rule and progressive disclosure pattern.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6895_2ad6cfe1f9b0_skill-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6895_2ad6cfe1f9b0_skill-developer/SKILL.md",
+  "size_bytes": 1669,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

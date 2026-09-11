@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:weaviate",
+  "name": "weaviate",
+  "slug": "weaviate",
+  "full_slug": "global_registry__weaviate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Search, query, inspect, create, and import data into Weaviate vector database collections using official scripts and references.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1468_9e4a4de04426_weaviate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1468_9e4a4de04426_weaviate/SKILL.md",
+  "size_bytes": 1347,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tdd-workflows-tdd-cycle",
+  "name": "tdd-workflows-tdd-cycle",
+  "slug": "tdd-workflows-tdd-cycle",
+  "full_slug": "global_registry__tdd-workflows-tdd-cycle",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Use when working with tdd workflows tdd cycle",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2989_a01d447c4be8_tdd-workflows-tdd-cycle/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2989_a01d447c4be8_tdd-workflows-tdd-cycle/SKILL.md",
+  "size_bytes": 1236,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

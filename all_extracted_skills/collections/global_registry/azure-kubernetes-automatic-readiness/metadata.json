@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kubernetes-automatic-readiness",
+  "name": "azure-kubernetes-automatic-readiness",
+  "slug": "azure-kubernetes-automatic-readiness",
+  "full_slug": "global_registry__azure-kubernetes-automatic-readiness",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities, generates fixes, and guides migration from AKS Standard to AKS Automatic. WHEN: migrate to AKS Automati",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1138_439386f7f721_azure-kubernetes-automatic-readiness/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1138_439386f7f721_azure-kubernetes-automatic-readiness/SKILL.md",
+  "size_bytes": 14890,
+  "word_count": 1933,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:marketing-psychology",
+  "name": "marketing-psychology",
+  "slug": "marketing-psychology",
+  "full_slug": "top500_curated__marketing-psychology",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.87,
+  "description": "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental models,' 'cognitive bias,' 'persuasion,' 'behavioral science",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/316_marketing-psychology/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/316_marketing-psychology/SKILL.md",
+  "size_bytes": 21884,
+  "word_count": 3044,
+  "has_frontmatter": true,
+  "tags": []
+}

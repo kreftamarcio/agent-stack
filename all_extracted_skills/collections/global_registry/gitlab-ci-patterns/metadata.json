@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gitlab-ci-patterns",
+  "name": "gitlab-ci-patterns",
+  "slug": "gitlab-ci-patterns",
+  "full_slug": "global_registry__gitlab-ci-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2538_55425b2adb9a_gitlab-ci-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2538_55425b2adb9a_gitlab-ci-patterns/SKILL.md",
+  "size_bytes": 1300,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

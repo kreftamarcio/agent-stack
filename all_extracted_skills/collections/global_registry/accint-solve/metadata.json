@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:accint-solve",
+  "name": "accint-solve",
+  "slug": "accint-solve",
+  "full_slug": "global_registry__accint-solve",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.4,
+  "description": "Route a goal through acc's scored-memory loop via acc_act(runtime=\\\"solve\\\"); deliberate any returned brain_frame and submit via continue.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8069_5d5218ec09ec_accint-solve/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8069_5d5218ec09ec_accint-solve/SKILL.md",
+  "size_bytes": 1488,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

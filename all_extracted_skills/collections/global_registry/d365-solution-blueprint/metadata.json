@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:d365-solution-blueprint",
+  "name": "d365-solution-blueprint",
+  "slug": "d365-solution-blueprint",
+  "full_slug": "global_registry__d365-solution-blueprint",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.85,
+  "description": "Authors a Dynamics 365 Finance and Supply Chain Management Solution Blueprint from scratch through a structured, section-by-section architect interview, establishing scope, target operating model, application and data ar",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0511_a954e3dafae0_d365-solution-blueprint/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0511_a954e3dafae0_d365-solution-blueprint/SKILL.md",
+  "size_bytes": 10889,
+  "word_count": 1651,
+  "has_frontmatter": true,
+  "tags": []
+}

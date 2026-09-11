@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:signup-flow-cro",
+  "name": "signup-flow-cro",
+  "slug": "signup-flow-cro",
+  "full_slug": "global_registry__signup-flow-cro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6887_45aceaa42c5d_signup-flow-cro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6887_45aceaa42c5d_signup-flow-cro/SKILL.md",
+  "size_bytes": 1599,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

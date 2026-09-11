@@ -1,0 +1,111 @@
+# ⚡ Q1 Agent Stack — GitLab CI/CD
+# Pipeline nativo GitLab: qualidade, testes, segurança e auto-atualização autônoma
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - if: $CI_PIPELINE_SOURCE == "web"
+    - if: $CI_PIPELINE_SOURCE == "trigger"
+    - if: $CI_PIPELINE_SOURCE == "pipeline"
+
+stages:
+  - quality
+  - test
+  - security
+  - auto_update
+
+include:
+  - template: Jobs/SAST.gitlab-ci.yml
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
+  - template: Jobs/Dependency-Scanning.gitlab-ci.yml
+
+default:
+  image: node:22
+  interruptible: true
+
+variables:
+  npm_config_cache: "$CI_PROJECT_DIR/.npm"
+
+.node_job:
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    - node --version && npm --version
+    - npm ci --prefer-offline --no-audit
+
+typecheck:
+  extends: .node_job
+  stage: quality
+  rules:
+    - if: $CI_PIPELINE_SOURCE != "schedule"
+  script:
+    - npm run typecheck
+
+unit_tests:
+  extends: .node_job
+  stage: test
+  rules:
+    - if: $CI_PIPELINE_SOURCE != "schedule"
+  script:
+    - npm test
+
+audit_security:
+  extends: .node_job
+  stage: security
+  rules:
+    - if: $CI_PIPELINE_SOURCE != "schedule"
+  script:
+    - npm run audit:security
+
+auto_update_job:
+  extends: .node_job
+  stage: auto_update
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - if: $CI_PIPELINE_SOURCE == "web"
+  before_script:
+    - node --version && npm --version
+    - npm ci --prefer-offline --no-audit
+    - |
+      if [ -n "$GITHUB_TOKEN" ]; then
+        git remote add origin https://x-access-token:${GITHUB_TOKEN}@github.com/kreftamarcio/q1-agent-stack.git 2>/dev/null || git remote set-url origin https://x-access-token:${GITHUB_TOKEN}@github.com/kreftamarcio/q1-agent-stack.git
+        echo "GitHub remote configurado com token de acesso."
+      fi
+      if [ -n "$CI_JOB_TOKEN" ]; then
+        git remote set-url gitlab https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.com/Q1digital/q1-agent-stack.git 2>/dev/null || true
+      fi
+  script:
+    - node scripts/run-autonomous-update.mjs
+
+dispatch_github_sync:
+  extends: .node_job
+  stage: auto_update
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "trigger"
+    - if: $CI_PIPELINE_SOURCE == "pipeline"
+  script:
+    - |
+      if [ -n "$GITHUB_TOKEN" ]; then
+        echo "⚡ Disparando sincronização no GitHub Actions via repository_dispatch..."
+        curl -s -f -X POST \
+          -H "Accept: application/vnd.github.v3+json" \
+          -H "Authorization: Bearer $GITHUB_TOKEN" \
+          -H "User-Agent: ClickUp-GitLab-Bridge" \
+          https://api.github.com/repos/kreftamarcio/q1-agent-stack/dispatches \
+          -d "{\"event_type\": \"clickup_webhook\", \"client_payload\": {\"event\": \"clickup_triggered_sync\", \"source\": \"gitlab_ci\", \"pipeline_id\": \"$CI_PIPELINE_ID\"}}"
+        echo "✅ Dispatch enviado para GitHub Actions com sucesso."
+      else
+        echo "::notice::GITHUB_TOKEN não configurado no GitLab CI."
+      fi
+    - |
+      if [ -n "$CLICKUP_API_KEY" ]; then
+        echo "⚡ Executando sincronização determinística do ClickUp Brain Pack..."
+        CLICKUP_API_KEY="$CLICKUP_API_KEY" npx tsx scripts/q1-clickup-sync.ts || true
+      fi
+

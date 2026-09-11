@@ -1,0 +1,15 @@
+{
+  "name": "langchain-framework",
+  "description": "LangChain LLM application framework with chains, agents, RAG, and memory for building AI-powered applications",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ai/frameworks/langchain/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 72,
+  "installCount": 3,
+  "relevance": 19.361696243286133,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "rag"
+  ]
+}

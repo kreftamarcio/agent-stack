@@ -1,0 +1,15 @@
+{
+  "name": "solid",
+  "description": "SolidJS renderer for json-render. Use when building @json-render/solid catalogs/registries, wiring Renderer providers, implementing bindings/actions, or troubleshooting Solid-specific reactivity patterns.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/solid/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "9bb8260",
+  "benchmarkScore": 95,
+  "installCount": 18,
+  "relevance": 95.50750732421875,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-create-new-file",
+  "name": "figma-create-new-file",
+  "slug": "figma-create-new-file",
+  "full_slug": "global_registry__figma-create-new-file",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 75.73,
+  "description": "Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan resolution via whoami if needed. Usage — /figma-creat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0368_973965c47d66_figma-create-new-file/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0368_973965c47d66_figma-create-new-file/SKILL.md",
+  "size_bytes": 2731,
+  "word_count": 420,
+  "has_frontmatter": true,
+  "tags": []
+}

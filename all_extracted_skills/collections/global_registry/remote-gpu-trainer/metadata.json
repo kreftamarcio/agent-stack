@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remote-gpu-trainer",
+  "name": "remote-gpu-trainer",
+  "slug": "remote-gpu-trainer",
+  "full_slug": "global_registry__remote-gpu-trainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety, spot resilience, resumable checkpointing, OOM/NaN triage.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3878_bf6c52a9e255_remote-gpu-trainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3878_bf6c52a9e255_remote-gpu-trainer/SKILL.md",
+  "size_bytes": 2182,
+  "word_count": 213,
+  "has_frontmatter": true,
+  "tags": []
+}

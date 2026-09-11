@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:golang-code-style",
+  "name": "golang-code-style",
+  "slug": "golang-code-style",
+  "full_slug": "top500_curated__golang-code-style",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.36,
+  "description": "Golang code style conventions — line length and breaking, variable declarations, control flow clarity, when comments help vs hurt. Use when writing or reviewing Go code, asking about style or clarity, or establishing pro",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/454_golang-code-style/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/454_golang-code-style/SKILL.md",
+  "size_bytes": 9921,
+  "word_count": 1323,
+  "has_frontmatter": true,
+  "tags": []
+}

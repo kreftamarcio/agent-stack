@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:acreadiness-assess",
+  "name": "acreadiness-assess",
+  "slug": "acreadiness-assess",
+  "full_slug": "global_registry__acreadiness-assess",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.92,
+  "description": "Run the AgentRC readiness assessment on the current repository and produce a static HTML dashboard at reports/index.html. Wraps `npx github:microsoft/agentrc readiness` and hands off rendering to the @ai-readiness-report",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0964_ceb3e40dbe3b_acreadiness-assess/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0964_ceb3e40dbe3b_acreadiness-assess/SKILL.md",
+  "size_bytes": 3371,
+  "word_count": 477,
+  "has_frontmatter": true,
+  "tags": []
+}

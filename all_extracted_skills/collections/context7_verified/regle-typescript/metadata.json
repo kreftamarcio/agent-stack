@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:regle-typescript",
+  "name": "regle-typescript",
+  "slug": "regle-typescript",
+  "full_slug": "context7_verified__regle-typescript",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.8,
+  "description": "TypeScript support for type-safe Regle form validation, rules, and component props.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/victorgarciaesgi_regle__regle-typescript/SKILL.md",
+  "relative_path": "context7_skills/victorgarciaesgi_regle__regle-typescript/SKILL.md",
+  "size_bytes": 783,
+  "word_count": 94,
+  "has_frontmatter": true,
+  "tags": []
+}

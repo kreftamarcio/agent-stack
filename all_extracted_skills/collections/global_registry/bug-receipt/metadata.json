@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bug-receipt",
+  "name": "bug-receipt",
+  "slug": "bug-receipt",
+  "full_slug": "global_registry__bug-receipt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.8,
+  "description": "Close defects and incidents with a BUG RECEIPT and VERIFIED, PARTIAL, or BLOCKED status after diagnosis, repair, or recovery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0395_b8b3acb0c1dc_bug-receipt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0395_b8b3acb0c1dc_bug-receipt/SKILL.md",
+  "size_bytes": 4361,
+  "word_count": 624,
+  "has_frontmatter": true,
+  "tags": []
+}

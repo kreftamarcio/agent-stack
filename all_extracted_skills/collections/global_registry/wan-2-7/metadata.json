@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:wan-2-7",
+  "name": "wan-2-7",
+  "slug": "wan-2-7",
+  "full_slug": "global_registry__wan-2-7",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.19,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1793_13b8d36ab364_wan-2-7/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1793_13b8d36ab364_wan-2-7/SKILL.md",
+  "size_bytes": 8402,
+  "word_count": 1199,
+  "has_frontmatter": true,
+  "tags": []
+}

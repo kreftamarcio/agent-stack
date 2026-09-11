@@ -1,0 +1,15 @@
+{
+  "name": "git-automation",
+  "description": "Git repository analysis and automation \u2014 inspect commits, branches, diffs, and file history. Use when analysing a codebase, reviewing changes, or automating version control workflows.",
+  "url": "https://raw.githubusercontent.com/loonghao/dcc-mcp-core/refs/heads/main/examples/skills/git-automation/SKILL.md",
+  "project": "/loonghao/dcc-mcp-core",
+  "verified": true,
+  "versionCommitSha": "01c6165",
+  "benchmarkScore": 72,
+  "installCount": 4,
+  "relevance": 56.0941047668457,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "git"
+  ]
+}

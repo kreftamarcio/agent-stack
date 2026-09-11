@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:efcore-d2-db-diagram",
+  "name": "efcore-d2-db-diagram",
+  "slug": "efcore-d2-db-diagram",
+  "full_slug": "global_registry__efcore-d2-db-diagram",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Generate D2 database diagrams from Entity Framework Core models. USE FOR: EF Core database diagram, Entity Framework Core ERD, DbContext diagram, C# entity relationship diagram, PostgreSQL schema visualization, generate ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0562_6615adb200f3_efcore-d2-db-diagram/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0562_6615adb200f3_efcore-d2-db-diagram/SKILL.md",
+  "size_bytes": 9145,
+  "word_count": 1299,
+  "has_frontmatter": true,
+  "tags": []
+}

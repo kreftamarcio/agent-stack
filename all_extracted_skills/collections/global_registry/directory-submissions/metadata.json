@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:directory-submissions",
+  "name": "directory-submissions",
+  "slug": "directory-submissions",
+  "full_slug": "global_registry__directory-submissions",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.32,
+  "description": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions \"directory submissions,\" \"submit t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0203_72243419d066_directory-submissions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0203_72243419d066_directory-submissions/SKILL.md",
+  "size_bytes": 23361,
+  "word_count": 3582,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:cua-driver",
+  "name": "cua-driver",
+  "slug": "cua-driver",
+  "full_slug": "top500_curated__cua-driver",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Required host-generated bearer token when the local MCP HTTP endpoint is enabled.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/227_cua-driver/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/227_cua-driver/SKILL.md",
+  "size_bytes": 65946,
+  "word_count": 8405,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:embedded-captions",
+  "name": "embedded-captions",
+  "slug": "embedded-captions",
+  "full_slug": "top500_curated__embedded-captions",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.04,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/053_embedded-captions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/053_embedded-captions/SKILL.md",
+  "size_bytes": 32520,
+  "word_count": 4121,
+  "has_frontmatter": true,
+  "tags": []
+}

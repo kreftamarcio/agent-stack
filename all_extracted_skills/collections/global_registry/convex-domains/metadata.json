@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-domains",
+  "name": "convex-domains",
+  "slug": "convex-domains",
+  "full_slug": "global_registry__convex-domains",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.11,
+  "description": "Point a domain you already own at your Convex app (DNS records, custom-domain attach, auth-origin rebind).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3358_a188ea72a7b5_convex-domains/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3358_a188ea72a7b5_convex-domains/SKILL.md",
+  "size_bytes": 2444,
+  "word_count": 388,
+  "has_frontmatter": true,
+  "tags": []
+}

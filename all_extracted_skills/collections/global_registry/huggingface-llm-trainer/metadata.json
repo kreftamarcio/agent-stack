@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-llm-trainer",
+  "name": "huggingface-llm-trainer",
+  "slug": "huggingface-llm-trainer",
+  "full_slug": "global_registry__huggingface-llm-trainer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 71.25,
+  "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF convers",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0531_e7b0090d8c72_huggingface-llm-trainer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0531_e7b0090d8c72_huggingface-llm-trainer/SKILL.md",
+  "size_bytes": 28780,
+  "word_count": 3596,
+  "has_frontmatter": true,
+  "tags": []
+}

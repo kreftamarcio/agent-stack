@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:one-drive-automation",
+  "name": "one-drive-automation",
+  "slug": "one-drive-automation",
+  "full_slug": "global_registry__one-drive-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate OneDrive file management, search, uploads, downloads, sharing, permissions, and folder operations via Rube MCP (Composio). Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6506_4dd345392ef4_one-drive-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6506_4dd345392ef4_one-drive-automation/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

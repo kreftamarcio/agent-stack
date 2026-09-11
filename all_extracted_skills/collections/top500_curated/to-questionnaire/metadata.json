@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:to-questionnaire",
+  "name": "to-questionnaire",
+  "slug": "to-questionnaire",
+  "full_slug": "top500_curated__to-questionnaire",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.36,
+  "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/199_to-questionnaire/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/199_to-questionnaire/SKILL.md",
+  "size_bytes": 2904,
+  "word_count": 470,
+  "has_frontmatter": true,
+  "tags": []
+}

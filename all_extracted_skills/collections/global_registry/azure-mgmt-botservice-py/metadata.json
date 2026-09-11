@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-mgmt-botservice-py",
+  "name": "azure-mgmt-botservice-py",
+  "slug": "azure-mgmt-botservice-py",
+  "full_slug": "global_registry__azure-mgmt-botservice-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Bot Service Management SDK for Python. Use for creating, managing, and configuring Azure Bot Service resources.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5328_30e3eca8a7e7_azure-mgmt-botservice-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5328_30e3eca8a7e7_azure-mgmt-botservice-py/SKILL.md",
+  "size_bytes": 1508,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

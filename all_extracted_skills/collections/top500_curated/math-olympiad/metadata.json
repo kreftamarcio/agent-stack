@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:math-olympiad",
+  "name": "math-olympiad",
+  "slug": "math-olympiad",
+  "full_slug": "top500_curated__math-olympiad",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 85.7,
+  "description": "Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. Activates when asked to 'solve this IMO problem', 'prove this olympiad inequality",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/034_math-olympiad/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/034_math-olympiad/SKILL.md",
+  "size_bytes": 19961,
+  "word_count": 2916,
+  "has_frontmatter": true,
+  "tags": []
+}

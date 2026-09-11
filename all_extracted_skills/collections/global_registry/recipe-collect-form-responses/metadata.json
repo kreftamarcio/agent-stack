@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:recipe-collect-form-responses",
+  "name": "recipe-collect-form-responses",
+  "slug": "recipe-collect-form-responses",
+  "full_slug": "global_registry__recipe-collect-form-responses",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "recipe",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.68,
+  "description": "Retrieve and review responses from a Google Form.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1315_8c0ddfa5b2cb_recipe-collect-form-responses/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1315_8c0ddfa5b2cb_recipe-collect-form-responses/SKILL.md",
+  "size_bytes": 687,
+  "word_count": 91,
+  "has_frontmatter": true,
+  "tags": []
+}

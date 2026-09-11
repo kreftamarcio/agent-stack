@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:advogado-especialista",
+  "name": "advogado-especialista",
+  "slug": "advogado-especialista",
+  "full_slug": "global_registry__advogado-especialista",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.13,
+  "description": "Advogado especialista em todas as areas do Direito brasileiro: familia, criminal, trabalhista, tributario, consumidor, imobiliario, empresarial, civil e constitucional.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1938_597f639074de_advogado-especialista/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1938_597f639074de_advogado-especialista/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

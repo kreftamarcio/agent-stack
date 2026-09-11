@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-enterprise-account-planning",
+  "name": "gtm-enterprise-account-planning",
+  "slug": "gtm-enterprise-account-planning",
+  "full_slug": "global_registry__gtm-enterprise-account-planning",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Strategic account planning and execution for enterprise deals. Use when planning complex sales cycles, managing multiple stakeholders, applying MEDDICC qualification, tracking deal health, or building mutual action plans",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0811_57e0a0885f02_gtm-enterprise-account-planning/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0811_57e0a0885f02_gtm-enterprise-account-planning/SKILL.md",
+  "size_bytes": 15783,
+  "word_count": 2478,
+  "has_frontmatter": true,
+  "tags": []
+}

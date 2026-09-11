@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-sentinel",
+  "name": "convex-sentinel",
+  "slug": "convex-sentinel",
+  "full_slug": "global_registry__convex-sentinel",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.32,
+  "description": "Set up Sentinel production error capture in your own Convex deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3534_1725d7483c3d_convex-sentinel/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3534_1725d7483c3d_convex-sentinel/SKILL.md",
+  "size_bytes": 1450,
+  "word_count": 217,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-textanalytics-py",
+  "name": "azure-ai-textanalytics-py",
+  "slug": "azure-ai-textanalytics-py",
+  "full_slug": "global_registry__azure-ai-textanalytics-py",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language processing on text.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2157_da762ef08224_azure-ai-textanalytics-py/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2157_da762ef08224_azure-ai-textanalytics-py/SKILL.md",
+  "size_bytes": 1504,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:robot-framework-skill",
+  "name": "robot-framework-skill",
+  "slug": "robot-framework-skill",
+  "full_slug": "global_registry__robot-framework-skill",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions \\\"Robot Framework\\\", \\\"*** Test Cases ***\\\", \\\"SeleniumLibrary\\",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6755_090e561457ea_robot-framework-skill/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6755_090e561457ea_robot-framework-skill/SKILL.md",
+  "size_bytes": 1773,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

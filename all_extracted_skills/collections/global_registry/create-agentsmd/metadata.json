@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-agentsmd",
+  "name": "create-agentsmd",
+  "slug": "create-agentsmd",
+  "full_slug": "global_registry__create-agentsmd",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Prompt for generating an AGENTS.md file for a repository",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0780_edce548312d7_create-agentsmd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0780_edce548312d7_create-agentsmd/SKILL.md",
+  "size_bytes": 7859,
+  "word_count": 1155,
+  "has_frontmatter": true,
+  "tags": []
+}

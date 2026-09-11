@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ab-testing",
+  "name": "ab-testing",
+  "slug": "ab-testing",
+  "full_slug": "top500_curated__ab-testing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.21,
+  "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the user mentions \"A/B test,\" \"split test,\" \"experiment,\" \"test this change,\" \"variant",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/216_ab-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/216_ab-testing/SKILL.md",
+  "size_bytes": 11162,
+  "word_count": 1664,
+  "has_frontmatter": true,
+  "tags": []
+}

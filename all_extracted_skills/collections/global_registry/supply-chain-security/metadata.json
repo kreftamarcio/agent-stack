@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:supply-chain-security",
+  "name": "supply-chain-security",
+  "slug": "supply-chain-security",
+  "full_slug": "global_registry__supply-chain-security",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.83,
+  "description": "Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance, and vulnerability reachability verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4468_9a795f9a1e05_supply-chain-security/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4468_9a795f9a1e05_supply-chain-security/SKILL.md",
+  "size_bytes": 1708,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:convert-pdf-to-md",
+  "name": "convert-pdf-to-md",
+  "slug": "convert-pdf-to-md",
+  "full_slug": "top500_curated__convert-pdf-to-md",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Converts PDF (.pdf) documents into Markdown so their contents can be accurately analyzed, summarized, searched, or extracted from. Use this skill whenever the user shares, references, or asks about a .pdf file — even if ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/424_convert-pdf-to-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/424_convert-pdf-to-md/SKILL.md",
+  "size_bytes": 6890,
+  "word_count": 1049,
+  "has_frontmatter": true,
+  "tags": []
+}

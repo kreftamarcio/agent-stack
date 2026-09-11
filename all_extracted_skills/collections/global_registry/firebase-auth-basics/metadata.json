@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase-auth-basics",
+  "name": "firebase-auth-basics",
+  "slug": "firebase-auth-basics",
+  "full_slug": "global_registry__firebase-auth-basics",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Identity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.7,
+  "description": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user management, or secure data access using auth rules.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0676_5df849d9a8bf_firebase-auth-basics/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0676_5df849d9a8bf_firebase-auth-basics/SKILL.md",
+  "size_bytes": 4158,
+  "word_count": 543,
+  "has_frontmatter": true,
+  "tags": []
+}

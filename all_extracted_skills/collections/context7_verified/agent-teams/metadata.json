@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-teams",
+  "name": "agent-teams",
+  "slug": "agent-teams",
+  "full_slug": "context7_verified__agent-teams",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.7,
+  "description": "Claude Code Agent Teams - default team-based development with strict TDD pipeline enforcement",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/alinaqi_claude-bootstrap__agent-teams/SKILL.md",
+  "relative_path": "context7_skills/alinaqi_claude-bootstrap__agent-teams/SKILL.md",
+  "size_bytes": 21595,
+  "word_count": 2396,
+  "has_frontmatter": true,
+  "tags": []
+}

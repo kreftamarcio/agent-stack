@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-tdd",
+  "name": "agent-tdd",
+  "slug": "agent-tdd",
+  "full_slug": "context7_verified__agent-tdd",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Test-Driven Development for the Reactive Agents codebase. Effect-TS aware TDD with mandatory timeout flags, Effect.flip error testing, Layer isolation, and dangling-server prevention. Use when implementing any feature or",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/tylerjrbuell_reactive-agents-ts__agent-tdd/SKILL.md",
+  "relative_path": "context7_skills/tylerjrbuell_reactive-agents-ts__agent-tdd/SKILL.md",
+  "size_bytes": 6583,
+  "word_count": 887,
+  "has_frontmatter": true,
+  "tags": []
+}

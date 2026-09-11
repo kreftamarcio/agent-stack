@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:burpsuite-project-parser",
+  "name": "burpsuite-project-parser",
+  "slug": "burpsuite-project-parser",
+  "full_slug": "global_registry__burpsuite-project-parser",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patterns, extracting security audit findings, dumping proxy history or site map data,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5485_bc9354e0f18b_burpsuite-project-parser/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5485_bc9354e0f18b_burpsuite-project-parser/SKILL.md",
+  "size_bytes": 1855,
+  "word_count": 194,
+  "has_frontmatter": true,
+  "tags": []
+}

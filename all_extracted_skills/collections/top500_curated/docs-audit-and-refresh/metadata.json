@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:docs-audit-and-refresh",
+  "name": "docs-audit-and-refresh",
+  "slug": "docs-audit-and-refresh",
+  "full_slug": "top500_curated__docs-audit-and-refresh",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 81.64,
+  "description": "Audit the repository's docs/ content against the current codebase,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/110_docs-audit-and-refresh/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/110_docs-audit-and-refresh/SKILL.md",
+  "size_bytes": 3770,
+  "word_count": 544,
+  "has_frontmatter": true,
+  "tags": []
+}

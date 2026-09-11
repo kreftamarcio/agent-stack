@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-upgrade-advisor",
+  "name": "odoo-upgrade-advisor",
+  "slug": "odoo-upgrade-advisor",
+  "full_slug": "global_registry__odoo-upgrade-advisor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2749_38d29cf6136a_odoo-upgrade-advisor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2749_38d29cf6136a_odoo-upgrade-advisor/SKILL.md",
+  "size_bytes": 1442,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

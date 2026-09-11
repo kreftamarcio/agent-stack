@@ -1,0 +1,15 @@
+{
+  "name": "vercel-deploy",
+  "description": "Deploy applications and websites to Vercel. Use this skill when the user requests deployment actions such as \"Deploy my app\", \"Deploy this to production\", \"Create a preview deployment\", \"Deploy and give me the link\", or \"Push this live\". No authentication required - returns preview URL and claimable deployment link.",
+  "url": "https://raw.githubusercontent.com/bytedance/deer-flow/refs/heads/main/skills/public/vercel-deploy-claimable/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "efd56fd",
+  "benchmarkScore": 100,
+  "project": "/bytedance/deer-flow",
+  "installCount": 3,
+  "relevance": 55.708984375,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "vercel"
+  ]
+}

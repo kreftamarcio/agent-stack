@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:differential-review",
+  "name": "differential-review",
+  "slug": "differential-review",
+  "full_slug": "global_registry__differential-review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Security-focused code review for PRs, commits, and diffs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5789_ee10c8040524_differential-review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5789_ee10c8040524_differential-review/SKILL.md",
+  "size_bytes": 1386,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

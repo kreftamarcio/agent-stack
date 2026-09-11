@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hugging-face-cli",
+  "name": "hugging-face-cli",
+  "slug": "hugging-face-cli",
+  "full_slug": "global_registry__hugging-face-cli",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6109_afde706c3908_hugging-face-cli/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6109_afde706c3908_hugging-face-cli/SKILL.md",
+  "size_bytes": 1601,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

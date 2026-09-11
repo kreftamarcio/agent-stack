@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:using-git-worktrees",
+  "name": "using-git-worktrees",
+  "slug": "using-git-worktrees",
+  "full_slug": "global_registry__using-git-worktrees",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3050_447749ec9d0d_using-git-worktrees/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3050_447749ec9d0d_using-git-worktrees/SKILL.md",
+  "size_bytes": 1394,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

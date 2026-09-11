@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:speech",
+  "name": "speech",
+  "slug": "speech",
+  "full_slug": "official_providers__speech",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.03,
+  "description": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in v",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/OpenAI/skills/speech_55119c360924/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/OpenAI/skills/speech_55119c360924/SKILL.md",
+  "size_bytes": 7241,
+  "word_count": 1006,
+  "has_frontmatter": true,
+  "tags": []
+}

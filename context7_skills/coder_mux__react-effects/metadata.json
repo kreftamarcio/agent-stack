@@ -1,0 +1,17 @@
+{
+  "name": "react-effects",
+  "description": "Guidelines for when to use (and avoid) useEffect in React components",
+  "url": "https://raw.githubusercontent.com/coder/mux/refs/heads/main/.mux/skills/react-effects/SKILL.md",
+  "project": "/coder/mux",
+  "verified": true,
+  "versionCommitSha": "d409284",
+  "benchmarkScore": 82,
+  "installCount": 15,
+  "relevance": 52.25681686401367,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 711
+}

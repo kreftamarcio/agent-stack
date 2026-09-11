@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aws-cdk-python-setup",
+  "name": "aws-cdk-python-setup",
+  "slug": "aws-cdk-python-setup",
+  "full_slug": "global_registry__aws-cdk-python-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.36,
+  "description": "Setup and initialization guide for developing AWS CDK (Cloud Development Kit) applications in Python. This skill enables users to configure environment prerequisites, create new CDK projects, manage dependencies, and dep",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1023_f3716e7a0cbc_aws-cdk-python-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1023_f3716e7a0cbc_aws-cdk-python-setup/SKILL.md",
+  "size_bytes": 2621,
+  "word_count": 378,
+  "has_frontmatter": true,
+  "tags": []
+}

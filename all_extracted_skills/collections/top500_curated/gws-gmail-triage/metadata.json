@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-gmail-triage",
+  "name": "gws-gmail-triage",
+  "slug": "gws-gmail-triage",
+  "full_slug": "top500_curated__gws-gmail-triage",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.67,
+  "description": "Gmail: Show unread inbox summary (sender, subject, date).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/477_gws-gmail-triage/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/477_gws-gmail-triage/SKILL.md",
+  "size_bytes": 1219,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

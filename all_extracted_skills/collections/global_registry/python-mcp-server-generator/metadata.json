@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:python-mcp-server-generator",
+  "name": "python-mcp-server-generator",
+  "slug": "python-mcp-server-generator",
+  "full_slug": "global_registry__python-mcp-server-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.4,
+  "description": "Generate a complete MCP server project in Python with tools, resources, and proper configuration",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0931_ad3c71450286_python-mcp-server-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0931_ad3c71450286_python-mcp-server-generator/SKILL.md",
+  "size_bytes": 3957,
+  "word_count": 577,
+  "has_frontmatter": true,
+  "tags": []
+}

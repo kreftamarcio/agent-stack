@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:ai-elements",
+  "name": "ai-elements",
+  "slug": "ai-elements",
+  "full_slug": "vercel_v0__ai-elements",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Build AI chat interfaces using ai-elements components — conversations, messages, tool displays, prompt inputs, and more. Use when the user wants to build a chatbot, AI assistant UI, or any AI-powered chat interface.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/ai-elements/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/ai-elements/SKILL.md",
+  "size_bytes": 7246,
+  "word_count": 971,
+  "has_frontmatter": true,
+  "tags": []
+}

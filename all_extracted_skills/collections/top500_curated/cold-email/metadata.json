@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:cold-email",
+  "name": "cold-email",
+  "slug": "cold-email",
+  "full_slug": "top500_curated__cold-email",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.67,
+  "description": "Write B2B cold emails and follow-up sequences that get replies. Use when the user wants to write cold outreach emails, prospecting emails, cold email campaigns, sales development emails, or SDR emails. Also use when the ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/180_cold-email/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/180_cold-email/SKILL.md",
+  "size_bytes": 7350,
+  "word_count": 1108,
+  "has_frontmatter": true,
+  "tags": []
+}

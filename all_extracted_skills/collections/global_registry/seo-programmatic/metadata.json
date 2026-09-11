@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-programmatic",
+  "name": "seo-programmatic",
+  "slug": "seo-programmatic",
+  "full_slug": "global_registry__seo-programmatic",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL systems, internal linking, quality gates, and index-bloat safeguards for pages at scale.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6862_5723528e0c9f_seo-programmatic/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6862_5723528e0c9f_seo-programmatic/SKILL.md",
+  "size_bytes": 1743,
+  "word_count": 172,
+  "has_frontmatter": true,
+  "tags": []
+}

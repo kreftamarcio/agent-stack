@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:docs-update-from-diff",
+  "name": "docs-update-from-diff",
+  "slug": "docs-update-from-diff",
+  "full_slug": "global_registry__docs-update-from-diff",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 82.13,
+  "description": "Review local code changes with git diff and update the official",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0099_4777e0db24cd_docs-update-from-diff/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0099_4777e0db24cd_docs-update-from-diff/SKILL.md",
+  "size_bytes": 4269,
+  "word_count": 633,
+  "has_frontmatter": true,
+  "tags": []
+}

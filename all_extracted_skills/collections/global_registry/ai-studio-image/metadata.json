@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-studio-image",
+  "name": "ai-studio-image",
+  "slug": "ai-studio-image",
+  "full_slug": "global_registry__ai-studio-image",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 20.21,
+  "description": "Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3830_0eae35dd7a53_ai-studio-image/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3830_0eae35dd7a53_ai-studio-image/SKILL.md",
+  "size_bytes": 1540,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

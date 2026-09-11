@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-lora-space-builder",
+  "name": "huggingface-lora-space-builder",
+  "slug": "huggingface-lora-space-builder",
+  "full_slug": "global_registry__huggingface-lora-space-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0726_79bf40f75433_huggingface-lora-space-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0726_79bf40f75433_huggingface-lora-space-builder/SKILL.md",
+  "size_bytes": 33829,
+  "word_count": 4994,
+  "has_frontmatter": true,
+  "tags": []
+}

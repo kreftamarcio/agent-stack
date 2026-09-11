@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-angular",
+  "name": "markstream-angular",
+  "slug": "markstream-angular",
+  "full_slug": "global_registry__markstream-angular",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.8,
+  "description": "Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and optional peer features.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7890_f9f304cc5c03_markstream-angular/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7890_f9f304cc5c03_markstream-angular/SKILL.md",
+  "size_bytes": 1613,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

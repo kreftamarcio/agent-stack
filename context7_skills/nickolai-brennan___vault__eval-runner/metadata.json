@@ -1,0 +1,16 @@
+{
+  "name": "eval-runner",
+  "description": "Create and run agent evals to verify AI output quality. Use when the user asks to test agent outputs, create eval cases, or benchmark skill performance.",
+  "url": "https://raw.githubusercontent.com/nickolai-brennan/__vault/refs/heads/main/ai-automation/skills/eval-runner/SKILL.md",
+  "project": "/nickolai-brennan/__vault",
+  "verified": false,
+  "versionCommitSha": "daefd9d",
+  "benchmarkScore": 72,
+  "relevance": 61.930660247802734,
+  "trustScore": 8.6,
+  "matched_queries": [
+    "eval"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 903
+}

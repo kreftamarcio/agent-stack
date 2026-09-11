@@ -1,0 +1,15 @@
+{
+  "name": "langchain4j-rag-implementation-patterns",
+  "description": "Provides Retrieval-Augmented Generation (RAG) implementation patterns with LangChain4j for Java. Generates document ingestion pipelines, embedding stores, vector search, and semantic search capabilities. Use when building chat-with-documents systems, document Q&A over PDFs or text files, AI assistants with knowledge bases, semantic search over document repositories, or knowledge-enhanced AI applications with source attribution.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-java/skills/langchain4j-rag-implementation-patterns/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "a02e282",
+  "benchmarkScore": 78,
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "installCount": 22,
+  "relevance": 52.916263580322266,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "rag"
+  ]
+}

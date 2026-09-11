@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:git-pushing",
+  "name": "git-pushing",
+  "slug": "git-pushing",
+  "full_slug": "global_registry__git-pushing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.73,
+  "description": "Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordinary non-release pushes when explicitly asked to push, save work remotely, or share a completed change.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4484_85d967fbed6a_git-pushing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4484_85d967fbed6a_git-pushing/SKILL.md",
+  "size_bytes": 1613,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

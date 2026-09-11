@@ -1,0 +1,15 @@
+{
+  "skillScope": "global",
+  "skillLoadMode": "discover",
+  "memoryScope": null,
+  "knowledgeEditPolicy": null,
+  "threadSearchScope": null,
+  "enableMemorySuggestions": true,
+  "enableSkillSuggestions": true,
+  "enablePromptSuggestions": true,
+  "autoSaveMemories": false,
+  "autoSaveSkills": false,
+  "autoSaveAgents": false,
+  "autoSavePrompts": false,
+  "memorySaveDestination": "user"
+}

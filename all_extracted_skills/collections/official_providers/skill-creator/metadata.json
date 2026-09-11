@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:skill-creator",
+  "name": "skill-creator",
+  "slug": "skill-creator",
+  "full_slug": "official_providers__skill-creator",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.31,
+  "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Kimi's capabilities with specialized knowledge, workflows, or tool integrati",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Moonshot_Kimi/kimi-cli/skill-creator_920f617c2427/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Moonshot_Kimi/kimi-cli/skill-creator_920f617c2427/SKILL.md",
+  "size_bytes": 18120,
+  "word_count": 2593,
+  "has_frontmatter": true,
+  "tags": []
+}

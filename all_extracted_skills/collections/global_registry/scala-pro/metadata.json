@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scala-pro",
+  "name": "scala-pro",
+  "slug": "scala-pro",
+  "full_slug": "global_registry__scala-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and reactive architectures.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2880_dad903ef231d_scala-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2880_dad903ef231d_scala-pro/SKILL.md",
+  "size_bytes": 1454,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:doublecheck",
+  "name": "doublecheck",
+  "slug": "doublecheck",
+  "full_slug": "context7_verified__doublecheck",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.2,
+  "description": "Three-layer verification pipeline for AI output. Extracts verifiable claims, finds supporting or contradicting sources via web search, runs adversarial review for hallucination patterns, and produces a structured verific",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/github_awesome-copilot__doublecheck/SKILL.md",
+  "relative_path": "context7_skills/github_awesome-copilot__doublecheck/SKILL.md",
+  "size_bytes": 15891,
+  "word_count": 2417,
+  "has_frontmatter": true,
+  "tags": []
+}

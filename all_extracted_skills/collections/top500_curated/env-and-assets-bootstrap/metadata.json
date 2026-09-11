@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:env-and-assets-bootstrap",
+  "name": "env-and-assets-bootstrap",
+  "slug": "env-and-assets-bootstrap",
+  "full_slug": "top500_curated__env-and-assets-bootstrap",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.53,
+  "description": "Rigor Setup skill for README-first deep learning repo reproduction. Use when the task is specifically to prepare a conservative conda-first environment, checkpoint and dataset path assumptions, cache location hints, and ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/484_env-and-assets-bootstrap/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/484_env-and-assets-bootstrap/SKILL.md",
+  "size_bytes": 2366,
+  "word_count": 332,
+  "has_frontmatter": true,
+  "tags": []
+}

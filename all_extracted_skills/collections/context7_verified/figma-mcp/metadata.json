@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:figma-mcp",
+  "name": "figma-mcp",
+  "slug": "figma-mcp",
+  "full_slug": "context7_verified__figma-mcp",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.1,
+  "description": "Use the Figma MCP server to translate a Figma design into a Vue page or component layout. Use when the user provides a Figma URL, asks to implement a design, or wants to draft a page layout from Figma.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/modrinth_code__figma-mcp/SKILL.md",
+  "relative_path": "context7_skills/modrinth_code__figma-mcp/SKILL.md",
+  "size_bytes": 973,
+  "word_count": 150,
+  "has_frontmatter": true,
+  "tags": []
+}

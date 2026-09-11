@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sveltekit",
+  "name": "sveltekit",
+  "slug": "sveltekit",
+  "full_slug": "global_registry__sveltekit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build full-stack web applications with SvelteKit \\u2014 file-based routing, SSR, SSG, API routes, and form actions in one framework.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6993_3f05203b8a36_sveltekit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6993_3f05203b8a36_sveltekit/SKILL.md",
+  "size_bytes": 1471,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

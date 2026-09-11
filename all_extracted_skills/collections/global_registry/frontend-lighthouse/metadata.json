@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-lighthouse",
+  "name": "frontend-lighthouse",
+  "slug": "frontend-lighthouse",
+  "full_slug": "global_registry__frontend-lighthouse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, median runs, and CI artifacts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2509_d273e336dd59_frontend-lighthouse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2509_d273e336dd59_frontend-lighthouse/SKILL.md",
+  "size_bytes": 1420,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

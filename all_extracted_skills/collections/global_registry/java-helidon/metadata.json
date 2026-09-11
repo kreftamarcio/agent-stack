@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:java-helidon",
+  "name": "java-helidon",
+  "slug": "java-helidon",
+  "full_slug": "global_registry__java-helidon",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Get best practices for developing applications with Helidon 4 (SE and MP). Use when working with Helidon SE or Helidon MP, HttpService routing, Helidon DB Client, MicroProfile Config, Helidon Security, or Helidon testing",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0825_3c6c2f5e9116_java-helidon/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0825_3c6c2f5e9116_java-helidon/SKILL.md",
+  "size_bytes": 18124,
+  "word_count": 1929,
+  "has_frontmatter": true,
+  "tags": []
+}

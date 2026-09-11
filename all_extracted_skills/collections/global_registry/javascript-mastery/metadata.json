@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:javascript-mastery",
+  "name": "javascript-mastery",
+  "slug": "javascript-mastery",
+  "full_slug": "global_registry__javascript-mastery",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.93,
+  "description": "33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://github.com/leonardomso/33-js-concepts).",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4903_0aedb953b231_javascript-mastery/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4903_0aedb953b231_javascript-mastery/SKILL.md",
+  "size_bytes": 1517,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

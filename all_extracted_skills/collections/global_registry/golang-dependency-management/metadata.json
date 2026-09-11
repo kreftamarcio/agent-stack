@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-dependency-management",
+  "name": "golang-dependency-management",
+  "slug": "golang-dependency-management",
+  "full_slug": "global_registry__golang-dependency-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Dependency management for Golang projects — go.mod and go.sum, `go get` install and upgrade flows, Minimal Version Selection, conflict resolution with replace/exclude/retract, `govulncheck` scanning of the module tree, o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1064_eff180467544_golang-dependency-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1064_eff180467544_golang-dependency-management/SKILL.md",
+  "size_bytes": 10564,
+  "word_count": 1383,
+  "has_frontmatter": true,
+  "tags": []
+}

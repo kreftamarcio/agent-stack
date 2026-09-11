@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ingest-youtube",
+  "name": "ingest-youtube",
+  "slug": "ingest-youtube",
+  "full_slug": "global_registry__ingest-youtube",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT cleanup, metadata frontmatter, and capture-seed stubs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6157_2bf62517d002_ingest-youtube/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6157_2bf62517d002_ingest-youtube/SKILL.md",
+  "size_bytes": 1548,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

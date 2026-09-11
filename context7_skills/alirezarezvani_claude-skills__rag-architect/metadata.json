@@ -1,0 +1,17 @@
+{
+  "name": "rag-architect",
+  "description": "Use when the user asks to design RAG pipelines, optimize retrieval strategies, choose embedding models, implement vector search, or build knowledge retrieval systems.",
+  "url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/refs/heads/main/engineering/rag-architect/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "17228ef",
+  "benchmarkScore": 72,
+  "installCount": 4,
+  "project": "/alirezarezvani/claude-skills",
+  "relevance": 67.61338806152344,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "rag"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 941
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:angular-state-management",
+  "name": "angular-state-management",
+  "slug": "angular-state-management",
+  "full_slug": "global_registry__angular-state-management",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.07,
+  "description": "Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing component stores, choosing between state solutions, or migrating from legacy patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4825_be0fceda2d2f_angular-state-management/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4825_be0fceda2d2f_angular-state-management/SKILL.md",
+  "size_bytes": 1678,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

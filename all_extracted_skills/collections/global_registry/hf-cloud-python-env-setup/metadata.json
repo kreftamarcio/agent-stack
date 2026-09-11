@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hf-cloud-python-env-setup",
+  "name": "hf-cloud-python-env-setup",
+  "slug": "hf-cloud-python-env-setup",
+  "full_slug": "global_registry__hf-cloud-python-env-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0724_9c26d4890618_hf-cloud-python-env-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0724_9c26d4890618_hf-cloud-python-env-setup/SKILL.md",
+  "size_bytes": 6723,
+  "word_count": 933,
+  "has_frontmatter": true,
+  "tags": []
+}

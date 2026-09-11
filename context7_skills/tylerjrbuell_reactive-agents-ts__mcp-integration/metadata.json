@@ -1,0 +1,14 @@
+{
+  "name": "mcp-integration",
+  "description": "MCP client integration patterns for packages/tools/src/mcp/. Docker container lifecycle, transport auto-detection, two-phase container naming, and cleanup. Use when working on MCP server configuration, docker-based MCP tools, or the mcp-client.",
+  "url": "https://raw.githubusercontent.com/tylerjrbuell/reactive-agents-ts/refs/heads/main/.agents/skills/mcp-integration/SKILL.md",
+  "project": "/tylerjrbuell/reactive-agents-ts",
+  "verified": true,
+  "versionCommitSha": "eb63c8f",
+  "benchmarkScore": 78,
+  "relevance": 46.947898864746094,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "mcp"
+  ]
+}

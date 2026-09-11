@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apify-influencer-discovery",
+  "name": "apify-influencer-discovery",
+  "slug": "apify-influencer-discovery",
+  "full_slug": "global_registry__apify-influencer-discovery",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Find and evaluate influencers for brand partnerships, verify authenticity, and track collaboration performance across Instagram, Facebook, YouTube, and TikTok.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4029_2cea87a01195_apify-influencer-discovery/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4029_2cea87a01195_apify-influencer-discovery/SKILL.md",
+  "size_bytes": 1641,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

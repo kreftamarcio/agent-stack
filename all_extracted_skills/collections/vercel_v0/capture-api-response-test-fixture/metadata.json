@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:capture-api-response-test-fixture",
+  "name": "capture-api-response-test-fixture",
+  "slug": "capture-api-response-test-fixture",
+  "full_slug": "vercel_v0__capture-api-response-test-fixture",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Capture API response test fixture.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/capture-api-response-test-fixture/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/capture-api-response-test-fixture/SKILL.md",
+  "size_bytes": 2164,
+  "word_count": 276,
+  "has_frontmatter": true,
+  "tags": []
+}

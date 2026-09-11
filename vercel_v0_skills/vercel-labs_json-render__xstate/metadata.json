@@ -1,0 +1,15 @@
+{
+  "name": "xstate",
+  "description": "XState Store adapter for json-render's StateStore interface. Use when integrating json-render with @xstate/store for state management via @json-render/xstate.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/xstate/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 100,
+  "installCount": 10,
+  "relevance": 104.46871185302734,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

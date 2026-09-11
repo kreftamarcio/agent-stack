@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:eas-hosting",
+  "name": "eas-hosting",
+  "slug": "eas-hosting",
+  "full_slug": "global_registry__eas-hosting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.19,
+  "description": "EAS service (paid). Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, run eas deploy for production and PR preview URLs, manage environment secrets and custom domains, and work withi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1403_fba0c6493947_eas-hosting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1403_fba0c6493947_eas-hosting/SKILL.md",
+  "size_bytes": 11515,
+  "word_count": 1575,
+  "has_frontmatter": true,
+  "tags": []
+}

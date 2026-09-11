@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pc-games",
+  "name": "pc-games",
+  "slug": "pc-games",
+  "full_slug": "global_registry__pc-games",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.97,
+  "description": "PC and console game development principles. Engine selection, platform features, optimization strategies.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3392_a6e80b1b7e14_pc-games/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3392_a6e80b1b7e14_pc-games/SKILL.md",
+  "size_bytes": 1327,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

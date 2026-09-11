@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pagespeed-enhancer",
+  "name": "pagespeed-enhancer",
+  "slug": "pagespeed-enhancer",
+  "full_slug": "global_registry__pagespeed-enhancer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.17,
+  "description": "Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars \\u2014 Performance, Accessibility, Best Practices, and SEO \\u2014 in structured batches.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4543_59832c94c53b_pagespeed-enhancer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4543_59832c94c53b_pagespeed-enhancer/SKILL.md",
+  "size_bytes": 1631,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

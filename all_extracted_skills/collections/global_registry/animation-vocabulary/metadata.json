@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:animation-vocabulary",
+  "name": "animation-vocabulary",
+  "slug": "animation-vocabulary",
+  "full_slug": "global_registry__animation-vocabulary",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.24,
+  "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0351_443f5dff4c2d_animation-vocabulary/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0351_443f5dff4c2d_animation-vocabulary/SKILL.md",
+  "size_bytes": 13128,
+  "word_count": 2159,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:langfuse",
+  "name": "langfuse",
+  "slug": "langfuse",
+  "full_slug": "global_registry__langfuse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI. Essential for debugging, monitoring, and i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6221_fbaa5b558726_langfuse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6221_fbaa5b558726_langfuse/SKILL.md",
+  "size_bytes": 1748,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

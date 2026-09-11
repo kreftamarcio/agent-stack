@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:markstream-install",
+  "name": "markstream-install",
+  "slug": "markstream-install",
+  "full_slug": "global_registry__markstream-install",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Install and configure Markstream streaming Markdown renderers for Vue, React, Svelte, Angular, Nuxt, Next.js, and Vue 2 applications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4242_d6e4b8da1df3_markstream-install/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4242_d6e4b8da1df3_markstream-install/SKILL.md",
+  "size_bytes": 1558,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

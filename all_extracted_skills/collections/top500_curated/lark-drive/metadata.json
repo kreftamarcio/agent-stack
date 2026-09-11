@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-drive",
+  "name": "lark-drive",
+  "slug": "lark-drive",
+  "full_slug": "top500_curated__lark-drive",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.55,
+  "description": "飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入。用户需要整理云盘目录、处理云空间资源 URL/token、判断链接类型/真实 token/标题，或导入 Word/Markdown/Excel/CSV/PPTX/.base 为 docx/sheet/bitable/",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/258_lark-drive/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/258_lark-drive/SKILL.md",
+  "size_bytes": 25249,
+  "word_count": 1390,
+  "has_frontmatter": true,
+  "tags": []
+}

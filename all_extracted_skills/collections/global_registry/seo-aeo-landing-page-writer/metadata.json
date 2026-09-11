@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-aeo-landing-page-writer",
+  "name": "seo-aeo-landing-page-writer",
+  "slug": "seo-aeo-landing-page-writer",
+  "full_slug": "global_registry__seo-aeo-landing-page-writer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Writes complete, structured landing pages optimized for SEO ranking, AEO citation, and visitor conversion. Activate when the user wants to write or generate a landing page for a product, service, or offer.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6833_3b820467b16e_seo-aeo-landing-page-writer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6833_3b820467b16e_seo-aeo-landing-page-writer/SKILL.md",
+  "size_bytes": 1748,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

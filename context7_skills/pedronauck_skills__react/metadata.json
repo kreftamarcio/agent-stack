@@ -1,0 +1,17 @@
+{
+  "name": "react",
+  "description": "Comprehensive React development guide covering component architecture, hooks, state management, TypeScript integration, useEffect patterns, and testing with Vitest. Use when creating React components, custom hooks, managing state, or any frontend React code. Essential for React 19+ development.",
+  "url": "https://raw.githubusercontent.com/pedronauck/skills/refs/heads/main/skills/react/SKILL.md",
+  "project": "/pedronauck/skills",
+  "verified": true,
+  "versionCommitSha": "9d5a703",
+  "benchmarkScore": 95,
+  "installCount": 8,
+  "relevance": 55.98969268798828,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1165
+}

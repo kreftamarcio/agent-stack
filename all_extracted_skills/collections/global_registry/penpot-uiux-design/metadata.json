@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:penpot-uiux-design",
+  "name": "penpot-uiux-design",
+  "slug": "penpot-uiux-design",
+  "full_slug": "global_registry__penpot-uiux-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Comprehensive guide for creating professional UI/UX designs in Penpot using MCP tools. Use this skill when: (1) Creating new UI/UX designs for web, mobile, or desktop applications, (2) Building design systems with compon",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0596_cb3ebb6fce42_penpot-uiux-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0596_cb3ebb6fce42_penpot-uiux-design/SKILL.md",
+  "size_bytes": 12950,
+  "word_count": 1741,
+  "has_frontmatter": true,
+  "tags": []
+}

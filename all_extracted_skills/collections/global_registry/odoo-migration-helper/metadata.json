@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-migration-helper",
+  "name": "odoo-migration-helper",
+  "slug": "odoo-migration-helper",
+  "full_slug": "global_registry__odoo-migration-helper",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.65,
+  "description": "Step-by-step guide for migrating Odoo custom modules between versions (v14\\u2192v15\\u2192v16\\u2192v17). Covers API changes, deprecated methods, and view migration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7531_c8d74debf421_odoo-migration-helper/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7531_c8d74debf421_odoo-migration-helper/SKILL.md",
+  "size_bytes": 1573,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

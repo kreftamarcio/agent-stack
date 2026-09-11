@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:m15-anti-pattern",
+  "name": "m15-anti-pattern",
+  "slug": "m15-anti-pattern",
+  "full_slug": "context7_verified__m15-anti-pattern",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.2,
+  "description": "Use when reviewing code for anti-patterns. Keywords: anti-pattern, common mistake, pitfall, code smell, bad practice, code review, is this an anti-pattern, better way to do this, common mistake to avoid, why is this bad,",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/actionbook_rust-skills__m15-anti-pattern/SKILL.md",
+  "relative_path": "context7_skills/actionbook_rust-skills__m15-anti-pattern/SKILL.md",
+  "size_bytes": 4838,
+  "word_count": 790,
+  "has_frontmatter": true,
+  "tags": []
+}

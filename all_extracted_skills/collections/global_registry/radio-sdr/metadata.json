@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:radio-sdr",
+  "name": "radio-sdr",
+  "slug": "radio-sdr",
+  "full_slug": "global_registry__radio-sdr",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.51,
+  "description": "Authorized RF/SDR security research: signal identification, replay-feasibility study in shielded labs, and wireless protocol analysis outside regulated bands.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4695_a98e13484036_radio-sdr/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4695_a98e13484036_radio-sdr/SKILL.md",
+  "size_bytes": 1541,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

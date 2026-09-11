@@ -1,0 +1,15 @@
+{
+  "name": "ai-sdk-5",
+  "description": "Vercel AI SDK 5 patterns. Trigger: When building AI features with AI SDK v5 (chat, streaming, tools/function calling, UIMessage parts), including migration from v4.",
+  "url": "https://raw.githubusercontent.com/prowler-cloud/prowler/refs/heads/master/skills/ai-sdk-5/SKILL.md",
+  "installCount": 16,
+  "project": "/prowler-cloud/prowler",
+  "verified": false,
+  "versionCommitSha": "c8fab49",
+  "benchmarkScore": 62,
+  "relevance": 285.6576232910156,
+  "trustScore": 7.8,
+  "matched_queries": [
+    "ai-sdk"
+  ]
+}

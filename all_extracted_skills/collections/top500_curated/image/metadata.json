@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:image",
+  "name": "image",
+  "slug": "image",
+  "full_slug": "top500_curated__image",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.33,
+  "description": "When the user wants to create, generate, edit, or optimize images for marketing — blog heroes, social graphics, product mockups, profile banners, listing visuals, or brand assets. Also use when the user mentions 'AI imag",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/201_image/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/201_image/SKILL.md",
+  "size_bytes": 15798,
+  "word_count": 2359,
+  "has_frontmatter": true,
+  "tags": []
+}

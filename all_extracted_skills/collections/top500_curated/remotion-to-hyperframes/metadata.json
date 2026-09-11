@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:remotion-to-hyperframes",
+  "name": "remotion-to-hyperframes",
+  "slug": "remotion-to-hyperframes",
+  "full_slug": "top500_curated__remotion-to-hyperframes",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.24,
+  "description": "Port an existing Remotion (React) composition''s source to HyperFrames HTML. Use ONLY on an explicit ask to port/convert/migrate/translate a Remotion source — one-way, Remotion-only. A passing Remotion mention, reference",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/052_remotion-to-hyperframes/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/052_remotion-to-hyperframes/SKILL.md",
+  "size_bytes": 9735,
+  "word_count": 1226,
+  "has_frontmatter": true,
+  "tags": []
+}

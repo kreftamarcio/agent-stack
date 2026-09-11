@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-content-writer",
+  "name": "seo-content-writer",
+  "slug": "seo-content-writer",
+  "full_slug": "global_registry__seo-content-writer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.13,
+  "description": "Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACTIVELY for content creation tasks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7724_59975ae9545b_seo-content-writer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7724_59975ae9545b_seo-content-writer/SKILL.md",
+  "size_bytes": 1647,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

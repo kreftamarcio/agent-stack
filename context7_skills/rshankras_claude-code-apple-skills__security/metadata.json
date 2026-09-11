@@ -1,0 +1,17 @@
+{
+  "name": "security",
+  "description": "Security review and guidance for iOS, macOS, and watchOS apps. Covers secure storage, biometric authentication, network security, and platform-specific patterns. Use when implementing security features or reviewing code for vulnerabilities.",
+  "url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/refs/heads/main/skills/security/SKILL.md",
+  "project": "/rshankras/claude-code-apple-skills",
+  "verified": false,
+  "versionCommitSha": "aa89031",
+  "benchmarkScore": 100,
+  "installCount": 1,
+  "relevance": 53.47482681274414,
+  "trustScore": 8.9,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1103
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:extension-to-functions-codebase",
+  "name": "extension-to-functions-codebase",
+  "slug": "extension-to-functions-codebase",
+  "full_slug": "global_registry__extension-to-functions-codebase",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Serverless",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.87,
+  "description": "Skill for converting an installed Firebase Extension (or extension source) into a standalone Cloud Functions for Firebase codebase or publishable npm package, including V1 to V2 trigger upgrades, lifecycle hooks, and dec",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1428_1157efd32a03_extension-to-functions-codebase/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1428_1157efd32a03_extension-to-functions-codebase/SKILL.md",
+  "size_bytes": 4531,
+  "word_count": 530,
+  "has_frontmatter": true,
+  "tags": []
+}

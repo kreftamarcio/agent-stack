@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-scraper",
+  "name": "firecrawl-scraper",
+  "slug": "firecrawl-scraper",
+  "full_slug": "global_registry__firecrawl-scraper",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.04,
+  "description": "Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API. Use when you need deep content extraction from web pages, page interaction is required (clicking, scrolling, etc.), or you want scree",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8238_91e34ecffd1b_firecrawl-scraper/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8238_91e34ecffd1b_firecrawl-scraper/SKILL.md",
+  "size_bytes": 1716,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

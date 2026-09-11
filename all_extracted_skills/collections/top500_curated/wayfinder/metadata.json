@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:wayfinder",
+  "name": "wayfinder",
+  "slug": "wayfinder",
+  "full_slug": "top500_curated__wayfinder",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.45,
+  "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/140_wayfinder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/140_wayfinder/SKILL.md",
+  "size_bytes": 11908,
+  "word_count": 2000,
+  "has_frontmatter": true,
+  "tags": []
+}

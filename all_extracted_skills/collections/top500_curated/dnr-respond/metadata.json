@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:dnr-respond",
+  "name": "dnr-respond",
+  "slug": "dnr-respond",
+  "full_slug": "top500_curated__dnr-respond",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.43,
+  "description": "Incident response workup for a lead in hand — an alert, an IOC,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/444_dnr-respond/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/444_dnr-respond/SKILL.md",
+  "size_bytes": 13276,
+  "word_count": 1957,
+  "has_frontmatter": true,
+  "tags": []
+}

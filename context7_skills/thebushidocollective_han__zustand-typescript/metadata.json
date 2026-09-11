@@ -1,0 +1,15 @@
+{
+  "name": "zustand-typescript",
+  "description": "Use when working with Zustand in TypeScript projects. Covers type-safe store creation, typed selectors, and advanced TypeScript patterns with Zustand.",
+  "url": "https://raw.githubusercontent.com/thebushidocollective/han/refs/heads/main/plugins/frameworks/zustand/skills/zustand-typescript/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "6b54e4f",
+  "benchmarkScore": 90,
+  "installCount": 29,
+  "project": "/thebushidocollective/han",
+  "relevance": 58.98884201049805,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "typescript"
+  ]
+}

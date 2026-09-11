@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:email-security",
+  "name": "email-security",
+  "slug": "email-security",
+  "full_slug": "global_registry__email-security",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.54,
+  "description": "Authorized email security review: phishing analysis, SPF/DKIM/DMARC header authentication, BEC pattern investigation, and mailbox token abuse research.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1874_e38bf314748b_email-security/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1874_e38bf314748b_email-security/SKILL.md",
+  "size_bytes": 1405,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

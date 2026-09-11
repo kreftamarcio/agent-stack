@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-spaces",
+  "name": "huggingface-spaces",
+  "slug": "huggingface-spaces",
+  "full_slug": "global_registry__huggingface-spaces",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Build, deploy, and maintain applications on Hugging Face Spaces \\u2014 Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1624_096cb1249d52_huggingface-spaces/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1624_096cb1249d52_huggingface-spaces/SKILL.md",
+  "size_bytes": 1546,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

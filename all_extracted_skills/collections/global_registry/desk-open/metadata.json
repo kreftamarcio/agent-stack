@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:desk-open",
+  "name": "desk-open",
+  "slug": "desk-open",
+  "full_slug": "global_registry__desk-open",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.1,
+  "description": "Create and open a new desk in the workshop. Sets up the folder structure, initial journal, and desk identity so the next session that sits down finds the trail.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0954_49cd854cab91_desk-open/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0954_49cd854cab91_desk-open/SKILL.md",
+  "size_bytes": 3042,
+  "word_count": 490,
+  "has_frontmatter": true,
+  "tags": []
+}

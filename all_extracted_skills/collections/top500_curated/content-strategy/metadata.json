@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:content-strategy",
+  "name": "content-strategy",
+  "slug": "content-strategy",
+  "full_slug": "top500_curated__content-strategy",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.86,
+  "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content strategy,\" \"what should I write about,\" \"content ideas,\" \"blog s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/164_content-strategy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/164_content-strategy/SKILL.md",
+  "size_bytes": 18711,
+  "word_count": 2754,
+  "has_frontmatter": true,
+  "tags": []
+}

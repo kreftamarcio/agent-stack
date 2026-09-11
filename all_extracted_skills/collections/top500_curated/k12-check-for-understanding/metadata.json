@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:k12-check-for-understanding",
+  "name": "k12-check-for-understanding",
+  "slug": "k12-check-for-understanding",
+  "full_slug": "top500_curated__k12-check-for-understanding",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.8,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/430_k12-check-for-understanding/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/430_k12-check-for-understanding/SKILL.md",
+  "size_bytes": 8286,
+  "word_count": 1316,
+  "has_frontmatter": true,
+  "tags": []
+}

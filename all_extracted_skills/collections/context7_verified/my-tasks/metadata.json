@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:my-tasks",
+  "name": "my-tasks",
+  "slug": "my-tasks",
+  "full_slug": "context7_verified__my-tasks",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Show all ClickUp tasks assigned to you",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/thebushidocollective_han__my-tasks/SKILL.md",
+  "relative_path": "context7_skills/thebushidocollective_han__my-tasks/SKILL.md",
+  "size_bytes": 900,
+  "word_count": 148,
+  "has_frontmatter": true,
+  "tags": []
+}

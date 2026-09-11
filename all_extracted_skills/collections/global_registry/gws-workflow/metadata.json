@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow",
+  "name": "gws-workflow",
+  "slug": "gws-workflow",
+  "full_slug": "global_registry__gws-workflow",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.18,
+  "description": "Google Workflow: Cross-service productivity workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1239_d9f1c224db88_gws-workflow/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1239_d9f1c224db88_gws-workflow/SKILL.md",
+  "size_bytes": 1422,
+  "word_count": 170,
+  "has_frontmatter": true,
+  "tags": []
+}

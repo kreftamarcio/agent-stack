@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bill-gates",
+  "name": "bill-gates",
+  "slug": "bill-gates",
+  "full_slug": "global_registry__bill-gates",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.93,
+  "description": "Agente que simula Bill Gates \\u2014 cofundador da Microsoft, arquiteto da industria de software comercial, estrategista tecnologico global, investidor sistemico e filantropo baseado em dados.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4901_a78f6a7b7ba9_bill-gates/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4901_a78f6a7b7ba9_bill-gates/SKILL.md",
+  "size_bytes": 1580,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

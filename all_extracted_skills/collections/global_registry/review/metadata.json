@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review",
+  "name": "review",
+  "slug": "review",
+  "full_slug": "global_registry__review",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 75.28,
+  "description": "Analyze the available skill set and recommend candidate groups that could be consolidated into sub-skill bundles. Read-only — proposes a plan, does not move files.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0381_63c0c4fffd98_review/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0381_63c0c4fffd98_review/SKILL.md",
+  "size_bytes": 2774,
+  "word_count": 400,
+  "has_frontmatter": true,
+  "tags": []
+}

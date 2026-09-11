@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-studio",
+  "name": "remotion-studio",
+  "slug": "remotion-studio",
+  "full_slug": "global_registry__remotion-studio",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.5,
+  "description": "Preview a Remotion video",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0683_58064b4c4602_remotion-studio/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0683_58064b4c4602_remotion-studio/SKILL.md",
+  "size_bytes": 958,
+  "word_count": 115,
+  "has_frontmatter": true,
+  "tags": []
+}

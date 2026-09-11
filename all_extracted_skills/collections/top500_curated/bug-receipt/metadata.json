@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:bug-receipt",
+  "name": "bug-receipt",
+  "slug": "bug-receipt",
+  "full_slug": "top500_curated__bug-receipt",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.8,
+  "description": "Close defects and incidents with a BUG RECEIPT and VERIFIED, PARTIAL, or BLOCKED status after diagnosis, repair, or recovery.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/395_bug-receipt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/395_bug-receipt/SKILL.md",
+  "size_bytes": 4361,
+  "word_count": 624,
+  "has_frontmatter": true,
+  "tags": []
+}

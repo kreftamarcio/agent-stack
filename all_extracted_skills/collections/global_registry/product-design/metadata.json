@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:product-design",
+  "name": "product-design",
+  "slug": "product-design",
+  "full_slug": "global_registry__product-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design de produto nivel Apple \\u2014 sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipografia, cor, espacamento, motion des",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6622_2d4a58ece7b8_product-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6622_2d4a58ece7b8_product-design/SKILL.md",
+  "size_bytes": 1762,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

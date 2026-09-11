@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:nextjs-expert",
+  "name": "nextjs-expert",
+  "slug": "nextjs-expert",
+  "full_slug": "vercel_v0__nextjs-expert",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Use this skill when you need expert guidance on Next.js development, including App Router implementation, Server/Client Components, data fetching strategies, routing patterns, performance optimization, and modern React b",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/raisiqueira_claude-code-plugins__nextjs-expert/SKILL.md",
+  "relative_path": "vercel_v0_skills/raisiqueira_claude-code-plugins__nextjs-expert/SKILL.md",
+  "size_bytes": 12018,
+  "word_count": 1504,
+  "has_frontmatter": true,
+  "tags": []
+}

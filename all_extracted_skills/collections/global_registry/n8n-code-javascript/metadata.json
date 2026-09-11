@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-code-javascript",
+  "name": "n8n-code-javascript",
+  "slug": "n8n-code-javascript",
+  "full_slug": "global_registry__n8n-code-javascript",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.12,
+  "description": "Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with dates using DateTime, troubleshooting Code node errors, or ch",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4802_f8b5a7a02103_n8n-code-javascript/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4802_f8b5a7a02103_n8n-code-javascript/SKILL.md",
+  "size_bytes": 1748,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

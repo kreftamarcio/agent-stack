@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:neon-postgres",
+  "name": "neon-postgres",
+  "slug": "neon-postgres",
+  "full_slug": "global_registry__neon-postgres",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.86,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0967_c15b0ed50df7_neon-postgres/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0967_c15b0ed50df7_neon-postgres/SKILL.md",
+  "size_bytes": 16545,
+  "word_count": 2164,
+  "has_frontmatter": true,
+  "tags": []
+}

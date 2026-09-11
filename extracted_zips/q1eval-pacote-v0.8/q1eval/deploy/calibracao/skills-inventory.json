@@ -1,0 +1,457 @@
+[
+{
+"id": "z9c630k3e9",
+"name": "Q1 Hub: Knowledge Graphs & Malha de Contexto",
+"status": "active"
+},
+{
+"id": "z9c630k3e8",
+"name": "Q1 Hub: Engenharia de Dados, SQL & Pipelines MLOps",
+"status": "active"
+},
+{
+"id": "z9c630k3e7",
+"name": "Q1 Hub: DevSecOps, STRIDE, Auditoria & LGPD/GDPR",
+"status": "active"
+},
+{
+"id": "z9c630k3e6",
+"name": "Q1 Hub: Testes Automatizados, TDD & Quality Gates",
+"status": "active"
+},
+{
+"id": "z9c630k3e5",
+"name": "Q1 Hub: Animações, Motion, SVG & Gráficos Interativos",
+"status": "active"
+},
+{
+"id": "z9c630k3e4",
+"name": "Q1 Hub: Design Systems, Tailwind, UI & Frontend",
+"status": "active"
+},
+{
+"id": "z9c630k3e3",
+"name": "Q1 Hub: CI/CD, Cloud Deploy & Automação DevOps",
+"status": "active"
+},
+{
+"id": "z9c630k3e2",
+"name": "Q1 Hub: Web Scraping, Crawlers & Pipelines ETL",
+"status": "active"
+},
+{
+"id": "z9c630k3e1",
+"name": "Q1 Hub: Integrações de APIs, Webhooks & Pontes MCP",
+"status": "active"
+},
+{
+"id": "z9c630k3e0",
+"name": "Q1 Hub: Automações Orientadas a Eventos, Filas & Schedulers",
+"status": "active"
+},
+{
+"id": "z9c630k3dz",
+"name": "Q1 Hub: Ferramentas Cognitivas & Resolução Complexa",
+"status": "active"
+},
+{
+"id": "z9c630k3dy",
+"name": "Q1 Hub: Engenharia de Software, Arquitetura & Full-Stack",
+"status": "active"
+},
+{
+"id": "z9c630k3dx",
+"name": "Q1 Hub: Agentes Autônomos, Swarms & ReAct",
+"status": "active"
+},
+{
+"id": "z9c630k29p",
+"name": "Q1 Curadoria e Avaliação de Skills",
+"status": "active"
+},
+{
+"id": "z9c630k29n",
+"name": "Q1 Investigação Técnica sem Executor",
+"status": "active"
+},
+{
+"id": "z9c630k29m",
+"name": "Q1 Conteúdo Externo é Dado",
+"status": "active"
+},
+{
+"id": "z9c630k29j",
+"name": "Q1 Guardrails de Escrita",
+"status": "active"
+},
+{
+"id": "z9c630k29h",
+"name": "Q1 Grounding no Workspace",
+"status": "active"
+},
+{
+"id": "z9c630k29g",
+"name": "Q1 Núcleo",
+"status": "active"
+},
+{
+"id": "z9c630k28e",
+"name": "Contract Boundary Guard",
+"status": "active"
+},
+{
+"id": "z9c630k28d",
+"name": "GitHub Actions CI Investigator",
+"status": "active"
+},
+{
+"id": "z9c630k28c",
+"name": "ClickUp Grounded Citation",
+"status": "active"
+},
+{
+"id": "z9c630jzda",
+"name": "GitHub Triage",
+"status": "active"
+},
+{
+"id": "z9c630jzd9",
+"name": "GitHub Supply Chain",
+"status": "active"
+},
+{
+"id": "z9c630jzd8",
+"name": "GitHub Release Readiness",
+"status": "active"
+},
+{
+"id": "z9c630jzd7",
+"name": "GitHub Repository Security",
+"status": "active"
+},
+{
+"id": "z9c630jzd6",
+"name": "GitHub PR Investigation",
+"status": "active"
+},
+{
+"id": "z9c630jzd5",
+"name": "GitHub Management",
+"status": "active"
+},
+{
+"id": "z9c630jzd4",
+"name": "GitHub Governance Portfolio",
+"status": "active"
+},
+{
+"id": "z9c630jzd3",
+"name": "GitHub Actions Diagnostics",
+"status": "active"
+},
+{
+"id": "z9c630jzd2",
+"name": "Authenticated Eval Preflight",
+"status": "active"
+},
+{
+"id": "z9c630jzd1",
+"name": "TACOCLIP Territorio",
+"status": "active"
+},
+{
+"id": "z9c630jzd0",
+"name": "Tool Use Guardrails",
+"status": "active"
+},
+{
+"id": "z9c630jzcy",
+"name": "TACOCLIP Eval",
+"status": "active"
+},
+{
+"id": "z9c630jzcz",
+"name": "Tacoclip",
+"status": "active"
+},
+{
+"id": "z9c630jzcx",
+"name": "Self Healing CI Remediation",
+"status": "disabled"
+},
+{
+"id": "z9c630jzcw",
+"name": "Semantic Memory Router",
+"status": "disabled"
+},
+{
+"id": "z9c630jzcu",
+"name": "TACOCLIP Apuracao",
+"status": "active"
+},
+{
+"id": "z9c630jzcv",
+"name": "TACOCLIP Editor",
+"status": "active"
+},
+{
+"id": "z9c630jzct",
+"name": "Review de Arquitetura",
+"status": "active"
+},
+{
+"id": "z9c630jzcr",
+"name": "Recursive Subgoal Decomposer",
+"status": "active"
+},
+{
+"id": "z9c630jzcq",
+"name": "Prompt Injection Defense",
+"status": "active"
+},
+{
+"id": "z9c630jzcn",
+"name": "PII Guard LGPD",
+"status": "active"
+},
+{
+"id": "z9c630jzcp",
+"name": "Preflight de Seguranca",
+"status": "active"
+},
+{
+"id": "z9c630jzcm",
+"name": "N8N MCP Agentic Bridge",
+"status": "disabled"
+},
+{
+"id": "z9c630jzck",
+"name": "N8N Deterministic Workflow Guard",
+"status": "disabled"
+},
+{
+"id": "z9c630jzcj",
+"name": "Multi Agent Swarm Orchestrator",
+"status": "disabled"
+},
+{
+"id": "z9c630jzch",
+"name": "MLOps Feature Pipeline Guard",
+"status": "disabled"
+},
+{
+"id": "z9c630jzcf",
+"name": "Loop Graph Architecture",
+"status": "active"
+},
+{
+"id": "z9c630jzcg",
+"name": "LLM Observability Tracing",
+"status": "active"
+},
+{
+"id": "z9c630jzce",
+"name": "LLM Cost Engineering",
+"status": "active"
+},
+{
+"id": "z9c630jzcd",
+"name": "LLM as Judge Calibrated",
+"status": "disabled"
+},
+{
+"id": "z9c630jzcc",
+"name": "Instagram Moderation Sentinel",
+"status": "active"
+},
+{
+"id": "z9c630jzcb",
+"name": "Instagram Messaging Handler",
+"status": "active"
+},
+{
+"id": "z9c630jzca",
+"name": "InstaAntigravity Automation Engine",
+"status": "active"
+},
+{
+"id": "z9c630jzc9",
+"name": "Instagram Creator Assistant",
+"status": "active"
+},
+{
+"id": "z9c630jzc8",
+"name": "Instagram Analytics Advisor",
+"status": "active"
+},
+{
+"id": "z9c630jzc7",
+"name": "Extracao e Auditoria",
+"status": "active"
+},
+{
+"id": "z9c630jzc6",
+"name": "Graph RAG Knowledge Mesh",
+"status": "active"
+},
+{
+"id": "z9c630jzc5",
+"name": "Evals de Prompt e RAG",
+"status": "active"
+},
+{
+"id": "z9c630jzc4",
+"name": "Global Engineering Canon",
+"status": "active"
+},
+{
+"id": "z9c630jzc3",
+"name": "Frontier Agent Operating Principles",
+"status": "disabled"
+},
+{
+"id": "z9c630jzc2",
+"name": "Formal Verification State Guard",
+"status": "disabled"
+},
+{
+"id": "z9c630jzc1",
+"name": "Eval Harness Golden",
+"status": "active"
+},
+{
+"id": "z9c630jzc0",
+"name": "Dynamic Context Pruner V2",
+"status": "active"
+},
+{
+"id": "z9c630jzbz",
+"name": "Cognitive Verifier Tree",
+"status": "active"
+},
+{
+"id": "z9c630jzby",
+"name": "Decision Algorithms Founders",
+"status": "active"
+},
+{
+"id": "z9c630jzbx",
+"name": "Context Window Engineering",
+"status": "active"
+},
+{
+"id": "z9c630jzbw",
+"name": "Distributed Rate Mesh",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbv",
+"name": "Deterministic Self Healing Loop",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbu",
+"name": "Distributed Saga Resilience",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbq",
+"name": "Code Review Estrito",
+"status": "active"
+},
+{
+"id": "z9c630jzbt",
+"name": "Cross Model Consensus Judge",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbr",
+"name": "DAG Orchestrator Loop Gating",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbp",
+"name": "ClickUp Brain Dev Suite",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbn",
+"name": "Brain Ensemble Maximizer",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbm",
+"name": "Anti-Hallucination Provider Playbook",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbk",
+"name": "Anti-Hallucination Source Driven",
+"status": "active"
+},
+{
+"id": "z9c630jzbh",
+"name": "Anti-Hallucination Adversarial 11",
+"status": "active"
+},
+{
+"id": "z9c630jzbj",
+"name": "Anti-Hallucination Memory Anchor",
+"status": "active"
+},
+{
+"id": "z9c630jzbg",
+"name": "Anti-Hallucination Doubt Driven",
+"status": "active"
+},
+{
+"id": "z9c630jzbe",
+"name": "Agentic Coding Workflow",
+"status": "disabled"
+},
+{
+"id": "z9c630jzbf",
+"name": "Anti-Hallucination Structured Output",
+"status": "active"
+},
+{
+"id": "z9c630jzbd",
+"name": "Adversarial Redteam Probe",
+"status": "active"
+},
+{
+"id": "z9c630jzbc",
+"name": "Agent Supply Chain Security",
+"status": "active"
+},
+{
+"id": "z9c630jzbb",
+"name": "Anti-Hallucination ClickUp Brain",
+"status": "active"
+},
+{
+"id": "z9c630jzba",
+"name": "Q1 Agent Stack (Orquestrador Central Mestre)",
+"status": "active"
+},
+{
+"id": "86eyud1jt",
+"name": "Tacoclip",
+"status": "active"
+},
+{
+"id": "86eyttyk7",
+"name": "Inventário AI-BOM",
+"status": "active"
+},
+{
+"id": "86eytac7t",
+"name": "Kernel de Confiança",
+"status": "active"
+},
+{
+"id": "86eyt5wtg",
+"name": "Triagem ICE RICE",
+"status": "active"
+}
+]

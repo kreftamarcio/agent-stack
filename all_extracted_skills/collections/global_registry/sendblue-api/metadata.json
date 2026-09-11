@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sendblue-api",
+  "name": "sendblue-api",
+  "slug": "sendblue-api",
+  "full_slug": "global_registry__sendblue-api",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API \\u2014 text, media, group messages, send styles, reactions, typing indicators, status callbacks, and inbound webhooks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2895_3694ec2033dd_sendblue-api/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2895_3694ec2033dd_sendblue-api/SKILL.md",
+  "size_bytes": 1521,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:attack-tree-construction",
+  "name": "attack-tree-construction",
+  "slug": "attack-tree-construction",
+  "full_slug": "global_registry__attack-tree-construction",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.86,
+  "description": "Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7863_fbcdc67ed0d3_attack-tree-construction/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7863_fbcdc67ed0d3_attack-tree-construction/SKILL.md",
+  "size_bytes": 1611,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

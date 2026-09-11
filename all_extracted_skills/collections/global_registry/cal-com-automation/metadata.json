@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cal-com-automation",
+  "name": "cal-com-automation",
+  "slug": "cal-com-automation",
+  "full_slug": "global_registry__cal-com-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle teams. Always search tools first for current schemas.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5503_f4ce7519b31f_cal-com-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5503_f4ce7519b31f_cal-com-automation/SKILL.md",
+  "size_bytes": 1584,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

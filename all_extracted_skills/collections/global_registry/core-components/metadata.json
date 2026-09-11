@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:core-components",
+  "name": "core-components",
+  "slug": "core-components",
+  "full_slug": "global_registry__core-components",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.0,
+  "description": "Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3156_4279c577d15a_core-components/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3156_4279c577d15a_core-components/SKILL.md",
+  "size_bytes": 1366,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

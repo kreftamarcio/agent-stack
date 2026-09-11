@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:example-command",
+  "name": "example-command",
+  "slug": "example-command",
+  "full_slug": "top500_curated__example-command",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.39,
+  "description": "An example user-invoked skill that demonstrates frontmatter options and the skills/<name>/SKILL.md layout",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/295_example-command/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/295_example-command/SKILL.md",
+  "size_bytes": 1226,
+  "word_count": 162,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "testing",
+  "description": "Use when writing tests, running tests, adding test coverage, or debugging test failures. Unit and component testing with Vitest and React Testing Library.",
+  "url": "https://raw.githubusercontent.com/tartinerlabs/skills/refs/heads/main/skills/testing/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "8552b5f",
+  "benchmarkScore": 95,
+  "installCount": 199,
+  "project": "/tartinerlabs/skills",
+  "relevance": 46.672279357910156,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "testing"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 4307
+}

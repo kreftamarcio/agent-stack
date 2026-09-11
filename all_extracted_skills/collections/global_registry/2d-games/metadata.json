@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:2d-games",
+  "name": "2d-games",
+  "slug": "2d-games",
+  "full_slug": "global_registry__2d-games",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.92,
+  "description": "2D game development principles. Sprites, atlases, tilemaps, physics, cameras, and genre patterns (platformer, top-down). Use for canvas/Phaser/Kaplay/Pixi 2D games or guest viewports inside hybrid web apps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7815_cbd11f5ab60d_2d-games/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7815_cbd11f5ab60d_2d-games/SKILL.md",
+  "size_bytes": 1625,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

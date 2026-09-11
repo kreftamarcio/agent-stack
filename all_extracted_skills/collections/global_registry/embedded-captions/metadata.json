@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:embedded-captions",
+  "name": "embedded-captions",
+  "slug": "embedded-captions",
+  "full_slug": "global_registry__embedded-captions",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.04,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0053_ddafa6b446ad_embedded-captions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0053_ddafa6b446ad_embedded-captions/SKILL.md",
+  "size_bytes": 32520,
+  "word_count": 4121,
+  "has_frontmatter": true,
+  "tags": []
+}

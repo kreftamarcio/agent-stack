@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:angular",
+  "name": "angular",
+  "slug": "angular",
+  "full_slug": "global_registry__angular",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.24,
+  "description": "Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4747_657ce20cb29e_angular/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4747_657ce20cb29e_angular/SKILL.md",
+  "size_bytes": 1461,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:oss-hunter",
+  "name": "oss-hunter",
+  "slug": "oss-hunter",
+  "full_slug": "global_registry__oss-hunter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.9,
+  "description": "Automatically hunt for high-impact OSS contribution opportunities in trending repositories.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7843_c9ec39c1ae2e_oss-hunter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7843_c9ec39c1ae2e_oss-hunter/SKILL.md",
+  "size_bytes": 1396,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

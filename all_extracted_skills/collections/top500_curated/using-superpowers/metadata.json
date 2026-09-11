@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:using-superpowers",
+  "name": "using-superpowers",
+  "slug": "using-superpowers",
+  "full_slug": "top500_curated__using-superpowers",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.13,
+  "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/413_using-superpowers/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/413_using-superpowers/SKILL.md",
+  "size_bytes": 3108,
+  "word_count": 485,
+  "has_frontmatter": true,
+  "tags": []
+}

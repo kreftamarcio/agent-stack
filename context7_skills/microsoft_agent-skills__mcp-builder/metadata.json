@@ -1,0 +1,17 @@
+{
+  "name": "mcp-builder",
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP), Node/TypeScript (MCP SDK), or C#/.NET (Microsoft MCP SDK).",
+  "url": "https://raw.githubusercontent.com/microsoft/agent-skills/refs/heads/main/.github/skills/mcp-builder/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "f80c38e",
+  "benchmarkScore": 72,
+  "installCount": 26,
+  "project": "/microsoft/agent-skills",
+  "relevance": 48.33467102050781,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "mcp"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 12138
+}

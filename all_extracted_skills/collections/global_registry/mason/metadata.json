@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mason",
+  "name": "mason",
+  "slug": "mason",
+  "full_slug": "global_registry__mason",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Produces clean, functional code that matches the architecture and checklists.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2669_8ee59e010f28_mason/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2669_8ee59e010f28_mason/SKILL.md",
+  "size_bytes": 1236,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

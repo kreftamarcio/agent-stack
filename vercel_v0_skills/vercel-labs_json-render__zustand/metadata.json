@@ -1,0 +1,15 @@
+{
+  "name": "zustand",
+  "description": "Zustand adapter for json-render's StateStore interface. Use when integrating json-render with Zustand for state management via @json-render/zustand.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/zustand/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 92,
+  "installCount": 24,
+  "relevance": 106.36471557617188,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

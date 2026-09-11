@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow-meeting-prep",
+  "name": "gws-workflow-meeting-prep",
+  "slug": "gws-workflow-meeting-prep",
+  "full_slug": "global_registry__gws-workflow-meeting-prep",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.92,
+  "description": "Google Workflow: Prepare for your next meeting: agenda, attendees, and linked docs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1266_ee38181144d1_gws-workflow-meeting-prep/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1266_ee38181144d1_gws-workflow-meeting-prep/SKILL.md",
+  "size_bytes": 1212,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

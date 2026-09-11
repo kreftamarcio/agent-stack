@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:n8n-expression-syntax",
+  "name": "n8n-expression-syntax",
+  "slug": "n8n-expression-syntax",
+  "full_slug": "global_registry__n8n-expression-syntax",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.99,
+  "description": "Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, or working with webhook data in workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4589_538a215b776f_n8n-expression-syntax/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4589_538a215b776f_n8n-expression-syntax/SKILL.md",
+  "size_bytes": 1737,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swift",
+  "name": "swift",
+  "slug": "swift",
+  "full_slug": "global_registry__swift",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Language-specific super-code guidelines for swift.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2979_8c78e9ccc7bb_swift/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2979_8c78e9ccc7bb_swift/SKILL.md",
+  "size_bytes": 1187,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

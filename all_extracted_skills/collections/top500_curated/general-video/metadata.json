@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:general-video",
+  "name": "general-video",
+  "slug": "general-video",
+  "full_slug": "top500_curated__general-video",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.17,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/145_general-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/145_general-video/SKILL.md",
+  "size_bytes": 19961,
+  "word_count": 2365,
+  "has_frontmatter": true,
+  "tags": []
+}

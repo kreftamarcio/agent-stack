@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:before-you-build",
+  "name": "before-you-build",
+  "slug": "before-you-build",
+  "full_slug": "global_registry__before-you-build",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2249_37e95c657431_before-you-build/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2249_37e95c657431_before-you-build/SKILL.md",
+  "size_bytes": 1347,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

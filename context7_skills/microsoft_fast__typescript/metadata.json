@@ -1,0 +1,15 @@
+{
+  "name": "typescript",
+  "description": "Use this guide when working on TypeScript changes in the FAST monorepo \u2014 authoring Web Components, writing templates and styles, working with the observable/reactive system, and testing.",
+  "url": "https://raw.githubusercontent.com/microsoft/fast/refs/heads/main/.github/skills/typescript/SKILL.md",
+  "project": "/microsoft/fast",
+  "verified": true,
+  "versionCommitSha": "9aa3a97",
+  "benchmarkScore": 98,
+  "installCount": 10,
+  "relevance": 66.19770050048828,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "typescript"
+  ]
+}

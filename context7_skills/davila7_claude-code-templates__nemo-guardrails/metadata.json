@@ -1,0 +1,15 @@
+{
+  "name": "nemo-guardrails",
+  "description": "NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-checking, hallucination detection, PII filtering, toxicity detection. Uses Colang 2.0 DSL for programmable rails. Production-ready, runs on T4 GPU.",
+  "url": "https://raw.githubusercontent.com/davila7/claude-code-templates/refs/heads/main/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/SKILL.md",
+  "project": "/davila7/claude-code-templates",
+  "verified": true,
+  "versionCommitSha": "d9d759e",
+  "benchmarkScore": 97,
+  "installCount": 5,
+  "relevance": 19.723228454589844,
+  "trustScore": 10,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

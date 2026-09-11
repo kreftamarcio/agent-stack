@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "description": "Expert code review for quality, security, and maintainability. Run after writing or modifying code. Reviews git diff, prioritizes issues by severity, suggests fixes.",
+  "url": "https://raw.githubusercontent.com/luohaothu/everything-codex/refs/heads/main/skills/code-review/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "978a3fb",
+  "benchmarkScore": 72,
+  "project": "/luohaothu/everything-codex",
+  "installCount": 1,
+  "relevance": 259.0260009765625,
+  "trustScore": 7.7,
+  "matched_queries": [
+    "code-review"
+  ]
+}

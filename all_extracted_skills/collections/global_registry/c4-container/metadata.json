@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:c4-container",
+  "name": "c4-container",
+  "slug": "c4-container",
+  "full_slug": "global_registry__c4-container",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Expert C4 Container-level documentation specialist.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2285_00654a40a834_c4-container/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2285_00654a40a834_c4-container/SKILL.md",
+  "size_bytes": 1178,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

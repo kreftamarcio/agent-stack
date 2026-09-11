@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-audit",
+  "name": "code-audit",
+  "slug": "code-audit",
+  "full_slug": "global_registry__code-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 15.22,
+  "description": "Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dangerous API identification, and fix verification.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4754_caed7613f9c4_code-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4754_caed7613f9c4_code-audit/SKILL.md",
+  "size_bytes": 1523,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

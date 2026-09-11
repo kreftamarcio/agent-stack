@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:atlas-cloud-media",
+  "name": "atlas-cloud-media",
+  "slug": "atlas-cloud-media",
+  "full_slug": "global_registry__atlas-cloud-media",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5165_1c38131e22e2_atlas-cloud-media/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5165_1c38131e22e2_atlas-cloud-media/SKILL.md",
+  "size_bytes": 1531,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

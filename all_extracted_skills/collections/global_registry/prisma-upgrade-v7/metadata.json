@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-upgrade-v7",
+  "name": "prisma-upgrade-v7",
+  "slug": "prisma-upgrade-v7",
+  "full_slug": "global_registry__prisma-upgrade-v7",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.38,
+  "description": "Complete migration guide from Prisma ORM v6 to v7 covering all breaking changes. Use when upgrading Prisma versions, encountering v7 errors, or migrating existing projects. Triggers on \"upgrade to prisma 7\", \"prisma 7 mi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1338_149ed67fb039_prisma-upgrade-v7/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1338_149ed67fb039_prisma-upgrade-v7/SKILL.md",
+  "size_bytes": 8078,
+  "word_count": 1100,
+  "has_frontmatter": true,
+  "tags": []
+}

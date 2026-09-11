@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:solidity-security",
+  "name": "solidity-security",
+  "slug": "solidity-security",
+  "full_slug": "global_registry__solidity-security",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.02,
+  "description": "Master smart contract security best practices, vulnerability prevention, and secure Solidity development patterns.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8249_b25fb6aaffe2_solidity-security/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8249_b25fb6aaffe2_solidity-security/SKILL.md",
+  "size_bytes": 1487,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

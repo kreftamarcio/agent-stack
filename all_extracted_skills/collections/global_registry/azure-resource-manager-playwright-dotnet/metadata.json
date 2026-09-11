@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-resource-manager-playwright-dotnet",
+  "name": "azure-resource-manager-playwright-dotnet",
+  "slug": "azure-resource-manager-playwright-dotnet",
+  "full_slug": "global_registry__azure-resource-manager-playwright-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Azure Resource Manager SDK for Microsoft Playwright Testing in .NET.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5361_bdbe42f15f09_azure-resource-manager-playwright-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5361_bdbe42f15f09_azure-resource-manager-playwright-dotnet/SKILL.md",
+  "size_bytes": 1510,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

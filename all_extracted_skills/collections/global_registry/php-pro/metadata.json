@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:php-pro",
+  "name": "php-pro",
+  "slug": "php-pro",
+  "full_slug": "global_registry__php-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.09,
+  "description": "Write idiomatic PHP code with generators, iterators, SPL data\\nstructures, and modern OOP features. Use PROACTIVELY for high-performance PHP\\napplications.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3364_ec4165be2c12_php-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3364_ec4165be2c12_php-pro/SKILL.md",
+  "size_bytes": 1360,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

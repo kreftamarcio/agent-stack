@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:rag",
+  "name": "rag",
+  "slug": "rag",
+  "full_slug": "context7_verified__rag",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.5,
+  "description": "Implements document chunking, embedding generation, vector storage, and retrieval pipelines for Retrieval-Augmented Generation systems. Use when building RAG applications, creating document Q&A systems, or integrating AI",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/giuseppe-trisciuoglio_developer-kit__rag/SKILL.md",
+  "relative_path": "context7_skills/giuseppe-trisciuoglio_developer-kit__rag/SKILL.md",
+  "size_bytes": 7076,
+  "word_count": 826,
+  "has_frontmatter": true,
+  "tags": []
+}

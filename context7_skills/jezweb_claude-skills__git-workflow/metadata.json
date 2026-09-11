@@ -1,0 +1,15 @@
+{
+  "name": "git-workflow",
+  "description": "Guided git workflows: prepare PRs, clean up branches, resolve merge conflicts, handle monorepo tags, squash-and-merge patterns. Use when asked to prepare a PR, clean branches, resolve conflicts, or tag a release.",
+  "url": "https://raw.githubusercontent.com/jezweb/claude-skills/refs/heads/main/plugins/dev-tools/skills/git-workflow/SKILL.md",
+  "project": "/jezweb/claude-skills",
+  "verified": true,
+  "versionCommitSha": "7f1f77b",
+  "benchmarkScore": 95,
+  "installCount": 1,
+  "relevance": 54.77520751953125,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "git"
+  ]
+}

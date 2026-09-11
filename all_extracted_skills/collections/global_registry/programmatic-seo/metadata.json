@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:programmatic-seo",
+  "name": "programmatic-seo",
+  "slug": "programmatic-seo",
+  "full_slug": "global_registry__programmatic-seo",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design and evaluate programmatic SEO strategies for creating SEO-driven pages at scale using templates and structured data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6633_c723caecc928_programmatic-seo/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6633_c723caecc928_programmatic-seo/SKILL.md",
+  "size_bytes": 1526,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:feature-tracking",
+  "name": "feature-tracking",
+  "slug": "feature-tracking",
+  "full_slug": "global_registry__feature-tracking",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks for status, source-of-truth docs, decisions, risks, and changes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5909_47d1b675c9d9_feature-tracking/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5909_47d1b675c9d9_feature-tracking/SKILL.md",
+  "size_bytes": 1582,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-mongodb-upgrade",
+  "name": "prisma-mongodb-upgrade",
+  "slug": "prisma-mongodb-upgrade",
+  "full_slug": "global_registry__prisma-mongodb-upgrade",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.36,
+  "description": "Decision and migration guide for Prisma ORM MongoDB projects on v6, which have no upgrade path to v7. Use when a MongoDB project asks about upgrading Prisma, when \"upgrade to prisma 7\" comes up in a project with provider",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1341_f2003e9edd1b_prisma-mongodb-upgrade/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1341_f2003e9edd1b_prisma-mongodb-upgrade/SKILL.md",
+  "size_bytes": 5386,
+  "word_count": 800,
+  "has_frontmatter": true,
+  "tags": []
+}

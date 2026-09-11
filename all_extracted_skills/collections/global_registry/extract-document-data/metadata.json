@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:extract-document-data",
+  "name": "extract-document-data",
+  "slug": "extract-document-data",
+  "full_slug": "global_registry__extract-document-data",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 13.7,
+  "description": "Extract structured, grounded fields from documents \\u2014 values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contracts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7502_a0ee21026fd5_extract-document-data/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7502_a0ee21026fd5_extract-document-data/SKILL.md",
+  "size_bytes": 1640,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

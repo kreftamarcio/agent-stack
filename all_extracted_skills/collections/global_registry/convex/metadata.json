@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex",
+  "name": "convex",
+  "slug": "convex",
+  "full_slug": "global_registry__convex",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.54,
+  "description": "Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4684_b5e30929f50e_convex/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4684_b5e30929f50e_convex/SKILL.md",
+  "size_bytes": 1459,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

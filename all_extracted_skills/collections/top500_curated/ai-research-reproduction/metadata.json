@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:ai-research-reproduction",
+  "name": "ai-research-reproduction",
+  "slug": "ai-research-reproduction",
+  "full_slug": "top500_curated__ai-research-reproduction",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.94,
+  "description": "Rigor Reproduce compatible skill slug for README-first deep learning repository reproduction. Use when the user wants an end-to-end, minimal-trustworthy flow that reads the repository first, selects the smallest document",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/386_ai-research-reproduction/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/386_ai-research-reproduction/SKILL.md",
+  "size_bytes": 7533,
+  "word_count": 914,
+  "has_frontmatter": true,
+  "tags": []
+}

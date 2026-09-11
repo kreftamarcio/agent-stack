@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pr-writer",
+  "name": "pr-writer",
+  "slug": "pr-writer",
+  "full_slug": "global_registry__pr-writer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Create pull requests following Sentry's engineering practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6602_d3ecf88754b2_pr-writer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6602_d3ecf88754b2_pr-writer/SKILL.md",
+  "size_bytes": 1336,
+  "word_count": 121,
+  "has_frontmatter": true,
+  "tags": []
+}

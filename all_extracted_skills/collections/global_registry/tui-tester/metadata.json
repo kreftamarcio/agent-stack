@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tui-tester",
+  "name": "tui-tester",
+  "slug": "tui-tester",
+  "full_slug": "global_registry__tui-tester",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.56,
+  "description": "Expert guidance for testing Gemini CLI behavior and visual output using terminal automation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0136_541c60d7a924_tui-tester/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0136_541c60d7a924_tui-tester/SKILL.md",
+  "size_bytes": 2365,
+  "word_count": 338,
+  "has_frontmatter": true,
+  "tags": []
+}

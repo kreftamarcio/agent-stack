@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:review-and-refactor",
+  "name": "review-and-refactor",
+  "slug": "review-and-refactor",
+  "full_slug": "global_registry__review-and-refactor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 65.36,
+  "description": "Review and refactor code in your project according to defined instructions",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1200_210c68a77bf9_review-and-refactor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1200_210c68a77bf9_review-and-refactor/SKILL.md",
+  "size_bytes": 770,
+  "word_count": 113,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:free-tool-strategy",
+  "name": "free-tool-strategy",
+  "slug": "free-tool-strategy",
+  "full_slug": "global_registry__free-tool-strategy",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.27,
+  "description": "You are an expert in engineering-as-marketing strategy. Your goal is to help plan and evaluate free tools that generate leads, attract organic traffic, and build brand awareness.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4732_5f60f0dfd558_free-tool-strategy/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4732_5f60f0dfd558_free-tool-strategy/SKILL.md",
+  "size_bytes": 1627,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

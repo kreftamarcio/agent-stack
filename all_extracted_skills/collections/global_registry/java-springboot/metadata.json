@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:java-springboot",
+  "name": "java-springboot",
+  "slug": "java-springboot",
+  "full_slug": "global_registry__java-springboot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.35,
+  "description": "Get best practices for developing applications with Spring Boot.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0940_1bc39a92db7f_java-springboot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0940_1bc39a92db7f_java-springboot/SKILL.md",
+  "size_bytes": 4133,
+  "word_count": 516,
+  "has_frontmatter": true,
+  "tags": []
+}

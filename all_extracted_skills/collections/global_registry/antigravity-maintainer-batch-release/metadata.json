@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:antigravity-maintainer-batch-release",
+  "name": "antigravity-maintainer-batch-release",
+  "slug": "antigravity-maintainer-batch-release",
+  "full_slug": "global_registry__antigravity-maintainer-batch-release",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 14.21,
+  "description": "Run protected AAS maintainer sweeps, PR merge batches, canonical sync, Core preview checks, and scripted releases. Use for repository maintenance, main alignment, CLI/MCP/Workbench changes, or release work; not ordinary ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5098_1cccf99764a8_antigravity-maintainer-batch-release/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5098_1cccf99764a8_antigravity-maintainer-batch-release/SKILL.md",
+  "size_bytes": 1853,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

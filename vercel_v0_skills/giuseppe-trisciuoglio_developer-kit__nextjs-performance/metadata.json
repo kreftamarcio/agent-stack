@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-performance",
+  "description": "Expert Next.js performance optimization skill covering Core Web Vitals, image/font optimization, caching strategies, streaming, bundle optimization, and Server Components best practices. Use when optimizing Next.js applications for Core Web Vitals (LCP, INP, CLS), implementing next/image and next/font, configuring caching with unstable_cache and revalidateTag, converting Client Components to Server Components, implementing Suspense streaming, or analyzing and reducing bundle size. Supports Next.js 16 + React 19 patterns.",
+  "url": "https://raw.githubusercontent.com/giuseppe-trisciuoglio/developer-kit/refs/heads/main/plugins/developer-kit-typescript/skills/nextjs-performance/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "91dc3c4",
+  "benchmarkScore": 95,
+  "project": "/giuseppe-trisciuoglio/developer-kit",
+  "installCount": 19,
+  "relevance": 51.62693786621094,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "nextjs"
+  ]
+}

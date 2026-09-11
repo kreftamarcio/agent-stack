@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-compliance-compliance-check",
+  "name": "security-compliance-compliance-check",
+  "slug": "security-compliance-compliance-check",
+  "full_slug": "global_registry__security-compliance-compliance-check",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.76,
+  "description": "You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2, PCI-DSS, and other industry standards. Perform comprehensive compliance audits and provide implementat",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7913_31750315b03c_security-compliance-compliance-check/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7913_31750315b03c_security-compliance-compliance-check/SKILL.md",
+  "size_bytes": 1921,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

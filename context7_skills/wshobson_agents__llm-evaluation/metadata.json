@@ -1,0 +1,15 @@
+{
+  "name": "llm-evaluation",
+  "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks.",
+  "url": "https://raw.githubusercontent.com/wshobson/agents/refs/heads/main/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
+  "verified": true,
+  "installCount": 20,
+  "project": "/wshobson/agents",
+  "versionCommitSha": "47a5dbc",
+  "benchmarkScore": 80,
+  "relevance": 59.98420333862305,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "llm"
+  ]
+}

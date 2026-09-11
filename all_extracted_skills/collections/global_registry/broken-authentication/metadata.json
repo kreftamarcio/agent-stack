@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:broken-authentication",
+  "name": "broken-authentication",
+  "slug": "broken-authentication",
+  "full_slug": "global_registry__broken-authentication",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication consistently ranks in the OWASP Top 10 and can lead to account takeover, identity theft, and unauthori",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5456_fc6c5775a574_broken-authentication/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5456_fc6c5775a574_broken-authentication/SKILL.md",
+  "size_bytes": 1791,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

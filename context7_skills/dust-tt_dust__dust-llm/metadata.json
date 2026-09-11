@@ -1,0 +1,16 @@
+{
+  "name": "dust-llm",
+  "description": "Step-by-step guide for adding support for a new LLM in Dust. Use when adding a new model, or updating a previous one.",
+  "url": "https://raw.githubusercontent.com/dust-tt/dust/refs/heads/main/.claude/skills/dust-llm/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "565fa2a",
+  "benchmarkScore": 98,
+  "project": "/dust-tt/dust",
+  "relevance": 55.75410842895508,
+  "trustScore": 8.4,
+  "matched_queries": [
+    "llm"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 801
+}

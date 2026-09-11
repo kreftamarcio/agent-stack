@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:enhance-prompt",
+  "name": "enhance-prompt",
+  "slug": "enhance-prompt",
+  "full_slug": "global_registry__enhance-prompt",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2459_d8a614dcfba2_enhance-prompt/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2459_d8a614dcfba2_enhance-prompt/SKILL.md",
+  "size_bytes": 1517,
+  "word_count": 158,
+  "has_frontmatter": true,
+  "tags": []
+}

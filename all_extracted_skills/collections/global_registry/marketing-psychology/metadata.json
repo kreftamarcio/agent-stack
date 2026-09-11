@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:marketing-psychology",
+  "name": "marketing-psychology",
+  "slug": "marketing-psychology",
+  "full_slug": "global_registry__marketing-psychology",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and feasibility scoring system.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6327_f38cdd672a6f_marketing-psychology/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6327_f38cdd672a6f_marketing-psychology/SKILL.md",
+  "size_bytes": 1548,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

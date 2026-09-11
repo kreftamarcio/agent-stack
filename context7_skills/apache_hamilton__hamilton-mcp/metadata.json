@@ -1,0 +1,14 @@
+{
+  "name": "hamilton-mcp",
+  "description": "Interactive Hamilton DAG development via MCP tools. Validate, visualize, scaffold, and execute Hamilton pipelines without leaving the conversation. Use when building or debugging Hamilton dataflows interactively.",
+  "url": "https://raw.githubusercontent.com/apache/hamilton/refs/heads/main/.claude-plugin/skills/mcp/SKILL.md",
+  "project": "/apache/hamilton",
+  "verified": true,
+  "versionCommitSha": "402f2ac",
+  "benchmarkScore": 100,
+  "relevance": 47.59752655029297,
+  "trustScore": 9.1,
+  "matched_queries": [
+    "mcp"
+  ]
+}

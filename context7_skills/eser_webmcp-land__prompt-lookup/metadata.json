@@ -1,0 +1,15 @@
+{
+  "name": "prompt-lookup",
+  "description": "Activates when the user asks about AI prompts, needs prompt templates, wants to search for prompts, or mentions webmcp.land. Use for discovering, retrieving, and improving prompts.",
+  "url": "https://raw.githubusercontent.com/eser/webmcp.land/refs/heads/main/plugins/claude/webmcp.land/skills/prompt-lookup/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "7fc769f",
+  "benchmarkScore": 72,
+  "project": "/eser/webmcp.land",
+  "installCount": 2,
+  "relevance": 58.28293991088867,
+  "trustScore": 10,
+  "matched_queries": [
+    "prompt"
+  ]
+}

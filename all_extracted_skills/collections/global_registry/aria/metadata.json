@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:aria",
+  "name": "aria",
+  "slug": "aria",
+  "full_slug": "global_registry__aria",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Designs the data model, API contracts, and structural foundation of the system.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5150_118afb5d3e8d_aria/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5150_118afb5d3e8d_aria/SKILL.md",
+  "size_bytes": 1368,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

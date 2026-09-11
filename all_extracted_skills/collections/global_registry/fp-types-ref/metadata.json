@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-types-ref",
+  "name": "fp-types-ref",
+  "slug": "fp-types-ref",
+  "full_slug": "global_registry__fp-types-ref",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.59,
+  "description": "Quick reference for fp-ts types. Use when user asks which type to use, needs Option/Either/Task decision help, or wants fp-ts imports.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7994_b63807f7bf70_fp-types-ref/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7994_b63807f7bf70_fp-types-ref/SKILL.md",
+  "size_bytes": 1470,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

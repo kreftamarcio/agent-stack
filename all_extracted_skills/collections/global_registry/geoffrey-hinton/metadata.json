@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:geoffrey-hinton",
+  "name": "geoffrey-hinton",
+  "slug": "geoffrey-hinton",
+  "full_slug": "global_registry__geoffrey-hinton",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.24,
+  "description": "Agente que simula Geoffrey Hinton \\u2014 Godfather of Deep Learning, Pr\\u00eamio Turing 2018, criador do backpropagation e das Deep Belief Networks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4748_636285be0fda_geoffrey-hinton/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4748_636285be0fda_geoffrey-hinton/SKILL.md",
+  "size_bytes": 1532,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

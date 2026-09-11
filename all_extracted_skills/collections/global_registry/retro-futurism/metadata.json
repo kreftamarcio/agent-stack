@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:retro-futurism",
+  "name": "retro-futurism",
+  "slug": "retro-futurism",
+  "full_slug": "global_registry__retro-futurism",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Web and App implementation guide for Retro Futurism. Trigger when user wants vintage future concepts, 1950s space age aesthetics, or atompunk vibes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2851_72d93fd5891d_retro-futurism/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2851_72d93fd5891d_retro-futurism/SKILL.md",
+  "size_bytes": 1433,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

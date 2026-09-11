@@ -1,0 +1,54 @@
+name: Q1 ClickUp Brain & AI Integration
+
+on:
+  push:
+    branches: [ "main", "master", "develop" ]
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [clickup_webhook, clickup_event, task_created, task_updated]
+
+permissions:
+  contents: read
+
+jobs:
+  q1-brain-sync:
+    name: Sync with ClickUp Brain
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        # v4 — SHA resolvido da tag em 2026-09-07 via api.github.com
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          # Histórico completo para roteamento semântico e contexto do brain
+          fetch-depth: 0
+
+      - name: Setup Node.js (Q1 Agent Stack Runtime)
+        # v4 — SHA resolvido da tag em 2026-09-07 via api.github.com
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Execute ClickUp Brain Telemetry & Hooks
+        env:
+          CLICKUP_API_KEY: ${{ secrets.CLICKUP_API_KEY }}
+          CLICKUP_LIST_ID: "1101030000000390"
+          WORKSPACE_ID: "90182843468"
+          MAX_CHUNK_SIZE: "15000"
+          RATE_LIMIT_DELAY_MS: "2000"
+        run: |
+          if [ ! -f "scripts/q1-clickup-sync.ts" ]; then
+            echo "::error::scripts/q1-clickup-sync.ts não existe neste repositório."
+            echo "::error::Este workflow não tem o que executar. Implemente o script ou remova o workflow."
+            exit 1
+          fi
+          if [ -z "$CLICKUP_API_KEY" ]; then
+            echo "::notice::CLICKUP_API_KEY não configurado nos secrets deste repositório. Sincronização ignorada."
+            exit 0
+          fi
+          npx tsx scripts/q1-clickup-sync.ts

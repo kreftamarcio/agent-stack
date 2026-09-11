@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:clickup",
+  "name": "clickup",
+  "slug": "clickup",
+  "full_slug": "context7_verified__clickup",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 7.4,
+  "description": "Interact with ClickUp tasks and documents - get task details, view comments, create and manage tasks, create and edit docs. Use when working with ClickUp task/doc URLs or IDs.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/civitai_civitai__clickup/SKILL.md",
+  "relative_path": "context7_skills/civitai_civitai__clickup/SKILL.md",
+  "size_bytes": 23973,
+  "word_count": 3567,
+  "has_frontmatter": true,
+  "tags": []
+}

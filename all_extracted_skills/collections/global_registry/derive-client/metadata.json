@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:derive-client",
+  "name": "derive-client",
+  "slug": "derive-client",
+  "full_slug": "global_registry__derive-client",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.02,
+  "description": "Reverse-engineer a website's internal API by recording browser traffic into a HAR file, then generate a standalone client or CLI that calls the endpoints directly, with no browser needed after the first recording. Use wh",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0737_243dd8b6e13e_derive-client/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0737_243dd8b6e13e_derive-client/SKILL.md",
+  "size_bytes": 5379,
+  "word_count": 810,
+  "has_frontmatter": true,
+  "tags": []
+}

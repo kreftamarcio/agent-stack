@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:slack-automation",
+  "name": "slack-automation",
+  "slug": "slack-automation",
+  "full_slug": "global_registry__slack-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6909_d710aee3f4e0_slack-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6909_d710aee3f4e0_slack-automation/SKILL.md",
+  "size_bytes": 1525,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

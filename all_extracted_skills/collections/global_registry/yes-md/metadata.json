@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:yes-md",
+  "name": "yes-md",
+  "slug": "yes-md",
+  "full_slug": "global_registry__yes-md",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Makes AI safe, thorough, and honest.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7222_65544bbb9677_yes-md/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7222_65544bbb9677_yes-md/SKILL.md",
+  "size_bytes": 1493,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

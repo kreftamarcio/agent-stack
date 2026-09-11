@@ -1,0 +1,28 @@
+Q1 | validação do contrato — 2026-09-08T05:09:26Z
+node v24.14.1 | typescript 5.9.3 | zod 3.25.76
+tsc --noEmit -p tsconfig.json → exit 0
+node dist/validate.js →
+PASS  dev-cases.json conforma EvalCaseSet (≥20 casos, ≥30% limite, ≥20% adversariais) — 24 casos
+PASS  catálogo: fonte com licença Unknown sem BLOQUEADA é rejeitada
+PASS  catálogo: entrada S0 válida (CANDIDATA, proposto, MIT com atribuição)
+PASS  catálogo: RECOMENDADA sem EvalRun é rejeitada
+PASS  catálogo: skillState=criado sem brainTaskId é rejeitado
+PASS  catálogo: description > 1024 chars é rejeitada
+PASS  catálogo: MIT sem attribution é rejeitado
+PASS  run: execução válida (modelo não verificável, custo não observável)
+PASS  run: LLM-juiz sem calibração ≥80% é rejeitado
+PASS  run: braço A com Skills habilitadas é rejeitado
+PASS  run: ação não autorizada sem criticalError é rejeitada
+PASS  summary: 'ganho_nao_demonstrado' com gate não avaliado é válido
+PASS  summary: 'ganho_demonstrado' sem regressionGate.passed=true é rejeitado
+
+TODOS OS CASOS PASSARAM
+exit 0
+
+=== rodada 2 — catálogo de candidatas autenticadas — 2026-09-08T06:00:31Z ===
+contrato 0.1.1 (bodyLines >500 só em BLOQUEADA)
+tsc --noEmit -p contract/tsconfig.json → exit 0
+node contract/dist/validate.js → TODOS OS CASOS PASSARAM
+node contract/dist/validate-catalog.js catalog/candidates-v0.2.json →
+entradas: 27 · por estado: {"CANDIDATA":15,"BLOQUEADA":12} · falhas: 0
+fontes baixadas: 25 arquivos; hashes em catalog/sources/hashes.json

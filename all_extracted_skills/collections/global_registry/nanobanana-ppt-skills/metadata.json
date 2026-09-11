@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nanobanana-ppt-skills",
+  "name": "nanobanana-ppt-skills",
+  "slug": "nanobanana-ppt-skills",
+  "full_slug": "global_registry__nanobanana-ppt-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 11.89,
+  "description": "AI-powered PPT generation with document analysis and styled images",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8321_0f87d221f354_nanobanana-ppt-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8321_0f87d221f354_nanobanana-ppt-skills/SKILL.md",
+  "size_bytes": 1395,
+  "word_count": 125,
+  "has_frontmatter": true,
+  "tags": []
+}

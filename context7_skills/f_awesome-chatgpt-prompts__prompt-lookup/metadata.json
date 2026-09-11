@@ -1,0 +1,17 @@
+{
+  "name": "prompt-lookup",
+  "description": "Activates when the user asks about AI prompts, needs prompt templates, wants to search for prompts, or mentions prompts.chat. Use for discovering, retrieving, and improving prompts.",
+  "url": "https://raw.githubusercontent.com/f/awesome-chatgpt-prompts/refs/heads/main/plugins/claude/prompts.chat/skills/prompt-lookup/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "ee2d61f",
+  "benchmarkScore": 72,
+  "installCount": 14,
+  "project": "/f/awesome-chatgpt-prompts",
+  "relevance": 58.88500213623047,
+  "trustScore": 10,
+  "matched_queries": [
+    "prompt"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 969
+}

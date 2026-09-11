@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.local
+*.key
+mcp-server.js
+
+# Runtime state
+.omg/
+.context-mode/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+.vercel
+.env*

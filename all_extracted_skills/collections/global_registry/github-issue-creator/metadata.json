@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:github-issue-creator",
+  "name": "github-issue-creator",
+  "slug": "github-issue-creator",
+  "full_slug": "global_registry__github-issue-creator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.77,
+  "description": "Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub issues with repro steps, impact, and evidence.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7476_0d786f8b7ba6_github-issue-creator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7476_0d786f8b7ba6_github-issue-creator/SKILL.md",
+  "size_bytes": 1568,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:api-security",
+  "name": "api-security",
+  "slug": "api-security",
+  "full_slug": "global_registry__api-security",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Authorized security assessment of REST, GraphQL, WebSocket, and SOAP APIs: discovery, authentication and authorization flaws (BOLA/IDOR, JWT/OAuth), rate-limit testing, and a structured multi-phase methodology.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4015_7db1e7b2f101_api-security/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4015_7db1e7b2f101_api-security/SKILL.md",
+  "size_bytes": 1638,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

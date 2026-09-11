@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-shopify-integration",
+  "name": "odoo-shopify-integration",
+  "slug": "odoo-shopify-integration",
+  "full_slug": "global_registry__odoo-shopify-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.58,
+  "description": "Connect Odoo with Shopify: sync products, inventory, orders, and customers using the Shopify API and Odoo's external API or connector modules.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7555_df5b5365e60d_odoo-shopify-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7555_df5b5365e60d_odoo-shopify-integration/SKILL.md",
+  "size_bytes": 1604,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

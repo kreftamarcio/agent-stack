@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-ownership-map",
+  "name": "security-ownership-map",
+  "slug": "security-ownership-map",
+  "full_slug": "global_registry__security-ownership-map",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. Trigger only when the user exp",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0105_ab9b113ab32f_security-ownership-map/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0105_ab9b113ab32f_security-ownership-map/SKILL.md",
+  "size_bytes": 8736,
+  "word_count": 932,
+  "has_frontmatter": true,
+  "tags": []
+}

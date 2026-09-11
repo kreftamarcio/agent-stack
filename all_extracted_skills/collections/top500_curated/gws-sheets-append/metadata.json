@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gws-sheets-append",
+  "name": "gws-sheets-append",
+  "slug": "gws-sheets-append",
+  "full_slug": "top500_curated__gws-sheets-append",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.96,
+  "description": "Google Sheets: Append a row to a spreadsheet.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/469_gws-sheets-append/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/469_gws-sheets-append/SKILL.md",
+  "size_bytes": 1576,
+  "word_count": 225,
+  "has_frontmatter": true,
+  "tags": []
+}

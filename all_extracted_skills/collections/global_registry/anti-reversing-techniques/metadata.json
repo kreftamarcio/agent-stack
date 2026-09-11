@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:anti-reversing-techniques",
+  "name": "anti-reversing-techniques",
+  "slug": "anti-reversing-techniques",
+  "full_slug": "global_registry__anti-reversing-techniques",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.24,
+  "description": "AUTHORIZED USE ONLY: This skill contains dual-use security techniques. Before proceeding with any bypass or analysis: > 1.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3330_4333b3afb0d9_anti-reversing-techniques/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3330_4333b3afb0d9_anti-reversing-techniques/SKILL.md",
+  "size_bytes": 1399,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-snippet-hunter",
+  "name": "seo-snippet-hunter",
+  "slug": "seo-snippet-hunter",
+  "full_slug": "global_registry__seo-snippet-hunter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.21,
+  "description": "Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Use PROACTIVELY for question-based content.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7680_a951ca8cb169_seo-snippet-hunter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7680_a951ca8cb169_seo-snippet-hunter/SKILL.md",
+  "size_bytes": 1615,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

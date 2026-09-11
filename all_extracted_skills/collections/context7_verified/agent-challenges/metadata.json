@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-challenges",
+  "name": "agent-challenges",
+  "slug": "agent-challenges",
+  "full_slug": "context7_verified__agent-challenges",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Agent skill for challenges - invoke with $agent-challenges",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__agent-challenges/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__agent-challenges/SKILL.md",
+  "size_bytes": 3977,
+  "word_count": 466,
+  "has_frontmatter": true,
+  "tags": []
+}

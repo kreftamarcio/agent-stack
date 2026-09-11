@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:salesforce-development",
+  "name": "salesforce-development",
+  "slug": "salesforce-development",
+  "full_slug": "global_registry__salesforce-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.24,
+  "description": "Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes, REST/Bulk APIs, External Client Apps, and Salesforce DX with scratch orgs and 2nd generation packag",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4750_20159bf8e89d_salesforce-development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4750_20159bf8e89d_salesforce-development/SKILL.md",
+  "size_bytes": 1767,
+  "word_count": 169,
+  "has_frontmatter": true,
+  "tags": []
+}

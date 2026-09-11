@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:y2k-design",
+  "name": "y2k-design",
+  "slug": "y2k-design",
+  "full_slug": "global_registry__y2k-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Y2K Design. Trigger when user wants chrome effects, futuristic 2000s look, blob shapes, and tech optimism.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7217_2ad919ea13dc_y2k-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7217_2ad919ea13dc_y2k-design/SKILL.md",
+  "size_bytes": 1524,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

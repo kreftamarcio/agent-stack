@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:directory-submissions",
+  "name": "directory-submissions",
+  "slug": "directory-submissions",
+  "full_slug": "top500_curated__directory-submissions",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.32,
+  "description": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also use when the user mentions \"directory submissions,\" \"submit t",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/203_directory-submissions/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/203_directory-submissions/SKILL.md",
+  "size_bytes": 23361,
+  "word_count": 3582,
+  "has_frontmatter": true,
+  "tags": []
+}

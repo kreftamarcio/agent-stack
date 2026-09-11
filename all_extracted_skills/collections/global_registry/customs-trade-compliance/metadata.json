@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:customs-trade-compliance",
+  "name": "customs-trade-compliance",
+  "slug": "customs-trade-compliance",
+  "full_slug": "global_registry__customs-trade-compliance",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, and regulatory compliance across multiple jurisdictions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1579_731604f8433d_customs-trade-compliance/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1579_731604f8433d_customs-trade-compliance/SKILL.md",
+  "size_bytes": 1491,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

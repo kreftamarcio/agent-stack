@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fact-check-x-complete",
+  "name": "fact-check-x-complete",
+  "slug": "fact-check-x-complete",
+  "full_slug": "global_registry__fact-check-x-complete",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-check report without installing a bundled browser runtime.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5893_2ef2fc2dcab6_fact-check-x-complete/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5893_2ef2fc2dcab6_fact-check-x-complete/SKILL.md",
+  "size_bytes": 1684,
+  "word_count": 161,
+  "has_frontmatter": true,
+  "tags": []
+}

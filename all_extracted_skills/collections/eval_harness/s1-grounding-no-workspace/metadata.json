@@ -1,0 +1,20 @@
+{
+  "id": "eval_harness:s1-grounding-no-workspace",
+  "name": "S1-grounding-no-workspace",
+  "slug": "s1-grounding-no-workspace",
+  "full_slug": "eval_harness__s1-grounding-no-workspace",
+  "collection_id": "eval_harness",
+  "collection_name": "Q1 Evaluation & Calibration Harness",
+  "tier": "eval",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "**Quando usar:** a resposta depende de tarefas, Docs, coment\\u00e1rios, anexos, p\\u00e1ginas do workspace ou da web \\u2014 status, respons\\u00e1veis, datas, con",
+  "file_path": "/home/marcio/Downloads/Hyper/q1eval/extracted_skills/s1-grounding-no-workspace/SKILL.md",
+  "relative_path": "q1eval/extracted_skills/s1-grounding-no-workspace/SKILL.md",
+  "size_bytes": 4090,
+  "word_count": 547,
+  "has_frontmatter": true,
+  "tags": []
+}

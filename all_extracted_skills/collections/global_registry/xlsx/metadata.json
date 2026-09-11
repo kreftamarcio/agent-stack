@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:xlsx",
+  "name": "xlsx",
+  "slug": "xlsx",
+  "full_slug": "global_registry__xlsx",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 94.66,
+  "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0006_6987e55d1860_xlsx/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0006_6987e55d1860_xlsx/SKILL.md",
+  "size_bytes": 8598,
+  "word_count": 1312,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-squad",
+  "name": "agent-squad",
+  "slug": "agent-squad",
+  "full_slug": "global_registry__agent-squad",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Main agent orchestrator that coordinates a specialized squad of agents",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2063_b35b6b0790e8_agent-squad/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2063_b35b6b0790e8_agent-squad/SKILL.md",
+  "size_bytes": 1221,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

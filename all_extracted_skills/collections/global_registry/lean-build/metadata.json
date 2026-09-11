@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lean-build",
+  "name": "lean-build",
+  "slug": "lean-build",
+  "full_slug": "global_registry__lean-build",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.48,
+  "description": "Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop condition matter.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0924_b40da27b2f75_lean-build/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0924_b40da27b2f75_lean-build/SKILL.md",
+  "size_bytes": 1090,
+  "word_count": 152,
+  "has_frontmatter": true,
+  "tags": []
+}

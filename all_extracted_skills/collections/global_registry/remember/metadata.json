@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remember",
+  "name": "remember",
+  "slug": "remember",
+  "full_slug": "global_registry__remember",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Transforms lessons learned into domain-organized memory instructions (global or workspace). Syntax: `/remember [>domain [scope]] lesson clue` where scope is `global` (default), `user`, `workspace`, or `ws`.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0860_520dd8cfbdfb_remember/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0860_520dd8cfbdfb_remember/SKILL.md",
+  "size_bytes": 6530,
+  "word_count": 842,
+  "has_frontmatter": true,
+  "tags": []
+}

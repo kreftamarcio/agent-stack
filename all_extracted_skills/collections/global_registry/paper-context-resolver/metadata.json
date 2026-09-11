@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:paper-context-resolver",
+  "name": "paper-context-resolver",
+  "slug": "paper-context-resolver",
+  "full_slug": "global_registry__paper-context-resolver",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 69.23,
+  "description": "Rigor Paper Context helper for README-first deep learning repo reproduction. Use only when the README and repository files leave a narrow reproduction-critical gap and the task is to resolve a specific paper detail such ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0691_8e8bef3d32ba_paper-context-resolver/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0691_8e8bef3d32ba_paper-context-resolver/SKILL.md",
+  "size_bytes": 2066,
+  "word_count": 297,
+  "has_frontmatter": true,
+  "tags": []
+}

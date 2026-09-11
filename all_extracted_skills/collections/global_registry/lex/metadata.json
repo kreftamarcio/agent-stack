@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lex",
+  "name": "lex",
+  "slug": "lex",
+  "full_slug": "global_registry__lex",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.41,
+  "description": "Centralized 'Truth Engine' for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4998_a9db98cf0b21_lex/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4998_a9db98cf0b21_lex/SKILL.md",
+  "size_bytes": 1349,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

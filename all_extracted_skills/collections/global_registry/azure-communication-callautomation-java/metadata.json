@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-communication-callautomation-java",
+  "name": "azure-communication-callautomation-java",
+  "slug": "azure-communication-callautomation-java",
+  "full_slug": "global_registry__azure-communication-callautomation-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Build server-side call automation workflows including IVR systems, call routing, recording, and AI-powered interactions.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2169_8febacf53a26_azure-communication-callautomation-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2169_8febacf53a26_azure-communication-callautomation-java/SKILL.md",
+  "size_bytes": 1480,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

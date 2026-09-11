@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-apps",
+  "name": "lark-apps",
+  "slug": "lark-apps",
+  "full_slug": "top500_curated__lark-apps",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.23,
+  "description": "妙搭（Spark/Miaoda）应用开发与托管：应用创建、本地全栈开发、云端生成迭代、创意设计（UI mockup / 可交互原型 / 线框图 / 落地页 / 仪表盘 / 幻灯片 deck / 视觉探索）、AI相关能力和飞书平台能力或者其他外部能力集成、日志/Trace/监控指标/PV/UV 查询、环境变量管理、应用协作者与协作权限设置、应用角色与成员管理、自动化触发器（定时/记录变更/Webhook/飞书审批）。当用户要开发/新建一个",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/271_lark-apps/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/271_lark-apps/SKILL.md",
+  "size_bytes": 25040,
+  "word_count": 1198,
+  "has_frontmatter": true,
+  "tags": []
+}

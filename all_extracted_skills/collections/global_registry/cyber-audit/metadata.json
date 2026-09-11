@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cyber-audit",
+  "name": "cyber-audit",
+  "slug": "cyber-audit",
+  "full_slug": "global_registry__cyber-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 14.21,
+  "description": "Run read-only exposure checks for security advisories and write a structured local audit report.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5680_4ae850c250d2_cyber-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5680_4ae850c250d2_cyber-audit/SKILL.md",
+  "size_bytes": 1401,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "orchestrator",
+  "description": "Split complex tasks into sequential steps with parallel subtasks. Use for multi-step workflows needing dependency ordering and adaptive planning.",
+  "url": "https://raw.githubusercontent.com/nwiizo/claudelytics/refs/heads/main/.claude/skills/orchestrator/SKILL.md",
+  "project": "/nwiizo/claudelytics",
+  "verified": true,
+  "versionCommitSha": "fca0b7c",
+  "benchmarkScore": 72,
+  "relevance": 57.56792068481445,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "orchestrator"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:video-content-extractor",
+  "name": "video-content-extractor",
+  "slug": "video-content-extractor",
+  "full_slug": "global_registry__video-content-extractor",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.88,
+  "description": "Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7423_015c7d831c1e_video-content-extractor/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7423_015c7d831c1e_video-content-extractor/SKILL.md",
+  "size_bytes": 1628,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

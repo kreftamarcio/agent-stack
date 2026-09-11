@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:protected-vercel-deployments",
+  "name": "protected-vercel-deployments",
+  "slug": "protected-vercel-deployments",
+  "full_slug": "global_registry__protected-vercel-deployments",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 68.02,
+  "description": "Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection with agent-browser. Use when a preview or production URL redirects to a Vercel login page, returns a protection 401 or ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0739_442c8d607af0_protected-vercel-deployments/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0739_442c8d607af0_protected-vercel-deployments/SKILL.md",
+  "size_bytes": 6831,
+  "word_count": 957,
+  "has_frontmatter": true,
+  "tags": []
+}

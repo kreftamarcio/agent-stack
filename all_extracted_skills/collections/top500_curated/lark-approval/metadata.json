@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-approval",
+  "name": "lark-approval",
+  "slug": "lark-approval",
+  "full_slug": "top500_curated__lark-approval",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.12,
+  "description": "飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办不是飞书任务；非审批类待办走 lark-task。不负责创建审批定义；三方审批定义不走原生提单。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/276_lark-approval/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/276_lark-approval/SKILL.md",
+  "size_bytes": 6969,
+  "word_count": 400,
+  "has_frontmatter": true,
+  "tags": []
+}

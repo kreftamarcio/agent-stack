@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:launch",
+  "name": "launch",
+  "slug": "launch",
+  "full_slug": "top500_curated__launch",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.22,
+  "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/352_launch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/352_launch/SKILL.md",
+  "size_bytes": 15179,
+  "word_count": 2298,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-skills",
+  "name": "threejs-skills",
+  "slug": "threejs-skills",
+  "full_slug": "global_registry__threejs-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.36,
+  "description": "Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphics, WebGL experiences, 3D visualizations, animations, or interactive 3D elements.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4722_423fbe9c9ea8_threejs-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4722_423fbe9c9ea8_threejs-skills/SKILL.md",
+  "size_bytes": 1604,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

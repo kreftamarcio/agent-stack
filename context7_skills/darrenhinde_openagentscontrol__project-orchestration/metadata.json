@@ -1,0 +1,16 @@
+{
+  "name": "project-orchestration",
+  "description": "Orchestrate multi-agent workflows for feature development using planning agents, context handoff, and stage management",
+  "url": "https://raw.githubusercontent.com/darrenhinde/openagentscontrol/refs/heads/main/.opencode/skill/project-orchestration/SKILL.md",
+  "project": "/darrenhinde/openagentscontrol",
+  "verified": false,
+  "versionCommitSha": "5a40b6f",
+  "benchmarkScore": 90,
+  "relevance": 58.01164245605469,
+  "trustScore": 8.1,
+  "matched_queries": [
+    "orchestrator"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 10967
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mailtrap-setting-up-sending-domain",
+  "name": "mailtrap-setting-up-sending-domain",
+  "slug": "mailtrap-setting-up-sending-domain",
+  "full_slug": "global_registry__mailtrap-setting-up-sending-domain",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish SPF/DKIM/DMARC records, and complete compliance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6295_b78ff353d15f_mailtrap-setting-up-sending-domain/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6295_b78ff353d15f_mailtrap-setting-up-sending-domain/SKILL.md",
+  "size_bytes": 1588,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

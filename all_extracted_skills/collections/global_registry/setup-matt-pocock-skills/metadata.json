@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:setup-matt-pocock-skills",
+  "name": "setup-matt-pocock-skills",
+  "slug": "setup-matt-pocock-skills",
+  "full_slug": "global_registry__setup-matt-pocock-skills",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Configure this repo for the engineering skills \\u2014 set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2919_e5e089b93e11_setup-matt-pocock-skills/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2919_e5e089b93e11_setup-matt-pocock-skills/SKILL.md",
+  "size_bytes": 1543,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:graphql-schema",
+  "name": "graphql-schema",
+  "slug": "graphql-schema",
+  "full_slug": "global_registry__graphql-schema",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo Client, or generating types.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2552_0e777ef637c4_graphql-schema/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2552_0e777ef637c4_graphql-schema/SKILL.md",
+  "size_bytes": 1393,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

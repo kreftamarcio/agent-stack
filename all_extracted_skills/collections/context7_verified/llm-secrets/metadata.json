@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:llm-secrets",
+  "name": "llm-secrets",
+  "slug": "llm-secrets",
+  "full_slug": "context7_verified__llm-secrets",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.2,
+  "description": "List available LLM-accessible credentials. Use when you need API keys, passwords, or other secrets that have been made available to you.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/stephengpope_thepopebot__llm-secrets/SKILL.md",
+  "relative_path": "context7_skills/stephengpope_thepopebot__llm-secrets/SKILL.md",
+  "size_bytes": 869,
+  "word_count": 114,
+  "has_frontmatter": true,
+  "tags": []
+}

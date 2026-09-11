@@ -1,0 +1,15 @@
+{
+  "name": "code-review",
+  "description": "Perform code reviews following Sentry engineering practices. Use when reviewing pull requests, examining code changes, or providing feedback on code quality. Covers security, performance, testing, and design review.",
+  "url": "https://raw.githubusercontent.com/getsentry/skills/refs/heads/main/skills/code-review/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "24361e7",
+  "benchmarkScore": 93,
+  "installCount": 7,
+  "project": "/getsentry/skills",
+  "relevance": 251.00799560546875,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "code-review"
+  ]
+}

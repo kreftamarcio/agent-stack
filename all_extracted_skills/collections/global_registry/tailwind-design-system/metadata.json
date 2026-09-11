@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:tailwind-design-system",
+  "name": "tailwind-design-system",
+  "slug": "tailwind-design-system",
+  "full_slug": "global_registry__tailwind-design-system",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.05,
+  "description": "Build production-ready design systems with Tailwind CSS, including design tokens, component variants, responsive patterns, and accessibility.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3591_db521671bda2_tailwind-design-system/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3591_db521671bda2_tailwind-design-system/SKILL.md",
+  "size_bytes": 1431,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

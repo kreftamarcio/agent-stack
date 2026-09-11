@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:buywhere-product-catalog",
+  "name": "buywhere-product-catalog",
+  "slug": "buywhere-product-catalog",
+  "full_slug": "global_registry__buywhere-product-catalog",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5491_ca4ff3280489_buywhere-product-catalog/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5491_ca4ff3280489_buywhere-product-catalog/SKILL.md",
+  "size_bytes": 1542,
+  "word_count": 150,
+  "has_frontmatter": true,
+  "tags": []
+}

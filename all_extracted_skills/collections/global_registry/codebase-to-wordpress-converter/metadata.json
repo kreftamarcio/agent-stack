@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:codebase-to-wordpress-converter",
+  "name": "codebase-to-wordpress-converter",
+  "slug": "codebase-to-wordpress-converter",
+  "full_slug": "global_registry__codebase-to-wordpress-converter",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.11,
+  "description": "Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7290_91ef1a1cc2e8_codebase-to-wordpress-converter/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7290_91ef1a1cc2e8_codebase-to-wordpress-converter/SKILL.md",
+  "size_bytes": 1577,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

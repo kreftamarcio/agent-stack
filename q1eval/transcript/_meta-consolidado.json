@@ -1,0 +1,18 @@
+{
+ "extraidoEm": "2026-09-09T00:56:43.226705",
+ "threadId": "cmts3iz0o1jde07adfmik4e5e",
+ "paginas": 34,
+ "mensagens_brutas": 834,
+ "duplicadas_removidas": 33,
+ "mensagens_unicas": 801,
+ "por_papel": {
+  "user": 36,
+  "assistant": 397,
+  "tool_results": 357,
+  "system": 11
+ },
+ "primeira": "2026-09-08T03:14:37.234Z",
+ "ultima": "2026-09-09T03:45:10.499Z",
+ "ressalva": "a thread estava ativa durante a extração (totalCount subiu de 834 para 884), então a paginação por offset pode ter perdido mensagens do fim; as duplicadas foram removidas por hash de (createdAt, role, content)",
+ "includeToolCalls": false
+}

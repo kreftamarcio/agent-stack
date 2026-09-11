@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-ui-engineering",
+  "name": "frontend-ui-engineering",
+  "slug": "frontend-ui-engineering",
+  "full_slug": "global_registry__frontend-ui-engineering",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or when the output needs to look and feel production-quality rathe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5997_2d00a908e7a3_frontend-ui-engineering/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5997_2d00a908e7a3_frontend-ui-engineering/SKILL.md",
+  "size_bytes": 1774,
+  "word_count": 171,
+  "has_frontmatter": true,
+  "tags": []
+}

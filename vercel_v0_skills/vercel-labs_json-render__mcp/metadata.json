@@ -1,0 +1,15 @@
+{
+  "name": "mcp",
+  "description": "MCP Apps integration for json-render. Use when building MCP servers that render interactive UIs in Claude, ChatGPT, Cursor, or VS Code, or when integrating json-render with the Model Context Protocol.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/mcp/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "c1a700d",
+  "benchmarkScore": 90,
+  "installCount": 14,
+  "relevance": 89.82845306396484,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "json-render"
+  ]
+}

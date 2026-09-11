@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:roundup-setup",
+  "name": "roundup-setup",
+  "slug": "roundup-setup",
+  "full_slug": "global_registry__roundup-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Interactive onboarding that learns your communication style, audiences, and data sources to configure personalized status briefings. Paste in examples of updates you already write, answer a few questions, and roundup cal",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0607_86db0ab02ebc_roundup-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0607_86db0ab02ebc_roundup-setup/SKILL.md",
+  "size_bytes": 14674,
+  "word_count": 2350,
+  "has_frontmatter": true,
+  "tags": []
+}

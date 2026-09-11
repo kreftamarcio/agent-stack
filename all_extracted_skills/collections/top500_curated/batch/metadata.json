@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:batch",
+  "name": "batch",
+  "slug": "batch",
+  "full_slug": "top500_curated__batch",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Execute batch operations on multiple files in parallel. Automatically discovers files, splits into chunks, and processes with parallel worker agents. Use `/batch` followed by operation and file pattern.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/225_batch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/225_batch/SKILL.md",
+  "size_bytes": 8954,
+  "word_count": 1404,
+  "has_frontmatter": true,
+  "tags": []
+}

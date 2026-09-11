@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brag-sheet",
+  "name": "brag-sheet",
+  "slug": "brag-sheet",
+  "full_slug": "global_registry__brag-sheet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0766_059e6d407ac8_brag-sheet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0766_059e6d407ac8_brag-sheet/SKILL.md",
+  "size_bytes": 11976,
+  "word_count": 1846,
+  "has_frontmatter": true,
+  "tags": []
+}

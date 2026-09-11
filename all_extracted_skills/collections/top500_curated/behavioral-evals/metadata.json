@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:behavioral-evals",
+  "name": "behavioral-evals",
+  "slug": "behavioral-evals",
+  "full_slug": "top500_curated__behavioral-evals",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 84.36,
+  "description": "Guidance for creating, running, fixing, and promoting behavioral evaluations. Use when verifying agent decision logic, debugging failures, debugging prompt steering, or adding workspace regression tests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/051_behavioral-evals/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/051_behavioral-evals/SKILL.md",
+  "size_bytes": 2497,
+  "word_count": 278,
+  "has_frontmatter": true,
+  "tags": []
+}

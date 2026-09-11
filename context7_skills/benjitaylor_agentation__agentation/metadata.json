@@ -1,0 +1,17 @@
+{
+  "name": "agentation",
+  "description": "Add Agentation visual feedback toolbar to a Next.js project",
+  "url": "https://raw.githubusercontent.com/benjitaylor/agentation/refs/heads/main/skills/agentation/SKILL.md",
+  "verified": false,
+  "versionCommitSha": "4a3b08f",
+  "benchmarkScore": 98,
+  "project": "/benjitaylor/agentation",
+  "installCount": 19,
+  "relevance": 46.30666732788086,
+  "trustScore": 7.7,
+  "matched_queries": [
+    "agent"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 2294
+}

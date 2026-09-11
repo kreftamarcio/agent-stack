@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:update-harness-dependencies",
+  "name": "update-harness-dependencies",
+  "slug": "update-harness-dependencies",
+  "full_slug": "vercel_v0__update-harness-dependencies",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Update the primary SDK dependencies of harness packages. Use when asked to update the harness SDKs or harness adapter dependencies.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/update-harness-dependencies/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/update-harness-dependencies/SKILL.md",
+  "size_bytes": 4787,
+  "word_count": 514,
+  "has_frontmatter": true,
+  "tags": []
+}

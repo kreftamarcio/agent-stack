@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-cannibalization-detector",
+  "name": "seo-cannibalization-detector",
+  "slug": "seo-cannibalization-detector",
+  "full_slug": "global_registry__seo-cannibalization-detector",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.2,
+  "description": "Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVELY when reviewing similar content.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7686_79bdafd4dc94_seo-cannibalization-detector/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7686_79bdafd4dc94_seo-cannibalization-detector/SKILL.md",
+  "size_bytes": 1677,
+  "word_count": 149,
+  "has_frontmatter": true,
+  "tags": []
+}

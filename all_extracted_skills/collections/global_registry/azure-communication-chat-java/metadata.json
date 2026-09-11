@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-communication-chat-java",
+  "name": "azure-communication-chat-java",
+  "slug": "azure-communication-chat-java",
+  "full_slug": "global_registry__azure-communication-chat-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build real-time chat applications with thread management, messaging, participants, and read receipts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5263_acf449a6b7a6_azure-communication-chat-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5263_acf449a6b7a6_azure-communication-chat-java/SKILL.md",
+  "size_bytes": 1534,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

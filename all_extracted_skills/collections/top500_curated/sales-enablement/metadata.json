@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:sales-enablement",
+  "name": "sales-enablement",
+  "slug": "sales-enablement",
+  "full_slug": "top500_curated__sales-enablement",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.63,
+  "description": "When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,' 'pitch deck,' 'one-pager,' 'leave-behind,' 'objection handl",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/184_sales-enablement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/184_sales-enablement/SKILL.md",
+  "size_bytes": 14721,
+  "word_count": 2278,
+  "has_frontmatter": true,
+  "tags": []
+}

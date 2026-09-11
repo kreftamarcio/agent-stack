@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:memory-systems",
+  "name": "memory-systems",
+  "slug": "memory-systems",
+  "full_slug": "global_registry__memory-systems",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Design short-term, long-term, and graph-based memory architectures. Use when building agents that must persist across sessions, needing to maintain entity consistency across conversations, or implementing reasoning over ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6347_240744d3aa7a_memory-systems/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6347_240744d3aa7a_memory-systems/SKILL.md",
+  "size_bytes": 1707,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

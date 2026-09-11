@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sql-optimization",
+  "name": "sql-optimization",
+  "slug": "sql-optimization",
+  "full_slug": "global_registry__sql-optimization",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Universal SQL performance optimization assistant for comprehensive query tuning, indexing strategies, and database performance analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Provides execution",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0876_2bc60195311f_sql-optimization/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0876_2bc60195311f_sql-optimization/SKILL.md",
+  "size_bytes": 9255,
+  "word_count": 1284,
+  "has_frontmatter": true,
+  "tags": []
+}

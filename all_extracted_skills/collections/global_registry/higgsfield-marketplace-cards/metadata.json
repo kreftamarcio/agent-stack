@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:higgsfield-marketplace-cards",
+  "name": "higgsfield-marketplace-cards",
+  "slug": "higgsfield-marketplace-cards",
+  "full_slug": "global_registry__higgsfield-marketplace-cards",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.46,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1321_817edb1118b7_higgsfield-marketplace-cards/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1321_817edb1118b7_higgsfield-marketplace-cards/SKILL.md",
+  "size_bytes": 3754,
+  "word_count": 493,
+  "has_frontmatter": true,
+  "tags": []
+}

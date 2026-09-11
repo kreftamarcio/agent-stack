@@ -1,0 +1,19 @@
+{
+ "rows_read": 111,
+ "declared": "120",
+ "resolve": 25,
+ "disabled_listed_validated": [
+  "anti-hallucination-provider-playbook",
+  "n8n-deterministic-workflow-guard",
+  "clickup-brain-dev-suite",
+  "dag-orchestrator-loop-gating",
+  "deterministic-self-healing-loop",
+  "distributed-rate-mesh",
+  "distributed-saga-resilience",
+  "formal-verification-state-guard",
+  "self-healing-ci-remediation",
+  "mlops-feature-pipeline-guard",
+  "multi-agent-swarm-orchestrator"
+ ],
+ "overlap_hubs": 9
+}

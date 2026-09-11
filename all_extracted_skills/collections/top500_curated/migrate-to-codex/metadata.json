@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:migrate-to-codex",
+  "name": "migrate-to-codex",
+  "slug": "migrate-to-codex",
+  "full_slug": "top500_curated__migrate-to-codex",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 82.03,
+  "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/103_migrate-to-codex/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/103_migrate-to-codex/SKILL.md",
+  "size_bytes": 7939,
+  "word_count": 1080,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:remotion-saas",
+  "name": "remotion-saas",
+  "slug": "remotion-saas",
+  "full_slug": "global_registry__remotion-saas",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.26,
+  "description": "Build an app with Remotion",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0650_2717eb773fb4_remotion-saas/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0650_2717eb773fb4_remotion-saas/SKILL.md",
+  "size_bytes": 1053,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

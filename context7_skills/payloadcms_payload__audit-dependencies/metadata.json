@@ -1,0 +1,17 @@
+{
+  "name": "audit-dependencies",
+  "description": "Use when fixing dependency vulnerabilities, running pnpm audit, or when the audit-dependencies CI check fails",
+  "url": "https://raw.githubusercontent.com/payloadcms/payload/refs/heads/main/.claude/skills/audit-dependencies/SKILL.md",
+  "project": "/payloadcms/payload",
+  "verified": true,
+  "versionCommitSha": "974870a",
+  "benchmarkScore": 95,
+  "installCount": 4,
+  "relevance": 52.103702545166016,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 821
+}

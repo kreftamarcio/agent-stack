@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nodejs-backend-patterns",
+  "name": "nodejs-backend-patterns",
+  "slug": "nodejs-backend-patterns",
+  "full_slug": "global_registry__nodejs-backend-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.11,
+  "description": "Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8185_28016abc3f64_nodejs-backend-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8185_28016abc3f64_nodejs-backend-patterns/SKILL.md",
+  "size_bytes": 1623,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

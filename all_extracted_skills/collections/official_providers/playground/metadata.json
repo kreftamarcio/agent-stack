@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:playground",
+  "name": "playground",
+  "slug": "playground",
+  "full_slug": "official_providers__playground",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.17,
+  "description": "Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playgr",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/playground_ae0964cddd08/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/claude-plugins-official/playground_ae0964cddd08/SKILL.md",
+  "size_bytes": 3824,
+  "word_count": 555,
+  "has_frontmatter": true,
+  "tags": []
+}

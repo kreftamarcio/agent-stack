@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:deep-research",
+  "name": "deep-research",
+  "slug": "deep-research",
+  "full_slug": "context7_verified__deep-research",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.0,
+  "description": "Perform autonomous, multi-step research using the Gemini Deep Research Agent (Interactions API). Supports web search, file/directory context, and resilient streaming.",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/cnemri_google-genai-skills__deep-research/SKILL.md",
+  "relative_path": "context7_skills/cnemri_google-genai-skills__deep-research/SKILL.md",
+  "size_bytes": 2452,
+  "word_count": 313,
+  "has_frontmatter": true,
+  "tags": []
+}

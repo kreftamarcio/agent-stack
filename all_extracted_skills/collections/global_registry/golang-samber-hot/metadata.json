@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-samber-hot",
+  "name": "golang-samber-hot",
+  "slug": "golang-samber-hot",
+  "full_slug": "global_registry__golang-samber-hot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "In-memory caching in Golang using samber/hot — eviction algorithms (LRU, LFU, TinyLFU, W-TinyLFU, S3FIFO, ARC, TwoQueue, SIEVE, FIFO), TTL, cache loaders, sharding, stale-while-revalidate, missing key caching, and Promet",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1076_5486889db521_golang-samber-hot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1076_5486889db521_golang-samber-hot/SKILL.md",
+  "size_bytes": 7975,
+  "word_count": 1034,
+  "has_frontmatter": true,
+  "tags": []
+}

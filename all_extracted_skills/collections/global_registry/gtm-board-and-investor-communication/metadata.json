@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-board-and-investor-communication",
+  "name": "gtm-board-and-investor-communication",
+  "slug": "gtm-board-and-investor-communication",
+  "full_slug": "global_registry__gtm-board-and-investor-communication",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Board meeting preparation, investor updates, and executive communication. Use when preparing board decks, writing investor updates, handling bad news with the board, structuring QBRs, or building board-level metric disci",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0809_d27fed139e8b_gtm-board-and-investor-communication/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0809_d27fed139e8b_gtm-board-and-investor-communication/SKILL.md",
+  "size_bytes": 18769,
+  "word_count": 2915,
+  "has_frontmatter": true,
+  "tags": []
+}

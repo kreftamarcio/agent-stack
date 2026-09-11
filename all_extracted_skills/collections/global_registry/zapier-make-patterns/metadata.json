@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:zapier-make-patterns",
+  "name": "zapier-make-patterns",
+  "slug": "zapier-make-patterns",
+  "full_slug": "global_registry__zapier-make-patterns",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.08,
+  "description": "No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes without writing code. But no-code doesn't mean no-complexity - these platforms have ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4568_30e1ed9547cd_zapier-make-patterns/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4568_30e1ed9547cd_zapier-make-patterns/SKILL.md",
+  "size_bytes": 1806,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

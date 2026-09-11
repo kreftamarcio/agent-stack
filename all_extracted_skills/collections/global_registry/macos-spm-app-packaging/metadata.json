@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:macos-spm-app-packaging",
+  "name": "macos-spm-app-packaging",
+  "slug": "macos-spm-app-packaging",
+  "full_slug": "global_registry__macos-spm-app-packaging",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.21,
+  "description": "Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3951_0243fcdf0241_macos-spm-app-packaging/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3951_0243fcdf0241_macos-spm-app-packaging/SKILL.md",
+  "size_bytes": 1452,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

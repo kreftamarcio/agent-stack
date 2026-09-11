@@ -1,0 +1,16 @@
+{
+  "name": "vibeguard",
+  "description": "AI-assisted development of anti-hallucination specifications. Check out the seven-layer defense architecture, quantitative indicators, execution templates and practical cases. Used for code review, task startup inspection, and weekly review.",
+  "url": "https://raw.githubusercontent.com/majiayu000/vibeguard/refs/heads/main/skills/vibeguard/SKILL.md",
+  "project": "/majiayu000/vibeguard",
+  "verified": false,
+  "versionCommitSha": "13217b6",
+  "benchmarkScore": 97,
+  "relevance": 102.97235870361328,
+  "trustScore": 7.5,
+  "matched_queries": [
+    "anti-hallucination"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1097
+}

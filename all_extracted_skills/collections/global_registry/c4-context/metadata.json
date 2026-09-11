@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:c4-context",
+  "name": "c4-context",
+  "slug": "c4-context",
+  "full_slug": "global_registry__c4-context",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2286_f160e2360576_c4-context/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2286_f160e2360576_c4-context/SKILL.md",
+  "size_bytes": 1418,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

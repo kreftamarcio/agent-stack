@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agent-reproduce-feature",
+  "name": "agent-reproduce-feature",
+  "slug": "agent-reproduce-feature",
+  "full_slug": "global_registry__agent-reproduce-feature",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 85.15,
+  "description": "Use when reproducing an existing Codex or Claude Code feature in Qwen Code or another agent CLI by choosing a reference agent, capturing HTTP request bodies, prompts, tool/function schemas, terminal output, and then impl",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0039_f069999bc1a2_agent-reproduce-feature/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0039_f069999bc1a2_agent-reproduce-feature/SKILL.md",
+  "size_bytes": 5826,
+  "word_count": 763,
+  "has_frontmatter": true,
+  "tags": []
+}

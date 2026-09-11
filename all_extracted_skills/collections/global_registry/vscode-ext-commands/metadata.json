@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:vscode-ext-commands",
+  "name": "vscode-ext-commands",
+  "slug": "vscode-ext-commands",
+  "full_slug": "global_registry__vscode-ext-commands",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.89,
+  "description": "Guidelines for contributing commands in VS Code extensions. Indicates naming convention, visibility, localization and other relevant attributes, following VS Code extension development guidelines, libraries and good prac",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1043_05ef17af3b19_vscode-ext-commands/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1043_05ef17af3b19_vscode-ext-commands/SKILL.md",
+  "size_bytes": 1545,
+  "word_count": 237,
+  "has_frontmatter": true,
+  "tags": []
+}

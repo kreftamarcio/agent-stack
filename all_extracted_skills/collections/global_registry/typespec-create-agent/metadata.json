@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:typespec-create-agent",
+  "name": "typespec-create-agent",
+  "slug": "typespec-create-agent",
+  "full_slug": "global_registry__typespec-create-agent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.55,
+  "description": "Generate a complete TypeSpec declarative agent with instructions, capabilities, and conversation starters for Microsoft 365 Copilot",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1010_14302ba02ec4_typespec-create-agent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1010_14302ba02ec4_typespec-create-agent/SKILL.md",
+  "size_bytes": 2946,
+  "word_count": 387,
+  "has_frontmatter": true,
+  "tags": []
+}

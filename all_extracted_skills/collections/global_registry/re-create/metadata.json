@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:re-create",
+  "name": "re-create",
+  "slug": "re-create",
+  "full_slug": "global_registry__re-create",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Completely delete and rewrite a file or module from scratch when structural rot makes patching impossible.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6690_fd39034c6fa7_re-create/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6690_fd39034c6fa7_re-create/SKILL.md",
+  "size_bytes": 1394,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

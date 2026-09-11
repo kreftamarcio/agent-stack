@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-uber-dig",
+  "name": "golang-uber-dig",
+  "slug": "golang-uber-dig",
+  "full_slug": "global_registry__golang-uber-dig",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Implements dependency injection in Golang using uber-go/dig — reflection-based container, Provide/Invoke, dig.In/dig.Out parameter and result objects, named values, value groups, optional dependencies, scopes, and Decora",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1088_3ac56a662a0b_golang-uber-dig/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1088_3ac56a662a0b_golang-uber-dig/SKILL.md",
+  "size_bytes": 10654,
+  "word_count": 1406,
+  "has_frontmatter": true,
+  "tags": []
+}

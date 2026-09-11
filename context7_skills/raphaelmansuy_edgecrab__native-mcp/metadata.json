@@ -1,0 +1,15 @@
+{
+  "name": "native-mcp",
+  "description": "Built-in MCP (Model Context Protocol) client that connects to external MCP servers, discovers their tools, and registers them as native EdgeCrab tools. Supports stdio and HTTP transports with automatic reconnection, security filtering, and zero-config tool injection.",
+  "url": "https://raw.githubusercontent.com/raphaelmansuy/edgecrab/refs/heads/main/skills/mcp/native-mcp/SKILL.md",
+  "project": "/raphaelmansuy/edgecrab",
+  "verified": true,
+  "versionCommitSha": "c46f69d",
+  "benchmarkScore": 87,
+  "installCount": 2,
+  "relevance": 46.96067810058594,
+  "trustScore": 9.8,
+  "matched_queries": [
+    "mcp"
+  ]
+}

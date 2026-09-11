@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pdf-official",
+  "name": "pdf-official",
+  "slug": "pdf-official",
+  "full_slug": "global_registry__pdf-official",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see reference.md. If you need to fill out a PDF for",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4283_4fc2bfa6a15e_pdf-official/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4283_4fc2bfa6a15e_pdf-official/SKILL.md",
+  "size_bytes": 1754,
+  "word_count": 181,
+  "has_frontmatter": true,
+  "tags": []
+}

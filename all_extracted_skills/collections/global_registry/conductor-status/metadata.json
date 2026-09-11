@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:conductor-status",
+  "name": "conductor-status",
+  "slug": "conductor-status",
+  "full_slug": "global_registry__conductor-status",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Display project status, active tracks, and next actions",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2344_845987ad99e9_conductor-status/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2344_845987ad99e9_conductor-status/SKILL.md",
+  "size_bytes": 1206,
+  "word_count": 123,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:golang-testing",
+  "name": "golang-testing",
+  "slug": "golang-testing",
+  "full_slug": "top500_curated__golang-testing",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.35,
+  "description": "Production-ready Golang tests — table-driven tests, testify suites and mocks, parallel tests, fuzzing, fixtures, goroutine leak detection with goleak, snapshot testing, code coverage, integration tests, idiomatic test na",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/457_golang-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/457_golang-testing/SKILL.md",
+  "size_bytes": 17907,
+  "word_count": 2337,
+  "has_frontmatter": true,
+  "tags": []
+}

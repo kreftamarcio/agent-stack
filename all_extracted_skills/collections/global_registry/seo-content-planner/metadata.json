@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-content-planner",
+  "name": "seo-content-planner",
+  "slug": "seo-content-planner",
+  "full_slug": "global_registry__seo-content-planner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.9,
+  "description": "Creates comprehensive content outlines and topic clusters for SEO.\\nPlans content calendars and identifies topic gaps. Use PROACTIVELY for content\\nstrategy and planning.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7848_0ec3b28da927_seo-content-planner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7848_0ec3b28da927_seo-content-planner/SKILL.md",
+  "size_bytes": 1663,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

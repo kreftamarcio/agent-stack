@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:scale-benchmarks",
+  "name": "scale-benchmarks",
+  "slug": "scale-benchmarks",
+  "full_slug": "global_registry__scale-benchmarks",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Reference document for monopoly scale-benchmarks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6792_10748fcbda05_scale-benchmarks/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6792_10748fcbda05_scale-benchmarks/SKILL.md",
+  "size_bytes": 1362,
+  "word_count": 117,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:figma-use",
+  "name": "figma-use",
+  "slug": "figma-use",
+  "full_slug": "top500_curated__figma-use",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.03,
+  "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/156_figma-use/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/156_figma-use/SKILL.md",
+  "size_bytes": 17799,
+  "word_count": 2487,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:dataviz",
+  "name": "dataviz",
+  "slug": "dataviz",
+  "full_slug": "official_providers__dataviz",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.4,
+  "description": "Design guidance for charts, graphs, dashboards, maps, and data visualizations, including a local palette validator.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/dataviz_f24ddc4c3983/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Alibaba_Qwen/qwen-code/dataviz_f24ddc4c3983/SKILL.md",
+  "size_bytes": 2055,
+  "word_count": 289,
+  "has_frontmatter": true,
+  "tags": []
+}

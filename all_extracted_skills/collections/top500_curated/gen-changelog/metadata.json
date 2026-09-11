@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gen-changelog",
+  "name": "gen-changelog",
+  "slug": "gen-changelog",
+  "full_slug": "top500_curated__gen-changelog",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.83,
+  "description": "Generate changelog entries for code changes.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/317_gen-changelog/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/317_gen-changelog/SKILL.md",
+  "size_bytes": 3738,
+  "word_count": 571,
+  "has_frontmatter": true,
+  "tags": []
+}

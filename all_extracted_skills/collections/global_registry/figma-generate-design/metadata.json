@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:figma-generate-design",
+  "name": "figma-generate-design",
+  "slug": "figma-generate-design",
+  "full_slug": "global_registry__figma-generate-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.03,
+  "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take th",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0307_8ffa45fffaed_figma-generate-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0307_8ffa45fffaed_figma-generate-design/SKILL.md",
+  "size_bytes": 20164,
+  "word_count": 2625,
+  "has_frontmatter": true,
+  "tags": []
+}

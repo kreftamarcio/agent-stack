@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sales-enablement",
+  "name": "sales-enablement",
+  "slug": "sales-enablement",
+  "full_slug": "global_registry__sales-enablement",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Create sales collateral such as decks, one-pagers, objection docs, demo scripts, playbooks, and proposal templates. Use when a sales team needs assets that help reps move deals forward and close.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1690_6706f597b703_sales-enablement/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1690_6706f597b703_sales-enablement/SKILL.md",
+  "size_bytes": 1511,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

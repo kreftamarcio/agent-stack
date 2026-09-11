@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:minimalism",
+  "name": "minimalism",
+  "slug": "minimalism",
+  "full_slug": "global_registry__minimalism",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for the Minimalism design style. Trigger when the user wants simple layouts, lots of whitespace, few colors, and clear hierarchy.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6359_691e4f012afc_minimalism/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6359_691e4f012afc_minimalism/SKILL.md",
+  "size_bytes": 1561,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

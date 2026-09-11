@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:synonyms",
+  "name": "synonyms",
+  "slug": "synonyms",
+  "full_slug": "global_registry__synonyms",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General / Uncategorized",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 37.12,
+  "description": "Generate synonyms for words or phrases. Use this skill when the user needs alternative words with similar meanings, wants to expand vocabulary, or seeks varied expressions for writing.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3736_03d1405fe248_synonyms/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3736_03d1405fe248_synonyms/SKILL.md",
+  "size_bytes": 1860,
+  "word_count": 253,
+  "has_frontmatter": true,
+  "tags": []
+}

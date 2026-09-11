@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nextjs-on-cloudflare",
+  "name": "nextjs-on-cloudflare",
+  "slug": "nextjs-on-cloudflare",
+  "full_slug": "global_registry__nextjs-on-cloudflare",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 61.01,
+  "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1425_efc9115072cf_nextjs-on-cloudflare/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1425_efc9115072cf_nextjs-on-cloudflare/SKILL.md",
+  "size_bytes": 2703,
+  "word_count": 315,
+  "has_frontmatter": true,
+  "tags": []
+}

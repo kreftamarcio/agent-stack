@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:orchestrating-agents",
+  "name": "orchestrating-agents",
+  "slug": "orchestrating-agents",
+  "full_slug": "context7_verified__orchestrating-agents",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.4,
+  "description": "Orchestrates parallel API instances, delegated sub-tasks, and multi-agent workflows with streaming and tool-enabled delegation patterns. Routes by surface — native subagents in Cowork and Claude Code, httpx fan-out on cl",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/oaustegard_claude-skills__orchestrating-agents/SKILL.md",
+  "relative_path": "context7_skills/oaustegard_claude-skills__orchestrating-agents/SKILL.md",
+  "size_bytes": 18773,
+  "word_count": 2424,
+  "has_frontmatter": true,
+  "tags": []
+}

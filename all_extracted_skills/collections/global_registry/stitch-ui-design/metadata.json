@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:stitch-ui-design",
+  "name": "stitch-ui-design",
+  "slug": "stitch-ui-design",
+  "full_slug": "global_registry__stitch-ui-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create precise, actionable prompts that generate high-quality UI designs for web and mobile ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1701_1ce71966836b_stitch-ui-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1701_1ce71966836b_stitch-ui-design/SKILL.md",
+  "size_bytes": 1577,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

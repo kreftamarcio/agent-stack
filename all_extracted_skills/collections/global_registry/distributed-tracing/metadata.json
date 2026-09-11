@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:distributed-tracing",
+  "name": "distributed-tracing",
+  "slug": "distributed-tracing",
+  "full_slug": "global_registry__distributed-tracing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.86,
+  "description": "Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1833_1d16eba70032_distributed-tracing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1833_1d16eba70032_distributed-tracing/SKILL.md",
+  "size_bytes": 1322,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

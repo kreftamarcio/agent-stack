@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:to-questionnaire",
+  "name": "to-questionnaire",
+  "slug": "to-questionnaire",
+  "full_slug": "global_registry__to-questionnaire",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.36,
+  "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0199_5aa6311178c4_to-questionnaire/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0199_5aa6311178c4_to-questionnaire/SKILL.md",
+  "size_bytes": 2904,
+  "word_count": 470,
+  "has_frontmatter": true,
+  "tags": []
+}

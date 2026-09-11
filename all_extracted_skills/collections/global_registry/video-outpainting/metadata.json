@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:video-outpainting",
+  "name": "video-outpainting",
+  "slug": "video-outpainting",
+  "full_slug": "global_registry__video-outpainting",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 34.33,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3773_ff6b66448031_video-outpainting/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3773_ff6b66448031_video-outpainting/SKILL.md",
+  "size_bytes": 8991,
+  "word_count": 1023,
+  "has_frontmatter": true,
+  "tags": []
+}

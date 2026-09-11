@@ -1,0 +1,14 @@
+{
+  "name": "v0-automation",
+  "description": "Automate V0 tasks via Rube MCP (Composio). Always search tools first for current schemas.",
+  "url": "https://raw.githubusercontent.com/composiohq/awesome-claude-skills/refs/heads/master/composio-skills/v0-automation/SKILL.md",
+  "project": "/composiohq/awesome-claude-skills",
+  "verified": true,
+  "versionCommitSha": "2790447",
+  "benchmarkScore": 98,
+  "relevance": 89.3892822265625,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "v0"
+  ]
+}

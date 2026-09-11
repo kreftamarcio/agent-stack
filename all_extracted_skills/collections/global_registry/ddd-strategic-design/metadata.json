@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ddd-strategic-design",
+  "name": "ddd-strategic-design",
+  "slug": "ddd-strategic-design",
+  "full_slug": "global_registry__ddd-strategic-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.06,
+  "description": "Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex business domains.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1953_48616c9b32d3_ddd-strategic-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1953_48616c9b32d3_ddd-strategic-design/SKILL.md",
+  "size_bytes": 1381,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

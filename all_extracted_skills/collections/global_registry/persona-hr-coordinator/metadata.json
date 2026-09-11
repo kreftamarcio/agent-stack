@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:persona-hr-coordinator",
+  "name": "persona-hr-coordinator",
+  "slug": "persona-hr-coordinator",
+  "full_slug": "global_registry__persona-hr-coordinator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "persona",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.99,
+  "description": "Handle HR workflows — onboarding, announcements, and employee comms.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1260_e4d4a48708eb_persona-hr-coordinator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1260_e4d4a48708eb_persona-hr-coordinator/SKILL.md",
+  "size_bytes": 1237,
+  "word_count": 162,
+  "has_frontmatter": true,
+  "tags": []
+}

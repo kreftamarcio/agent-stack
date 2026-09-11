@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-scanner",
+  "name": "skill-scanner",
+  "slug": "skill-scanner",
+  "full_slug": "global_registry__skill-scanner",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and supply chain risks.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6903_72946f4fe3f7_skill-scanner/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6903_72946f4fe3f7_skill-scanner/SKILL.md",
+  "size_bytes": 1564,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

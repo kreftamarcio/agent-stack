@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-knowledge-ingest",
+  "name": "firecrawl-knowledge-ingest",
+  "slug": "firecrawl-knowledge-ingest",
+  "full_slug": "global_registry__firecrawl-knowledge-ingest",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.66,
+  "description": "Firecrawl API key for hosted Firecrawl requests.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3250_d0d79c9ad675_firecrawl-knowledge-ingest/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3250_d0d79c9ad675_firecrawl-knowledge-ingest/SKILL.md",
+  "size_bytes": 2258,
+  "word_count": 297,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:release",
+  "name": "release",
+  "slug": "release",
+  "full_slug": "top500_curated__release",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_status_review_to_deploy",
+  "trust_score": 77.31,
+  "description": "Execute the release workflow for Kimi Code CLI packages.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/299_release/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/299_release/SKILL.md",
+  "size_bytes": 5582,
+  "word_count": 776,
+  "has_frontmatter": true,
+  "tags": []
+}

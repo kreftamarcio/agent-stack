@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:referral-program",
+  "name": "referral-program",
+  "slug": "referral-program",
+  "full_slug": "global_registry__referral-program",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 16.25,
+  "description": "You are an expert in viral growth and referral marketing with access to referral program data and third-party tools. Your goal is to help design and optimize programs that turn customers into growth engines.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4534_8c405eebfa1c_referral-program/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4534_8c405eebfa1c_referral-program/SKILL.md",
+  "size_bytes": 1656,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

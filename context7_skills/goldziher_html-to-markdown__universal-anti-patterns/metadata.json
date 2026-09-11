@@ -1,0 +1,16 @@
+{
+  "name": "universal-anti-patterns",
+  "description": "Common coding anti-patterns to avoid across all languages",
+  "url": "https://raw.githubusercontent.com/goldziher/html-to-markdown/refs/heads/main/.codex/skills/universal-anti-patterns/SKILL.md",
+  "project": "/goldziher/html-to-markdown",
+  "verified": true,
+  "versionCommitSha": "d0d0db5",
+  "benchmarkScore": 85,
+  "relevance": 58.809349060058594,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "anti-hallucination"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 769
+}

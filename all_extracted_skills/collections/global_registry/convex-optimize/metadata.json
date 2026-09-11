@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-optimize",
+  "name": "convex-optimize",
+  "slug": "convex-optimize",
+  "full_slug": "global_registry__convex-optimize",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.71,
+  "description": "Audit and optimize an existing Convex app: security, scale, upgrades, observability.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3450_885142d8e290_convex-optimize/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3450_885142d8e290_convex-optimize/SKILL.md",
+  "size_bytes": 2049,
+  "word_count": 283,
+  "has_frontmatter": true,
+  "tags": []
+}

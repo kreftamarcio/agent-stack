@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:react-email",
+  "name": "react-email",
+  "slug": "react-email",
+  "full_slug": "vercel_v0__react-email",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "React Email renderer for json-render that turns JSON specs into HTML or plain-text emails using @react-email/components and @react-email/render. Use when working with @json-render/react-email, building transactional or m",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/react-email/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/react-email/SKILL.md",
+  "size_bytes": 6286,
+  "word_count": 843,
+  "has_frontmatter": true,
+  "tags": []
+}

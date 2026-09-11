@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:plugin-structure",
+  "name": "Plugin Structure",
+  "slug": "plugin-structure",
+  "full_slug": "top500_curated__plugin-structure",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.57,
+  "description": "This skill should be used when the user asks to \"create a plugin\", \"scaffold a plugin\", \"understand plugin structure\", \"organize plugin components\", \"set up plugin.json\", \"use ${CLAUDE_PLUGIN_ROOT}\", \"add commands/agents",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/134_Plugin_Structure/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/134_Plugin_Structure/SKILL.md",
+  "size_bytes": 13796,
+  "word_count": 1619,
+  "has_frontmatter": true,
+  "tags": []
+}

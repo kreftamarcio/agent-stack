@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:changelog-video",
+  "name": "changelog-video",
+  "slug": "changelog-video",
+  "full_slug": "global_registry__changelog-video",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 43.14,
+  "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest mark",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3714_37938f4a37b6_changelog-video/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3714_37938f4a37b6_changelog-video/SKILL.md",
+  "size_bytes": 13421,
+  "word_count": 1624,
+  "has_frontmatter": true,
+  "tags": []
+}

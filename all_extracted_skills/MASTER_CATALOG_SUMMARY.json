@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-09-09T08:35:00Z",
+  "total_skills": 9655,
+  "total_unique_skills": 3630,
+  "collections": {
+    "q1_canonical": {
+      "name": "Q1 Canonical Stack",
+      "total_skills": 55,
+      "total_megabytes": 0.16,
+      "tier": "enterprise_q1"
+    },
+    "agents_last": {
+      "name": "Last Canonical Agents Skills",
+      "total_skills": 7,
+      "total_megabytes": 0.11,
+      "tier": "enterprise_q1"
+    },
+    "official_providers": {
+      "name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+      "total_skills": 279,
+      "total_megabytes": 3.09,
+      "tier": "official"
+    },
+    "context7_verified": {
+      "name": "Context7 Curated & Verified",
+      "total_skills": 306,
+      "total_megabytes": 1.8,
+      "tier": "curated_context7"
+    },
+    "vercel_v0": {
+      "name": "Vercel & v0 Ecosystem",
+      "total_skills": 122,
+      "total_megabytes": 0.97,
+      "tier": "curated_vercel"
+    },
+    "eval_harness": {
+      "name": "Q1 Evaluation & Calibration Harness",
+      "total_skills": 35,
+      "total_megabytes": 0.83,
+      "tier": "eval"
+    },
+    "top500_curated": {
+      "name": "Skills.sh Top 500 Leaderboard",
+      "total_skills": 500,
+      "total_megabytes": 5.41,
+      "tier": "top500"
+    },
+    "global_registry": {
+      "name": "Global Skills Registry (All Community)",
+      "total_skills": 8351,
+      "total_megabytes": 25.14,
+      "tier": "community"
+    }
+  },
+  "canonical_domains": {
+    "🛡️ Security, Governance & Compliance": 992,
+    "🧠 AI, LLM & Multi-Agent Swarms": 1849,
+    "🎨 Design, Frontend & UI/UX": 2253,
+    "🛠️ Coding, Architecture & DevOps": 1186,
+    "🧪 QA, Testing, TDD & Evals": 1944,
+    "📊 Data, Scraping & MLOps": 351,
+    "⚡ Workflows, Automations & Webhooks": 461,
+    "📋 Product, Documentation & Management": 619
+  }
+}

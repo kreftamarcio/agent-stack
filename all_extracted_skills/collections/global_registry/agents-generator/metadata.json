@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:agents-generator",
+  "name": "agents-generator",
+  "slug": "agents-generator",
+  "full_slug": "global_registry__agents-generator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 18.21,
+  "description": "Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring, a",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3932_aacd65ecffa0_agents-generator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3932_aacd65ecffa0_agents-generator/SKILL.md",
+  "size_bytes": 1864,
+  "word_count": 180,
+  "has_frontmatter": true,
+  "tags": []
+}

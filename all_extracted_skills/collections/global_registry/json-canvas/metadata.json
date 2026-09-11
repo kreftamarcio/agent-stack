@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:json-canvas",
+  "name": "json-canvas",
+  "slug": "json-canvas",
+  "full_slug": "global_registry__json-canvas",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsi",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1635_22a7b33c1285_json-canvas/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1635_22a7b33c1285_json-canvas/SKILL.md",
+  "size_bytes": 1530,
+  "word_count": 175,
+  "has_frontmatter": true,
+  "tags": []
+}

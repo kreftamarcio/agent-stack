@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:power-apps-code-app-scaffold",
+  "name": "power-apps-code-app-scaffold",
+  "slug": "power-apps-code-app-scaffold",
+  "full_slug": "global_registry__power-apps-code-app-scaffold",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Scaffold a complete Power Apps Code App project with PAC CLI setup, SDK integration, and connector configuration",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0847_13a8970e6e15_power-apps-code-app-scaffold/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0847_13a8970e6e15_power-apps-code-app-scaffold/SKILL.md",
+  "size_bytes": 7190,
+  "word_count": 966,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firecrawl-research-index",
+  "name": "firecrawl-research-index",
+  "slug": "firecrawl-research-index",
+  "full_slug": "global_registry__firecrawl-research-index",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.54,
+  "description": "Find the papers that answer a research query in Firecrawl's research paper index — a corpus of paper abstracts whose largest share is biomedical and life-science literature (PubMed, bioRxiv, medRxiv), alongside arXiv pre",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1879_ce6b2b1a6b10_firecrawl-research-index/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1879_ce6b2b1a6b10_firecrawl-research-index/SKILL.md",
+  "size_bytes": 9821,
+  "word_count": 1443,
+  "has_frontmatter": true,
+  "tags": []
+}

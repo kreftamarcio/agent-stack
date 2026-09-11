@@ -1,0 +1,17 @@
+{
+  "name": "django-tdd",
+  "description": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.",
+  "url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/refs/heads/main/docs/ja-JP/skills/django-tdd/SKILL.md",
+  "project": "/affaan-m/everything-claude-code",
+  "verified": true,
+  "versionCommitSha": "0e9f613",
+  "benchmarkScore": 90,
+  "installCount": 15,
+  "relevance": 64.99588775634766,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "tdd"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 22742
+}

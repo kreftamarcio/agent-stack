@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:higgsfield-soul-id",
+  "name": "higgsfield-soul-id",
+  "slug": "higgsfield-soul-id",
+  "full_slug": "global_registry__higgsfield-soul-id",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.4,
+  "description": "|",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0932_3b48de4669d4_higgsfield-soul-id/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0932_3b48de4669d4_higgsfield-soul-id/SKILL.md",
+  "size_bytes": 3378,
+  "word_count": 468,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "git-workflow",
+  "description": "Advanced git workflows with branch management, conflict resolution, and PR lifecycle",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-jujutsu/skills/git-workflow/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "f25bcf2",
+  "benchmarkScore": 95,
+  "installCount": 4,
+  "relevance": 49.026832580566406,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "workflow",
+    "git"
+  ]
+}

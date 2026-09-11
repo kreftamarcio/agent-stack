@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-classroom",
+  "name": "gws-classroom",
+  "slug": "gws-classroom",
+  "full_slug": "global_registry__gws-classroom",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.37,
+  "description": "Google Classroom: Manage classes, rosters, and coursework.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0934_556fea477584_gws-classroom/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0934_556fea477584_gws-classroom/SKILL.md",
+  "size_bytes": 6897,
+  "word_count": 1017,
+  "has_frontmatter": true,
+  "tags": []
+}

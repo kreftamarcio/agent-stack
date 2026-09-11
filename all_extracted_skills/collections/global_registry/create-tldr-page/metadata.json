@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-tldr-page",
+  "name": "create-tldr-page",
+  "slug": "create-tldr-page",
+  "full_slug": "global_registry__create-tldr-page",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Create a tldr page from documentation URLs and command examples, requiring both URL and command name.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0787_7ab94ee4044d_create-tldr-page/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0787_7ab94ee4044d_create-tldr-page/SKILL.md",
+  "size_bytes": 6331,
+  "word_count": 839,
+  "has_frontmatter": true,
+  "tags": []
+}

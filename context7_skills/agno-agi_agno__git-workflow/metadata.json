@@ -1,0 +1,16 @@
+{
+  "name": "git-workflow",
+  "description": "Git workflow guidance for commits, branches, and pull requests",
+  "url": "https://raw.githubusercontent.com/agno-agi/agno/refs/heads/main/cookbook/02_agents/16_skills/sample_skills/git-workflow/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "ca13a6c",
+  "benchmarkScore": 72,
+  "installCount": 41,
+  "project": "/agno-agi/agno",
+  "relevance": 50.130706787109375,
+  "trustScore": 9.5,
+  "matched_queries": [
+    "workflow",
+    "git"
+  ]
+}

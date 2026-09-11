@@ -1,0 +1,17 @@
+{
+  "name": "mistica-react",
+  "description": "Build websites and web applications using Telefonica's Mistica design system React components. Use this",
+  "url": "https://raw.githubusercontent.com/telefonica/mistica-web/refs/heads/master/skills/mistica-react/SKILL.md",
+  "project": "/telefonica/mistica-web",
+  "verified": true,
+  "versionCommitSha": "522c305",
+  "benchmarkScore": 100,
+  "installCount": 34,
+  "relevance": 52.008941650390625,
+  "trustScore": 9.7,
+  "matched_queries": [
+    "react"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 809
+}

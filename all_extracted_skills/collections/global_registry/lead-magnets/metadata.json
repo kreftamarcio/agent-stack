@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lead-magnets",
+  "name": "lead-magnets",
+  "slug": "lead-magnets",
+  "full_slug": "global_registry__lead-magnets",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.57,
+  "description": "When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the user mentions \"lead magnet,\" \"gated content,\" \"content upgrade,\" \"downloadable,\" \"ebook,\" \"cheat shee",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0188_f7fcba909774_lead-magnets/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0188_f7fcba909774_lead-magnets/SKILL.md",
+  "size_bytes": 10925,
+  "word_count": 1727,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:legacy-circuit-mockups",
+  "name": "legacy-circuit-mockups",
+  "slug": "legacy-circuit-mockups",
+  "full_slug": "global_registry__legacy-circuit-mockups",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Generate breadboard circuit mockups and visual diagrams using HTML5 Canvas drawing techniques. Use when asked to create circuit layouts, visualize electronic component placements, draw breadboard diagrams, mockup 6502 bu",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0583_44d0fa289aea_legacy-circuit-mockups/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0583_44d0fa289aea_legacy-circuit-mockups/SKILL.md",
+  "size_bytes": 9249,
+  "word_count": 1485,
+  "has_frontmatter": true,
+  "tags": []
+}

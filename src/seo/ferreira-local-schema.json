@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "Plumber"],
+  "@id": "https://ferreiradesentupidora.shop/#organization",
+  "name": "Ferreira Desentupidora e Dedetizadora",
+  "alternateName": "Ferreira Desentupidora São José",
+  "url": "https://ferreiradesentupidora.shop",
+  "logo": "https://ferreiradesentupidora.shop/assets/logo.png",
+  "image": "https://ferreiradesentupidora.shop/assets/hero-caminhao.jpg",
+  "telephone": "+55-48-99635-5300",
+  "priceRange": "$$",
+  "currenciesAccepted": "BRL",
+  "paymentAccepted": "Cash, Credit Card, Debit Card, Pix",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Nivaldo José de Andrade, 157, Loja 02",
+    "addressLocality": "São José",
+    "addressRegion": "SC",
+    "postalCode": "88113-030",
+    "addressCountry": "BR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -27.5528292,
+    "longitude": -48.6179217
+  },
+  "hasMap": "https://www.google.com/maps/dir//-27.5528292,-48.6179217/@-27.5528292,-48.6179217,17z",
+  "sameAs": [
+    "https://instagram.com/ferreira_desentupidora_"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "São José",
+      "sameAs": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jos%C3%A9_(Santa_Catarina)"
+    },
+    {
+      "@type": "City",
+      "name": "Florianópolis",
+      "sameAs": "https://pt.wikipedia.org/wiki/Florian%C3%B3polis"
+    },
+    {
+      "@type": "City",
+      "name": "Palhoça",
+      "sameAs": "https://pt.wikipedia.org/wiki/Palho%C3%A7a"
+    },
+    {
+      "@type": "City",
+      "name": "Biguaçu",
+      "sameAs": "https://pt.wikipedia.org/wiki/Biguac%CC%A7u"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Serviços de Desentupimento e Saneamento 24h",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Desentupimento de Ralo e Pia",
+          "description": "Desobstrução rápida com máquina rotativa elétrica e hidrojato sem danificar a tubulação."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Desentupimento de Vaso Sanitário",
+          "description": "Atendimento emergencial 24h para desentupimento de vasos sem quebrar pisos."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Limpeza de Caixa de Gordura e Fossa",
+          "description": "Esgotamento e limpeza técnica com caminhão auto-vácuo e descarte ecológico regulamentado."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Hidrojateamento de Alta Pressão",
+          "description": "Desobstrução profunda de colunas prediais, industriais e redes de esgoto pluvial."
+        }
+      }
+    ]
+  }
+}

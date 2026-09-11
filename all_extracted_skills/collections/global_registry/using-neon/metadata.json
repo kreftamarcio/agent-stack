@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:using-neon",
+  "name": "using-neon",
+  "slug": "using-neon",
+  "full_slug": "global_registry__using-neon",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.68,
+  "description": "Neon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant restore, and scale-to-zero. It's fully compatible with Postgres and works with any language, framework, o",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7513_984f57b7989b_using-neon/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7513_984f57b7989b_using-neon/SKILL.md",
+  "size_bytes": 1716,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

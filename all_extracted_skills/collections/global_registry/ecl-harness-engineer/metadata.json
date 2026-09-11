@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ecl-harness-engineer",
+  "name": "ecl-harness-engineer",
+  "slug": "ecl-harness-engineer",
+  "full_slug": "global_registry__ecl-harness-engineer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.59,
+  "description": "Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff docs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1864_14c37be7f95f_ecl-harness-engineer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1864_14c37be7f95f_ecl-harness-engineer/SKILL.md",
+  "size_bytes": 1443,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

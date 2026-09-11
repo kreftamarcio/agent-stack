@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gh-address-comments",
+  "name": "gh-address-comments",
+  "slug": "gh-address-comments",
+  "full_slug": "top500_curated__gh-address-comments",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 77.83,
+  "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/283_gh-address-comments/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/283_gh-address-comments/SKILL.md",
+  "size_bytes": 1278,
+  "word_count": 205,
+  "has_frontmatter": true,
+  "tags": []
+}

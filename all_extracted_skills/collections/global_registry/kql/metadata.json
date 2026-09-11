@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:kql",
+  "name": "kql",
+  "slug": "kql",
+  "full_slug": "global_registry__kql",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns, serialization, memory management, result-size di",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1177_c1f1c57a05f6_kql/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1177_c1f1c57a05f6_kql/SKILL.md",
+  "size_bytes": 19096,
+  "word_count": 2793,
+  "has_frontmatter": true,
+  "tags": []
+}

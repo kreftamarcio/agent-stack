@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:skill-development",
+  "name": "Skill Development",
+  "slug": "skill-development",
+  "full_slug": "global_registry__skill-development",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 80.57,
+  "description": "This skill should be used when the user wants to \"create a skill\", \"add a skill to plugin\", \"write a new skill\", \"improve skill description\", \"organize skill content\", or needs guidance on skill structure, progressive di",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0135_1f1e6cda8983_Skill_Development/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0135_1f1e6cda8983_Skill_Development/SKILL.md",
+  "size_bytes": 22827,
+  "word_count": 3196,
+  "has_frontmatter": true,
+  "tags": []
+}

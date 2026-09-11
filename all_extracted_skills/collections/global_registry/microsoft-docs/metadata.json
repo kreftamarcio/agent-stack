@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:microsoft-docs",
+  "name": "microsoft-docs",
+  "slug": "microsoft-docs",
+  "full_slug": "global_registry__microsoft-docs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 67.85,
+  "description": "Query official Microsoft documentation to find concepts, tutorials, and code examples across Azure, .NET, Agent Framework, Aspire, VS Code, GitHub, and more. Uses Microsoft Learn MCP as the default, with Context7 and Asp",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0837_efa922f3ef25_microsoft-docs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0837_efa922f3ef25_microsoft-docs/SKILL.md",
+  "size_bytes": 5710,
+  "word_count": 773,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:error-diagnostics-error-trace",
+  "name": "error-diagnostics-error-trace",
+  "slug": "error-diagnostics-error-trace",
+  "full_slug": "global_registry__error-diagnostics-error-trace",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.6,
+  "description": "You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement structured logging,",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7984_30bdc7a6ea21_error-diagnostics-error-trace/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7984_30bdc7a6ea21_error-diagnostics-error-trace/SKILL.md",
+  "size_bytes": 1732,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

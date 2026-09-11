@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:boost-asio-pro",
+  "name": "boost-asio-pro",
+  "slug": "boost-asio-pro",
+  "full_slug": "global_registry__boost-asio-pro",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio \\u2014 TCP/UDP servers and clients, SSL/TLS, timers, strands, composed async ops. Covers io_context, co_spawn, awaitable, async_read/as",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4047_f8527314346f_boost-asio-pro/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4047_f8527314346f_boost-asio-pro/SKILL.md",
+  "size_bytes": 1831,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

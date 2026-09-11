@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:poka-yoke",
+  "name": "poka-yoke",
+  "slug": "poka-yoke",
+  "full_slug": "top500_curated__poka-yoke",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 73.85,
+  "description": "Mistake-proof code so misuse cannot be expressed, rather than warning against it. Use when designing an interface, schema, or state machine and the user wants it hard to get wrong (\"make invalid states unrepresentable\", ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/428_poka-yoke/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/428_poka-yoke/SKILL.md",
+  "size_bytes": 11185,
+  "word_count": 1822,
+  "has_frontmatter": true,
+  "tags": []
+}

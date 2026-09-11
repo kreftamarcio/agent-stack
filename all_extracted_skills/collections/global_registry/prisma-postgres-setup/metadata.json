@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:prisma-postgres-setup",
+  "name": "prisma-postgres-setup",
+  "slug": "prisma-postgres-setup",
+  "full_slug": "global_registry__prisma-postgres-setup",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 63.37,
+  "description": "Set up a new Prisma Postgres database and connect it to a local project using the Management API. Use when asked to \"set up a database\", \"create a Prisma Postgres project\", \"get a connection string\", \"connect my app to P",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1339_1df5a92e1e05_prisma-postgres-setup/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1339_1df5a92e1e05_prisma-postgres-setup/SKILL.md",
+  "size_bytes": 10824,
+  "word_count": 1543,
+  "has_frontmatter": true,
+  "tags": []
+}

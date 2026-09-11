@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-wrapper-product",
+  "name": "ai-wrapper-product",
+  "slug": "ai-wrapper-product",
+  "full_slug": "global_registry__ai-wrapper-product",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.45,
+  "description": "Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc. ) into focused tools people will pay for. Not just \\\"ChatGPT but different\\\" - products that solve specific problems with AI.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4699_eb60062ed2e7_ai-wrapper-product/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4699_eb60062ed2e7_ai-wrapper-product/SKILL.md",
+  "size_bytes": 1665,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

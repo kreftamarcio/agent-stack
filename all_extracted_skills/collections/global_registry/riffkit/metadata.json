@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:riffkit",
+  "name": "riffkit",
+  "slug": "riffkit",
+  "full_slug": "global_registry__riffkit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Riff a winning TikTok into your own short video \\u2014 study a proven video's emotion formula and regenerate it with your product, character, and language (9 supported). Also makes UGC ad creative.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2859_cd499202da1a_riffkit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2859_cd499202da1a_riffkit/SKILL.md",
+  "size_bytes": 1462,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

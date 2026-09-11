@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gtm-ai-gtm",
+  "name": "gtm-ai-gtm",
+  "slug": "gtm-ai-gtm",
+  "full_slug": "global_registry__gtm-ai-gtm",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Go-to-market strategy for AI products. Use when positioning AI products, handling \"who is responsible when it breaks\" objections, pricing variable-cost AI, choosing between copilot/agent/teammate framing, or selling auto",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0808_6bb39c850c62_gtm-ai-gtm/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0808_6bb39c850c62_gtm-ai-gtm/SKILL.md",
+  "size_bytes": 21378,
+  "word_count": 3186,
+  "has_frontmatter": true,
+  "tags": []
+}

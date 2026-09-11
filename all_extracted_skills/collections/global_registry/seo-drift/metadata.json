@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-drift",
+  "name": "seo-drift",
+  "slug": "seo-drift",
+  "full_slug": "global_registry__seo-drift",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Snapshot a site's SEO state and detect ranking, indexation, metadata, canonical, robots, schema, and on-page regressions over time.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2908_54446401d3dc_seo-drift/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2908_54446401d3dc_seo-drift/SKILL.md",
+  "size_bytes": 1355,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

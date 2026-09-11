@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:paypal-integration",
+  "name": "paypal-integration",
+  "slug": "paypal-integration",
+  "full_slug": "global_registry__paypal-integration",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6536_1e605fce2469_paypal-integration/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6536_1e605fce2469_paypal-integration/SKILL.md",
+  "size_bytes": 1499,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

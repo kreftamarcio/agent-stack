@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:agent-researcher",
+  "name": "agent-researcher",
+  "slug": "agent-researcher",
+  "full_slug": "context7_verified__agent-researcher",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Agent skill for researcher - invoke with $agent-researcher",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__agent-researcher/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__agent-researcher/SKILL.md",
+  "size_bytes": 5481,
+  "word_count": 649,
+  "has_frontmatter": true,
+  "tags": []
+}

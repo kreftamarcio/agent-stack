@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-blob-ts",
+  "name": "azure-storage-blob-ts",
+  "slug": "azure-storage-blob-ts",
+  "full_slug": "global_registry__azure-storage-blob-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Azure Blob Storage JavaScript/TypeScript SDK (@azure/storage-blob) for blob operations. Use for uploading, downloading, listing, and managing blobs and containers.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2234_a0afe254dc5a_azure-storage-blob-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2234_a0afe254dc5a_azure-storage-blob-ts/SKILL.md",
+  "size_bytes": 1459,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

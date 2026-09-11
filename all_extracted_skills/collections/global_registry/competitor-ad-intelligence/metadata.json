@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:competitor-ad-intelligence",
+  "name": "competitor-ad-intelligence",
+  "slug": "competitor-ad-intelligence",
+  "full_slug": "global_registry__competitor-ad-intelligence",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Research public competitor ads, analyze creative patterns and landing pages, and produce an evidence-labeled strategic teardown.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5601_d8a40fea27c3_competitor-ad-intelligence/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5601_d8a40fea27c3_competitor-ad-intelligence/SKILL.md",
+  "size_bytes": 1568,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

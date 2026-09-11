@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:create-architectural-decision-record",
+  "name": "create-architectural-decision-record",
+  "slug": "create-architectural-decision-record",
+  "full_slug": "global_registry__create-architectural-decision-record",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 66.59,
+  "description": "Create an Architectural Decision Record (ADR) document for AI-optimized decision documentation.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1006_38983d74a0b6_create-architectural-decision-record/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1006_38983d74a0b6_create-architectural-decision-record/SKILL.md",
+  "size_bytes": 3061,
+  "word_count": 376,
+  "has_frontmatter": true,
+  "tags": []
+}

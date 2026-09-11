@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-ecommerce-configurator",
+  "name": "odoo-ecommerce-configurator",
+  "slug": "odoo-ecommerce-configurator",
+  "full_slug": "global_registry__odoo-ecommerce-configurator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Expert guide for Odoo eCommerce and Website: product catalog, payment providers, shipping methods, SEO, and order-to-fulfillment workflow.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6487_a913ada2a2f7_odoo-ecommerce-configurator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6487_a913ada2a2f7_odoo-ecommerce-configurator/SKILL.md",
+  "size_bytes": 1614,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

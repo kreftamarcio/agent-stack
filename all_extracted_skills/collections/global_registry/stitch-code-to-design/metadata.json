@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:stitch-code-to-design",
+  "name": "stitch::code-to-design",
+  "slug": "stitch-code-to-design",
+  "full_slug": "global_registry__stitch-code-to-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.99,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0538_fa63dcd8b5e2_stitch_code-to-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0538_fa63dcd8b5e2_stitch_code-to-design/SKILL.md",
+  "size_bytes": 3650,
+  "word_count": 495,
+  "has_frontmatter": true,
+  "tags": []
+}

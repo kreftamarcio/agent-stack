@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-documentation-doc-generate",
+  "name": "code-documentation-doc-generate",
+  "slug": "code-documentation-doc-generate",
+  "full_slug": "global_registry__code-documentation-doc-generate",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 53.14,
+  "description": "You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture diagrams, user guides, and technical references using AI-powered analysis and i",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3348_1bdd5f1ac3bb_code-documentation-doc-generate/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3348_1bdd5f1ac3bb_code-documentation-doc-generate/SKILL.md",
+  "size_bytes": 1679,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "federation-audit",
+  "description": "Query federation audit logs with compliance filtering",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/plugins/ruflo-federation/skills/federation-audit/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "1976c57",
+  "benchmarkScore": 90,
+  "relevance": 53.17290115356445,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 693
+}

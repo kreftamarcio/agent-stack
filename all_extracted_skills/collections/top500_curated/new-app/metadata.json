@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:new-app",
+  "name": "new-app",
+  "slug": "new-app",
+  "full_slug": "top500_curated__new-app",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.15,
+  "description": "Workflow for creating new applications from scratch. Covers requirements gathering, tech stack selection, scaffolding, implementation, and delivery of a functional prototype.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/232_new-app/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/232_new-app/SKILL.md",
+  "size_bytes": 4543,
+  "word_count": 625,
+  "has_frontmatter": true,
+  "tags": []
+}

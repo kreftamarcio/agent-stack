@@ -1,0 +1,3 @@
+# Single-package app (not a monorepo). Kept for pnpm compatibility.
+packages:
+  - "."

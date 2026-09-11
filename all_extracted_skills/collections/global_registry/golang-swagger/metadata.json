@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:golang-swagger",
+  "name": "golang-swagger",
+  "slug": "golang-swagger",
+  "full_slug": "global_registry__golang-swagger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.69,
+  "description": "Golang OpenAPI/Swagger documentation with swaggo/swag — annotation comments (@Summary, @Param, @Success, @Router, @Security), swag init code generation, framework integrations (gin, echo, fiber, chi, net/http), security ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1086_b438372ea686_golang-swagger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1086_b438372ea686_golang-swagger/SKILL.md",
+  "size_bytes": 9357,
+  "word_count": 1175,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:to-prd",
+  "name": "to-prd",
+  "slug": "to-prd",
+  "full_slug": "global_registry__to-prd",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.09,
+  "description": "Turn the current conversation into a PRD and publish it to the project issue tracker \\u2014 no interview, just synthesis of what you've already discussed.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3133_6886f526b794_to-prd/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3133_6886f526b794_to-prd/SKILL.md",
+  "size_bytes": 1366,
+  "word_count": 159,
+  "has_frontmatter": true,
+  "tags": []
+}

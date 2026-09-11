@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:apify-market-research",
+  "name": "apify-market-research",
+  "slug": "apify-market-research",
+  "full_slug": "global_registry__apify-market-research",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.11,
+  "description": "Analyze market conditions, geographic opportunities, pricing, consumer behavior, and product validation across Google Maps, Facebook, Instagram, Booking.com, and TripAdvisor.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4430_21c08987362a_apify-market-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4430_21c08987362a_apify-market-research/SKILL.md",
+  "size_bytes": 1641,
+  "word_count": 147,
+  "has_frontmatter": true,
+  "tags": []
+}

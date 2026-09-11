@@ -1,0 +1,44 @@
+{
+  "name": "Engenheiro-Chefe de Skills",
+  "slug": "engenheiro-chefe-de-skills",
+  "description": "Agente dedicado à auditoria, extração e manutenção do catálogo de skills do repositório GitLab Q1digital/q1-agent-stack, operando sob contrato de falsificação-primeiro e entrega exclusiva via Merge Request.",
+  "modelId": "opus-latest",
+  "executionMode": null,
+  "allowedIntegrations": "[\"github\"]",
+  "toolSettings": "{\"globalTablesEnabled\":true}",
+  "uiSettings": {
+    "themeColors": null,
+    "wallpaperPreset": "waves",
+    "visualMode": "themed",
+    "customBackgroundStyle": null,
+    "customMessageCoverStyle": null,
+    "disableAliveScopeOverlay": true
+  },
+  "memorySettings": {
+    "skillScope": "global",
+    "skillLoadMode": "discover",
+    "memoryScope": null,
+    "knowledgeEditPolicy": null,
+    "threadSearchScope": null,
+    "enableMemorySuggestions": true,
+    "enableSkillSuggestions": true,
+    "enablePromptSuggestions": true,
+    "autoSaveMemories": false,
+    "autoSaveSkills": false,
+    "autoSaveAgents": false,
+    "autoSavePrompts": false,
+    "memorySaveDestination": "user"
+  },
+  "invocations": {
+    "scheduledInvocations": [],
+    "emailInvocations": [],
+    "webhookEndpoints": []
+  },
+  "skillsCount": 4,
+  "skillNames": [
+    "Web Design Systems, WCAG Accessibility Gates and Core Web Vitals Budgets in CI",
+    "github-q1-agent-stack-pat",
+    "Public Adoption and Citation Metrics APIs (npm, PyPI, ecosyste.ms, OpenAlex, arXiv)",
+    "Zero-Downtime Database Migration: Expand and Contract with Idempotent Backfill"
+  ]
+}

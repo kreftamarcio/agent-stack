@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pdf",
+  "name": "pdf",
+  "slug": "pdf",
+  "full_slug": "global_registry__pdf",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 94.78,
+  "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding w",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0004_e46ca24e0e11_pdf/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0004_e46ca24e0e11_pdf/SKILL.md",
+  "size_bytes": 8072,
+  "word_count": 1007,
+  "has_frontmatter": true,
+  "tags": []
+}

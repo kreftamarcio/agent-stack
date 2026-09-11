@@ -1,0 +1,17 @@
+{
+  "name": "epic-security",
+  "description": "Guide on security practices including CSP, rate limiting, and session security for Epic Stack",
+  "url": "https://raw.githubusercontent.com/rubenpenap/epic-stack-agent-skills/refs/heads/main/skills/epic-security/SKILL.md",
+  "verified": true,
+  "installCount": 2,
+  "project": "/rubenpenap/epic-stack-agent-skills",
+  "versionCommitSha": "ee51a19",
+  "benchmarkScore": 78,
+  "relevance": 52.205623626708984,
+  "trustScore": 7.1,
+  "matched_queries": [
+    "security"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 817
+}

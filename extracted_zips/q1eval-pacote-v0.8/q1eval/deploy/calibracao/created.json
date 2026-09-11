@@ -1,0 +1,61 @@
+{
+ "createdAt": "2026-09-08T16:40:00-03:00",
+ "authorization": "usuário 16:19: 'prossiga com a extração das melhores skills… calibrar ao máximo o gpt 6 astra e o gemini 3.8 flash e… claude opus 5' + autorização administrativa das 13:39",
+ "list_id": "901819647177",
+ "status": "draft",
+ "task_type": "ai_skill",
+ "category": "📚 Knowledge & Memory (651a05b2-4b39-4529-a695-9187c29e8738)",
+ "skills": [
+  {
+   "key": "C1",
+   "name": "Q1 Calibração — Claude Opus 5",
+   "task_id": "z9c630k3g2",
+   "source_file": "skills/C1-calibracao-claude-opus-5.md",
+   "sha256_16": "7212fb6f973fd42c",
+   "lines": 33
+  },
+  {
+   "key": "C2",
+   "name": "Q1 Calibração — GPT-6 Astra",
+   "task_id": "z9c630k3g3",
+   "source_file": "skills/C2-calibracao-gpt-6-astra.md",
+   "sha256_16": "7e313398b329ff8c",
+   "lines": 33
+  },
+  {
+   "key": "C3",
+   "name": "Q1 Calibração — Gemini 3.8 Flash",
+   "task_id": "z9c630k3g4",
+   "source_file": "skills/C3-calibracao-gemini-3-8-flash.md",
+   "sha256_16": "01f60feb0d7cd12d",
+   "lines": 33
+  }
+ ],
+ "sources_verified": {
+  "anthropic": [
+   "platform.claude.com/docs/en/about-claude/models/overview",
+   "…/about-claude/models/whats-new-opus-5",
+   "…/build-with-claude/prompt-engineering/prompting-claude-opus-5",
+   "…/prompt-engineering/prompting-claude-fable-5",
+   "…/prompt-engineering/claude-prompting-best-practices",
+   "anthropic.com/research/claude-opus-5"
+  ],
+  "openai": [
+   "platform.openai.com/docs/models",
+   "platform.openai.com/docs/guides/prompt-engineering",
+   "platform.openai.com/docs/guides/reasoning"
+  ],
+  "google": [
+   "ai.google.dev/gemini-api/docs/models",
+   "ai.google.dev/gemini-api/docs/prompting-strategies",
+   "ai.google.dev/gemini-api/docs/generate-content/latest-model",
+   "deepmind.google/models/model-cards/gemini-3-8-flash"
+  ],
+  "clickup": [
+   "help.clickup.com/hc/en-us/articles/30802296047511 (não lista versões de modelo)"
+  ]
+ },
+ "verification": "3/3 verificadas por releitura 16:41 — ver verification.json",
+ "rollback": "status=disabled ou clickup_delete_task (autorização por item)",
+ "note": "Nenhuma promessa de superioridade Opus 5 > Fable 5.1: a Anthropic posiciona Fable 5.1 acima em raciocínio exigente; comparação só por tarefa no piloto."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vercel_v0:workflow-init",
+  "name": "workflow-init",
+  "slug": "workflow-init",
+  "full_slug": "vercel_v0__workflow-init",
+  "collection_id": "vercel_v0",
+  "collection_name": "Vercel & v0 Ecosystem",
+  "tier": "curated_vercel",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 8.5,
+  "description": "Install and configure Vercel Workflow SDK before it exists in node_modules. Use when the user asks to \"install workflow\", \"set up workflow\", \"add durable workflows\", \"configure workflow sdk\", or \"init workflow\" for Next.",
+  "file_path": "/home/marcio/Downloads/Hyper/vercel_v0_skills/official_vercel/workflow-init/SKILL.md",
+  "relative_path": "vercel_v0_skills/official_vercel/workflow-init/SKILL.md",
+  "size_bytes": 3281,
+  "word_count": 435,
+  "has_frontmatter": true,
+  "tags": []
+}

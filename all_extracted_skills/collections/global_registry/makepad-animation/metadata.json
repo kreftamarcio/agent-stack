@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:makepad-animation",
+  "name": "makepad-animation",
+  "slug": "makepad-animation",
+  "full_slug": "global_registry__makepad-animation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "CRITICAL: Use for Makepad animation system. Triggers on:\\nmakepad animation, makepad animator, makepad hover, makepad state,\\nmakepad transition, \\\"from: { all: Forward\\\", makepad pressed,\\nmakepad \\u52a8\\u753b, makepad ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6305_1980dfa05a27_makepad-animation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6305_1980dfa05a27_makepad-animation/SKILL.md",
+  "size_bytes": 1783,
+  "word_count": 168,
+  "has_frontmatter": true,
+  "tags": []
+}

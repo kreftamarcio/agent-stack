@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gemini-deep-research",
+  "name": "gemini-deep-research",
+  "slug": "gemini-deep-research",
+  "full_slug": "global_registry__gemini-deep-research",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 56.67,
+  "description": "Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report for market analysis or literature reviews.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1760_1772d4702d7f_gemini-deep-research/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1760_1772d4702d7f_gemini-deep-research/SKILL.md",
+  "size_bytes": 1505,
+  "word_count": 163,
+  "has_frontmatter": true,
+  "tags": []
+}

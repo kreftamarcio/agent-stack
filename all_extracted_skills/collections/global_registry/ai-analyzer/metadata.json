@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-analyzer",
+  "name": "ai-analyzer",
+  "slug": "ai-analyzer",
+  "full_slug": "global_registry__ai-analyzer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 53.91,
+  "description": "AI\\u9a71\\u52a8\\u7684\\u7efc\\u5408\\u5065\\u5eb7\\u5206\\u6790\\u7cfb\\u7edf\\uff0c\\u6574\\u5408\\u591a\\u7ef4\\u5ea6\\u5065\\u5eb7\\u6570\\u636e\\u3001\\u8bc6\\u522b\\u5f02\\u5e38\\u6a21\\u5f0f\\u3001\\u9884\\u6d4b\\u5065\\u5eb7\\u98ce\\u9669\\u3001\\u",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3179_8d01352362ff_ai-analyzer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3179_8d01352362ff_ai-analyzer/SKILL.md",
+  "size_bytes": 1635,
+  "word_count": 112,
+  "has_frontmatter": true,
+  "tags": []
+}

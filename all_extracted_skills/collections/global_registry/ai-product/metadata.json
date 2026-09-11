@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ai-product",
+  "name": "ai-product",
+  "slug": "ai-product",
+  "full_slug": "global_registry__ai-product",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.02,
+  "description": "Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in production.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4850_5b5518471839_ai-product/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4850_5b5518471839_ai-product/SKILL.md",
+  "size_bytes": 1481,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

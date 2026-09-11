@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:android-jetpack-compose-expert",
+  "name": "android-jetpack-compose-expert",
+  "slug": "android-jetpack-compose-expert",
+  "full_slug": "global_registry__android-jetpack-compose-expert",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.12,
+  "description": "Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3116_4df145586a7e_android-jetpack-compose-expert/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3116_4df145586a7e_android-jetpack-compose-expert/SKILL.md",
+  "size_bytes": 1481,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

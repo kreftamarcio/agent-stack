@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:frontend-architecture",
+  "name": "frontend-architecture",
+  "slug": "frontend-architecture",
+  "full_slug": "global_registry__frontend-architecture",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes apps into feature modules with page/screen directories, a strict server-state vs UI-state split, barrel-only cross-modul",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5965_b061e2bc3131_frontend-architecture/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5965_b061e2bc3131_frontend-architecture/SKILL.md",
+  "size_bytes": 1882,
+  "word_count": 179,
+  "has_frontmatter": true,
+  "tags": []
+}

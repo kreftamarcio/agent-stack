@@ -1,0 +1,15 @@
+{
+  "name": "agent-challenges",
+  "description": "Agent skill for challenges - invoke with $agent-challenges",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/.agents/skills/agent-challenges/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "b65f27e",
+  "benchmarkScore": 85,
+  "installCount": 3,
+  "relevance": 44.13082504272461,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "agent"
+  ]
+}

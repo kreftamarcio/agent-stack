@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ghidra-reverse",
+  "name": "ghidra-reverse",
+  "slug": "ghidra-reverse",
+  "full_slug": "global_registry__ghidra-reverse",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.4,
+  "description": "Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, scripting, and optional Ghidra MCP workflows when IDA is unavailable.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4706_e38abb06ba05_ghidra-reverse/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4706_e38abb06ba05_ghidra-reverse/SKILL.md",
+  "size_bytes": 1589,
+  "word_count": 151,
+  "has_frontmatter": true,
+  "tags": []
+}

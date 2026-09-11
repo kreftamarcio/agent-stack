@@ -1,0 +1,14 @@
+{
+  "name": "fix-audit",
+  "description": "Fix pnpm audit vulnerabilities. Upgrades packages, adds overrides, handles minimumReleaseAge restrictions, and cleans up stale overrides.",
+  "url": "https://raw.githubusercontent.com/mystenlabs/ts-sdks/refs/heads/main/.agents/skills/fix-audit/SKILL.md",
+  "project": "/mystenlabs/ts-sdks",
+  "verified": true,
+  "versionCommitSha": "3c83909",
+  "benchmarkScore": 83,
+  "relevance": 51.802669525146484,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "audit"
+  ]
+}

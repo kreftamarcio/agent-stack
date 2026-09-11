@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cc-skill-strategic-compact",
+  "name": "cc-skill-strategic-compact",
+  "slug": "cc-skill-strategic-compact",
+  "full_slug": "global_registry__cc-skill-strategic-compact",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetitive; preserves constraints, evidence, decisions and the next action.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5525_0cf0442c4953_cc-skill-strategic-compact/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5525_0cf0442c4953_cc-skill-strategic-compact/SKILL.md",
+  "size_bytes": 1722,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

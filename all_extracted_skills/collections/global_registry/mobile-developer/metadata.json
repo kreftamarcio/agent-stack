@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:mobile-developer",
+  "name": "mobile-developer",
+  "slug": "mobile-developer",
+  "full_slug": "global_registry__mobile-developer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimization.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6375_afb54ca16510_mobile-developer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6375_afb54ca16510_mobile-developer/SKILL.md",
+  "size_bytes": 1603,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

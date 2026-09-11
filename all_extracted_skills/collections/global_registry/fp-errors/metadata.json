@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-errors",
+  "name": "fp-errors",
+  "slug": "fp-errors",
+  "full_slug": "global_registry__fp-errors",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 55.14,
+  "description": "Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1933_781522b1ea44_fp-errors/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1933_781522b1ea44_fp-errors/SKILL.md",
+  "size_bytes": 1287,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

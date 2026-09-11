@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-best",
+  "name": "huggingface-best",
+  "slug": "huggingface-best",
+  "full_slug": "global_registry__huggingface-best",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to use, or wants to compare models by benchmark scores.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6117_bbe3f1a510a5_huggingface-best/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6117_bbe3f1a510a5_huggingface-best/SKILL.md",
+  "size_bytes": 1614,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

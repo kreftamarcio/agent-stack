@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:swarm-orchestration",
+  "name": "Swarm Orchestration",
+  "slug": "swarm-orchestration",
+  "full_slug": "context7_verified__swarm-orchestration",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "Orchestrate multi-agent swarms with agentic-flow for parallel task execution, dynamic topology, and intelligent coordination. Use when scaling beyond single agents, implementing complex workflows, or building distributed",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__swarm-orchestration/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__swarm-orchestration/SKILL.md",
+  "size_bytes": 4310,
+  "word_count": 529,
+  "has_frontmatter": true,
+  "tags": []
+}

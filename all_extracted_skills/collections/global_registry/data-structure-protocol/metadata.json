@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:data-structure-protocol",
+  "name": "data-structure-protocol",
+  "slug": "data-structure-protocol",
+  "full_slug": "global_registry__data-structure-protocol",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Give agents persistent structural memory of a codebase \\u2014 navigate dependencies, track public APIs, and understand why connections exist without re-reading the whole repo.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5714_4f11022586b0_data-structure-protocol/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5714_4f11022586b0_data-structure-protocol/SKILL.md",
+  "size_bytes": 1641,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

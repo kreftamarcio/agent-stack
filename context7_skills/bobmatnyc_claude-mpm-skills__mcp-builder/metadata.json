@@ -1,0 +1,17 @@
+{
+  "name": "mcp-builder",
+  "description": "MCP (Model Context Protocol) server build and evaluation guide, including local conventions for tool surfaces, config, and testing",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/universal/main/mcp-builder/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 90,
+  "installCount": 1,
+  "relevance": 49.185970306396484,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "mcp"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 1675
+}

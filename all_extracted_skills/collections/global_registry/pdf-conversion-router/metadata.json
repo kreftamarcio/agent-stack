@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pdf-conversion-router",
+  "name": "pdf-conversion-router",
+  "slug": "pdf-conversion-router",
+  "full_slug": "global_registry__pdf-conversion-router",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the best extraction route, settings, and cleanup strategy for maximum fidelity and rea",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6540_1c251ff0c1e7_pdf-conversion-router/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6540_1c251ff0c1e7_pdf-conversion-router/SKILL.md",
+  "size_bytes": 1707,
+  "word_count": 177,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gsap-scrolltrigger",
+  "name": "gsap-scrolltrigger",
+  "slug": "gsap-scrolltrigger",
+  "full_slug": "global_registry__gsap-scrolltrigger",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.75,
+  "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0623_76bb8c8f3fb5_gsap-scrolltrigger/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0623_76bb8c8f3fb5_gsap-scrolltrigger/SKILL.md",
+  "size_bytes": 18389,
+  "word_count": 2481,
+  "has_frontmatter": true,
+  "tags": []
+}

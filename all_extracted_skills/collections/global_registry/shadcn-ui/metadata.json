@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:shadcn-ui",
+  "name": "shadcn-ui",
+  "slug": "shadcn-ui",
+  "full_slug": "global_registry__shadcn-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 87.49,
+  "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0029_fadaa95a25ba_shadcn-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0029_fadaa95a25ba_shadcn-ui/SKILL.md",
+  "size_bytes": 9207,
+  "word_count": 1190,
+  "has_frontmatter": true,
+  "tags": []
+}

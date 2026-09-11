@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:k12-lesson-prep",
+  "name": "k12-lesson-prep",
+  "slug": "k12-lesson-prep",
+  "full_slug": "official_providers__k12-lesson-prep",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.9,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Anthropic/k12-teacher-skills/k12-lesson-prep_650aca9329f5/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Anthropic/k12-teacher-skills/k12-lesson-prep_650aca9329f5/SKILL.md",
+  "size_bytes": 2093,
+  "word_count": 350,
+  "has_frontmatter": true,
+  "tags": []
+}

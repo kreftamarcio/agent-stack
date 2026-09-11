@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ui-update",
+  "name": "ui-update",
+  "slug": "ui-update",
+  "full_slug": "global_registry__ui-update",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Update StyleSeed engine in your project \\u2014 analyzes what's outdated and updates safely",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7115_83649b79eb5f_ui-update/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7115_83649b79eb5f_ui-update/SKILL.md",
+  "size_bytes": 1384,
+  "word_count": 135,
+  "has_frontmatter": true,
+  "tags": []
+}

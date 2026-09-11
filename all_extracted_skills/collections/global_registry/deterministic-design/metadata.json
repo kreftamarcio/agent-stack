@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:deterministic-design",
+  "name": "deterministic-design",
+  "slug": "deterministic-design",
+  "full_slug": "global_registry__deterministic-design",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 52.89,
+  "description": "Render the UI and prove it's balanced + usable: a deterministic layout audit (centroid / optical-center / pixel-oracle balance via explicit math + annotated screenshot) plus a vision-judged Nielsen usability audit by a s",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3413_4dcdb480bd80_deterministic-design/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3413_4dcdb480bd80_deterministic-design/SKILL.md",
+  "size_bytes": 1747,
+  "word_count": 195,
+  "has_frontmatter": true,
+  "tags": []
+}

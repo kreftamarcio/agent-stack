@@ -1,0 +1,15 @@
+{
+  "name": "git-worktrees",
+  "description": "Use git worktrees for parallel development on multiple branches simultaneously",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/universal/collaboration/git-worktrees/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 100,
+  "installCount": 8,
+  "relevance": 58.50864791870117,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "git"
+  ]
+}

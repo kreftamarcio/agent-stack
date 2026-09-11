@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:documentation-and-adrs",
+  "name": "documentation-and-adrs",
+  "slug": "documentation-and-adrs",
+  "full_slug": "global_registry__documentation-and-adrs",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 14.21,
+  "description": "Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codeb",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5818_9006be84b052_documentation-and-adrs/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5818_9006be84b052_documentation-and-adrs/SKILL.md",
+  "size_bytes": 1725,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

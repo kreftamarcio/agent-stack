@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:expo-native-ui",
+  "name": "expo-native-ui",
+  "slug": "expo-native-ui",
+  "full_slug": "global_registry__expo-native-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.19,
+  "description": "Framework (OSS). Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, animations, visual effects, gradients, storage, and responsive layout. For rou",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1234_9e9eeb579fb8_expo-native-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1234_9e9eeb579fb8_expo-native-ui/SKILL.md",
+  "size_bytes": 10058,
+  "word_count": 1342,
+  "has_frontmatter": true,
+  "tags": []
+}

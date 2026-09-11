@@ -1,0 +1,15 @@
+{
+  "name": "testing",
+  "description": "Testing workflow for the rstest monorepo. Use when running tests, writing test files, debugging test failures, or validating changes.",
+  "url": "https://raw.githubusercontent.com/web-infra-dev/rstest/refs/heads/main/.agents/skills/testing/SKILL.md",
+  "project": "/web-infra-dev/rstest",
+  "verified": true,
+  "versionCommitSha": "581a1ff",
+  "benchmarkScore": 72,
+  "installCount": 2,
+  "relevance": 45.27984619140625,
+  "trustScore": 9,
+  "matched_queries": [
+    "testing"
+  ]
+}

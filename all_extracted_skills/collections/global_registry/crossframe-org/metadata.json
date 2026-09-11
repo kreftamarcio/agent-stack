@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:crossframe-org",
+  "name": "crossframe-org",
+  "slug": "crossframe-org",
+  "full_slug": "global_registry__crossframe-org",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Education & Domain",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.98,
+  "description": "Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3976_1ec8d2ee9492_crossframe-org/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3976_1ec8d2ee9492_crossframe-org/SKILL.md",
+  "size_bytes": 1551,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

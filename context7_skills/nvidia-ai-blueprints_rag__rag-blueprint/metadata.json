@@ -1,0 +1,16 @@
+{
+  "name": "rag-blueprint",
+  "description": "NVIDIA RAG Blueprint — deploy, configure, troubleshoot, and manage. Handles any RAG action: deploy, install, start, enable, disable, toggle, change, configure, troubleshoot, debug, fix, shutdown, stop, or tear down any RAG feature or service (VLM, guardrails, query rewriting, models, search, ingestion, observability, summarization, and more).",
+  "url": "https://raw.githubusercontent.com/nvidia-ai-blueprints/rag/refs/heads/main/skill-source/.agents/skills/rag-blueprint/SKILL.md",
+  "project": "/nvidia-ai-blueprints/rag",
+  "verified": false,
+  "versionCommitSha": "b68c69f",
+  "benchmarkScore": 90,
+  "relevance": 61.010093688964844,
+  "trustScore": 8.3,
+  "matched_queries": [
+    "rag"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1296
+}

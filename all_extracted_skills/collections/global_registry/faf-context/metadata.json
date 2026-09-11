@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:faf-context",
+  "name": "faf-context",
+  "slug": "faf-context",
+  "full_slug": "global_registry__faf-context",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Get your project to 100% \\u272a AI-readiness, fast \\u2014 the AI auto-detects your stack and only asks for what it can't know (your goal and the human \\\"why\\\"). Least typing, maximum context. For time-conscious builders;",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2473_89631c7ed942_faf-context/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2473_89631c7ed942_faf-context/SKILL.md",
+  "size_bytes": 1583,
+  "word_count": 189,
+  "has_frontmatter": true,
+  "tags": []
+}

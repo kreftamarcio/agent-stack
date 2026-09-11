@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-kusto-graph",
+  "name": "azure-kusto-graph",
+  "slug": "azure-kusto-graph",
+  "full_slug": "global_registry__azure-kusto-graph",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 65.56,
+  "description": "Build and query Kusto graphs from natural language. Covers transient graphs (make-graph), persistent graph models/snapshots, pattern matching (graph-match), shortest paths, connected components, and graph-to-table export",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1139_3a70330838d2_azure-kusto-graph/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1139_3a70330838d2_azure-kusto-graph/SKILL.md",
+  "size_bytes": 19229,
+  "word_count": 2631,
+  "has_frontmatter": true,
+  "tags": []
+}

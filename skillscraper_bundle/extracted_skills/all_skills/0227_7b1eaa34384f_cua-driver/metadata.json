@@ -1,0 +1,128 @@
+{
+ "id": "7b1eaa34384f",
+ "company": "Alibaba (Qwen)",
+ "tier": "official",
+ "official": true,
+ "owner": "QwenLM",
+ "repo": "qwen-code",
+ "repo_full": "QwenLM/qwen-code",
+ "branch": "main",
+ "skill_path": "packages/cua-driver/rust/Skills/cua-driver/SKILL.md",
+ "skill_dir": "packages/cua-driver/rust/Skills/cua-driver",
+ "dir_name": "cua-driver",
+ "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/cua-driver/rust/Skills/cua-driver/SKILL.md",
+ "name": "cua-driver",
+ "description": "Drive a native GUI app (macOS, Windows, Linux) via the Qwen Cua Driver CLI (default) or MCP server; snapshot its accessibility tree, act through snapshot-bound element tokens, native menu paths, exact window geometry, or pixel coordinates, and verify from fresh state. Use when the user asks you to operate, drive, automate, or perform a GUI task in a real application on the host.",
+ "license": null,
+ "compatibility": null,
+ "allowed_tools": null,
+ "metadata": {
+  "openclaw": {
+   "requires": {
+    "bins": [
+     "qwen-cua-driver"
+    ]
+   },
+   "envVars": [
+    {
+     "name": "CUA_DRIVER_EMBEDDED",
+     "required": false,
+     "description": "Set to 1 when a macOS host app launches the driver in embedded mode."
+    },
+    {
+     "name": "CUA_DRIVER_HOST_BUNDLE_ID",
+     "required": false,
+     "description": "Bundle identifier of the macOS host app in embedded mode."
+    },
+    {
+     "name": "CUA_DRIVER_PATH",
+     "required": false,
+     "description": "Optional path to a qwen-cua-driver binary used by an embedding host."
+    },
+    {
+     "name": "CUA_DRIVER_RS_ENABLE_WAYLAND",
+     "required": false,
+     "description": "Set to 1 to enable the native Wayland backend."
+    },
+    {
+     "name": "CUA_DRIVER_RS_MCP_HTTP_PORT",
+     "required": false,
+     "description": "Optional port for the local MCP HTTP endpoint."
+    },
+    {
+     "name": "CUA_DRIVER_RS_MCP_HTTP_TOKEN",
+     "required": false,
+     "description": "Required host-generated bearer token when the local MCP HTTP endpoint is enabled."
+    }
+   ],
+   "homepage": "https://github.com/QwenLM/qwen-code/tree/main/packages/cua-driver"
+  }
+ },
+ "frontmatter_keys": [
+  "description",
+  "metadata",
+  "name",
+  "version"
+ ],
+ "frontmatter_error": null,
+ "has_scripts": false,
+ "has_references": false,
+ "has_assets": false,
+ "n_scripts": 0,
+ "n_references": 0,
+ "n_files": 8,
+ "total_bytes": 222915,
+ "body_words": 8506,
+ "n_headings": 47,
+ "n_code_blocks": 8,
+ "n_links": 0,
+ "category": "AI Agents & LLM Engineering",
+ "categories": [
+  "AI Agents & LLM Engineering",
+  "Coding, DevOps & Infra",
+  "Design, Frontend & Creative"
+ ],
+ "ai_engineer_relevance": "high",
+ "ai_keyword_hits": 12,
+ "repo_stars": 27702,
+ "repo_forks": 3003,
+ "repo_pushed_at": "2026-09-08T01:53:25Z",
+ "repo_pushed_days_ago": 0,
+ "repo_license": "Apache-2.0",
+ "repo_archived": null,
+ "repo_description": "An open-source AI coding agent that lives in your terminal.",
+ "meta_source": "ungh.cc",
+ "registry_installs": null,
+ "registry_weekly_installs": null,
+ "registry_installs_24h": null,
+ "registry_rank": null,
+ "registry_official_badge": null,
+ "content_sha1": "6cbf903819eaaa84",
+ "body_sha1": "37f48d5f4b2b0675",
+ "body_chars": 58295,
+ "validation": {
+  "frontmatter_ok": true,
+  "name_ok": true,
+  "name_matches_dir": true,
+  "description_ok": true,
+  "repo_active_180d": true,
+  "repo_not_archived": true
+ },
+ "scraped_at": "2026-09-08T02:06:07.756009+00:00",
+ "valid": true,
+ "score": 79.15,
+ "score_parts": {
+  "provenance": 30,
+  "popularity": 21.15,
+  "recency": 15,
+  "compliance": 10,
+  "richness": 3,
+  "adoption": 0.0
+ },
+ "also_in_repos": [],
+ "is_intra_repo_duplicate": false,
+ "is_mirror_copy": false,
+ "canonical_repo": null,
+ "name_exists_in_higher_tier": false,
+ "rank": 227
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:core",
+  "name": "core",
+  "slug": "core",
+  "full_slug": "global_registry__core",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 72.02,
+  "description": "Core agent-browser usage guide. Read this before running any agent-browser commands. Covers the snapshot-and-ref workflow, navigating pages, interacting with elements (click, fill, type, select), extracting text and data",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0503_2647374dbbd2_core/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0503_2647374dbbd2_core/SKILL.md",
+  "size_bytes": 32738,
+  "word_count": 4343,
+  "has_frontmatter": true,
+  "tags": []
+}

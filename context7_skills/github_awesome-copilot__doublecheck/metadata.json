@@ -1,0 +1,15 @@
+{
+  "name": "doublecheck",
+  "description": "Three-layer verification pipeline for AI output. Extracts verifiable claims, finds supporting or contradicting sources via web search, runs adversarial review for hallucination patterns, and produces a structured verification report with source links for human review.",
+  "url": "https://raw.githubusercontent.com/github/awesome-copilot/refs/heads/main/skills/doublecheck/SKILL.md",
+  "project": "/github/awesome-copilot",
+  "verified": true,
+  "versionCommitSha": "f391bc9",
+  "benchmarkScore": 88,
+  "installCount": 2,
+  "relevance": 19.48019027709961,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "anti-hallucination"
+  ]
+}

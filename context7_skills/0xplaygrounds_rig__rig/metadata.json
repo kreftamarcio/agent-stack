@@ -1,0 +1,17 @@
+{
+  "name": "rig",
+  "description": "Build LLM-powered applications with Rig, the Rust AI framework. Use when creating agents, RAG pipelines, tool-calling workflows, structured extraction, or streaming completions. Covers all providers with a unified API.",
+  "url": "https://raw.githubusercontent.com/0xplaygrounds/rig/refs/heads/main/skills/rig/SKILL.md",
+  "verified": true,
+  "versionCommitSha": "58968e8",
+  "benchmarkScore": 72,
+  "project": "/0xplaygrounds/rig",
+  "installCount": 10,
+  "relevance": 20.178369522094727,
+  "trustScore": 9.2,
+  "matched_queries": [
+    "rag"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 1003
+}

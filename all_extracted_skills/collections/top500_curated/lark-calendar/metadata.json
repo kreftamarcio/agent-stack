@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:lark-calendar",
+  "name": "lark-calendar",
+  "slug": "lark-calendar",
+  "full_slug": "top500_curated__lark-calendar",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.54,
+  "description": "飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会议室时使用。不负责：查询过去的视频会议记录（走 lark-meeting）、待办任务（走 lark-task）。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/261_lark-calendar/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/261_lark-calendar/SKILL.md",
+  "size_bytes": 17866,
+  "word_count": 860,
+  "has_frontmatter": true,
+  "tags": []
+}

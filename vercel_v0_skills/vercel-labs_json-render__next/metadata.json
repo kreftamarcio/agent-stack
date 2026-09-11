@@ -1,0 +1,15 @@
+{
+  "name": "next",
+  "description": "Next.js renderer for json-render that turns JSON specs into full Next.js applications with routes, layouts, SSR, and metadata. Use when working with @json-render/next, building Next.js apps from JSON specs, or creating AI-generated multi-page applications.",
+  "url": "https://raw.githubusercontent.com/vercel-labs/json-render/refs/heads/main/skills/next/SKILL.md",
+  "project": "/vercel-labs/json-render",
+  "verified": true,
+  "versionCommitSha": "a99d68c",
+  "benchmarkScore": 95,
+  "installCount": 63,
+  "relevance": 139.96109008789062,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "next.js"
+  ]
+}

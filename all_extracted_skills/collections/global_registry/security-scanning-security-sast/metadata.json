@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:security-scanning-security-sast",
+  "name": "security-scanning-security-sast",
+  "slug": "security-scanning-security-sast",
+  "full_slug": "global_registry__security-scanning-security-sast",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.3,
+  "description": "Static Application Security Testing (SAST) for code vulnerability\\nanalysis across multiple languages and frameworks",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4728_793b543bec73_security-scanning-security-sast/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4728_793b543bec73_security-scanning-security-sast/SKILL.md",
+  "size_bytes": 1572,
+  "word_count": 132,
+  "has_frontmatter": true,
+  "tags": []
+}

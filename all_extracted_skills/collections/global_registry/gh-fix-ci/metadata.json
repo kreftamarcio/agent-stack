@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gh-fix-ci",
+  "name": "gh-fix-ci",
+  "slug": "gh-fix-ci",
+  "full_slug": "global_registry__gh-fix-ci",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 79.47,
+  "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Trea",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0193_2b63407ca8fd_gh-fix-ci/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0193_2b63407ca8fd_gh-fix-ci/SKILL.md",
+  "size_bytes": 3651,
+  "word_count": 527,
+  "has_frontmatter": true,
+  "tags": []
+}

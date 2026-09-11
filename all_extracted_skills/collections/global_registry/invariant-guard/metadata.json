@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:invariant-guard",
+  "name": "invariant-guard",
+  "slug": "invariant-guard",
+  "full_slug": "global_registry__invariant-guard",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_task_created_security_gate",
+  "trust_score": 54.21,
+  "description": "Correctness-first: forces writing the function contract, loop invariant, termination argument, and edge cases BEFORE code. Catches Boyer-Moore, leftmost binary search, QuickSelect traps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2597_1631c70019cf_invariant-guard/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2597_1631c70019cf_invariant-guard/SKILL.md",
+  "size_bytes": 1498,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

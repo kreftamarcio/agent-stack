@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gws-workflow-standup-report",
+  "name": "gws-workflow-standup-report",
+  "slug": "gws-workflow-standup-report",
+  "full_slug": "global_registry__gws-workflow-standup-report",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "productivity",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 64.88,
+  "description": "Google Workflow: Today's meetings + open tasks as a standup summary.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1274_bbe42771fcc4_gws-workflow-standup-report/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1274_bbe42771fcc4_gws-workflow-standup-report/SKILL.md",
+  "size_bytes": 1115,
+  "word_count": 142,
+  "has_frontmatter": true,
+  "tags": []
+}

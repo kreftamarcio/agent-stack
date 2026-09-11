@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-zerogpu",
+  "name": "huggingface-zerogpu",
+  "slug": "huggingface-zerogpu",
+  "full_slug": "global_registry__huggingface-zerogpu",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing code that uses `@spaces.GPU`, configuring `python_version` or `requirements.txt` for a ZeroGPU Space, or handling",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0730_072487c0e129_huggingface-zerogpu/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0730_072487c0e129_huggingface-zerogpu/SKILL.md",
+  "size_bytes": 18278,
+  "word_count": 2552,
+  "has_frontmatter": true,
+  "tags": []
+}

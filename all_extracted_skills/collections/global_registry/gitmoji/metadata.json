@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gitmoji",
+  "name": "gitmoji",
+  "slug": "gitmoji",
+  "full_slug": "global_registry__gitmoji",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Generates commit messages following the gitmoji convention (https://gitmoji.dev) — picks the right emoji for the intent of the change and writes a well-formed message. Use when asked to \"write a gitmoji commit\", \"add an ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0578_3833d31cb60c_gitmoji/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0578_3833d31cb60c_gitmoji/SKILL.md",
+  "size_bytes": 7260,
+  "word_count": 1176,
+  "has_frontmatter": true,
+  "tags": []
+}

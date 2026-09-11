@@ -1,0 +1,14 @@
+{
+  "name": "system-prompts",
+  "description": "Write system prompts, tool docs, and agent definitions. Project tag conventions + RFC 2119 keywords + dense compression. Use when authoring or editing any prompt the model reads.",
+  "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/refs/heads/main/.omp/skills/system-prompts/SKILL.md",
+  "project": "/can1357/oh-my-pi",
+  "verified": true,
+  "versionCommitSha": "ca86239",
+  "benchmarkScore": 72,
+  "relevance": 58.272857666015625,
+  "trustScore": 9.4,
+  "matched_queries": [
+    "prompt"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ClickUp Super Agents, Autopilot Agents and External MCP Server Configuration",
+  "slug": "clickup-super-agents-mcp-config",
+  "description": "Configure ClickUp Super Agents, Autopilot Agents, external MCP servers, webhook Automations, and GitLab integration. Use when: setting up AI agents in ClickUp, connecting external tools via MCP, creating webhook-based automations, or linking GitLab with ClickUp tasks. Capabilities: agent configuration guidance, MCP server connection, webhook management via API, GitLab task-linking helpers.",
+  "authType": "api_key",
+  "credentialSchema": "[{\"name\":\"CLICKUP_API_KEY\",\"label\":\"ClickUp API Key\",\"type\":\"password\",\"required\":true,\"hint\":\"Get from ClickUp Settings → Apps → API Token (starts with pk_)\"},{\"name\":\"CLICKUP_WORKSPACE_ID\",\"label\":\"ClickUp Workspace ID\",\"type\":\"password\",\"required\":true,\"hint\":\"Get from ClickUp Settings or API — the team_id for your Workspace\"},{\"name\":\"CLICKUP_WEBHOOK_SECRET\",\"label\":\"ClickUp Webhook Secret\",\"type\":\"password\",\"required\":false,\"hint\":\"Returned when creating a webhook via the API; used to verify incoming webhook signatures\"}]",
+  "whenToUse": "When configuring, porting or troubleshooting a ClickUp Super Agent or Autopilot Agent, connecting an external MCP server to a ClickUp Workspace, or wiring ClickUp Automations to external systems",
+  "tags": "[\"clickup\",\"super-agents\",\"mcp\",\"automations\",\"gitlab-integration\"]",
+  "isPinned": false,
+  "scriptsCount": 5,
+  "scripts": [
+    {
+      "filename": "clickup-webhook-manage.py",
+      "bytes": 2147,
+      "sha256": "5d4241c2d3fd603660e91f19e64d6fa7674db97aedb55cdcc6cba1671c03dbe2"
+    },
+    {
+      "filename": "clickup-webhook-create.py",
+      "bytes": 3075,
+      "sha256": "03b7c60f0d790c5f161bcc3ad1d598f002b39f8e3b074e75003dffcb2175ea35"
+    },
+    {
+      "filename": "clickup-webhook-delete.py",
+      "bytes": 1411,
+      "sha256": "07cdcecbcb48054494e8cf2e9d59841553a344f0da4d9245fcd1e4071ebe4c7a"
+    },
+    {
+      "filename": "clickup-webhook-verify.py",
+      "bytes": 3164,
+      "sha256": "7bf5a21276429b2a9f05a56b3a88bd2cb14349d118ce3e2b27ec6f035662447b"
+    },
+    {
+      "filename": "clickup-gitlab-link.py",
+      "bytes": 2285,
+      "sha256": "3adb251cc75f3ba62267d7085f0cb28c2b562bb662dd31a59cee5f1560617107"
+    }
+  ]
+}

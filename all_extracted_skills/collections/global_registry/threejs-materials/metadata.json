@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:threejs-materials",
+  "name": "threejs-materials",
+  "slug": "threejs-materials",
+  "full_slug": "global_registry__threejs-materials",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.79,
+  "description": "Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4977_0c45903c9bd4_threejs-materials/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4977_0c45903c9bd4_threejs-materials/SKILL.md",
+  "size_bytes": 1636,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

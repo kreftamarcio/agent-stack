@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:cavecrew",
+  "name": "cavecrew",
+  "slug": "cavecrew",
+  "full_slug": "global_registry__cavecrew",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.39,
+  "description": ">",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0268_20bf27f2e282_cavecrew/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0268_20bf27f2e282_cavecrew/SKILL.md",
+  "size_bytes": 3606,
+  "word_count": 522,
+  "has_frontmatter": true,
+  "tags": []
+}

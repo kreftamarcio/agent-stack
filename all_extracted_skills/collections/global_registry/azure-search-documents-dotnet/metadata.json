@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-search-documents-dotnet",
+  "name": "azure-search-documents-dotnet",
+  "slug": "azure-search-documents-dotnet",
+  "full_slug": "global_registry__azure-search-documents-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 14.21,
+  "description": "Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5369_1f1b04124ced_azure-search-documents-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5369_1f1b04124ced_azure-search-documents-dotnet/SKILL.md",
+  "size_bytes": 1590,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:brand",
+  "name": "brand",
+  "slug": "brand",
+  "full_slug": "global_registry__brand",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 36.33,
+  "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/3740_2dd00e0eeb7c_brand/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/3740_2dd00e0eeb7c_brand/SKILL.md",
+  "size_bytes": 3522,
+  "word_count": 429,
+  "has_frontmatter": true,
+  "tags": []
+}

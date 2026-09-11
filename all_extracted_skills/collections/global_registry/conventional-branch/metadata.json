@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:conventional-branch",
+  "name": "conventional-branch",
+  "slug": "conventional-branch",
+  "full_slug": "global_registry__conventional-branch",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.53,
+  "description": "Create Git branches following the Conventional Branch specification (feature/, bugfix/, hotfix/, release/, chore/). Use when creating a new branch, naming a branch, or checking whether a branch name complies with the spe",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0921_3f6cd040b76e_conventional-branch/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0921_3f6cd040b76e_conventional-branch/SKILL.md",
+  "size_bytes": 4278,
+  "word_count": 602,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "local-llm-ops",
+  "description": "Local LLM operations with Ollama on Apple Silicon, including setup, model pulls, chat launchers, benchmarks, and diagnostics.",
+  "url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/refs/heads/main/toolchains/ai/ops/local-llm-ops/SKILL.md",
+  "project": "/bobmatnyc/claude-mpm-skills",
+  "verified": true,
+  "versionCommitSha": "94b4c6c",
+  "benchmarkScore": 100,
+  "installCount": 6,
+  "relevance": 54.95225143432617,
+  "trustScore": 9.6,
+  "matched_queries": [
+    "llm"
+  ]
+}

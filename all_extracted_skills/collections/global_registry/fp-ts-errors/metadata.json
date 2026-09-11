@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fp-ts-errors",
+  "name": "fp-ts-errors",
+  "slug": "fp-ts-errors",
+  "full_slug": "global_registry__fp-ts-errors",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.14,
+  "description": "Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when implementing error handling patterns with fp-ts.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4789_73a46d70b9b8_fp-ts-errors/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4789_73a46d70b9b8_fp-ts-errors/SKILL.md",
+  "size_bytes": 1527,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

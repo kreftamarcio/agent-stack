@@ -1,0 +1,16 @@
+{
+  "name": "whizard-auditing",
+  "description": "Use when working with WizTelemetry Auditing extension for KubeSphere, including installation, configuration, and audit query API",
+  "url": "https://raw.githubusercontent.com/kubesphere/kubesphere/refs/heads/master/skills/whizard-auditing/SKILL.md",
+  "project": "/kubesphere/kubesphere",
+  "verified": true,
+  "versionCommitSha": "86e82ab",
+  "benchmarkScore": 72,
+  "relevance": 51.802669525146484,
+  "trustScore": 9.9,
+  "matched_queries": [
+    "audit"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 861
+}

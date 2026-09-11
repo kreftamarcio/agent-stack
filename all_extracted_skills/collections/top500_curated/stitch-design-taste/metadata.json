@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:stitch-design-taste",
+  "name": "stitch-design-taste",
+  "slug": "stitch-design-taste",
+  "full_slug": "top500_curated__stitch-design-taste",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.57,
+  "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, ",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/334_stitch-design-taste/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/334_stitch-design-taste/SKILL.md",
+  "size_bytes": 11851,
+  "word_count": 1662,
+  "has_frontmatter": true,
+  "tags": []
+}

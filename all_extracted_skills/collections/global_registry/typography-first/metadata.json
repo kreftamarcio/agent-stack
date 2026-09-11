@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:typography-first",
+  "name": "typography-first",
+  "slug": "typography-first",
+  "full_slug": "global_registry__typography-first",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Web and App implementation guide for Typography First Design. Trigger when user wants text as the absolute main visual element, with minimal UI chroming.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7104_262f9b741338_typography-first/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7104_262f9b741338_typography-first/SKILL.md",
+  "size_bytes": 1579,
+  "word_count": 155,
+  "has_frontmatter": true,
+  "tags": []
+}

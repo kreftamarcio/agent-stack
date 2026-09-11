@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:swiftui-performance-audit",
+  "name": "swiftui-performance-audit",
+  "slug": "swiftui-performance-audit",
+  "full_slug": "global_registry__swiftui-performance-audit",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 17.21,
+  "description": "Audit SwiftUI performance issues from code review and profiling evidence.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4367_93a65d7e9531_swiftui-performance-audit/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4367_93a65d7e9531_swiftui-performance-audit/SKILL.md",
+  "size_bytes": 1427,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

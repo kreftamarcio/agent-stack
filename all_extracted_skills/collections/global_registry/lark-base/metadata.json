@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-base",
+  "name": "lark-base",
+  "slug": "lark-base",
+  "full_slug": "global_registry__lark-base",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Documents & Office",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 78.55,
+  "description": "飞书多维表格（Base）操作：建表、字段、记录、视图、统计、公式/lookup、表单、仪表盘、应用模式（BaseApp/AppMode 页面与组件）、Workspace 目录、workflow、角色权限、模板中心（多维表格模板分类/列表/搜索）；遇到 Base/多维表格/bitable、BaseApp/AppMode、/base/ 或 /app/ 链接时使用。BaseApp 不走 lark-apps；文件导入/导出转 lark-driv",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0257_5e492b14e7c5_lark-base/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0257_5e492b14e7c5_lark-base/SKILL.md",
+  "size_bytes": 23775,
+  "word_count": 1447,
+  "has_frontmatter": true,
+  "tags": []
+}

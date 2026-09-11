@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-storage-file-share-ts",
+  "name": "azure-storage-file-share-ts",
+  "slug": "azure-storage-file-share-ts",
+  "full_slug": "global_registry__azure-storage-file-share-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.86,
+  "description": "Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4952_12c7ec3f33cd_azure-storage-file-share-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4952_12c7ec3f33cd_azure-storage-file-share-ts/SKILL.md",
+  "size_bytes": 1495,
+  "word_count": 129,
+  "has_frontmatter": true,
+  "tags": []
+}

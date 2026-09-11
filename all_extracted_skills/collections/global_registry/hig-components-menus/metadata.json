@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hig-components-menus",
+  "name": "hig-components-menus",
+  "slug": "hig-components-menus",
+  "full_slug": "global_registry__hig-components-menus",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.05,
+  "description": "Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information not already covered.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4439_6208715a1b1a_hig-components-menus/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4439_6208715a1b1a_hig-components-menus/SKILL.md",
+  "size_bytes": 1538,
+  "word_count": 141,
+  "has_frontmatter": true,
+  "tags": []
+}

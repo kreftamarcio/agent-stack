@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:signal-write",
+  "name": "signal-write",
+  "slug": "signal-write",
+  "full_slug": "global_registry__signal-write",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Emit structured agent signals — hands-up, blocked, done, checkpoint, partnership. Signals are written as JSON to .signals/ for dashboard consumption and noted in the journal for persistence.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0873_0a780ab28e4a_signal-write/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0873_0a780ab28e4a_signal-write/SKILL.md",
+  "size_bytes": 5260,
+  "word_count": 746,
+  "has_frontmatter": true,
+  "tags": []
+}

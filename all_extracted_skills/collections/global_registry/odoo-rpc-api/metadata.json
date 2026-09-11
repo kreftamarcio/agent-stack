@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:odoo-rpc-api",
+  "name": "odoo-rpc-api",
+  "slug": "odoo-rpc-api",
+  "full_slug": "global_registry__odoo-rpc-api",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 13.81,
+  "description": "Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authentication, model calls, record CRUD, and real-world integration examples in Python, JavaScript, and curl.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/7443_37ac6d39bcb2_odoo-rpc-api/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/7443_37ac6d39bcb2_odoo-rpc-api/SKILL.md",
+  "size_bytes": 1540,
+  "word_count": 153,
+  "has_frontmatter": true,
+  "tags": []
+}

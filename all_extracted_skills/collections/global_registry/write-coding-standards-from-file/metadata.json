@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:write-coding-standards-from-file",
+  "name": "write-coding-standards-from-file",
+  "slug": "write-coding-standards-from-file",
+  "full_slug": "global_registry__write-coding-standards-from-file",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 67.85,
+  "description": "Write a coding standards document for a project using the coding styles from the file(s) and/or folder(s) passed as arguments in the prompt.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0899_2a4d831ab976_write-coding-standards-from-file/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0899_2a4d831ab976_write-coding-standards-from-file/SKILL.md",
+  "size_bytes": 15378,
+  "word_count": 1960,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-ai-formrecognizer-java",
+  "name": "azure-ai-formrecognizer-java",
+  "slug": "azure-ai-formrecognizer-java",
+  "full_slug": "global_registry__azure-ai-formrecognizer-java",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Build document analysis applications using the Azure AI Document Intelligence SDK for Java.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5222_07a52ae38ebf_azure-ai-formrecognizer-java/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5222_07a52ae38ebf_azure-ai-formrecognizer-java/SKILL.md",
+  "size_bytes": 1509,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Web Design Systems, WCAG Accessibility Gates and Core Web Vitals Budgets in CI",
+  "slug": "web-design-systems-wcag-cwv",
+  "description": "Design token architecture, WCAG 2.2 accessibility gates, and Core Web Vitals performance budgets for CI. Use when: building or auditing high-end web projects, setting up Lighthouse CI, implementing design systems, or enforcing accessibility/performance quality gates. Capabilities: design token structure, WCAG 2.2 automated checks, Lighthouse CI budget configuration, font loading, prefers-reduced-motion.",
+  "authType": "none",
+  "credentialSchema": null,
+  "whenToUse": "When building or reviewing websites/UI for the user, authoring design-system or accessibility skills, or adding automated accessibility and performance budget gates to a pipeline",
+  "tags": "[\"web-design\",\"accessibility\",\"performance\",\"design-tokens\",\"ci-gates\"]",
+  "isPinned": false,
+  "scriptsCount": 3,
+  "scripts": [
+    {
+      "filename": "contrast_check.py",
+      "bytes": 3344,
+      "sha256": "2016d88823a84c6287993ac6bf428e45245fa852010d492f38ed813a430875ed",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "filename": "validate_tokens.py",
+      "bytes": 7229,
+      "sha256": "d2278feeef4b2ccb4b1f65f853bede9e46b42f3985cc9fec675cab1a354d2711",
+      "syntax_valid": true,
+      "syntax_error": null
+    },
+    {
+      "filename": "generate_lhci_config.py",
+      "bytes": 5362,
+      "sha256": "bd0435a0d3dfb709e07f6c920bf9af1a6f6be3810e2f47b817885c7758961260",
+      "syntax_valid": true,
+      "syntax_error": null
+    }
+  ]
+}

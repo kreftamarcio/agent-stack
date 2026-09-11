@@ -1,0 +1,20 @@
+{
+  "id": "official_providers:stitch-upload-to-stitch",
+  "name": "stitch::upload-to-stitch",
+  "slug": "stitch-upload-to-stitch",
+  "full_slug": "official_providers__stitch-upload-to-stitch",
+  "collection_id": "official_providers",
+  "collection_name": "Official Providers (Anthropic, Google, Moonshot, Alibaba)",
+  "tier": "official",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.24,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/official/Google/stitch-skills/stitch_upload-to-stitch_d2b5c5546889/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/official/Google/stitch-skills/stitch_upload-to-stitch_d2b5c5546889/SKILL.md",
+  "size_bytes": 4201,
+  "word_count": 592,
+  "has_frontmatter": true,
+  "tags": []
+}

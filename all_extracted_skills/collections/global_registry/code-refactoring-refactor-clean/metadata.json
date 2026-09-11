@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:code-refactoring-refactor-clean",
+  "name": "code-refactoring-refactor-clean",
+  "slug": "code-refactoring-refactor-clean",
+  "full_slug": "global_registry__code-refactoring-refactor-clean",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 12.48,
+  "description": "You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainabili",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/8030_1e76fb6ee552_code-refactoring-refactor-clean/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/8030_1e76fb6ee552_code-refactoring-refactor-clean/SKILL.md",
+  "size_bytes": 1797,
+  "word_count": 173,
+  "has_frontmatter": true,
+  "tags": []
+}

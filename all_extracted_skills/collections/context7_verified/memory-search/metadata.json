@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:memory-search",
+  "name": "memory-search",
+  "slug": "memory-search",
+  "full_slug": "context7_verified__memory-search",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.3,
+  "description": "SOTA semantic search — hybrid (sparse+dense), Graph RAG multi-hop, MMR diversity reranking, recency weighting",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ruvnet_ruflo__memory-search/SKILL.md",
+  "relative_path": "context7_skills/ruvnet_ruflo__memory-search/SKILL.md",
+  "size_bytes": 3054,
+  "word_count": 348,
+  "has_frontmatter": true,
+  "tags": []
+}

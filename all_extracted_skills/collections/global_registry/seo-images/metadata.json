@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:seo-images",
+  "name": "seo-images",
+  "slug": "seo-images",
+  "full_slug": "global_registry__seo-images",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use when user says \\\"image optimization\\\", \\\"alt text\\\", \\\"image SEO\\\", \\\"im",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6860_d184259d34c7_seo-images/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6860_d184259d34c7_seo-images/SKILL.md",
+  "size_bytes": 1777,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:support-new-llm",
+  "name": "support-new-llm",
+  "slug": "support-new-llm",
+  "full_slug": "context7_verified__support-new-llm",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "General",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 9.1,
+  "description": "为 MNN 框架添加新的 LLM 模型支持。支持从 HuggingFace/ModelScope 下载模型，分析架构，添加映射，Hook 对齐测试，导出 MNN 模型。采用 TDD 模式，分 6 步执行，每步有独立测试标准。",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/alibaba_mnn__support-new-llm/SKILL.md",
+  "relative_path": "context7_skills/alibaba_mnn__support-new-llm/SKILL.md",
+  "size_bytes": 12438,
+  "word_count": 1052,
+  "has_frontmatter": true,
+  "tags": []
+}

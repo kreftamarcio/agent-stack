@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:bumblebee",
+  "name": "bumblebee",
+  "slug": "bumblebee",
+  "full_slug": "global_registry__bumblebee",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4054_e032710db208_bumblebee/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4054_e032710db208_bumblebee/SKILL.md",
+  "size_bytes": 1472,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

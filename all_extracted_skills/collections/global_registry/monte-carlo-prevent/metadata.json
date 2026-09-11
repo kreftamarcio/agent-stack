@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:monte-carlo-prevent",
+  "name": "monte-carlo-prevent",
+  "slug": "monte-carlo-prevent",
+  "full_slug": "global_registry__monte-carlo-prevent",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Data, ML & Research",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Surfaces Monte Carlo data observability context (table health, alerts, lineage, blast radius) before SQL/dbt edits.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4252_1fa423b56bc8_monte-carlo-prevent/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4252_1fa423b56bc8_monte-carlo-prevent/SKILL.md",
+  "size_bytes": 1495,
+  "word_count": 137,
+  "has_frontmatter": true,
+  "tags": []
+}

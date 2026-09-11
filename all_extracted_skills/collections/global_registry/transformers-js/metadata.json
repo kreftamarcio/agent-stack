@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:transformers-js",
+  "name": "transformers-js",
+  "slug": "transformers-js",
+  "full_slug": "global_registry__transformers-js",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "machine-learning",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detecti",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0731_1b11b4ad30db_transformers-js/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0731_1b11b4ad30db_transformers-js/SKILL.md",
+  "size_bytes": 24911,
+  "word_count": 2859,
+  "has_frontmatter": true,
+  "tags": []
+}

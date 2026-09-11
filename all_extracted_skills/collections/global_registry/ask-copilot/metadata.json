@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:ask-copilot",
+  "name": "ask-copilot",
+  "slug": "ask-copilot",
+  "full_slug": "global_registry__ask-copilot",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets without manual interaction.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2116_f73ce0040343_ask-copilot/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2116_f73ce0040343_ask-copilot/SKILL.md",
+  "size_bytes": 1322,
+  "word_count": 143,
+  "has_frontmatter": true,
+  "tags": []
+}

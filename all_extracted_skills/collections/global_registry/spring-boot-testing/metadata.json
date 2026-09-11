@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:spring-boot-testing",
+  "name": "spring-boot-testing",
+  "slug": "spring-boot-testing",
+  "full_slug": "global_registry__spring-boot-testing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Expert Spring Boot 4 testing specialist that selects the best Spring Boot testing techniques for your situation with Junit 6 and AssertJ.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0612_6d799f0f6181_spring-boot-testing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0612_6d799f0f6181_spring-boot-testing/SKILL.md",
+  "size_bytes": 6668,
+  "word_count": 744,
+  "has_frontmatter": true,
+  "tags": []
+}

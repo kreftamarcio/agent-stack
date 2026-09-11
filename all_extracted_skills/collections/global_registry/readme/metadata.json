@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:readme",
+  "name": "readme",
+  "slug": "readme",
+  "full_slug": "global_registry__readme",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 15.05,
+  "description": "You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md that is absurdly thorough\\u2014the kind of documentation you wish every project had.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4843_ca8d8440834c_readme/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4843_ca8d8440834c_readme/SKILL.md",
+  "size_bytes": 1563,
+  "word_count": 165,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:social-orchestrator",
+  "name": "social-orchestrator",
+  "slug": "social-orchestrator",
+  "full_slug": "global_registry__social-orchestrator",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "⚡ Workflows, Automations & Webhooks",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Orquestrador unificado de canais sociais \\u2014 coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Publicacao cross-channel, metricas unificadas, reutilizacao de conteudo por formato, agendamento sinc",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6918_12da36136cef_social-orchestrator/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6918_12da36136cef_social-orchestrator/SKILL.md",
+  "size_bytes": 1847,
+  "word_count": 183,
+  "has_frontmatter": true,
+  "tags": []
+}

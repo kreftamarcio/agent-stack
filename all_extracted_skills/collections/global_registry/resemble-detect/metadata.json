@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:resemble-detect",
+  "name": "resemble-detect",
+  "slug": "resemble-detect",
+  "full_slug": "global_registry__resemble-detect",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 70.85,
+  "description": "Deepfake detection and media safety — detect AI-generated audio, images, video, and text, trace synthesis sources, apply watermarks, verify speaker identity, and analyze media intelligence using Resemble AI",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0604_384d8c18ac20_resemble-detect/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0604_384d8c18ac20_resemble-detect/SKILL.md",
+  "size_bytes": 16452,
+  "word_count": 2079,
+  "has_frontmatter": true,
+  "tags": []
+}

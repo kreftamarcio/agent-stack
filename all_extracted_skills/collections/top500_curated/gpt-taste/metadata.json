@@ -1,0 +1,20 @@
+{
+  "id": "top500_curated:gpt-taste",
+  "name": "gpt-taste",
+  "slug": "gpt-taste",
+  "full_slug": "top500_curated__gpt-taste",
+  "collection_id": "top500_curated",
+  "collection_name": "Skills.sh Top 500 Leaderboard",
+  "tier": "top500",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 76.58,
+  "description": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP Scro",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/top500/332_gpt-taste/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/top500/332_gpt-taste/SKILL.md",
+  "size_bytes": 7857,
+  "word_count": 1134,
+  "has_frontmatter": true,
+  "tags": []
+}

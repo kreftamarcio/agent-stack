@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:multi-source-search",
+  "name": "multi-source-search",
+  "slug": "multi-source-search",
+  "full_slug": "global_registry__multi-source-search",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 60.21,
+  "description": "Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1453_9d4eed67d08e_multi-source-search/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1453_9d4eed67d08e_multi-source-search/SKILL.md",
+  "size_bytes": 1433,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

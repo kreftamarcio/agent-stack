@@ -1,0 +1,20 @@
+{
+  "id": "context7_verified:audit-performance",
+  "name": "audit-performance",
+  "slug": "audit-performance",
+  "full_slug": "context7_verified__audit-performance",
+  "collection_id": "context7_verified",
+  "collection_name": "Context7 Curated & Verified",
+  "tier": "curated_context7",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "General",
+  "recommended_trigger": "on_code_review_requested",
+  "trust_score": 9.2,
+  "description": "Audit hot paths for performance inefficiencies (allocations, contention, layout)",
+  "file_path": "/home/marcio/Downloads/Hyper/context7_skills/ben-manes_caffeine__audit-performance/SKILL.md",
+  "relative_path": "context7_skills/ben-manes_caffeine__audit-performance/SKILL.md",
+  "size_bytes": 2237,
+  "word_count": 300,
+  "has_frontmatter": true,
+  "tags": []
+}

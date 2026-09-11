@@ -1,0 +1,58 @@
+{
+ "auditRound": "6",
+ "date": "2026-09-08T17:00-03:00",
+ "request": "auditoria e testes para deixar a calibragem 100% eficaz",
+ "quote_fidelity": {
+  "C1": {
+   "audited": 10,
+   "verbatim_on_recrawl": 8,
+   "paraphrase_fixed": 1,
+   "not_reproducible_removed": 1,
+   "pt_adaptations_flagged": 3,
+   "facts": "10/10 confirmados"
+  },
+  "C2": {
+   "audited": 8,
+   "verbatim": 4,
+   "paraphrase_fixed": 3,
+   "partial_todo_flagged": 1,
+   "facts": "4 confirmados; 1 DIVERGENTE corrigido (effort minimal→low..max); 1 removido não verificável (none→400)",
+   "vendor_purity": "1 regra Anthropic removida (peça tudo e filtre depois)"
+  },
+  "C3": {
+   "audited": 8,
+   "verbatim": 7,
+   "partial_rewritten": 1,
+   "facts": "6 confirmados + 'minimal is not supported on 3.8 Flash' verbatim; cutoff NÃO reproduzido em releitura → marcado como divergente no texto"
+  },
+  "total": "26 citações auditadas; após v0.2, 0 citações não suportadas permanecem"
+ },
+ "routing_collision": {
+  "tasks_scanned": 91,
+  "names_with_model_tokens": "apenas C1–C3 (única outra: 'LLM as Judge Calibrated', disabled, stem 'calibra')",
+  "summaries_checked": "S0–S4/P1/C1–C3 locais + 10 reescritas do Stack (0 tokens de modelo); jzbb corpo sem tokens; k28c/d/e e 13 Q1 Hub sem custom fields",
+  "collisions": 0
+ },
+ "contradiction_check": {
+  "S0_S4_vs_C1_C3": "0 — carve-outs presentes (S2 = estado externo, S1 = grounding)",
+  "content_conflict_flagged": "skills ativas com verificação pesada (ex.: Cognitive Verifier Tree) conflitam com a diretriz anti-over-verification do Opus 5; decidir no piloto, sem mudança de status agora"
+ },
+ "contract": {
+  "version": "0.1.2 (Expand aditivo: Source.role transplant|reference; regra Proprietary→BLOQUEADA restrita a transplant; reference exige attribution)",
+  "validate": "13/13",
+  "catalog": "30/30 PASS; C1–C3 = CANDIDATA/criado (contrato rejeitou AVALIADA sem EvalRun — correto)"
+ },
+ "trigger_tests": {
+  "total_prompts": 82,
+  "added_for_calibration": 18,
+  "nota": "C1–C3 são /slash + modelo declarado; negativos testam não-disparo com modelo trocado ou ausente"
+ },
+ "environment_findings": [
+  "16 tasks criadas hoje pelo usuário na lista Skills NÃO são AI Skills (custom_item_id 0, sem Summary/Category): 13 'Q1 Hub: …' + k28c/k28d/k28e — invisíveis ao roteamento do Brain",
+  "CRÍTICO: C1–C3 movidas por terceiro (16:41→16:51) da lista Skills 901819647177 para a lista 1101030000000383 '🧠 Master Orchestrator & Guards' (Space 1101030000000328); status virou 'ready for development'; Summary e Category PERDIDOS na mudança; fora da lista onde o Brain armazena Skills",
+  "A ausência de C1–C3 no filter_tasks da lista Skills é explicada pela mudança de lista (não é bug de filtro de draft — hipótese anterior corrigida)",
+  "P1 (z9c630k29p) aparece 'active' novamente; terceiros alternam statuses ao longo do dia"
+ ],
+ "verification": "update v0.2 aplicado e relido 3/3 (task_type ai_skill preservado); shas locais f6c2d646729630da / f4c693e1d04ccef7 / 3760a48fb662d4e7",
+ "efficacy_statement": "Garantido nesta rodada: fidelidade de fonte 100% do que restou no texto (verbatim confirmado, adaptações marcadas, lacunas declaradas), 0 colisões de roteamento detectáveis, 0 contradições com S0–S4, contrato válido. NÃO garantido (e não garantível sem execução): eficácia no Brain — exige o piloto com/sem por modelo. Além disso, na localização atual (fora da lista Skills, sem Summary) as três provavelmente não operam como Skills do Brain."
+}

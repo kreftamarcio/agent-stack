@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:nodejs-best-practices",
+  "name": "nodejs-best-practices",
+  "slug": "nodejs-best-practices",
+  "full_slug": "global_registry__nodejs-best-practices",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6459_291755389626_nodejs-best-practices/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6459_291755389626_nodejs-best-practices/SKILL.md",
+  "size_bytes": 1550,
+  "word_count": 139,
+  "has_frontmatter": true,
+  "tags": []
+}

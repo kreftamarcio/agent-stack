@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:lark-openapi-explorer",
+  "name": "lark-openapi-explorer",
+  "slug": "lark-openapi-explorer",
+  "full_slug": "global_registry__lark-openapi-explorer",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛠️ Coding, Architecture & DevOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 74.75,
+  "description": "飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill 或 lark-cli 已注册命令满足，需要查找并调用原生飞书 OpenAPI 时使用。",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0396_35373aa5ec60_lark-openapi-explorer/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0396_35373aa5ec60_lark-openapi-explorer/SKILL.md",
+  "size_bytes": 4927,
+  "word_count": 360,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:convex-self-heal",
+  "name": "convex-self-heal",
+  "slug": "convex-self-heal",
+  "full_slug": "global_registry__convex-self-heal",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📋 Product, Documentation & Management",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.25,
+  "description": "Production error → triaged, root-caused, repaired, and certified (tsc + rehearsal + reproduce-then-gone) fix PR for a human to merge — then confirm the error stops recurring. Never auto-merges.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2045_d884ee64dac1_convex-self-heal/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2045_d884ee64dac1_convex-self-heal/SKILL.md",
+  "size_bytes": 5621,
+  "word_count": 851,
+  "has_frontmatter": true,
+  "tags": []
+}

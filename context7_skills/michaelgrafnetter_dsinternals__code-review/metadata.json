@@ -1,0 +1,17 @@
+{
+  "name": "code-review",
+  "description": "Perform a systematic code review of all source files, focusing on security, performance, backwards compatibility, and design principles.",
+  "url": "https://raw.githubusercontent.com/michaelgrafnetter/dsinternals/refs/heads/master/.claude/skills/code-review/SKILL.md",
+  "project": "/michaelgrafnetter/dsinternals",
+  "verified": true,
+  "versionCommitSha": "d423660",
+  "benchmarkScore": 72,
+  "installCount": 1,
+  "relevance": 256.2073669433594,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "code-review"
+  ],
+  "extraction_mode": "bundle",
+  "extracted_bytes": 6589
+}

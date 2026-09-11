@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:plugin-settings",
+  "name": "Plugin Settings",
+  "slug": "plugin-settings",
+  "full_slug": "global_registry__plugin-settings",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "AI Agents & LLM Engineering",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 83.57,
+  "description": "This skill should be used when the user asks about \"plugin settings\", \"store plugin configuration\", \"user-configurable plugin\", \".local.md files\", \"plugin state files\", \"read YAML frontmatter\", \"per-project plugin settin",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0059_fadc203c00a4_Plugin_Settings/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0059_fadc203c00a4_Plugin_Settings/SKILL.md",
+  "size_bytes": 12101,
+  "word_count": 1623,
+  "has_frontmatter": true,
+  "tags": []
+}

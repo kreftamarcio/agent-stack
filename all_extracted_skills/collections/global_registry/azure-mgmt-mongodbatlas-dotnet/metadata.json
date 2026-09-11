@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-mgmt-mongodbatlas-dotnet",
+  "name": "azure-mgmt-mongodbatlas-dotnet",
+  "slug": "azure-mgmt-mongodbatlas-dotnet",
+  "full_slug": "global_registry__azure-mgmt-mongodbatlas-dotnet",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 62.56,
+  "description": "Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1371_16a77969017b_azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1371_16a77969017b_azure-mgmt-mongodbatlas-dotnet/SKILL.md",
+  "size_bytes": 11832,
+  "word_count": 1225,
+  "has_frontmatter": true,
+  "tags": []
+}

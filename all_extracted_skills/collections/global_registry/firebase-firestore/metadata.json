@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:firebase-firestore",
+  "name": "firebase-firestore",
+  "slug": "firebase-firestore",
+  "full_slug": "global_registry__firebase-firestore",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "📊 Data, Scraping & MLOps",
+  "raw_category": "Databases",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.96,
+  "description": ">-",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0698_a28ee78bc7f1_firebase-firestore/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0698_a28ee78bc7f1_firebase-firestore/SKILL.md",
+  "size_bytes": 3964,
+  "word_count": 406,
+  "has_frontmatter": true,
+  "tags": []
+}

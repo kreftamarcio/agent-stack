@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:hugging-face-community-evals",
+  "name": "hugging-face-community-evals",
+  "slug": "hugging-face-community-evals",
+  "full_slug": "global_registry__hugging-face-community-evals",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧪 QA, Testing, TDD & Evals",
+  "raw_category": "Evals, Testing & Quality",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 17.21,
+  "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/4189_b74a6fdfec00_hugging-face-community-evals/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/4189_b74a6fdfec00_hugging-face-community-evals/SKILL.md",
+  "size_bytes": 1707,
+  "word_count": 167,
+  "has_frontmatter": true,
+  "tags": []
+}

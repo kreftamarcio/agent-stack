@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:industrial-brutalist-ui",
+  "name": "industrial-brutalist-ui",
+  "slug": "industrial-brutalist-ui",
+  "full_slug": "global_registry__industrial-brutalist-ui",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6152_24ba60b20d53_industrial-brutalist-ui/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6152_24ba60b20d53_industrial-brutalist-ui/SKILL.md",
+  "size_bytes": 1566,
+  "word_count": 145,
+  "has_frontmatter": true,
+  "tags": []
+}

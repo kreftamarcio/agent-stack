@@ -1,0 +1,14 @@
+{
+  "name": "verification & quality assurance",
+  "description": "Comprehensive truth scoring, code quality verification, and automatic rollback system with 0.95 accuracy threshold for ensuring high-quality agent outputs and codebase reliability.",
+  "url": "https://raw.githubusercontent.com/ruvnet/ruflo/refs/heads/main/v3/@claude-flow/cli/.claude/skills/verification-quality/SKILL.md",
+  "project": "/ruvnet/ruflo",
+  "verified": true,
+  "versionCommitSha": "c63905e",
+  "benchmarkScore": 72,
+  "relevance": 54.716434478759766,
+  "trustScore": 9.3,
+  "matched_queries": [
+    "verification"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:sharp-edges",
+  "name": "sharp-edges",
+  "slug": "sharp-edges",
+  "full_slug": "global_registry__sharp-edges",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🛡️ Security, Governance & Compliance",
+  "raw_category": "Security & Compliance",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "sharp-edges",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/6876_3a8e79b97f10_sharp-edges/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/6876_3a8e79b97f10_sharp-edges/SKILL.md",
+  "size_bytes": 1245,
+  "word_count": 107,
+  "has_frontmatter": true,
+  "tags": []
+}

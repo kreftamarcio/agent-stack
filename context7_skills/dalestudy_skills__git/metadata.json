@@ -1,0 +1,15 @@
+{
+  "name": "git",
+  "description": "Git \ubc84\uc804 \uad00\ub9ac \ubaa8\ubc94 \uad00\ub840 \ubc0f \uc6cc\ud06c\ud50c\ub85c\uc6b0 \uac00\uc774\ub4dc. \ub2e4\uc74c \uc0c1\ud669\uc5d0\uc11c \uc0ac\uc6a9: (1) Git \ucee4\ubc0b \uba54\uc2dc\uc9c0 \uc791\uc131 \uc2dc (Conventional Commits \uaddc\uce59 \uc801\uc6a9), (2) \ube0c\ub79c\uce58 \uc0dd\uc131 \ubc0f \uad00\ub9ac \uc2dc (GitHub Flow \uae30\ubc18), (3) PR \uc0dd\uc131 \ubc0f \ubcd1\ud569 \uc804\ub7b5 \uc120\ud0dd \uc2dc, (4) Git \ud788\uc2a4\ud1a0\ub9ac \uc815\ub9ac \uc791\uc5c5 \uc2dc (rebase, squash, cherry-pick), (5) Merge conflict \ud574\uacb0 \uc2dc, (6) 'git', '.git', 'commit', 'branch', 'merge', 'rebase' \ud0a4\uc6cc\ub4dc\uac00 \ud3ec\ud568\ub41c \uc791\uc5c5 \uc2dc",
+  "url": "https://raw.githubusercontent.com/dalestudy/skills/refs/heads/main/skills/git/SKILL.md",
+  "project": "/dalestudy/skills",
+  "verified": false,
+  "versionCommitSha": "6632cbb",
+  "benchmarkScore": 90,
+  "installCount": 4,
+  "relevance": 56.77545166015625,
+  "trustScore": 8.6,
+  "matched_queries": [
+    "git"
+  ]
+}

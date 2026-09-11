@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:gmail-automation",
+  "name": "gmail-automation",
+  "slug": "gmail-automation",
+  "full_slug": "global_registry__gmail-automation",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 54.21,
+  "description": "Lightweight Gmail integration with standalone OAuth authentication. No MCP server required.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2540_77e9d24d4e0b_gmail-automation/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2540_77e9d24d4e0b_gmail-automation/SKILL.md",
+  "size_bytes": 1304,
+  "word_count": 131,
+  "has_frontmatter": true,
+  "tags": []
+}

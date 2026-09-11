@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:fixing-metadata",
+  "name": "fixing-metadata",
+  "slug": "fixing-metadata",
+  "full_slug": "global_registry__fixing-metadata",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Design, Frontend & Creative",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 14.21,
+  "description": "Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/5931_f3a74eb2bc7d_fixing-metadata/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/5931_f3a74eb2bc7d_fixing-metadata/SKILL.md",
+  "size_bytes": 1623,
+  "word_count": 157,
+  "has_frontmatter": true,
+  "tags": []
+}

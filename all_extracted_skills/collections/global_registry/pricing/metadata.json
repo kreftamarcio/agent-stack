@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:pricing",
+  "name": "pricing",
+  "slug": "pricing",
+  "full_slug": "global_registry__pricing",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🧠 AI, LLM & Multi-Agent Swarms",
+  "raw_category": "Product, Growth & Communication",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 57.21,
+  "description": "When the user wants help with pricing decisions, packaging, or monetization strategy.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/1674_c65bc5ccf09c_pricing/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/1674_c65bc5ccf09c_pricing/SKILL.md",
+  "size_bytes": 1252,
+  "word_count": 133,
+  "has_frontmatter": true,
+  "tags": []
+}

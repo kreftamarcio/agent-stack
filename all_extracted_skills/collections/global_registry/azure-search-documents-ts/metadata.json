@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:azure-search-documents-ts",
+  "name": "azure-search-documents-ts",
+  "slug": "azure-search-documents-ts",
+  "full_slug": "global_registry__azure-search-documents-ts",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_tag_documentation",
+  "trust_score": 54.21,
+  "description": "Build search applications with vector, hybrid, and semantic search capabilities.",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/2223_74a808e931ed_azure-search-documents-ts/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/2223_74a808e931ed_azure-search-documents-ts/SKILL.md",
+  "size_bytes": 1314,
+  "word_count": 127,
+  "has_frontmatter": true,
+  "tags": []
+}

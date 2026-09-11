@@ -1,0 +1,17 @@
+{
+  "name": "typescript",
+  "description": "TypeScript strict patterns and best practices. Trigger: When implementing or refactoring TypeScript in .ts/.tsx (types, interfaces, generics, const maps, type guards, removing any, tightening unknown).",
+  "url": "https://raw.githubusercontent.com/prowler-cloud/prowler/refs/heads/master/skills/typescript/SKILL.md",
+  "installCount": 12,
+  "project": "/prowler-cloud/prowler",
+  "verified": false,
+  "versionCommitSha": "0599040",
+  "benchmarkScore": 95,
+  "relevance": 62.64906692504883,
+  "trustScore": 7.8,
+  "matched_queries": [
+    "typescript"
+  ],
+  "extraction_mode": "http",
+  "extracted_bytes": 3672
+}

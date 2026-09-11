@@ -1,0 +1,20 @@
+{
+  "id": "global_registry:huggingface-tool-builder",
+  "name": "huggingface-tool-builder",
+  "slug": "huggingface-tool-builder",
+  "full_slug": "global_registry__huggingface-tool-builder",
+  "collection_id": "global_registry",
+  "collection_name": "Global Skills Registry (All Community)",
+  "tier": "community",
+  "canonical_domain": "🎨 Design, Frontend & UI/UX",
+  "raw_category": "Coding, DevOps & Infra",
+  "recommended_trigger": "on_developer_task_assigned",
+  "trust_score": 68.25,
+  "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeate",
+  "file_path": "/home/marcio/Downloads/Hyper/skillscraper_bundle/extracted_skills/all_skills/0728_a4cfb2ef9dab_huggingface-tool-builder/SKILL.md",
+  "relative_path": "skillscraper_bundle/extracted_skills/all_skills/0728_a4cfb2ef9dab_huggingface-tool-builder/SKILL.md",
+  "size_bytes": 5905,
+  "word_count": 774,
+  "has_frontmatter": true,
+  "tags": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "llm-secrets",
+  "description": "List available LLM-accessible credentials. Use when you need API keys, passwords, or other secrets that have been made available to you.",
+  "url": "https://raw.githubusercontent.com/stephengpope/thepopebot/refs/heads/main/templates/skills/llm-secrets/SKILL.md",
+  "project": "/stephengpope/thepopebot",
+  "verified": false,
+  "versionCommitSha": "080b009",
+  "benchmarkScore": 100,
+  "relevance": 56.009376525878906,
+  "trustScore": 8.2,
+  "matched_queries": [
+    "llm"
+  ],
+  "extraction_mode": "synthesized",
+  "extracted_bytes": 869
+}
