@@ -4,16 +4,16 @@ description: "Connect to Helium's MCP server for news research, media bias analy
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2556
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/helium-mcp/SKILL.md"
+score: 14.21
+rank: 6083
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/helium-mcp/SKILL.md"
 ---
 
 # helium-mcp
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/helium-mcp/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2556 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/helium-mcp/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6083 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Connect to Helium's MCP server for news research, media bias analysis, balanced 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/helium-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/helium-mcp/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **helium-mcp** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/helium-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/helium-mcp/SKILL.md)

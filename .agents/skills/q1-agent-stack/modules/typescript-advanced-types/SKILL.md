@@ -4,16 +4,16 @@ description: "Comprehensive guidance for mastering TypeScript's advanced type sy
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.12
-rank: 3568
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/typescript-advanced-types/SKILL.md"
+score: 12.12
+rank: 8181
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/typescript-advanced-types/SKILL.md"
 ---
 
 # typescript-advanced-types
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/typescript-advanced-types/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3568 | **Score:** 52.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/typescript-advanced-types/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8181 | **Score:** 12.12/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive guidance for mastering TypeScript's advanced type system including
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/typescript-advanced-types/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/typescript-advanced-types/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typescript-advanced-types** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/typescript-advanced-types/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/typescript-advanced-types/SKILL.md)

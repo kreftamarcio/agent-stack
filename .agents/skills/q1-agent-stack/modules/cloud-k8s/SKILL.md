@@ -4,17 +4,17 @@ description: "Authorized cloud, container, and Kubernetes security assessment: m
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.14
-rank: 1797
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cloud-k8s/SKILL.md"
+score: 16.14
+rank: 4548
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cloud-k8s/SKILL.md"
 license: "MIT"
 ---
 
 # cloud-k8s
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cloud-k8s/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1797 | **Score:** 56.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cloud-k8s/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4548 | **Score:** 16.14/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized cloud, container, and Kubernetes security assessment: metadata SSRF, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cloud-k8s/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cloud-k8s/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloud-k8s** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cloud-k8s/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cloud-k8s/SKILL.md)

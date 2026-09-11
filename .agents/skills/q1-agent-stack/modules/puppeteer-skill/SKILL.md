@@ -4,17 +4,17 @@ description: "Generates Puppeteer scripts for browser automation, scraping, and 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.71
-rank: 3232
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/puppeteer-skill/SKILL.md"
+score: 13.71
+rank: 7498
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/puppeteer-skill/SKILL.md"
 license: "MIT"
 ---
 
 # puppeteer-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/puppeteer-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3232 | **Score:** 53.71/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/puppeteer-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7498 | **Score:** 13.71/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,4 +31,4 @@ Generates Puppeteer scripts for browser automation, scraping, and PDF generation
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/puppeteer-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/puppeteer-skill/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/puppeteer-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/puppeteer-skill/SKILL.md)

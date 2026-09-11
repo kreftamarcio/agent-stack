@@ -1,24 +1,14 @@
 ---
-name: "atmos-workflows"
+name: atmos-workflows
 description: "Workflow automation: native step types, multi-step workflows, parallel/matrix/wait/container/emulator steps, when: conditions (CEL), require/assert preconditions, output steps, retries, dependencies, and cross-component orchestration"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+metadata:
+  copyright: Copyright Cloud Posse, LLC 2026
+  version: "1.0.0"
+  category: ci-automation
+references:
+  - references/workflow-syntax.md
 ---
 
-# atmos-workflows
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Atmos Workflows
 
 Use this skill for reusable orchestration in `workflows:` files: multi-step deployment flows,

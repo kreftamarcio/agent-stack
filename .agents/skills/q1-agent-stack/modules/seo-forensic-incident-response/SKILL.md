@@ -4,16 +4,16 @@ description: "Investigate sudden drops in organic traffic or rankings and run a 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2909
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-forensic-incident-response/SKILL.md"
+score: 14.21
+rank: 6853
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-forensic-incident-response/SKILL.md"
 ---
 
 # seo-forensic-incident-response
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-forensic-incident-response/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2909 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-forensic-incident-response/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6853 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Investigate sudden drops in organic traffic or rankings and run a structured for
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-forensic-incident-response/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-forensic-incident-response/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-forensic-incident-response** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-forensic-incident-response/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-forensic-incident-response/SKILL.md)

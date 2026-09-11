@@ -4,16 +4,16 @@ description: "Simplifies and refines code for clarity, consistency, and maintain
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.97
-rank: 3168
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-simplifier/SKILL.md"
+score: 13.97
+rank: 7387
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-simplifier/SKILL.md"
 ---
 
 # code-simplifier
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/code-simplifier/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3168 | **Score:** 53.97/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/code-simplifier/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7387 | **Score:** 13.97/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Simplifies and refines code for clarity, consistency, and maintainability while 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/code-simplifier/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-simplifier/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **code-simplifier** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/code-simplifier/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-simplifier/SKILL.md)

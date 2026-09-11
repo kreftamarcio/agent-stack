@@ -4,17 +4,17 @@ description: "Provision headless backend services for AI agents through Cohesivi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2331
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cohesivity/SKILL.md"
+score: 14.21
+rank: 5590
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cohesivity/SKILL.md"
 license: "MIT"
 ---
 
 # cohesivity
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cohesivity/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2331 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cohesivity/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5590 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Provision headless backend services for AI agents through Cohesivity: hosting, d
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cohesivity/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cohesivity/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cohesivity** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cohesivity/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cohesivity/SKILL.md)

@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-calendar
-category: "Documents & Office"
 ---
 
 # Schedule a Recurring Meeting
@@ -24,9 +23,3 @@ Create a recurring Google Calendar event with attendees.
 
 1. Create recurring event: `gws calendar events insert --params '{"calendarId": "primary"}' --json '{"summary": "Weekly Standup", "start": {"dateTime": "2024-03-18T09:00:00", "timeZone": "America/New_York"}, "end": {"dateTime": "2024-03-18T09:30:00", "timeZone": "America/New_York"}, "recurrence": ["RRULE:FREQ=WEEKLY;BYDAY=MO"], "attendees": [{"email": "team@company.com"}]}'`
 2. Verify it was created: `gws calendar +agenda --days 14 --format table`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-schedule-recurring-event** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

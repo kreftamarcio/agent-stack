@@ -31,9 +31,3 @@ Diagnose and optimize Agent Skills (SKILL.md) with real session data and researc
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/skill-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **skill-optimizer** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

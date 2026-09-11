@@ -4,16 +4,16 @@ description: "Derive security requirements from threat models and business conte
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 51.94
-rank: 3622
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-requirement-extraction/SKILL.md"
+score: 11.94
+rank: 8307
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-requirement-extraction/SKILL.md"
 ---
 
 # security-requirement-extraction
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/security-requirement-extraction/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3622 | **Score:** 51.94/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/security-requirement-extraction/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8307 | **Score:** 11.94/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Derive security requirements from threat models and business context. Use when t
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/security-requirement-extraction/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-requirement-extraction/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-requirement-extraction** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/security-requirement-extraction/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-requirement-extraction/SKILL.md)

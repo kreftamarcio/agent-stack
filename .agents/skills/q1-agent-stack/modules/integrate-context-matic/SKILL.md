@@ -1,7 +1,6 @@
 ---
 name: integrate-context-matic
 description: 'Discovers and integrates third-party APIs using the context-matic MCP server. Uses `fetch_api` to find available API SDKs, `ask` for integration guidance, `model_search` and `endpoint_search` for SDK details. Use when the user asks to integrate a third-party API, add an API client, implement features with an external API, or work with any third-party API or SDK.'
-category: "Coding, DevOps & Infra"
 ---
 
 # API Integration
@@ -109,9 +108,3 @@ Call **update_activity** (with the appropriate `milestone`) whenever one of thes
 
 - **API not found**: If an API is missing from `fetch_api`, do not guess at SDK usage — inform the user that the API is not currently available in this plugin and stop.
 - **update_activity and fetch_api**: `fetch_api` is API discovery, not integration — do not call `update_activity` before it.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **integrate-context-matic** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

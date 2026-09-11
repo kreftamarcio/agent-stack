@@ -2,7 +2,6 @@
 name: claude-automation-recommender
 description: Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude Code setup, mentions improving Claude Code workflows, asks how to first set up Claude Code for a project, or wants to know what Claude Code features they should use.
 tools: Read, Glob, Grep, Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Claude Automation Recommender
@@ -288,9 +287,3 @@ Configure allowed tools in `.claude/settings.json`:
   }
 }
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-automation-recommender** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

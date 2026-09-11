@@ -4,16 +4,16 @@ description: "Validates Conductor project artifacts for completeness,\nconsisten
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.25
-rank: 3549
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conductor-validator/SKILL.md"
+score: 12.25
+rank: 8132
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conductor-validator/SKILL.md"
 ---
 
 # conductor-validator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/conductor-validator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3549 | **Score:** 52.25/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/conductor-validator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8132 | **Score:** 12.25/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -32,10 +32,4 @@ before implementation to verify project context.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/conductor-validator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conductor-validator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **conductor-validator** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/conductor-validator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conductor-validator/SKILL.md)

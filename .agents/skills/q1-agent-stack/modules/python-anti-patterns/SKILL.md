@@ -1,24 +1,8 @@
 ---
-name: "python-anti-patterns"
-description: "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: python-anti-patterns
+description: Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging issues that might stem from known bad practices.
 ---
 
-# python-anti-patterns
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Python Anti-Patterns Checklist
 
 A reference checklist of common mistakes and anti-patterns in Python code. Review this before finalizing implementations to catch issues early.

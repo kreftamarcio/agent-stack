@@ -4,16 +4,16 @@ description: "Main application building orchestrator. Creates full-stack applica
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.27
-rank: 2035
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/app-builder/SKILL.md"
+score: 14.27
+rank: 5000
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/app-builder/SKILL.md"
 ---
 
 # app-builder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/app-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2035 | **Score:** 54.27/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/app-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5000 | **Score:** 14.27/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Main application building orchestrator. Creates full-stack applications from nat
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/app-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/app-builder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **app-builder** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/app-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/app-builder/SKILL.md)

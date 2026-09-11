@@ -13,7 +13,6 @@ metadata:
         - gws-calendar
         - gws-drive
         - gws-chat
-category: "AI Agents & LLM Engineering"
 ---
 
 # HR Coordinator
@@ -36,9 +35,3 @@ Handle HR workflows — onboarding, announcements, and employee comms.
 ## Tips
 - Always use `--sanitize` for PII-sensitive operations.
 - Create a dedicated 'HR Onboarding' calendar for tracking orientation schedules.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-hr-coordinator** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

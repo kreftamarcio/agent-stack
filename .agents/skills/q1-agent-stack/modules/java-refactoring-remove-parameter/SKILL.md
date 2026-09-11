@@ -1,7 +1,6 @@
 ---
 name: java-refactoring-remove-parameter
 description: 'Refactoring using Remove Parameter in Java Language'
-category: "Coding, DevOps & Infra"
 ---
 
 # Refactoring Java Methods with Remove Parameter
@@ -83,9 +82,3 @@ Perform intermediate steps internally:
 ## Code to be Refactored:
 
 Now, assess all methods with unused parameters and refactor them using **Remove Parameter**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-refactoring-remove-parameter** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Autonomously deep-scan entire codebase line-by-line, understand ar
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1675
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-code-audit/SKILL.md"
+score: 17.21
+rank: 4306
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-code-audit/SKILL.md"
 ---
 
 # production-code-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/production-code-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1675 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/production-code-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4306 | **Score:** 17.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Autonomously deep-scan entire codebase line-by-line, understand architecture and
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/production-code-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-code-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **production-code-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/production-code-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-code-audit/SKILL.md)

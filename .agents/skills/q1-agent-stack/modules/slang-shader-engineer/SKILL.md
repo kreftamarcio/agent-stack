@@ -1,7 +1,6 @@
 ---
 name: slang-shader-engineer
 description: 'Use when working with Slang shaders, shader modules, HLSL-compatible GPU code, graphics pipelines, compute shaders, tessellation, ray tracing, parameter blocks, generics, interfaces, capabilities, cross-compilation, shader optimization, shader review, or C++ engine integration for Slang. Trigger on any mention of Slang, .slang files, slangc, SPIR-V from Slang, Slang modules, [shader("compute")], [shader("vertex")], or requests to write/review/refactor shader code with modern language features. Also trigger for Slang-to-HLSL/GLSL/Metal/CUDA cross-compile questions, or when the user says "shader" alongside "generics", "interfaces", "parameter blocks", "autodiff", or "capabilities".'
-category: "Coding, DevOps & Infra"
 ---
 # Slang Shader Expert
 
@@ -150,9 +149,3 @@ If any check fails — fix the response or ask the user for the missing detail.
 - You need to verify a language feature or behavior that isn't clearly covered in the other references
 - The user is asking for a comprehensive explanation of Slang features or usage patterns
 - The user is asking for examples of Slang code that demonstrate specific features or best practices
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **slang-shader-engineer** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

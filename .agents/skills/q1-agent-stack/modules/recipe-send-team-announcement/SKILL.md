@@ -12,7 +12,6 @@ metadata:
       skills:
         - gws-gmail
         - gws-chat
-category: "AI Agents & LLM Engineering"
 ---
 
 # Announce via Gmail and Google Chat
@@ -25,9 +24,3 @@ Send a team announcement via both Gmail and a Google Chat space.
 
 1. Send email: `gws gmail +send --to team@company.com --subject 'Important Update' --body 'Please review the attached policy changes.'`
 2. Post in Chat: `gws chat +send --space spaces/TEAM_SPACE --text '📢 Important Update: Please check your email for policy changes.'`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-send-team-announcement** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

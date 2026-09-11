@@ -1,7 +1,6 @@
 ---
 name: sql-server-table-reconciliation
 description: "Use when: comparing SQL Server tables across instances, data migration validation, ETL verification, row mismatch detection, schema drift, reconciliation report, production vs staging comparison. Uses mssql-python driver with Apache Arrow for fast columnar data transfer and comparison."
-category: "Data, ML & Research"
 ---
 
 # SQL Server Table Reconciliation
@@ -157,9 +156,3 @@ When a single table is provided, include full detail (schema drift, sample rows,
 - **Never hardcode credentials** in generated scripts — use `os.environ` / `getpass` (env vars: `MSSQL_USER`, `MSSQL_PASSWORD`)
 - Do not print credentials in output or logs
 - Use parameterized queries (`?` placeholders) for metadata lookups — never f-string interpolate user input into SQL
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sql-server-table-reconciliation** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

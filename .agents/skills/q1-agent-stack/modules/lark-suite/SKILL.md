@@ -6,7 +6,6 @@ metadata:
   requires:
     bins:
       - lark-cli
-category: "Coding, DevOps & Infra"
 ---
 
 # Lark Suite
@@ -33,9 +32,3 @@ category: "Coding, DevOps & Infra"
 根据用户意图从以下条目选择对应子能力；如果一个任务涉及多个能力，按实际操作顺序逐步读取并使用对应子能力。
 
 <!-- LARK_SUITE_ROUTES -->
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-suite** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (larksuite).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

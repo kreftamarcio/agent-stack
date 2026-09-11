@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Evals, Testing & Quality"
 ---
 
 # Firecrawl QA
@@ -79,9 +78,3 @@ focus: [full/forms/navigation/responsive/performance]
 - Include reproduction steps for functional issues.
 - Do not report speculative bugs without evidence.
 - Deduplicate findings across testers.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-qa** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

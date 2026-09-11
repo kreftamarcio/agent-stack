@@ -1,7 +1,6 @@
 ---
 name: convex-explain-app
 description: "Explain an existing Convex app — data model + relationships, public vs internal functions, auth/ownership model, components, a request→data flow — read from the schema and function surface. Read-only."
-category: "Security & Compliance"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/explain-app.json — do not edit by hand. -->
@@ -28,9 +27,3 @@ Before you can safely change an app you have to know what it is — and reading 
 - Descriptive, not evaluative: explain-app maps what IS and hands judgment to the audit capabilities and changes to the fixers.
 - Read-only: any deployment introspection is read-only (deploy-guard); the app is not modified.
 - End by pointing at the right next verb (audit → reviewer/authz, score → launch-readiness, extend → design/expert).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-explain-app** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: tui-tester
 description: Expert guidance for testing Gemini CLI behavior and visual output using terminal automation.
-category: "Coding, DevOps & Infra"
 ---
 
 # TUI Tester Skill
@@ -64,9 +63,3 @@ agent-tui wait "Available Commands" --assert
 
 ## Error Recovery
 If a wait times out, take a fresh screenshot to diagnose the state. If you see `os error 61`, restart the daemon using the tmux method.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tui-tester** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

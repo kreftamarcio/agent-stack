@@ -1,24 +1,13 @@
 ---
 name: "react-effects"
 description: "Guidelines for when to use (and avoid) useEffect in React components"
-category: "Documents, Automation & Office"
-score: 9.8
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/coder/mux"
+trust_score: 9.8
+benchmark_score: 82
+matched_queries: ["react"]
 ---
 
-# react-effects
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # react-effects
 
 ## Descrição

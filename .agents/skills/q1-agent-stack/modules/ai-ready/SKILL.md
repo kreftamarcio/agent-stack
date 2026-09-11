@@ -1,7 +1,6 @@
 ---
 name: ai-ready
 description: 'Make any repo AI-ready — analyzes your codebase and generates AGENTS.md, copilot-instructions.md, CI workflows, issue templates, and more. Mines your PR review patterns and creates files customized to your stack. USE THIS SKILL when the user asks to "make this repo ai-ready", "set up AI config", or "prepare this repo for AI contributions".'
-category: "Coding, DevOps & Infra"
 ---
 
 # AI Ready
@@ -26,9 +25,3 @@ This skill helps the user install the latest [ai-ready](https://github.com/johnp
    ```
 3. After the user confirms they've reviewed and installed it, tell them to reload skills with `/skills reload` and then say `make this repo ai-ready`.
 4. Do **not** run the command on the user's behalf. The user must run it themselves.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-ready** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

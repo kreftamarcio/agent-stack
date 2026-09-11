@@ -4,7 +4,6 @@ description: >
   Read-only review of Caveman Cloud evidence: cost, Cave Score, workflows,
   traces, latency, errors, routing, savings. Use when asked what Caveman found
   or where LLM spend goes.
-category: "Coding, DevOps & Infra"
 ---
 
 # Review Caveman evidence
@@ -141,9 +140,3 @@ Possible action:
 If data is missing, name missing signal and stop at strongest supported
 statement. Never turn a catalog subtotal into an invoice or an experiment result
 into verified savings.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-evidence-review** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

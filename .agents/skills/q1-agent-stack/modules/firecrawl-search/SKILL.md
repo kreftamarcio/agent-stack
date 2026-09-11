@@ -5,7 +5,6 @@ description: |
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)
-category: "Data, ML & Research"
 ---
 
 # firecrawl search
@@ -89,9 +88,3 @@ fi
 - [firecrawl-developer-index](../firecrawl-developer-index/SKILL.md) — issues, merged PRs, READMEs, and docs
 - [firecrawl-research-index](../firecrawl-research-index/SKILL.md) — published papers, not `search --categories research`
 - [firecrawl-build-search](https://github.com/firecrawl/skills/tree/main/skills/build/firecrawl-build-search) — building search into an app instead of running it here
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-search** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

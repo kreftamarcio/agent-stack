@@ -4,16 +4,16 @@ description: "Analyzes multiple provided pages to identify keyword overlap and p
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.2
-rank: 3334
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-cannibalization-detector/SKILL.md"
+score: 13.2
+rank: 7687
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-seo-specialist/skills/seo-cannibalization-detector/SKILL.md"
 ---
 
 # seo-cannibalization-detector
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-cannibalization-detector/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3334 | **Score:** 53.2/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-seo-specialist/skills/seo-cannibalization-detector/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7687 | **Score:** 13.2/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Analyzes multiple provided pages to identify keyword overlap and potential canni
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (3565 bytes)
+- **Files in Skill Hierarchy:** 1 (3593 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-cannibalization-detector/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-cannibalization-detector/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-cannibalization-detector** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-seo-specialist/skills/seo-cannibalization-detector/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-seo-specialist/skills/seo-cannibalization-detector/SKILL.md)

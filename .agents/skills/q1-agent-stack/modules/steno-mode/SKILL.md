@@ -2,7 +2,6 @@
 name: steno-mode
 description: 'Shorthand-first response compression that cuts ~40% of response tokens while preserving technical precision and exact literals. Use when the user says "steno mode", "shorthand mode", "compressed responses", "token reduction", "brief structured output", or invokes /steno. Supports four compression levels: lite, brief, court, machine. Do not trigger for requests needing polished prose such as onboarding/tutorial content, stakeholder or customer-facing copy, or teaching-focused explanations.'
 license: MIT
-category: "AI Agents & LLM Engineering"
 ---
 
 # Steno Mode
@@ -104,9 +103,3 @@ Does not work well: onboarding and tutorials, stakeholder communication, empathe
 - When exact wording matters, quote verbatim.
 - When ambiguity appears, expand once, then resume shorthand.
 - When the user asks for docs, legal text, customer copy, or polished prose, either switch to lite or ask whether compression should stay on.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **steno-mode** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

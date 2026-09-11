@@ -4,16 +4,16 @@ description: "You are a security expert specializing in dependency vulnerability
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.38
-rank: 3521
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-dependencies/SKILL.md"
+score: 12.38
+rank: 8079
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies/SKILL.md"
 ---
 
 # security-scanning-security-dependencies
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/security-scanning-security-dependencies/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3521 | **Score:** 52.38/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8079 | **Score:** 12.38/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are a security expert specializing in dependency vulnerability analysis, SBO
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/security-scanning-security-dependencies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-dependencies/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-scanning-security-dependencies** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies/SKILL.md)

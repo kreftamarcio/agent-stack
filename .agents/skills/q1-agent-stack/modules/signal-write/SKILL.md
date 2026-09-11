@@ -1,7 +1,6 @@
 ---
 name: signal-write
 description: 'Emit structured agent signals — hands-up, blocked, done, checkpoint, partnership. Signals are written as JSON to .signals/ for dashboard consumption and noted in the journal for persistence.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Agent Signals

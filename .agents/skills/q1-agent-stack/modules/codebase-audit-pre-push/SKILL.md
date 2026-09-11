@@ -4,16 +4,16 @@ description: "Deep audit before GitHub push: removes junk files, dead code, secu
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2325
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-audit-pre-push/SKILL.md"
+score: 14.21
+rank: 5582
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-audit-pre-push/SKILL.md"
 ---
 
 # codebase-audit-pre-push
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/codebase-audit-pre-push/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2325 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/codebase-audit-pre-push/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5582 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Deep audit before GitHub push: removes junk files, dead code, security holes, an
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/codebase-audit-pre-push/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-audit-pre-push/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codebase-audit-pre-push** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/codebase-audit-pre-push/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-audit-pre-push/SKILL.md)

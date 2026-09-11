@@ -1,7 +1,6 @@
 ---
 name: create-agentsmd
 description: 'Prompt for generating an AGENTS.md file for a repository'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Create high‑quality AGENTS.md file
@@ -248,9 +247,3 @@ For large monorepos:
 - This is living documentation - update it as your project evolves
 
 When creating the AGENTS.md file, prioritize clarity, completeness, and actionability. The goal is to give any coding agent enough context to effectively contribute to the project without requiring additional human guidance.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-agentsmd** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

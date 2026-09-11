@@ -4,16 +4,16 @@ description: "Seek and analyze video content using Memories.ai Large Visual Memo
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.79
-rank: 3212
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seek-and-analyze-video/SKILL.md"
+score: 13.79
+rank: 7465
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seek-and-analyze-video/SKILL.md"
 ---
 
 # seek-and-analyze-video
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seek-and-analyze-video/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3212 | **Score:** 53.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seek-and-analyze-video/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7465 | **Score:** 13.79/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Seek and analyze video content using Memories.ai Large Visual Memory Model for p
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seek-and-analyze-video/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seek-and-analyze-video/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seek-and-analyze-video** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seek-and-analyze-video/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seek-and-analyze-video/SKILL.md)

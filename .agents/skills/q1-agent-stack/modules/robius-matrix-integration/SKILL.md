@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2862
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-matrix-integration/SKILL.md"
+score: 14.21
+rank: 6750
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-matrix-integration/SKILL.md"
 ---
 
 # robius-matrix-integration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/robius-matrix-integration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2862 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/robius-matrix-integration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6750 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ Matrix 集成, 聊天客户端
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/robius-matrix-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-matrix-integration/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/robius-matrix-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-matrix-integration/SKILL.md)

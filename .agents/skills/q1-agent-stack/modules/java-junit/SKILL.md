@@ -1,7 +1,6 @@
 ---
 name: java-junit
 description: 'Get best practices for JUnit 5 unit testing, including data-driven tests'
-category: "Coding, DevOps & Infra"
 ---
 
 # JUnit 5+ Best Practices
@@ -62,9 +61,3 @@ Your goal is to help me write effective unit tests with JUnit 5, covering both s
 - Use `@TestMethodOrder(MethodOrderer.OrderAnnotation.class)` and `@Order` to control test execution order when strictly necessary.
 - Use `@Disabled` to temporarily skip a test method or class, providing a reason.
 - Use `@Nested` to group tests in a nested inner class for better organization and structure.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-junit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

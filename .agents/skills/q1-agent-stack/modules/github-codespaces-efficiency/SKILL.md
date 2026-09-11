@@ -1,7 +1,6 @@
 ---
 name: github-codespaces-efficiency
 description: 'Audit and improve GitHub Codespaces efficiency. Use this skill when a user wants faster Codespaces startup, lower Codespaces spend, slim devcontainers, right-size machines, tune idle timeout, or scope prebuilds to branches with sustained usage.'
-category: "Product, Growth & Communication"
 ---
 
 # GitHub Codespaces Efficiency
@@ -81,9 +80,3 @@ From the six candidates below, keep only those supported by audit evidence from 
 
 - [`references/codespaces.md`](./references/codespaces.md)
 - [`references/review-rubric.md`](./references/review-rubric.md) — load when reviewing completed efficiency work
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **github-codespaces-efficiency** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

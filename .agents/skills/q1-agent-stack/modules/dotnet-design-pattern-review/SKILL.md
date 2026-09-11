@@ -1,7 +1,6 @@
 ---
 name: dotnet-design-pattern-review
 description: 'Review the C#/.NET code for design pattern implementation and suggest improvements.'
-category: "Design, Frontend & Creative"
 ---
 
 # .NET/C# Design Pattern Review
@@ -41,9 +40,3 @@ Review the C#/.NET code in ${selection} for design pattern implementation and su
 - **AI/ML Integration**: Semantic Kernel patterns, structured output handling, model configuration
 
 Provide specific, actionable recommendations for improvements aligned with the project's architecture and .NET best practices.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dotnet-design-pattern-review** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

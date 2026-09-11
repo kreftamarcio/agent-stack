@@ -13,7 +13,6 @@ description: >
   which brings its own exit ticket), tier one (k12-lesson-differentiation), or prepare a teacher to
   teach one (k12-lesson-prep).
 license: "Copyright 2026 Anthropic, PBC · Copyright 2026 Learning Commons · SPDX-License-Identifier: Apache-2.0. Complete terms in LICENSE and NOTICE."
-category: "AI Agents & LLM Engineering"
 ---
 
 # K-12 Check for Understanding
@@ -158,9 +157,3 @@ verification and what it changed: *"Here's the check and a guide for reading the
       item text and choice order are identical between them
 - [ ] The student file has only prompts and choices/response space plus the name/date line; neither
       file carries a provenance marker or names a source
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **K12 Check For Understanding**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

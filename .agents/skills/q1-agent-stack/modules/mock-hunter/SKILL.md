@@ -32,9 +32,3 @@ Audit a live web page in five phases (catalog, click, trace, classify, report) t
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/mock-hunter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mock-hunter/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mock-hunter** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

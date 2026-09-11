@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli wiki --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # wiki (v2)
@@ -118,9 +117,3 @@ lark-cli wiki <resource> <method> [flags]  # 调用 API
 - 编辑文档正文内容 → [`lark-doc`](../lark-doc/SKILL.md)
 - 表格 / 多维表格数据操作 → [`lark-sheets`](../lark-sheets/SKILL.md) / [`lark-base`](../lark-base/SKILL.md)
 - 按名称搜索文档 / Wiki / 表格文件、评论与权限管理 → [`lark-drive`](../lark-drive/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-wiki** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

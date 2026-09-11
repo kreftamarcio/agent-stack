@@ -4,7 +4,6 @@ description: "EAS service (paid). Configure and use EAS Update for over-the-air 
 version: 1.0.0
 license: MIT
 allowed-tools: "Bash(npx expo *), Bash(npx *eas-cli@*), Bash(eas *)"
-category: "Coding, DevOps & Infra"
 ---
 
 # EAS Update
@@ -145,9 +144,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "eas-update" "
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **eas-update** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

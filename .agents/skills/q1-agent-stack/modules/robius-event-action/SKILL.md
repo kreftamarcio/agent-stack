@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Robius event and action patterns. Triggers on:\n
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2861
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-event-action/SKILL.md"
+score: 14.21
+rank: 6748
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-event-action/SKILL.md"
 ---
 
 # robius-event-action
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/robius-event-action/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2861 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/robius-event-action/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6748 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ handle_actions, DefaultNone, widget action, event handling,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/robius-event-action/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-event-action/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/robius-event-action/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-event-action/SKILL.md)

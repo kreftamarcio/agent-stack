@@ -4,17 +4,17 @@ description: "Use BrowserAct for authenticated browser automation, JS-rendered e
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2269
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/browser-act/SKILL.md"
+score: 14.21
+rank: 5463
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/browser-act/SKILL.md"
 license: "MIT"
 ---
 
 # browser-act
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/browser-act/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2269 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/browser-act/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5463 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use BrowserAct for authenticated browser automation, JS-rendered extraction, scr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/browser-act/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/browser-act/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **browser-act** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/browser-act/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/browser-act/SKILL.md)

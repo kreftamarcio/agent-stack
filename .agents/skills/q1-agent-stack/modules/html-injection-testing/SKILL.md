@@ -4,16 +4,16 @@ description: "Identify and exploit HTML injection vulnerabilities that allow att
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.82
-rank: 1838
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/html-injection-testing/SKILL.md"
+score: 15.82
+rank: 4611
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/html-injection-testing/SKILL.md"
 ---
 
 # html-injection-testing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/html-injection-testing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1838 | **Score:** 55.82/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/html-injection-testing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4611 | **Score:** 15.82/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Identify and exploit HTML injection vulnerabilities that allow attackers to inje
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/html-injection-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/html-injection-testing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **html-injection-testing** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/html-injection-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/html-injection-testing/SKILL.md)

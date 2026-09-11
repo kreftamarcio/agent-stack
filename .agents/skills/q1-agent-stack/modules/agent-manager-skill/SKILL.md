@@ -4,16 +4,16 @@ description: "Manage multiple local CLI agents via tmux sessions (start/stop/mon
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 52.09
-rank: 3574
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-manager-skill/SKILL.md"
+score: 12.09
+rank: 8194
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-manager-skill/SKILL.md"
 ---
 
 # agent-manager-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-manager-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3574 | **Score:** 52.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-manager-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8194 | **Score:** 12.09/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-manager-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-manager-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-manager-skill** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-manager-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-manager-skill/SKILL.md)

@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +weekly-digest --help"
-category: "Security & Compliance"
 ---
 
 # workflow +weekly-digest
@@ -46,9 +45,3 @@ gws workflow +weekly-digest --format table
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-workflow](../gws-workflow/SKILL.md) — All cross-service productivity workflows commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-workflow-weekly-digest** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

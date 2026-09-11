@@ -1,7 +1,6 @@
 ---
 name: release
 description: Execute the release workflow for Kimi Code CLI packages.
-category: "Coding, DevOps & Infra"
 ---
 
 Release process for Kimi Code CLI packages. Tags are pushed without a `v` prefix and follow one of these patterns (matched by `.github/workflows/release-*.yml`):
@@ -82,9 +81,3 @@ Fail fast — never paper over an error to keep the release moving. Stop and rep
 - `gen-docs` reports a doc inconsistency you cannot resolve.
 - PR checks go red after push — investigate, do **not** `--no-verify` or force-merge.
 - The release workflow fails after tag push — read the workflow logs and surface the failure, do not retag silently.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Release**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

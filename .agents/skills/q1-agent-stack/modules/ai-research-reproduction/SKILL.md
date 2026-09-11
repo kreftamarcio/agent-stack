@@ -1,7 +1,6 @@
 ---
 name: ai-research-reproduction
 description: Rigor Reproduce compatible skill slug for README-first deep learning repository reproduction. Use when the user wants an end-to-end, minimal-trustworthy flow that reads the repository first, selects the smallest documented inference or evaluation target, coordinates intake, setup, trusted execution, optional trusted training, optional repository analysis, and optional paper-gap resolution, enforces conservative patch rules, records evidence assumptions deviations and human decision points, and writes the standardized `repro_outputs/` bundle. Do not use for paper summary, generic environment setup, isolated repo scanning, standalone command execution, silent protocol changes, score chasing, or broad research assistance outside repository-grounded reproduction.
-category: "AI Agents & LLM Engineering"
 ---
 
 # ai-research-reproduction
@@ -128,9 +127,3 @@ Use the templates under `assets/` and the field rules in `references/output-spec
 - Load `references/patch-policy.md` before modifying repository files.
 - Keep specialized logic in sub-skills, scripts, templates, or references rather
   than expanding this entrypoint.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-research-reproduction** (mlops).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo lllllllama.
-- Consulta a padrões canônicos de implementação e boas práticas.

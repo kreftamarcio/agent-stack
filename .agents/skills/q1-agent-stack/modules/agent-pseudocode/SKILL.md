@@ -1,24 +1,13 @@
 ---
 name: "agent-pseudocode"
 description: "Agent skill for pseudocode - invoke with $agent-pseudocode"
-category: "Documents, Automation & Office"
-score: 9.3
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/ruvnet/ruflo"
+trust_score: 9.3
+benchmark_score: 72
+matched_queries: ["agent"]
 ---
 
-# agent-pseudocode
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # agent-pseudocode
 
 ## Descrição

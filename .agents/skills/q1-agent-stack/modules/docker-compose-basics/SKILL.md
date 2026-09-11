@@ -1,24 +1,10 @@
 ---
-name: "docker-compose-basics"
-description: "Use when defining and running multi-container Docker applications with Docker Compose YAML configuration."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: docker-compose-basics
+user-invocable: false
+description: Use when defining and running multi-container Docker applications with Docker Compose YAML configuration.
+allowed-tools: []
 ---
 
-# docker-compose-basics
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Docker Compose Basics
 
 Docker Compose for defining and running multi-container applications.

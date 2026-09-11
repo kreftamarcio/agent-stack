@@ -4,16 +4,16 @@ description: "Auditoria e evolucao do ecossistema de skills. Qualidade de codigo
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1461
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-sentinel/SKILL.md"
+score: 20.21
+rank: 3887
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-sentinel/SKILL.md"
 ---
 
 # skill-sentinel
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/skill-sentinel/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1461 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/skill-sentinel/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3887 | **Score:** 20.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, c
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/skill-sentinel/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-sentinel/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **skill-sentinel** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/skill-sentinel/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-sentinel/SKILL.md)

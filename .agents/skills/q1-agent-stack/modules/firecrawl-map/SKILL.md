@@ -5,7 +5,6 @@ description: |
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)
-category: "Coding, DevOps & Infra"
 ---
 
 # firecrawl map
@@ -39,9 +38,3 @@ Run `firecrawl map --help` for the full option list (sitemap handling, subdomain
 - [firecrawl-crawl](../firecrawl-crawl/SKILL.md) — bulk extract instead of map + scrape
 - [firecrawl-download](../firecrawl-download/SKILL.md) — download entire site (uses map internally)
 - [firecrawl-build-search](https://github.com/firecrawl/skills/tree/main/skills/build/firecrawl-build-search) — building URL discovery into an app instead of running it here
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-map** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

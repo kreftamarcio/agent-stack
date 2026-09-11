@@ -4,17 +4,17 @@ description: "Full-cycle AI coding skill: plans, builds, tests, lints, fixes bug
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.75
-rank: 3223
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/squirrel/SKILL.md"
+score: 13.75
+rank: 7486
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/squirrel/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # squirrel
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/squirrel/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3223 | **Score:** 53.75/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/squirrel/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7486 | **Score:** 13.75/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/squirrel/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/squirrel/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **squirrel** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/squirrel/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/squirrel/SKILL.md)

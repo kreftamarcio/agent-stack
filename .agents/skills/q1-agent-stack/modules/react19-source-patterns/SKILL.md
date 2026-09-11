@@ -1,7 +1,6 @@
 ---
 name: react19-source-patterns
 description: 'Reference for React 19 source-file migration patterns, including API changes, ref handling, and context updates.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React 19 Source Migration Patterns
@@ -36,9 +35,3 @@ Add this comment above any `.propTypes` block:
 ## Read the Reference
 
 For full before/after code for each migration, read **`references/api-migrations.md`**. It contains the complete patterns including edge cases for `forwardRef` with `useImperativeHandle`, `defaultProps` null vs undefined behavior, and legacy context provider/consumer cross-file migrations.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react19-source-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

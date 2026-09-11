@@ -8,7 +8,6 @@ metadata:
   openclaw:
     emoji: "📑"
     homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-pdf-to-ppt
-category: "Coding, DevOps & Infra"
 ---
 
 # PDF → HTML PPT Skill

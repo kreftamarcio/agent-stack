@@ -24,7 +24,6 @@ allowed-tools:
   - Bash(cat:*)
   - AskUserQuestion
   - Task
-category: "Coding, DevOps & Infra"
 ---
 
 # threat-model
@@ -155,9 +154,3 @@ After writing the file, print to the user:
 - [docs/security.md](../../../docs/security.md) and
   [docs/prompting.md](../../../docs/prompting.md) for the engagement-context
   and authorization framing this skill inherits.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threat-model** (security).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

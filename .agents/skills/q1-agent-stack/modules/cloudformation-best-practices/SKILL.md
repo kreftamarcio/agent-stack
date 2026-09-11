@@ -4,16 +4,16 @@ description: "CloudFormation template optimization, nested stacks, drift detecti
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.8
-rank: 3431
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cloudformation-best-practices/SKILL.md"
+score: 12.8
+rank: 7889
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cloudformation-best-practices/SKILL.md"
 ---
 
 # cloudformation-best-practices
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cloudformation-best-practices/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3431 | **Score:** 52.8/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cloudformation-best-practices/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7889 | **Score:** 12.8/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ CloudFormation template optimization, nested stacks, drift detection, and produc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cloudformation-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cloudformation-best-practices/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloudformation-best-practices** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cloudformation-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cloudformation-best-practices/SKILL.md)

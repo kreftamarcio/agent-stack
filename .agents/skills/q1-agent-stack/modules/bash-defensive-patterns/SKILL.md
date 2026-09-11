@@ -4,16 +4,16 @@ description: "Master defensive Bash programming techniques for production-grade 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.39
-rank: 3519
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bash-defensive-patterns/SKILL.md"
+score: 12.39
+rank: 8075
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bash-defensive-patterns/SKILL.md"
 ---
 
 # bash-defensive-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bash-defensive-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3519 | **Score:** 52.39/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bash-defensive-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8075 | **Score:** 12.39/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master defensive Bash programming techniques for production-grade scripts. Use w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bash-defensive-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bash-defensive-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bash-defensive-patterns** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bash-defensive-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bash-defensive-patterns/SKILL.md)

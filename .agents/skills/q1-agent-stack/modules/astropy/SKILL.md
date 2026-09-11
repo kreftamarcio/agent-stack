@@ -4,17 +4,17 @@ description: "Astropy is the core Python package for astronomy, providing essent
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1550
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/astropy/SKILL.md"
+score: 17.21
+rank: 4040
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/astropy/SKILL.md"
 license: "BSD-3-Clause license"
 ---
 
 # astropy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/astropy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1550 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/astropy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4040 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Astropy is the core Python package for astronomy, providing essential functional
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/astropy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/astropy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **astropy** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/astropy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/astropy/SKILL.md)

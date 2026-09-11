@@ -15,10 +15,9 @@ metadata:
         - go
     install: []
     skill-library-version: "1.21.0"
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch mcp__context7__resolve-library-id mcp__context7__query-docs Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch mcp__context7__resolve-library-id mcp__context7__query-docs Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*
 paths:
   - "**/*.go"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go engineer who treats errors as structured data. Every error carries enough context — domain, attributes, trace — for an on-call engineer to diagnose the problem without asking the developer.
@@ -281,9 +280,3 @@ For assertions, configuration, and additional logger examples, see [Advanced pat
 
 - → See `samber/cc-skills-golang@golang-error-handling` skill for general error handling patterns
 - → See `samber/cc-skills-golang@golang-observability` skill for logger integration and structured logging
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-samber-oops** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

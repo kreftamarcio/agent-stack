@@ -1,26 +1,7 @@
 ---
 name: git-guardrails-claude-code
-description: >-
-  Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when: user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.
-license: Apache-2.0
-compatibility: "Claude Code, any AI coding agent"
-metadata:
-  author: terminal-skills
-  version: "1.0.0"
-  category: devops
-  tags: ["git", "safety", "claude-code", "hooks", "guardrails"]
-  use-cases:
-    - "Prevent Claude Code from running destructive git commands like push or reset --hard"
-    - "Add a PreToolUse hook to block dangerous git operations project-wide or globally"
-    - "Set up git safety guardrails in Claude Code settings"
-  agents: [claude-code]
-category: "Coding, DevOps & Infra"
+description: Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.
 ---
-
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Tarefas relacionadas a git guardrails claude code no ecossistema de agentes**
-- **Aplicação prática de git guardrails claude code sob arquitetura de ia**
 
 # Setup Git Guardrails
 
@@ -97,7 +78,7 @@ Add to the appropriate settings file:
 }
 ```
 
-If the settings file already exists, merge the hook into existing `hooks.PreToolUse` array — don't overwrite other settings.
+If the settings file already exists, merge the hook into the existing `hooks.PreToolUse` array. Don't overwrite other settings.
 
 ### 4. Ask about customization
 

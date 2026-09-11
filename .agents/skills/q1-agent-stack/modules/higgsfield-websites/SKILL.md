@@ -7,7 +7,6 @@ description: |
   NOT for: single image/video/audio generation (higgsfield-generate), product photos (higgsfield-product-photoshoot), marketplace cards (higgsfield-marketplace-cards).
 argument-hint: "[what to build or edit] [--type website|app|game]"
 allowed-tools: Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Higgsfield website builder (CLI) — three product types, three flows
@@ -253,9 +252,3 @@ path: auth, generation submit/poll, result rendering, common Quanta components),
 `references/containers.md`, `references/cover-animator.md` (permission-gated
 ~5s cover video → `og_video_url`), `references/contest.md` (the $100k app
 contest — the entry auto-publishes the app; submit with social links).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-websites** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

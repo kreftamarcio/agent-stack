@@ -4,16 +4,16 @@ description: "Assess worker-classification and compliance risk for temporary eve
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2464
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/event-staffing-compliance/SKILL.md"
+score: 14.21
+rank: 5874
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/event-staffing-compliance/SKILL.md"
 ---
 
 # event-staffing-compliance
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/event-staffing-compliance/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2464 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/event-staffing-compliance/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5874 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Assess worker-classification and compliance risk for temporary event staffing in
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/event-staffing-compliance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/event-staffing-compliance/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **event-staffing-compliance** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/event-staffing-compliance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/event-staffing-compliance/SKILL.md)

@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws chat +send --help"
-category: "Security & Compliance"
 ---
 
 # chat +send
@@ -49,9 +48,3 @@ gws chat +send --space spaces/AAAAxxxx --text 'Hello team!'
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-chat](../gws-chat/SKILL.md) — All manage chat spaces and messages commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-chat-send** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

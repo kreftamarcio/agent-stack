@@ -4,16 +4,16 @@ description: "Expert startup business analyst specializing in market sizing, fin
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2963
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/startup-analyst/SKILL.md"
+score: 14.21
+rank: 6957
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/startup-analyst/SKILL.md"
 ---
 
 # startup-analyst
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/startup-analyst/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2963 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/startup-analyst/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6957 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert startup business analyst specializing in market sizing, financial modelin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/startup-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/startup-analyst/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **startup-analyst** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/startup-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/startup-analyst/SKILL.md)

@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad cross-platform support. Triggers on:\nma
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.92
-rank: 3178
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-platform/SKILL.md"
+score: 13.92
+rank: 7403
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-platform/SKILL.md"
 ---
 
 # makepad-platform
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-platform/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3178 | **Score:** 53.92/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-platform/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7403 | **Score:** 13.92/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -34,4 +34,4 @@ makepad 跨平台, makepad 平台支持
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-platform/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-platform/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-platform/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-platform/SKILL.md)

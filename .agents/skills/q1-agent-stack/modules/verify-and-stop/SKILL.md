@@ -1,7 +1,6 @@
 ---
 name: verify-and-stop
 description: Prove existing work meets acceptance conditions without expanding scope. Use for validation-only tasks, completion checks, focused gate runs, and last-mile proof.
-category: "Evals, Testing & Quality"
 ---
 
 # Verify and stop
@@ -15,9 +14,3 @@ Translate acceptance conditions into smallest sufficient proof set.
 - Do not add polish, cleanup, or unrelated tests after criteria pass.
 
 Stop immediately when acceptance proof is complete. Report commands, results, and unresolved risk only.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **verify-and-stop** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

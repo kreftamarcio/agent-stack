@@ -1,7 +1,6 @@
 ---
 name: workiq-copilot
 description: 'Guides the Copilot CLI on how to use the WorkIQ CLI/MCP server to query Microsoft 365 Copilot data (emails, meetings, docs, Teams, people) for live context, summaries, and recommendations.'
-category: "Coding, DevOps & Infra"
 ---
 
 # WorkIQ Copilot Skill
@@ -97,9 +96,3 @@ WorkIQ (Public Preview) lets Copilot query Microsoft 365 data with natural langu
 - Request recordings or summaries for overlapping sessions.
 - Capture action items into task trackers.
 - Run additional WorkIQ queries (by project, stakeholder, time range) for deeper analysis.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **workiq-copilot** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

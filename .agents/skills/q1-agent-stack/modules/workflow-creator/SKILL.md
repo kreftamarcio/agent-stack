@@ -1,7 +1,6 @@
 ---
 name: workflow-creator
 description: Create or update reusable Dynamic Workflow JavaScript files under .qwen/workflows. Use when the user asks to create, save, edit, or reuse a Dynamic Workflow, including requests started from the Web Shell Workflows page.
-category: "Coding, DevOps & Infra"
 ---
 
 # Workflow Creator
@@ -47,9 +46,3 @@ export const meta = {
 - Preserve unrelated behavior and metadata when editing an existing workflow.
 - Do not overwrite an existing workflow with a different design unless the user requested that update.
 - Do not delete or rename a workflow unless the user explicitly asks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **workflow-creator** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

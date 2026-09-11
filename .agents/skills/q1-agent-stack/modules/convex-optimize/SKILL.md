@@ -1,7 +1,6 @@
 ---
 name: convex-optimize
 description: "Audit and optimize an existing Convex app: security, scale, upgrades, observability."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/optimize.json — do not edit by hand. -->
@@ -25,9 +24,3 @@ The remediation WORKFLOW for an existing app: open with a scored assessment, the
 - Delegate the audit to launch-readiness (the findings-bus scorer); don't re-implement reviewer/advisor/insights inline — optimize's job is acting on the report (upgrades + observability), not re-scoring.
 - Prioritize security and data-loss risks above style, following launch-readiness's ordering.
 - Never auto-land changes on someone's existing prod app; re-assess after applying and show the score moved.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-optimize** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

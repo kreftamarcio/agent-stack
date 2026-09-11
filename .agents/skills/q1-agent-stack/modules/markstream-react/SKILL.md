@@ -4,17 +4,17 @@ description: "Integrate the beta markstream-react renderer into React 18+ or Nex
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.63
-rank: 3470
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-react/SKILL.md"
+score: 12.63
+rank: 7973
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-react/SKILL.md"
 license: "MIT"
 ---
 
 # markstream-react
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/markstream-react/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3470 | **Score:** 52.63/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/markstream-react/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7973 | **Score:** 12.63/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Integrate the beta markstream-react renderer into React 18+ or Next.js with corr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/markstream-react/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-react/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **markstream-react** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/markstream-react/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-react/SKILL.md)

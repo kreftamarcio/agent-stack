@@ -4,16 +4,16 @@ description: "Debug the current iOS project on a booted simulator with XcodeBuil
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.14
-rank: 3350
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ios-debugger-agent/SKILL.md"
+score: 13.14
+rank: 7723
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ios-debugger-agent/SKILL.md"
 ---
 
 # ios-debugger-agent
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ios-debugger-agent/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3350 | **Score:** 53.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ios-debugger-agent/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7723 | **Score:** 13.14/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Debug the current iOS project on a booted simulator with XcodeBuildMCP.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ios-debugger-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ios-debugger-agent/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ios-debugger-agent** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ios-debugger-agent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ios-debugger-agent/SKILL.md)

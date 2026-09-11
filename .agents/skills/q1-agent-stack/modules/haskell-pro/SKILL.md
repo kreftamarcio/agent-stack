@@ -4,16 +4,16 @@ description: "Expert Haskell engineer specializing in advanced type systems, pur
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.89
-rank: 3414
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/haskell-pro/SKILL.md"
+score: 12.89
+rank: 7855
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/haskell-pro/SKILL.md"
 ---
 
 # haskell-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/haskell-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3414 | **Score:** 52.89/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/haskell-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7855 | **Score:** 12.89/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert Haskell engineer specializing in advanced type systems, pure
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/haskell-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/haskell-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **haskell-pro** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/haskell-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/haskell-pro/SKILL.md)

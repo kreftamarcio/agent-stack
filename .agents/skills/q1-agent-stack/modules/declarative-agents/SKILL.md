@@ -1,7 +1,6 @@
 ---
 name: declarative-agents
 description: 'Complete development kit for Microsoft 365 Copilot declarative agents with three comprehensive workflows (basic, advanced, validation), TypeSpec support, and Microsoft 365 Agents Toolkit integration'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Microsoft 365 Declarative Agents Development Kit
@@ -93,9 +92,3 @@ model MyAgent {
 ```
 
 **Which workflow would you like to start with?** Share your requirements and I'll provide specialized guidance for your Microsoft 365 Copilot declarative agent development with full TypeSpec and Microsoft 365 Agents Toolkit support.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **declarative-agents** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

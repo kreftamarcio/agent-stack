@@ -4,16 +4,16 @@ description: "Creates comprehensive technical documentation from existing codeba
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.88
-rank: 3187
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/docs-architect/SKILL.md"
+score: 13.88
+rank: 7420
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/docs-architect/SKILL.md"
 ---
 
 # docs-architect
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/docs-architect/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3187 | **Score:** 53.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/docs-architect/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7420 | **Score:** 13.88/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Creates comprehensive technical documentation from existing codebases. Analyzes 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/docs-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/docs-architect/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-architect** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/docs-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/docs-architect/SKILL.md)

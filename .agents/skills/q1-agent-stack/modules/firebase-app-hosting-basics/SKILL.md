@@ -4,7 +4,6 @@ description: >-
   Deploys and manages full-stack web applications (Next.js, Angular) with Server-Side Rendering (SSR) using Firebase App Hosting. Use when deploying Next.js/Angular apps, configuring apphosting.yaml or firebase.json apphosting blocks, managing secrets, setting up GitHub CI/CD, or configuring Blaze billing requirements. Don't use for classic static web hosting, Auth, Firestore, Crashlytics, or Xcode.
 metadata:
   category: Serverless
-category: "Coding, DevOps & Infra"
 ---
 
 # App Hosting Basics
@@ -76,9 +75,3 @@ this up using CLI commands.
 
 See [Emulation](references/emulation.md) for more information on how to test
 your app locally using the Firebase Local Emulator Suite.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-app-hosting-basics** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

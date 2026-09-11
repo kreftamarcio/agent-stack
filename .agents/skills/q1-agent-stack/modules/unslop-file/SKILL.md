@@ -4,17 +4,17 @@ description: "Humanize natural-language memory files (CLAUDE.md, todos, preferen
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3043
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unslop-file/SKILL.md"
+score: 14.21
+rank: 7132
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unslop-file/SKILL.md"
 license: "MIT"
 ---
 
 # unslop-file
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unslop-file/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3043 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unslop-file/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7132 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs) by 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unslop-file/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unslop-file/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unslop-file** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unslop-file/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unslop-file/SKILL.md)

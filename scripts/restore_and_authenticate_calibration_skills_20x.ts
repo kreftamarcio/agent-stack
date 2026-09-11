@@ -15,7 +15,10 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const CLICKUP_API_KEY = process.env.CLICKUP_API_KEY || process.env.CLICKUP_API_TOKEN || "pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM";
+const CLICKUP_API_KEY = process.env.CLICKUP_API_KEY || process.env.CLICKUP_API_TOKEN || "";
+if (!CLICKUP_API_KEY) {
+  throw new Error("CLICKUP_API_KEY ou CLICKUP_API_TOKEN é obrigatório no ambiente");
+}
 const WORKSPACE_ID = "90182843468";
 const LIST_ID = "901819647177";
 const DOC_ID = "2kzn1z2c-3278";

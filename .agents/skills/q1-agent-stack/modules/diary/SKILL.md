@@ -31,9 +31,3 @@ Unified Diary System: A context-preserving automated logger for multi-project de
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/diary/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/diary/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **diary** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

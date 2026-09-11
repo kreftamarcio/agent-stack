@@ -4,16 +4,16 @@ description: "Geracao de imagens humanizadas via Google AI Studio (Gemini). Foto
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1433
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-studio-image/SKILL.md"
+score: 20.21
+rank: 3830
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-studio-image/SKILL.md"
 ---
 
 # ai-studio-image
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-studio-image/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1433 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ai-studio-image/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3830 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas es
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-studio-image/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-studio-image/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-studio-image** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ai-studio-image/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-studio-image/SKILL.md)

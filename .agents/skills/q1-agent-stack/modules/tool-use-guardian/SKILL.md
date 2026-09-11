@@ -4,16 +4,16 @@ description: "FREE \u2014 Intelligent tool-call reliability wrapper. Monitors, r
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.27
-rank: 3323
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tool-use-guardian/SKILL.md"
+score: 13.27
+rank: 7663
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tool-use-guardian/SKILL.md"
 ---
 
 # tool-use-guardian
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tool-use-guardian/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3323 | **Score:** 53.27/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tool-use-guardian/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7663 | **Score:** 13.27/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ FREE — Intelligent tool-call reliability wrapper. Monitors, retries, fixes, an
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tool-use-guardian/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tool-use-guardian/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tool-use-guardian** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tool-use-guardian/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tool-use-guardian/SKILL.md)

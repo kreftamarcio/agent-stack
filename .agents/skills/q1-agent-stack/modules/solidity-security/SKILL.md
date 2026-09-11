@@ -4,16 +4,16 @@ description: "Master smart contract security best practices, vulnerability preve
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.02
-rank: 3597
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/solidity-security/SKILL.md"
+score: 12.02
+rank: 8250
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/solidity-security/SKILL.md"
 ---
 
 # solidity-security
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/solidity-security/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3597 | **Score:** 52.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/solidity-security/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8250 | **Score:** 12.02/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master smart contract security best practices, vulnerability prevention, and sec
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/solidity-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/solidity-security/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **solidity-security** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/solidity-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/solidity-security/SKILL.md)

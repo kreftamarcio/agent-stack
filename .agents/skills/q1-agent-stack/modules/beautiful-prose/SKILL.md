@@ -4,16 +4,16 @@ description: "A hard-edged writing style contract for timeless, forceful English
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2248
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/beautiful-prose/SKILL.md"
+score: 14.21
+rank: 5425
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/beautiful-prose/SKILL.md"
 ---
 
 # beautiful-prose
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/beautiful-prose/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2248 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/beautiful-prose/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5425 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ A hard-edged writing style contract for timeless, forceful English prose without
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/beautiful-prose/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/beautiful-prose/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **beautiful-prose** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/beautiful-prose/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/beautiful-prose/SKILL.md)

@@ -1,3 +1,14 @@
+---
+name: "prepare"
+description: ""
+category: "AI Agents & LLM Engineering"
+company: "Microsoft"
+tier: registry
+score: 14.07
+rank: 7323
+url: "https://github.com/microsoft/azure-skills/blob/main/.github/plugins/azure-skills/skills/azure-app-onboard/prepare/SKILL.md"
+---
+
 # Prepare — Architecture Planning & Cost Estimation
 
 ## Quick Reference

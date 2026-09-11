@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Robius state management patterns. Triggers on:\n
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2863
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-state-management/SKILL.md"
+score: 14.21
+rank: 6752
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-state-management/SKILL.md"
 ---
 
 # robius-state-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/robius-state-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2863 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/robius-state-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6752 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ Scope::with_data, save state, load state, serde,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/robius-state-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-state-management/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/robius-state-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/robius-state-management/SKILL.md)

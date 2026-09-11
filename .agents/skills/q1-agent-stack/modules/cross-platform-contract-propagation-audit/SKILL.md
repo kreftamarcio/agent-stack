@@ -4,16 +4,16 @@ description: "Use when auditing whether a field, enum, flag, or API contract pro
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2367
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cross-platform-contract-propagation-audit/SKILL.md"
+score: 14.21
+rank: 5668
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit/SKILL.md"
 ---
 
 # cross-platform-contract-propagation-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cross-platform-contract-propagation-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2367 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5668 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Use when auditing whether a field, enum, flag, or API contract propagates consis
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cross-platform-contract-propagation-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cross-platform-contract-propagation-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cross-platform-contract-propagation-audit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit/SKILL.md)

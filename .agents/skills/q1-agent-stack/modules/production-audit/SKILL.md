@@ -4,17 +4,17 @@ description: "Audit a shipped repo for production-readiness gaps across RLS, web
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2809
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-audit/SKILL.md"
+score: 14.21
+rank: 6629
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-audit/SKILL.md"
 license: "MIT"
 ---
 
 # production-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/production-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2809 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/production-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6629 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/production-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/production-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **production-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/production-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/production-audit/SKILL.md)

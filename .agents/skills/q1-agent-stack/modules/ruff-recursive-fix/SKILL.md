@@ -1,7 +1,6 @@
 ---
 name: ruff-recursive-fix
 description: Run Ruff checks with optional scope and rule overrides, apply safe and unsafe autofixes iteratively, review each change, and resolve remaining findings with targeted edits or user decisions.
-category: "Coding, DevOps & Infra"
 ---
 
 # Ruff Recursive Fix
@@ -199,9 +198,3 @@ At the end of execution, report:
 - "Run ruff-recursive-fix only on src/models, ignore DOC rules."
 - "Run ruff-recursive-fix on tests with select F,E9,I and no unsafe fixes."
 - "Run ruff-recursive-fix on src/data and ask me before adding any noqa."
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ruff-recursive-fix** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

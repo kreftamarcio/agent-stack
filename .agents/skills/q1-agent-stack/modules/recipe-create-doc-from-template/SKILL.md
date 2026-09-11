@@ -12,7 +12,6 @@ metadata:
       skills:
         - gws-drive
         - gws-docs
-category: "Documents & Office"
 ---
 
 # Create a Google Doc from a Template
@@ -30,9 +29,3 @@ Copy a Google Docs template, fill in content, and share with collaborators.
 ### Objective
 Launch the new feature by end of Q2.'`
 4. Share with team: `gws drive permissions create --params '{"fileId": "NEW_DOC_ID"}' --json '{"role": "writer", "type": "user", "emailAddress": "team@company.com"}'`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-create-doc-from-template** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

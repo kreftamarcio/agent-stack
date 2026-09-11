@@ -1,7 +1,6 @@
 ---
 name: ci-flaky-patrol
 description: Classify a bounded batch of stale PR CI failures and choose the safest response.
-category: "Coding, DevOps & Infra"
 ---
 
 # CI Failure Patrol
@@ -45,9 +44,3 @@ Write only `ci-flaky-decisions.json` with this exact top-level shape:
 Copy identity fields exactly from each candidate and return one decision per candidate. `action` must be `rerun`, `comment`, or `no_action`. Use `confidence: "high"` only when the evidence directly supports the action; use `confidence: "low"` with `no_action`. Keep each reason at most 200 characters. `flakyTest` is optional and only valid alongside `action: "rerun"` (see above); omit it entirely for infra reruns and for `comment`/`no_action`.
 
 Do not call tools except `read_file` and `write_file`. Do not write any other file.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ci-flaky-patrol** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

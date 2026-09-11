@@ -4,17 +4,17 @@ description: "Configure and optimize .geminiignore files for AI context window e
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2526
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/geminiignore-finops/SKILL.md"
+score: 14.21
+rank: 6019
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/geminiignore-finops/SKILL.md"
 license: "MIT"
 ---
 
 # geminiignore-finops
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/geminiignore-finops/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2526 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/geminiignore-finops/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6019 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Configure and optimize .geminiignore files for AI context window efficiency and 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/geminiignore-finops/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/geminiignore-finops/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **geminiignore-finops** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/geminiignore-finops/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/geminiignore-finops/SKILL.md)

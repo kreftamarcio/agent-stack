@@ -4,16 +4,16 @@ description: "Senior embedded software engineer specializing in firmware and dri
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2113
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/arm-cortex-expert/SKILL.md"
+score: 14.21
+rank: 5152
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/arm-cortex-expert/SKILL.md"
 ---
 
 # arm-cortex-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/arm-cortex-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2113 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/arm-cortex-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5152 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Senior embedded software engineer specializing in firmware and driver developmen
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/arm-cortex-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/arm-cortex-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **arm-cortex-expert** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/arm-cortex-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/arm-cortex-expert/SKILL.md)

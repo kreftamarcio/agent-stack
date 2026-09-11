@@ -4,17 +4,17 @@ description: "Apply a named StyleSeed motion to a component \u2014 either one of
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3030
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-motion/SKILL.md"
+score: 14.21
+rank: 7106
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-motion/SKILL.md"
 license: "MIT"
 ---
 
 # ui-motion
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-motion/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3030 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-motion/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7106 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Apply a named StyleSeed motion to a component — either one of the 5 personalit
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-motion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-motion/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-motion** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-motion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-motion/SKILL.md)

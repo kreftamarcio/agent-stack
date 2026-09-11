@@ -1,7 +1,6 @@
 ---
 name: react19-test-patterns
 description: 'Provides before/after patterns for migrating test files to React 19 compatibility, including act() imports, Simulate removal, and StrictMode call count changes.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React 19 Test Migration Patterns
@@ -100,9 +99,3 @@ expect(mockFn).toHaveBeenCalledTimes(1);
 // Render-phase calls (component body)  still double-invoked in React 19 StrictMode:
 expect(renderSpy).toHaveBeenCalledTimes(2);  // stays at 2 for render body calls
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react19-test-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

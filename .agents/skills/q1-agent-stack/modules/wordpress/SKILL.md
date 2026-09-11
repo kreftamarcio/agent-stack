@@ -4,16 +4,16 @@ description: "Complete WordPress development workflow covering theme development
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.88
-rank: 2007
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress/SKILL.md"
+score: 14.88
+rank: 4946
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress/SKILL.md"
 ---
 
 # wordpress
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wordpress/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2007 | **Score:** 54.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wordpress/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4946 | **Score:** 14.88/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Complete WordPress development workflow covering theme development, plugin creat
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wordpress/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wordpress** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wordpress/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress/SKILL.md)

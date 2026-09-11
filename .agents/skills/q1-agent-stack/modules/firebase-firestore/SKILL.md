@@ -5,7 +5,6 @@ description: >-
 compatibility: This skill is best used with the Firebase CLI, but does not require it. Firebase CLI can be accessed through `npx -y firebase-tools@latest`.
 metadata:
   category: Databases
-category: "Coding, DevOps & Infra"
 ---
 
 # Cloud Firestore Database and Operations
@@ -85,9 +84,3 @@ corresponding reference guides:
   [flutter_setup.md](references/enterprise/flutter_setup.md)
 
 - **Indexes**: Read [indexes.md](references/enterprise/indexes.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-firestore** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: aws-well-architected-review
 description: 'Perform an AWS Well-Architected Framework review of the current workload IaC and architecture, generating findings and GitHub issues for improvements.'
-category: "Coding, DevOps & Infra"
 ---
 
 # AWS Well-Architected Review
@@ -183,9 +182,3 @@ Label with "well-architected" and "epic".
 - ✅ GitHub issues created for team tracking
 - ✅ Architecture diagram generated for EPIC context
 - ✅ AWS documentation references included
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-well-architected-review** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

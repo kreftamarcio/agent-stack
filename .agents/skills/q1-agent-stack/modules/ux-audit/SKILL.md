@@ -4,17 +4,17 @@ description: "Audit screens for UX issues using Nielsen's heuristics and modern 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3052
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ux-audit/SKILL.md"
+score: 14.21
+rank: 7148
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ux-audit/SKILL.md"
 license: "MIT"
 ---
 
 # ux-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ux-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3052 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ux-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7148 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ux-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ux-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ux-audit** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ux-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ux-audit/SKILL.md)

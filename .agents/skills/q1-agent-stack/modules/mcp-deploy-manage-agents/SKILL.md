@@ -1,7 +1,6 @@
 ---
 name: mcp-deploy-manage-agents
 description: 'Skill converted from mcp-deploy-manage-agents.prompt.md'
-category: "AI Agents & LLM Engineering"
 ---
 
 ````prompt
@@ -340,9 +339,3 @@ Then provide:
 - Monitoring and reporting plan
 
 ````
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-deploy-manage-agents** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -12,7 +12,6 @@ metadata:
       skills:
         - gws-gmail
         - gws-docs
-category: "Documents & Office"
 ---
 
 # Save a Gmail Message to Google Docs
@@ -30,9 +29,3 @@ Save a Gmail message body into a Google Doc for archival or reference.
 Subject: Important Update
 
 [EMAIL BODY]'`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-save-email-to-doc** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

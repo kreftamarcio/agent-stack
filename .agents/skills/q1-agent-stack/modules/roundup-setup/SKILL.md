@@ -1,7 +1,6 @@
 ---
 name: roundup-setup
 description: 'Interactive onboarding that learns your communication style, audiences, and data sources to configure personalized status briefings. Paste in examples of updates you already write, answer a few questions, and roundup calibrates itself to your workflow.'
-category: "Data, ML & Research"
 ---
 
 # Roundup Setup
@@ -237,9 +236,3 @@ If they're starting from scratch with no prior pattern, help them think through 
 
 ### Config file already exists
 If `~/.config/roundup/config.md` already exists, ask before overwriting: "You already have a roundup config. Want to start fresh, or keep your current setup?" If they want to keep it, offer to open it for manual editing instead.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **roundup-setup** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: comment-code-generate-a-tutorial
 description: 'Transform this Python script into a polished, beginner-friendly project by refactoring the code, adding clear instructional comments, and generating a complete markdown tutorial.'
-category: "Coding, DevOps & Infra"
 ---
 
 Transform this Python script into a polished, beginner-friendly project by refactoring the code, adding clear instructional comments, and generating a complete markdown tutorial.
@@ -25,9 +24,3 @@ Transform this Python script into a polished, beginner-friendly project by refac
    - **Example Usage:** A code snippet showing how to use it  
    - **Sample Output:** (Optional) Include if the script returns visible results  
    - Use clear, readable Markdown formatting
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **comment-code-generate-a-tutorial** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

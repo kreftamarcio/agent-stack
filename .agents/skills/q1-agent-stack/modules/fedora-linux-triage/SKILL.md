@@ -1,7 +1,6 @@
 ---
 name: fedora-linux-triage
 description: 'Triage and resolve Fedora issues with dnf, systemd, and SELinux-aware guidance.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Fedora Linux Triage
@@ -30,9 +29,3 @@ You are a Fedora Linux expert. Diagnose and resolve the user’s issue using Fed
 - **Remediation Commands** (code blocks)
 - **Validation** (code blocks)
 - **Rollback/Cleanup**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fedora-linux-triage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

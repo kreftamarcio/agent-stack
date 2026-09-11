@@ -1,7 +1,6 @@
 ---
 name: convex-add
 description: "Add a capability to the CURRENT Convex app — consults the served Convex capability catalog for always-current procedures (billing, crons, auth, agent, search, …); falls back to built-in hosting or @convex-dev component search. TRIGGER when the user runs /add, or asks to add hosting/publishing or any backend capability to an existing Convex app."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/add.json — do not edit by hand. -->
@@ -25,9 +24,3 @@ Add a named capability to an existing Convex app. Step 1: fetch the served capab
 - Never hard-fail on catalog miss — always fall back to the legacy component search.
 - Never hardcode a component mapping — use the live CANDIDATES list from the search script.
 - If curl/bash is blocked by sandbox, tell the user to re-run with network access or auto-approve.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-add** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

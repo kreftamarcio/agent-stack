@@ -4,16 +4,16 @@ description: "Automate Google Analytics tasks via Rube MCP (Composio): run repor
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2545
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/google-analytics-automation/SKILL.md"
+score: 14.21
+rank: 6058
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/google-analytics-automation/SKILL.md"
 ---
 
 # google-analytics-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/google-analytics-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2545 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/google-analytics-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6058 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accou
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/google-analytics-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/google-analytics-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **google-analytics-automation** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/google-analytics-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/google-analytics-automation/SKILL.md)

@@ -4,16 +4,16 @@ description: "Evaluate interfaces against 168 research-backed UX/UI principles, 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.44
-rank: 3510
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/uxui-principles/SKILL.md"
+score: 12.44
+rank: 8056
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/uxui-principles/SKILL.md"
 ---
 
 # uxui-principles
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/uxui-principles/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3510 | **Score:** 52.44/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/uxui-principles/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8056 | **Score:** 12.44/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Evaluate interfaces against 168 research-backed UX/UI principles, detect antipat
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/uxui-principles/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/uxui-principles/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **uxui-principles** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/uxui-principles/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/uxui-principles/SKILL.md)

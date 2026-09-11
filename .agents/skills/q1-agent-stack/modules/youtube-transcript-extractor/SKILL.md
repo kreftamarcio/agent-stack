@@ -1,24 +1,8 @@
 ---
-name: "YouTube Transcript Extractor"
-description: "Extracts timestamped transcripts from YouTube videos for translation, summarization, and content creation."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: YouTube Transcript Extractor
+description: Extracts timestamped transcripts from YouTube videos for translation, summarization, and content creation.
 ---
 
-# YouTube Transcript Extractor
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # YouTube Transcript Extractor
 
 ## What You Get

@@ -4,16 +4,16 @@ description: "Build scalable data pipelines, modern data warehouses, and real-ti
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2384
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-engineer/SKILL.md"
+score: 14.21
+rank: 5704
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/data-engineer/SKILL.md"
 ---
 
 # data-engineer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/data-engineer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2384 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-engineering/skills/data-engineer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5704 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Build scalable data pipelines, modern data warehouses, and real-time streaming a
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (11676 bytes)
+- **Files in Skill Hierarchy:** 1 (11705 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/data-engineer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-engineer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **data-engineer** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-engineering/skills/data-engineer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/data-engineer/SKILL.md)

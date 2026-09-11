@@ -4,17 +4,17 @@ description: "A ship gate that runs before any production deploy: checks the sil
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2799
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pre-ship-gate/SKILL.md"
+score: 14.21
+rank: 6606
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pre-ship-gate/SKILL.md"
 license: "MIT"
 ---
 
 # pre-ship-gate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pre-ship-gate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2799 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/pre-ship-gate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6606 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ A ship gate that runs before any production deploy: checks the silent failure mo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/pre-ship-gate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pre-ship-gate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pre-ship-gate** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/pre-ship-gate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pre-ship-gate/SKILL.md)

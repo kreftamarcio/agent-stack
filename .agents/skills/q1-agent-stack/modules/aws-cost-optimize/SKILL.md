@@ -1,7 +1,6 @@
 ---
 name: aws-cost-optimize
 description: 'Analyze AWS resources used in the app (IaC files and/or resources in a target account/region) and optimize costs - creating GitHub issues for identified optimizations.'
-category: "Coding, DevOps & Infra"
 ---
 
 # AWS Cost Optimize
@@ -193,9 +192,3 @@ Wait for user confirmation before proceeding.
 - ✅ EPIC issue provides comprehensive coordination and tracking
 - ✅ All recommendations include specific AWS CLI or IaC commands
 - ✅ User confirmation obtained before creating issues
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-cost-optimize** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

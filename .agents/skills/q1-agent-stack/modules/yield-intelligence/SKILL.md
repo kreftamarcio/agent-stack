@@ -4,16 +4,16 @@ description: "Passive income portfolio analysis \u2014 activate when user asks a
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.69
-rank: 3239
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yield-intelligence/SKILL.md"
+score: 13.69
+rank: 7510
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yield-intelligence/SKILL.md"
 ---
 
 # yield-intelligence
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/yield-intelligence/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3239 | **Score:** 53.69/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/yield-intelligence/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7510 | **Score:** 13.69/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Passive income portfolio analysis — activate when user asks about dividend yie
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/yield-intelligence/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yield-intelligence/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **yield-intelligence** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/yield-intelligence/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yield-intelligence/SKILL.md)

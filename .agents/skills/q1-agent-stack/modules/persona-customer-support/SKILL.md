@@ -13,7 +13,6 @@ metadata:
         - gws-sheets
         - gws-chat
         - gws-calendar
-category: "AI Agents & LLM Engineering"
 ---
 
 # Customer Support Agent
@@ -37,9 +36,3 @@ Manage customer support — track tickets, respond, escalate issues.
 - Use `gws gmail +triage --labels` to see email categories at a glance.
 - Set up Gmail filters for auto-labeling support requests.
 - Use `--format table` for quick status dashboard views.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-customer-support** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

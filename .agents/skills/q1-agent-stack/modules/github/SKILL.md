@@ -4,16 +4,16 @@ description: "Use the `gh` CLI for issues, pull requests, Actions runs, and GitH
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.81
-rank: 3428
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/github/SKILL.md"
+score: 12.81
+rank: 7883
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/github/SKILL.md"
 ---
 
 # github
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/github/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3428 | **Score:** 52.81/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/github/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7883 | **Score:** 12.81/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Use the `gh` CLI for issues, pull requests, Actions runs, and GitHub API queries
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/github/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/github/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **github** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/github/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/github/SKILL.md)

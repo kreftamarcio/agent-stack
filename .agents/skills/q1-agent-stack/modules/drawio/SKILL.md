@@ -1,7 +1,6 @@
 ---
 name: drawio
 description: Generate draw.io diagrams as .drawio files and export to PNG/SVG/PDF with embedded XML
-category: "Coding, DevOps & Infra"
 ---
 
 # Draw.io Diagram Skill
@@ -95,9 +94,3 @@ drawio -x -f png -e -b 10 -o <output.png> <input.drawio>
 ```
 
 Flags: `-x` (export), `-f` (format), `-e` (embed diagram XML), `-b` (border), `-o` (output path).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **drawio** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

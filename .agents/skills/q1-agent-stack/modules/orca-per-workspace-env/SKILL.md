@@ -7,7 +7,6 @@ description: >-
   fix an `environmentRecipes` entry in `orca.yaml`, scaffold provider lifecycle
   scripts, or resolve an `orca vm recipe doctor` failure. Use `orca-cli` for
   ordinary worktree and workspace creation with no recipe involved.
-category: "Coding, DevOps & Infra"
 ---
 
 # Per-Workspace Environments
@@ -43,9 +42,3 @@ Prefer `--json`. Use the selected executable's `--help` for commands or flags th
 not cover. If a command reports that Orca is not running, start it with `ORCA open --json`
 and retry. If `skills get` is unknown, explain that updating Orca restores the guide; use
 `--help` for read-only discovery and do not guess unsupported commands.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **orca-per-workspace-env** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (stablyai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

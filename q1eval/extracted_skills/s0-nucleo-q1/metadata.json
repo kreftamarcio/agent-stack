@@ -1,9 +1,0 @@
-{
-  "name": "S0-nucleo-q1",
-  "slug": "s0-nucleo-q1",
-  "origin": "q1eval_skills",
-  "source_file": "S0-nucleo-q1.md",
-  "description": "**Quando usar:** sempre; instalada para uso automático. **Não usar** como substituta das Skills especializadas: ela roteia para elas.",
-  "size_bytes": 4761,
-  "tier": "eval"
-}

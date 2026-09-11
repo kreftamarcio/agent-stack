@@ -4,17 +4,17 @@ description: "Research LinkedIn professional profiles and public business-contac
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 57.17
-rank: 1725
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/people-data/SKILL.md"
+score: 17.17
+rank: 4415
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/people-data/SKILL.md"
 license: "MIT"
 ---
 
 # people-data
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/people-data/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1725 | **Score:** 57.17/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/people-data/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4415 | **Score:** 17.17/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Research LinkedIn professional profiles and public business-contact data, includ
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/people-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/people-data/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **people-data** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/people-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/people-data/SKILL.md)

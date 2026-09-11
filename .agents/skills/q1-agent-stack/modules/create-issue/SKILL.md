@@ -8,7 +8,6 @@ allowedTools:
   - write_file
   - glob
   - grep_search
-category: "Documents & Office"
 ---
 
 # Create Issue
@@ -80,9 +79,3 @@ Apply labels based on type:
 - Bug report → `type/bug`, `status/needs-triage`
 
 Report the issue URL back to the user.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-issue** (integration).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

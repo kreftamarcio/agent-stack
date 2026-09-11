@@ -5,7 +5,6 @@ description: Audit the repository's docs/ content against the current codebase,
   pages. Use when the user asks to review docs coverage, find outdated docs,
   compare docs with the current repo, or fix documentation drift across
   features, settings, tools, or integrations.
-category: "Coding, DevOps & Infra"
 ---
 
 # Docs Audit And Refresh
@@ -94,9 +93,3 @@ Before finishing:
 
 Produce a focused docs refresh that makes the current repository more accurate
 and complete. Summarize the audited surfaces and the concrete pages updated.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-audit-and-refresh** (security).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

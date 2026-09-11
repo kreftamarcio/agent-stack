@@ -4,16 +4,16 @@ description: "Check for .claude/apple-design-context.md before asking questions.
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.05
-rank: 1736
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-components-menus/SKILL.md"
+score: 17.05
+rank: 4439
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-components-menus/SKILL.md"
 ---
 
 # hig-components-menus
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hig-components-menus/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1736 | **Score:** 57.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hig-components-menus/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4439 | **Score:** 17.05/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Check for .claude/apple-design-context.md before asking questions. Use existing 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hig-components-menus/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-components-menus/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hig-components-menus** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hig-components-menus/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-components-menus/SKILL.md)

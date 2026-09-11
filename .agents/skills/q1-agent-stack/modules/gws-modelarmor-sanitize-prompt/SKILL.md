@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws modelarmor +sanitize-prompt --help"
-category: "Security & Compliance"
 ---
 
 # modelarmor +sanitize-prompt
@@ -48,9 +47,3 @@ echo 'prompt' | gws modelarmor +sanitize-prompt --template ...
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-modelarmor](../gws-modelarmor/SKILL.md) — All filter user-generated content for safety commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-modelarmor-sanitize-prompt** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

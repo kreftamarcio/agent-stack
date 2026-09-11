@@ -130,8 +130,21 @@ export class GitHubHarvester {
       const data = (await res.json()) as GitHubApiTreeResponse;
       const tree = data.tree ?? [];
 
+      // Extended discovery: SKILL.md, AGENTS.md, CLAUDE.md, GEMINI.md, .prompt.md
+      const SKILL_PATTERNS = [
+        /\/SKILL\.md$/i,
+        /^SKILL\.md$/i,
+        /\/AGENTS\.md$/i,
+        /^AGENTS\.md$/i,
+        /\/CLAUDE\.md$/i,
+        /^CLAUDE\.md$/i,
+        /\/GEMINI\.md$/i,
+        /^GEMINI\.md$/i,
+        /\.prompt\.md$/i,
+      ];
+
       const skillFiles = tree.filter(
-        (e) => e.type === 'blob' && (e.path.endsWith('/SKILL.md') || e.path === 'SKILL.md'),
+        (e) => e.type === 'blob' && SKILL_PATTERNS.some((p) => p.test(e.path)),
       );
 
       return skillFiles.map((s) => ({

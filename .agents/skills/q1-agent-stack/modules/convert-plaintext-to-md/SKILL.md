@@ -1,7 +1,6 @@
 ---
 name: convert-plaintext-to-md
 description: 'Convert a text-based document to markdown following instructions from prompt, or if a documented option is passed, follow the instructions for that option.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Convert Plaintext Documentation to Markdown
@@ -361,9 +360,3 @@ and options provided
 
 > [!IMPORTANT]
 > Do not change the data, unless the prompt instructions clearly and without a doubt specify to do so.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convert-plaintext-to-md** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

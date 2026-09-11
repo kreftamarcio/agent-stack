@@ -4,16 +4,16 @@ description: "Autonomous agents are AI systems that can independently decompose 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 56.09
-rank: 1803
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/autonomous-agents/SKILL.md"
+score: 16.09
+rank: 4562
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/autonomous-agents/SKILL.md"
 ---
 
 # autonomous-agents
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/autonomous-agents/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1803 | **Score:** 56.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/autonomous-agents/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4562 | **Score:** 16.09/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Autonomous agents are AI systems that can independently decompose goals, plan ac
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/autonomous-agents/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/autonomous-agents/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **autonomous-agents** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/autonomous-agents/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/autonomous-agents/SKILL.md)

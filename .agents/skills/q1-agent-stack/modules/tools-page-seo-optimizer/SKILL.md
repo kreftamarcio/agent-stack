@@ -31,9 +31,3 @@ Framework-agnostic SEO workflow for any site with multiple tool, product, or fea
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/tools-page-seo-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tools-page-seo-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tools-page-seo-optimizer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: csharp-tunit
 description: 'Get best practices for TUnit unit testing, including data-driven tests'
-category: "Coding, DevOps & Infra"
 ---
 
 # TUnit Best Practices
@@ -99,9 +98,3 @@ Your goal is to help me write effective unit tests with TUnit, covering both sta
 **Why TUnit over xUnit?**
 
 TUnit offers a modern, fast, and flexible testing experience with advanced features not present in xUnit, such as asynchronous assertions, more refined lifecycle hooks, and improved data-driven testing capabilities. TUnit's fluent assertions provide clearer and more expressive test validation, making it especially suitable for complex .NET projects.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-tunit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

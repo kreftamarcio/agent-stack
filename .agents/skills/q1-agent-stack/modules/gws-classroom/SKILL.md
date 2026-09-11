@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws classroom --help"
-category: "Security & Compliance"
 ---
 
 # classroom (v1)
@@ -74,9 +73,3 @@ gws schema classroom.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-classroom** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

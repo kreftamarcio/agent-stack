@@ -4,16 +4,16 @@ description: "Expert guide for pushing metadata, lineage, and query logs to Mont
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1452
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-push-ingestion/SKILL.md"
+score: 20.21
+rank: 3870
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-push-ingestion/SKILL.md"
 ---
 
 # monte-carlo-push-ingestion
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monte-carlo-push-ingestion/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1452 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monte-carlo-push-ingestion/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3870 | **Score:** 20.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert guide for pushing metadata, lineage, and query logs to Monte Carlo from a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monte-carlo-push-ingestion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-push-ingestion/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **monte-carlo-push-ingestion** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monte-carlo-push-ingestion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-push-ingestion/SKILL.md)

@@ -4,17 +4,17 @@ description: "Manage authorized VPS hosts and server-side agents through cautiou
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.46
-rank: 3293
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vps-server-management/SKILL.md"
+score: 13.46
+rank: 7599
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vps-server-management/SKILL.md"
 license: "MIT"
 ---
 
 # vps-server-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/vps-server-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3293 | **Score:** 53.46/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/vps-server-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7599 | **Score:** 13.46/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Manage authorized VPS hosts and server-side agents through cautious SSH and oper
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/vps-server-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vps-server-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **vps-server-management** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/vps-server-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vps-server-management/SKILL.md)

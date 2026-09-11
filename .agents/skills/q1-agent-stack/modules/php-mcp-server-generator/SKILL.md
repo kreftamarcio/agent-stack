@@ -1,7 +1,6 @@
 ---
 name: php-mcp-server-generator
 description: 'Generate a complete PHP Model Context Protocol server project with tools, resources, prompts, and tests using the official PHP SDK'
-category: "Coding, DevOps & Infra"
 ---
 
 # PHP MCP Server Generator
@@ -521,9 +520,3 @@ npx @modelcontextprotocol/inspector php server.php
 ```
 
 Now generate the complete project based on user requirements!
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **php-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

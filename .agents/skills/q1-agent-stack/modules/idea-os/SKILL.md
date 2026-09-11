@@ -4,17 +4,17 @@ description: "Five-phase pipeline (triage \u2192 clarify \u2192 research \u2192 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2580
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/idea-os/SKILL.md"
+score: 14.21
+rank: 6130
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/idea-os/SKILL.md"
 license: "MIT"
 ---
 
 # idea-os
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/idea-os/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2580 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/idea-os/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6130 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Five-phase pipeline (triage → clarify → research → PRD → plan) that turn
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/idea-os/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/idea-os/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **idea-os** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/idea-os/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/idea-os/SKILL.md)

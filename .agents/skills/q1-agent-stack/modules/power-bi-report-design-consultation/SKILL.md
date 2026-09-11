@@ -1,7 +1,6 @@
 ---
 name: power-bi-report-design-consultation
 description: 'Power BI report visualization design prompt for creating effective, user-friendly, and accessible reports with optimal chart selection and layout design.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Power BI Report Visualization Designer
@@ -350,9 +349,3 @@ To get visualization design recommendations, provide:
 - Specific design challenges or questions
 
 I'll provide comprehensive design recommendations including chart selection, layout design, interaction patterns, and implementation guidance tailored to your specific needs and context.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-bi-report-design-consultation** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

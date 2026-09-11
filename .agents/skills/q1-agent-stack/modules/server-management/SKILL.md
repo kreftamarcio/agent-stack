@@ -4,16 +4,16 @@ description: "Server management principles and decision-making. Process manageme
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.48
-rank: 3289
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/server-management/SKILL.md"
+score: 13.48
+rank: 7591
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/server-management/SKILL.md"
 ---
 
 # server-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/server-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3289 | **Score:** 53.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/server-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7591 | **Score:** 13.48/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Server management principles and decision-making. Process management, monitoring
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/server-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/server-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **server-management** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/server-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/server-management/SKILL.md)

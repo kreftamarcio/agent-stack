@@ -1,7 +1,6 @@
 ---
 name: java-mcp-server-generator
 description: 'Generate a complete Model Context Protocol server project in Java using the official MCP Java SDK with reactive streams and optional Spring Boot integration.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Java MCP Server Generator
@@ -755,9 +754,3 @@ MIT
 8. **Include error handling** with proper responses
 9. **Document public APIs** with Javadoc
 10. **Provide both sync and async** examples
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

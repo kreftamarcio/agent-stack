@@ -4,17 +4,17 @@ description: "Authorized digital forensics: memory dumps, disk timelines, PCAP i
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 55.22
-rank: 1914
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/digital-forensics/SKILL.md"
+score: 15.22
+rank: 4757
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/digital-forensics/SKILL.md"
 license: "MIT"
 ---
 
 # digital-forensics
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/digital-forensics/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1914 | **Score:** 55.22/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/digital-forensics/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4757 | **Score:** 15.22/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/digital-forensics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/digital-forensics/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **digital-forensics** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/digital-forensics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/digital-forensics/SKILL.md)

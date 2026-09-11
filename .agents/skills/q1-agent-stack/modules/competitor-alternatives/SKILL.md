@@ -4,16 +4,16 @@ description: "You are an expert in creating competitor comparison and alternativ
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.94
-rank: 1981
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/competitor-alternatives/SKILL.md"
+score: 14.94
+rank: 4893
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-startup-founder/skills/competitor-alternatives/SKILL.md"
 ---
 
 # competitor-alternatives
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/competitor-alternatives/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1981 | **Score:** 54.94/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-startup-founder/skills/competitor-alternatives/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4893 | **Score:** 14.94/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ You are an expert in creating competitor comparison and alternative pages. Your 
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (20129 bytes)
+- **Files in Skill Hierarchy:** 2 (20155 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/competitor-alternatives/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/competitor-alternatives/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **competitor-alternatives** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-startup-founder/skills/competitor-alternatives/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-startup-founder/skills/competitor-alternatives/SKILL.md)

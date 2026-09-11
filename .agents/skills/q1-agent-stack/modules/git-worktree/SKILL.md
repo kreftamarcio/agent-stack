@@ -1,24 +1,13 @@
 ---
 name: "git-worktree"
 description: "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification"
-category: "Documents, Automation & Office"
-score: 9.4
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/alexanderop/workouttracker"
+trust_score: 9.4
+benchmark_score: 97
+matched_queries: ["git"]
 ---
 
-# git-worktree
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # git-worktree
 
 ## Descrição

@@ -4,16 +4,16 @@ description: "Build financial models, backtest trading strategies, and analyze m
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 52.51
-rank: 3489
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/quant-analyst/SKILL.md"
+score: 12.51
+rank: 8008
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/quant-analyst/SKILL.md"
 ---
 
 # quant-analyst
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/quant-analyst/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3489 | **Score:** 52.51/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/quant-analyst/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8008 | **Score:** 12.51/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build financial models, backtest trading strategies, and analyze market data. Im
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/quant-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/quant-analyst/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **quant-analyst** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/quant-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/quant-analyst/SKILL.md)

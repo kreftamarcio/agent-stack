@@ -4,16 +4,16 @@ description: "Extract product data, prices, reviews, and seller information from
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1544
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-ecommerce/SKILL.md"
+score: 17.21
+rank: 4028
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/apify-ecommerce/SKILL.md"
 ---
 
 # apify-ecommerce
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/apify-ecommerce/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1544 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/apify-ecommerce/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4028 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Extract product data, prices, reviews, and seller information from any e-commerc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/apify-ecommerce/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-ecommerce/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apify-ecommerce** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/apify-ecommerce/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/apify-ecommerce/SKILL.md)

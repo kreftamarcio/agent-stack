@@ -3,7 +3,6 @@ name: popups
 description: When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions "exit intent," "popup conversions," "modal optimization," "lead capture popup," "email popup," "announcement banner," "overlay," "collect emails with a popup," "exit popup," "scroll trigger," "sticky bar," or "notification bar." Use this for any overlay or interrupt-style conversion element. For forms outside of popups, see cro. For general page conversion optimization, see cro.
 metadata:
   version: 2.0.0
-category: "Product, Growth & Communication"
 ---
 
 # Popup CRO
@@ -453,9 +452,3 @@ Ideas to A/B test with expected outcomes
 - **cro**: For the page context around popups
 - **emails**: For what happens after popup conversion
 - **ab-testing**: For testing popup variations
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Popups**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

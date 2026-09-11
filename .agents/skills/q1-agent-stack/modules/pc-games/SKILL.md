@@ -4,16 +4,16 @@ description: "PC and console game development principles. Engine selection, plat
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.97
-rank: 3392
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/pc-games/SKILL.md"
+score: 12.97
+rank: 7802
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/pc-games/SKILL.md"
 ---
 
 # pc-games
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/game-development/pc-games/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3392 | **Score:** 52.97/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/game-development/pc-games/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7802 | **Score:** 12.97/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ PC and console game development principles. Engine selection, platform features,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/game-development/pc-games/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/pc-games/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pc-games** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/game-development/pc-games/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/pc-games/SKILL.md)

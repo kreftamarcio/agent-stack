@@ -4,16 +4,16 @@ description: "Verify fix commits address audit findings without new bugs"
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.66
-rank: 3462
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fix-review/SKILL.md"
+score: 12.66
+rank: 7957
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fix-review/SKILL.md"
 ---
 
 # fix-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fix-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3462 | **Score:** 52.66/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fix-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7957 | **Score:** 12.66/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Verify fix commits address audit findings without new bugs
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fix-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fix-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fix-review** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fix-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fix-review/SKILL.md)

@@ -4,16 +4,16 @@ description: "Orchestrate review, tests, commits, branch pushes, and pull-reques
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2531
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/git-pr-workflows-git-workflow/SKILL.md"
+score: 14.21
+rank: 6028
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/git-pr-workflows-git-workflow/SKILL.md"
 ---
 
 # git-pr-workflows-git-workflow
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/git-pr-workflows-git-workflow/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2531 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/git-pr-workflows-git-workflow/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6028 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Orchestrate review, tests, commits, branch pushes, and pull-request creation wit
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/git-pr-workflows-git-workflow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/git-pr-workflows-git-workflow/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **git-pr-workflows-git-workflow** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/git-pr-workflows-git-workflow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/git-pr-workflows-git-workflow/SKILL.md)

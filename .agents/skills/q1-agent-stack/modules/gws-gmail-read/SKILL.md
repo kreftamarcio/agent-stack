@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +read --help"
-category: "Security & Compliance"
 ---
 
 # gmail +read
@@ -51,9 +50,3 @@ gws gmail +read --id 18f1a2b3c4d --format json | jq '.body'
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-gmail-read** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

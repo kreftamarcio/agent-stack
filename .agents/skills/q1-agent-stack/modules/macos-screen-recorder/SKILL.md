@@ -32,9 +32,3 @@ macOS screen recorder that captures the main display PLUS system audio via Scree
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/macos-screen-recorder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/macos-screen-recorder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **macos-screen-recorder** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

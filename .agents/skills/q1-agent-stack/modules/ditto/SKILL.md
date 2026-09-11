@@ -4,17 +4,17 @@ description: "Use when a user asks to mine or update a private, evidence-backed 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2429
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ditto/SKILL.md"
+score: 14.21
+rank: 5797
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ditto/SKILL.md"
 license: "MIT"
 ---
 
 # ditto
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ditto/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2429 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ditto/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5797 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Use when a user asks to mine or update a private, evidence-backed work profile f
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ditto/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ditto/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ditto** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ditto/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ditto/SKILL.md)

@@ -4,16 +4,16 @@ description: "PowerShell Windows patterns. Critical pitfalls, operator syntax, e
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.37
-rank: 3306
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/powershell-windows/SKILL.md"
+score: 13.37
+rank: 7624
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/powershell-windows/SKILL.md"
 ---
 
 # powershell-windows
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/powershell-windows/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3306 | **Score:** 53.37/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/powershell-windows/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7624 | **Score:** 13.37/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/powershell-windows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/powershell-windows/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **powershell-windows** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/powershell-windows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/powershell-windows/SKILL.md)

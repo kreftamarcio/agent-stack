@@ -4,16 +4,16 @@ description: "Guide for creating templates for the Obsidian Web Clipper. Use whe
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1506
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/obsidian-clipper-template-creator/SKILL.md"
+score: 18.21
+rank: 3954
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/obsidian-clipper-template-creator/SKILL.md"
 ---
 
 # obsidian-clipper-template-creator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/obsidian-clipper-template-creator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1506 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/obsidian-clipper-template-creator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3954 | **Score:** 18.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Guide for creating templates for the Obsidian Web Clipper. Use when you want to 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/obsidian-clipper-template-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/obsidian-clipper-template-creator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **obsidian-clipper-template-creator** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/obsidian-clipper-template-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/obsidian-clipper-template-creator/SKILL.md)

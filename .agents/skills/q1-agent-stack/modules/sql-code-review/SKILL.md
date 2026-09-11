@@ -1,7 +1,6 @@
 ---
 name: sql-code-review
 description: 'Universal SQL code review assistant that performs comprehensive security, maintainability, and code quality analysis across all SQL databases (MySQL, PostgreSQL, SQL Server, Oracle). Focuses on SQL injection prevention, access control, code standards, and anti-pattern detection. Complements SQL optimization prompt for complete development coverage.'
-category: "Evals, Testing & Quality"
 ---
 
 # SQL Code Review
@@ -300,9 +299,3 @@ WHERE order_date >= '2024-01-01'
 3. **[Code Quality]**: Improve naming conventions and documentation
 
 Focus on providing actionable, database-agnostic recommendations while highlighting platform-specific optimizations and best practices.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sql-code-review** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

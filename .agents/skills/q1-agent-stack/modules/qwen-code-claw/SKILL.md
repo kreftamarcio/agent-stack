@@ -2,7 +2,6 @@
 name: qwen-code-claw
 description: Use Qwen Code as a Code Agent for code understanding, project
   generation, features, bug fixes, refactoring, and various programming tasks
-category: "Coding, DevOps & Infra"
 ---
 
 # Qwen Code Claw

@@ -4,16 +4,16 @@ description: "Expert in building shareable generator tools that go viral - name 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3066
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/viral-generator-builder/SKILL.md"
+score: 14.21
+rank: 7175
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/viral-generator-builder/SKILL.md"
 ---
 
 # viral-generator-builder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/viral-generator-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3066 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/viral-generator-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7175 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert in building shareable generator tools that go viral - name generators, qu
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/viral-generator-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/viral-generator-builder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **viral-generator-builder** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/viral-generator-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/viral-generator-builder/SKILL.md)

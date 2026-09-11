@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +forward --help"
-category: "Security & Compliance"
 ---
 
 # gmail +forward
@@ -68,9 +67,3 @@ gws gmail +forward --message-id 18f1a2b3c4d --to dave@example.com --draft
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-gmail-forward** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

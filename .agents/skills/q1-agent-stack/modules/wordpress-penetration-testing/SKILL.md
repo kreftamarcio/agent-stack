@@ -4,16 +4,16 @@ description: "Assess WordPress installations for common vulnerabilities and Word
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.79
-rank: 1842
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-penetration-testing/SKILL.md"
+score: 15.79
+rank: 4619
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-penetration-testing/SKILL.md"
 ---
 
 # wordpress-penetration-testing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wordpress-penetration-testing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1842 | **Score:** 55.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wordpress-penetration-testing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4619 | **Score:** 15.79/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Assess WordPress installations for common vulnerabilities and WordPress 7.0 atta
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wordpress-penetration-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wordpress-penetration-testing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wordpress-penetration-testing** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wordpress-penetration-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wordpress-penetration-testing/SKILL.md)

@@ -4,16 +4,16 @@ description: "Compatibility alias for internal-comms: draft status updates, news
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.08
-rank: 3367
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/internal-comms-community/SKILL.md"
+score: 13.08
+rank: 7758
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/internal-comms-community/SKILL.md"
 ---
 
 # internal-comms-community
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/internal-comms-community/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3367 | **Score:** 53.08/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/internal-comms-community/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7758 | **Score:** 13.08/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Compatibility alias for internal-comms: draft status updates, newsletters and FA
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/internal-comms-community/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/internal-comms-community/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **internal-comms-community** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/internal-comms-community/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/internal-comms-community/SKILL.md)

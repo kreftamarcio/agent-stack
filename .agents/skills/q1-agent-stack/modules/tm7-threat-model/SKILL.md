@@ -1,7 +1,6 @@
 ---
 name: tm7-threat-model
 description: 'Creates valid Microsoft Threat Modeling Tool (.tm7) files compatible with the Microsoft Threat Modeling Tool v7.3+. Use this skill whenever asked to create, generate, or modify a .tm7 threat model file, or when performing STRIDE threat modeling that should output a .tm7 file that opens cleanly in the Microsoft Threat Modeling Tool.'
-category: "Security & Compliance"
 ---
 
 # Microsoft Threat Modeling Tool (.tm7) Generator
@@ -311,9 +310,3 @@ coordinates, data flows, and threats to the user's architecture, but **never** c
 serialization format or namespace structure, and only use stencil `TypeId` values that already
 appear in its bundled `KnowledgeBase`. After generating, mentally diff your output's skeleton
 against the example to confirm every namespace, wrapper element, and GUID reference matches.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tm7-threat-model** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

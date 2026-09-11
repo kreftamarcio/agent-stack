@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws events +subscribe --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # events +subscribe
@@ -59,9 +58,3 @@ gws events +subscribe ... --cleanup --output-dir ./events
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-events](../gws-events/SKILL.md) — All subscribe to google workspace events commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-events-subscribe** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

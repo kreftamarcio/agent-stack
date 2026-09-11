@@ -1,7 +1,6 @@
 ---
 name: build-evidence-map
 description: 'Build an auditable evidence map for a contested technical choice, research synthesis, proposal review, or consequential decision. Use when Copilot must preserve supporting, contradicting, qualifying, and missing evidence with exact source regions instead of collapsing disagreement into prose.'
-category: "Data, ML & Research"
 ---
 
 # Build Evidence Map
@@ -106,9 +105,3 @@ Report:
 Never describe a structurally valid map as proven true. Validation establishes
 traceability and graph integrity; source quality and inference quality still
 require human review.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **build-evidence-map** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo GitHub.
-- Consulta a padrões canônicos de implementação e boas práticas.

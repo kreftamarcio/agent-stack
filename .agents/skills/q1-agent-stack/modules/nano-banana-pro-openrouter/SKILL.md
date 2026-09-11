@@ -9,7 +9,6 @@ metadata:
     env:
       - OPENROUTER_API_KEY
   primaryEnv: OPENROUTER_API_KEY
-category: "AI Agents & LLM Engineering"
 ---
 
 
@@ -73,9 +72,3 @@ If the script exits non-zero, check stderr against these common blockers:
 | `AuthenticationError` / HTTP 401 | Key is invalid or has no credits. Verify at <https://openrouter.ai/settings/keys>. |
 
 For transient errors (HTTP 429, network timeouts), retry once after 30 seconds. Do not retry the same error more than twice — surface the issue to the user instead.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nano-banana-pro-openrouter** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

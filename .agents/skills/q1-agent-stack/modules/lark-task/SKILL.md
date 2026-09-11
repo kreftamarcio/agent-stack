@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli task --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # task (v2)
@@ -186,9 +185,3 @@ lark-cli task <resource> <method> [flags] # 调用 API
 | `agent.update_agent_profile` | `task:task:write` |
 | `agent.register_agent` | `task:task:write` |
 | `agent_task_step_info.append_task_steps` | `task:task:write` |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-task** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

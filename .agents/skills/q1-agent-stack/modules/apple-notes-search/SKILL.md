@@ -32,9 +32,3 @@ Semantic + keyword search and connection-discovery across the user's own Apple N
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/apple-notes-search/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apple-notes-search/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apple-notes-search** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

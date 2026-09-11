@@ -1,7 +1,6 @@
 ---
 name: power-platform-mcp-connector-suite
 description: 'Generate complete Power Platform custom connector with MCP integration for Copilot Studio - includes schema generation, troubleshooting, and validation'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Power Platform MCP Connector Suite
@@ -155,9 +154,3 @@ Authentication: oauth2
 Host Environment: Azure Function
 Target APIs: CRM REST API
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-platform-mcp-connector-suite** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

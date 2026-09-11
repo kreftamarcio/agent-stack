@@ -4,17 +4,17 @@ description: "Generates SmartUI visual regression test configurations for screen
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.5
-rank: 3282
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/smartui-skill/SKILL.md"
+score: 13.5
+rank: 7581
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/smartui-skill/SKILL.md"
 license: "MIT"
 ---
 
 # smartui-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/smartui-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3282 | **Score:** 53.5/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/smartui-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7581 | **Score:** 13.5/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Generates SmartUI visual regression test configurations for screenshot compariso
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/smartui-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/smartui-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **smartui-skill** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/smartui-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/smartui-skill/SKILL.md)

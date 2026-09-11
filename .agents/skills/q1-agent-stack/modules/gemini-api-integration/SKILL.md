@@ -4,16 +4,16 @@ description: "Use when integrating Google Gemini API into projects. Covers model
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2524
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gemini-api-integration/SKILL.md"
+score: 14.21
+rank: 6015
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gemini-api-integration/SKILL.md"
 ---
 
 # gemini-api-integration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/gemini-api-integration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2524 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/gemini-api-integration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6015 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when integrating Google Gemini API into projects. Covers model selection, mu
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/gemini-api-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gemini-api-integration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gemini-api-integration** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/gemini-api-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gemini-api-integration/SKILL.md)

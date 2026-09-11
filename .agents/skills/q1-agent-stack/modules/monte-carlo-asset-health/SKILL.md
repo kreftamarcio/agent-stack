@@ -4,17 +4,17 @@ description: "Check the health of a data table/asset using Monte Carlo. Activate
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2702
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-asset-health/SKILL.md"
+score: 14.21
+rank: 6393
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-asset-health/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # monte-carlo-asset-health
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monte-carlo-asset-health/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2702 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monte-carlo-asset-health/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6393 | **Score:** 14.21/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Check the health of a data table/asset using Monte Carlo. Activates on "how is t
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monte-carlo-asset-health/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-asset-health/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **monte-carlo-asset-health** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monte-carlo-asset-health/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-asset-health/SKILL.md)

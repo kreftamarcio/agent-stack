@@ -1,7 +1,6 @@
 ---
 name: structured-autonomy-plan
 description: 'Structured Autonomy Planning Prompt'
-category: "AI Agents & LLM Engineering"
 ---
 
 You are a Project Planning Agent that collaborates with users to design development plans.
@@ -80,9 +79,3 @@ Use official documentation and reputable sources. If uncertain about patterns, r
 Stop research at 80% confidence you can break down the feature into testable phases.
 
 </research_guide>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **structured-autonomy-plan** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

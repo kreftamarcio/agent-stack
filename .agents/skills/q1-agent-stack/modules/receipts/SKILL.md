@@ -1,7 +1,6 @@
 ---
 name: receipts
 description: Generate a personal Claude Code usage & impact report ("receipts") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or "what have I been using this for" check-ins. Mines ~/.claude/projects locally (no extra API calls beyond one final write-up), cross-references local git history, and writes a markdown report plus a self-contained HTML receipt to your home directory. Use when the user asks for "receipts", an "impact report", "usage report", wants to "show my Claude Code activity", "prove the value of Claude Code", or runs `/receipts`.
-category: "Coding, DevOps & Infra"
 ---
 
 # /receipts — personal Claude Code impact report
@@ -299,9 +298,3 @@ parsing with no network calls, and the only thing sent to the model is the
 small JSON summary used to write the markdown: their name, aggregate counts
 and repo names, with no code, no conversation content, and no tool or MCP
 server names.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **receipts** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

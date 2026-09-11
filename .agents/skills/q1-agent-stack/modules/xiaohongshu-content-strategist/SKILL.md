@@ -4,16 +4,16 @@ description: "Create viral Xiaohongshu (\u5c0f\u7ea2\u4e66) content with platfor
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.1
-rank: 3128
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xiaohongshu-content-strategist/SKILL.md"
+score: 14.1
+rank: 7302
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist/SKILL.md"
 ---
 
 # xiaohongshu-content-strategist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/xiaohongshu-content-strategist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3128 | **Score:** 54.1/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7302 | **Score:** 14.1/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Create viral Xiaohongshu (小红书) content with platform-native strategy, save
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/xiaohongshu-content-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xiaohongshu-content-strategist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **xiaohongshu-content-strategist** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist/SKILL.md)

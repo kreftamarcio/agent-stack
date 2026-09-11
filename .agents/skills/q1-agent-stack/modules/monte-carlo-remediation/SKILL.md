@@ -4,17 +4,17 @@ description: "Investigate and remediate data quality alerts using Monte Carlo MC
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2705
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-remediation/SKILL.md"
+score: 14.21
+rank: 6399
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-remediation/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # monte-carlo-remediation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monte-carlo-remediation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2705 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monte-carlo-remediation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6399 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monte-carlo-remediation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-remediation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **monte-carlo-remediation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monte-carlo-remediation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-remediation/SKILL.md)

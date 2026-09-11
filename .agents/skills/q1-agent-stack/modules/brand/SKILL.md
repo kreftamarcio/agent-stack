@@ -5,7 +5,6 @@ argument-hint: "[update|review|create] [args]"
 metadata:
   author: claudekit
   version: "1.0.0"
-category: "Security & Compliance"
 ---
 
 # Brand

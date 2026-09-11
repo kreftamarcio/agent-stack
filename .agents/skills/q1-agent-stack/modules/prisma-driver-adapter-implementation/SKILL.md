@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: prisma
   version: "7.9.1"
-category: "Data, ML & Research"
 ---
 
 # Prisma SQL Driver Adapter Implementation

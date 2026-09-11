@@ -4,16 +4,16 @@ description: "You are a dependency security expert specializing in vulnerability
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.33
-rank: 3532
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dependency-management-deps-audit/SKILL.md"
+score: 12.33
+rank: 8101
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-security-developer/skills/dependency-management-deps-audit/SKILL.md"
 ---
 
 # dependency-management-deps-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/dependency-management-deps-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3532 | **Score:** 52.33/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-security-developer/skills/dependency-management-deps-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8101 | **Score:** 12.33/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ You are a dependency security expert specializing in vulnerability scanning, lic
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (26436 bytes)
+- **Files in Skill Hierarchy:** 2 (26462 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/dependency-management-deps-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dependency-management-deps-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dependency-management-deps-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-security-developer/skills/dependency-management-deps-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-security-developer/skills/dependency-management-deps-audit/SKILL.md)

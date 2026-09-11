@@ -4,16 +4,16 @@ description: "Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.12
-rank: 3355
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/x402-express-wrapper/SKILL.md"
+score: 13.12
+rank: 7735
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/x402-express-wrapper/SKILL.md"
 ---
 
 # x402-express-wrapper
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/x402-express-wrapper/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3355 | **Score:** 53.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/x402-express-wrapper/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7735 | **Score:** 13.12/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/x402-express-wrapper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/x402-express-wrapper/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **x402-express-wrapper** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/x402-express-wrapper/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/x402-express-wrapper/SKILL.md)

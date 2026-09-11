@@ -1,24 +1,18 @@
 ---
-name: "stitch::upload-to-stitch"
-description: ">-"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: stitch::upload-to-stitch
+description: >-
+  Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project.
+  ALWAYS use this skill when you need to upload visual assets, HTML pages, or design docs
+  to Stitch, particularly when direct MCP tool calls fail or truncate due to
+  base64 token limits.
+allowed-tools:
+  - "stitch*:*"
+  - "Bash"
+  - "Read"
+  - "Write"
+  - "web_fetch"
 ---
 
-# stitch::upload-to-stitch
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Upload-to-Stitch
 
 Upload local assets (images, mockups, HTML, and markdown files) to a Stitch project using the

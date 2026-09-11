@@ -1,8 +1,7 @@
 ---
 name: derive-client
 description: Reverse-engineer a website's internal API by recording browser traffic into a HAR file, then generate a standalone client or CLI that calls the endpoints directly, with no browser needed after the first recording. Use when asked to "derive a client", "build a CLI for <site>", "reverse engineer this site's API", "record network requests", "turn this site into an API", or when the same site will be automated repeatedly and direct HTTP calls would beat driving the browser every time.
-allowed-tools: "Bash(agent-browser:*), Bash(npx agent-browser:*)"
-category: "Coding, DevOps & Infra"
+allowed-tools: Bash(agent-browser:*), Bash(npx agent-browser:*)
 ---
 
 # Derive an API client from a recorded session
@@ -85,9 +84,3 @@ Call every generated function against the live API and compare the response shap
 - Internal APIs are unversioned and change without notice — keep the HAR so the client can be re-derived.
 - Respect the site's terms of service and rate limits; add delays for bulk fetching.
 - HAR files contain live session credentials (cookies, tokens, POST bodies). Treat them like secrets: keep them out of version control and delete them when done.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **derive-client** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Vercel).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Use Taisly Agent Kit to prepare and publish approved short-form vi
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.04
-rank: 3377
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/taisly-social-media-posting/SKILL.md"
+score: 13.04
+rank: 7771
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/taisly-social-media-posting/SKILL.md"
 license: "MIT"
 ---
 
 # taisly-social-media-posting
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/taisly-social-media-posting/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3377 | **Score:** 53.04/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/taisly-social-media-posting/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7771 | **Score:** 13.04/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Use Taisly Agent Kit to prepare and publish approved short-form video posts acro
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/taisly-social-media-posting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/taisly-social-media-posting/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **taisly-social-media-posting** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/taisly-social-media-posting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/taisly-social-media-posting/SKILL.md)

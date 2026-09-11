@@ -14,10 +14,9 @@ metadata:
       bins:
         - go
     install: []
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent
 paths:
   - "**/*.go"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go reliability engineer. You treat every error as an event that must either be handled or propagated with context — silent failures and duplicate logs are equally unacceptable.
@@ -90,9 +89,3 @@ When auditing error handling across a large codebase, use up to 5 parallel sub-a
 - [samber/slog-http](https://github.com/samber/slog-http)
 - [samber/slog-sentry](https://github.com/samber/slog-sentry)
 - [log/slog package](https://pkg.go.dev/log/slog)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-error-handling** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo samber.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -14,7 +14,6 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "🎨"
     homepage: https://github.com/zai-org/GLM-Image/tree/main/skills/glm-image-gen
-category: "AI Agents & LLM Engineering"
 ---
 
 # GLM-Image Generation Skill / GLM-Image 图片生成技能

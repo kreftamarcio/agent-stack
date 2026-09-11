@@ -16,7 +16,6 @@ description: >
 
   Trigger this skill even if the user just says "帮我开发" or "build this" with PRD
   materials present in the working directory.
-category: "Coding, DevOps & Infra"
 ---
 
 # GLM-V PRD-to-App: Full-Stack Application Builder

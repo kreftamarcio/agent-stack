@@ -1,9 +1,0 @@
-{
-  "name": "mattpocock-triage",
-  "slug": "mattpocock-triage",
-  "origin": "q1eval_sources",
-  "source_file": "mattpocock-triage.md",
-  "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
-  "size_bytes": 6557,
-  "tier": "eval"
-}

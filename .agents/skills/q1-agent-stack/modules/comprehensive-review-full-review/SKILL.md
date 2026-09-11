@@ -4,16 +4,16 @@ description: "Use when working with comprehensive review full review"
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2340
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/comprehensive-review-full-review/SKILL.md"
+score: 14.21
+rank: 5609
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/comprehensive-review-full-review/SKILL.md"
 ---
 
 # comprehensive-review-full-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/comprehensive-review-full-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2340 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/comprehensive-review-full-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5609 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when working with comprehensive review full review
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/comprehensive-review-full-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/comprehensive-review-full-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **comprehensive-review-full-review** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/comprehensive-review-full-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/comprehensive-review-full-review/SKILL.md)

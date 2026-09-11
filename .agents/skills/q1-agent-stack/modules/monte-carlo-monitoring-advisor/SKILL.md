@@ -4,17 +4,17 @@ description: "Analyze data coverage, create monitors for warehouse tables and AI
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2703
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-monitoring-advisor/SKILL.md"
+score: 14.21
+rank: 6395
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-monitoring-advisor/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # monte-carlo-monitoring-advisor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monte-carlo-monitoring-advisor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2703 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monte-carlo-monitoring-advisor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6395 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Analyze data coverage, create monitors for warehouse tables and AI agents. Cover
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monte-carlo-monitoring-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-monitoring-advisor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **monte-carlo-monitoring-advisor** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monte-carlo-monitoring-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-monitoring-advisor/SKILL.md)

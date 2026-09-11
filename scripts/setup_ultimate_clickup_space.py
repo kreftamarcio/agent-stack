@@ -9,7 +9,9 @@ import json
 import time
 import os
 
-TOKEN = os.environ.get("CLICKUP_API_KEY", os.environ.get("CLICKUP_API_TOKEN", "pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM"))
+TOKEN = os.environ.get("CLICKUP_API_KEY") or os.environ.get("CLICKUP_API_TOKEN") or ""
+if not TOKEN:
+    raise RuntimeError("CLICKUP_API_KEY ou CLICKUP_API_TOKEN é obrigatório no ambiente")
 TEAM_ID = "90182843468"
 SPACE_ID = "1101030000000328"
 DOC_ID = "2kzn1z2c-3278"

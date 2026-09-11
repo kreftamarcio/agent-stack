@@ -4,16 +4,16 @@ description: "Extensive icon library and AI-driven icon generation skill for pre
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.9
-rank: 3408
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/iconsax-library/SKILL.md"
+score: 12.9
+rank: 7840
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md"
 ---
 
 # iconsax-library
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/iconsax-library/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3408 | **Score:** 52.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7840 | **Score:** 12.9/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Extensive icon library and AI-driven icon generation skill for premium UI/UX des
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/iconsax-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/iconsax-library/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **iconsax-library** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iconsax-library/SKILL.md)

@@ -4,16 +4,16 @@ description: "Git-aware undo by logical work unit (track, phase, or task)"
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2343
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conductor-revert/SKILL.md"
+score: 14.21
+rank: 5615
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conductor-revert/SKILL.md"
 ---
 
 # conductor-revert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/conductor-revert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2343 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/conductor-revert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5615 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Git-aware undo by logical work unit (track, phase, or task)
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/conductor-revert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conductor-revert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **conductor-revert** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/conductor-revert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conductor-revert/SKILL.md)

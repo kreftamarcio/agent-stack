@@ -1,7 +1,6 @@
 ---
 name: csharp-mstest
 description: 'Get best practices for MSTest 3.x/4.x unit testing, including modern assertion APIs and data-driven tests'
-category: "Coding, DevOps & Infra"
 ---
 
 # MSTest Best Practices (MSTest 3.x/4.x)
@@ -477,9 +476,3 @@ public TestContext TestContext { get; set; }
 - Use Moq or NSubstitute for mocking dependencies
 - Use interfaces to facilitate mocking
 - Mock dependencies to isolate units under test
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-mstest** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

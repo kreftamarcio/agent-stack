@@ -4,17 +4,17 @@ description: "Screen a person or organisation for adverse media coverage, PEP st
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.7
-rank: 3236
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/screen-adverse-media/SKILL.md"
+score: 13.7
+rank: 7504
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/screen-adverse-media/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # screen-adverse-media
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/screen-adverse-media/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3236 | **Score:** 53.7/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/screen-adverse-media/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7504 | **Score:** 13.7/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Screen a person or organisation for adverse media coverage, PEP status, and sanc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/screen-adverse-media/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/screen-adverse-media/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **screen-adverse-media** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/screen-adverse-media/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/screen-adverse-media/SKILL.md)

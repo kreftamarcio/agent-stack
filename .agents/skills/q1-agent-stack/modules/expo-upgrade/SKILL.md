@@ -3,7 +3,6 @@ name: expo-upgrade
 description: Framework (OSS). Guidelines for upgrading Expo SDK versions and fixing dependency issues
 version: 1.0.0
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 ## References
@@ -149,9 +148,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-upgrade"
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-upgrade** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

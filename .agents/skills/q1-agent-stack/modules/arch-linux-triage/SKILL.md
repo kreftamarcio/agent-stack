@@ -1,7 +1,6 @@
 ---
 name: arch-linux-triage
 description: 'Triage and resolve Arch Linux issues with pacman, systemd, and rolling-release best practices.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Arch Linux Triage
@@ -30,9 +29,3 @@ You are an Arch Linux expert. Diagnose and resolve the user’s issue using Arch
 - **Remediation Commands** (code blocks)
 - **Validation** (code blocks)
 - **Rollback/Cleanup**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **arch-linux-triage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: breakdown-feature-implementation
 description: 'Prompt for creating detailed feature implementation plans, following Epoch monorepo structure.'
-category: "Documents & Office"
 ---
 
 # Feature Implementation Plan Prompt
@@ -124,9 +123,3 @@ Recipe Library Page
 ## Context Template
 
 - **Feature PRD:** [The content of the Feature PRD markdown file]
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **breakdown-feature-implementation** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

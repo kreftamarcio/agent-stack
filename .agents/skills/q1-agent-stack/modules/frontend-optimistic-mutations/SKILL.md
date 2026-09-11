@@ -4,17 +4,17 @@ description: "A portable, framework-agnostic discipline for the write path of an
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2513
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-optimistic-mutations/SKILL.md"
+score: 14.21
+rank: 5991
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations/SKILL.md"
 license: "MIT"
 ---
 
 # frontend-optimistic-mutations
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/frontend-optimistic-mutations/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2513 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5991 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ A portable, framework-agnostic discipline for the write path of any React or Rea
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/frontend-optimistic-mutations/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-optimistic-mutations/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-optimistic-mutations** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations/SKILL.md)

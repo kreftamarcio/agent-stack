@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli vc --help;lark-cli minutes --help;lark-cli note --help"
-category: "Security & Compliance"
 ---
 
 # lark-meeting
@@ -149,9 +148,3 @@ lark-cli vc +meeting-events --as <source_identity> --meeting-id <meeting_id> --p
 1. 用户目标符合“快速行动”的进入条件时，直接执行对应 CLI；不要预读场景手册、命令参考、`--help` 或 schema。
 2. 不符合快速行动条件，或缺少关键标识、需要消歧、涉及写操作时，读取与目标匹配的一个主场景手册；主场景明确转交到下游场景时，只继续读取被引用的场景或章节，并按其中流程执行 CLI。
 3. 仅当缺少具体参数、返回字段、特殊约束或异常处理方式时：有参考手册的命令读取对应文件；没有参考手册的命令运行表中列出的精确 `lark-cli ... --help`。场景或 reference 已给出精确命令时，不再调用 `--help`；仅在参数缺失、命令不识别或文档与运行结果冲突时调用。
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-meeting** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (larksuite).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Automated visual tuning: a vision or video model rates rendered va
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2643
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lookdev-auto/SKILL.md"
+score: 14.21
+rank: 6273
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lookdev-auto/SKILL.md"
 license: "MIT"
 ---
 
 # lookdev-auto
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/lookdev-auto/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2643 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/lookdev-auto/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6273 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Automated visual tuning: a vision or video model rates rendered variants in a lo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/lookdev-auto/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lookdev-auto/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lookdev-auto** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/lookdev-auto/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lookdev-auto/SKILL.md)

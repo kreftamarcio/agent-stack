@@ -4,7 +4,6 @@ description: EAS service (paid). Helps understand and write EAS workflow YAML fi
 allowed-tools: "Read,Write,Bash(node:*),Bash(npx *eas-cli@*)"
 version: 1.0.0
 license: MIT License
-category: "Coding, DevOps & Infra"
 ---
 
 # EAS Workflows Skill

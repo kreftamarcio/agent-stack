@@ -1,7 +1,6 @@
 ---
 name: aws-cdk-python-setup
 description: Setup and initialization guide for developing AWS CDK (Cloud Development Kit) applications in Python. This skill enables users to configure environment prerequisites, create new CDK projects, manage dependencies, and deploy to AWS.
-category: "Coding, DevOps & Infra"
 ---
 # AWS CDK Python Setup Instructions
 
@@ -110,9 +109,3 @@ If issues occur, check:
 - Default region is set properly.
 - Node.js and Python versions meet minimum requirements.
 - Run `cdk doctor` to diagnose environment issues.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-cdk-python-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

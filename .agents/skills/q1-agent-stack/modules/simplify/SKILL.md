@@ -9,7 +9,6 @@ allowedTools:
   - write_file
   - edit
   - glob
-category: "Coding, DevOps & Infra"
 ---
 
 # Simplify Recent Changes
@@ -122,9 +121,3 @@ Prefer targeted verification over whole-repo commands unless the project only ex
 If the user supplied extra instructions after `/simplify`, treat them as additional review focus and prioritize them alongside the default dimensions.
 
 The raw user invocation appears below when present. Use it to extract any extra focus such as performance, duplication, rendering, API clarity, testability, or naming consistency.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **simplify** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

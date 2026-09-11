@@ -14,9 +14,8 @@ description: >
   endpoint variant) through the local RunComfy CLI. Triggers on
   "image to video", "image-to-video", "i2v", "animate image", "make
   this move", or any explicit ask to turn a still into video.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # Image-to-Video — Pro Pack on RunComfy

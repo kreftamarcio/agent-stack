@@ -2,7 +2,6 @@
 name: winmd-api-search
 description: 'Find and explore Windows desktop APIs. Use when building features that need platform capabilities — camera, file access, notifications, UI controls, AI/ML, sensors, networking, etc. Discovers the right API for a task and retrieves full type details (methods, properties, events, enumeration values).'
 license: Complete terms in LICENSE.txt
-category: "Coding, DevOps & Infra"
 ---
 
 # WinMD API Search

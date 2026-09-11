@@ -5,7 +5,6 @@ license: MIT
 metadata:
   author: Smit Patel (https://linkedin.com/in/smitkpatel)
   source: https://github.com/beingsmit/technical-product-gtm
-category: "Product, Growth & Communication"
 ---
 
 # Partnership Architecture

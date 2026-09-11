@@ -1,24 +1,13 @@
 ---
 name: "vibeguard"
-description: "AI-assisted development of anti-hallucination specifications. Check out the seven-layer defense architecture, quantitative indicators, execution templates and practical cases. Used for code review, task startup inspection, and weekly review"
-category: "Documents, Automation & Office"
-score: 7.5
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+description: "AI-assisted development of anti-hallucination specifications. Check out the seven-layer defense architecture, quantitative indicators, execution templates and practical cases. Used for code review, task startup inspection, and weekly review."
+source: "context7-catalog"
+project: "/majiayu000/vibeguard"
+trust_score: 7.5
+benchmark_score: 97
+matched_queries: ["anti-hallucination"]
 ---
 
-# vibeguard
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # vibeguard
 
 ## Descrição

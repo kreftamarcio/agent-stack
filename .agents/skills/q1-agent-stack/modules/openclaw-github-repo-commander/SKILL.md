@@ -4,16 +4,16 @@ description: "7-stage super workflow for GitHub repo audit, cleanup, PR review, 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.8
-rank: 1751
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/openclaw-github-repo-commander/SKILL.md"
+score: 16.8
+rank: 4471
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander/SKILL.md"
 ---
 
 # openclaw-github-repo-commander
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/openclaw-github-repo-commander/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1751 | **Score:** 56.8/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4471 | **Score:** 16.8/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/opencla
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/openclaw-github-repo-commander/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/openclaw-github-repo-commander/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **openclaw-github-repo-commander** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander/SKILL.md)

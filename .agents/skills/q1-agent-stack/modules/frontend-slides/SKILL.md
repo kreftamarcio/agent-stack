@@ -4,16 +4,16 @@ description: "Create stunning, animation-rich HTML presentations from scratch or
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1601
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-slides/SKILL.md"
+score: 17.21
+rank: 4144
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-slides/SKILL.md"
 ---
 
 # frontend-slides
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/frontend-slides/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1601 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/frontend-slides/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4144 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Create stunning, animation-rich HTML presentations from scratch or by converting
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/frontend-slides/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-slides/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-slides** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/frontend-slides/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-slides/SKILL.md)

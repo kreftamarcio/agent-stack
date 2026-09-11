@@ -4,16 +4,16 @@ description: "Debugging specialist for errors, test failures, and unexpected\nbe
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.31
-rank: 3535
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugger/SKILL.md"
+score: 12.31
+rank: 8105
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugger/SKILL.md"
 ---
 
 # debugger
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/debugger/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3535 | **Score:** 52.31/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/debugger/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8105 | **Score:** 12.31/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ behavior. Use proactively when encountering any issues.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/debugger/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debugger/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **debugger** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/debugger/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debugger/SKILL.md)

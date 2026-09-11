@@ -14,7 +14,6 @@ description: |
   named-character / non-photo avatars (use higgsfield-generate with prompt).
 argument-hint: "[name] [photo paths...]"
 allowed-tools: Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Higgsfield Soul Character
@@ -82,9 +81,3 @@ higgsfield soul-id get <id>               # one by id
 
 - `references/photo-guide.md` — what photos work best
 - `references/troubleshooting.md` — common training failures
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-soul-id** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

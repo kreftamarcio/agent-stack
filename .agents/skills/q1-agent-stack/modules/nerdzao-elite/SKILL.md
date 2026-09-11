@@ -4,16 +4,16 @@ description: "Senior Elite Software Engineer (15+) and Senior Product Designer. 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.34
-rank: 3529
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nerdzao-elite/SKILL.md"
+score: 12.34
+rank: 8093
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nerdzao-elite/SKILL.md"
 ---
 
 # nerdzao-elite
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/nerdzao-elite/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3529 | **Score:** 52.34/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/nerdzao-elite/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8093 | **Score:** 12.34/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Senior Elite Software Engineer (15+) and Senior Product Designer. Full workflow 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/nerdzao-elite/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nerdzao-elite/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nerdzao-elite** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/nerdzao-elite/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/nerdzao-elite/SKILL.md)

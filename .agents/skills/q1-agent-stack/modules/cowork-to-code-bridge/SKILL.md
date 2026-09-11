@@ -32,9 +32,3 @@ Use an already-installed, independently verified cowork-to-code bridge to run na
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/cowork-to-code-bridge/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cowork-to-code-bridge/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cowork-to-code-bridge** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

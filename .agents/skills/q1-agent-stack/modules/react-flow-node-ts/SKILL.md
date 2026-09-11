@@ -1,70 +1,33 @@
 ---
-name: react-flow-node-ts
-description: Create React Flow node components with TypeScript types, handles, and Zustand integration. Use when building custom nodes for React Flow canvas, creating visual workflow editors, or implementing node-based UI components.
-license: MIT
-metadata:
-  author: Microsoft
-  version: "1.0.0"
+name: "react-flow-node-ts"
+description: "Create React Flow node components following established patterns with proper TypeScript types and store integration."
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 12.48
+rank: 8039
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/react-flow-node-ts/SKILL.md"
 ---
 
-# React Flow Node
+# react-flow-node-ts
 
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/react-flow-node-ts/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8039 | **Score:** 12.48/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
 Create React Flow node components following established patterns with proper TypeScript types and store integration.
 
-## Quick Start
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (2265 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Copy templates from [assets/](assets/) and replace placeholders:
-- `{{NodeName}}` → PascalCase component name (e.g., `VideoNode`)
-- `{{nodeType}}` → kebab-case type identifier (e.g., `video-node`)
-- `{{NodeData}}` → Data interface name (e.g., `VideoNodeData`)
-
-## Templates
-
-- [assets/template.tsx](assets/template.tsx) - Node component
-- [assets/types.template.ts](assets/types.template.ts) - TypeScript definitions
-
-## Node Component Pattern
-
-```tsx
-export const MyNode = memo(function MyNode({
-  id,
-  data,
-  selected,
-  width,
-  height,
-}: MyNodeProps) {
-  const updateNode = useAppStore((state) => state.updateNode);
-  const canvasMode = useAppStore((state) => state.canvasMode);
-  
-  return (
-    <>
-      <NodeResizer isVisible={selected && canvasMode === 'editing'} />
-      <div className="node-container">
-        <Handle type="target" position={Position.Top} />
-        {/* Node content */}
-        <Handle type="source" position={Position.Bottom} />
-      </div>
-    </>
-  );
-});
-```
-
-## Type Definition Pattern
-
-```typescript
-export interface MyNodeData extends Record<string, unknown> {
-  title: string;
-  description?: string;
-}
-
-export type MyNode = Node<MyNodeData, 'my-node'>;
-```
-
-## Integration Steps
-
-1. Add type to `src/frontend/src/types/index.ts`
-2. Create component in `src/frontend/src/components/nodes/`
-3. Export from `src/frontend/src/components/nodes/index.ts`
-4. Add defaults in `src/frontend/src/store/app-store.ts`
-5. Register in canvas `nodeTypes`
-6. Add to AddBlockMenu and ConnectMenu
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/react-flow-node-ts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/react-flow-node-ts/SKILL.md)

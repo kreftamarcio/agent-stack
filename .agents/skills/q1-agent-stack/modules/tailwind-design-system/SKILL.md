@@ -4,16 +4,16 @@ description: "Build production-ready design systems with Tailwind CSS, including
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.05
-rank: 3591
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tailwind-design-system/SKILL.md"
+score: 12.05
+rank: 8236
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tailwind-design-system/SKILL.md"
 ---
 
 # tailwind-design-system
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tailwind-design-system/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3591 | **Score:** 52.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tailwind-design-system/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8236 | **Score:** 12.05/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build production-ready design systems with Tailwind CSS, including design tokens
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tailwind-design-system/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tailwind-design-system/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tailwind-design-system** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tailwind-design-system/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tailwind-design-system/SKILL.md)

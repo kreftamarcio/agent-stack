@@ -1,9 +1,0 @@
-{
-  "name": "C3-calibracao-gemini-3-8-flash",
-  "slug": "c3-calibracao-gemini-3-8-flash",
-  "origin": "q1eval_skills",
-  "source_file": "C3-calibracao-gemini-3-8-flash.md",
-  "description": "**Quando usar:** você selecionou **Gemini (3.8 Flash)** no seletor do Brain. Invoque por /slash e declare o modelo — a Skill não detecta qua",
-  "size_bytes": 4691,
-  "tier": "eval"
-}

@@ -1,7 +1,6 @@
 ---
 name: doublecheck
 description: 'Three-layer verification pipeline for AI output. Extracts verifiable claims, finds supporting or contradicting sources via web search, runs adversarial review for hallucination patterns, and produces a structured verification report with source links for human review.'
-category: "Evals, Testing & Quality"
 ---
 
 # Doublecheck
@@ -276,9 +275,3 @@ For legal content, give extra scrutiny to: case citations, statutory references,
 - Verify CVE numbers, vulnerability descriptions, and affected versions
 - Check that API specifications and configuration instructions match current documentation
 - Watch for version-specific information that may be outdated
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **doublecheck** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

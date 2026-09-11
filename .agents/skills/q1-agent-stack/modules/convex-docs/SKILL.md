@@ -1,7 +1,6 @@
 ---
 name: convex-docs
 description: "Pull version-current Convex docs for the version this project uses — pin the installed version, fetch page-as-markdown or check node_modules types, freshness hierarchy — instead of writing a possibly-stale API from memory."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-docs.json — do not edit by hand. -->
@@ -30,9 +29,3 @@ convex-expert carries baked, plugin-versioned knowledge — excellent for stable
 - Prefer markdown over HTML doc pages — far fewer tokens for the same content.
 - Supply the fresh FACT; hand idiomatic code back to convex-expert. This is a freshness layer, not a replacement for the baked knowledge.
 - A version-mismatch build error is a currentness question, not a spelling guess — re-pin and re-fetch.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-docs** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

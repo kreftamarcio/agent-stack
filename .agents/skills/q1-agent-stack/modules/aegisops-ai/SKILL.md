@@ -4,16 +4,16 @@ description: "Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Fl
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2055
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aegisops-ai/SKILL.md"
+score: 14.21
+rank: 5027
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/aegisops-ai/SKILL.md"
 ---
 
 # aegisops-ai
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/aegisops-ai/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2055 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/aegisops-ai/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5027 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit L
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/aegisops-ai/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aegisops-ai/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aegisops-ai** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/aegisops-ai/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/aegisops-ai/SKILL.md)

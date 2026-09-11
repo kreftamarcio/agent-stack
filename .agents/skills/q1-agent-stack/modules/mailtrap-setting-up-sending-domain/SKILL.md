@@ -4,16 +4,16 @@ description: "Add or verify a Mailtrap sending domain, troubleshoot DNS propagat
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2654
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mailtrap-setting-up-sending-domain/SKILL.md"
+score: 14.21
+rank: 6295
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain/SKILL.md"
 ---
 
 # mailtrap-setting-up-sending-domain
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mailtrap-setting-up-sending-domain/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2654 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6295 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish S
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mailtrap-setting-up-sending-domain/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mailtrap-setting-up-sending-domain/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mailtrap-setting-up-sending-domain** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain/SKILL.md)

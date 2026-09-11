@@ -1,7 +1,6 @@
 ---
 name: env-and-assets-bootstrap
 description: Rigor Setup skill for README-first deep learning repo reproduction. Use when the task is specifically to prepare a conservative conda-first environment, checkpoint and dataset path assumptions, cache location hints, and setup notes before any run on a README-documented repository. Do not use for repo scanning, full orchestration, paper interpretation, final run reporting, or generic environment setup that is not tied to a specific reproduction target.
-category: "Data, ML & Research"
 ---
 
 # env-and-assets-bootstrap
@@ -53,9 +52,3 @@ planning conservative while leaving environment-specific judgment to the model.
 
 Use `references/env-policy.md`, `references/assets-policy.md`, `scripts/bootstrap_env.py`, `scripts/plan_setup.py`, and `scripts/prepare_assets.py`.
 Use `scripts/bootstrap_env.sh` only as a POSIX wrapper around the Python bootstrapper when a shell entrypoint is more convenient.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **env-and-assets-bootstrap** (mlops).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo lllllllama.
-- Consulta a padrões canônicos de implementação e boas práticas.

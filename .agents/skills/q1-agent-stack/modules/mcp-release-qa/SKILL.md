@@ -1,7 +1,6 @@
 ---
 name: mcp-release-qa
 description: 'Verify an MCP server before release by exercising a real protocol session, comparing runtime capabilities with source and documentation, testing failure paths, and recording reproducible evidence. Use when shipping or reviewing an MCP server, tool, resource, prompt, catalog, or install path.'
-category: "Coding, DevOps & Infra"
 ---
 
 # MCP Release QA
@@ -197,9 +196,3 @@ Use `FAIL` for a server that cannot start, complete a valid session, keep the
 transport parseable, or safely reject invalid input. Use `PASS WITH CAVEATS`
 only for bounded documentation or metadata drift that does not misrepresent a
 dangerous capability. Otherwise use `PASS`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-release-qa** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

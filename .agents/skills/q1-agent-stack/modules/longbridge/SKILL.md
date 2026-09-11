@@ -32,9 +32,3 @@ license: "MIT"
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/longbridge/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/longbridge/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **longbridge** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

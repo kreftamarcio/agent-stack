@@ -4,16 +4,16 @@ description: "Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Wor
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.02
-rank: 3149
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-manufacturing-advisor/SKILL.md"
+score: 14.02
+rank: 7347
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-manufacturing-advisor/SKILL.md"
 ---
 
 # odoo-manufacturing-advisor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-manufacturing-advisor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3149 | **Score:** 54.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-manufacturing-advisor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7347 | **Score:** 14.02/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, rou
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-manufacturing-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-manufacturing-advisor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-manufacturing-advisor** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-manufacturing-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-manufacturing-advisor/SKILL.md)

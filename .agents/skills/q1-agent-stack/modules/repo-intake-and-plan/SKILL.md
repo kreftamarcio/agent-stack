@@ -1,7 +1,6 @@
 ---
 name: repo-intake-and-plan
 description: Rigor Intake helper for README-first deep learning repo reproduction. Use when the task is specifically to scan a repository, read the README and common project files, extract documented commands, classify inference, evaluation, and training candidates, and return the smallest trustworthy reproduction plan to the main orchestrator. Do not use for environment setup, asset download, command execution, final reporting, paper lookup, or end-to-end orchestration.
-category: "AI Agents & LLM Engineering"
 ---
 
 # repo-intake-and-plan
@@ -49,9 +48,3 @@ Use this as the Rigor Intake helper. The installed slug remains
 ## Notes
 
 Use `references/repo-scan-rules.md` and helper scripts under `scripts/`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **repo-intake-and-plan** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo lllllllama.
-- Consulta a padrões canônicos de implementação e boas práticas.

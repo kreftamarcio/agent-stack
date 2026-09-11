@@ -4,17 +4,17 @@ description: "\u65c5\u884c/\u884c\u7a0b\u89c4\u5212\u9700\u6c42\u65f6\u4f7f\u752
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3017
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/travel-planner/SKILL.md"
+score: 14.21
+rank: 7080
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/travel-planner/SKILL.md"
 license: "MIT"
 ---
 
 # travel-planner
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/travel-planner/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3017 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/travel-planner/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7080 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ license: "MIT"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/travel-planner/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/travel-planner/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **travel-planner** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/travel-planner/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/travel-planner/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: kotlin-mcp-server-generator
 description: 'Generate a complete Kotlin MCP server project with proper structure, dependencies, and implementation using the official io.modelcontextprotocol:kotlin-sdk library.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Kotlin MCP Server Project Generator
@@ -448,9 +447,3 @@ kotlin {
     }
 }
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kotlin-mcp-server-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

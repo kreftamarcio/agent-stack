@@ -4,9 +4,9 @@ description: "Generate and edit images using Gemini's Nano Banana Pro model (gem
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1629
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/image-generator/SKILL.md"
+score: 17.21
+rank: 4207
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/image-generator/SKILL.md"
 license: "MIT"
 allowed_tools: "Read, Write, Bash, WebFetch"
 ---
@@ -14,8 +14,8 @@ allowed_tools: "Read, Write, Bash, WebFetch"
 # image-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/image-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1629 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/image-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4207 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-imag
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/image-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/image-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **image-generator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/image-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/image-generator/SKILL.md)

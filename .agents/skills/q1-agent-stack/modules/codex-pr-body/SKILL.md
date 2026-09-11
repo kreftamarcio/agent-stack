@@ -1,7 +1,6 @@
 ---
 name: codex-pr-body
 description: Update the title and body of one or more pull requests.
-category: "Coding, DevOps & Infra"
 ---
 
 ## Determining the PR(s)
@@ -60,9 +59,3 @@ o  fdd0cd1de9  Today at 20:09  origin/main
 - `@` indicates the current commit is `cb032b31cf`
 - it is a development branch containing a single commit branched off of `origin/main`
 - it is associated with GitHub pull request #11412
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codex-pr-body** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo OpenAI.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -1,7 +1,6 @@
 ---
 name: typespec-api-operations
 description: 'Add GET, POST, PATCH, and DELETE operations to a TypeSpec API plugin with proper routing, parameters, and adaptive cards'
-category: "Coding, DevOps & Infra"
 ---
 
 # Add TypeSpec API Operations
@@ -417,9 +416,3 @@ After adding operations, test with these prompts:
 
 ### Issue: Model property not appearing in response
 **Solution**: Check if property needs `@visibility(Lifecycle.Read)` or remove it if it should be writable
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typespec-api-operations** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

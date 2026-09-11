@@ -4,16 +4,16 @@ description: "One sentence - what this skill does and when to invoke it"
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2801
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/price-psychology-strategist/SKILL.md"
+score: 14.21
+rank: 6610
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/price-psychology-strategist/SKILL.md"
 ---
 
 # price-psychology-strategist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/price-psychology-strategist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2801 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/price-psychology-strategist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6610 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ One sentence - what this skill does and when to invoke it
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/price-psychology-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/price-psychology-strategist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **price-psychology-strategist** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/price-psychology-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/price-psychology-strategist/SKILL.md)

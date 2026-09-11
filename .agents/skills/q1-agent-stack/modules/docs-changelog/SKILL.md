@@ -3,7 +3,6 @@ name: docs-changelog
 description: >-
   Generates and formats changelog files for a new release based on provided
   version and raw changelog data.
-category: "Coding, DevOps & Infra"
 ---
 
 # Procedure: Updating Changelog for New Releases
@@ -167,9 +166,3 @@ instructions for the other section.
   `npm install` first to ensure all formatting dependencies are available.
   Then, run `npm run format` to ensure consistency.
 - Delete any temporary files created during the process.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-changelog** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

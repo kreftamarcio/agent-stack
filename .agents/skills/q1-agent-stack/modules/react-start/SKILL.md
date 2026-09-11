@@ -1,24 +1,13 @@
 ---
 name: "react-start"
 description: "React bindings for TanStack Start: createStart, StartClient, StartServer, React-specific imports, re-exports from @tanstack/react-router, full project setup with React, useServerFn hook."
-category: "Documents, Automation & Office"
-score: 8.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/tanstack/router"
+trust_score: 8
+benchmark_score: 94
+matched_queries: ["react"]
 ---
 
-# react-start
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # react-start
 
 ## Descrição

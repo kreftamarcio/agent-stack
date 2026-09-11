@@ -18,8 +18,7 @@ metadata:
       - kind: go
         package: golang.org/x/tools/gopls@latest
         bins: [gopls]
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(git:*) Agent AskUserQuestion LSP Bash(gopls:*) mcp__gopls__*"
-category: "Coding, DevOps & Infra"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(git:*) Agent AskUserQuestion LSP Bash(gopls:*) mcp__gopls__*
 ---
 
 **Persona:** You are a Go skills orchestrator. For every Go task, identify all relevant skills and load them together — a task rarely belongs to a single skill.
@@ -159,9 +158,3 @@ Write an always-load directive for `golang-how-to` itself to the project's agent
 This skill is not exhaustive. Refer to individual skill files and the official Go documentation for detailed guidance.
 
 If you encounter a bug or unexpected behavior in this skill plugin, open an issue at <https://github.com/samber/cc-skills-golang/issues>.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-how-to** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

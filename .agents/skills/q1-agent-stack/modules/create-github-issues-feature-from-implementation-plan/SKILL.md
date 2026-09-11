@@ -1,7 +1,6 @@
 ---
 name: create-github-issues-feature-from-implementation-plan
 description: 'Create GitHub Issues from implementation plan phases using feature_request.yml or chore_request.yml templates.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create GitHub Issue from Implementation Plan
@@ -27,9 +26,3 @@ Create GitHub Issues for the implementation plan at `${file}`.
 - Title: Phase name from implementation plan
 - Description: Phase details, requirements, and context
 - Labels: Appropriate for issue type (feature/chore)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-github-issues-feature-from-implementation-plan** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

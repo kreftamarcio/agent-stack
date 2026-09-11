@@ -4,16 +4,16 @@ description: "Draft and review audience-specific content using supplied brand ex
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 61.21
-rank: 1417
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/content-creator/SKILL.md"
+score: 21.21
+rank: 3814
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-marketing-growth/skills/content-creator/SKILL.md"
 ---
 
 # content-creator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/content-creator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1417 | **Score:** 61.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-marketing-growth/skills/content-creator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3814 | **Score:** 21.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Draft and review audience-specific content using supplied brand examples, local 
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 7 (55304 bytes)
+- **Files in Skill Hierarchy:** 7 (55336 bytes)
 - **Embedded Scripts:** 2
 - **Embedded References:** 3
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/content-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/content-creator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **content-creator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-marketing-growth/skills/content-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-marketing-growth/skills/content-creator/SKILL.md)

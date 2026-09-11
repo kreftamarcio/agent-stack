@@ -4,16 +4,16 @@ description: "Optimize end-to-end application performance with profiling, observ
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2108
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/application-performance-performance-optimization/SKILL.md"
+score: 14.21
+rank: 5141
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/application-performance-performance-optimization/SKILL.md"
 ---
 
 # application-performance-performance-optimization
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/application-performance-performance-optimization/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2108 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/application-performance-performance-optimization/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5141 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Optimize end-to-end application performance with profiling, observability, and b
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/application-performance-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/application-performance-performance-optimization/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **application-performance-performance-optimization** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/application-performance-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/application-performance-performance-optimization/SKILL.md)

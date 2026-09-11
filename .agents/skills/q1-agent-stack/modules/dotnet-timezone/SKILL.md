@@ -1,7 +1,6 @@
 ---
 name: dotnet-timezone
 description: '.NET timezone handling guidance for C# applications. Use when working with TimeZoneInfo, DateTimeOffset, NodaTime, UTC conversion, daylight saving time, scheduling across timezones, cross-platform Windows/IANA timezone IDs, or when a .NET user needs the timezone for a city, address, region, or country and copy-paste-ready C# code.'
-category: "Design, Frontend & Creative"
 ---
 
 # .NET Timezone
@@ -108,9 +107,3 @@ Keep responses concise and code-first.
 
 - `references/timezone-index.md`: common Windows and IANA timezone mappings
 - `references/code-patterns.md`: ready-to-use .NET timezone patterns
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dotnet-timezone** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Design frictionless signup experiences for developers including Gi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2419
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-signup-flow/SKILL.md"
+score: 14.21
+rank: 5778
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-signup-flow/SKILL.md"
 license: "MIT"
 ---
 
 # developer-signup-flow
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/developer-signup-flow/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2419 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/developer-signup-flow/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5778 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Design frictionless signup experiences for developers including GitHub OAuth, AP
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/developer-signup-flow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-signup-flow/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **developer-signup-flow** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/developer-signup-flow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-signup-flow/SKILL.md)

@@ -4,17 +4,17 @@ description: "Visual philosophy and art-direction for frontend. Use when creatin
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.83
-rank: 3426
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-philosophy/SKILL.md"
+score: 12.83
+rank: 7878
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-philosophy/SKILL.md"
 license: "MIT"
 ---
 
 # design-philosophy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-philosophy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3426 | **Score:** 52.83/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-philosophy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7878 | **Score:** 12.83/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Visual philosophy and art-direction for frontend. Use when creating high-concept
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-philosophy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-philosophy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **design-philosophy** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-philosophy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-philosophy/SKILL.md)

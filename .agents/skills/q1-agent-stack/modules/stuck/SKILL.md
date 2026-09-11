@@ -5,7 +5,6 @@ argument-hint: '[PID or symptom]'
 allowedTools:
   - run_shell_command
   - read_file
-category: "Coding, DevOps & Infra"
 ---
 
 # /stuck — diagnose frozen/slow Qwen Code sessions
@@ -123,9 +122,3 @@ Present a structured diagnostic report directly to the user with these sections:
 
 - Don't kill or signal any processes — this is diagnostic only.
 - If the user gave an argument (e.g., a specific PID or symptom), focus there first.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stuck** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

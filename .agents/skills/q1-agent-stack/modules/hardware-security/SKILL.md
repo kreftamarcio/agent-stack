@@ -4,17 +4,17 @@ description: "Authorized hardware and embedded interface security research: UART
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.55
-rank: 1872
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hardware-security/SKILL.md"
+score: 15.55
+rank: 4682
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hardware-security/SKILL.md"
 license: "MIT"
 ---
 
 # hardware-security
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hardware-security/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1872 | **Score:** 55.55/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hardware-security/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4682 | **Score:** 15.55/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized hardware and embedded interface security research: UART/JTAG discover
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hardware-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hardware-security/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hardware-security** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hardware-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hardware-security/SKILL.md)

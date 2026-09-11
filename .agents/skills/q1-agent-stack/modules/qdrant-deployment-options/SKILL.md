@@ -1,7 +1,6 @@
 ---
 name: qdrant-deployment-options
 description: "Guides Qdrant deployment selection. Use when someone asks 'how to deploy Qdrant', 'Docker vs Cloud', 'local mode', 'embedded Qdrant', 'Qdrant EDGE', 'which deployment option', 'self-hosted vs cloud', or 'need lowest latency deployment'. Also use when choosing between deployment types for a new project."
-category: "Coding, DevOps & Infra"
 ---
 
 # Which Qdrant Deployment Do I Need?
@@ -52,9 +51,3 @@ Use when: network round-trip to a server is unacceptable. Edge devices, in-proce
 - Self-host without monitoring and backup strategy (you will lose data or miss outages)
 - Choose EDGE when you need distributed search (single-node only)
 - Pick Hybrid Cloud unless you have data residency requirements (unnecessary Kubernetes complexity when Qdrant Cloud works)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-deployment-options** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

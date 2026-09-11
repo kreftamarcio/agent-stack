@@ -4,16 +4,16 @@ description: "Create and manage datasets on Hugging Face Hub. Supports initializ
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 56.87
-rank: 1748
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-datasets/SKILL.md"
+score: 16.87
+rank: 4465
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-datasets/SKILL.md"
 ---
 
 # hugging-face-datasets
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-datasets/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1748 | **Score:** 56.87/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-datasets/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4465 | **Score:** 16.87/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Create and manage datasets on Hugging Face Hub. Supports initializing repos, def
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-datasets/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-datasets/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-datasets** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-datasets/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-datasets/SKILL.md)

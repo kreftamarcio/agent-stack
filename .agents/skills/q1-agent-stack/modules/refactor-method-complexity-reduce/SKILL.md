@@ -1,7 +1,6 @@
 ---
 name: refactor-method-complexity-reduce
 description: 'Refactor given method `${input:methodName}` to reduce its cognitive complexity to `${input:complexityThreshold}` or below, by extracting helper methods.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Refactor Method to Reduce Cognitive Complexity
@@ -97,9 +96,3 @@ The refactored method should:
 - [ ] Cognitive complexity is at or below the target threshold of `${input:complexityThreshold}`
 - [ ] All original functionality is preserved
 - [ ] Code follows project conventions and standards
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **refactor-method-complexity-reduce** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

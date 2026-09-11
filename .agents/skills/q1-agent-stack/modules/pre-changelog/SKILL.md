@@ -1,7 +1,6 @@
 ---
 name: pre-changelog
 description: Use before merging a kimi-code release PR to preview the user-facing CLI changelog in Chinese. Reads the changelog that changesets pre-generated in the release PR, then reuses sync-changelog's strip / classify / translate logic to render a Chinese preview. Writes no files.
-category: "Coding, DevOps & Infra"
 ---
 
 # Pre-Changelog
@@ -71,9 +70,3 @@ The preview is pasted into chat tools (for example Lark), where relative docs li
 - Read-only. Never write `CHANGELOG.md`, docs files, or commit anything.
 - Classification, ordering, and translation follow `sync-changelog` exactly — do not reword or reclassify beyond what it specifies.
 - If the release PR has no CLI changelog diff, report it and stop.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pre-changelog** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

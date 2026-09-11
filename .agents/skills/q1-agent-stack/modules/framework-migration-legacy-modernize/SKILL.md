@@ -4,16 +4,16 @@ description: "Orchestrate a comprehensive legacy system modernization using the 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2499
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/framework-migration-legacy-modernize/SKILL.md"
+score: 14.21
+rank: 5956
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize/SKILL.md"
 ---
 
 # framework-migration-legacy-modernize
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/framework-migration-legacy-modernize/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2499 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5956 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Orchestrate a comprehensive legacy system modernization using the strangler fig 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/framework-migration-legacy-modernize/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/framework-migration-legacy-modernize/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **framework-migration-legacy-modernize** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize/SKILL.md)

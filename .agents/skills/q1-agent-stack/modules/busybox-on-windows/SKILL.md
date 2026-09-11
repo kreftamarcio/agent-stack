@@ -4,16 +4,16 @@ description: "How to use a Win32 build of BusyBox to run many of the standard UN
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.9
-rank: 3406
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/busybox-on-windows/SKILL.md"
+score: 12.9
+rank: 7834
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/busybox-on-windows/SKILL.md"
 ---
 
 # busybox-on-windows
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/busybox-on-windows/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3406 | **Score:** 52.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/busybox-on-windows/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7834 | **Score:** 12.9/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ How to use a Win32 build of BusyBox to run many of the standard UNIX command lin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/busybox-on-windows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/busybox-on-windows/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **busybox-on-windows** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/busybox-on-windows/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/busybox-on-windows/SKILL.md)

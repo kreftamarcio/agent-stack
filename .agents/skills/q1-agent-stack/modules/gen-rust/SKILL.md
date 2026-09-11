@@ -1,7 +1,6 @@
 ---
 name: gen-rust
 description: Sync Rust implementation with Python changes (exclude UI/login) by reviewing recent changes, mapping modules, porting logic, and updating tests.
-category: "Coding, DevOps & Infra"
 ---
 
 # gen-rust
@@ -91,9 +90,3 @@ Common mappings:
 - [ ] Targeted tests run
 - [ ] Full Rust test suite passed
 - [ ] Rust E2E passed with `KIMI_E2E_WIRE_CMD`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gen-rust** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

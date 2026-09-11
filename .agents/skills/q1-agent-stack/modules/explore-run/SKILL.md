@@ -1,7 +1,6 @@
 ---
 name: explore-run
 description: Rigor Improve / Rigor Explore run leaf skill for bounded exploratory evidence in deep learning research repositories. Use when the researcher explicitly authorizes exploratory runs such as small-subset validation, short-cycle guess-and-check, batch sweeps, idle-GPU search, or quick transfer-learning trials, with fair-comparison caveats and no-overclaim summaries in `explore_outputs/`. Do not use for end-to-end exploration orchestration on top of `current_research`, trusted baseline execution, conservative training verification, default routing, verified SOTA claims, or implicit experimentation.
-category: "AI Agents & LLM Engineering"
 ---
 
 # explore-run
@@ -60,9 +59,3 @@ candidate run planning while preserving model judgment about the active repo.
 ## Notes
 
 Use `references/execution-policy.md`, `../ai-research-reproduction/references/explore-variant-spec.md`, `../ai-research-reproduction/references/deep-learning-experiment-principles.md`, `scripts/plan_variants.py`, and `scripts/write_outputs.py`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **explore-run** (mlops).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo lllllllama.
-- Consulta a padrões canônicos de implementação e boas práticas.

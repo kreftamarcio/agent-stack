@@ -4,16 +4,16 @@ description: "Create and optimize popups, modals, overlays, slide-ins, and banne
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2788
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/popup-cro/SKILL.md"
+score: 14.21
+rank: 6581
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/popup-cro/SKILL.md"
 ---
 
 # popup-cro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/popup-cro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2788 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/popup-cro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6581 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Create and optimize popups, modals, overlays, slide-ins, and banners to increase
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/popup-cro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/popup-cro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **popup-cro** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/popup-cro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/popup-cro/SKILL.md)

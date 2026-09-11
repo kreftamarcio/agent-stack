@@ -4,16 +4,16 @@ description: "This skill enables makepad-skills to self-improve continuously dur
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2467
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/evolution/SKILL.md"
+score: 14.21
+rank: 5881
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/evolution/SKILL.md"
 ---
 
 # evolution
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/evolution/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2467 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/evolution/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5881 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ This skill enables makepad-skills to self-improve continuously during developmen
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/evolution/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/evolution/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **evolution** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/evolution/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/evolution/SKILL.md)

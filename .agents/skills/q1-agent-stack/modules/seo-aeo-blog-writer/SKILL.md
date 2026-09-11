@@ -4,16 +4,16 @@ description: "Writes long-form blog posts with TL;DR block, definition sentence,
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2900
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-blog-writer/SKILL.md"
+score: 14.21
+rank: 6830
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-blog-writer/SKILL.md"
 ---
 
 # seo-aeo-blog-writer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-aeo-blog-writer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2900 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-aeo-blog-writer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6830 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Writes long-form blog posts with TL;DR block, definition sentence, comparison ta
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-aeo-blog-writer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-blog-writer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-aeo-blog-writer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-aeo-blog-writer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-blog-writer/SKILL.md)

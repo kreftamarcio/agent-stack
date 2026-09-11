@@ -1,9 +1,0 @@
-{
-  "name": "superpowers-systematic-debugging",
-  "slug": "superpowers-systematic-debugging",
-  "origin": "q1eval_sources",
-  "source_file": "superpowers-systematic-debugging.md",
-  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
-  "size_bytes": 9465,
-  "tier": "eval"
-}

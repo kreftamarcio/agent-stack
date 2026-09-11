@@ -4,17 +4,17 @@ description: "Core component library and design system patterns. Use when buildi
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.08
-rank: 3134
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-showcase-core-components/SKILL.md"
+score: 14.08
+rank: 7315
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-showcase-core-components/SKILL.md"
 license: "MIT"
 ---
 
 # code-showcase-core-components
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/code-showcase-core-components/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3134 | **Score:** 54.08/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/code-showcase-core-components/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7315 | **Score:** 14.08/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Core component library and design system patterns. Use when building UI, using d
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/code-showcase-core-components/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/code-showcase-core-components/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **code-showcase-core-components** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/code-showcase-core-components/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/code-showcase-core-components/SKILL.md)

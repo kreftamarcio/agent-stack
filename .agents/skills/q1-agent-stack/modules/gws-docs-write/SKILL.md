@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws docs +write --help"
-category: "Security & Compliance"
 ---
 
 # docs +write
@@ -49,9 +48,3 @@ gws docs +write --document DOC_ID --text 'Hello, world!'
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-docs](../gws-docs/SKILL.md) — All read and write google docs commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-docs-write** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

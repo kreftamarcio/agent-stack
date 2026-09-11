@@ -1,7 +1,6 @@
 ---
 name: memory-merger
 description: 'Merges mature lessons from a domain memory file into its instruction file. Syntax: `/memory-merger >domain [scope]` where scope is `global` (default), `user`, `workspace`, or `ws`.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Memory Merger
@@ -107,9 +106,3 @@ Agent:
 6. Updates clojure.instructions.md
 7. Cleans clojure-memory.instructions.md
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **memory-merger** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

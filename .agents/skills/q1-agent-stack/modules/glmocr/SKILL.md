@@ -15,7 +15,6 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "📄"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/glmocr
-category: "Design, Frontend & Creative"
 ---
 
 # GLM-OCR Text Extraction Skill

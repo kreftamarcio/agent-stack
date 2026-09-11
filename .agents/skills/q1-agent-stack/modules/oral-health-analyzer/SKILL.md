@@ -4,16 +4,16 @@ description: "\u5206\u6790\u53e3\u8154\u5065\u5eb7\u6570\u636e\u3001\u8bc6\u522b
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.77
-rank: 2027
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/oral-health-analyzer/SKILL.md"
+score: 14.77
+rank: 4984
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/oral-health-analyzer/SKILL.md"
 ---
 
 # oral-health-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/oral-health-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2027 | **Score:** 54.77/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/oral-health-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4984 | **Score:** 14.77/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/oral-he
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/oral-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/oral-health-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **oral-health-analyzer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/oral-health-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/oral-health-analyzer/SKILL.md)

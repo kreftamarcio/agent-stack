@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Data, ML & Research"
 ---
 
 # Firecrawl Company Directories
@@ -75,9 +74,3 @@ Use `source`, `filters`, `extractedAt`, `totalResults`, and `companies[]` with `
 - Deduplicate companies.
 - Track pagination progress.
 - Note rate limits, login walls, or CAPTCHA blocks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-company-directories** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

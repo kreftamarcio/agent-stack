@@ -1,7 +1,6 @@
 ---
 name: convex-advisor
 description: "Read the Convex deployment's 72h insights (read limits, OCC contention), root-cause each event in code, report evidence-backed perf/cost findings with fixes."
-category: "Documents & Office"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-advisor.json — do not edit by hand. -->
@@ -31,9 +30,3 @@ Static review guesses; the deployment KNOWS. The official Convex MCP ships an `i
 - Severity from the event kind: limit-hit / permanent-OCC-failure = high; threshold / retried = med.
 - Stay in lane: perf/cost/health only — hand authz to convex-authz, style to convex-reviewer, error triage to sentinel.
 - Prefer component fixes over hand-rolls when they match (sharded-counter for OCC on counters, aggregate for count scans) — same bias as suggest.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-advisor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

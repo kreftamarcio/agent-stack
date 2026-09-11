@@ -1,7 +1,6 @@
 ---
 name: em-dash
 description: 'Expert on the history, origin, and correct use of the em dash. Use when writing or reviewing code, comments, or data files to avoid em and en dashes, defaulting to never using them and replacing any found with a hyphen (-). Includes strong knowledge of punctuation marks and the proper usage of punctuation characters when writing comments.'
-category: "Data, ML & Research"
 ---
 
 # em dash

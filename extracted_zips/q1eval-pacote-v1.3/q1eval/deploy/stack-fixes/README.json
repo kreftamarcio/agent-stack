@@ -1,9 +1,0 @@
-{
- "base_read_at": "2026-09-08T13:39-03:00",
- "base_date_updated": {
-  "z9c630jzbg": "1788884569560",
-  "z9c630jzbk": "1788884572865"
- },
- "rollback": "Description history no Skills Hub ou reenviar o texto-base (campo base) sem o apêndice",
- "note": "texto-base = descrição lida via get_task às 13:39; apêndice = seção 'Origem e licença'"
-}

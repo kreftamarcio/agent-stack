@@ -1,7 +1,6 @@
 ---
 name: rust-mcp-server-generator
 description: 'Generate a complete Rust Model Context Protocol server project with tools, prompts, resources, and tests using the official rmcp SDK'
-category: "Coding, DevOps & Infra"
 ---
 
 # Rust MCP Server Generator
@@ -576,9 +575,3 @@ For Claude Desktop integration:
 ```
 
 Now generate the complete project based on the user's requirements!
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **rust-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

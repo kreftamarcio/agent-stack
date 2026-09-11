@@ -4,16 +4,16 @@ description: "Comprehensive guide to tracking, calculating, and optimizing key p
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 51.98
-rank: 3607
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/startup-metrics-framework/SKILL.md"
+score: 11.98
+rank: 8272
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-business-analyst/skills/startup-metrics-framework/SKILL.md"
 ---
 
 # startup-metrics-framework
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/startup-metrics-framework/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3607 | **Score:** 51.98/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-business-analyst/skills/startup-metrics-framework/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8272 | **Score:** 11.98/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Comprehensive guide to tracking, calculating, and optimizing key performance met
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (11769 bytes)
+- **Files in Skill Hierarchy:** 2 (11795 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/startup-metrics-framework/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/startup-metrics-framework/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **startup-metrics-framework** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-business-analyst/skills/startup-metrics-framework/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-business-analyst/skills/startup-metrics-framework/SKILL.md)

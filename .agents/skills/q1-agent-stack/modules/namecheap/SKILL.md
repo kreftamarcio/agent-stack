@@ -1,7 +1,6 @@
 ---
 name: namecheap
 description: 'Manage DNS records for domains registered with Namecheap via their API. List domains, view/add/update/remove DNS host entries (A, AAAA, CNAME, MX, TXT, etc.), and guide users through API setup including public IP detection and credential configuration. Use when the user mentions Namecheap, DNS records, domain management, or wants to add/change/remove A records, CNAME records, MX records, or TXT records for their domains.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Namecheap DNS Management
@@ -128,9 +127,3 @@ A, AAAA, CNAME, MX, MXE, TXT, URL, URL301, FRAME
 ## References
 
 See `references/namecheap-api.md` for full API documentation including request/response formats.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **namecheap** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

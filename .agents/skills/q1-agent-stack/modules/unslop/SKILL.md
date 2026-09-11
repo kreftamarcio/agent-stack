@@ -4,17 +4,17 @@ description: "Post-process AI-generated text through the unslop CLI to strip AI 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.11
-rank: 3127
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unslop/SKILL.md"
+score: 14.11
+rank: 7300
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unslop/SKILL.md"
 license: "MIT"
 ---
 
 # unslop
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unslop/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3127 | **Score:** 54.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unslop/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7300 | **Score:** 14.11/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Post-process AI-generated text through the unslop CLI to strip AI writing patter
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unslop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unslop/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unslop** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unslop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unslop/SKILL.md)

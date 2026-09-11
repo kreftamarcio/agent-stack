@@ -1,24 +1,9 @@
 ---
-name: "autopilot-loop"
-description: "Run an autonomous /loop iteration -- check progress, work on next task, schedule next wake"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: autopilot-loop
+description: Run an autonomous /loop iteration -- check progress, work on next task, schedule next wake
+argument-hint: ""
+allowed-tools: mcp__plugin_ruflo-core_ruflo__autopilot_status mcp__plugin_ruflo-core_ruflo__autopilot_predict mcp__plugin_ruflo-core_ruflo__autopilot_log mcp__plugin_ruflo-core_ruflo__autopilot_progress mcp__plugin_ruflo-core_ruflo__autopilot_disable ScheduleWakeup Agent
 ---
-
-# autopilot-loop
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 Run one autopilot iteration using Claude Code's native /loop:
 
 1. Check status: `mcp__plugin_ruflo-core_ruflo__autopilot_status`

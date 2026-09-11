@@ -4,16 +4,16 @@ description: "Fix social sharing previews so URLs render as rich cards on Facebo
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2942
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-metadata-hardening/SKILL.md"
+score: 14.21
+rank: 6916
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-metadata-hardening/SKILL.md"
 ---
 
 # social-metadata-hardening
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/social-metadata-hardening/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2942 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/social-metadata-hardening/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6916 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/social-metadata-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-metadata-hardening/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **social-metadata-hardening** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/social-metadata-hardening/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-metadata-hardening/SKILL.md)

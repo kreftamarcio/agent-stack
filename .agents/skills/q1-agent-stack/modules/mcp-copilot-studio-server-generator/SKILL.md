@@ -1,7 +1,6 @@
 ---
 name: mcp-copilot-studio-server-generator
 description: 'Generate a complete MCP server implementation optimized for Copilot Studio integration with proper schema constraints and streamable HTTP support'
-category: "Coding, DevOps & Infra"
 ---
 
 # Power Platform MCP Connector Generator
@@ -117,9 +116,3 @@ Authentication: oauth2
 Host Environment: Azure Function
 Target APIs: CRM System REST API
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-copilot-studio-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

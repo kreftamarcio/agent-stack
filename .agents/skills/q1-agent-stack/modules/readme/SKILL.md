@@ -4,16 +4,16 @@ description: "You are an expert technical writer creating comprehensive project 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.05
-rank: 1956
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/readme/SKILL.md"
+score: 15.05
+rank: 4843
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/readme/SKILL.md"
 ---
 
 # readme
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/readme/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1956 | **Score:** 55.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/readme/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4843 | **Score:** 15.05/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ You are an expert technical writer creating comprehensive project documentation.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/readme/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/readme/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **readme** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/readme/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/readme/SKILL.md)

@@ -4,17 +4,17 @@ description: "Compare two code versions for semantic equivalence via semi-formal
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.55
-rank: 3274
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logic-diff/SKILL.md"
+score: 13.55
+rank: 7569
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logic-diff/SKILL.md"
 license: "MIT"
 ---
 
 # logic-diff
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/logic-diff/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3274 | **Score:** 53.55/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/logic-diff/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7569 | **Score:** 13.55/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Compare two code versions for semantic equivalence via semi-formal tracing of bo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/logic-diff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logic-diff/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **logic-diff** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/logic-diff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logic-diff/SKILL.md)

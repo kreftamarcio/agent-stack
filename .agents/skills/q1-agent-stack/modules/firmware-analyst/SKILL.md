@@ -4,16 +4,16 @@ description: "Expert firmware analyst specializing in embedded systems, IoT secu
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2486
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firmware-analyst/SKILL.md"
+score: 14.21
+rank: 5925
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firmware-analyst/SKILL.md"
 ---
 
 # firmware-analyst
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/firmware-analyst/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2486 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/firmware-analyst/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5925 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert firmware analyst specializing in embedded systems, IoT security, and hard
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/firmware-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/firmware-analyst/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firmware-analyst** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/firmware-analyst/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/firmware-analyst/SKILL.md)

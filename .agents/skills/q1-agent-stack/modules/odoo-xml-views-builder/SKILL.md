@@ -4,16 +4,16 @@ description: "Expert at building Odoo XML views: Form, List, Kanban, Search, Cal
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.48
-rank: 3288
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-xml-views-builder/SKILL.md"
+score: 13.48
+rank: 7589
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-xml-views-builder/SKILL.md"
 ---
 
 # odoo-xml-views-builder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-xml-views-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3288 | **Score:** 53.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-xml-views-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7589 | **Score:** 13.48/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert at building Odoo XML views: Form, List, Kanban, Search, Calendar, and Gra
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-xml-views-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-xml-views-builder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-xml-views-builder** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-xml-views-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-xml-views-builder/SKILL.md)

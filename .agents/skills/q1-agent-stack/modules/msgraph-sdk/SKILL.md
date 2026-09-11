@@ -1,7 +1,6 @@
 ---
 name: msgraph-sdk
 description: 'Integrate Microsoft Graph SDK into any project — .NET, TypeScript/JavaScript, or Python. Covers auth patterns (client credentials, OBO, managed identity), SDK setup, calling Graph APIs, batching, delta queries, change notifications, throttling, and permission scopes. Use when accessing Microsoft 365 data (users, mail, calendar, Teams, files, SharePoint) from any application type.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Microsoft Graph SDK
@@ -145,9 +144,3 @@ In similar fashion, use the SDK's fluent API to navigate to these resources in c
 - Permissions are scoped to the minimum required.
 - No secrets or credentials are hardcoded.
 - Code matches current SDK version patterns for the selected language.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **msgraph-sdk** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

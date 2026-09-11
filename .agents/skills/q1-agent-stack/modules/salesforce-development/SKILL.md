@@ -4,16 +4,16 @@ description: "Expert patterns for Salesforce platform development including Ligh
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 55.24
-rank: 1911
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/salesforce-development/SKILL.md"
+score: 15.24
+rank: 4751
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/salesforce-development/SKILL.md"
 ---
 
 # salesforce-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/salesforce-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1911 | **Score:** 55.24/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/salesforce-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4751 | **Score:** 15.24/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,4 +30,4 @@ Expert patterns for Salesforce platform development including Lightning Web Comp
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/salesforce-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/salesforce-development/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/salesforce-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/salesforce-development/SKILL.md)

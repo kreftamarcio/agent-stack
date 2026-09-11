@@ -5,7 +5,6 @@ user-invocable: true
 allowed-tools:
   - Read
   - Bash(ls *)
-category: "Coding, DevOps & Infra"
 ---
 
 # /imessage:configure — iMessage Channel Setup
@@ -81,9 +80,3 @@ everything except self-chat.
   can't be checked from here).
 - `access.json` is re-read on every inbound message — policy changes via
   `/imessage:access` take effect immediately, no restart.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **configure** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

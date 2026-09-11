@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws calendar --help"
-category: "Security & Compliance"
 ---
 
 # calendar (v3)
@@ -107,9 +106,3 @@ gws schema calendar.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-calendar** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

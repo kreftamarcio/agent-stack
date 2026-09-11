@@ -1,7 +1,6 @@
 ---
 name: desk-open
 description: 'Create and open a new desk in the workshop. Sets up the folder structure, initial journal, and desk identity so the next session that sits down finds the trail.'
-category: "Design, Frontend & Creative"
 ---
 
 # Open a Desk

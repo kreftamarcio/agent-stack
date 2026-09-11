@@ -1,8 +1,7 @@
 ---
 name: make-repo-contribution
 description: 'All changes to code must follow the guidance documented in the repository. Before any issue is filed, branch is made, commits generated, or pull request (or PR) created, a search must be done to ensure the right steps are followed. Whenever asked to create an issue, commit messages, to push code, or create a PR, use this skill so everything is done correctly.'
-allowed-tools: "Read Edit Bash(git:*) Bash(gh issue:*) Bash(gh pr:*)"
-category: "Coding, DevOps & Infra"
+allowed-tools: Read Edit Bash(git:*) Bash(gh issue:*) Bash(gh pr:*)
 ---
 
 # Contribution guidelines
@@ -89,9 +88,3 @@ When creating a pull request, use existing templates in the repository if any ex
 If no template is provided, use the [this PR template](./assets/pr-template.md). It contains a collection of headers to use, each with guidance of what to place in the particular sections.
 
 If an issue was created or is being used, ensure that issue is referenced in the PR. Use the `Closes #NUMBER` syntax to enable auto-closing of the issue.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **make-repo-contribution** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

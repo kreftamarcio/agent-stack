@@ -31,9 +31,3 @@ Create custom AI subagents with proper plugin structure, persona generation, and
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/agent-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-creator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-creator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

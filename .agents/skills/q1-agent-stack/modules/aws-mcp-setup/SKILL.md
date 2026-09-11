@@ -4,17 +4,17 @@ description: "Configure AWS MCP servers for documentation search and API access.
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2135
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aws-mcp-setup/SKILL.md"
+score: 14.21
+rank: 5192
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/aws-mcp-setup/SKILL.md"
 license: "MIT"
 ---
 
 # aws-mcp-setup
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/aws-mcp-setup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2135 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/aws-mcp-setup/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5192 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Configure AWS MCP servers for documentation search and API access. Use when sett
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/aws-mcp-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/aws-mcp-setup/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-mcp-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/aws-mcp-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/aws-mcp-setup/SKILL.md)

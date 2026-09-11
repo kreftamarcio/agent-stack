@@ -32,9 +32,3 @@ Execute safe read-only SQL queries against PostgreSQL databases with multi-conne
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/postgres-readonly-queries/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postgres-readonly-queries/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **postgres-readonly-queries** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

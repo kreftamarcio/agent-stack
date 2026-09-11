@@ -18,7 +18,6 @@ metadata:
     emoji: "🖼️"
     source: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-grounding
     homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-grounding
-category: "AI Agents & LLM Engineering"
 ---
 
 # GLMV-Grounding Skill

@@ -4,17 +4,17 @@ description: "Free/open reverse engineering with Ghidra (headless or GUI): decom
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.4
-rank: 1890
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ghidra-reverse/SKILL.md"
+score: 15.4
+rank: 4707
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ghidra-reverse/SKILL.md"
 license: "MIT"
 ---
 
 # ghidra-reverse
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ghidra-reverse/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1890 | **Score:** 55.4/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ghidra-reverse/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4707 | **Score:** 15.4/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cros
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ghidra-reverse/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ghidra-reverse/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ghidra-reverse** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ghidra-reverse/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ghidra-reverse/SKILL.md)

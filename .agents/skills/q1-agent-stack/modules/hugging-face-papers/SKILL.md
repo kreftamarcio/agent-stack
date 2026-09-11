@@ -4,17 +4,17 @@ description: "Look up and read Hugging Face paper pages in markdown, and use the
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2572
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-papers/SKILL.md"
+score: 14.21
+rank: 6114
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-papers/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-papers
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-papers/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2572 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-papers/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6114 | **Score:** 14.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Look up and read Hugging Face paper pages in markdown, and use the papers API fo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-papers/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-papers/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-papers** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-papers/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-papers/SKILL.md)

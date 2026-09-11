@@ -4,16 +4,16 @@ description: "AI image generation skill powered by Google Gemini, enabling seaml
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.01
-rank: 3385
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/imagen/SKILL.md"
+score: 13.01
+rank: 7788
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/imagen/SKILL.md"
 ---
 
 # imagen
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/imagen/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3385 | **Score:** 53.01/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/imagen/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7788 | **Score:** 13.01/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ AI image generation skill powered by Google Gemini, enabling seamless visual con
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/imagen/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/imagen/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **imagen** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/imagen/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/imagen/SKILL.md)

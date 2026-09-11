@@ -4,16 +4,16 @@ description: "AI-powered presentation generation via the 2slides API \u2014 crea
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 59.43
-rank: 1481
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/2slides-ppt-generator/SKILL.md"
+score: 19.43
+rank: 3922
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/2slides-ppt-generator/SKILL.md"
 ---
 
 # 2slides-ppt-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/2slides-ppt-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1481 | **Score:** 59.43/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/2slides-ppt-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3922 | **Score:** 19.43/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ AI-powered presentation generation via the 2slides API — create slides from te
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/2slides-ppt-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/2slides-ppt-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **2slides-ppt-generator** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/2slides-ppt-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/2slides-ppt-generator/SKILL.md)

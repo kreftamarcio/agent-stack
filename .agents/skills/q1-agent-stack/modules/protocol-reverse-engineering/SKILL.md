@@ -4,16 +4,16 @@ description: "Comprehensive techniques for capturing, analyzing, and documenting
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 51.95
-rank: 3617
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/protocol-reverse-engineering/SKILL.md"
+score: 11.95
+rank: 8297
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/protocol-reverse-engineering/SKILL.md"
 ---
 
 # protocol-reverse-engineering
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/protocol-reverse-engineering/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3617 | **Score:** 51.95/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/protocol-reverse-engineering/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8297 | **Score:** 11.95/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive techniques for capturing, analyzing, and documenting network proto
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/protocol-reverse-engineering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/protocol-reverse-engineering/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **protocol-reverse-engineering** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/protocol-reverse-engineering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/protocol-reverse-engineering/SKILL.md)

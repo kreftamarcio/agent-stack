@@ -4,16 +4,16 @@ description: "Expert guide for Odoo Project and Timesheets: task stages, billabl
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.02
-rank: 3150
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-project-timesheet/SKILL.md"
+score: 14.02
+rank: 7349
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-project-timesheet/SKILL.md"
 ---
 
 # odoo-project-timesheet
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-project-timesheet/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3150 | **Score:** 54.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-project-timesheet/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7349 | **Score:** 14.02/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert guide for Odoo Project and Timesheets: task stages, billable time trackin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-project-timesheet/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-project-timesheet/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-project-timesheet** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-project-timesheet/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-project-timesheet/SKILL.md)

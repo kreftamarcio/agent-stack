@@ -1,24 +1,8 @@
 ---
-name: "python-review"
-description: "Python code review guidelines for the Cog SDK"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: python-review
+description: Python code review guidelines for the Cog SDK
 ---
 
-# python-review
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 ## Python review guidelines
 
 This project uses Python for the SDK (`python/cog/`) which defines the predictor

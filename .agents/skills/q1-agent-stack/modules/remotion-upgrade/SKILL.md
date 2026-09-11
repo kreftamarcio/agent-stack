@@ -2,7 +2,6 @@
 name: remotion-upgrade
 description: Upgrade Remotion, and related packages
 version: 4.0.522
-category: "Coding, DevOps & Infra"
 ---
 
 # Upgrade Remotion
@@ -30,9 +29,3 @@ category: "Coding, DevOps & Infra"
 5. Review the manifest and lockfile diff. Ensure all Remotion packages use one version and all installed Mediabunny packages use the compatible version. If the CLI is available, run `npx remotion versions` as an additional check.
 
 The [Remotion releases](https://github.com/remotion-dev/remotion/releases) contain the changelog and may be useful for summarizing relevant changes after the upgrade.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-upgrade** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

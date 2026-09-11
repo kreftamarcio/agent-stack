@@ -4,16 +4,16 @@ description: "Configure mutual TLS (mTLS) for zero-trust service-to-service comm
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2708
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mtls-configuration/SKILL.md"
+score: 14.21
+rank: 6405
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mtls-configuration/SKILL.md"
 ---
 
 # mtls-configuration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mtls-configuration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2708 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mtls-configuration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6405 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mtls-configuration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mtls-configuration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mtls-configuration** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mtls-configuration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mtls-configuration/SKILL.md)

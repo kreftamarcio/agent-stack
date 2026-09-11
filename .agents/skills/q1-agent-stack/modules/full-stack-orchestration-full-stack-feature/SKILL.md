@@ -4,16 +4,16 @@ description: "Use when working with full stack orchestration full stack feature"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2519
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/full-stack-orchestration-full-stack-feature/SKILL.md"
+score: 14.21
+rank: 6004
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature/SKILL.md"
 ---
 
 # full-stack-orchestration-full-stack-feature
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/full-stack-orchestration-full-stack-feature/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2519 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6004 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when working with full stack orchestration full stack feature
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/full-stack-orchestration-full-stack-feature/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/full-stack-orchestration-full-stack-feature/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **full-stack-orchestration-full-stack-feature** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature/SKILL.md)

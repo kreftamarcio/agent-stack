@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on:
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.07
-rank: 3137
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-dsl/SKILL.md"
+score: 14.07
+rank: 7319
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-dsl/SKILL.md"
 ---
 
 # makepad-dsl
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-dsl/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3137 | **Score:** 54.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-dsl/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7319 | **Score:** 14.07/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -33,4 +33,4 @@ makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-dsl/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-dsl/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-dsl/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-dsl/SKILL.md)

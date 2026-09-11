@@ -22,7 +22,6 @@ description: |
   higgsfield-game-generation), or TTS.
 argument-hint: "[prompt-or-analysis-request] [--model <name>] [--image|--video <path-or-id>]"
 allowed-tools: Bash
-category: "Design, Frontend & Creative"
 ---
 
 # Higgsfield Generate
@@ -324,9 +323,3 @@ Load on demand:
 - `references/marketing-brand-kits.md` — brand kits (fetch from URL, list, get)
 - `references/marketing-dtc-ads.md` — DTC Ads Engine (`dtc-ads generate`)
 - `references/marketing-modes.md` — every Marketing Studio mode
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-generate** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

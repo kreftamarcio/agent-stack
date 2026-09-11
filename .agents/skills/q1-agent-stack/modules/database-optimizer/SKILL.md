@@ -4,16 +4,16 @@ description: "Expert database optimizer specializing in modern performance tunin
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2394
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-optimizer/SKILL.md"
+score: 14.21
+rank: 5727
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database-optimizer/SKILL.md"
 ---
 
 # database-optimizer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/database-optimizer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2394 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/database-optimizer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5727 | **Score:** 14.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert database optimizer specializing in modern performance tuning, query optim
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/database-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **database-optimizer** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/database-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database-optimizer/SKILL.md)

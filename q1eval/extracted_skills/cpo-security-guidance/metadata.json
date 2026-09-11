@@ -1,9 +1,0 @@
-{
-  "name": "cpo-security-guidance",
-  "slug": "cpo-security-guidance",
-  "origin": "q1eval_sources",
-  "source_file": "cpo-security-guidance.md",
-  "description": "Security review for Claude-generated code. Three layers:",
-  "size_bytes": 7418,
-  "tier": "eval"
-}

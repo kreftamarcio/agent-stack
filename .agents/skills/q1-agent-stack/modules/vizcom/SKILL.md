@@ -4,16 +4,16 @@ description: "AI-powered product design tool for transforming sketches into full
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.88
-rank: 3416
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vizcom/SKILL.md"
+score: 12.88
+rank: 7859
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vizcom/SKILL.md"
 ---
 
 # vizcom
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/vizcom/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3416 | **Score:** 52.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/vizcom/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7859 | **Score:** 12.88/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ AI-powered product design tool for transforming sketches into full-fidelity 3D r
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/vizcom/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vizcom/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **vizcom** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/vizcom/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vizcom/SKILL.md)

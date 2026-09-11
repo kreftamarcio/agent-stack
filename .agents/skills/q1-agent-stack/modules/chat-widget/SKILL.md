@@ -4,16 +4,16 @@ description: "Build a real-time support chat system with a floating widget for u
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.99
-rank: 1969
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/chat-widget/SKILL.md"
+score: 14.99
+rank: 4868
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/chat-widget/SKILL.md"
 ---
 
 # chat-widget
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/chat-widget/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1969 | **Score:** 54.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/chat-widget/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4868 | **Score:** 14.99/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Build a real-time support chat system with a floating widget for users and an ad
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/chat-widget/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/chat-widget/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **chat-widget** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/chat-widget/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/chat-widget/SKILL.md)

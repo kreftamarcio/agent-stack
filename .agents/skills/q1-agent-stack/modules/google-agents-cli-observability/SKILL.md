@@ -18,7 +18,6 @@ metadata:
     bins:
       - agents-cli
     install: "uv tool install google-agents-cli"
-category: "Coding, DevOps & Infra"
 ---
 
 # Observability Guide
@@ -156,9 +155,3 @@ Many third-party observability platforms can ingest agent telemetry (via OpenTel
 - `/google-agents-cli-deploy` — Deployment targets, CI/CD pipelines, and production workflows
 - `/google-agents-cli-workflow` — Development workflow, coding guidelines, and operational rules
 - `/google-agents-cli-adk-code` — ADK Python API quick reference for writing agent code
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **google-agents-cli-observability** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

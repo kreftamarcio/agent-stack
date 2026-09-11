@@ -1,71 +1,33 @@
 ---
-name: pydantic-models-py
-description: Create Pydantic models following the multi-model pattern with Base, Create, Update, Response, and InDB variants. Use when defining API request/response schemas, database models, or data validation in Python applications using Pydantic v2.
-license: MIT
-metadata:
-  author: Microsoft
-  version: "1.0.0"
+name: "pydantic-models-py"
+description: "Create Pydantic models following the multi-model pattern for clean API contracts."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 12.46
+rank: 8046
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py/SKILL.md"
 ---
 
-# Pydantic Models
+# pydantic-models-py
 
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8046 | **Score:** 12.46/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
+
+## Description
 Create Pydantic models following the multi-model pattern for clean API contracts.
 
-## Quick Start
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (2167 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Copy the template from [assets/template.py](assets/template.py) and replace placeholders:
-- `{{ResourceName}}` → PascalCase name (e.g., `Project`)
-- `{{resource_name}}` → snake_case name (e.g., `project`)
-
-## Multi-Model Pattern
-
-| Model | Purpose |
-|-------|---------|
-| `Base` | Common fields shared across models |
-| `Create` | Request body for creation (required fields) |
-| `Update` | Request body for updates (all optional) |
-| `Response` | API response with all fields |
-| `InDB` | Database document with `doc_type` |
-
-## camelCase Aliases
-
-```python
-from datetime import datetime
-
-from pydantic import BaseModel, ConfigDict, Field
-
-class MyModel(BaseModel):
-    model_config = ConfigDict(populate_by_name=True)
-
-    workspace_id: str = Field(..., alias="workspaceId")
-    created_at: datetime = Field(..., alias="createdAt")
-```
-
-## Optional Update Fields
-
-```python
-class MyUpdate(BaseModel):
-    model_config = ConfigDict(populate_by_name=True)
-
-    name: Optional[str] = Field(None, min_length=1)
-    description: Optional[str] = None
-```
-
-## Database Document
-
-```python
-class MyInDB(MyResponse):
-    doc_type: str = "my_resource"
-```
-
-## Integration Steps
-
-1. Create models in `src/backend/app/models/`
-2. Export from `src/backend/app/models/__init__.py`
-3. Add corresponding TypeScript types
-
-## Reference Files
-
-| File | Contents |
-|------|----------|
-| [references/capabilities.md](references/capabilities.md) | Additional non-hero capabilities, operation-group coverage, and production checklists. |
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py/SKILL.md)

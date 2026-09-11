@@ -4,16 +4,16 @@ description: "Build Shopify apps, extensions, themes using GraphQL Admin API, Sh
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1459
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/shopify-development/SKILL.md"
+score: 20.21
+rank: 3883
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/shopify-development/SKILL.md"
 ---
 
 # shopify-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/shopify-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1459 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/shopify-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3883 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Pol
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/shopify-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/shopify-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **shopify-development** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/shopify-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/shopify-development/SKILL.md)

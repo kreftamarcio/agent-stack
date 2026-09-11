@@ -6,7 +6,6 @@ description: Hypothesis-driven debugging methodology for hard bugs. Use this
   when debugging requires more than a quick glance — especially when the first
   attempt at a fix didn't work, when behavior seems "impossible", or when you're
   tempted to blame an external system (model, API, library) without evidence.
-category: "Coding, DevOps & Infra"
 ---
 
 # Structured Debugging
@@ -192,9 +191,3 @@ Then apply the fix, remove instrumentation, and verify with a clean run.
   — pipe-captured runs all passed; the user's TTY printed nothing. The
   contradiction _was_ the bug. Illustrates _reproduction contradiction is data_
   and _instrument data, not code paths_.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **structured-debugging** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

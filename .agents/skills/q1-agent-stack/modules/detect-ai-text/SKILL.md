@@ -4,17 +4,17 @@ description: "Estimate whether a document's prose was written by AI, with the li
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.38
-rank: 3302
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/detect-ai-text/SKILL.md"
+score: 13.38
+rank: 7616
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/detect-ai-text/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # detect-ai-text
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/detect-ai-text/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3302 | **Score:** 53.38/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/detect-ai-text/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7616 | **Score:** 13.38/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Estimate whether a document's prose was written by AI, with the linguistic tells
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/detect-ai-text/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/detect-ai-text/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **detect-ai-text** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/detect-ai-text/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/detect-ai-text/SKILL.md)

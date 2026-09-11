@@ -4,16 +4,16 @@ description: "Expert patterns for Clerk auth implementation, middleware, organiz
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.05
-rank: 1955
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/clerk-auth/SKILL.md"
+score: 15.05
+rank: 4841
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/clerk-auth/SKILL.md"
 ---
 
 # clerk-auth
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/clerk-auth/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1955 | **Score:** 55.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/clerk-auth/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4841 | **Score:** 15.05/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert patterns for Clerk auth implementation, middleware, organizations, webhoo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/clerk-auth/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/clerk-auth/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **clerk-auth** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/clerk-auth/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/clerk-auth/SKILL.md)

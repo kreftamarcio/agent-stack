@@ -3,7 +3,6 @@ name: bugfix
 description: Fix a bug from a GitHub issue, following the reproduce-first
   workflow. Use when the user asks to fix a bug, investigate a GitHub issue, or
   debug a user-reported problem. Takes a GitHub issue URL or number as input.
-category: "Coding, DevOps & Infra"
 ---
 
 # Bugfix Workflow
@@ -110,9 +109,3 @@ check.
 - If Step 6 finds valid issues, fix them, re-run Step 4 as a sanity check,
   and re-run the self-audit.
 - Do not loop more than 3 times between Steps 3-6 without asking the user.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bugfix** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

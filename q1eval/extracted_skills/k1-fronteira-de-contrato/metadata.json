@@ -1,9 +1,0 @@
-{
-  "name": "K1-fronteira-de-contrato",
-  "slug": "k1-fronteira-de-contrato",
-  "origin": "q1eval_skills",
-  "source_file": "K1-fronteira-de-contrato.md",
-  "description": "**Quando usar:** você vai criar ou alterar um schema Zod, uma interface TypeScript, uma rota de API ou o payload de uma automação — e o cont",
-  "size_bytes": 4184,
-  "tier": "eval"
-}

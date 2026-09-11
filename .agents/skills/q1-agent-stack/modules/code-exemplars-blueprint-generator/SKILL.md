@@ -1,7 +1,6 @@
 ---
 name: code-exemplars-blueprint-generator
 description: 'Technology-agnostic prompt generator that creates customizable AI prompts for scanning codebases and identifying high-quality code exemplars. Supports multiple programming languages (.NET, Java, JavaScript, TypeScript, React, Angular, Python) with configurable analysis depth, categorization methods, and documentation formats to establish coding standards and maintain consistency across development teams.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Code Exemplars Blueprint Generator
@@ -125,9 +124,3 @@ Important: Only include actual files from the codebase. Verify all file paths ex
 
 ## Expected Output
 Upon running this prompt, GitHub Copilot will scan your codebase and generate an exemplars.md file containing real references to high-quality code examples in your repository, organized according to your selected parameters.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **code-exemplars-blueprint-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

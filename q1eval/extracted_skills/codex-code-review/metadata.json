@@ -1,9 +1,0 @@
-{
-  "name": "codex-code-review",
-  "slug": "codex-code-review",
-  "origin": "q1eval_sources",
-  "source_file": "codex-code-review.md",
-  "description": "Run a final code review on a pull request",
-  "size_bytes": 652,
-  "tier": "eval"
-}

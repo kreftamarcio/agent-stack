@@ -4,17 +4,17 @@ description: "Authorized wireless security assessment: Wi-Fi capture, WPA handsh
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.52
-rank: 1883
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wifi-wireless/SKILL.md"
+score: 15.52
+rank: 4692
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wifi-wireless/SKILL.md"
 license: "MIT"
 ---
 
 # wifi-wireless
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wifi-wireless/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1883 | **Score:** 55.52/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wifi-wireless/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4692 | **Score:** 15.52/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wifi-wireless/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wifi-wireless/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wifi-wireless** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wifi-wireless/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wifi-wireless/SKILL.md)

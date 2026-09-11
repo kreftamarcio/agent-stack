@@ -4,16 +4,16 @@ description: "Secure environment variable management ensuring secrets are never 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.03
-rank: 3595
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/varlock-claude-skill/SKILL.md"
+score: 12.03
+rank: 8244
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/varlock-claude-skill/SKILL.md"
 ---
 
 # varlock-claude-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/varlock-claude-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3595 | **Score:** 52.03/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/varlock-claude-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8244 | **Score:** 12.03/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Secure environment variable management ensuring secrets are never exposed in Cla
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/varlock-claude-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/varlock-claude-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **varlock-claude-skill** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/varlock-claude-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/varlock-claude-skill/SKILL.md)

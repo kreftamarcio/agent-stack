@@ -1,7 +1,6 @@
 ---
 name: dashboard-builder
 description: Build full-stack dashboard applications using React/Next.js + shadcn/ui + Tailwind CSS + Recharts + Express with customizable data sources. Use when creating data visualization dashboards, business intelligence interfaces, monitoring systems, KPI displays, analytics platforms, or any project requiring data visualization with modern UI components and dynamic effects.
-category: "Design, Frontend & Creative"
 ---
 
 # Dashboard Builder
@@ -451,9 +450,3 @@ export function useLiveData<T>(
 - [QUICKSTART.md](QUICKSTART.md) - Quick start template and initialization guide
 - [DATA_INTEGRATION.md](DATA_INTEGRATION.md) - Detailed data integration steps and examples
 - [ADDITIONAL_COMPONENTS.md](ADDITIONAL_COMPONENTS.md) - Additional components for large screen dashboards
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dashboard-builder** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Alibaba (Qwen)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -32,9 +32,3 @@ Create stunning, animation-rich HTML presentations from scratch or by converting
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/frontend-slides-frontend-slides/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-slides-frontend-slides/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-slides-frontend-slides** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: huggingface-gradio
 description: Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots.
-category: "Coding, DevOps & Infra"
 ---
 
 # Gradio
@@ -297,9 +296,3 @@ Both commands accept `--token` for accessing private Spaces.
 ## Additional Reference
 
 - [End-to-End Examples](examples.md) — complete working apps
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **huggingface-gradio** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Hugging Face).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

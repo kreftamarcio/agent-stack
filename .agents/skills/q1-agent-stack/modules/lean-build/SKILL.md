@@ -1,7 +1,6 @@
 ---
 name: lean-build
 description: Build feature work with high overbuilding risk. Use for new behavior, product slices, or integrations where repository reuse, strict scope, and an explicit stop condition matter.
-category: "Coding, DevOps & Infra"
 ---
 
 # Lean build
@@ -17,9 +16,3 @@ Native Core's architecture-first simplicity remains mandatory. Turn feature into
 - Keep work runnable; preserve Core safety.
 
 Exercise path. Run focused proof. Stop when acceptance passes. Report only material omissions and trigger.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lean-build** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
