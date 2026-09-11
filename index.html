@@ -638,6 +638,17 @@
           <span>Entrar no Painel</span>
           <span>➔</span>
         </button>
+
+        <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px;">
+          <button type="button" onclick="quickFillDemoAndLogin()" class="btn-login-submit" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);">
+            <span>⚡ Acesso de Demonstração (1-Clique)</span>
+            <span>➔</span>
+          </button>
+          <a href="/nexor" class="btn-login-submit" style="text-align: center; text-decoration: none; background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);">
+            <span>🤖 Acessar Nexor RAG Agent Dashboard (Sem Login)</span>
+            <span>➔</span>
+          </a>
+        </div>
       </form>
     </div>
   </div>
@@ -657,6 +668,9 @@
       </div>
 
       <div class="header-actions">
+        <a href="/nexor" class="status-pill" style="background: rgba(168,85,247,0.18); border-color: rgba(168,85,247,0.4); color: #e9d5ff; text-decoration: none; font-weight: 600;">
+          <span>🤖 Nexor RAG Dashboard</span>
+        </a>
         <div class="status-pill">
           <div class="pulse-dot"></div>
           <span>100% Operacional</span>
@@ -758,10 +772,19 @@
           <span class="btn-icon-label">🚀 Forçar Deploy na Vercel</span>
           <span class="btn-badge badge-deploy">Deploy Hook</span>
         </div>
-        <span class="btn-desc">Dispara build de produção imediato na Vercel via Deploy Hook oficial com rastreamento.</span>
+        <span class="btn-desc">Aciona o deploy hook da Vercel (branch main) e recarrega o ambiente em produção.</span>
       </button>
 
-      <!-- Botão 8: Catálogo de Habilidades -->
+      <!-- Botão 8: Nexor RAG Hybrid Agent -->
+      <a class="action-btn" href="/nexor" style="text-decoration: none; border-color: rgba(168,85,247,0.4); background: rgba(168,85,247,0.08);">
+        <div class="btn-top">
+          <span class="btn-icon-label" style="color: #c084fc;">🤖 Nexor RAG Agent Hybrid</span>
+          <span class="btn-badge" style="background: rgba(168,85,247,0.25); color: #e9d5ff;">Mission Control</span>
+        </div>
+        <span class="btn-desc">Painel visual do Agente RAG Híbrido (pgvector BGE-M3 + Apache AGE Grafo + OpenRouter).</span>
+      </a>
+
+      <!-- Botão 9: Catálogo de Habilidades -->
       <button class="action-btn" onclick="runAction('catalog')">
         <div class="btn-top">
           <span class="btn-icon-label">📚 Consultar 4.920 Skills</span>
@@ -932,6 +955,15 @@
       localStorage.removeItem(TOKEN_KEY);
       logToTerminal('warn', 'Sessão encerrada pelo administrador.');
       showLogin();
+    }
+
+    // Acesso rápido demo
+    function quickFillDemoAndLogin() {
+      const u = document.getElementById('usernameInput');
+      const p = document.getElementById('passwordInput');
+      if (u) u.value = 'mkflindinho';
+      if (p) p.value = '@@##12503202';
+      handleLoginSubmit(new Event('submit'));
     }
 
     // =========================================================================
