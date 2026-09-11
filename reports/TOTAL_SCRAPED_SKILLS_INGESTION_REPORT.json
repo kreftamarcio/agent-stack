@@ -1,0 +1,372 @@
+{
+  "timestamp": "2026-09-11T23:43:30.981Z",
+  "totalSkillsInRegistry": 8679,
+  "newSkillsIngested": 10499,
+  "rejectedSkills": 63,
+  "domainsDistribution": {
+    "context": 360,
+    "automation": 2975,
+    "design": 1272,
+    "agents": 1125,
+    "security": 472,
+    "quality": 859,
+    "plugins": 12,
+    "mlops": 242,
+    "integration": 1178,
+    "rag": 79,
+    "anti-hallucination": 35,
+    "distributed": 70
+  },
+  "topNewSkills": [
+    {
+      "id": "hook-factory",
+      "name": "Hook Factory",
+      "domain": "automation",
+      "score": 7,
+      "source": "alirezarezvani/claude-code-skill-factory"
+    },
+    {
+      "id": "graphql-api-design",
+      "name": "Graphql Api Design",
+      "domain": "design",
+      "score": 5,
+      "source": "h4vzz/awesome-ai-agent-skills"
+    },
+    {
+      "id": "backend-design",
+      "name": "Backend Design",
+      "domain": "design",
+      "score": 6,
+      "source": "xenitv1/claude-code-maestro"
+    },
+    {
+      "id": "building-blocks",
+      "name": "Building Blocks",
+      "domain": "integration",
+      "score": 6,
+      "source": "austintgriffith/ethskills"
+    },
+    {
+      "id": "value-realization",
+      "name": "Value Realization",
+      "domain": "agents",
+      "score": 6,
+      "source": "done-0/value-realization"
+    },
+    {
+      "id": "ui-design-brain",
+      "name": "Ui Design Brain",
+      "domain": "design",
+      "score": 6,
+      "source": "carmahhawwari/ui-design-brain"
+    },
+    {
+      "id": "multi-agent-orchestrator",
+      "name": "Multi Agent Orchestrator",
+      "domain": "quality",
+      "score": 5,
+      "source": "tss-blue-ai-lab/ai-lab-agent-skills"
+    },
+    {
+      "id": "phase-3-mockup",
+      "name": "Phase 3 Mockup",
+      "domain": "design",
+      "score": 6,
+      "source": "ww-w-ai/bkit-claude-code"
+    },
+    {
+      "id": "phase-4-api",
+      "name": "Phase 4 Api",
+      "domain": "design",
+      "score": 6,
+      "source": "ww-w-ai/bkit-claude-code"
+    },
+    {
+      "id": "ag-ui-pro",
+      "name": "Ag Ui Pro",
+      "domain": "design",
+      "score": 8,
+      "source": "truongnat/simple-skills"
+    },
+    {
+      "id": "bun-cli-pro",
+      "name": "Bun Cli Pro",
+      "domain": "design",
+      "score": 8,
+      "source": "truongnat/simple-skills"
+    },
+    {
+      "id": "application-patterns",
+      "name": "Application Patterns",
+      "domain": "automation",
+      "score": 4,
+      "source": "miles990/claude-software-skills"
+    },
+    {
+      "id": "design-patterns",
+      "name": "Design Patterns",
+      "domain": "design",
+      "score": 5,
+      "source": "miles990/claude-software-skills"
+    },
+    {
+      "id": "react-component-design",
+      "name": "React Component Design",
+      "domain": "design",
+      "score": 7,
+      "source": "kraitdev/skill.md"
+    },
+    {
+      "id": "ai-prompting-patterns",
+      "name": "Ai Prompting Patterns",
+      "domain": "design",
+      "score": 6,
+      "source": "jamestorrevillas/dev-skills"
+    },
+    {
+      "id": "sprint-planning",
+      "name": "Sprint Planning",
+      "domain": "automation",
+      "score": 5,
+      "source": "jamestorrevillas/dev-skills"
+    },
+    {
+      "id": "37signals-way",
+      "name": "37signals Way",
+      "domain": "design",
+      "score": 6,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "architecture-optimization",
+      "name": "Architecture Optimization",
+      "domain": "design",
+      "score": 5,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "clean-architecture",
+      "name": "Clean Architecture",
+      "domain": "design",
+      "score": 6,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "improve-app",
+      "name": "Improve App",
+      "domain": "design",
+      "score": 5,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "ios-hig-design",
+      "name": "Ios Hig Design",
+      "domain": "design",
+      "score": 6,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "lean-ux",
+      "name": "Lean Ux",
+      "domain": "design",
+      "score": 6,
+      "source": "wondelai/skills"
+    },
+    {
+      "id": "angular-architect",
+      "name": "Angular Architect",
+      "domain": "quality",
+      "score": 6,
+      "source": "jeffallan/claude-skills"
+    },
+    {
+      "id": "java-architect",
+      "name": "Java Architect",
+      "domain": "security",
+      "score": 6,
+      "source": "jeffallan/claude-skills"
+    },
+    {
+      "id": "laravel-specialist",
+      "name": "Laravel Specialist",
+      "domain": "security",
+      "score": 6,
+      "source": "jeffallan/claude-skills"
+    },
+    {
+      "id": "ck-frontend-design",
+      "name": "Ck:frontend Design",
+      "domain": "design",
+      "score": 5,
+      "source": "binjuhor/shadcn-lar"
+    },
+    {
+      "id": "html-to-interaction-prompts",
+      "name": "Html To Interaction Prompts",
+      "domain": "automation",
+      "score": 6,
+      "source": "mengto/skills"
+    },
+    {
+      "id": "web-design-engineer",
+      "name": "Web Design Engineer",
+      "domain": "design",
+      "score": 7,
+      "source": "conardli/garden-skills"
+    },
+    {
+      "id": "db-seed",
+      "name": "Db Seed",
+      "domain": "quality",
+      "score": 7,
+      "source": "jezweb/claude-skills"
+    },
+    {
+      "id": "better-frontend",
+      "name": "Better Frontend",
+      "domain": "design",
+      "score": 6,
+      "source": "wncfht/agent-basic-skill"
+    },
+    {
+      "id": "after-action-report",
+      "name": "After Action Report",
+      "domain": "quality",
+      "score": 6,
+      "source": "rampstackco/claude-skills"
+    },
+    {
+      "id": "analytics-strategy",
+      "name": "Analytics Strategy",
+      "domain": "design",
+      "score": 6,
+      "source": "rampstackco/claude-skills"
+    },
+    {
+      "id": "product-spec",
+      "name": "Product Spec",
+      "domain": "design",
+      "score": 5,
+      "source": "firatcand/founder-skills"
+    },
+    {
+      "id": "ux-mobile-responsiveness-audit",
+      "name": "Ux Mobile Responsiveness Audit",
+      "domain": "design",
+      "score": 6,
+      "source": "uxcel-lab/product-skills"
+    },
+    {
+      "id": "ux-buttons",
+      "name": "Ux Buttons",
+      "domain": "design",
+      "score": 6,
+      "source": "uxcel-lab/product-skills"
+    },
+    {
+      "id": "ux-modals-and-dialogs",
+      "name": "Ux Modals And Dialogs",
+      "domain": "design",
+      "score": 6,
+      "source": "uxcel-lab/product-skills"
+    },
+    {
+      "id": "pytorch-fsdp",
+      "name": "Pytorch Fsdp",
+      "domain": "mlops",
+      "score": 7,
+      "source": "davila7/claude-code-templates"
+    },
+    {
+      "id": "product-hunt-launch",
+      "name": "Product Hunt Launch",
+      "domain": "automation",
+      "score": 5,
+      "source": "manojbajaj95/claude-gtm-plugin"
+    },
+    {
+      "id": "better-accessibility",
+      "name": "Better Accessibility",
+      "domain": "design",
+      "score": 5,
+      "source": "boraoztunc/skills"
+    },
+    {
+      "id": "better-interface",
+      "name": "Better Interface",
+      "domain": "quality",
+      "score": 5,
+      "source": "boraoztunc/skills"
+    },
+    {
+      "id": "conductor-rewrite-performance",
+      "name": "Conductor Rewrite Performance",
+      "domain": "automation",
+      "score": 6,
+      "source": "boraoztunc/skills"
+    },
+    {
+      "id": "app-store-screenshots",
+      "name": "App Store Screenshots",
+      "domain": "automation",
+      "score": 6,
+      "source": "inference-sh/skills"
+    },
+    {
+      "id": "product-changelog",
+      "name": "Product Changelog",
+      "domain": "automation",
+      "score": 6,
+      "source": "inference-sh/skills"
+    },
+    {
+      "id": "building-inferencesh-apps",
+      "name": "Building Inferencesh Apps",
+      "domain": "integration",
+      "score": 6,
+      "source": "inference-sh/skills"
+    },
+    {
+      "id": "typescript-circular-dependency",
+      "name": "Typescript Circular Dependency",
+      "domain": "quality",
+      "score": 6,
+      "source": "ckorhonen/claude-skills"
+    },
+    {
+      "id": "component-fixtures",
+      "name": "Component Fixtures",
+      "domain": "design",
+      "score": 6,
+      "source": "microsoft/vscode"
+    },
+    {
+      "id": "contact-center-android",
+      "name": "Contact Center/android",
+      "domain": "integration",
+      "score": 5,
+      "source": "zoom/skills"
+    },
+    {
+      "id": "contact-center-ios",
+      "name": "Contact Center/ios",
+      "domain": "integration",
+      "score": 5,
+      "source": "zoom/skills"
+    },
+    {
+      "id": "video-sdk-linux",
+      "name": "Video Sdk/linux",
+      "domain": "security",
+      "score": 6,
+      "source": "zoom/skills"
+    },
+    {
+      "id": "prompt-master",
+      "name": "Prompt Master",
+      "domain": "agents",
+      "score": 5,
+      "source": "nidhinjs/prompt-master"
+    }
+  ]
+}
