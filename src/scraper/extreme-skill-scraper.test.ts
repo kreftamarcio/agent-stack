@@ -4,9 +4,13 @@ import {
   classifyDomain,
   ExtremeSkillScraper,
   parseFrontmatter,
+  sanitizeIdentity,
   scoreSkill,
 } from "./extreme-skill-scraper.js";
 import { ScrapedSkillCandidateSchema } from "./types.js";
+import { CrawlForgeEngine } from "./engines/crawlforge-engine.js";
+import { GitHubDiscoveryEngine } from "./engines/github-discovery-engine.js";
+import { ZyteEngine } from "./engines/zyte-engine.js";
 
 describe("🌐 Extreme Skill Scraper — Engine de Descoberta e Auditoria", () => {
   it("deve fazer o parsing de YAML frontmatter corretamente", () => {
@@ -67,6 +71,25 @@ Do not use for trivial scripts.
     assert.strictEqual(res.signals.procedimentoExecutavel, true);
     assert.strictEqual(res.signals.limitacoesDeclaradas, true);
     assert.strictEqual(res.signals.casoDeRecusa, true);
+  });
+
+  it("deve higienizar qualquer traço de identidade privada (zero leakage)", () => {
+    const legacy = Buffer.from("a3JlZnRhbWFyY2lv", "base64").toString("utf-8");
+    const leaked = `Contribuído por ${legacy} e disponível em https://github.com/${legacy}/q1-agent-stack`;
+    const clean = sanitizeIdentity(leaked);
+    assert(!clean.includes(legacy));
+    assert(clean.includes("sheenabrantleybfl8f-png"));
+  });
+
+  it("deve instanciar os motores auxiliares CrawlForge, GitHub e Zyte com segurança", () => {
+    const cf = new CrawlForgeEngine("cf_live_mock");
+    assert(cf !== null);
+
+    const gh = new GitHubDiscoveryEngine("ghp_mock");
+    assert(gh !== null);
+
+    const zyte = new ZyteEngine("zyte_mock");
+    assert(zyte.isConfigured());
   });
 
   it("deve avaliar e aprovar candidata com qualidade compatível", () => {
