@@ -124,11 +124,12 @@ describe('Exporters (Definição de Pronto - Arquivos Obrigatórios)', () => {
       mockReport,
     );
 
-    expect(filesWritten.length).toBe(7);
+    expect(filesWritten.length).toBe(8);
 
     const expected = [
       'skills.jsonl',
       'top100.md',
+      'top_by_domain.md',
       'licenses.csv',
       'rejected.jsonl',
       'deadletter.jsonl',

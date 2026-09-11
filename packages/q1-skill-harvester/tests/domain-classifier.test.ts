@@ -62,4 +62,15 @@ describe('DomainClassifier', () => {
     expect(matches.length).toBeGreaterThan(0);
     expect(matches[0].domain).toBe('journalism');
   });
+
+  it('classifies cybersecurity and devsecops skill accurately', () => {
+    const name = 'stride-threat-modeler';
+    const description = 'Cybersecurity threat model and penetration testing with OWASP and SAST analysis';
+    const body = 'Detect vulnerabilities, CVE assessment, devsecops pipeline and reverse engineering defense.';
+    const matches = classifySkillDomains(name, description, body);
+
+    expect(matches.length).toBeGreaterThan(0);
+    expect(matches[0].domain).toBe('cybersecurity');
+    expect(matches[0].weight).toBeGreaterThan(2);
+  });
 });
