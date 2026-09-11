@@ -172,8 +172,15 @@ export default async function handler(req, res) {
     const startTime = Date.now();
     const rawBody = await getRawBody(req);
     const signature = req.headers['x-signature'] || null;
+    const token = (req.headers['authorization'] || '').replace(/^Bearer\s+/i, '') ||
+                  req.headers['x-clickup-token'] ||
+                  req.headers['x-api-key'] ||
+                  req.query?.token ||
+                  req.query?.secret ||
+                  req.query?.key ||
+                  null;
 
-    const auth = verifyClickUpWebhook(rawBody, signature);
+    const auth = verifyClickUpWebhook(rawBody, signature, { token });
 
     if (!auth.ok) {
       // 503 em erro de configuração do servidor, 401 em credencial
