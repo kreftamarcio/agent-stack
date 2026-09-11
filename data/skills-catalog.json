@@ -1,16 +1,16 @@
 {
-  "total_skills": 5278,
-  "extracted_at": "2026-09-11T04:58:34.287Z",
+  "total_skills": 5288,
+  "extracted_at": "2026-09-11T05:10:23.364Z",
   "canonical_version": "5.026-CANONICAL-UNIFIED",
   "engine": "Q1 Agent Stack — Master Skills Extractor & Consolidator",
   "categories": {
     "Product, Growth & Business Ops": 276,
-    "Documents, Automation & Office": 1408,
-    "Security & Compliance": 282,
-    "AI Agents & LLM Engineering": 735,
-    "Design, Frontend & UI/UX": 537,
+    "Documents, Automation & Office": 1409,
+    "Security & Compliance": 283,
+    "AI Agents & LLM Engineering": 740,
+    "Design, Frontend & UI/UX": 538,
     "Evals, Quality Assurance & Testing": 315,
-    "Coding, DevOps & Infra": 1591,
+    "Coding, DevOps & Infra": 1593,
     "Data Science, Analytics & MLOps": 134
   },
   "skills": [
@@ -7529,6 +7529,19 @@
       "path": "skills/q1-agent-stack/modules/agent-browser/SKILL.md"
     },
     {
+      "id": "agent-browser-ref-agnxi-com",
+      "name": "agent-browser-ref-agnxi-com",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para vercel, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/agent-browser-ref-agnxi-com/SKILL.md"
+    },
+    {
       "id": "agent-challenges",
       "name": "agent-challenges",
       "category": "Documents, Automation & Office",
@@ -7995,6 +8008,19 @@
       "automation_ready": true,
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/agent-skill-stack/SKILL.md"
+    },
+    {
+      "id": "agent-skills",
+      "name": "agent-skills",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para GitHub, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/agent-skills/SKILL.md"
     },
     {
       "id": "agent-skills-authoring-rules",
@@ -10855,6 +10881,19 @@
       "automation_ready": true,
       "domain": "agents",
       "path": "skills/q1-agent-stack/modules/asana-automation/SKILL.md"
+    },
+    {
+      "id": "asd-ste100-skill",
+      "name": "asd-ste100-skill",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para ASD, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/asd-ste100-skill/SKILL.md"
     },
     {
       "id": "ask-copilot",
@@ -16759,6 +16798,19 @@
       "path": "skills/q1-agent-stack/modules/cardputer-buddy-19ff48b9203e/SKILL.md"
     },
     {
+      "id": "career-ops-ref-aitoolnet-com",
+      "name": "career-ops-ref-aitoolnet-com",
+      "category": "Documents, Automation & Office",
+      "original_category": "Documents, Automation & Office",
+      "description": "Habilidade técnica canônica e autenticada para GitHub, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "automation",
+      "path": "skills/authenticated-tech-48h/career-ops-ref-aitoolnet-com/SKILL.md"
+    },
+    {
       "id": "cargo-fuzz",
       "name": "cargo-fuzz",
       "category": "Security & Compliance",
@@ -17849,6 +17901,19 @@
       "automation_ready": true,
       "domain": "quality",
       "path": "skills/q1-agent-stack/modules/clerk-auth/SKILL.md"
+    },
+    {
+      "id": "cli-commands",
+      "name": "cli-commands",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Authoritative reference for Hermes terminal commands and command families",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/cli-commands/SKILL.md"
     },
     {
       "id": "cli-creator",
@@ -26260,6 +26325,19 @@
       "automation_ready": true,
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/eas-workflows/SKILL.md"
+    },
+    {
+      "id": "ecc",
+      "name": "ecc",
+      "category": "Coding, DevOps & Infra",
+      "original_category": "Coding, DevOps & Infra",
+      "description": "Habilidade técnica canônica e autenticada para GitHub, cobrindo mcp_integration_tools com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "integration",
+      "path": "skills/authenticated-tech-48h/ecc/SKILL.md"
     },
     {
       "id": "ecl-harness-engineer",
@@ -57761,6 +57839,32 @@
       "path": "skills/authenticated-tech-today/skillctl/SKILL.md"
     },
     {
+      "id": "skills",
+      "name": "skills",
+      "category": "Coding, DevOps & Infra",
+      "original_category": "Coding, DevOps & Infra",
+      "description": "Habilidade técnica canônica e autenticada para GitHub, cobrindo mcp_integration_tools com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "integration",
+      "path": "skills/authenticated-tech-48h/skills/SKILL.md"
+    },
+    {
+      "id": "skillspector",
+      "name": "skillspector",
+      "category": "AI Agents & LLM Engineering",
+      "original_category": "AI Agents & LLM Engineering",
+      "description": "Habilidade técnica canônica e autenticada para NVIDIASkillSpector, cobrindo ai_agents_orchestration com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/skillspector/SKILL.md"
+    },
+    {
       "id": "skin-health-analyzer",
       "name": "skin-health-analyzer",
       "category": "AI Agents & LLM Engineering",
@@ -58825,6 +58929,19 @@
       "automation_ready": true,
       "domain": "context",
       "path": "skills/q1-agent-stack/modules/startup-financial-modeling/SKILL.md"
+    },
+    {
+      "id": "startup-fullstack-delivery",
+      "name": "startup-fullstack-delivery",
+      "category": "Design, Frontend & UI/UX",
+      "original_category": "Design, Frontend & UI/UX",
+      "description": "Habilidade técnica canônica e autenticada para Startup Fullstack Delivery, cobrindo fullstack_frontend com garantias de execução determinística, contratos estritos Zod e blindagem anti-alucinação.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "design",
+      "path": "skills/authenticated-tech-48h/startup-fullstack-delivery/SKILL.md"
     },
     {
       "id": "startup-metrics-framework",
@@ -60736,6 +60853,19 @@
       "automation_ready": true,
       "domain": "automation",
       "path": "skills/q1-agent-stack/modules/templates/SKILL.md"
+    },
+    {
+      "id": "temporal-freshness-verifier",
+      "name": "last30days",
+      "category": "Security & Compliance",
+      "original_category": "Security & Compliance",
+      "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
+      "recommended_trigger": "on_webhook_intent_dispatch",
+      "score": 95,
+      "rank": 500,
+      "automation_ready": true,
+      "domain": "anti-hallucination",
+      "path": "skills/authenticated-tech-48h/temporal-freshness-verifier/SKILL.md"
     },
     {
       "id": "temporal-golang-pro",

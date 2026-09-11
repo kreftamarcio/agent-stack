@@ -13,7 +13,7 @@ Esta habilidade estabelece os procedimentos canônicos para **GitHub** no ecossi
 - **Domínio Canônico:** `integration`
 - **Área Tecnológica:** `MCP_INTEGRATION_TOOLS`
 - **Fonte Primária Indexada (Últimas 24h):** [https://github.com/microsoft/skills](https://github.com/microsoft/skills)
-- **Resumo Técnico:** Manage SKILL.md files as a Foundry-side resource (preview) — author behavioral guidelines once, store via the Skills REST API, load into hosted agent containers ...
+- **Resumo Técnico:** Generate podcast-style audio with Azure OpenAI Realtime API. Full-stack React + ... Manage SKILL.md files as a Foundry-side resource (preview) — author ...
 
 ## 2. Quando Usar (Triggers Positivos)
 - Ative para arquitetar, implementar ou auditar soluções relativas a GitHub.

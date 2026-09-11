@@ -13,7 +13,7 @@ Esta habilidade estabelece os procedimentos canônicos para **qa** no ecossistem
 - **Domínio Canônico:** `quality`
 - **Área Tecnológica:** `QUALITY_TESTING_VERIFICATION`
 - **Fonte Primária Indexada (Últimas 24h):** [https://github.com/topics/qa-skills](https://github.com/topics/qa-skills)
-- **Resumo Técnico:** 50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime. ... agent-skills claude-code agentskills skill-md qa- ...
+- **Resumo Técnico:** 50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent Skills Standard runtime. ... claude-code agentskills skill-md qa-skills. Updated on ...
 
 ## 2. Quando Usar (Triggers Positivos)
 - Ative para arquitetar, implementar ou auditar soluções relativas a qa.

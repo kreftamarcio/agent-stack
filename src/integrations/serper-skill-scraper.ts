@@ -590,77 +590,22 @@ export class SerperSkillScraper {
     const tf = timeframe || this.timeframe || "qdr:d2";
     const raw: SerperSkillQueryInput[] = [
       {
-        q: 'site:github.com "SKILL.md" ("agent" OR "claude" OR "langchain" OR "autogen" OR "antigravity" OR "swarm")',
+        q: 'site:github.com "SKILL.md" ("anthropic" OR "claude" OR "claude code" OR "openai" OR "gpt" OR "gemini")',
         tbs: tf,
         num: 10,
       },
       {
-        q: 'site:github.com "SKILL.md" ("security" OR "audit" OR "vulnerability" OR "pentest" OR "guardrails" OR "trailofbits")',
+        q: 'site:github.com "SKILL.md" ("anthropic api" OR "openai api" OR "gemini api" OR "google ai")',
         tbs: tf,
         num: 10,
       },
       {
-        q: 'site:github.com "SKILL.md" ("devops" OR "kubernetes" OR "terraform" OR "cloudflare" OR "azure" OR "ci/cd")',
+        q: 'site:github.com "SKILL.md" ("claude 3" OR "gpt-4o" OR "gemini 1.5" OR "gemini 2.0")',
         tbs: tf,
         num: 10,
       },
       {
-        q: 'site:github.com "SKILL.md" ("react" OR "next.js" OR "frontend" OR "tailwind" OR "web-vitals" OR "vercel")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("mlops" OR "nvidia" OR "spark" OR "kafka" OR "delta-lake" OR "bigquery" OR "eval")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("rust" OR "golang" OR "backend" OR "microservices" OR "distributed" OR "grpc")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("playwright" OR "vitest" OR "tdd" OR "testing" OR "qa-skills" OR "verification")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("rag" OR "graphrag" OR "vector" OR "embeddings" OR "knowledge-base" OR "hybrid-search")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("whatsapp" OR "messaging" OR "chat-agent" OR "meta-api" OR "baileys" OR "evolution")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("mcp" OR "model-context-protocol" OR "tool-calling" OR "anthropic" OR "json-rpc")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("benchmark" OR "reasoning" OR "evals" OR "cot" OR "reflexion" OR "tree-of-thought")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("grounding" OR "anti-hallucination" OR "fact-checking" OR "citation" OR "provenance")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("supply-chain" OR "sbom" OR "cosign" OR "sigstore" OR "slsa" OR "zero-trust")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("edge" OR "cloudflare-workers" OR "serverless" OR "deno" OR "wasm" OR "hono")',
-        tbs: tf,
-        num: 10,
-      },
-      {
-        q: 'site:github.com "SKILL.md" ("dspy" OR "prompt-engineering" OR "metaprompt" OR "in-context" OR "structured-outputs")',
+        q: 'site:github.com "SKILL.md" ("claude-code" OR "cursor" OR "copilot" OR "antigravity" OR "ai-agent")',
         tbs: tf,
         num: 10,
       },

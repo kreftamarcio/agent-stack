@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-11T04:47:50.373Z",
+  "generatedAt": "2026-09-11T05:10:08.143Z",
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -158519,6 +158519,306 @@
       },
       "modules": [
         "configuration"
+      ]
+    },
+    {
+      "id": "startup-fullstack-delivery",
+      "name": "startup-fullstack-delivery",
+      "domain": "design",
+      "path": "skills/authenticated-tech-48h/startup-fullstack-delivery/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 75,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 310,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:59.376Z"
+      },
+      "modules": [
+        "startup-fullstack-delivery"
+      ]
+    },
+    {
+      "id": "temporal-freshness-verifier",
+      "name": "last30days",
+      "domain": "anti-hallucination",
+      "path": "skills/authenticated-tech-48h/temporal-freshness-verifier/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 100,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 37277,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:10:00.782Z"
+      },
+      "modules": [
+        "temporal-freshness-verifier"
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "skills",
+      "domain": "integration",
+      "path": "skills/authenticated-tech-48h/skills/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 88,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 318,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:54.667Z"
+      },
+      "modules": [
+        "skills"
+      ]
+    },
+    {
+      "id": "ecc",
+      "name": "ecc",
+      "domain": "integration",
+      "path": "skills/authenticated-tech-48h/ecc/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 75,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 309,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:56.208Z"
+      },
+      "modules": [
+        "ecc"
+      ]
+    },
+    {
+      "id": "skillspector",
+      "name": "skillspector",
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/skillspector/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 88,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 315,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:57.711Z"
+      },
+      "modules": [
+        "skillspector"
+      ]
+    },
+    {
+      "id": "career-ops-ref-aitoolnet-com",
+      "name": "career-ops-ref-aitoolnet-com",
+      "domain": "automation",
+      "path": "skills/authenticated-tech-48h/career-ops-ref-aitoolnet-com/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 88,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 319,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:10:00.052Z"
+      },
+      "modules": [
+        "career-ops-ref-aitoolnet-com"
+      ]
+    },
+    {
+      "id": "cli-commands",
+      "name": "cli-commands",
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/cli-commands/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 88,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 15138,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:10:00.612Z"
+      },
+      "modules": [
+        "cli-commands"
+      ]
+    },
+    {
+      "id": "agent-browser-ref-agnxi-com",
+      "name": "agent-browser-ref-agnxi-com",
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/agent-browser-ref-agnxi-com/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 88,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 316,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:10:05.209Z"
+      },
+      "modules": [
+        "agent-browser-ref-agnxi-com"
+      ]
+    },
+    {
+      "id": "agent-skills",
+      "name": "agent-skills",
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/agent-skills/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 75,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 318,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:55.690Z"
+      },
+      "modules": [
+        "agent-skills"
+      ]
+    },
+    {
+      "id": "asd-ste100-skill",
+      "name": "asd-ste100-skill",
+      "domain": "agents",
+      "path": "skills/authenticated-tech-48h/asd-ste100-skill/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 75,
+        "maxScore": 100,
+        "signals": {
+          "hasFrontmatter": true,
+          "hasContracts": true,
+          "noHallucinationPlacebo": true,
+          "zodStrictCompatible": true
+        },
+        "words": 319,
+        "executableTestPresent": true,
+        "measuredAt": "2026-09-11T05:09:55.865Z"
+      },
+      "modules": [
+        "asd-ste100-skill"
       ]
     }
   ]
