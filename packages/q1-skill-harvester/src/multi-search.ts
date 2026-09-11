@@ -42,6 +42,7 @@ interface TavilySearchResponse {
 interface CrawlforgeResultItem {
   title?: string;
   url?: string;
+  link?: string;
   snippet?: string;
 }
 
@@ -206,7 +207,7 @@ export class MultiSearchEngine {
       const results = Array.isArray(data.results) ? data.results : [];
       const items: SearchCandidate[] = results.map((r) => ({
         title: r.title || '',
-        url: r.url || '',
+        url: r.link || r.url || '',
         snippet: r.snippet || '',
         sourceApi: 'crawlforge' as const,
       }));
@@ -262,29 +263,91 @@ export class MultiSearchEngine {
     }
   }
 
+  // 1.1 Serper Batch Search (Ultra High-Throughput)
+  async searchSerperBatch(queries: string[], num = 20): Promise<SearchCandidate[]> {
+    const keys = [this.config.serperApiKey, this.config.serperApiKey2].filter(Boolean) as string[];
+    if (keys.length === 0 || queries.length === 0) return [];
+
+    const payload = queries.map((q) => ({ q, num, tbs: 'qdr:y' }));
+
+    for (let i = 0; i < keys.length; i++) {
+      const apiKey = keys[i];
+      const sourceApi = i === 0 ? ('serper_primary' as const) : ('serper_secondary' as const);
+
+      try {
+        const res = await fetch('https://google.serper.dev/search', {
+          method: 'POST',
+          headers: {
+            'X-API-KEY': apiKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(payload),
+        });
+
+        if (!res.ok) continue;
+
+        const data: unknown = await res.json();
+        const batches: SerperSearchItem[] = Array.isArray(data)
+          ? (data as SerperSearchItem[])
+          : [data as SerperSearchItem];
+
+        const allItems: SearchCandidate[] = [];
+        for (const b of batches) {
+          for (const o of b?.organic ?? []) {
+            if (o.link) {
+              allItems.push({
+                title: o.title || '',
+                url: o.link,
+                snippet: o.snippet || '',
+                sourceApi,
+              });
+            }
+          }
+        }
+
+        this.queriesCount += queries.length;
+        return allItems;
+      } catch {
+        // try next key
+      }
+    }
+
+    return [];
+  }
+
   // Unified Multi-API Discovery
   async discoverAll(queries: string[]): Promise<SearchCandidate[]> {
     const allResults: SearchCandidate[] = [];
     const seenUrls = new Set<string>();
 
-    for (const q of queries) {
-      // Parallel execution across active engines for the query
-      const promises = [
-        this.searchSerper(q, 10),
-        this.searchTavily(q, 10),
-        this.searchCrawlforge(q),
-        this.searchFirecrawl(q),
-      ];
+    // 1. Execute Serper Batch for all queries simultaneously in single call
+    const serperBatchPromise = this.searchSerperBatch(queries, 20);
 
-      const batchOut = await Promise.allSettled(promises);
-      for (const res of batchOut) {
-        if (res.status === 'fulfilled') {
-          for (const item of res.value) {
-            if (item.url && !seenUrls.has(item.url)) {
-              seenUrls.add(item.url);
-              allResults.push(item);
-            }
-          }
+    // 2. Parallel queries across Tavily, CrawlForge and Firecrawl
+    const otherPromises: Array<Promise<SearchCandidate[]>> = [];
+    for (const q of queries) {
+      otherPromises.push(this.searchTavily(q, 10));
+      otherPromises.push(this.searchCrawlforge(q));
+      otherPromises.push(this.searchFirecrawl(q));
+    }
+
+    const [serperResults, ...othersResults] = await Promise.all([
+      serperBatchPromise,
+      ...otherPromises.map((p) => p.catch(() => [] as SearchCandidate[])),
+    ]);
+
+    for (const item of serperResults) {
+      if (item.url && !seenUrls.has(item.url)) {
+        seenUrls.add(item.url);
+        allResults.push(item);
+      }
+    }
+
+    for (const batch of othersResults) {
+      for (const item of batch) {
+        if (item.url && !seenUrls.has(item.url)) {
+          seenUrls.add(item.url);
+          allResults.push(item);
         }
       }
     }

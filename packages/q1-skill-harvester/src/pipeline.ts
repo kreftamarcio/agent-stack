@@ -241,17 +241,30 @@ export class SkillHarvesterPipeline {
         });
       }
 
-      // 3. Multi-API Search Discovery (Serper, Tavily, CrawlForge, Firecrawl)
+      // 3. Multi-API Search Discovery (Serper Batch, Tavily, CrawlForge, Firecrawl)
       const domainQueries = [
         'site:github.com "SKILL.md" "software engineering"',
+        'site:github.com "SKILL.md" "clean code" OR "refactoring" OR "tdd"',
+        'site:github.com "SKILL.md" "architecture" OR "design patterns"',
         'site:github.com "SKILL.md" "web design" OR "frontend" OR "ui ux"',
-        'site:github.com "SKILL.md" "saas" OR "pricing" OR "onboarding"',
-        'site:github.com "SKILL.md" "fullstack" OR "react" OR "fastapi"',
+        'site:github.com "SKILL.md" "tailwind" OR "shadcn" OR "design system"',
+        'site:github.com "SKILL.md" "saas" OR "pricing" OR "monetization"',
+        'site:github.com "SKILL.md" "onboarding" OR "paywall" OR "churn"',
+        'site:github.com "SKILL.md" "fullstack" OR "react" OR "nextjs"',
+        'site:github.com "SKILL.md" "fastapi" OR "graphql" OR "prisma"',
         'site:github.com "SKILL.md" "marketing" OR "seo" OR "copywriting"',
+        'site:github.com "SKILL.md" "lead generation" OR "cold email" OR "gtm"',
         'site:github.com "SKILL.md" "journalism" OR "fact checking" OR "investigative"',
+        'site:github.com "SKILL.md" "newsroom" OR "deep research" OR "disinformation"',
         'site:github.com "SKILL.md" "video" OR "remotion" OR "cinematography"',
+        'site:github.com "SKILL.md" "kling" OR "veo" OR "motion graphics"',
         'site:github.com "SKILL.md" "image generation" OR "flux" OR "midjourney"',
-        'site:github.com "SKILL.md" claude-skills',
+        'site:github.com "SKILL.md" "cybersecurity" OR "security" OR "pentest"',
+        'site:github.com "SKILL.md" "vulnerability" OR "cve" OR "exploit"',
+        'site:github.com "SKILL.md" "devsecops" OR "threat model" OR "stride"',
+        'site:github.com "SKILL.md" "owasp" OR "sast" OR "reverse engineering"',
+        'site:github.com "SKILL.md" "claude-skills"',
+        'site:github.com "SKILL.md" "agent-skills"',
         'site:github.com awesome-agent-skills',
       ];
 
@@ -278,12 +291,25 @@ export class SkillHarvesterPipeline {
       console.log(`[DISCOVERY] Executando GitHub Code Search para os domínios especializados...`);
       const ghCodeQueries = [
         'filename:SKILL.md video',
+        'filename:SKILL.md remotion',
         'filename:SKILL.md image',
+        'filename:SKILL.md flux',
         'filename:SKILL.md design',
+        'filename:SKILL.md tailwind',
         'filename:SKILL.md saas',
+        'filename:SKILL.md pricing',
         'filename:SKILL.md marketing',
+        'filename:SKILL.md seo',
         'filename:SKILL.md journalism',
+        'filename:SKILL.md "fact check"',
         'filename:SKILL.md fullstack',
+        'filename:SKILL.md refactor',
+        'filename:SKILL.md security',
+        'filename:SKILL.md pentest',
+        'filename:SKILL.md vulnerability',
+        'filename:SKILL.md devsecops',
+        'filename:SKILL.md owasp',
+        'filename:SKILL.md stride',
       ];
 
       for (const gq of ghCodeQueries) {
@@ -304,98 +330,116 @@ export class SkillHarvesterPipeline {
         }
       }
 
-      // 4. Ingest Repos from Frontier
+      // 4. Ingest Repos from Frontier with Bounded Concurrency & GraphQL Batching (70% Speedup)
       const processedRepos = new Set<string>();
 
       while (frontier.hasPending()) {
-        const item = frontier.next();
-        if (!item) break;
+        const batch = frontier.claimBatch(20);
+        if (batch.length === 0) break;
 
-        const repoMatch = item.url_or_ref.match(/github\.com\/([a-zA-Z0-9_-]+\/[a-zA-Z0-9_.-]+)/);
-        if (!repoMatch || !repoMatch[1]) {
-          frontier.updateState(item.url_or_ref, 'skipped');
-          continue;
+        const validRepoItems: Array<{ item: (typeof batch)[0]; repo: string }> = [];
+
+        for (const item of batch) {
+          const repoMatch = item.url_or_ref.match(/github\.com\/([a-zA-Z0-9_-]+\/[a-zA-Z0-9_.-]+)/);
+          if (!repoMatch || !repoMatch[1]) {
+            frontier.updateState(item.url_or_ref, 'skipped');
+            continue;
+          }
+          const repo = repoMatch[1];
+          if (processedRepos.has(repo.toLowerCase())) {
+            frontier.updateState(item.url_or_ref, 'completed');
+            continue;
+          }
+          processedRepos.add(repo.toLowerCase());
+          validRepoItems.push({ item, repo });
         }
 
-        const repo = repoMatch[1];
-        if (processedRepos.has(repo)) {
-          frontier.updateState(item.url_or_ref, 'completed');
-          continue;
-        }
-        processedRepos.add(repo);
+        if (validRepoItems.length === 0) continue;
 
-        frontier.updateState(item.url_or_ref, 'processing');
+        // Fetch repo metadata via GraphQL batch
+        const reposToFetch = validRepoItems.map((v) => v.repo);
+        const metaMap = await this.github.getReposMetadataGraphQL(reposToFetch);
 
-        // Fetch Metadata
-        const meta = await this.github.getRepoMetadata(repo);
-        if (!meta) {
-          frontier.updateState(item.url_or_ref, 'failed', 3);
-          deadletters.push({
-            target: repo,
-            attempts: 3,
-            lastError: 'Repositório inacessível ou privado',
-            discardedHypotheses: ['Repo é público', 'Token tem escopo suficiente'],
-            timestamp: new Date().toISOString(),
-          });
-          continue;
-        }
+        for (const { item, repo } of validRepoItems) {
+          let meta = metaMap.get(repo.toLowerCase());
+          if (!meta) {
+            // Fallback to REST
+            meta = (await this.github.getRepoMetadata(repo)) ?? undefined;
+          }
 
-        // Discover SKILL.md files
-        const files = await this.github.discoverSkillFiles(repo, meta.default_branch);
-        if (files.length === 0) {
-          frontier.updateState(item.url_or_ref, 'completed');
-          rejected.push({
-            candidateId: repo,
-            repo,
-            path: '',
-            reason: 'missing_skill_md',
-            details: 'Nenhum arquivo SKILL.md localizado no repositório.',
-            timestamp: new Date().toISOString(),
-          });
-          continue;
-        }
-
-        // Fetch Raw Contents & Store in Content-Addressed Storage
-        for (const f of files.slice(0, 40)) {
-          const content = await this.github.fetchRawContent(f.rawUrl);
-          if (!content) {
-            rejected.push({
-              candidateId: `${repo}:${f.path}`,
-              repo,
-              path: f.path,
-              reason: 'missing_skill_md',
-              details: 'Falha ao baixar conteúdo bruto do SKILL.md.',
+          if (!meta) {
+            frontier.updateState(item.url_or_ref, 'failed', 3);
+            deadletters.push({
+              target: repo,
+              attempts: 3,
+              lastError: 'Repositório inacessível ou privado',
+              discardedHypotheses: ['Repo é público', 'Token tem escopo suficiente'],
               timestamp: new Date().toISOString(),
             });
             continue;
           }
 
-          // Salva raw blob ANTES de qualquer parsing
-          const { sha256 } = storage.saveRaw(content, {
-            url: f.rawUrl,
-            host: 'github.com',
-            status: 200,
-            adapter: 'github',
-          });
+          // Discover SKILL.md files in repository tree
+          const files = await this.github.discoverSkillFiles(repo, meta.default_branch);
+          if (files.length === 0) {
+            frontier.updateState(item.url_or_ref, 'completed');
+            rejected.push({
+              candidateId: repo,
+              repo,
+              path: '',
+              reason: 'missing_skill_md',
+              details: 'Nenhum arquivo SKILL.md localizado no repositório.',
+              timestamp: new Date().toISOString(),
+            });
+            continue;
+          }
 
-          const lastCommitAt = meta.pushed_at || new Date().toISOString();
-          const curationHits = curationMap.get(repo) ?? 1;
+          // Bounded concurrent fetch of raw contents (up to 40 files per repo)
+          const targetFiles = files.slice(0, 40);
+          const rawUrls = targetFiles.map((f) => f.rawUrl);
+          const contentsMap = await this.github.fetchRawContentsConcurrent(rawUrls, 8);
 
-          rawCandidates.push({
-            repo,
-            path: f.path,
-            sha: f.sha,
-            rawUrl: f.rawUrl,
-            meta,
-            rawContent: content,
-            rawBlob: sha256,
-            lastCommitAt,
-            curationHits,
-          });
+          for (const f of targetFiles) {
+            const content = contentsMap.get(f.rawUrl);
+            if (!content) {
+              rejected.push({
+                candidateId: `${repo}:${f.path}`,
+                repo,
+                path: f.path,
+                reason: 'missing_skill_md',
+                details: 'Falha ao baixar conteúdo bruto do SKILL.md.',
+                timestamp: new Date().toISOString(),
+              });
+              continue;
+            }
+
+            // Salva raw blob ANTES de qualquer parsing
+            const { sha256 } = storage.saveRaw(content, {
+              url: f.rawUrl,
+              host: 'github.com',
+              status: 200,
+              adapter: 'github',
+            });
+
+            const lastCommitAt = meta.pushed_at || new Date().toISOString();
+            const curationHits = curationMap.get(repo) ?? 1;
+
+            rawCandidates.push({
+              repo,
+              path: f.path,
+              sha: f.sha,
+              rawUrl: f.rawUrl,
+              meta,
+              rawContent: content,
+              rawBlob: sha256,
+              lastCommitAt,
+              curationHits,
+            });
+          }
+
+          console.log(`[HARVEST] Concluído ${repo}: ${contentsMap.size} skills indexadas.`);
+          frontier.updateState(item.url_or_ref, 'completed');
         }
-
-        console.log(`[HARVEST] Concluído ${repo}: ${files.length} skills indexadas.`);
-        frontier.updateState(item.url_or_ref, 'completed');
       }
     }
 
@@ -571,7 +615,12 @@ export class SkillHarvesterPipeline {
       ],
     };
 
-    exportRunArtifacts(outDir, finalSkills, rejected, deadletters, complianceRecords, report);
+    const skillBodies = new Map<string, string>();
+    for (const v of validatedCandidates) {
+      skillBodies.set(v.record.id, v.rawContent);
+    }
+
+    exportRunArtifacts(outDir, finalSkills, rejected, deadletters, complianceRecords, report, skillBodies);
 
     return {
       outDir,

@@ -6,7 +6,8 @@ export type SpecializedDomain =
   | 'marketing'
   | 'journalism'
   | 'ai_video'
-  | 'ai_image';
+  | 'ai_image'
+  | 'cybersecurity';
 
 export interface DomainMatch {
   domain: SpecializedDomain;
@@ -174,6 +175,36 @@ export const DOMAIN_KEYWORDS: Record<SpecializedDomain, { label: string; keyword
       'og-image',
       'illustration',
       'visual design',
+    ],
+  },
+  cybersecurity: {
+    label: 'Cibersegurança & DevSecOps com IA',
+    keywords: [
+      'cybersecurity',
+      'security',
+      'pentest',
+      'penetration testing',
+      'vulnerability',
+      'cve',
+      'exploit',
+      'threat model',
+      'stride',
+      'red team',
+      'blue team',
+      'appsec',
+      'devsecops',
+      'sast',
+      'dast',
+      'owasp',
+      'reverse engineering',
+      'malware',
+      'security audit',
+      'infosec',
+      'hardening',
+      'incident response',
+      'zero day',
+      'fuzzing',
+      'cryptography',
     ],
   },
 };
