@@ -1,7 +1,6 @@
 ---
 name: convex-sentinel
 description: "Set up Sentinel production error capture in your own Convex deployment."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/sentinel.json — do not edit by hand. -->
@@ -24,9 +23,3 @@ Install `@convex-dev/sentinel` to capture production errors (server function fai
 - Data stays in the user's deployment; never send it to a third party.
 - Sample and cap to control volume and cost.
 - Capturing PROD errors needs a deployed cloud app; install works anonymously.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-sentinel** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

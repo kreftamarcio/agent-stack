@@ -1,7 +1,6 @@
 ---
 name: sponsor-finder
 description: Find which of a GitHub repository's dependencies are sponsorable via GitHub Sponsors. Uses deps.dev API for dependency resolution across npm, PyPI, Cargo, Go, RubyGems, Maven, and NuGet. Checks npm funding metadata, FUNDING.yml files, and web search. Verifies every link. Shows direct and transitive dependencies with OSSF Scorecard health data. Invoke with /sponsor followed by a GitHub owner/repo (e.g. "/sponsor expressjs/express").
-category: "Data, ML & Research"
 ---
 
 # Sponsor Finder
@@ -257,9 +256,3 @@ Sponsoring just {N} people/orgs supports {sponsorable} of your {total} dependenc
 9. **Deduplicate by maintainer.** Group to show real impact of sponsoring one person.
 10. **Show the actionable minimum.** Tell users the fewest sponsorships to support the most deps.
 11. **Minimize intermediate output.** Don't announce each batch. Collect all data, then output one cohesive report.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sponsor-finder** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

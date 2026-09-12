@@ -4,17 +4,17 @@ description: "Turn YouTube talks into local study notes with slides, transcripts
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1469
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/youtube-notetaker/SKILL.md"
+score: 20.21
+rank: 3904
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/youtube-notetaker/SKILL.md"
 license: "MIT"
 ---
 
 # youtube-notetaker
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/youtube-notetaker/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1469 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/youtube-notetaker/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3904 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Turn YouTube talks into local study notes with slides, transcripts, editable ann
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/youtube-notetaker/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/youtube-notetaker/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **youtube-notetaker** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/youtube-notetaker/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/youtube-notetaker/SKILL.md)

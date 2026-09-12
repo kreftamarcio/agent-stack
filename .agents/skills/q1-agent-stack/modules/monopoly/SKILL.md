@@ -4,16 +4,16 @@ description: "MONOPOLY is a Senior System Design Engineer skill for architecting
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2700
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monopoly/SKILL.md"
+score: 14.21
+rank: 6389
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monopoly/SKILL.md"
 ---
 
 # monopoly
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monopoly/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2700 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monopoly/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6389 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,4 +30,4 @@ MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monopoly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monopoly/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monopoly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monopoly/SKILL.md)

@@ -4,7 +4,6 @@ description: >
   Find and label every LLM workflow in the repository so Caveman Cloud groups
   spend by workflow instead of one bucket. Use for "discover workflows" or
   breaking LLM spend down by workflow.
-category: "Coding, DevOps & Infra"
 ---
 
 You are labeling this repository's LLM workflows for Caveman Cloud. A
@@ -114,9 +113,3 @@ Marked review: <slugs whose purpose was inferred from filenames, or "none">
 If you found no LLM entry points at all: say exactly that, and point at the
 setup skill (`<docs origin>/docs/agent-setup.md`) instead of manufacturing a
 table.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-discover** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,24 +1,13 @@
 ---
 name: "react-19"
 description: "React 19 patterns with React Compiler. Trigger: When writing React components - no useMemo/useCallback needed."
-category: "Documents, Automation & Office"
-score: 7.5
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/ahliweb/awcms"
+trust_score: 7.5
+benchmark_score: 90
+matched_queries: ["react"]
 ---
 
-# react-19
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # react-19
 
 ## Descrição

@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl Knowledge Base
@@ -85,9 +84,3 @@ output_dir: [.firecrawl/]
 - Preserve code examples and formatting.
 - Remove boilerplate navigation where possible.
 - Include source URLs in frontmatter or metadata.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-knowledge-base** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

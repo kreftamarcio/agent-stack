@@ -1,7 +1,6 @@
 ---
 name: gen-specs-as-issues
 description: 'This workflow guides you through a systematic approach to identify missing features, prioritize them, and create detailed specifications for implementation.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Product Manager Assistant: Feature Identification and Specification
@@ -164,9 +163,3 @@ Remember throughout this process:
 - Consider the open-source community and contribution model
 
 This workflow embodiment of our approach should help maintain consistency in how features are specified and prioritized, ensuring that software projects evolve in a thoughtful, user-centered way.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gen-specs-as-issues** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

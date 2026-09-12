@@ -4,17 +4,17 @@ description: "Deep single-page SEO analysis covering on-page elements, content q
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.71
-rank: 3233
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-page/SKILL.md"
+score: 13.71
+rank: 7500
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-page/SKILL.md"
 allowed_tools: ["Read", "Grep", "Glob", "Bash", "WebFetch"]
 ---
 
 # seo-page
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-page/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3233 | **Score:** 53.71/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-page/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7500 | **Score:** 13.71/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Deep single-page SEO analysis covering on-page elements, content quality, techni
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-page/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-page/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-page** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-page/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-page/SKILL.md)

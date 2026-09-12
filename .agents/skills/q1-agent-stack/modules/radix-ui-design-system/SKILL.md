@@ -4,16 +4,16 @@ description: "Build accessible design systems with Radix UI primitives. Headless
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 58.04
-rank: 1517
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radix-ui-design-system/SKILL.md"
+score: 18.04
+rank: 3974
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radix-ui-design-system/SKILL.md"
 ---
 
 # radix-ui-design-system
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/radix-ui-design-system/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1517 | **Score:** 58.04/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/radix-ui-design-system/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3974 | **Score:** 18.04/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Build accessible design systems with Radix UI primitives. Headless component cus
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/radix-ui-design-system/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radix-ui-design-system/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **radix-ui-design-system** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/radix-ui-design-system/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radix-ui-design-system/SKILL.md)

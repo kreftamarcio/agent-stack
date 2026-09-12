@@ -4,16 +4,16 @@ description: "Automate changelog generation from commits, PRs, and releases foll
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.09
-rank: 3575
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/changelog-automation/SKILL.md"
+score: 12.09
+rank: 8197
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-oss-maintainer/skills/changelog-automation/SKILL.md"
 ---
 
 # changelog-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/changelog-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3575 | **Score:** 52.09/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-oss-maintainer/skills/changelog-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8197 | **Score:** 12.09/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Automate changelog generation from commits, PRs, and releases following Keep a C
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (14969 bytes)
+- **Files in Skill Hierarchy:** 2 (14995 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/changelog-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/changelog-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **changelog-automation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-oss-maintainer/skills/changelog-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-oss-maintainer/skills/changelog-automation/SKILL.md)

@@ -4,16 +4,16 @@ description: "BullMQ expert for Redis-backed job queues, background processing, 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2277
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bullmq-specialist/SKILL.md"
+score: 14.21
+rank: 5479
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bullmq-specialist/SKILL.md"
 ---
 
 # bullmq-specialist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bullmq-specialist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2277 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bullmq-specialist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5479 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ BullMQ expert for Redis-backed job queues, background processing, and reliable a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bullmq-specialist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bullmq-specialist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bullmq-specialist** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bullmq-specialist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bullmq-specialist/SKILL.md)

@@ -4,11 +4,11 @@ create_native_guardrails.py
 Cria os 5 Guardrails Centrais do Q1 Agent Stack nativamente na lista 1101030000000383.
 """
 
-import urllib.request
-import json
-import time
+import os
 
-token = os.environ.get('CLICKUP_API_KEY', os.environ.get('CLICKUP_API_TOKEN', '***REMOVED***'))
+token = os.environ.get('CLICKUP_API_KEY') or os.environ.get('CLICKUP_API_TOKEN') or ''
+if not token:
+    raise RuntimeError("CLICKUP_API_KEY ou CLICKUP_API_TOKEN é obrigatório no ambiente")
 headers = {
     'Authorization': token,
     'Content-Type': 'application/json'

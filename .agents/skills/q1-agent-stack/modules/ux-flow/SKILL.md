@@ -4,17 +4,17 @@ description: "Design user flows and navigation structure following proven UX pat
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.25
-rank: 3329
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ux-flow/SKILL.md"
+score: 13.25
+rank: 7676
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ux-flow/SKILL.md"
 license: "MIT"
 ---
 
 # ux-flow
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ux-flow/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3329 | **Score:** 53.25/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ux-flow/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7676 | **Score:** 13.25/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Design user flows and navigation structure following proven UX patterns
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ux-flow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ux-flow/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ux-flow** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ux-flow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ux-flow/SKILL.md)

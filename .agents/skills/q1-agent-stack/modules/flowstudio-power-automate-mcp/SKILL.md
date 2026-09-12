@@ -9,7 +9,6 @@ description: >-
   (Pro+), or `flowstudio-power-automate-governance` (Pro+) — each contains the workflow
   narrative, this skill provides the plumbing they all rely on. Requires a
   FlowStudio MCP subscription or compatible server — see https://mcp.flowstudio.app
-category: "Coding, DevOps & Infra"
 ---
 
 # Power Automate via FlowStudio MCP — Foundation
@@ -302,9 +301,3 @@ print(json.dumps(conn, indent=2))   # don't do this
 - [tool-reference.md](references/tool-reference.md) — response shapes and behavioral notes (parameters are in `tool_search`)
 - [action-types.md](references/action-types.md) — Power Automate action type patterns
 - [connection-references.md](references/connection-references.md) — connector reference guide
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **flowstudio-power-automate-mcp** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

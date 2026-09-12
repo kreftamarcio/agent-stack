@@ -2,7 +2,6 @@
 name: claude-md-improver
 description: Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted updates. Also use when the user mentions "CLAUDE.md maintenance" or "project memory optimization".
 tools: Read, Glob, Grep, Bash, Edit
-category: "Coding, DevOps & Infra"
 ---
 
 # CLAUDE.md Improver
@@ -178,9 +177,3 @@ When presenting recommendations, remind users:
 - Testing (commands, patterns)
 - Gotchas (quirks, common mistakes)
 - Workflow (when to do what)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-md-improver** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

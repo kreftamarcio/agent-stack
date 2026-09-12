@@ -4,16 +4,16 @@ description: "Generates high-converting Next.js/React landing pages with Tailwin
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1446
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/landing-page-generator/SKILL.md"
+score: 20.21
+rank: 3854
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/landing-page-generator/SKILL.md"
 ---
 
 # landing-page-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/landing-page-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1446 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/landing-page-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3854 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PA
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/landing-page-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/landing-page-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **landing-page-generator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/landing-page-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/landing-page-generator/SKILL.md)

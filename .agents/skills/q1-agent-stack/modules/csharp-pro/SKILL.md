@@ -4,16 +4,16 @@ description: "Write modern C# code with advanced features like records, pattern 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.73
-rank: 3444
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/csharp-pro/SKILL.md"
+score: 12.73
+rank: 7924
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/csharp-pro/SKILL.md"
 ---
 
 # csharp-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/csharp-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3444 | **Score:** 52.73/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/csharp-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7924 | **Score:** 12.73/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Write modern C# code with advanced features like records, pattern matching, and 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/csharp-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/csharp-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-pro** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/csharp-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/csharp-pro/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: create-architectural-decision-record
 description: 'Create an Architectural Decision Record (ADR) document for AI-optimized decision documentation.'
-category: "Documents & Office"
 ---
 
 # Create Architectural Decision Record
@@ -96,9 +95,3 @@ superseded_by: ""
 - **REF-002**: [External documentation]
 - **REF-003**: [Standards or frameworks referenced]
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-architectural-decision-record** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

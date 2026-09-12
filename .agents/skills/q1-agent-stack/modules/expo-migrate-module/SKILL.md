@@ -3,7 +3,6 @@ name: expo-migrate-module
 description: Framework (OSS). Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use when converting or incrementally adopting @ExpoModule, @JS, @Event, @SharedObject, or @Record in an existing module. Do not use for creating a new module, general Expo SDK upgrades, or Android/Kotlin migrations.
 version: 1.0.0
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Migrate an Expo Module
@@ -112,9 +111,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-migrate-
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-migrate-module** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

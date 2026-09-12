@@ -4,16 +4,16 @@ description: "Master Temporal workflow orchestration with Python SDK. Implements
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2997
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/temporal-python-pro/SKILL.md"
+score: 14.21
+rank: 7037
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/temporal-python-pro/SKILL.md"
 ---
 
 # temporal-python-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/temporal-python-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2997 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/temporal-python-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7037 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Master Temporal workflow orchestration with Python SDK. Implements durable workf
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/temporal-python-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/temporal-python-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **temporal-python-pro** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/temporal-python-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/temporal-python-pro/SKILL.md)

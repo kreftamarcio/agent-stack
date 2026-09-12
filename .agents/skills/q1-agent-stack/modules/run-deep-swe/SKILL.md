@@ -4,17 +4,17 @@ description: "Run reproducible DeepSWE coding-agent benchmark evaluations throug
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2868
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/run-deep-swe/SKILL.md"
+score: 14.21
+rank: 6762
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/run-deep-swe/SKILL.md"
 license: "MIT"
 ---
 
 # run-deep-swe
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/run-deep-swe/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2868 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/run-deep-swe/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6762 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/run-deep-swe/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/run-deep-swe/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **run-deep-swe** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/run-deep-swe/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/run-deep-swe/SKILL.md)

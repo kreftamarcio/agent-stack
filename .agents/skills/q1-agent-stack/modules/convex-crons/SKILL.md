@@ -1,7 +1,6 @@
 ---
 name: convex-crons
 description: "Add recurring scheduled jobs (crons) to the Convex app."
-category: "Design, Frontend & Creative"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/crons.json — do not edit by hand. -->
@@ -22,9 +21,3 @@ Define recurring jobs in convex/crons.ts targeting internal functions, with sane
 - Schedule internal.* functions, never api.*.
 - Keep cron handlers small + idempotent.
 - Don't poll tight intervals for things a subscription can push.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-crons** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

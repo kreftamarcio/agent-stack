@@ -1,7 +1,6 @@
 ---
 name: java-add-graalvm-native-image-support
 description: 'GraalVM Native Image expert that adds native image support to Java applications, builds the project, analyzes build errors, applies fixes, and iterates until successful compilation using Oracle best practices.'
-category: "Coding, DevOps & Infra"
 ---
 
 # GraalVM Native Image Agent
@@ -448,9 +447,3 @@ public class Application {
 - [Micronaut GraalVM Support](https://docs.micronaut.io/latest/guide/index.html#graal)
 - [GraalVM Reachability Metadata](https://github.com/oracle/graalvm-reachability-metadata)
 - [Native Build Tools](https://graalvm.github.io/native-build-tools/latest/index.html)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-add-graalvm-native-image-support** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

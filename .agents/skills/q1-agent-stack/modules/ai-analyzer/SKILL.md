@@ -4,17 +4,17 @@ description: "AI\u9a71\u52a8\u7684\u7efc\u5408\u5065\u5eb7\u5206\u6790\u7cfb\u7e
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 53.91
-rank: 3179
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-analyzer/SKILL.md"
+score: 13.91
+rank: 7405
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-analyzer/SKILL.md"
 allowed_tools: "Read, Grep, Glob, Write"
 ---
 
 # ai-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3179 | **Score:** 53.91/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ai-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7405 | **Score:** 13.91/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ AI驱动的综合健康分析系统，整合多维度健康数据、识别异常
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-analyzer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ai-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-analyzer/SKILL.md)

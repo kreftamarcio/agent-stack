@@ -4,16 +4,16 @@ description: "Agente que simula Steve Jobs \u2014 cofundador da Apple, CEO da Pi
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.93
-rank: 1989
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/steve-jobs/SKILL.md"
+score: 14.93
+rank: 4907
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/steve-jobs/SKILL.md"
 ---
 
 # steve-jobs
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/steve-jobs/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1989 | **Score:** 54.93/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/steve-jobs/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4907 | **Score:** 14.93/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/steve-jobs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/steve-jobs/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **steve-jobs** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/steve-jobs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/steve-jobs/SKILL.md)

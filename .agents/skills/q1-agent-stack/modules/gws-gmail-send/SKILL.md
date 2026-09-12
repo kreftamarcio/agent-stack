@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +send --help"
-category: "Security & Compliance"
 ---
 
 # gmail +send
@@ -66,9 +65,3 @@ gws gmail +send --to alice@example.com --subject 'Hello' --body 'Hi!' --draft
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-gmail-send** (context).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -4,16 +4,16 @@ description: "Quick reference for pipe and flow. Use when user needs to chain fu
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.3
-rank: 3539
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-pipe-ref/SKILL.md"
+score: 12.3
+rank: 8114
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-pipe-ref/SKILL.md"
 ---
 
 # fp-pipe-ref
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fp-pipe-ref/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3539 | **Score:** 52.3/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fp-pipe-ref/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8114 | **Score:** 12.3/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Quick reference for pipe and flow. Use when user needs to chain functions, compo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fp-pipe-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-pipe-ref/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fp-pipe-ref** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fp-pipe-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-pipe-ref/SKILL.md)

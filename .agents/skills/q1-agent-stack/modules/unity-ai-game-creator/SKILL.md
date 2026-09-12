@@ -4,16 +4,16 @@ description: "Transform raw game ideas into complete Unity projects with AI-powe
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3040
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unity-ai-game-creator/SKILL.md"
+score: 14.21
+rank: 7127
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unity-ai-game-creator/SKILL.md"
 ---
 
 # unity-ai-game-creator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unity-ai-game-creator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3040 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unity-ai-game-creator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7127 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Transform raw game ideas into complete Unity projects with AI-powered asset gene
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unity-ai-game-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unity-ai-game-creator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unity-ai-game-creator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unity-ai-game-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unity-ai-game-creator/SKILL.md)

@@ -2,7 +2,6 @@
 name: build-mcpb
 description: This skill should be used when the user wants to "package an MCP server", "bundle an MCP", "make an MCPB", "ship a local MCP server", "distribute a local MCP", discusses ".mcpb files", mentions bundling a Node or Python runtime with their MCP server, or needs an MCP server that interacts with the local filesystem, desktop apps, or OS and must be installable without the user having Node/Python set up.
 version: 0.1.0
-category: "Coding, DevOps & Infra"
 ---
 
 # Build an MCPB (Bundled Local MCP Server)
@@ -198,9 +197,3 @@ Test on a machine **without** your dev toolchain before shipping. "Works on my m
 
 - `references/manifest-schema.md` — full `manifest.json` field reference
 - `references/local-security.md` — path traversal, sandboxing, least privilege
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **build-mcpb** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

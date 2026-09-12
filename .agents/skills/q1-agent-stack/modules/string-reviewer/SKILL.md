@@ -3,7 +3,6 @@ name: string-reviewer
 description: >
   Use this skill when asked to review text and user-facing strings within the codebase. It ensures that these strings follow rules on clarity,
   usefulness, brevity and style.
-category: "Design, Frontend & Creative"
 ---
 
 # String Reviewer
@@ -98,9 +97,3 @@ format. Do not provide suggestions outside of this list..
   - ❌ "{incorrect phrase}"
   - ✅ `"{corrected phrase}"`
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **string-reviewer** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

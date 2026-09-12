@@ -1,24 +1,13 @@
 ---
 name: "kubernetes-security"
 description: "Use when implementing Kubernetes security best practices including RBAC, pod security policies, and network policies."
-category: "Documents, Automation & Office"
-score: 7.5
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/thebushidocollective/han"
+trust_score: 7.5
+benchmark_score: 72
+matched_queries: ["security"]
 ---
 
-# kubernetes-security
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # kubernetes-security
 
 ## Descrição

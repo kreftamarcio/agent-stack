@@ -14,8 +14,7 @@ metadata:
       bins:
         - go
     install: []
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch WebSearch"
-category: "Coding, DevOps & Infra"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch WebSearch
 ---
 
 <!-- markdownlint-disable table-column-style -->
@@ -139,9 +138,3 @@ Follow these influential Go developers and contributors:
 ---
 
 _Note: This guide is regularly updated. Suggest additions via GitHub issues._
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-stay-updated** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

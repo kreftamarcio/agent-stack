@@ -4,16 +4,16 @@ description: "Next.js App Router principles. Server Components, data fetching, r
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.44
-rank: 3295
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nextjs-best-practices/SKILL.md"
+score: 13.44
+rank: 7604
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-web-wizard/skills/nextjs-best-practices/SKILL.md"
 ---
 
 # nextjs-best-practices
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/nextjs-best-practices/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3295 | **Score:** 53.44/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-web-wizard/skills/nextjs-best-practices/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7604 | **Score:** 13.44/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Next.js App Router principles. Server Components, data fetching, routing pattern
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (4177 bytes)
+- **Files in Skill Hierarchy:** 1 (4203 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/nextjs-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nextjs-best-practices/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **nextjs-best-practices** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-web-wizard/skills/nextjs-best-practices/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-web-wizard/skills/nextjs-best-practices/SKILL.md)

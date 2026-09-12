@@ -1,48 +1,43 @@
 ---
 name: computer-use
-description: >-
-  OS/window-level inspection and input in visible local app windows through `orca computer`:
-  native apps, external browser windows (Chrome, Edge, Safari), and app webviews. Not for
-  Orca's embedded browser (use `orca-cli`) or page-only automation (use Playwright or CDP).
-category: "Coding, DevOps & Infra"
+description: Control the local desktop using the `computer` MCP tool from computer-use-mcp. Use when the user asks to operate local Mac/Windows apps, inspect the screen, click UI, type text, press shortcuts, scroll, drag, or interact with native GUI software.
 ---
 
 # Computer Use
 
-This discovery stub loads the version-matched guide from the Orca executable used for this session.
+Use the `computer` MCP tool from the `computer-use` MCP server to operate the user's real local desktop.
 
-## Resolve the CLI for this session
+The only valid tool path for this skill is the MCP tool named `computer`.
+Do not use shell commands to start another desktop automation MCP server, do not install `@anthropic-ai/mcp-computer-use-server`, and do not edit Qwen settings as a fallback.
+If the `computer` tool is not available in the current tool list, stop and tell the user to restart Qwen Code or reconnect the `computer-use` MCP server.
 
-Choose the executable once and reuse it for every later command:
+For browser pages, websites, localhost web apps, web forms, DOM elements, links, inputs, or browser navigation flows, use the `browser-use` skill and the Playwright MCP server instead. Use `computer-use` only when the task requires native OS or app UI that Playwright cannot see.
 
-- If the `ORCA_CLI_COMMAND` environment variable is set, use its value. Orca exports this
-  for managed WSL sessions.
-- Otherwise, in a dev checkout whose session exposes `ORCA_DEV_REPO_ROOT`, use `orca-dev`.
-- Otherwise, on Linux outside an Orca-managed terminal, use `orca-ide`. Never run bare
-  `orca` there — outside Orca's terminals it normally resolves to the
-  GNOME Orca screen reader (`/usr/bin/orca`) and starts speech on the user's machine.
-- Otherwise, use `orca`.
+## Operating Loop
 
-Below, `ORCA` is a placeholder for the executable you resolved. Substitute it before
-running anything; do not create a shell variable or run `ORCA` literally. This works the
-same way in POSIX shells, PowerShell, and cmd.exe.
+1. Observe first with `computer` action `get_screenshot`.
+2. Prefer keyboard shortcuts and typed navigation when practical.
+3. Use coordinate clicks only after a screenshot confirms the target location.
+4. After every action, verify with another `get_screenshot`.
+5. Keep actions small and reversible.
 
-If the selected executable cannot run, report its exact error and stop. Do not fall through
-to another executable, which could silently target a different Orca build.
+## Safety
 
-## Load the version-matched guide before running Orca commands
+Ask for confirmation before destructive, privacy-sensitive, or externally visible actions, including deleting files, sending messages, submitting forms, making purchases, changing security settings, or entering credentials.
 
-```text
-ORCA skills get computer-use
-```
+Do not assume the user wants the whole desktop automated. Operate only the app, window, or workflow they asked for.
 
-Prefer `--json`. Use the selected executable's `--help` for commands or flags the guide does
-not cover. If a command reports that Orca is not running, start it with `ORCA open --json`
-and retry. If `skills get` is unknown, explain that updating Orca restores the guide; use
-`--help` for read-only discovery and do not guess unsupported commands.
+## Tool Notes
 
+- Use `action: "get_screenshot"` to establish the coordinate frame.
+- Use `action: "left_click"`, `action: "right_click"`, `action: "middle_click"`, `action: "double_click"`, `action: "mouse_move"`, and `action: "left_click_drag"` for pointer actions.
+- Use `action: "type"` for text input.
+- Use `action: "key"` for keys or key combinations.
+- Use `action: "scroll"` for scrolling.
+- The tool uses a single MCP tool named `computer`; do not look for separate tools named `click` or `screenshot`.
 
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **computer-use** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stablyai.
-- Consulta a padrões canônicos de implementação e boas práticas.
+## Platform Notes
+
+On macOS, the user may need to grant Accessibility and Screen Recording permissions to the Node/npm process that runs the MCP server.
+
+On Windows, the desktop must be unlocked and interactive for GUI input to work reliably.

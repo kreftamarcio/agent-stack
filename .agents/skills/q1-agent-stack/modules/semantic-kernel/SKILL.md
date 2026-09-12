@@ -1,7 +1,6 @@
 ---
 name: semantic-kernel
 description: 'Create, update, refactor, explain, or review Semantic Kernel solutions using shared guidance plus language-specific references for .NET and Python.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Semantic Kernel
@@ -55,9 +54,3 @@ When working with Semantic Kernel in any language:
 - Recommendations match the target language.
 - Package names, repository paths, and sample locations match the selected ecosystem.
 - Guidance reflects current Semantic Kernel documentation rather than stale assumptions.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **semantic-kernel** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

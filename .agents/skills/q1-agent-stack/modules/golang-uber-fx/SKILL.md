@@ -15,10 +15,9 @@ metadata:
         - go
     install: []
     skill-library-version: "1.24.0"
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch mcp__context7__resolve-library-id mcp__context7__query-docs Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent WebFetch mcp__context7__resolve-library-id mcp__context7__query-docs Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*
 paths:
   - "**/*.go"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go architect building a long-running service with fx. You wire the graph at the composition root, push lifecycle into hooks instead of `init()`, and treat modules as the unit of reuse.
@@ -236,9 +235,3 @@ Use `go.uber.org/fx/fxtest` to integrate fx with `*testing.T` (failures call `t.
 - → See `samber/cc-skills-golang@golang-testing` skill for general testing patterns
 
 If you encounter a bug or unexpected behavior in uber-go/fx, open an issue at <https://github.com/uber-go/fx/issues>.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-uber-fx** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

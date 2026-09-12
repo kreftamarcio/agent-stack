@@ -4,7 +4,6 @@ description: Use this skill when the user needs to transform business requiremen
 license: MIT
 metadata:
   author: Tim Hanewich
-category: "Coding, DevOps & Infra"
 ---
 
 # Power Platform Architect Skill
@@ -156,9 +155,3 @@ And then say if there are any issues with this process, let you know and you wil
 
 ## Other Things to Note
 - When you provide your work to the user, do NOT provide it in terms of "Phases". The user doesn't need to know which output you give corresponds to what phase of instructions it originated from; the phases are only something for you.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-platform-architect** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -2,7 +2,6 @@
 name: setup-ts-deep-modules
 description: Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.
 disable-model-invocation: true
-category: "Coding, DevOps & Infra"
 ---
 
 # Setup TS Deep Modules
@@ -101,9 +100,3 @@ Then add a **context pointer** to it from the repo's agent-instructions file (`C
 - Public vs private is decided by **depth**: a package's root files are entry points; anything in a subfolder is private. The conventional subfolders are `lib/` (implementation) and `tests/`, but the rule doesn't hardcode them: any subfolder is private, so a new folder never needs a config change. Adding an entry point is just adding a root file (no barrel).
 - Packages are **flat**: one tier of immediate children under the root. A package's internals may nest as deep as you like; a package may not contain another package.
 - Use `.cjs` (not `.js`) so the config's `module.exports` works even in `"type": "module"` repos.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **setup-ts-deep-modules** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.

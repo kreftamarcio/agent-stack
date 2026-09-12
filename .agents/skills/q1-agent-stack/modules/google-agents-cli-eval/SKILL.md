@@ -17,7 +17,6 @@ metadata:
     bins:
       - agents-cli
     install: "uv tool install google-agents-cli"
-category: "Coding, DevOps & Infra"
 ---
 
 # Agent Evaluation Guide
@@ -376,9 +375,3 @@ Don't assert that eval passes — show the evidence. Concrete output prevents fa
 - `/google-agents-cli-scaffold` — Project creation and enhancement with `agents-cli scaffold create` / `scaffold enhance`
 - `/google-agents-cli-deploy` — Deployment targets, CI/CD pipelines, and production workflows
 - `/google-agents-cli-observability` — Cloud Trace, logging, and monitoring for debugging agent behavior
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **google-agents-cli-eval** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

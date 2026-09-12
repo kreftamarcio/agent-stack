@@ -63,7 +63,7 @@ def run_audit():
             "justification": "NIST CSRC & OWASP ASVS 5",
             "corrected": "authenticate repository origin and integrity",
             "impact": ["Blindagem de acesso", "Zero colaboradores externos"],
-            "evidence": ["gh repo view kreftamarcio/tacoclip", "100% privado"],
+            "evidence": ["gh repo view sheenabrantleybfl8f-png/tacoclip", "100% privado"],
             "confidence": 1.0,
             "verdict": "PASS"
         },
@@ -131,7 +131,7 @@ def run_audit():
 
     report = {
         "execution": {
-            "scope": "Auditoria Canônica e Extração de Repositórios GitHub (@kreftamarcio)",
+            "scope": "Auditoria Canônica e Extração de Repositórios GitHub (@sheenabrantleybfl8f-png)",
             "analyzed_units": analyzed_units,
             "detected_occurrences": len(units),
             "false_synonyms": len(false_synonym_pairs),

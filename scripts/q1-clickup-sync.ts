@@ -56,19 +56,6 @@ async function main(): Promise<void> {
     const result = await engine.executeSync();
 
     if (!result.success) {
-      const isPrContext = process.env.GITHUB_EVENT_NAME === "pull_request";
-      const isAuthError =
-        result.error?.includes("401") ||
-        result.error?.includes("Token invalid") ||
-        result.error?.includes("OAUTH_025");
-
-      if (isPrContext || isAuthError) {
-        console.warn(
-          `::warning::[q1-clickup-sync] Sincronização com ClickUp Brain ignorada (${result.error}). Prosseguindo sem bloquear o pipeline.`
-        );
-        process.exit(0);
-      }
-
       console.error(`::error::Falha na sincronização com o ClickUp Brain: ${result.error}`);
       process.exit(1);
     }
@@ -81,19 +68,6 @@ async function main(): Promise<void> {
     process.exit(0);
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : String(err);
-    const isPrContext = process.env.GITHUB_EVENT_NAME === "pull_request";
-    const isAuthError =
-      message.includes("401") ||
-      message.includes("Token invalid") ||
-      message.includes("OAUTH_025");
-
-    if (isPrContext || isAuthError) {
-      console.warn(
-        `::warning::[q1-clickup-sync] Erro de autenticação/contexto ClickUp Brain (${message}). Prosseguindo sem bloquear o pipeline.`
-      );
-      process.exit(0);
-    }
-
     console.error(`::error::Erro inesperado durante a execução de q1-clickup-sync: ${message}`);
     process.exit(1);
   }

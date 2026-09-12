@@ -4,16 +4,16 @@ description: "Completely delete and rewrite a file or module from scratch when s
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2834
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/re-create/SKILL.md"
+score: 14.21
+rank: 6690
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/re-create/SKILL.md"
 ---
 
 # re-create
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/re-create/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2834 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/re-create/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6690 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Completely delete and rewrite a file or module from scratch when structural rot 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/re-create/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/re-create/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **re-create** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/re-create/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/re-create/SKILL.md)

@@ -4,16 +4,16 @@ description: "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blu
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 58.12
-rank: 1514
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/007/SKILL.md"
+score: 18.12
+rank: 3970
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/007/SKILL.md"
 ---
 
 # 007
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/007/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1514 | **Score:** 58.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/007/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3970 | **Score:** 18.12/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/007/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/007/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **007** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/007/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/007/SKILL.md)

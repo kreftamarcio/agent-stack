@@ -4,16 +4,16 @@ description: "Implement data quality validation with Great Expectations, dbt tes
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.19
-rank: 3554
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-quality-frameworks/SKILL.md"
+score: 12.19
+rank: 8148
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/data-quality-frameworks/SKILL.md"
 ---
 
 # data-quality-frameworks
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/data-quality-frameworks/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3554 | **Score:** 52.19/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-engineering/skills/data-quality-frameworks/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8148 | **Score:** 12.19/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Implement data quality validation with Great Expectations, dbt tests, and data c
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (17155 bytes)
+- **Files in Skill Hierarchy:** 2 (17181 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/data-quality-frameworks/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-quality-frameworks/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **data-quality-frameworks** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-engineering/skills/data-quality-frameworks/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/data-quality-frameworks/SKILL.md)

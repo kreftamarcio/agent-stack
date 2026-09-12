@@ -4,16 +4,16 @@ description: "Provide comprehensive techniques for testing REST, SOAP, and Graph
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2098
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-fuzzing-bug-bounty/SKILL.md"
+score: 14.21
+rank: 5116
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty/SKILL.md"
 ---
 
 # api-fuzzing-bug-bounty
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/api-fuzzing-bug-bounty/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2098 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5116 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/api-fuzzing-bug-bounty/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-fuzzing-bug-bounty/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **api-fuzzing-bug-bounty** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty/SKILL.md)

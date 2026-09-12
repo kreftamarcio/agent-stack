@@ -1,48 +1,34 @@
 ---
-name: grilling
-description: >-
-  Interviews the user relentlessly about a plan, decision, or idea until every
-  branch of the decision tree is resolved. Use when the user wants to
-  stress-test their thinking, sharpen a plan or design before acting, or uses
-  any 'grill' trigger phrase (e.g. "grill me on this").
-allowed-tools:
-  - Read
-  - Grep
-  - Glob
-  - AskUserQuestion
+name: "grilling"
+description: "Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases."
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 12.13
+rank: 8172
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grilling/SKILL.md"
+license: "MIT"
 ---
 
-# Grilling
+# grilling
 
-Interview the user relentlessly about every aspect of the plan, decision, or
-idea until you reach a shared understanding. Walk down each branch of the
-decision tree, resolving dependencies between decisions one-by-one. For each
-question, provide your recommended answer.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/grilling/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8172 | **Score:** 12.13/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `medium`  
 
-Ask the questions one at a time, waiting for feedback on each question before
-continuing. Asking multiple questions at once is bewildering.
+## Description
+Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.
 
-If a *fact* can be found by exploring the environment (filesystem, tools,
-etc.), look it up rather than asking. The *decisions*, though, are the
-user's — put each one to them and wait for their answer.
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1769 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Do not act on the plan until the user confirms a shared understanding has been
-reached.
-
-## When to Use
-
-- The user wants to stress-test a plan, design, or decision before committing
-  to it
-- A feature request or design has unresolved ambiguities that should be
-  surfaced and decided before implementation
-- The user explicitly asks to be grilled, interviewed, or challenged on their
-  thinking
-
-## When NOT to Use
-
-- The user has already made their decisions and wants execution — grilling
-  after the fact is friction, not rigor
-- The user is brainstorming and needs divergent options generated; grilling
-  converges on decisions rather than generating alternatives
-- The question is a simple factual one that exploration or a direct answer
-  resolves
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/grilling/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grilling/SKILL.md)

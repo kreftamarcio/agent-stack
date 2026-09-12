@@ -4,17 +4,17 @@ description: "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fi
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.93
-rank: 1832
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-qa-result-triage/SKILL.md"
+score: 15.93
+rank: 4597
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-qa-result-triage/SKILL.md"
 license: "FSL-1.1-ALv2"
 ---
 
 # agent-qa-result-triage
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-qa-result-triage/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1832 | **Score:** 55.93/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-qa-result-triage/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4597 | **Score:** 15.93/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure ca
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-qa-result-triage/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-qa-result-triage/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-qa-result-triage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-qa-result-triage/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-qa-result-triage/SKILL.md)

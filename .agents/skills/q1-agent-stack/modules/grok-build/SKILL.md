@@ -4,17 +4,17 @@ description: "Delegate well-specified implementation tasks to xAI's Grok Build C
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1607
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/grok-build/SKILL.md"
+score: 17.21
+rank: 4157
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grok-build/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # grok-build
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/grok-build/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1607 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/grok-build/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4157 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Delegate well-specified implementation tasks to xAI's Grok Build CLI running hea
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/grok-build/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/grok-build/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **grok-build** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/grok-build/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/grok-build/SKILL.md)

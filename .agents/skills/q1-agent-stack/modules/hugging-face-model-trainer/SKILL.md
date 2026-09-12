@@ -4,17 +4,17 @@ description: "Train or fine-tune language and vision models using TRL (Transform
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 59.71
-rank: 1477
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-model-trainer/SKILL.md"
+score: 19.71
+rank: 3916
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-model-trainer/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-model-trainer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-model-trainer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1477 | **Score:** 59.71/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-model-trainer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3916 | **Score:** 19.71/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Train or fine-tune language and vision models using TRL (Transformer Reinforceme
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-model-trainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-model-trainer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-model-trainer** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-model-trainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-model-trainer/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: react18-legacy-context
 description: 'Provides the complete migration pattern for React legacy context API (contextTypes, childContextTypes, getChildContext) to the modern createContext API. Use this skill whenever migrating legacy context in class components - this is always a cross-file migration requiring the provider AND all consumers to be updated together. Use it before touching any contextTypes or childContextTypes code, because migrating only the provider without the consumers (or vice versa) will cause a runtime failure. Always read this skill before writing any context migration - the cross-file coordination steps here prevent the most common context migration bugs.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React 18 Legacy Context Migration
@@ -46,9 +45,3 @@ grep -rn "this\.context\." src/ --include="*.js" --include="*.jsx" | grep -v "\.
 - **`references/single-context.md`** - complete migration for one context (theme, auth, etc.) with provider + class consumer + function consumer
 - **`references/multi-context.md`** - apps with multiple legacy contexts (nested providers, multiple consumers of different contexts)
 - **`references/context-file-template.md`** - the standard file structure for a new context module
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react18-legacy-context** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

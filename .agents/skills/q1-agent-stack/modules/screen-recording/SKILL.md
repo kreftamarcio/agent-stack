@@ -1,7 +1,6 @@
 ---
 name: screen-recording
 description: 'Create annotated animated GIF demos and screen recordings for pull requests and documentation. Covers frame capture, timing, imageio-based GIF creation, and per-frame annotation workflows.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Screen Recording

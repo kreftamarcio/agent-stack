@@ -4,17 +4,17 @@ description: "Design free tiers that convert to paid without creating resentment
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2500
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/free-tier-strategy/SKILL.md"
+score: 14.21
+rank: 5958
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/free-tier-strategy/SKILL.md"
 license: "MIT"
 ---
 
 # free-tier-strategy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/free-tier-strategy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2500 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/free-tier-strategy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5958 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,4 +31,4 @@ Design free tiers that convert to paid without creating resentment or abuse. Tri
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/free-tier-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/free-tier-strategy/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/free-tier-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/free-tier-strategy/SKILL.md)

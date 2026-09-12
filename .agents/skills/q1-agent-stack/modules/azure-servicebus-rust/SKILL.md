@@ -4,17 +4,17 @@ description: "Azure Service Bus library for Rust. Send and receive messages usin
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2229
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/azure-servicebus-rust/SKILL.md"
+score: 14.21
+rank: 5383
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/azure-servicebus-rust/SKILL.md"
 license: "MIT"
 ---
 
 # azure-servicebus-rust
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/azure-servicebus-rust/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2229 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/azure-servicebus-rust/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5383 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,4 +31,4 @@ Azure Service Bus library for Rust. Send and receive messages using queues, topi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/azure-servicebus-rust/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/azure-servicebus-rust/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/azure-servicebus-rust/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/azure-servicebus-rust/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: feature-smoke-test
 description: 针对 Kimi Code CLI 的新增或变更功能，规划并执行可重复的端到端冒烟测试。从 git diff 推断功能边界，读取相关文档和代码，设计测试 prompt，以 --print 非交互模式运行本地 CLI，检查进程退出码和 session 产物，总结预期与实际行为之间的差异。发现问题时自动启动多路并行探查以定位根因。
-category: "Coding, DevOps & Infra"
 ---
 
 冒烟测试是运行时验证，不是写完 prompt 或读完代码就结束。必须实际执行、实际检查产物。
@@ -184,9 +183,3 @@ uv run python .agents/skills/feature-smoke-test/scripts/inspect_session.py --sha
 - **证据链**：从触发 prompt → 代码路径 → 出错点 → 产物表现的完整链路
 - **修复建议**：最小改动方案，附具体文件和行号
 - **回归风险**：修复后需要额外验证的相关功能
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **feature-smoke-test** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

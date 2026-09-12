@@ -1,7 +1,6 @@
 ---
 name: convex-self-heal
 description: "Production error → triaged, root-caused, repaired, and certified (tsc + rehearsal + reproduce-then-gone) fix PR for a human to merge — then confirm the error stops recurring. Never auto-merges."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/self-heal.json — do not edit by hand. -->
@@ -37,9 +36,3 @@ Sentry/Datadog/Vercel can go error→investigate→draft-PR, but they treat the 
 - Close the loop for real: after merge+deploy, confirm the error signature stops recurring via the sentinel table + logs (not insights, which only sees perf events); reopen if it persists.
 - Every action is logged to an append-only, auditable record; data residency stays in the user's own deployment (sentinel discipline).
 - If root cause is unclear, STOP and report — an uncertain fix is worse than an open, visible error.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-self-heal** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

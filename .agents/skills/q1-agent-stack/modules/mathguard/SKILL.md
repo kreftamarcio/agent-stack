@@ -4,17 +4,17 @@ description: "Math-heavy escalation for n >= 10^6 \u2014 Bloom, HyperLogLog, Cou
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2671
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mathguard/SKILL.md"
+score: 14.21
+rank: 6333
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mathguard/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # mathguard
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mathguard/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2671 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mathguard/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6333 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/L
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mathguard/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mathguard/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mathguard** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mathguard/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mathguard/SKILL.md)

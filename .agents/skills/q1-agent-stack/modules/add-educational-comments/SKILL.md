@@ -1,7 +1,6 @@
 ---
 name: add-educational-comments
 description: 'Add educational comments to the file specified, or prompt asking for file to comment if one is not provided.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Add Educational Comments
@@ -127,9 +126,3 @@ Interpret `Line Numer = no` as `Line Number Referencing = no` and adjust behavio
 - Confirm all educational comments follow the configuration and the **Educational Commenting Rules**.
 - Provide clarifying suggestions only when they aid learning.
 - When a file has been processed before, refine existing comments instead of expanding line count.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **add-educational-comments** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

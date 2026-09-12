@@ -4,16 +4,16 @@ description: "Identify technical debt from actual code and change history, estim
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2326
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-cleanup-tech-debt/SKILL.md"
+score: 14.21
+rank: 5584
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-cleanup-tech-debt/SKILL.md"
 ---
 
 # codebase-cleanup-tech-debt
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/codebase-cleanup-tech-debt/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2326 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/codebase-cleanup-tech-debt/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5584 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Identify technical debt from actual code and change history, estimate its impact
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/codebase-cleanup-tech-debt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-cleanup-tech-debt/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codebase-cleanup-tech-debt** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/codebase-cleanup-tech-debt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-cleanup-tech-debt/SKILL.md)

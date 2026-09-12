@@ -4,17 +4,17 @@ description: "Audit and repair repository hygiene across artifacts, dependencies
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2848
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/repo-maintainer/SKILL.md"
+score: 14.21
+rank: 6722
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/repo-maintainer/SKILL.md"
 license: "MIT"
 ---
 
 # repo-maintainer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/repo-maintainer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2848 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/repo-maintainer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6722 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Gi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/repo-maintainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/repo-maintainer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **repo-maintainer** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/repo-maintainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/repo-maintainer/SKILL.md)

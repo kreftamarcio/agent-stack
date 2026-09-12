@@ -1,7 +1,6 @@
 ---
 name: hyperframes-registry
 description: Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every block matching a tag, wiring an installed item into index.html, or working with hyperframes.json. Covers discovery, install locations, block sub-composition wiring, component snippet merging, and authoring a new block or component to contribute upstream (idea → scaffold → validate → PR).
-category: "Coding, DevOps & Infra"
 ---
 
 # HyperFrames Registry
@@ -144,9 +143,3 @@ See [discovery.md](./references/discovery.md) for details on filtering by type a
 ## Contributing a new block or component
 
 To author a NEW registry item (caption style, VFX block, transition, lower third, or a reusable component) and ship it as an upstream PR — not install an existing one — follow the full idea → scaffold → build → validate → preview → ship workflow in [contributing.md](./references/contributing.md). Copy-paste starter templates (caption / VFX / component / `registry-item.json`) are in [templates.md](./references/templates.md).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hyperframes-registry** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo HeyGen.
-- Consulta a padrões canônicos de implementação e boas práticas.

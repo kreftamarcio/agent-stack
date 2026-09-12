@@ -1,7 +1,6 @@
 ---
 name: oo-component-documentation
 description: 'Create or update standardized object-oriented component documentation using a shared template plus mode-specific guidance for new and existing docs.'
-category: "Coding, DevOps & Infra"
 ---
 
 # OO Component Documentation
@@ -73,9 +72,3 @@ Choose the workflow before writing anything:
 - Front matter fields are accurate for the selected mode.
 - Examples and diagrams match the implementation.
 - Any unknowns, gaps, or assumptions are explicitly called out.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **oo-component-documentation** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

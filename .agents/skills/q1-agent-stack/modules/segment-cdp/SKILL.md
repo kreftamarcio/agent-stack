@@ -4,16 +4,16 @@ description: "Expert patterns for Segment Customer Data Platform including Analy
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 55.24
-rank: 1912
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/segment-cdp/SKILL.md"
+score: 15.24
+rank: 4753
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/segment-cdp/SKILL.md"
 ---
 
 # segment-cdp
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/segment-cdp/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1912 | **Score:** 55.24/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/segment-cdp/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4753 | **Score:** 15.24/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert patterns for Segment Customer Data Platform including Analytics.js, serve
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/segment-cdp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/segment-cdp/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **segment-cdp** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/segment-cdp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/segment-cdp/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: react18-lifecycle-patterns
 description: 'Provides exact before/after migration patterns for the three unsafe class component lifecycle methods - componentWillMount, componentWillReceiveProps, and componentWillUpdate - targeting React 18.3.1. Use this skill whenever a class component needs its lifecycle methods migrated, when deciding between getDerivedStateFromProps vs componentDidUpdate, when adding getSnapshotBeforeUpdate, or when fixing React 18 UNSAFE_ lifecycle warnings. Always use this skill before writing any lifecycle migration code - do not guess the pattern from memory, the decision trees here prevent the most common migration mistakes.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React 18 Lifecycle Patterns
@@ -62,9 +61,3 @@ Read the full reference file for the lifecycle method you are migrating:
 - **`references/componentWillUpdate.md`** - getSnapshotBeforeUpdate + componentDidUpdate pairing
 
 Read the relevant file before writing any migration code.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react18-lifecycle-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Guided interview to Gold Code (100% AI-Readiness). Use when helpin
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2475
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-go/SKILL.md"
+score: 14.21
+rank: 5900
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-go/SKILL.md"
 license: "MIT"
 ---
 
 # faf-go
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/faf-go/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2475 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/faf-go/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5900 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Guided interview to Gold Code (100% AI-Readiness). Use when helping users improv
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/faf-go/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-go/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **faf-go** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/faf-go/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-go/SKILL.md)

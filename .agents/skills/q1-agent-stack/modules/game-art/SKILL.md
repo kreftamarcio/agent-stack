@@ -4,16 +4,16 @@ description: "Game art principles. Visual style selection, asset pipeline, anima
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.11
-rank: 3123
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/game-art/SKILL.md"
+score: 14.11
+rank: 7292
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/game-art/SKILL.md"
 ---
 
 # game-art
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/game-development/game-art/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3123 | **Score:** 54.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/game-development/game-art/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7292 | **Score:** 14.11/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Game art principles. Visual style selection, asset pipeline, animation workflow.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/game-development/game-art/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/game-art/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **game-art** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/game-development/game-art/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/game-art/SKILL.md)

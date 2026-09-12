@@ -4,17 +4,17 @@ description: "Generate SEO-optimized competitor comparison and alternatives page
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2905
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-competitor-pages/SKILL.md"
+score: 14.21
+rank: 6845
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-competitor-pages/SKILL.md"
 allowed_tools: ["Read", "Grep", "Glob", "Bash", "WebFetch"]
 ---
 
 # seo-competitor-pages
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-competitor-pages/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2905 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-competitor-pages/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6845 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Generate SEO-optimized competitor comparison and alternatives pages. Covers "X v
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-competitor-pages/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-competitor-pages/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-competitor-pages** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-competitor-pages/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-competitor-pages/SKILL.md)

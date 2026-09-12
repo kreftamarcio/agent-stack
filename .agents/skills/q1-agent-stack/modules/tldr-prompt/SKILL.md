@@ -1,7 +1,6 @@
 ---
 name: tldr-prompt
 description: 'Create tldr summaries for GitHub Copilot files (prompts, agents, instructions, collections), MCP servers, or documentation from URLs and queries.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # TLDR Prompt
@@ -303,9 +302,3 @@ Your output is complete when:
 - ✓ Content accurately reflects the source file's/documentation's purpose and usage
 - ✓ Response verbosity is appropriate for chat context (inline chat vs chat view)
 - ✓ MCP server content includes setup and tool usage examples when applicable
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tldr-prompt** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

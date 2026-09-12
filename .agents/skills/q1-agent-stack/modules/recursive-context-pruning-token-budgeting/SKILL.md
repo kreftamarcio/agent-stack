@@ -4,16 +4,16 @@ description: "Optimizes AI agent performance by pruning redundant context, manag
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.99
-rank: 3162
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/recursive-context-pruning-token-budgeting/SKILL.md"
+score: 13.99
+rank: 7375
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/recursive-context-pruning-token-budgeting/SKILL.md"
 ---
 
 # recursive-context-pruning-token-budgeting
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/recursive-context-pruning-token-budgeting/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3162 | **Score:** 53.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/recursive-context-pruning-token-budgeting/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7375 | **Score:** 13.99/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Optimizes AI agent performance by pruning redundant context, managing token usag
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/recursive-context-pruning-token-budgeting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/recursive-context-pruning-token-budgeting/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recursive-context-pruning-token-budgeting** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/recursive-context-pruning-token-budgeting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/recursive-context-pruning-token-budgeting/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: migrate-radix-to-base
 description: Migrates React projects and components from Radix UI to Base UI. Use when asked to migrate from radix, move to base-ui, convert radix primitives, or switch a shadcn project's base library. Handles single components ("migrate accordion") and whole projects.
-category: "Design, Frontend & Creative"
 ---
 
 # Radix UI -> Base UI migration
@@ -172,9 +171,3 @@ grep -n "radix-ui\|@radix-ui" on this component's files>
 dialogs, keyboard nav + typeahead on menus/select, tooltip delay feel,
 slider commit events. Concrete steps, one minute of clicking>
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **migrate-radix-to-base** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (shadcn).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

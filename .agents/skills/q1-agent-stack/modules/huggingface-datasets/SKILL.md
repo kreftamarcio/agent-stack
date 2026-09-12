@@ -1,7 +1,6 @@
 ---
 name: huggingface-datasets
 description: Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.
-category: "Coding, DevOps & Infra"
 ---
 
 # Hugging Face Dataset Viewer
@@ -106,9 +105,3 @@ Default to private dataset repos because traces can contain prompts, file paths,
 hf repos create <namespace>/<repo> --type dataset --private --exist-ok
 hf upload <namespace>/<repo> ~/.codex/sessions codex/<project-or-cwd> --type dataset
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **huggingface-datasets** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Hugging Face).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

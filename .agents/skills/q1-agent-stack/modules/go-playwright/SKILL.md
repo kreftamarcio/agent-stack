@@ -4,16 +4,16 @@ description: "Expert capability for robust, stealthy, and efficient browser auto
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2542
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/go-playwright/SKILL.md"
+score: 14.21
+rank: 6051
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/go-playwright/SKILL.md"
 ---
 
 # go-playwright
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/go-playwright/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2542 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/go-playwright/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6051 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert capability for robust, stealthy, and efficient browser automation using P
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/go-playwright/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/go-playwright/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **go-playwright** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/go-playwright/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/go-playwright/SKILL.md)

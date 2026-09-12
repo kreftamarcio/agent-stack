@@ -1,7 +1,6 @@
 ---
 name: java-helidon
 description: 'Get best practices for developing applications with Helidon 4 (SE and MP). Use when working with Helidon SE or Helidon MP, HttpService routing, Helidon DB Client, MicroProfile Config, Helidon Security, or Helidon testing in Java 21+ projects.'
-category: "Evals, Testing & Quality"
 ---
 
 # Helidon Best Practices
@@ -434,9 +433,3 @@ public record Customer(String id, String name) {
 - **CORS:** Configure allowed origins explicitly. Do not combine wildcard origins with credentials.
 - **Secrets:** Store secrets in protected environment configuration or a dedicated secret-management system.
 - **Outbound Requests:** Validate outbound destinations to reduce server-side request forgery risks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-helidon** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

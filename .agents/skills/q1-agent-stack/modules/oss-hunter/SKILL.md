@@ -4,16 +4,16 @@ description: "Automatically hunt for high-impact OSS contribution opportunities 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.9
-rank: 3410
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/oss-hunter/SKILL.md"
+score: 12.9
+rank: 7844
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/oss-hunter/SKILL.md"
 ---
 
 # oss-hunter
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/oss-hunter/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3410 | **Score:** 52.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/oss-hunter/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7844 | **Score:** 12.9/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automatically hunt for high-impact OSS contribution opportunities in trending re
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/oss-hunter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/oss-hunter/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **oss-hunter** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/oss-hunter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/oss-hunter/SKILL.md)

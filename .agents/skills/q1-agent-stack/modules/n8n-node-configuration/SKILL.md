@@ -4,16 +4,16 @@ description: "Operation-aware node configuration guidance. Use when configuring 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.94
-rank: 1983
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-node-configuration/SKILL.md"
+score: 14.94
+rank: 4897
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-node-configuration/SKILL.md"
 ---
 
 # n8n-node-configuration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/n8n-node-configuration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1983 | **Score:** 54.94/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/n8n-node-configuration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4897 | **Score:** 14.94/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Operation-aware node configuration guidance. Use when configuring nodes, underst
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/n8n-node-configuration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-node-configuration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **n8n-node-configuration** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/n8n-node-configuration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-node-configuration/SKILL.md)

@@ -4,16 +4,16 @@ description: "Orquestrador unificado de canais sociais \u2014 coordena Instagram
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2943
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-orchestrator/SKILL.md"
+score: 14.21
+rank: 6918
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-orchestrator/SKILL.md"
 ---
 
 # social-orchestrator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/social-orchestrator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2943 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/social-orchestrator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6918 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Orquestrador unificado de canais sociais — coordena Instagram, Telegram e What
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/social-orchestrator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-orchestrator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **social-orchestrator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/social-orchestrator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-orchestrator/SKILL.md)

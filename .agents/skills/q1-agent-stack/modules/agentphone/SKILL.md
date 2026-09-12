@@ -4,16 +4,16 @@ description: "Build AI phone agents with AgentPhone API. Use when the user wants
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 56.45
-rank: 1771
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agentphone/SKILL.md"
+score: 16.45
+rank: 4516
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agentphone/SKILL.md"
 ---
 
 # agentphone
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agentphone/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1771 | **Score:** 56.45/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agentphone/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4516 | **Score:** 16.45/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Build AI phone agents with AgentPhone API. Use when the user wants to make phone
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agentphone/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agentphone/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agentphone** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agentphone/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agentphone/SKILL.md)

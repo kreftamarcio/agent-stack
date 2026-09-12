@@ -32,9 +32,3 @@ Delegate bounded work to other AI agents while preserving context, ownership, an
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/delegating-to-agents/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/delegating-to-agents/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **delegating-to-agents** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

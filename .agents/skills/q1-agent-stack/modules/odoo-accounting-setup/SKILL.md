@@ -4,16 +4,16 @@ description: "Expert guide for configuring Odoo Accounting: chart of accounts, j
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 53.89
-rank: 3185
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-accounting-setup/SKILL.md"
+score: 13.89
+rank: 7416
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-accounting-setup/SKILL.md"
 ---
 
 # odoo-accounting-setup
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-accounting-setup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3185 | **Score:** 53.89/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-accounting-setup/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7416 | **Score:** 13.89/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert guide for configuring Odoo Accounting: chart of accounts, journals, fisca
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-accounting-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-accounting-setup/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-accounting-setup** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-accounting-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-accounting-setup/SKILL.md)

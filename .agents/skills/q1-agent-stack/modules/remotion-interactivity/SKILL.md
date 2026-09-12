@@ -2,7 +2,6 @@
 name: remotion-interactivity
 description: Structure Remotion markup for interactivity
 version: 4.0.522
-category: "Design, Frontend & Creative"
 ---
 
 By writing Remotion markup in a specific way, the Remotion Studio is able to recognize the structure of the code and makes it interactive:
@@ -246,9 +245,3 @@ To make a custom userland component interactive, use:
 ## Video editing
 
 If a Remotion component mainly consists of video and audio clips, see Video editing for best practices on how to structure Remotion markup so the clips are interactively editable in the timeline.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-interactivity** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Remotion.
-- Consulta a padrões canônicos de implementação e boas práticas.

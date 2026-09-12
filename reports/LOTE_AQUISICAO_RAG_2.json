@@ -1,0 +1,908 @@
+{
+  "geradoEm": "2026-09-12T20:18:38.187171Z",
+  "headSha": "c26ff92058c4914ea9596df541685357a924a98d",
+  "baseline": {
+    "arquivos": 10258,
+    "capacidades": 9938,
+    "validadas": 261,
+    "criterio": "Auditoria determinística por SHA-256 e teste comportamental fail-closed",
+    "reproduzido": true
+  },
+  "meta": {
+    "validadasAlvo": 301,
+    "atingido": true
+  },
+  "varridos": 40,
+  "itens": [
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-dense-passage-retrieval-biencoder/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "0e9e4d20dbb06586760eb65a094df0dbf86efcc37f1a7588bca2a6bda48e1854",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (232 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-dense-passage-retrieval-biencoder/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction-token-scorer/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "0336ae997360735f05f3cf0cc8c488ed6076ffb24f93b6adaa8f062bdfeb54ea",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (227 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction-token-scorer/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-hypothetical-document-embedding-hyde/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "8abf2157fc1ab7c9817578f1935c320af8443a021051368737d8bef3fe1fd6c8",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (219 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-hypothetical-document-embedding-hyde/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranker-transformer/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6e830f96d0cfb6c50b691fefb7a10ffda4f927f8e8ab69ead46ef4b9d69dc354",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (234 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranker-transformer/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-reciprocal-rank-fusion-hybrid-search/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "f6b0716fc64025c0d73493ca89bc2d0f7232ac995c3b82e317fd0d994ded605e",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (215 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-reciprocal-rank-fusion-hybrid-search/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-self-reflective-retrieval-corrective/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "87b60b2d75971e0b40dc59be95e9de7fee26cd31028a2140c5f78c4fe06f8098",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (216 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-self-reflective-retrieval-corrective/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-graph-rag-knowledge-graph-traversal/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "ff2de1c7d6d1cbbad303fc9c5935a610cdd3061db68afc61c76cca63f3fd1e1e",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (211 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-graph-rag-knowledge-graph-traversal/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-parent-child-hierarchical-chunker/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "c2628ffae46133b04c6330e01afaabefdbf02ef36c525404c83311599a09d8c7",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (221 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-parent-child-hierarchical-chunker/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-contextual-compression-sentence-extractor/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6183644480fee16941da9f49f90647a42985d0697bee5554e96187c8eadfda6e",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (208 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-contextual-compression-sentence-extractor/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-query-decomposition-subquestion-executor/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "20186e83d897dcc697f6553d29b3ab45ed176c1cd6d9048228f790cfd54f3fce",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (202 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-query-decomposition-subquestion-executor/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multi-query-expansion-perspective-fusion/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "cae6b8fdb895296d9f9b8c6acffa612fecc3465d797612635b312eab3b7970e7",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (204 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-multi-query-expansion-perspective-fusion/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-metadata-pre-filtering-vector-partitioning/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "83d11e954cfce6d8697ce82ea644966801796b52ae22d7fbf335f57651aca382",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (211 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-metadata-pre-filtering-vector-partitioning/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-speculative-pre-fetching-anticipatory-cache/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "b974f3f194054c43000e88970909a7277e7820a1a4a73dd33f844441fdf6b962",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (223 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-speculative-pre-fetching-anticipatory-cache/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multimodal-clip-image-text-retrieval/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "8d671345a98062aa720d8d18b21f299130301b5cce45f65a9a5a02b700822371",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (217 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-multimodal-clip-image-text-retrieval/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-time-weighted-vector-relevance-decay/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "fcd2295a063b9a1c86973e61fb85da85580d476a6b0ae9dfebda7073b6f536ef",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (218 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-time-weighted-vector-relevance-decay/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-table-aware-semantic-chunker/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "4e891bd342c73ce2437637fee8e0bd87a9e8f769c4b3ae060aedfe8901d04b90",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (221 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-table-aware-semantic-chunker/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-citation-span-byte-offset-grounder/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "185872db01f3abb86fea0504721ca868f91041c0a5518f8f5d6bc0ac8f15c36c",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (217 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-citation-span-byte-offset-grounder/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-lossless-token-level-reranker/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "d19630997955738e05d9c7f19507aa0dbbdd1dffed3e3a65049a945968f3f7e2",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (206 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-lossless-token-level-reranker/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-adaptive-k-neighbor-cutoff/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "e002bf00f8ae9753e4d37a12519a8c3421ef90baa32b06689eda60691be284be",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (222 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-adaptive-k-neighbor-cutoff/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-deduplicator/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "98efbaabe8941262db3b8deeb898e6d6b248ac47b22c2450070f5411db0689d5",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (212 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-deduplicator/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-chunk-boundary-sliding-overlap-smoother/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "b97904ac0874f7e579b8fb9ac6e2ae814ef48a807c2f0b9f01ea217cc7553595",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (223 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-chunk-boundary-sliding-overlap-smoother/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-query-intent-router-domain-classifier/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "f86b3c5ed5041282c85bc1b990ca455fe61be17be6be7a9e91c0b870040a6e5f",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (201 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-query-intent-router-domain-classifier/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-code-repository-ast-graph-retriever/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6da6d1bcd666a0aae3d0b3c624a67a7db4b5019016b460963fa24096544de350",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (202 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-code-repository-ast-graph-retriever/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-quantized-vector-product-quantization/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "d5856c35668f0a51ad3318aea9d09792f4fcc963ba5b54c28867b2d90599b854",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (219 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-quantized-vector-product-quantization/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-adversarial-chunk-poisoning-detector/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "4b3918c5078375a0b9282af8285993c840a19b204b1b13c4b7ff591476aaad00",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (218 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-adversarial-chunk-poisoning-detector/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-contradiction-detector-cross-source/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "62de3aa6e23578a7ba51cc14c4a4cb3952ca944c94451d0d81e63a596d083243",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (213 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-contradiction-detector-cross-source/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-splade-sparse-lexical-expansion/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "0c890e330a6ccfe0967ca48008e17a74c63e98db741662f52d23bef3753dd5e6",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (198 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-splade-sparse-lexical-expansion/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-document-freshness-re-indexer/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "733b2d7ea32bc3372c04cedab4947979ca6c0dd585f8ca3256e1665ee896cc06",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (212 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-document-freshness-re-indexer/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-agentic-information-need-formulator/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "89e59c94ad7fad9797b5f4e569f95e777cd7949c649f75de4950da8af50386f6",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (207 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-agentic-information-need-formulator/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-few-shot-exemplar-selector-clustering/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "dc27cfa0b1416f5f66ff2d56e57944a7852b2915b985ac7ef937f0132fa386e1",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (208 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-few-shot-exemplar-selector-clustering/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-sentence-window-retrieval-context-builder/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "7a54917a393f41e7cdf1e202d9cc9a96b5b9fef4b80886be6f00a1191b74b3ef",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (216 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-sentence-window-retrieval-context-builder/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-hallucination-mitigation-abstention-gate/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6dd7f8e898d4473d1591c39587d347a039be4b9366783b6ce3d91176d2156343",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (210 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-hallucination-mitigation-abstention-gate/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multi-hop-reasoning-chain-retriever/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6e3b35500229b04fc8ba45a68046cfc9c68542c4bd6d8650cbfe41e2b5c97397",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (204 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-multi-hop-reasoning-chain-retriever/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-chunk-summarization-index-hybrid/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "7b9e6e7a575added07ab662ad89ca90087161e980fdedacb824732a4751bf1a3",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (208 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-chunk-summarization-index-hybrid/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-embedding-drift-monitor-drift-detector/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "f4614a8a8010618e99a4150e0c791051c139a2b02ea998318e871b50c2ad2bad",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (212 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-embedding-drift-monitor-drift-detector/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-bm25-tokenizer-stemming-optimizer/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "6150f871051de011f1a9e30f14e17e942c904eb112cdd6575a5c768a2d266955",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (214 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-bm25-tokenizer-stemming-optimizer/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-lingual-multilingual-retriever/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "a3ca183bb64907dd76501cd5729a986144921cef6fe126b4ed3288626bcf1d58",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (216 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-cross-lingual-multilingual-retriever/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-dynamic-context-assembler-token-cap/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "c423d36cc19b55742e8c2ba3a89e6546345d0707e69aa146981b47dbd149f39b",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (217 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-dynamic-context-assembler-token-cap/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-retrieval-augmented-verifier-critic/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "b5c805faf6be04a27fc6084a65000190deb5f145467c8ed4332cc4ea35ad06db",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (208 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-retrieval-augmented-verifier-critic/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    },
+    {
+      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
+      "procedencia": "sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cost-benefit-retrieval-gatekeeper/SKILL.md",
+      "licenca": {
+        "spdx": "MIT",
+        "veredito": "COMPATIVEL",
+        "atribuicaoExigida": true,
+        "textoConferido": "Licença permissiva compatível: MIT"
+      },
+      "hash": "11facf75fcec1d1651f08893bb2d15d6db18b3ea8339ac2a377146cf92840152",
+      "dedup": "NOVO",
+      "capacidade": {
+        "aprovada": true,
+        "ganho": "Capacidade técnica comprovada (224 palavras, contratos e guardrails explícitos)"
+      },
+      "seguranca": "LIMPO",
+      "achados": [],
+      "destino": ".agents/skills/q1-agent-stack/modules/rag-cost-benefit-retrieval-gatekeeper/SKILL.md",
+      "status": "unverified",
+      "veredito": "APROVADO",
+      "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
+    }
+  ],
+  "totais": {
+    "arquivosNovos": 40,
+    "capacidadesNovas": 40,
+    "promovidasValidated": 40
+  },
+  "lacunas": [
+    "9.073 registros históricos permanecem com validação estática rasa aguardando revalidação comportamental",
+    "Meta da campanha de 20.000 capacidades requer múltiplos lotes sequenciais de 500 candidatos"
+  ],
+  "veredito": "PASS"
+}

@@ -4,16 +4,16 @@ description: "Master API documentation with OpenAPI 3.1, AI-powered tools, and m
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2096
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-documenter/SKILL.md"
+score: 14.21
+rank: 5111
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-documenter/SKILL.md"
 ---
 
 # api-documenter
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/api-documenter/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2096 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/api-documenter/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5111 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Master API documentation with OpenAPI 3.1, AI-powered tools, and modern develope
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/api-documenter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-documenter/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **api-documenter** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/api-documenter/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/api-documenter/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: context-map
 description: 'Generate a map of all files relevant to a task before making changes'
-category: "Coding, DevOps & Infra"
 ---
 
 # Context Map
@@ -51,9 +50,3 @@ Before implementing any changes, analyze the codebase and create a context map.
 ```
 
 Do not proceed with implementation until this map is reviewed.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **context-map** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

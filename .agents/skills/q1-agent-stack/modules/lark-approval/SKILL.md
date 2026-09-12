@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli approval --help"
-category: "Coding, DevOps & Infra"
 ---
 
 
@@ -98,9 +97,3 @@ lark-cli approval tasks approve --data '{"instance_code":"<ic>","task_id":"<tid>
 ## 不在本 skill 范围
 
 创建审批定义（走飞书客户端或审批管理后台）；三方定义发起（返回 `create_link`，引导用户通过链接发起）；非审批类待办 → [`lark-task`](../lark-task/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-approval** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

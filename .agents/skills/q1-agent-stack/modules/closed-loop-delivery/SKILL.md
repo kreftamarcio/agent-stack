@@ -4,16 +4,16 @@ description: "Use when a coding task must be completed against explicit acceptan
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.12
-rank: 3118
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/closed-loop-delivery/SKILL.md"
+score: 14.12
+rank: 7282
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/closed-loop-delivery/SKILL.md"
 ---
 
 # closed-loop-delivery
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/closed-loop-delivery/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3118 | **Score:** 54.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/closed-loop-delivery/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7282 | **Score:** 14.12/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Use when a coding task must be completed against explicit acceptance criteria wi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/closed-loop-delivery/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/closed-loop-delivery/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **closed-loop-delivery** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/closed-loop-delivery/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/closed-loop-delivery/SKILL.md)

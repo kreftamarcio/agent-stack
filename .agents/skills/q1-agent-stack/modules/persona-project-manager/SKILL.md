@@ -14,7 +14,6 @@ metadata:
         - gws-calendar
         - gws-gmail
         - gws-chat
-category: "AI Agents & LLM Engineering"
 ---
 
 # Project Manager
@@ -39,9 +38,3 @@ Coordinate projects — track tasks, schedule meetings, and share docs.
 - Use `gws drive files list --params '{"q": "name contains \'Project\'"}'` to find project folders.
 - Pipe triage output through `jq` for filtering by sender or subject.
 - Use `--dry-run` before any write operations to preview what will happen.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-project-manager** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

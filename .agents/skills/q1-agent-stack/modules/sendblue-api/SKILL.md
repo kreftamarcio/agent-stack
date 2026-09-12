@@ -31,9 +31,3 @@ Send and receive iMessage, SMS, and RCS from application code via the Sendblue H
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/sendblue/sendblue-api/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sendblue/sendblue-api/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sendblue-api** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

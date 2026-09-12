@@ -1,24 +1,22 @@
 ---
-name: "stitch::extract-design-md"
-description: ">-"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: stitch::extract-design-md
+description: >-
+  Extract a comprehensive design system (DESIGN.md) directly from frontend source
+  code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web framework. Analyzes
+  component files, stylesheets, Tailwind configs, theme definitions, and design tokens
+  to produce a rich, Stitch-compatible design system document. Use this skill whenever
+  the user wants to reverse-engineer a design system from an existing codebase, audit
+  the visual language of a project, extract design tokens from source files, or
+  understand the styling patterns in a frontend repo — even if they just say "what
+  does this app look like?" or "pull out the design from this code."
+allowed-tools:
+  - "stitch*:*"
+  - "Bash"
+  - "Read"
+  - "Write"
+  - "web_fetch"
 ---
 
-# stitch::extract-design-md
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Extract Design System from Frontend Code
 
 Analyze frontend source code to extract a comprehensive design system document

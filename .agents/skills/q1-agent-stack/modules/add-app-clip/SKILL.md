@@ -4,17 +4,17 @@ description: "Add an iOS App Clip target to an Expo app. Use when the user menti
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1530
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/add-app-clip/SKILL.md"
+score: 17.21
+rank: 4000
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/add-app-clip/SKILL.md"
 license: "MIT"
 ---
 
 # add-app-clip
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/add-app-clip/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1530 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/add-app-clip/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4000 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/add-app-clip/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/add-app-clip/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **add-app-clip** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/add-app-clip/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/add-app-clip/SKILL.md)

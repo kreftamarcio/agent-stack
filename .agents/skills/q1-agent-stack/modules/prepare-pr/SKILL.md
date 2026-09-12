@@ -8,7 +8,6 @@ allowedTools:
   - grep_search
   - glob
   - run_shell_command
-category: "Coding, DevOps & Infra"
 ---
 
 # Prepare PR
@@ -54,9 +53,3 @@ Write:
 - Claiming checks passed when they were not run.
 - Omitting the Chinese details section.
 - Using closing keywords for unrelated issues.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **prepare-pr** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

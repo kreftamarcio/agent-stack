@@ -13,7 +13,6 @@ metadata:
         - gws-calendar
         - gws-sheets
         - gws-drive
-category: "Product, Growth & Communication"
 ---
 
 # Sales Operations
@@ -38,9 +37,3 @@ Manage sales workflows — track deals, schedule calls, client comms.
 - Use `gws gmail +triage --query 'from:client-domain.com'` to filter client emails.
 - Schedule follow-up calls immediately after meetings to maintain momentum.
 - Keep all client-facing documents in a dedicated shared Drive folder.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-sales-ops** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

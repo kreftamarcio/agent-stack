@@ -3,7 +3,6 @@ name: zvec-grep-install
 description: Install zvec-grep (zg) and connect it to Qwen Code.
 disable-model-invocation: true
 user-invocable: true
-category: "Coding, DevOps & Infra"
 ---
 
 # Install zvec-grep
@@ -56,9 +55,3 @@ If the user asks how to install zg, explain the commands without running them.
 
 Do not edit Qwen Code configuration or instruction files manually. After the
 installer succeeds, do not run additional zg commands.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **zvec-grep-install** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -5,7 +5,6 @@ metadata:
   author: arize
   version: "1.0"
 compatibility: Requires the ax CLI and a configured Arize profile.
-category: "Coding, DevOps & Infra"
 ---
 
 # Arize Annotation Skill
@@ -299,9 +298,3 @@ response = client.spans.update_annotations(
 ## Save Credentials for Future Use
 
 See references/ax-profiles.md § Save Credentials for Future Use.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **arize-annotation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

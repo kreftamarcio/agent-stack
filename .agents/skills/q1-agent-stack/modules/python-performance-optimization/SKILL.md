@@ -4,16 +4,16 @@ description: "Profile and optimize Python code using cProfile, memory profilers,
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.11
-rank: 3572
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/python-performance-optimization/SKILL.md"
+score: 12.11
+rank: 8189
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/python-performance-optimization/SKILL.md"
 ---
 
 # python-performance-optimization
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/python-performance-optimization/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3572 | **Score:** 52.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/python-performance-optimization/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8189 | **Score:** 12.11/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Profile and optimize Python code using cProfile, memory profilers, and performan
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/python-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/python-performance-optimization/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **python-performance-optimization** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/python-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/python-performance-optimization/SKILL.md)

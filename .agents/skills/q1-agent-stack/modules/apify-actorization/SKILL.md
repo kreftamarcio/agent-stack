@@ -4,16 +4,16 @@ description: "Actorization converts existing software into reusable serverless a
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1539
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-actorization/SKILL.md"
+score: 17.21
+rank: 4019
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-actorization/SKILL.md"
 ---
 
 # apify-actorization
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/apify-actorization/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1539 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/apify-actorization/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4019 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Actorization converts existing software into reusable serverless applications co
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/apify-actorization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-actorization/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apify-actorization** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/apify-actorization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-actorization/SKILL.md)

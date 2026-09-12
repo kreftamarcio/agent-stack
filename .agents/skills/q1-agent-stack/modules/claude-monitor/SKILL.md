@@ -4,16 +4,16 @@ description: "Monitor de performance do Claude Code e sistema local. Diagnostica
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1563
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-monitor/SKILL.md"
+score: 17.21
+rank: 4067
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/claude-monitor/SKILL.md"
 ---
 
 # claude-monitor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/claude-monitor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1563 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/claude-monitor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4067 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, med
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/claude-monitor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-monitor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-monitor** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/claude-monitor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/claude-monitor/SKILL.md)

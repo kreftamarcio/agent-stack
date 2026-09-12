@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad Splash scripting language. Triggers on:\
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2663
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-splash/SKILL.md"
+score: 14.21
+rank: 6318
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-splash/SKILL.md"
 ---
 
 # makepad-splash
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-splash/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2663 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/makepad-splash/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6318 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,4 +32,4 @@ makepad dynamic, makepad AI, splash 语言, makepad 脚本
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-splash/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-splash/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/makepad-splash/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/makepad-splash/SKILL.md)

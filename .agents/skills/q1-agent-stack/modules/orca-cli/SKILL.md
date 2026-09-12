@@ -9,7 +9,6 @@ description: >-
   worktree, ad hoc PTYs, or Computer Use when Orca state is involved. Use Computer Use only
   for external windows or desktop UI that needs OS-level control, and Playwright or CDP for
   external pages.
-category: "Coding, DevOps & Infra"
 ---
 
 # Orca CLI
@@ -45,9 +44,3 @@ Prefer `--json`. Use the selected executable's `--help` for commands or flags th
 not cover. If a command reports that Orca is not running, start it with `ORCA open --json`
 and retry. If `skills get` is unknown, explain that updating Orca restores the guide; use
 `--help` for read-only discovery and do not guess unsupported commands.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **orca-cli** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo stablyai.
-- Consulta a padrões canônicos de implementação e boas práticas.

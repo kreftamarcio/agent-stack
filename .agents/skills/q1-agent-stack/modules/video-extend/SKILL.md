@@ -14,9 +14,8 @@ description: >
   "longer video", "video extend", "make this clip longer", "Veo
   extend", "chain video shots", "video continuation", or any explicit
   ask to take an existing video and add more frames after it.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Video Extend

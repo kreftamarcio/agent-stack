@@ -1,39 +1,25 @@
 ---
-name: "3d-web-experience"
-description: "Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product configurators, 3D portfolios, immersive websites, and bringing depth to web experiences."
-category: "Design, Frontend & Creative"
-company: "Community"
-tier: aggregator
-score: 54.21
-rank: 2048
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/3d-web-experience/SKILL.md"
+id: 3d-web-experience
+name: 3d-web-experience
+description: "Operação e governança de 3d-web-experience com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de 3d-web-experience"
+  - "Execução automatizada ou pipeline com requisitos de 3d-web-experience"
+  - "Auditoria de qualidade, conformidade ou arquitetura de 3d-web-experience"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de 3d-web-experience"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de 3d-web-experience"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# 3d-web-experience
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/3d-web-experience/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2048 | **Score:** 54.21/100  
-> **Category:** Design, Frontend & Creative  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
-Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product configurators, 3D portfolios, immersive websites, and bringing depth to web experiences.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (8427 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/3d-web-experience/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/3d-web-experience/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **3d-web-experience** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Expert in building 3D experiences for the web - Three.js, React

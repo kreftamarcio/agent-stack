@@ -4,17 +4,17 @@ description: "Send Telegram messages, files, and alerts via bot API; ask questio
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.99
-rank: 1740
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/telegram-bot-messaging/SKILL.md"
+score: 16.99
+rank: 4444
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # telegram-bot-messaging
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/telegram-bot-messaging/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1740 | **Score:** 56.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4444 | **Score:** 16.99/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Send Telegram messages, files, and alerts via bot API; ask questions with inline
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/telegram-bot-messaging/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/telegram-bot-messaging/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **telegram-bot-messaging** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging/SKILL.md)

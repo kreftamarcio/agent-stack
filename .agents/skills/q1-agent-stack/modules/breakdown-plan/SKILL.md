@@ -1,7 +1,6 @@
 ---
 name: breakdown-plan
 description: 'Issue Planning and Automation prompt that generates comprehensive project plans with Epic > Feature > Story/Enabler > Test hierarchy, dependencies, priorities, and automated tracking.'
-category: "Design, Frontend & Creative"
 ---
 
 # GitHub Issue Planning & Project Automation Prompt
@@ -508,9 +507,3 @@ jobs:
 - **Planning Accuracy**: <10% variance between estimated and actual delivery time
 
 This comprehensive GitHub project management approach ensures complete traceability from epic-level planning down to individual implementation tasks, with automated tracking and clear accountability for all team members.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **breakdown-plan** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: java-refactoring-extract-method
 description: 'Refactoring using Extract Methods in Java Language'
-category: "Coding, DevOps & Infra"
 ---
 
 # Refactoring Java Methods with Extract Method
@@ -103,9 +102,3 @@ Perform intermediate steps internally:
 ## Code to be Refactored:
 
 Now, assess all methods with high complexity and refactor them using **Extract Method**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-refactoring-extract-method** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

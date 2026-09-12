@@ -1,7 +1,6 @@
 ---
 name: swift-mcp-server-generator
 description: 'Generate a complete Model Context Protocol server project in Swift using the official MCP Swift SDK package.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Swift MCP Server Generator
@@ -668,9 +667,3 @@ Add to `claude_desktop_config.json`:
   }
 }
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **swift-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

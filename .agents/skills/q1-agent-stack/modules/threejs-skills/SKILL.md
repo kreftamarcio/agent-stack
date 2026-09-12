@@ -4,16 +4,16 @@ description: "Create 3D scenes, interactive experiences, and visual effects usin
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 55.36
-rank: 1896
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-skills/SKILL.md"
+score: 15.36
+rank: 4722
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-skills/SKILL.md"
 ---
 
 # threejs-skills
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threejs-skills/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1896 | **Score:** 55.36/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threejs-skills/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4722 | **Score:** 15.36/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Create 3D scenes, interactive experiences, and visual effects using Three.js. Us
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threejs-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-skills/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threejs-skills** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threejs-skills/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-skills/SKILL.md)

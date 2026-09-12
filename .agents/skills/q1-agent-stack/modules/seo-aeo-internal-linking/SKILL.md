@@ -4,16 +4,16 @@ description: "Maps internal link opportunities between pages with anchor text, p
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.99
-rank: 3164
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-internal-linking/SKILL.md"
+score: 13.99
+rank: 7377
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md"
 ---
 
 # seo-aeo-internal-linking
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-aeo-internal-linking/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3164 | **Score:** 53.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7377 | **Score:** 13.99/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Maps internal link opportunities between pages with anchor text, placement instr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-aeo-internal-linking/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-internal-linking/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-aeo-internal-linking** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-internal-linking/SKILL.md)

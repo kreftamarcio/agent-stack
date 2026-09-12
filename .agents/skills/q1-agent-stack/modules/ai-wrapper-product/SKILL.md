@@ -4,16 +4,16 @@ description: "Expert in building products that wrap AI APIs (OpenAI, Anthropic, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.45
-rank: 1888
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-wrapper-product/SKILL.md"
+score: 15.45
+rank: 4701
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md"
 ---
 
 # ai-wrapper-product
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-wrapper-product/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1888 | **Score:** 55.45/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4701 | **Score:** 15.45/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc. ) into fo
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (16094 bytes)
+- **Files in Skill Hierarchy:** 2 (16120 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-wrapper-product/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-wrapper-product/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-wrapper-product** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product/SKILL.md)

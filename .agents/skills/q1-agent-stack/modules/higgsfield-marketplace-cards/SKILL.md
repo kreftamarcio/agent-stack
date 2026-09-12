@@ -14,7 +14,6 @@ description: |
   higgsfield-generate), or Soul Character training (use higgsfield-soul-id).
 argument-hint: "[--scope main|product-images|aplus|full-set] [prompt]"
 allowed-tools: Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Marketplace Cards
@@ -87,9 +86,3 @@ Marketplace cards ready:
 ```
 
 Avoid JSON, job IDs, internal model names, or enhanced prompt text unless the user explicitly asks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **higgsfield-marketplace-cards** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (higgsfield-ai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

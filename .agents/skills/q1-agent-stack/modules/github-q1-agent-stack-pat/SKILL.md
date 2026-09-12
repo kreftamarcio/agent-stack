@@ -1,10 +1,10 @@
 ---
 name: github-q1-agent-stack-pat
 title: "github-q1-agent-stack-pat"
-description: "Acesso REST ao repositório GitHub privado kreftamarcio/q1-agent-stack via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack."
+description: "Acesso REST ao repositório GitHub privado sheenabrantleybfl8f-png/ski via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills."
 authType: api_key
-tags: "[\"github\",\"q1-agent-stack\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"kreftamarcio\"]"
-whenToUse: "Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios."
+tags: "[\"github\",\"ski\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"sheenabrantleybfl8f-png\"]"
+whenToUse: "Quando qualquer tarefa precisar ler ou alterar sheenabrantleybfl8f-png/ski e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios."
 isPinned: false
 category: "AI Agents & LLM Engineering"
 ---
@@ -12,10 +12,10 @@ category: "AI Agents & LLM Engineering"
 # github-q1-agent-stack-pat
 
 ## Quando Usar (Triggers de Ativação)
-- Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. Ativação e operação via REST API com fine-grained PAT.
+- Quando qualquer tarefa precisar ler ou alterar sheenabrantleybfl8f-png/ski e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. Ativação e operação via REST API com fine-grained PAT.
 
 
-Acesso ao repositório privado **kreftamarcio/q1-agent-stack** pela API REST do GitHub usando um **fine-grained Personal Access Token** que o usuário digita no card desta skill — nunca no chat. Existe porque, em 07/09/2026, a integração GitHub nativa do Hyperagent devolvia `404 Not Found` para esse repositório mesmo com o app autorizado; este é o caminho de contorno.
+Acesso ao repositório privado **sheenabrantleybfl8f-png/ski** pela API REST do GitHub usando um **fine-grained Personal Access Token** que o usuário digita no card desta skill — nunca no chat. Existe porque, em 07/09/2026, a integração GitHub nativa do Hyperagent devolvia `404 Not Found` para esse repositório mesmo com o app autorizado; este é o caminho de contorno.
 
 ## Garantias embutidas nos scripts (código, não convenção)
 
@@ -34,8 +34,8 @@ Códigos de saída: `0` ok · `1` erro HTTP/API · `2` recusa por trava ou uso i
 
 GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token:
 
-- **Resource owner**: `kreftamarcio`
-- **Repository access**: *Only select repositories* → `kreftamarcio/q1-agent-stack`
+- **Resource owner**: `sheenabrantleybfl8f-png`
+- **Repository access**: *Only select repositories* → `sheenabrantleybfl8f-png/ski`
 - **Permissions → Repository**: `Contents: Read and write`, `Pull requests: Read and write` (`Metadata: Read` entra automaticamente)
 - **Expiration**: curta (30–90 dias). Revogue quando a integração nativa voltar a funcionar.
 
@@ -89,7 +89,7 @@ Fluxo canônico: `branch` → um ou mais `put` → `pr`. Título e corpo do PR d
 - Blobs API para arquivos grandes.
 - Commits multi-arquivo atômicos.
 - Leitura de status de checks/CI do PR (não há GitHub Actions no repo em 07/09/2026; CI oficial era `.gitlab-ci.yml`).
-- Qualquer operação fora de `kreftamarcio/q1-agent-stack` — por design, permanente.
+- Qualquer operação fora de `sheenabrantleybfl8f-png/ski` — por design, permanente.
 
 ## Testes executados na criação (07/09/2026, sem token real)
 

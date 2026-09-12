@@ -13,7 +13,6 @@ metadata:
         - gws-calendar
         - gws-drive
         - gws-chat
-category: "AI Agents & LLM Engineering"
 ---
 
 # Executive Assistant
@@ -38,9 +37,3 @@ Manage an executive's schedule, inbox, and communications.
 - Always confirm calendar changes with the executive before committing.
 - Use `--format table` for quick visual scans of agenda and triage output.
 - Check `gws calendar +agenda --week` on Monday mornings for weekly planning.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-exec-assistant** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

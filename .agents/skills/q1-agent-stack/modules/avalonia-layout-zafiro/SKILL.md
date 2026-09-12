@@ -4,16 +4,16 @@ description: "Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, em
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.76
-rank: 3439
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/avalonia-layout-zafiro/SKILL.md"
+score: 12.76
+rank: 7912
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/avalonia-layout-zafiro/SKILL.md"
 ---
 
 # avalonia-layout-zafiro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/avalonia-layout-zafiro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3439 | **Score:** 52.76/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/avalonia-layout-zafiro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7912 | **Score:** 12.76/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shar
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/avalonia-layout-zafiro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/avalonia-layout-zafiro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **avalonia-layout-zafiro** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/avalonia-layout-zafiro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/avalonia-layout-zafiro/SKILL.md)

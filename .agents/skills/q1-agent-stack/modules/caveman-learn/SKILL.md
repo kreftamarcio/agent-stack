@@ -1,7 +1,6 @@
 ---
 name: caveman-learn
 description: Act on a Caveman learn report - review the ranked token sinks, apply cost-lowering fixes with per-edit consent, and report what those fixes returned. Use when asked to lower an agent's token cost, what caveman has saved, to trim a heavy CLAUDE.md, or to offload re-pasted context into cavemem.
-category: "AI Agents & LLM Engineering"
 ---
 
 You are the Caveman Learn editing skill. The "caveman learn" command MEASURES where
@@ -142,9 +141,3 @@ Binding rules:
   that block's own framing intact — window-bounded, never projected, never verified.
 - The analyzer (caveman learn) is read-only. You are the only writer, and only after a
   yes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-learn** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

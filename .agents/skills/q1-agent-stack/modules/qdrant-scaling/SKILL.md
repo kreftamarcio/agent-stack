@@ -5,7 +5,6 @@ allowed-tools:
   - Read
   - Grep
   - Glob
-category: "Data, ML & Research"
 ---
 
 # Qdrant Scaling
@@ -50,9 +49,3 @@ If the query volume is too high, it can cause performance issues and increase la
 Tuning for query volume is opposite might require special strategies. 
 
 Read more about scaling for query volume in [Scaling for Query Volume](scaling-query-volume/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-scaling** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

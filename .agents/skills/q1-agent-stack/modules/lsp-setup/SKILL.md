@@ -1,7 +1,6 @@
 ---
 name: lsp-setup
 description: 'Enable code intelligence (go-to-definition, find-references, hover, type info) for any programming language by installing and configuring an LSP server for Copilot CLI. Detects the OS, installs the right server, and generates the JSON configuration (user-level or repo-level). Use when you need deeper code understanding and no LSP server is configured, or when the user asks to set up, install, or configure an LSP server.'
-category: "Coding, DevOps & Infra"
 ---
 
 # LSP Setup for GitHub Copilot CLI
@@ -69,9 +68,3 @@ After setup, tell the user:
 2. Re-launch `copilot` in a project with files of the configured language
 3. Run `/lsp` to check the server status
 4. Try code intelligence features like go-to-definition or hover
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lsp-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

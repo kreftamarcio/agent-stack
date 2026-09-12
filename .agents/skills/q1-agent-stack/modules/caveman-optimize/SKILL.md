@@ -4,7 +4,6 @@ description: >
   Turn a Caveman optimization observation into an operator-chosen candidate
   with a paired baseline evaluation. Use when asked to inspect or evaluate a
   Caveman optimization report. Needs explicit approval.
-category: "Coding, DevOps & Infra"
 ---
 
 # Evaluate an optimization observation
@@ -110,9 +109,3 @@ same-request accounting supplied by the product's verified methods. A local
 paired result supports only the stated candidate on the stated fixture; it does
 not establish production savings, causal rollout evidence, or lifecycle
 eligibility.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-optimize** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

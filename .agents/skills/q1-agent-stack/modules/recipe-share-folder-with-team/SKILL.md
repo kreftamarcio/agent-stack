@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-drive
-category: "Documents & Office"
 ---
 
 # Share a Google Drive Folder with a Team
@@ -26,9 +25,3 @@ Share a Google Drive folder and all its contents with a list of collaborators.
 2. Share as editor: `gws drive permissions create --params '{"fileId": "FOLDER_ID"}' --json '{"role": "writer", "type": "user", "emailAddress": "colleague@company.com"}'`
 3. Share as viewer: `gws drive permissions create --params '{"fileId": "FOLDER_ID"}' --json '{"role": "reader", "type": "user", "emailAddress": "stakeholder@company.com"}'`
 4. Verify permissions: `gws drive permissions list --params '{"fileId": "FOLDER_ID"}' --format table`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-share-folder-with-team** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

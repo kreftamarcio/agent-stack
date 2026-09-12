@@ -1,7 +1,6 @@
 ---
 name: review-duplication
 description: Use this skill during code reviews to proactively investigate the codebase for duplicated functionality, reinvented wheels, or failure to reuse existing project best practices and shared utilities.
-category: "Data, ML & Research"
 ---
 
 # Review Duplication
@@ -68,9 +67,3 @@ Example comment:
 > const displayDate = formatDate(userDate, 'MMM Do, YYYY');
 > ```
 > Reusing this ensures that the date formatting remains consistent with the rest of the application and handles timezone conversions correctly."
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **review-duplication** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

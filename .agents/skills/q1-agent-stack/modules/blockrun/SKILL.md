@@ -31,9 +31,3 @@ BlockRun works with Claude Code and Google Antigravity.
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/blockrun/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/blockrun/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **blockrun** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

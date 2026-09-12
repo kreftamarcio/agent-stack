@@ -2,7 +2,6 @@
 name: tugboat
 description: 'Anxiety-aware, evidence-driven collaboration for stalled or high-stakes work when a user says uncertainty, repeated setbacks, or lack of visible progress is causing significant anxiety or distress. Use immediately when explicitly invoked; when this fit is only inferred from the user''s own account, ask permission before applying it. Preserve the user''s ideal and turn grounded perspective-taking into persistent, bounded problem solving. Do not use to diagnose, provide therapy, manufacture certainty, or lower goals for reassurance.'
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Tugboat
@@ -220,9 +219,3 @@ Confirm that:
 - every confidence claim is calibrated and updateable;
 - the response is no longer than the user's understanding, decision, or control requires;
 - autonomy remains inside safety, permission, scope, and budget boundaries.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tugboat** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

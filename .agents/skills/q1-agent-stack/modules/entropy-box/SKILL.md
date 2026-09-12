@@ -4,9 +4,9 @@ description: "Entropy Box knowledge-compiler for embodied-AI: turns bounded requ
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1594
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/entropy-box/SKILL.md"
+score: 17.21
+rank: 4130
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md"
 license: "CC-BY-4.0"
 compatibility: "Public pages and REST API require network access to Entropy Box. No credentials are required. Direct API use needs an HTTP client; allow at least 180 seconds for /api/consult."
 ---
@@ -14,8 +14,8 @@ compatibility: "Public pages and REST API require network access to Entropy Box.
 # entropy-box
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/entropy-box/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1594 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4130 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/entropy-box/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/entropy-box/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **entropy-box** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/entropy-box/SKILL.md)

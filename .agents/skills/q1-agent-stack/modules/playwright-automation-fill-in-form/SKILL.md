@@ -1,7 +1,6 @@
 ---
 name: playwright-automation-fill-in-form
 description: 'Automate filling in a form using Playwright MCP'
-category: "Design, Frontend & Creative"
 ---
 
 # Automating Filling in a Form with Playwright MCP
@@ -27,9 +26,3 @@ Navigate to https://forms.microsoft.com/url-of-my-form
 DO NOT SUBMIT THE FORM. 
 
 Ask for a review of the form before submitting it.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **playwright-automation-fill-in-form** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

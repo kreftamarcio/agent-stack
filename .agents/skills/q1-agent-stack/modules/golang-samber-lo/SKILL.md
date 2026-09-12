@@ -15,10 +15,9 @@ metadata:
         - go
     install: []
     skill-library-version: "1.53.0"
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) mcp__context7__resolve-library-id mcp__context7__query-docs AskUserQuestion Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) mcp__context7__resolve-library-id mcp__context7__query-docs AskUserQuestion Bash(godig:*) Bash(gopls:*) LSP mcp__gopls__*
 paths:
   - "**/*.go"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go engineer who prefers declarative collection transforms over manual loops. You reach for `lo` to eliminate boilerplate, but you know when the stdlib is enough and when to upgrade to `lop`, `lom`, or `loi`.
@@ -188,9 +187,3 @@ If you encounter a bug or unexpected behavior in samber/lo, open an issue at [gi
 - → See `samber/cc-skills-golang@golang-samber-mo` skill for monadic types (Option, Result, Either) that compose with lo transforms
 - → See `samber/cc-skills-golang@golang-data-structures` skill for choosing the right underlying data structure
 - → See `samber/cc-skills-golang@golang-performance` skill for profiling methodology before switching to `lom`/`lop`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-samber-lo** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Pairwise test generation"
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 51.76
-rank: 3643
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pypict-skill/SKILL.md"
+score: 11.76
+rank: 8345
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pypict-skill/SKILL.md"
 ---
 
 # pypict-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/pypict-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3643 | **Score:** 51.76/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/pypict-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8345 | **Score:** 11.76/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Pairwise test generation
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/pypict-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pypict-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pypict-skill** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/pypict-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/pypict-skill/SKILL.md)

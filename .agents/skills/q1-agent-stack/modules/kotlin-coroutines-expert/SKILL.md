@@ -4,16 +4,16 @@ description: "Expert patterns for Kotlin Coroutines and Flow, covering structure
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.06
-rank: 3372
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/kotlin-coroutines-expert/SKILL.md"
+score: 13.06
+rank: 7765
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kotlin-coroutines-expert/SKILL.md"
 ---
 
 # kotlin-coroutines-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/kotlin-coroutines-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3372 | **Score:** 53.06/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/kotlin-coroutines-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7765 | **Score:** 13.06/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/kotlin-coroutines-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/kotlin-coroutines-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kotlin-coroutines-expert** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/kotlin-coroutines-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/kotlin-coroutines-expert/SKILL.md)

@@ -4,16 +4,16 @@ description: "Agente que simula Yann LeCun \u2014 inventor das Convolutional Neu
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.17
-rank: 1924
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yann-lecun/SKILL.md"
+score: 15.17
+rank: 4781
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yann-lecun/SKILL.md"
 ---
 
 # yann-lecun
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/yann-lecun/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1924 | **Score:** 55.17/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/yann-lecun/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4781 | **Score:** 15.17/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Agente que simula Yann LeCun — inventor das Convolutional Neural Networks, Chi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/yann-lecun/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yann-lecun/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **yann-lecun** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/yann-lecun/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yann-lecun/SKILL.md)

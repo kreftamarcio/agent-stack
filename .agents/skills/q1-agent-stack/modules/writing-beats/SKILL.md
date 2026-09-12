@@ -2,7 +2,6 @@
 name: writing-beats
 description: Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
 disable-model-invocation: true
-category: "Coding, DevOps & Infra"
 ---
 
 <what-to-do>
@@ -66,9 +65,3 @@ The article ends when the journey is complete, not when the pile is empty. Most 
 - If the user says "rewrite that beat" or "go back and try a different beat 3", do it: edit in place, leave the rest alone.
 
 </supporting-info>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **writing-beats** (security).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.

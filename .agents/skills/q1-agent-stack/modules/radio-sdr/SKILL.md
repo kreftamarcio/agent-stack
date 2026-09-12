@@ -4,17 +4,17 @@ description: "Authorized RF/SDR security research: signal identification, replay
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.51
-rank: 1885
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radio-sdr/SKILL.md"
+score: 15.51
+rank: 4696
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radio-sdr/SKILL.md"
 license: "MIT"
 ---
 
 # radio-sdr
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/radio-sdr/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1885 | **Score:** 55.51/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/radio-sdr/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4696 | **Score:** 15.51/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized RF/SDR security research: signal identification, replay-feasibility s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/radio-sdr/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radio-sdr/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **radio-sdr** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/radio-sdr/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radio-sdr/SKILL.md)

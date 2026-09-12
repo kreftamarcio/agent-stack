@@ -4,17 +4,17 @@ description: "\u5206\u6790\u5065\u5eb7\u76ee\u6807\u6570\u636e\u3001\u8bc6\u522b
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.76
-rank: 2028
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/goal-analyzer/SKILL.md"
+score: 14.76
+rank: 4986
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/goal-analyzer/SKILL.md"
 allowed_tools: "Read, Grep, Glob, Write"
 ---
 
 # goal-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/goal-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2028 | **Score:** 54.76/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/goal-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4986 | **Score:** 14.76/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ allowed_tools: "Read, Grep, Glob, Write"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/goal-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/goal-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **goal-analyzer** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/goal-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/goal-analyzer/SKILL.md)

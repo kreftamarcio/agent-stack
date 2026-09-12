@@ -9,7 +9,6 @@ metadata:
   updated: "2026-04-21"
   framework: value-stream-prioritization
   domain: general
-category: "Evals, Testing & Quality"
 ---
 
 # Impediment Prioritization Skill
@@ -126,9 +125,3 @@ Use the formula verbatim. Do not reweight, normalize, or substitute.
 ## Downstream Integration (optional)
 
 The ranked table produced by this skill is the deliverable. Wire it into whatever downstream artifact your workflow needs (Jira epic, ADR, OKR backlog, incident review, health check report, etc.). This skill does not depend on any sibling skills or external templates.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **impediment-prioritization** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

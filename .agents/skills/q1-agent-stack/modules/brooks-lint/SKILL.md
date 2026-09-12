@@ -4,17 +4,17 @@ description: "AI code reviewer grounded in classic software engineering books fo
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2268
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-lint/SKILL.md"
+score: 14.21
+rank: 5461
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-lint/SKILL.md"
 license: "MIT"
 ---
 
 # brooks-lint
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brooks-lint/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2268 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brooks-lint/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5461 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ AI code reviewer grounded in classic software engineering books for catching des
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brooks-lint/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-lint/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brooks-lint** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brooks-lint/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-lint/SKILL.md)

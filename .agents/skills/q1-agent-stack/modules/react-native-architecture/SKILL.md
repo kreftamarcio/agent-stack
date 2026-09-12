@@ -4,16 +4,16 @@ description: "Production-ready patterns for React Native development with Expo, 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.05
-rank: 3590
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-native-architecture/SKILL.md"
+score: 12.05
+rank: 8234
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-mobile-developer/skills/react-native-architecture/SKILL.md"
 ---
 
 # react-native-architecture
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/react-native-architecture/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3590 | **Score:** 52.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-mobile-developer/skills/react-native-architecture/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8234 | **Score:** 12.05/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Production-ready patterns for React Native development with Expo, including navi
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (18582 bytes)
+- **Files in Skill Hierarchy:** 2 (18608 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/react-native-architecture/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-native-architecture/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react-native-architecture** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-mobile-developer/skills/react-native-architecture/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-mobile-developer/skills/react-native-architecture/SKILL.md)

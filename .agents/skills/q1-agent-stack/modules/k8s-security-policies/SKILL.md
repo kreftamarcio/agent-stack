@@ -4,16 +4,16 @@ description: "Comprehensive guide for implementing NetworkPolicy, PodSecurityPol
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1503
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/k8s-security-policies/SKILL.md"
+score: 18.21
+rank: 3949
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/k8s-security-policies/SKILL.md"
 ---
 
 # k8s-security-policies
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/k8s-security-policies/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1503 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/k8s-security-policies/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3949 | **Score:** 18.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive guide for implementing NetworkPolicy, PodSecurityPolicy, RBAC, and
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/k8s-security-policies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/k8s-security-policies/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **k8s-security-policies** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/k8s-security-policies/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/k8s-security-policies/SKILL.md)

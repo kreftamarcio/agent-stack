@@ -4,16 +4,16 @@ description: "Routes frontend design tasks to 48 specific UI styles. Triggers fo
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2408
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/SKILL.md"
+score: 14.21
+rank: 5756
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/SKILL.md"
 ---
 
 # design-it
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2408 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5756 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,4 +30,4 @@ Routes frontend design tasks to 48 specific UI styles. Triggers for websites, ap
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/SKILL.md)

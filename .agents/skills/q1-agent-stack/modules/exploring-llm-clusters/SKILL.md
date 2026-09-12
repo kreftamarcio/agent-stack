@@ -1,24 +1,13 @@
 ---
 name: "exploring-llm-clusters"
 description: "Investigate AI observability clusters \u2014 understand usage patterns in AI/LLM traffic, compare cluster behavior, compute cost/latency metrics, and drill into individual traces within clusters."
-category: "Documents, Automation & Office"
-score: 10.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/posthog/posthog"
+trust_score: 10
+benchmark_score: 100
+matched_queries: ["llm"]
 ---
 
-# exploring-llm-clusters
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # exploring-llm-clusters
 
 ## Descrição

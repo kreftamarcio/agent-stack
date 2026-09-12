@@ -4,16 +4,16 @@ description: "Order W-2 compliant temporary event staff for conventions, trade s
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2465
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/event-staffing-ordering/SKILL.md"
+score: 14.21
+rank: 5876
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/event-staffing-ordering/SKILL.md"
 ---
 
 # event-staffing-ordering
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/event-staffing-ordering/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2465 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/event-staffing-ordering/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5876 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Order W-2 compliant temporary event staff for conventions, trade shows, festival
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/event-staffing-ordering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/event-staffing-ordering/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **event-staffing-ordering** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/event-staffing-ordering/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/event-staffing-ordering/SKILL.md)

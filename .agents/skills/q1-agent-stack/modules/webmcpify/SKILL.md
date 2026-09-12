@@ -5,7 +5,6 @@ argument-hint: "[inventory|integrate|verify|status|full] [scope notes]"
 license: MIT
 metadata:
   source: https://github.com/TueJon/webmcpify
-category: "AI Agents & LLM Engineering"
 ---
 
 # webmcpify — make any web app agent-ready, verifiably
@@ -330,9 +329,3 @@ scope collisions).
 - `references/verify.md` — harness setup: flags, surfaces, Playwright/Puppeteer, evals
 - `references/heal.md` — failure taxonomy → fixes
 - `references/security.md` — the security checklist (apply before the gate and at audit)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **webmcpify** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

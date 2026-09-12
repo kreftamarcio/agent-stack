@@ -8,7 +8,6 @@ description: |
   - Verifying auth, session, rate-limiting, and input-validation controls on a network-exposed server
   - Reviewing MCP client code that handles untrusted server responses and session IDs
   - Requests like "review this MCP server for security" or "is my MCP server implementation secure?"
-category: "Coding, DevOps & Infra"
 ---
 
 # MCP Implementation Security Review
@@ -314,9 +313,3 @@ List every check that could not be fully resolved from source code, specifying w
 - **Document the gap:** Identify the unmet control, the exact deviation, residual risk, and any compensating controls.
 - **Get explicit approval:** Route the exception through security/release approval with an owner and an expiration or review date.
 - **Track and re-evaluate:** Record the approved exception with compliance results and revisit it on expiry or whenever the server, tools, traffic profile, or exposure changes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-implementation-security-review** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

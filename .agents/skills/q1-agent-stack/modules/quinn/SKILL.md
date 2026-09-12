@@ -4,16 +4,16 @@ description: "Proves the system works by writing and executing comprehensive tes
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2829
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/quinn/SKILL.md"
+score: 14.21
+rank: 6677
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/quinn/SKILL.md"
 ---
 
 # quinn
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-squad/quinn/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2829 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-squad/quinn/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6677 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Proves the system works by writing and executing comprehensive test suites.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-squad/quinn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-squad/quinn/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **quinn** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-squad/quinn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-squad/quinn/SKILL.md)

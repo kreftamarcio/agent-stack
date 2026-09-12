@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-gmail
-category: "Documents & Office"
 ---
 
 # Forward Labeled Gmail Messages
@@ -27,9 +26,3 @@ Find Gmail messages with a specific label and forward them to another address.
 3. Forward via new email: `gws gmail +send --to manager@company.com --subject 'FW: [Original Subject]' --body 'Forwarding for your review:
 
 [Original Message Body]'`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-forward-labeled-emails** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

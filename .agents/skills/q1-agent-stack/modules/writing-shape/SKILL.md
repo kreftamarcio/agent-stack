@@ -2,7 +2,6 @@
 name: writing-shape
 description: "Writing, exploit: shape raw material into an article, paragraph by paragraph."
 disable-model-invocation: true
-category: "Documents & Office"
 ---
 
 <what-to-do>
@@ -78,9 +77,3 @@ Append to the article file as each block is agreed. Re-read the file from disk b
 - Publishing, formatting for a specific platform, or adding frontmatter the user didn't ask for.
 
 </supporting-info>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **writing-shape** (security).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Matt Pocock.
-- Consulta a padrões canônicos de implementação e boas práticas.

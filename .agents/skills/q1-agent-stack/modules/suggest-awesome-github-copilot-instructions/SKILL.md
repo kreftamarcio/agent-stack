@@ -1,7 +1,6 @@
 ---
 name: suggest-awesome-github-copilot-instructions
 description: 'Suggest relevant GitHub Copilot instruction files from the awesome-copilot repository based on current repository context and chat history, avoiding duplicates with existing instructions in this repository, and identifying outdated instructions that need updates.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Suggest Awesome GitHub Copilot Instructions
@@ -121,9 +120,3 @@ When outdated instructions are identified:
 3. Provide recommendation to update with key changes noted
 4. When user requests update, replace entire local file with remote version
 5. Preserve file location in `.github/instructions/` directory
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **suggest-awesome-github-copilot-instructions** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

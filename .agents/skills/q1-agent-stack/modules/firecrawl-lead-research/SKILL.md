@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Product, Growth & Communication"
 ---
 
 # Firecrawl Lead Research
@@ -82,9 +81,3 @@ context: [meeting context]
 - Keep it concise and useful before a meeting.
 - Do not fabricate personal details.
 - Clearly separate facts from inferred pain points.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-lead-research** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

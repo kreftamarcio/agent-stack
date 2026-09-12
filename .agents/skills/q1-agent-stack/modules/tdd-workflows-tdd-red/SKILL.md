@@ -4,16 +4,16 @@ description: "Generate failing tests for the TDD red phase to define expected be
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.11
-rank: 3126
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows-tdd-red/SKILL.md"
+score: 14.11
+rank: 7298
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-red/SKILL.md"
 ---
 
 # tdd-workflows-tdd-red
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tdd-workflows-tdd-red/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3126 | **Score:** 54.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-red/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7298 | **Score:** 14.11/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Generate failing tests for the TDD red phase to define expected behavior and edg
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tdd-workflows-tdd-red/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows-tdd-red/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tdd-workflows-tdd-red** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-red/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-red/SKILL.md)

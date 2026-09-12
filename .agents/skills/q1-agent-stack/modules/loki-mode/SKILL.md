@@ -4,16 +4,16 @@ description: "Version 2.35.0 | PRD to Production | Zero Human Intervention > Res
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.83
-rank: 1520
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/loki-mode/SKILL.md"
+score: 17.83
+rank: 3980
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/loki-mode/SKILL.md"
 ---
 
 # loki-mode
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/loki-mode/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1520 | **Score:** 57.83/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/loki-mode/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3980 | **Score:** 17.83/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Version 2.35.0 | PRD to Production | Zero Human Intervention > Research-enhanced
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/loki-mode/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/loki-mode/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **loki-mode** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/loki-mode/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/loki-mode/SKILL.md)

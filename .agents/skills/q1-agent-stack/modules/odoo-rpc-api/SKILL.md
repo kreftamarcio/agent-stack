@@ -4,16 +4,16 @@ description: "Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authen
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.81
-rank: 3201
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-rpc-api/SKILL.md"
+score: 13.81
+rank: 7443
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-rpc-api/SKILL.md"
 ---
 
 # odoo-rpc-api
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-rpc-api/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3201 | **Score:** 53.81/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-rpc-api/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7443 | **Score:** 13.81/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authentication, mode
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-rpc-api/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-rpc-api/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-rpc-api** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-rpc-api/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-rpc-api/SKILL.md)

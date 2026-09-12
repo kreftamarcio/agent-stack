@@ -6,7 +6,6 @@ compatibility: Requires Node.js (for npx) or global install of @arizeai/phoenix-
 metadata:
   author: arize-ai
   version: "3.3.0"
-category: "Coding, DevOps & Infra"
 ---
 
 # Phoenix CLI
@@ -308,9 +307,3 @@ px docs fetch --output-dir ./my-docs         # custom output directory
 ```
 
 Key options: `--workflow` (repeatable, values: `tracing`, `evaluation`, `datasets`, `prompts`, `integrations`, `sdk`, `self-hosting`, `all`), `--dry-run`, `--refresh`, `--output-dir` (default `.px/docs`), `--workers` (default 10).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **phoenix-cli** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

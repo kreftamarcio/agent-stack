@@ -11,7 +11,6 @@ description: >-
   a compliance report, offboard a maker, or any task that involves writing
   governance metadata to flows. Requires a FlowStudio for Teams or MCP Pro+
   subscription — see https://mcp.flowstudio.app
-category: "Security & Compliance"
 ---
 
 # Power Automate Governance with FlowStudio MCP
@@ -331,9 +330,3 @@ Fields marked with `*` are also available on `list_store_flows` (cheaper).
 - `flowstudio-power-automate-mcp` — Foundation skill: connection setup, MCP helper, tool discovery
 - `flowstudio-power-automate-debug` — Deep diagnosis with action-level inputs/outputs
 - `flowstudio-power-automate-build` — Build and deploy flow definitions
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **flowstudio-power-automate-governance** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

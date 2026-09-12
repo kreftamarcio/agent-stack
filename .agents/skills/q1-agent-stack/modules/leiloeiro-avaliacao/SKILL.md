@@ -4,16 +4,16 @@ description: "Avaliacao pericial de imoveis em leilao. Valor de mercado, liquida
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 58.19
-rank: 1509
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/leiloeiro-avaliacao/SKILL.md"
+score: 18.19
+rank: 3960
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao/SKILL.md"
 ---
 
 # leiloeiro-avaliacao
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/leiloeiro-avaliacao/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1509 | **Score:** 58.19/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3960 | **Score:** 18.19/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Avaliacao pericial de imoveis em leilao. Valor de mercado, liquidacao forcada, A
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/leiloeiro-avaliacao/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/leiloeiro-avaliacao/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **leiloeiro-avaliacao** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao/SKILL.md)

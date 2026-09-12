@@ -31,9 +31,3 @@ Orchestrates Android development tasks including project creation, deployment, S
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/android-cli/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/android-cli/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **android-cli** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -6,7 +6,6 @@ description: >
   montages, static loops, static title cards, footage remixes, and freeform builds. Use
   motion-graphics instead for a short unnarrated motion-first unit, including an animated title.
   Route fresh creation through hyperframes before using this skill.
-category: "Design, Frontend & Creative"
 ---
 
 # General video
@@ -164,9 +163,3 @@ A run is complete only when:
 - the rendered file is verified when a render was requested.
 
 After final approval, offer once to freeze the run as a recipe, following `../hyperframes-core/references/review-loop.md` § 4.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **General Video**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

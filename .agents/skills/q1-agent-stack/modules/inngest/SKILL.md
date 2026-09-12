@@ -4,16 +4,16 @@ description: "Inngest expert for serverless-first background jobs, event-driven 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2593
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/inngest/SKILL.md"
+score: 14.21
+rank: 6159
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/inngest/SKILL.md"
 ---
 
 # inngest
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/inngest/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2593 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/inngest/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6159 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Inngest expert for serverless-first background jobs, event-driven workflows, and
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/inngest/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/inngest/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **inngest** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/inngest/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/inngest/SKILL.md)

@@ -4,16 +4,16 @@ description: "Provide systematic methodologies for leveraging Shodan as a reconn
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1694
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/shodan-reconnaissance/SKILL.md"
+score: 17.21
+rank: 4347
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/shodan-reconnaissance/SKILL.md"
 ---
 
 # shodan-reconnaissance
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/shodan-reconnaissance/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1694 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/shodan-reconnaissance/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4347 | **Score:** 17.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Provide systematic methodologies for leveraging Shodan as a reconnaissance tool 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/shodan-reconnaissance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/shodan-reconnaissance/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **shodan-reconnaissance** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/shodan-reconnaissance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/shodan-reconnaissance/SKILL.md)

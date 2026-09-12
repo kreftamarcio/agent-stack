@@ -4,17 +4,17 @@ description: "Diagnose and validate cron expressions before they ship. Catches t
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1576
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cron-doctor/SKILL.md"
+score: 17.21
+rank: 4096
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cron-doctor/SKILL.md"
 license: "MIT"
 ---
 
 # cron-doctor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cron-doctor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1576 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cron-doctor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4096 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Diagnose and validate cron expressions before they ship. Catches the five silent
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cron-doctor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cron-doctor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cron-doctor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cron-doctor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cron-doctor/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: devops-rollout-plan
 description: 'Generate comprehensive rollout plans with preflight checks, step-by-step deployment, verification signals, rollback procedures, and communication plans for infrastructure and application changes'
-category: "Coding, DevOps & Infra"
 ---
 
 # DevOps Rollout Plan Generator
@@ -116,9 +115,3 @@ Adapt based on:
 - Never deploy on Friday afternoon (unless critical)
 - Never skip verification steps
 - Never assume "it should work"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **devops-rollout-plan** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: convex-billing
 description: "Add Stripe billing/payments to the Convex app via @convex-dev/stripe (checkout + webhook + gating)."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/billing.json — do not edit by hand. -->
@@ -68,9 +67,3 @@ Wire Stripe to Convex using @convex-dev/stripe: a checkout action, an httpAction
 - Stripe keys live in Convex env (use the `env` micro power): STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET.
 - Gate on server-stored subscription state via isSubscribed query (reads component tables), not client claims.
 - convex/convex.config.ts must import from '@convex-dev/stripe/convex.config.js' (not .ts) — the .js extension is required by the Convex bundler.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-billing** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

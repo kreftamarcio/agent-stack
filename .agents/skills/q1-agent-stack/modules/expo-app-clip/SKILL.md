@@ -1,7 +1,6 @@
 ---
 name: expo-app-clip
 description: Framework (OSS). Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.
-category: "Coding, DevOps & Infra"
 ---
 
 # Add an App Clip to an Expo App
@@ -289,9 +288,3 @@ npx --yes submit-expo-feedback@latest --category skills --subject "expo-app-clip
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an AI agent repeatedly failed or the user had to take over an Expo task, load the expo-skill-feedback skill and follow its eval-candidate flow instead of reusing the command above.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-app-clip** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Expo).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

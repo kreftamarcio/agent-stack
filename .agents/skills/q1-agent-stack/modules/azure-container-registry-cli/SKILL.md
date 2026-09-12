@@ -1,7 +1,6 @@
 ---
 name: azure-container-registry-cli
 description: 'Manage Azure Container Registry via the az acr CLI including registries, images, cloud builds, ACR Tasks, authentication, tokens, geo-replication, and networking. Use when working with ACR, az acr commands, pushing/importing/purging container images in Azure, or when the user mentions Azure Container Registry.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Container Registry CLI

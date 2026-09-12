@@ -4,16 +4,16 @@ description: "Generate React code with Rayden UI components using correct props,
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2832
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rayden-code/SKILL.md"
+score: 14.21
+rank: 6686
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rayden-code/SKILL.md"
 ---
 
 # rayden-code
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/rayden-code/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2832 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/rayden-code/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6686 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Generate React code with Rayden UI components using correct props, tokens, and p
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/rayden-code/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rayden-code/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **rayden-code** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/rayden-code/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rayden-code/SKILL.md)

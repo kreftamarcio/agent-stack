@@ -1,7 +1,6 @@
 ---
 name: gdpr-compliant
 description: 'Apply GDPR-compliant engineering practices across your codebase. Use this skill whenever you are designing APIs, writing data models, building authentication flows, implementing logging, handling user data, writing retention/deletion jobs, designing cloud infrastructure, or reviewing pull requests for privacy compliance. Trigger this skill for any task involving personal data, user accounts, cookies, analytics, emails, audit logs, encryption, pseudonymization, anonymization, data exports, breach response, CI/CD pipelines that process real data, or any question framed as "is this GDPR-compliant?". Inspired by CNIL developer guidance and GDPR Articles 5, 25, 32, 33, 35.'
-category: "Coding, DevOps & Infra"
 ---
 
 # GDPR Engineering Skill
@@ -282,9 +281,3 @@ For deep dives, read the reference files in `references/`:
 
 *Inspired by CNIL developer GDPR guidance, GDPR Articles 5, 25, 32, 33, 35,
 ENISA, OWASP, and NIST engineering best practices.*
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gdpr-compliant** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

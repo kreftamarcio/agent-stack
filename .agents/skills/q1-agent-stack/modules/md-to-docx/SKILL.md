@@ -1,7 +1,6 @@
 ---
 name: md-to-docx
 description: Convert Markdown files to professionally formatted Word (.docx) documents with embedded PNG images — pure JavaScript, no external tools required
-category: "Coding, DevOps & Infra"
 ---
 
 # Markdown to Word (.docx) Skill
@@ -73,9 +72,3 @@ audience: Engineering Team, Architects, Stakeholders
 ```
 
 The title is split on `—` or `–` into main title and subtitle for the title page.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **md-to-docx** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

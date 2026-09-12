@@ -1,7 +1,6 @@
 ---
 name: behavioral-evals
 description: Guidance for creating, running, fixing, and promoting behavioral evaluations. Use when verifying agent decision logic, debugging failures, debugging prompt steering, or adding workspace regression tests.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Behavioral Evals
@@ -54,9 +53,3 @@ Detailed procedural guides:
 *   **[creating.md](references/creating.md)**: Assertion strategies, Rig selection, Mock MCPs.
 *   **[fixing.md](references/fixing.md)**: Step-by-step automated investigation, architecture diagnosis guidelines.
 *   **[promoting.md](references/promoting.md)**: Candidate identification criteria and threshold guidelines.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **behavioral-evals** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

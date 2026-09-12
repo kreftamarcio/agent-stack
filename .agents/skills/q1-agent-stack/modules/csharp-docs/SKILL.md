@@ -1,7 +1,6 @@
 ---
 name: csharp-docs
 description: 'Ensure that C# types are documented with XML comments and follow best practices for documentation.'
-category: "Coding, DevOps & Infra"
 ---
 
 # C# Documentation Best Practices
@@ -61,9 +60,3 @@ category: "Coding, DevOps & Infra"
 - For exceptions thrown by nested members, document only the exceptions users are most likely to encounter.
 - The description of the exception describes the condition under which it's thrown.
   - Omit "Thrown if ..." or "If ..." at the beginning of the sentence. Just state the condition directly, for example "An error occurred when accessing a Message Queuing API."
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-docs** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

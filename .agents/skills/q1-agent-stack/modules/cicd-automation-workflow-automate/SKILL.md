@@ -4,16 +4,16 @@ description: "You are a workflow automation expert specializing in creating effi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.67
-rank: 3458
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cicd-automation-workflow-automate/SKILL.md"
+score: 12.67
+rank: 7949
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate/SKILL.md"
 ---
 
 # cicd-automation-workflow-automate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cicd-automation-workflow-automate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3458 | **Score:** 52.67/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7949 | **Score:** 12.67/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are a workflow automation expert specializing in creating efficient CI/CD pi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cicd-automation-workflow-automate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cicd-automation-workflow-automate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cicd-automation-workflow-automate** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate/SKILL.md)

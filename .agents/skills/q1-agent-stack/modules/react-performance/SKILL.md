@@ -1,24 +1,12 @@
 ---
-name: "react-performance"
-description: "Use when React performance optimization including memoization, lazy loading, and virtualization. Use when optimizing React applications."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: react-performance
+user-invocable: false
+description: Use when React performance optimization including memoization, lazy loading, and virtualization. Use when optimizing React applications.
+allowed-tools:
+  - Bash
+  - Read
 ---
 
-# react-performance
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # React Performance Optimization
 
 Master react performance optimization for building high-performance, scalable

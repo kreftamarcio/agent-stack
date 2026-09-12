@@ -4,17 +4,17 @@ description: "Search, query, inspect, create, and import data into Weaviate vect
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1468
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weaviate/SKILL.md"
+score: 20.21
+rank: 3902
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/weaviate/SKILL.md"
 license: "BSD-3-Clause"
 ---
 
 # weaviate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/weaviate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1468 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/weaviate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3902 | **Score:** 20.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Search, query, inspect, create, and import data into Weaviate vector database co
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/weaviate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weaviate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **weaviate** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/weaviate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/weaviate/SKILL.md)

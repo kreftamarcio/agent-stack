@@ -4,17 +4,17 @@ description: "Authorized multi-stage attack-path planning and orchestration span
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 56.88
-rank: 1746
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/attack-chain/SKILL.md"
+score: 16.88
+rank: 4460
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/attack-chain/SKILL.md"
 license: "MIT"
 ---
 
 # attack-chain
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/attack-chain/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1746 | **Score:** 56.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/attack-chain/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4460 | **Score:** 16.88/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized multi-stage attack-path planning and orchestration spanning reconnais
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/attack-chain/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/attack-chain/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **attack-chain** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/attack-chain/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/attack-chain/SKILL.md)

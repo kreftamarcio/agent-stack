@@ -4,7 +4,6 @@ description: >-
   Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership checks. Use when auditing/reviewing rules, running red-team rule assessments, or scoring against auditor checklists. Don't use for Firebase CLI (login, deploy), Auth, Crashlytics, Remote Config, or database queries.
 metadata:
   category: CloudSecurity
-category: "Coding, DevOps & Infra"
 ---
 
 # Overview
@@ -72,9 +71,3 @@ Return your assessment in JSON format using the following structure: { "score":
 1-5, "summary": "overall assessment", "findings": \[ { "check": "checklist
 item", "severity": "critical|major|moderate|minor", "issue": "description",
 "recommendation": "fix" } \] }
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-security-rules-auditor** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

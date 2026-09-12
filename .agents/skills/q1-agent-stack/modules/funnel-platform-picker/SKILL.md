@@ -1,7 +1,6 @@
 ---
 name: funnel-platform-picker
 description: Choose a landing page or sales funnel platform by working out the real total cost and lock-in for a specific case - comparing ClickFunnels, CartFlows, FunnelKit, systeme.io, GoHighLevel, Shopify apps, hand-rolled pages and self-hosted open-source options. Use when asked which funnel builder or landing page builder to use, whether to leave ClickFunnels, whether a self-hosted or open-source alternative is worth it, or how to cut funnel software costs.
-category: "Product, Growth & Communication"
 ---
 
 # Funnel Platform Picker

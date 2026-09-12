@@ -4,17 +4,17 @@ description: "Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1442
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-jobs/SKILL.md"
+score: 20.21
+rank: 3846
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-jobs/SKILL.md"
 license: "Complete terms in LICENSE.txt"
 ---
 
 # hugging-face-jobs
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-jobs/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1442 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-jobs/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3846 | **Score:** 20.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and H
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-jobs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-jobs/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-jobs** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-jobs/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-jobs/SKILL.md)

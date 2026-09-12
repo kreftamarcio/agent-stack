@@ -1,7 +1,6 @@
 ---
 name: go-mcp-server-generator
 description: 'Generate a complete Go MCP server project with proper structure, dependencies, and implementation using the official github.com/modelcontextprotocol/go-sdk.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Go MCP Server Project Generator
@@ -333,9 +332,3 @@ When generating a Go MCP server:
 - Keep main.go minimal, logic in packages
 - Write tests for tool handlers
 - Document all exported functions
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **go-mcp-server-generator** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: session-report
 description: Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive prompts) from ~/.claude/projects transcripts.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Session Report
@@ -41,9 +40,3 @@ Produce a self-contained HTML report of Claude Code usage and save it to the cur
 - Keep commentary terse and specific — reference actual project names, numbers, timestamps from the JSON.
 - `top_prompts` already includes subagent tokens and rolls task-notification continuations into the originating prompt.
 - If the JSON is >2MB, trim `top_prompts` to 100 entries and `cache_breaks` to 100 before embedding (they should already be capped).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **session-report** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

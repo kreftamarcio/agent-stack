@@ -4,16 +4,16 @@ description: "Bash scripting workflow for creating production-ready shell script
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.79
-rank: 3209
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bash-scripting/SKILL.md"
+score: 13.79
+rank: 7459
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bash-scripting/SKILL.md"
 ---
 
 # bash-scripting
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bash-scripting/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3209 | **Score:** 53.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bash-scripting/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7459 | **Score:** 13.79/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Bash scripting workflow for creating production-ready shell scripts with defensi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bash-scripting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bash-scripting/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bash-scripting** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bash-scripting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bash-scripting/SKILL.md)

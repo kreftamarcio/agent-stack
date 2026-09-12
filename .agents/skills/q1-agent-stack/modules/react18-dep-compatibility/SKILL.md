@@ -1,7 +1,6 @@
 ---
 name: react18-dep-compatibility
 description: 'React 18.3.1 and React 19 dependency compatibility matrix.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React Dependency Compatibility Matrix
@@ -101,9 +100,3 @@ Only use `--legacy-peer-deps` when:
 - The conflict is only a peer dep declaration mismatch (not actual API incompatibility)
 
 **Document every `--legacy-peer-deps` usage** in a comment at the top of package.json or in a MIGRATION.md file explaining why it was necessary.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react18-dep-compatibility** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

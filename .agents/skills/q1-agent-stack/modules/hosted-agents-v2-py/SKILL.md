@@ -4,16 +4,16 @@ description: "Build hosted agents using Azure AI Projects SDK with ImageBasedHos
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2566
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hosted-agents-v2-py/SKILL.md"
+score: 14.21
+rank: 6103
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hosted-agents-v2-py/SKILL.md"
 ---
 
 # hosted-agents-v2-py
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hosted-agents-v2-py/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2566 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hosted-agents-v2-py/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6103 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefini
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hosted-agents-v2-py/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hosted-agents-v2-py/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hosted-agents-v2-py** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hosted-agents-v2-py/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hosted-agents-v2-py/SKILL.md)

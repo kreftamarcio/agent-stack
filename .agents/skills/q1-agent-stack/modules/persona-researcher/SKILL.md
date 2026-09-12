@@ -13,7 +13,6 @@ metadata:
         - gws-docs
         - gws-sheets
         - gws-gmail
-category: "Data, ML & Research"
 ---
 
 # Researcher
@@ -36,9 +35,3 @@ Organize research — manage references, notes, and collaboration.
 - Use `gws drive files list` with search queries to find specific documents.
 - Keep a running log of experiments and findings in a shared Sheet.
 - Use `--format csv` when exporting data for analysis tools.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-researcher** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

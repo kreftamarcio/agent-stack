@@ -4,16 +4,16 @@ description: "Frontend development skill for React, Next.js, TypeScript, and Tai
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1458
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/senior-frontend/SKILL.md"
+score: 20.21
+rank: 3881
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/senior-frontend/SKILL.md"
 ---
 
 # senior-frontend
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/senior-frontend/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1458 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/senior-frontend/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3881 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS appl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/senior-frontend/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/senior-frontend/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **senior-frontend** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/senior-frontend/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/senior-frontend/SKILL.md)

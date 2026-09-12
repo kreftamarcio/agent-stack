@@ -4,16 +4,16 @@ description: "Quick reference for Either type. Use when user needs error handlin
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.84
-rank: 3424
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-either-ref/SKILL.md"
+score: 12.84
+rank: 7873
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-either-ref/SKILL.md"
 ---
 
 # fp-either-ref
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fp-either-ref/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3424 | **Score:** 52.84/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fp-either-ref/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7873 | **Score:** 12.84/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Quick reference for Either type. Use when user needs error handling, validation,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fp-either-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fp-either-ref/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fp-either-ref** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fp-either-ref/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fp-either-ref/SKILL.md)

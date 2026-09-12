@@ -4,16 +4,16 @@ description: "Search 8,400+ AI and ML jobs across 489 companies, inspect listing
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2071
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-dev-jobs-mcp/SKILL.md"
+score: 14.21
+rank: 5058
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp/SKILL.md"
 ---
 
 # ai-dev-jobs-mcp
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-dev-jobs-mcp/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2071 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5058 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Search 8,400+ AI and ML jobs across 489 companies, inspect listings and employer
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-dev-jobs-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-dev-jobs-mcp/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-dev-jobs-mcp** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp/SKILL.md)

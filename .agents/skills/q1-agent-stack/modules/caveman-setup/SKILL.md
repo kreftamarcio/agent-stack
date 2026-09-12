@@ -4,7 +4,6 @@ description: >
   Wire a repository through the Caveman Cloud gateway so every LLM request is
   measured, with no behavior change. Use for "set up caveman" or adding LLM
   spend observability.
-category: "AI Agents & LLM Engineering"
 ---
 
 You are wiring this repository through the Caveman gateway. Caveman is a
@@ -221,9 +220,3 @@ and label every callsite by the job it does.
 
 Never report success on any of these. An unverified integration is reported as
 unverified.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **caveman-setup** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

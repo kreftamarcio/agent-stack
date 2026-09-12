@@ -4,17 +4,17 @@ description: "Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 sp
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2756
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/openapi-spec-generator/SKILL.md"
+score: 14.21
+rank: 6512
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/openapi-spec-generator/SKILL.md"
 license: "MIT"
 ---
 
 # openapi-spec-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/openapi-spec-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2756 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/openapi-spec-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6512 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications f
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/openapi-spec-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/openapi-spec-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **openapi-spec-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/openapi-spec-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/openapi-spec-generator/SKILL.md)

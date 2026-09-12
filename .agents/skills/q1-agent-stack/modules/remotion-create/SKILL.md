@@ -2,7 +2,6 @@
 name: remotion-create
 description: Create a new Remotion video
 version: 4.0.522
-category: "Coding, DevOps & Infra"
 ---
 
 These are instructions for making a new Remotion project and composition.  
@@ -67,9 +66,3 @@ For more options, see Rendering.
 
 The video creation process has finished.
 For follow-up prompts, use Remotion Best Practices
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-create** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

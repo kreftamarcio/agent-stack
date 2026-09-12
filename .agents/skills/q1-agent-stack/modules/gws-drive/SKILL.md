@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws drive --help"
-category: "Security & Compliance"
 ---
 
 # drive (v3)
@@ -136,9 +135,3 @@ gws schema drive.<resource>.<method>
 ```
 
 Use `gws schema` output to build your `--params` and `--json` flags.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-drive** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

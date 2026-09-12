@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-sheets
-category: "Documents & Office"
 ---
 
 # Compare Two Google Sheets Tabs
@@ -25,9 +24,3 @@ Read data from two tabs in a Google Sheet to compare and identify differences.
 1. Read the first tab: `gws sheets +read --spreadsheet SHEET_ID --range "January!A1:D"`
 2. Read the second tab: `gws sheets +read --spreadsheet SHEET_ID --range "February!A1:D"`
 3. Compare the data and identify changes
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-compare-sheet-tabs** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

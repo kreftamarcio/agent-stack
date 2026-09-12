@@ -4,16 +4,16 @@ description: "Monitor portfolio risk, R-multiples, and position limits. Creates 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.62
-rank: 3473
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/risk-manager/SKILL.md"
+score: 12.62
+rank: 7979
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/risk-manager/SKILL.md"
 ---
 
 # risk-manager
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/risk-manager/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3473 | **Score:** 52.62/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/risk-manager/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7979 | **Score:** 12.62/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Monitor portfolio risk, R-multiples, and position limits. Creates hedging strate
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/risk-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/risk-manager/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **risk-manager** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/risk-manager/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/risk-manager/SKILL.md)

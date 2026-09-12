@@ -1,7 +1,6 @@
 ---
 name: finalize-agent-prompt
 description: 'Finalize prompt file using the role of an AI agent to polish the prompt for the end user.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Finalize Agent Prompt
@@ -25,9 +24,3 @@ current prompt so it aligns with proven best practices.
    organization to match the successful patterns you have observed.
 2. Check for spelling, grammar, or clarity issues and correct them without
    changing the original intent of the instructions.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **finalize-agent-prompt** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

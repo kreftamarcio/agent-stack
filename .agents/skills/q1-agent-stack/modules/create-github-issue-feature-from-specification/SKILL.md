@@ -1,7 +1,6 @@
 ---
 name: create-github-issue-feature-from-specification
 description: 'Create GitHub Issue for feature request from specification file using feature_request.yml template.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create GitHub Issue from Specification
@@ -27,9 +26,3 @@ Create GitHub Issue for the specification at `${file}`.
 - Title: Feature name from specification
 - Description: Problem statement, proposed solution, and context
 - Labels: feature, enhancement (as appropriate)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-github-issue-feature-from-specification** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

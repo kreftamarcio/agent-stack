@@ -1,7 +1,6 @@
 ---
 name: agent-skill-stack
 description: 'Find, evaluate, and assemble the smallest compatible set of AI Agent Skills for an end-to-end natural-language goal. Use when a user wants Skills for a multi-step workflow, asks which Skills fit a project, needs an installed-Skill audit or conflict check, has low Skill recall, wants indirect helpers such as humanizers or compliance checks, or wants a project-specific Skill Stack with controlled installation. Search local Skills, registries, GitHub, and OpenCLI; compare adoption, verified fit, safety, and overlap. Do not use for locating one known or common Skill; use the generic find-skills workflow.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Build an Agent Skill Stack
@@ -187,9 +186,3 @@ After installation or profile changes, run a **recall check**, not a performance
 Confirm that the correct primary and supporting Skills are selected and unrelated Skills stay out. Report a simple result such as `3/3 种说法都能正确识别`; keep raw prompts and routing details in the technical view.
 
 Do not collect or store user prompt history, hit/miss logs, or routing feedback.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-skill-stack** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo GitHub.
-- Consulta a padrões canônicos de implementação e boas práticas.

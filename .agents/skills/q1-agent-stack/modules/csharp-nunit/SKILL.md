@@ -1,7 +1,6 @@
 ---
 name: csharp-nunit
 description: 'Get best practices for NUnit unit testing, including data-driven tests'
-category: "Coding, DevOps & Infra"
 ---
 
 # NUnit Best Practices
@@ -70,9 +69,3 @@ Your goal is to help me write effective unit tests with NUnit, covering both sta
 - Use `[Description]` to provide additional test information
 - Consider `[Explicit]` for tests that shouldn't run automatically
 - Use `[Ignore("Reason")]` to temporarily skip tests
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-nunit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

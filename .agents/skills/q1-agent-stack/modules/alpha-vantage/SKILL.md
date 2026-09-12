@@ -4,16 +4,16 @@ description: "Access 20+ years of global financial data: equities, options, fore
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2080
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/alpha-vantage/SKILL.md"
+score: 14.21
+rank: 5077
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/alpha-vantage/SKILL.md"
 ---
 
 # alpha-vantage
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/alpha-vantage/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2080 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/alpha-vantage/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5077 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Access 20+ years of global financial data: equities, options, forex, crypto, com
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/alpha-vantage/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/alpha-vantage/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **alpha-vantage** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/alpha-vantage/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/alpha-vantage/SKILL.md)

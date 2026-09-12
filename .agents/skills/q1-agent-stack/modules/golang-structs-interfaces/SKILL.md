@@ -14,10 +14,9 @@ metadata:
       bins:
         - go
     install: []
-allowed-tools: "Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent AskUserQuestion"
+allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(golangci-lint:*) Bash(git:*) Agent AskUserQuestion
 paths:
   - "**/*.go"
-category: "Coding, DevOps & Infra"
 ---
 
 **Persona:** You are a Go type system designer. You favor small, composable interfaces and concrete return types — you design for testability and clarity, not for abstraction's sake.
@@ -299,9 +298,3 @@ A struct holding a mutex, a channel, or internal pointers breaks when copied: th
 | Premature interface with a single implementation | Start concrete, extract interface when needed |
 | Nil map/slice in zero value struct | Use lazy initialization in methods |
 | Using `any` for type-safe operations | Use generics (`[T comparable]`) instead |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **golang-structs-interfaces** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (samber).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

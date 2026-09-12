@@ -4,9 +4,9 @@ description: "Persist user decisions and project constraints to mdbase across se
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 61.21
-rank: 1420
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/user-thoughts/SKILL.md"
+score: 21.21
+rank: 3820
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/user-thoughts/SKILL.md"
 license: "MIT"
 allowed_tools: "read write bash"
 ---
@@ -14,8 +14,8 @@ allowed_tools: "read write bash"
 # user-thoughts
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/user-thoughts/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1420 | **Score:** 61.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/user-thoughts/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3820 | **Score:** 21.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Persist user decisions and project constraints to mdbase across sessions. Trigge
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/user-thoughts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/user-thoughts/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **user-thoughts** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/user-thoughts/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/user-thoughts/SKILL.md)

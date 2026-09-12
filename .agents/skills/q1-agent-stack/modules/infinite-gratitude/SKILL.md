@@ -4,16 +4,16 @@ description: "Multi-agent research skill for parallel research execution (10 age
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 51.95
-rank: 3616
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/infinite-gratitude/SKILL.md"
+score: 11.95
+rank: 8295
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/infinite-gratitude/SKILL.md"
 ---
 
 # infinite-gratitude
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/infinite-gratitude/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3616 | **Score:** 51.95/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/infinite-gratitude/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8295 | **Score:** 11.95/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Multi-agent research skill for parallel research execution (10 agents, battle-te
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/infinite-gratitude/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/infinite-gratitude/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **infinite-gratitude** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/infinite-gratitude/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/infinite-gratitude/SKILL.md)

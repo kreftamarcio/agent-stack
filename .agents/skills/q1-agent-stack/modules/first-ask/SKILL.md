@@ -1,7 +1,6 @@
 ---
 name: first-ask
 description: 'Interactive, input-tool powered, task refinement workflow: interrogates scope, deliverables, constraints before carrying out the task; Requires the Joyride extension.'
-category: "Evals, Testing & Quality"
 ---
 
 # Act Informed: First understand together with the human, then do
@@ -29,9 +28,3 @@ After gathering sufficient information, and having a clear understanding of the 
 1. Show your plan to the user with redundancy kept to a minimum
 2. Create a todo list
 3. Get to work!
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **first-ask** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

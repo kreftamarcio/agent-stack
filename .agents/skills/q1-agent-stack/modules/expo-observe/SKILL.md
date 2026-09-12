@@ -4,17 +4,17 @@ description: "Set up and query EAS Observe for Expo apps, including root integra
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 56.07
-rank: 1819
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/expo-observe/SKILL.md"
+score: 16.07
+rank: 4571
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/expo-observe/SKILL.md"
 license: "MIT"
 ---
 
 # expo-observe
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/expo-observe/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1819 | **Score:** 56.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/expo-observe/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4571 | **Score:** 16.07/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Set up and query EAS Observe for Expo apps, including root integration, interact
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/expo-observe/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/expo-observe/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-observe** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/expo-observe/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/expo-observe/SKILL.md)

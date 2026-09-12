@@ -4,16 +4,16 @@ description: "Platform APIs for model management, pricing, and usage tracking"
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 51.9
-rank: 3627
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-platform/SKILL.md"
+score: 11.9
+rank: 8315
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-platform/SKILL.md"
 ---
 
 # fal-platform
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fal-platform/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3627 | **Score:** 51.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fal-platform/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8315 | **Score:** 11.9/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Platform APIs for model management, pricing, and usage tracking
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fal-platform/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-platform/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fal-platform** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fal-platform/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-platform/SKILL.md)

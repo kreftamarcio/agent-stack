@@ -1,7 +1,6 @@
 ---
 name: refactor-plan
 description: 'Create a concrete plan before starting a multi-file refactor. Use when the user asks to plan, sequence, scope, or safely execute a refactor across multiple files; always investigate first, output the plan, and wait for confirmation before making code changes.'
-category: "Evals, Testing & Quality"
 ---
 
 # Refactor Plan
@@ -65,9 +64,3 @@ If something fails:
 ```
 
 After the plan, ask: "Shall I proceed with Phase 1?"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **refactor-plan** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

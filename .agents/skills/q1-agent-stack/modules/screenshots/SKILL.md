@@ -4,16 +4,16 @@ description: "Generate marketing screenshots of your app using Playwright. Use w
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2887
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/screenshots/SKILL.md"
+score: 14.21
+rank: 6807
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/screenshots/SKILL.md"
 ---
 
 # screenshots
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/screenshots/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2887 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/screenshots/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6807 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Generate marketing screenshots of your app using Playwright. Use when the user w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/screenshots/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/screenshots/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **screenshots** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/screenshots/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/screenshots/SKILL.md)

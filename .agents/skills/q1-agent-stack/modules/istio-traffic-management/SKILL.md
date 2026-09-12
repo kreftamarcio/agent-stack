@@ -4,16 +4,16 @@ description: "Comprehensive guide to Istio traffic management for production ser
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2601
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/istio-traffic-management/SKILL.md"
+score: 14.21
+rank: 6177
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/istio-traffic-management/SKILL.md"
 ---
 
 # istio-traffic-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/istio-traffic-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2601 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/istio-traffic-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6177 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive guide to Istio traffic management for production service mesh depl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/istio-traffic-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/istio-traffic-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **istio-traffic-management** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/istio-traffic-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/istio-traffic-management/SKILL.md)

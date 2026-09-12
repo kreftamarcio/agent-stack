@@ -4,16 +4,16 @@ description: "AI-powered E2E web testing \u2014 eyes and hands for AI coding too
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.59
-rank: 3479
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/awt-e2e-testing/SKILL.md"
+score: 12.59
+rank: 7992
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/awt-e2e-testing/SKILL.md"
 ---
 
 # awt-e2e-testing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/awt-e2e-testing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3479 | **Score:** 52.59/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/awt-e2e-testing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7992 | **Score:** 12.59/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ AI-powered E2E web testing — eyes and hands for AI coding tools. Declarative Y
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/awt-e2e-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/awt-e2e-testing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **awt-e2e-testing** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/awt-e2e-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/awt-e2e-testing/SKILL.md)

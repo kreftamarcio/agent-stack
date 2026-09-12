@@ -32,9 +32,3 @@ Compare AI agent-made UI variants locally in a real app, then keep one and clean
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/unship/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unship/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unship** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

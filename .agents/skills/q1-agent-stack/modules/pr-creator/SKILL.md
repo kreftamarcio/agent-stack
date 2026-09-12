@@ -3,7 +3,6 @@ name: pr-creator
 description:
   Use this skill when asked to create a pull request (PR). It ensures all PRs
   follow the repository's established templates and standards.
-category: "Coding, DevOps & Infra"
 ---
 
 # Pull Request Creator
@@ -92,9 +91,3 @@ Follow these steps to create a Pull Request:
 - **Compliance**: Never ignore the PR template. It exists for a reason.
 - **Completeness**: Fill out all relevant sections.
 - **Accuracy**: Don't check boxes for tasks you haven't done.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pr-creator** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

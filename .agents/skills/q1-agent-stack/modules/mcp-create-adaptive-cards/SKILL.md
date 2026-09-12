@@ -1,7 +1,6 @@
 ---
 name: mcp-create-adaptive-cards
 description: 'Skill converted from mcp-create-adaptive-cards.prompt.md'
-category: "AI Agents & LLM Engineering"
 ---
 
 ````prompt
@@ -531,9 +530,3 @@ Then generate:
 ```
 
 ````
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-create-adaptive-cards** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

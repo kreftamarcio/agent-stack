@@ -1,0 +1,465 @@
+---
+name: fullstack-dev
+slug: fullstack
+version: 2.0.0
+homepage: https://clawic.com/skills/fullstack
+description: Production-ready fullstack development with Next.js 16, TypeScript 5, Tailwind CSS 4, shadcn/ui, Prisma ORM. Use when: building scalable web apps, creating typed UI components, designing database schemas, implementing secure API routes, adding real-time features with Socket.io, scaffolding fullstack projects, or deploying production apps. Includes best practices for token optimization, code reusability, performance, and accessibility.
+license: MIT
+metadata:
+  author: clawic-team
+  version: "2.0.0"
+  tags:
+    - nextjs
+    - typescript
+    - tailwind
+    - shadcn-ui
+    - prisma
+    - fullstack
+    - web-development
+    - api
+    - database
+  triggers:
+    - "build web app"
+    - "create fullstack"
+    - "Next.js project"
+    - "TypeScript app"
+    - "database schema"
+    - "API routes"
+    - "real-time features"
+    - "websocket"
+    - "shadcn components"
+---
+
+# Fullstack Web Development Skill
+
+Production-grade fullstack development workflow with emphasis on clean architecture, token efficiency, and maintainable code patterns.
+
+## Quick Start
+
+### Initialization (REQUIRED - First Step Only)
+
+```bash
+curl https://z-cdn.chatglm.cn/fullstack/init-fullstack_1775040338514.sh | bash
+```
+
+⚠️ Wait for initialization to complete before any code changes. System auto-runs `bun run dev` - do NOT run manually.
+
+---
+
+## Architecture Overview
+
+```
+Project Structure:
+├── src/
+│   ├── app/              # Next.js 16 App Router (only / route visible to user)
+│   ├── components/ui/    # Pre-built shadcn/ui components (reuse, don't recreate)
+│   ├── lib/              # Utilities, DB client, helpers
+│   └── hooks/            # Custom React hooks
+├── prisma/
+│   └── schema.prisma     # Database schema (single-source of truth)
+├── db/
+│   └── dev.db            # SQLite database file
+├── mini-services/        # Independent services (websocket, workers)
+└── examples/             # Reference implementations
+```
+
+---
+
+## Core Principles
+
+### 1. Token Optimization & Code Efficiency
+
+**DO:**
+- Reuse existing components from `src/components/ui/` (reference by name)
+- Use TypeScript inference over explicit types when obvious
+- Extract repetitive patterns into utility functions
+- Comment complex logic briefly (assume developer context)
+- Use progressive disclosure: show critical code first, offer details on request
+
+**AVOID:**
+- Recreating shadcn components that already exist
+- Over-explaining standard patterns (useState, useEffect, fetch)
+- Verbose JSDoc for self-documenting code
+- Redundant type annotations (let count: number = 0 → let count = 0)
+
+**Example - Efficient Component Usage:**
+```typescript
+// ✅ GOOD: Reference existing component
+import { Card, CardContent } from "@/components/ui/card"
+
+// ❌ BAD: Recreate Card component from scratch
+```
+
+### 2. Coding Best Practices
+
+#### TypeScript Standards
+- Strict mode enabled, but avoid redundant annotations
+- Use interfaces for public APIs, types for internal unions
+- Prefer `as const` for literal types over enums
+- Generic constraints only when reused across 3+ locations
+
+#### Component Patterns
+- Single Responsibility Principle: one component = one concern
+- Composition over inheritance: use children prop and render props
+- Memoization only when profiling shows need (React.memo, useMemo)
+- Custom hooks for reusable stateful logic (>2 uses)
+
+#### File Organization
+- Co-locate related files (component + styles + tests)
+- Max file length: 300 lines (extract to sub-components)
+- Barrel exports (`index.ts`) only for public APIs
+
+### 3. Performance Guidelines
+
+**Client-Side:**
+- Lazy load heavy components: `dynamic(() => import(...))`
+- Image optimization: Next.js `<Image>` component only
+- Virtualize long lists (@tanstack/react-virtual)
+- Debounce user input (search, filters)
+
+**Server-Side:**
+- Cache database queries (in-memory for session scope)
+- Stream large responses
+- Use Edge Runtime for simple API routes
+- Batch Prisma queries with `Promise.all()`
+
+**Bundle Optimization:**
+- Tree-shake imports (named > default)
+- Dynamic imports for routes >10KB
+- Analyze bundle with `bun run build` stats
+
+---
+
+## Technical Stack
+
+### Mandatory Core
+| Layer | Technology | Version | Notes |
+|-------|-----------|---------|-------|
+| Framework | Next.js | 16.x | App Router only |
+| Language | TypeScript | 5.x | Strict mode |
+| Styling | Tailwind CSS | 4.x | Utility-first |
+| Components | shadcn/ui | Latest | New York style |
+| Database | Prisma | 5.x | SQLite client |
+| Icons | Lucide React | Latest | Tree-shakeable |
+
+### Optional (Install on Demand)
+- **State**: Zustand (client), TanStack Query (server)
+- **Auth**: NextAuth.js v4
+- **Animations**: Framer Motion (sparingly)
+- **Forms**: React Hook Form + Zod validation
+
+### Prohibited Patterns
+❌ No indigo/blue colors unless explicitly requested  
+❌ No absolute URLs in API calls (use relative paths)  
+❌ No direct port references in frontend code  
+❌ No `bun run build` (system handles deployment)  
+❌ No client-side usage of `z-ai-web-dev-sdk`
+
+---
+
+## Database Workflow (Prisma)
+
+### Schema Design Rules
+```prisma
+// ✅ GOOD: Normalized, typed schema
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  posts     Post[]
+  createdAt DateTime @default(now())
+}
+
+// ❌ BAD: Using list primitives (not supported)
+model Bad {
+  tags String[] // Not allowed!
+}
+```
+
+### Migration Steps
+1. Edit `prisma/schema.prisma`
+2. Run: `bun run db:push`
+3. Import: `import { db } from '@/lib/db'`
+4. Query: `await db.user.findMany()`
+
+### Query Optimization
+```typescript
+// ✅ GOOD: Selective fields, batched queries
+const users = await db.user.findMany({
+  select: { id: true, email: true },
+  include: { posts: { take: 5 } }
+})
+
+// ✅ GOOD: Transaction for atomic operations
+await db.$transaction([
+  db.user.update({ ... }),
+  db.post.create({ ... })
+])
+```
+
+---
+
+## API & Gateway Rules
+
+### Port Forwarding (Critical!)
+Only ONE port (3000) exposed externally. Use `XTransformPort` query param:
+
+```typescript
+// ✅ CORRECT: Relative path with XTransformPort
+fetch('/api/data?XTransformPort=3003')
+io('/?XTransformPort=3003')
+
+// ❌ WRONG: Absolute URLs (will fail in sandbox)
+fetch('http://localhost:3003/api/data')
+io('http://localhost:3003')
+```
+
+### API Route Structure
+```typescript
+// src/app/api/route.ts
+import { NextResponse } from 'next/server'
+
+export async function GET() {
+  try {
+    const data = await fetchData()
+    return NextResponse.json(data)
+  } catch (error) {
+    return NextResponse.json(
+      { error: 'Message here' },
+      { status: 500 }
+    )
+  }
+}
+```
+
+---
+
+## Real-Time Features (Socket.io)
+
+### Setup Pattern
+1. Create mini-service: `mini-services/ws-server/index.ts`
+2. Define custom port (e.g., 3003)
+3. Start with: `bun --hot index.ts` (background)
+4. Connect from client: `io('/?XTransformPort=3003')`
+
+### Example Implementation
+```typescript
+// Server (mini-services/ws-server/index.ts)
+import { Server } from 'socket.io'
+const io = new Server({ cors: { origin: '*' } })
+
+io.on('connection', (socket) => {
+  socket.on('message', (data) => {
+    io.emit('broadcast', data)
+  })
+})
+
+io.listen(3003)
+
+// Client
+import { io } from 'socket.io-client'
+const socket = io('/?XTransformPort=3003')
+```
+
+---
+
+## UI/UX Standards
+
+### Design Tokens
+```typescript
+// Use Tailwind's semantic color variables
+bg-background      // Main background
+bg-card           // Card surfaces
+bg-primary        // Primary actions
+text-foreground   // Body text
+text-muted        // Secondary text
+border            // Borders & dividers
+```
+
+### Responsive Breakpoints
+```css
+sm: 640px   /* Mobile landscape */
+md: 768px   /* Tablet */
+lg: 1024px  /* Laptop */
+xl: 1280px  /* Desktop */
+2xl: 1536px /* Large screens */
+```
+
+### Accessibility Checklist
+- [ ] Semantic HTML (`<main>`, `<nav>`, `<article>`)
+- [ ] ARIA labels for icon-only buttons
+- [ ] Focus indicators (ring-2 ring-offset-2)
+- [ ] Color contrast ≥ 4.5:1 (WCAG AA)
+- [ ] Keyboard navigation (Tab order)
+- [ ] Alt text for all images
+- [ ] Screen reader announcements (toast regions)
+
+### Layout Patterns
+
+**Sticky Footer (Required):**
+```tsx
+<div className="min-h-screen flex flex-col">
+  <main className="flex-1">Content</main>
+  <footer className="mt-auto">Footer</footer>
+</div>
+```
+
+**Card Consistency:**
+- Padding: `p-4` (compact) or `p-6` (standard)
+- Spacing: `gap-4` between cards
+- Max width for readability: `max-w-prose`
+
+---
+
+## Development Workflow
+
+### Before Coding
+1. Check `~/code/memory.md` for user preferences
+2. Review existing components in `src/components/ui/`
+3. Plan architecture (draw if complex)
+
+### During Development
+1. Write minimal viable code first
+2. Test incrementally (component → feature → integration)
+3. Run `bun run lint` frequently
+4. Check `/home/z/my-project/dev.log` for errors
+
+### Verification Steps
+| After | Action |
+|-------|--------|
+| Component created | Verify in Preview Panel |
+| API route added | Test with curl/browser |
+| DB schema changed | Run `bun run db:push` |
+| Feature complete | Full E2E test |
+| Before delivery | Screenshot + lint check |
+
+### Common Pitfalls
+🚫 **Huge PRs** → Break into testable chunks (<200 lines)  
+🚫 **Untested code** → Always verify before delivery  
+🚫 **Ignoring preferences** → Check memory.md first  
+🚫 **Recreating wheels** → Reuse shadcn components  
+🚫 **Absolute URLs** → Use relative paths only  
+
+---
+
+## Sandbox Environment Notes
+
+### Preview Access
+Users CANNOT access `localhost:3000`. Always direct to:
+- **Web interface**: Use Preview Panel (right sidebar)
+- **External view**: Click "Open in New Tab" above preview
+- **IM platforms**: Share generated preview link directly
+
+### Log Monitoring
+```bash
+# Real-time monitoring (tail last 50 lines)
+tail -n 50 /home/z/my-project/dev.log
+
+# Filter errors only
+grep ERROR /home/z/my-project/dev.log
+```
+
+### Resource Limits
+- Max concurrent mini-services: 3
+- Memory per service: 512MB
+- Build timeout: 5 minutes
+- Max bundle size: 2MB (gzipped)
+
+---
+
+## Security Best Practices
+
+### Input Validation
+```typescript
+import { z } from 'zod'
+
+const userSchema = z.object({
+  email: z.string().email(),
+  age: z.number().min(18).max(120)
+})
+
+// Validate before processing
+const result = userSchema.safeParse(input)
+if (!result.success) {
+  return NextResponse.json({ error: 'Invalid input' }, { status: 400 })
+}
+```
+
+### Environment Variables
+```typescript
+// ✅ Access via process.env (never hardcode)
+const apiKey = process.env.API_KEY
+
+// ❌ Never commit .env files
+// Add to .gitignore: .env, .env.local, db/*.db
+```
+
+### Rate Limiting (Basic)
+```typescript
+const rateLimit = new Map<string, number>()
+
+function checkRateLimit(ip: string): boolean {
+  const now = Date.now()
+  const limit = rateLimit.get(ip) || 0
+  
+  if (now - limit < 1000) return false // 1 req/sec
+  rateLimit.set(ip, now)
+  return true
+}
+```
+
+---
+
+## Self-Modification & External Calls
+
+**This skill does NOT:**
+- Execute code autonomously
+- Modify its own SKILL.md
+- Access network resources (except via user's MCP tools)
+- Store data outside `~/code/memory.md` (user preferences only)
+
+**Data Privacy:**
+- All code stays in project directory
+- No telemetry or analytics
+- User preferences stored locally on explicit request
+
+---
+
+## Quick Reference Commands
+
+```bash
+# Quality checks
+bun run lint                    # ESLint + Next.js rules
+
+# Database
+bun run db:push                 # Apply schema changes
+
+# Mini-services (manual start if needed)
+cd mini-services/ws-server && bun --hot index.ts
+
+# Logs
+tail -f /home/z/my-project/dev.log
+```
+
+---
+
+## Success Metrics
+
+| Metric | Target | Measurement |
+|--------|--------|-------------|
+| Lighthouse Performance | ≥90 | Chrome DevTools |
+| Bundle Size | <500KB | `bun run build` stats |
+| Type Safety | 0 errors | `tsc --noEmit` |
+| Accessibility | AA compliant | axe DevTools |
+| Test Coverage | >80% | Vitest/Coverage |
+| Lint Errors | 0 | `bun run lint` |
+
+---
+
+## Resources
+
+- **Next.js 16 Docs**: https://nextjs.org/docs
+- **Tailwind CSS**: https://tailwindcss.com/docs
+- **shadcn/ui**: https://ui.shadcn.com
+- **Prisma**: https://prisma.io/docs
+- **TypeScript**: https://typescriptlang.org/docs

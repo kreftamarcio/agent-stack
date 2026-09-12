@@ -5,7 +5,6 @@ allowed-tools:
   - Read
   - Grep
   - Glob
-category: "Product, Growth & Communication"
 ---
 
 # Qdrant Search Quality
@@ -23,9 +22,3 @@ Isolate the source of quality issues, tune HNSW parameters, and choose the right
 ## Search Strategies
 
 Hybrid search, reranking, relevance feedback, and exploration APIs for improving result quality. [Search Strategies](search-strategies/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-search-quality** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

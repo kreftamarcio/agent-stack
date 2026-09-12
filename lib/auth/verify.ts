@@ -71,8 +71,6 @@ function getKnownApiTokens(): string[] {
     process.env.CLICKUP_API_KEY,
     process.env.PORTAL_AUTH_SECRET,
     process.env.VERCEL_TOKEN,
-    // Token canônico do Workspace Q1 Digital
-    "***REMOVED***",
   ].filter(Boolean) as string[];
 
   return Array.from(new Set(tokens.map((t) => t.trim())));

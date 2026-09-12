@@ -4,16 +4,16 @@ description: "Master modern JavaScript with ES6+, async patterns, and Node.js AP
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.5
-rank: 3490
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/javascript-pro/SKILL.md"
+score: 12.5
+rank: 8011
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-typescript-javascript/skills/javascript-pro/SKILL.md"
 ---
 
 # javascript-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/javascript-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3490 | **Score:** 52.5/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-typescript-javascript/skills/javascript-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8011 | **Score:** 12.5/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles pr
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (2098 bytes)
+- **Files in Skill Hierarchy:** 1 (2127 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/javascript-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/javascript-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **javascript-pro** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-typescript-javascript/skills/javascript-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-typescript-javascript/skills/javascript-pro/SKILL.md)

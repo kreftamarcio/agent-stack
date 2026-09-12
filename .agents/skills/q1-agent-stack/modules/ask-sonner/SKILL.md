@@ -1,7 +1,6 @@
 ---
 name: ask-sonner
 description: Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.
-category: "Design, Frontend & Creative"
 ---
 
 # Working With Sonner
@@ -79,9 +78,3 @@ Climb only as far as the change requires; jumping to the top rung too early is f
 | Swipe-to-dismiss goes the wrong way / doesn't work | Directions derive from `position`. Override with `swipeDirections` on the Toaster. |
 | Toast shows up in every toaster | Multiple toasters need targeting: give each Toaster an `id` and pass `toasterId` in the `toast()` call. |
 | Toasts too close to the screen edge on mobile | `offset` (desktop, default 32px) and `mobileOffset` (<600px, default 16px) — numbers, CSS strings, or per-side objects. |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ask-sonner** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo emilkowalski.
-- Consulta a padrões canônicos de implementação e boas práticas.

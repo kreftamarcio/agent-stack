@@ -5,7 +5,6 @@ description: Review local code changes with git diff and update the official
   uncommitted work, sync docs with local changes, update docs after a feature or
   refactor, or when phrases like "git diff", "local changes", "update docs", or
   "official docs" appear.
-category: "Coding, DevOps & Infra"
 ---
 
 # Docs Update From Diff
@@ -104,9 +103,3 @@ Verify that the updated docs cover the actual delta:
 Produce the docs edits under `docs/` that make the current local changes
 understandable to a reader who has not seen the diff. Keep the final summary
 short and identify which pages were updated.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-update-from-diff** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

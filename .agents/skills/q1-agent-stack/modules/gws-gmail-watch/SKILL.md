@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +watch --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # gmail +watch
@@ -58,9 +57,3 @@ gws gmail +watch --project my-project --cleanup --output-dir ./emails
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-gmail-watch** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

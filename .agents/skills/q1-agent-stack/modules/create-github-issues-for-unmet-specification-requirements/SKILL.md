@@ -1,7 +1,6 @@
 ---
 name: create-github-issues-for-unmet-specification-requirements
 description: 'Create GitHub Issues for unimplemented requirements from specification files using feature_request.yml template.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create GitHub Issues for Unmet Specification Requirements
@@ -34,9 +33,3 @@ Create GitHub Issues for unimplemented requirements in the specification at `${f
 - Search codebase for related code patterns
 - Check related specification files in `/spec/` directory
 - Verify requirement isn't partially implemented
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-github-issues-for-unmet-specification-requirements** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

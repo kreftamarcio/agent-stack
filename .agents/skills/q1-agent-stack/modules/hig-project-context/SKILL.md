@@ -4,16 +4,16 @@ description: "Create or update a shared Apple design context document that other
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.9
-rank: 3181
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-project-context/SKILL.md"
+score: 13.9
+rank: 7409
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-project-context/SKILL.md"
 ---
 
 # hig-project-context
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hig-project-context/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3181 | **Score:** 53.9/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hig-project-context/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7409 | **Score:** 13.9/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Create or update a shared Apple design context document that other HIG skills us
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hig-project-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hig-project-context/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hig-project-context** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hig-project-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hig-project-context/SKILL.md)

@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws events +renew --help"
-category: "Security & Compliance"
 ---
 
 # events +renew
@@ -48,9 +47,3 @@ gws events +renew --all --within 2d
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-events](../gws-events/SKILL.md) — All subscribe to google workspace events commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-events-renew** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

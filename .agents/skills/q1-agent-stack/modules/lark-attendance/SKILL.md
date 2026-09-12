@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: ["lark-cli"]
   cliHelp: "lark-cli attendance --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # attendance (v1)
@@ -55,9 +54,3 @@ lark-cli attendance <resource> <method> [flags]  # 调用 API
 | 方法 | 所需 scope |
 |------|-----------|
 | `user_tasks.query` | `attendance:task:readonly` |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-attendance** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

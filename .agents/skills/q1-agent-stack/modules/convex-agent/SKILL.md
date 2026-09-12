@@ -1,7 +1,6 @@
 ---
 name: convex-agent
 description: "Add an AI agent / RAG backend (@convex-dev/agent) to the Convex app."
-category: "AI Agents & LLM Engineering"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/agent.json — do not edit by hand. -->
@@ -24,9 +23,3 @@ Install @convex-dev/agent for durable threads, message history, tool-calls, and 
 - Never expose a provider API key client-side; when one is needed (embeddings, gateway fallback), keep it in Convex env via the `env` micro power.
 - Run model calls in actions ('use node' if the SDK needs it).
 - Persist threads/messages in Convex for durability + reactivity.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-agent** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

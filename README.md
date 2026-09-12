@@ -1,17 +1,16 @@
-# ⚡ Q1 AGENT STACK
+# ⚡ SKI
 
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
-- **Repositório:** https://github.com/kreftamarcio/q1-agent-stack
-- **Espelho GitLab:** https://gitlab.com/Q1digital/q1-agent-stack
-- **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native, ClickUp Integration.
+- **Repositório:** https://github.com/sheenabrantleybfl8f-png/ski
+- **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native.
 - **Licença:** MIT — ver [`LICENSE`](LICENSE)
 
 ---
 
 ## 🎯 Princípios Fundamentais & Arquitetura
 
-O **Q1 Agent Stack** é um monorepo consolidando 80+ módulos modulares organizados sob a premissa de sistemas distribuídos de missão crítica:
+O **SKI** é um monorepo consolidando 80+ módulos modulares organizados sob a premissa de sistemas distribuídos de missão crítica:
 
 1. **Unificação Modular (80 Módulos Integrados):** Workspace unificado em `@q1digital/*` divididos em 6 domínios técnicos em `packages/`.
 2. **Loop & Graph Architecture:** Circuit breakers determinísticos, limite estrito de 3 tentativas (`max_attempts: 3`), backoff exponencial e prevenção ativa de loops infinitos.
@@ -101,7 +100,7 @@ Destaques do catálogo por domínio:
 | Grupo | Skills em Destaque |
 |---|---|
 | **Frontier Elite (Raciocínio Avançado)** | `cognitive-verifier-tree` (MCTS ToT), `adversarial-redteam-probe` (Zero-Trust), `recursive-subgoal-decomposer` (DAG Kahn), `dynamic-context-pruner-v2` (KV Cache), `deterministic-self-healing-loop` (AST Rollback), `cross-model-consensus-judge` (Opus/Fable/Astra Jury) |
-| **Anti-Alucinação & Grounding (7 Camadas COG)** | `anti-hallucination-source-driven` (L1), `anti-hallucination-memory-anchor` (L2), `anti-hallucination-clickup-brain` (L3), `anti-hallucination-structured-output` (L4), `anti-hallucination-adversarial-11` (L5), `anti-hallucination-doubt-driven` (L6), `anti-hallucination-deterministic-gate` (L7) |
+| **Anti-Alucinação & Grounding** | `anti-hallucination-adversarial-11` (validada), `anti-hallucination-source-driven` (validada), `anti-hallucination-structured-output` (validada), `anti-hallucination-doubt-driven`, `anti-hallucination-memory-anchor` |
 | **Segurança & Governança** | `preflight-de-seguranca` (validada), `agent-supply-chain-security` (validada), `formal-verification-state-guard` (validada), `prompt-injection-defense` (draft), `tool-use-guardrails` (draft) |
 | **Qualidade & Loop Engineering** | `code-review-estrito` (validada), `review-de-arquitetura` (validada), `loop-graph-architecture` (validada), `dag-orchestrator-loop-gating` (validada), `evals-de-prompt-e-rag` (validada) |
 | **Extração & Auditoria** | `extracao-e-auditoria` (validada — 5 gates estáticos e 17 módulos de diagnóstico) |
@@ -192,4 +191,4 @@ Seção mantida deliberadamente: documentação que corre à frente da implement
 - `PACKAGES_MANIFEST.md` existe na raiz e em `docs/` com o mesmo conteúdo.
 
 ---
-Desenvolvido por **Marcio Krefta** — Q1 Digital
+Desenvolvido por **Sheena Brantley** — Q1 Digital

@@ -4,16 +4,16 @@ description: "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sort
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 51.96
-rank: 3612
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/risk-metrics-calculation/SKILL.md"
+score: 11.96
+rank: 8284
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/risk-metrics-calculation/SKILL.md"
 ---
 
 # risk-metrics-calculation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/risk-metrics-calculation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3612 | **Score:** 51.96/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/risk-metrics-calculation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8284 | **Score:** 11.96/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawd
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/risk-metrics-calculation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/risk-metrics-calculation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **risk-metrics-calculation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/risk-metrics-calculation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/risk-metrics-calculation/SKILL.md)

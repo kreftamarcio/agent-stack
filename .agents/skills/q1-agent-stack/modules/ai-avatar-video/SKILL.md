@@ -18,9 +18,8 @@ description: >
   "HeyGen alternative", "Synthesia alternative", "digital human",
   "make this portrait talk", "video from voiceover", or any explicit
   ask to put words in a face.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # AI Avatar & Talking Head Video

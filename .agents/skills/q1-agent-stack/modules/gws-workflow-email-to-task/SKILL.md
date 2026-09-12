@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +email-to-task --help"
-category: "Security & Compliance"
 ---
 
 # workflow +email-to-task
@@ -47,9 +46,3 @@ gws workflow +email-to-task --message-id MSG_ID --tasklist LIST_ID
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-workflow](../gws-workflow/SKILL.md) — All cross-service productivity workflows commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-workflow-email-to-task** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

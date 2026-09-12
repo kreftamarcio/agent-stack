@@ -4,17 +4,17 @@ description: "Use when a task needs real U.S. residential property data: valuati
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3048
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/us-property-data/SKILL.md"
+score: 14.21
+rank: 7142
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/us-property-data/SKILL.md"
 license: "MIT-0"
 ---
 
 # us-property-data
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/us-property-data/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3048 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/us-property-data/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7142 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Use when a task needs real U.S. residential property data: valuation, listings, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/us-property-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/us-property-data/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **us-property-data** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/us-property-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/us-property-data/SKILL.md)

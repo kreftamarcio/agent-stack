@@ -4,16 +4,16 @@ description: "You are an error tracking and observability expert specializing in
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.6
-rank: 3476
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/error-diagnostics-error-trace/SKILL.md"
+score: 12.6
+rank: 7985
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace/SKILL.md"
 ---
 
 # error-diagnostics-error-trace
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/error-diagnostics-error-trace/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3476 | **Score:** 52.6/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7985 | **Score:** 12.6/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ You are an error tracking and observability expert specializing in implementing 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/error-diagnostics-error-trace/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/error-diagnostics-error-trace/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **error-diagnostics-error-trace** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace/SKILL.md)

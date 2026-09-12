@@ -1,7 +1,6 @@
 ---
 name: bug-reproduction-brief
 description: 'Turn a vague, intermittent, or environment-specific bug report into a minimal evidence-backed reproduction before proposing a fix.'
-category: "Data, ML & Research"
 ---
 
 # Bug Reproduction Brief
@@ -84,9 +83,3 @@ Use the Bug Reproduction Brief skill on the failing checkout test. Do not fix it
 ## Source and licence
 
 Adapted from the MIT-licensed workflow at https://github.com/skyestrela/ai-agent-skill-preview.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bug-reproduction-brief** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

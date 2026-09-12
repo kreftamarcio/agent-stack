@@ -4,17 +4,17 @@ description: "Quick automated lint \u2014 detects common design system violation
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.49
-rank: 3283
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-lint/SKILL.md"
+score: 13.49
+rank: 7583
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-lint/SKILL.md"
 license: "MIT"
 ---
 
 # ui-lint
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-lint/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3283 | **Score:** 53.49/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-lint/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7583 | **Score:** 13.49/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Quick automated lint — detects common design system violations in seconds
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-lint/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-lint/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-lint** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-lint/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-lint/SKILL.md)

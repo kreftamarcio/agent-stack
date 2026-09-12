@@ -136,7 +136,7 @@ async function runAuthBattery() {
       attempt: 1,
       testName: "Validação de token e identidade ativa",
       category: "CREDENTIAL",
-      status: !outcome.ok ? "NOT_EXECUTED" : login === "kreftamarcio" ? "PASS" : "FAIL",
+      status: !outcome.ok ? "NOT_EXECUTED" : login === "sheenabrantleybfl8f-png" ? "PASS" : "FAIL",
       latencyMs: Math.round(performance.now() - start),
       evidence: outcome.ok
         ? `Login retornado pela API: ${login}`
@@ -171,7 +171,7 @@ async function runAuthBattery() {
       testName: "Bloqueio de acesso anônimo a repositório privado",
       category: "RBAC_PERMISSIONS",
       command:
-        "curl -s -i https://api.github.com/repos/kreftamarcio/q1-agent-stack/issues | head -n 1 && exit 1",
+        "curl -s -i https://api.github.com/repos/sheenabrantleybfl8f-png/ski/issues | head -n 1 && exit 1",
     }),
   );
 
@@ -211,7 +211,7 @@ async function runAuthBattery() {
   {
     const start = performance.now();
     const outcome = runCommand(
-      "gh api repos/kreftamarcio/q1-agent-stack/collaborators --jq '.[].login'",
+      "gh api repos/sheenabrantleybfl8f-png/ski/collaborators --jq '.[].login'",
     );
     if (!outcome.ok) {
       results.push({
@@ -228,7 +228,7 @@ async function runAuthBattery() {
       const externals = outcome.output
         .split("\n")
         .map((c) => c.trim())
-        .filter((c) => c.length > 0 && c !== "kreftamarcio");
+        .filter((c) => c.length > 0 && c !== "sheenabrantleybfl8f-png");
       results.push({
         attempt: 6,
         testName: "Verificação de colaboradores externos",
@@ -297,7 +297,7 @@ async function runAuthBattery() {
       testName: "Comportamento fail-closed com token revogado",
       category: "FAIL_CLOSED",
       command: "gh api user",
-      env: { ...process.env, GITHUB_TOKEN: "invalid_revoked_token_fail_closed" },
+      env: { ...process.env, GITHUB_TOKEN: "mock_invalid_revoked_token_fail_closed" },
     }),
   );
 

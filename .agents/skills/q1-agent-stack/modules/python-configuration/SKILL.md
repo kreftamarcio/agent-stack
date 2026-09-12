@@ -1,24 +1,13 @@
 ---
 name: "python-configuration"
 description: "Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementing environment-specific behavior."
-category: "Documents, Automation & Office"
-score: 9.5
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/wshobson/agents"
+trust_score: 9.5
+benchmark_score: 95
+matched_queries: ["python"]
 ---
 
-# python-configuration
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # python-configuration
 
 ## Descrição

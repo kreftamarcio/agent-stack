@@ -1,7 +1,6 @@
 ---
 name: pester-migration
 description: 'Pester migration skill for upgrading PowerShell Pester test suites across major versions — v3→v4, v4→v5, and v5→v6. Covers the Discovery/Run two-phase model, moving setup into BeforeAll, $PSScriptRoot vs $MyInvocation, mock changes (Assert-MockCalled → Should -Invoke, removed fall-through), Invoke-Pester parameters → PesterConfiguration, data-driven -ForEach/-TestCases, and the v6 breaking changes. Use when the user asks to upgrade, migrate, or modernize Pester tests, fix *.Tests.ps1 files that broke after bumping the Pester version, or convert legacy Should / Invoke-Pester syntax.'
-category: "Evals, Testing & Quality"
 ---
 
 # Pester Migration
@@ -148,9 +147,3 @@ Full breaking-change list with symptoms and fixes: [references/v5-to-v6.md](refe
   encoding (UTF-8 vs ASCII) so you don't mangle non-ASCII test names.
 - **Work on a branch, commit per file/concern.** Small commits keep `git bisect` useful if a
   migrated test goes red later.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **pester-migration** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

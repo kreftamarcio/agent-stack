@@ -1,7 +1,6 @@
 ---
 name: dotnet-upgrade
 description: 'Ready-to-use prompts for comprehensive .NET framework upgrade analysis and execution'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Project Discovery & Assessment
@@ -115,9 +114,3 @@ category: "AI Agents & LLM Engineering"
     prompt: "Generate a release note summarizing framework changes and CI/CD updates. Create comprehensive upgrade summary documentation."
 
 ---
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dotnet-upgrade** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

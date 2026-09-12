@@ -4,16 +4,16 @@ description: "Fast, modern JavaScript/TypeScript development with the Bun runtim
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.98
-rank: 1975
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bun-development/SKILL.md"
+score: 14.98
+rank: 4880
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bun-development/SKILL.md"
 ---
 
 # bun-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/bun-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1975 | **Score:** 54.98/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/bun-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4880 | **Score:** 14.98/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/bun-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/bun-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **bun-development** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/bun-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/bun-development/SKILL.md)

@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+#
+# .githooks/pre-push
+# Proteção estrita de integridade para a branch main
+#
+# Regras implementadas:
+# 1. Impede DELEÇÃO remota da branch main (:main ou --delete)
+# 2. Impede FORCE PUSH (non-fast-forward) contra a branch main
+# 3. Executa STATUS CHECKS obrigatórios (typecheck e testes) antes de permitir push para main
+#
+
+set -euo pipefail
+
+PROTECTED_BRANCH="main"
+REMOTE="$1"
+URL="$2"
+
+zero_sha="0000000000000000000000000000000000000000"
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  # Verificar se o alvo remoto é a branch protegida
+  if [[ "$remote_ref" == "refs/heads/$PROTECTED_BRANCH" ]]; then
+    
+    # 1. Bloqueio de Deleção remota da branch main
+    if [[ "$local_sha" == "$zero_sha" ]] || [[ "$local_ref" == "(delete)" ]]; then
+      echo "❌ [BRANCH PROTECTION ERROR] Tentativa de DELEÇÃO da branch protegida '$PROTECTED_BRANCH' no remoto '$REMOTE'." >&2
+      echo "   Deleção remota de '$PROTECTED_BRANCH' é estritamente proibida." >&2
+      exit 1
+    fi
+
+    # 2. Bloqueio de Force Push / Non-fast-forward
+    if [[ "$remote_sha" != "$zero_sha" ]]; then
+      if ! git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
+        echo "❌ [BRANCH PROTECTION ERROR] Tentativa de FORCE PUSH (non-fast-forward) na branch protegida '$PROTECTED_BRANCH'." >&2
+        echo "   O commit remoto $remote_sha não é ancestral do commit local $local_sha." >&2
+        echo "   Force push é bloqueado para preservar integridade e histórico imutável." >&2
+        exit 1
+      fi
+    fi
+
+    # 3. Status Checks Obrigatórios (Typecheck + Testes)
+    echo "🛡️  [BRANCH PROTECTION] Validando status checks obrigatórios antes do push para '$PROTECTED_BRANCH'..."
+    
+    echo "  ▶ Executando verificação de tipos (npm run typecheck)..."
+    if ! npm run typecheck; then
+      echo "❌ [STATUS CHECK FAILED] Typecheck falhou. Corrija os erros antes de enviar para '$PROTECTED_BRANCH'." >&2
+      exit 1
+    fi
+
+    echo "  ▶ Executando suíte de testes unitários (npm test)..."
+    if ! npm test; then
+      echo "❌ [STATUS CHECK FAILED] Testes unitários falharam. Corrija as falhas antes de enviar para '$PROTECTED_BRANCH'." >&2
+      exit 1
+    fi
+
+    echo "✅ [BRANCH PROTECTION] Todos os status checks foram validados com sucesso para '$PROTECTED_BRANCH'."
+  fi
+done
+
+exit 0

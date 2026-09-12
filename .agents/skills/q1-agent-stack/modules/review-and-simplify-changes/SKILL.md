@@ -4,17 +4,17 @@ description: "Review a git diff or explicit file scope for reuse, code quality, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2853
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/review-and-simplify-changes/SKILL.md"
+score: 14.21
+rank: 6732
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/review-and-simplify-changes/SKILL.md"
 license: "MIT"
 ---
 
 # review-and-simplify-changes
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/review-and-simplify-changes/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2853 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/review-and-simplify-changes/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6732 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Review a git diff or explicit file scope for reuse, code quality, efficiency, cl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/review-and-simplify-changes/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/review-and-simplify-changes/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **review-and-simplify-changes** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/review-and-simplify-changes/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/review-and-simplify-changes/SKILL.md)

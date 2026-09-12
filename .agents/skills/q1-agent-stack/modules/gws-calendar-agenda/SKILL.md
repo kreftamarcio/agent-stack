@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws calendar +agenda --help"
-category: "Security & Compliance"
 ---
 
 # calendar +agenda
@@ -55,9 +54,3 @@ gws calendar +agenda --today --timezone America/New_York
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-calendar](../gws-calendar/SKILL.md) — All manage calendars and events commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-calendar-agenda** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

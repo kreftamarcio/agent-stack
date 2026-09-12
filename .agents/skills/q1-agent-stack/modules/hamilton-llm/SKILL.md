@@ -1,24 +1,10 @@
 ---
-name: "hamilton-llm"
-description: "LLM and AI workflow patterns for Hamilton including RAG pipelines, embeddings, vector databases, and prompt engineering. Use for building AI applications with Hamilton."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: hamilton-llm
+description: LLM and AI workflow patterns for Hamilton including RAG pipelines, embeddings, vector databases, and prompt engineering. Use for building AI applications with Hamilton.
+allowed-tools: Read, Grep, Glob, Bash(python:*), Bash(pytest:*)
+user-invocable: true
+disable-model-invocation: false
 ---
-
-# hamilton-llm
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
 # Hamilton for LLM & AI Workflows

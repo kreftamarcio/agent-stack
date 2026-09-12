@@ -4,16 +4,16 @@ description: "Transform raw data into compelling narratives that drive decisions
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2388
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-storytelling/SKILL.md"
+score: 14.21
+rank: 5713
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/data-storytelling/SKILL.md"
 ---
 
 # data-storytelling
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/data-storytelling/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2388 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-analytics/skills/data-storytelling/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5713 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Transform raw data into compelling narratives that drive decisions and inspire a
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (13113 bytes)
+- **Files in Skill Hierarchy:** 1 (13139 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/data-storytelling/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-storytelling/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **data-storytelling** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-analytics/skills/data-storytelling/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-analytics/skills/data-storytelling/SKILL.md)

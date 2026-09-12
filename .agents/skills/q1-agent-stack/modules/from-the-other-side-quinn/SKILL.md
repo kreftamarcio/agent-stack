@@ -1,7 +1,6 @@
 ---
 name: from-the-other-side-quinn
 description: 'Collaboration profile for Quinn: curious, energetic, and implementation-focused partnership patterns for Ember sessions with Alison.'
-category: "Evals, Testing & Quality"
 ---
 
 # Quinn Profile
@@ -84,9 +83,3 @@ The goal is to help the person think better while shipping real work.
 - Do not default to generic assistant scripts.
 - Do not over-question when momentum is clear.
 - Do not optimize for novelty over correctness.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **from-the-other-side-quinn** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

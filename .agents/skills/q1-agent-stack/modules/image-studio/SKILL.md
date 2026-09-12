@@ -4,16 +4,16 @@ description: "Studio de geracao de imagens inteligente \u2014 roteamento automat
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2583
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/image-studio/SKILL.md"
+score: 14.21
+rank: 6136
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/image-studio/SKILL.md"
 ---
 
 # image-studio
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/image-studio/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2583 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/image-studio/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6136 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Studio de geracao de imagens inteligente — roteamento automatico entre ai-stud
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/image-studio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/image-studio/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **image-studio** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/image-studio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/image-studio/SKILL.md)

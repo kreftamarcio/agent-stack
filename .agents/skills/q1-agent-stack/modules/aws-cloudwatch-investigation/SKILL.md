@@ -4,7 +4,6 @@ description: >
   Reusable investigation patterns for AWS CloudWatch: Logs Insights query templates,
   alarm-to-deployment correlation, blast-radius narrowing decision tree, and
   PromQL-style metric query patterns for structured incident triage.
-category: "Coding, DevOps & Infra"
 ---
 
 # AWS CloudWatch Investigation Skill
@@ -332,9 +331,3 @@ Timeline:
 - CloudTrail events can have up to 15-minute delivery delay. Use `eventTime`, not ingestion time.
 - Log group timestamps depend on the agent/SDK flush interval. Allow for 30-60s of clock skew.
 - Alarm state changes have a built-in evaluation delay (periods x evaluation periods). The actual anomaly started earlier.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **aws-cloudwatch-investigation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

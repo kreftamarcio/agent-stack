@@ -4,17 +4,17 @@ description: "Video and audio perception, indexing, and editing. Ingest files/UR
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1467
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/videodb/SKILL.md"
+score: 20.21
+rank: 3900
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/videodb/SKILL.md"
 allowed_tools: "Read Grep Glob Bash(python:*)"
 ---
 
 # videodb
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/videodb/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1467 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/videodb/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3900 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Video and audio perception, indexing, and editing. Ingest files/URLs/live stream
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/videodb/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/videodb/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **videodb** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/videodb/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/videodb/SKILL.md)

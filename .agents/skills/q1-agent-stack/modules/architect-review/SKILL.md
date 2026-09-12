@@ -4,16 +4,16 @@ description: "Master software architect specializing in modern architecture"
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2110
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/architect-review/SKILL.md"
+score: 14.21
+rank: 5145
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/architect-review/SKILL.md"
 ---
 
 # architect-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/architect-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2110 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/architect-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5145 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Master software architect specializing in modern architecture
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/architect-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/architect-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **architect-review** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/architect-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/architect-review/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: folder-structure-blueprint-generator
 description: 'Comprehensive technology-agnostic prompt for analyzing and documenting project folder structures. Auto-detects project types (.NET, Java, React, Angular, Python, Node.js, Flutter), generates detailed blueprints with visualization options, naming conventions, file placement patterns, and extension templates for maintaining consistent code organization across diverse technology stacks.'
-category: "Design, Frontend & Creative"
 ---
 
 # Project Folder Structure Blueprint Generator
@@ -404,9 +403,3 @@ Document how the project structure is maintained and enforced:
 
 Include a section at the end about maintaining this blueprint and when it was last updated.
 "
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **folder-structure-blueprint-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

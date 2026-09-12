@@ -6,7 +6,6 @@ metadata:
   requires:
     bins: [ "lark-cli" ]
   cliHelp: "lark-cli okr --help"
-category: "Coding, DevOps & Infra"
 ---
 
 # okr (v2)
@@ -173,9 +172,3 @@ Shortcut 是对常用操作的高级封装（`lark-cli okr +<verb> [flags]`）�
 - 待办任务管理 → 使用 [`lark-task`](../lark-task/SKILL.md)
 - 日程安排 → 使用 [`lark-calendar`](../lark-calendar/SKILL.md)
 - 绩效评估 → 使用 [`lark-openapi-explorer`](../lark-openapi-explorer/SKILL.md) 查找原生接口
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-okr** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

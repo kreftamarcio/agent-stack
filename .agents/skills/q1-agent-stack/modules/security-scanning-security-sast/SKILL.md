@@ -4,16 +4,16 @@ description: "Static Application Security Testing (SAST) for code vulnerability\
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.3
-rank: 1899
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-sast/SKILL.md"
+score: 15.3
+rank: 4729
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-sast/SKILL.md"
 ---
 
 # security-scanning-security-sast
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/security-scanning-security-sast/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1899 | **Score:** 55.3/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/security-scanning-security-sast/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4729 | **Score:** 15.3/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ analysis across multiple languages and frameworks
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/security-scanning-security-sast/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-scanning-security-sast/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-scanning-security-sast** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/security-scanning-security-sast/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/security-scanning-security-sast/SKILL.md)

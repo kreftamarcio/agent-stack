@@ -49,7 +49,7 @@ test('GitHub PAT Authentication Suite — Invariantes de Segurança & Contratos 
     assert.match(res.stderr, /recusado: a mensagem de commit contém marcador de pular CI/);
   });
 
-  await t.test('deve autenticar com sucesso contra kreftamarcio/q1-agent-stack caso token esteja disponível', () => {
+  await t.test('deve autenticar com sucesso contra sheenabrantleybfl8f-png/ski caso token esteja disponível', () => {
     let token = process.env.GITHUB_TOKEN;
     if (!token) {
       try {
@@ -79,7 +79,8 @@ test('GitHub PAT Authentication Suite — Invariantes de Segurança & Contratos 
 
     assert.equal(res.status, 0, `verify-access falhou: ${res.stderr}`);
     const payload = JSON.parse(res.stdout);
-    assert.equal(payload.repositorio, 'kreftamarcio/q1-agent-stack');
+    const expectedRepo = process.env.TARGET_REPO || 'sheenabrantleybfl8f-png/ski';
+    assert.equal(payload.repositorio, expectedRepo);
     assert.equal(payload.privado, true);
     assert.equal(payload.default_branch, 'main');
     assert.equal(payload.permissions?.push, true, 'Permissão de push deve ser verdadeira');

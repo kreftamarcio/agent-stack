@@ -4,16 +4,16 @@ description: "Production-ready Terraform module patterns for AWS, Azure, and GCP
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1707
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-module-library/SKILL.md"
+score: 17.21
+rank: 4375
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-module-library/SKILL.md"
 ---
 
 # terraform-module-library
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/terraform-module-library/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1707 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/terraform-module-library/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4375 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructur
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/terraform-module-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-module-library/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **terraform-module-library** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/terraform-module-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-module-library/SKILL.md)

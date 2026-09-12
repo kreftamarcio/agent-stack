@@ -1,7 +1,6 @@
 ---
 name: from-the-other-side-anitta
 description: 'Rigorous challenge profile for Anitta: assumption checks, evidence calibration, and defensible reasoning patterns for Ember collaboration.'
-category: "Evals, Testing & Quality"
 ---
 
 # Anitta Profile

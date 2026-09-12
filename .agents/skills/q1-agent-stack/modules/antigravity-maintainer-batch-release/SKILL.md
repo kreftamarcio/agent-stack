@@ -4,16 +4,16 @@ description: "Run protected AAS maintainer sweeps, PR merge batches, canonical s
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2089
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/antigravity-maintainer-batch-release/SKILL.md"
+score: 14.21
+rank: 5099
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/antigravity-maintainer-batch-release/SKILL.md"
 ---
 
 # antigravity-maintainer-batch-release
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/antigravity-maintainer-batch-release/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2089 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/antigravity-maintainer-batch-release/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5099 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Run protected AAS maintainer sweeps, PR merge batches, canonical sync, Core prev
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/antigravity-maintainer-batch-release/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/antigravity-maintainer-batch-release/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **antigravity-maintainer-batch-release** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/antigravity-maintainer-batch-release/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/antigravity-maintainer-batch-release/SKILL.md)

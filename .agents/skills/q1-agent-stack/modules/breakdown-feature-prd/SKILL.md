@@ -1,7 +1,6 @@
 ---
 name: breakdown-feature-prd
 description: 'Prompt for creating Product Requirements Documents (PRDs) for new features, based on an Epic.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Feature PRD Prompt
@@ -60,9 +59,3 @@ The output should be a complete PRD in Markdown format, saved to `/docs/ways-of-
 - **Epic:** [Link to the parent Epic documents]
 - **Feature Idea:** [A high-level description of the feature request from the user]
 - **Target Users:** [Optional: Any initial thoughts on who this is for]
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **breakdown-feature-prd** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

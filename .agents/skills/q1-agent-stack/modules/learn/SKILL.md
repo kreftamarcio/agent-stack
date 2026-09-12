@@ -4,17 +4,17 @@ description: "Help a user learn a topic through adaptive tutoring, lesson planni
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2623
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/learn/SKILL.md"
+score: 14.21
+rank: 6232
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/learn/SKILL.md"
 license: "MIT"
 ---
 
 # learn
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/learn/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2623 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/learn/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6232 | **Score:** 14.21/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Help a user learn a topic through adaptive tutoring, lesson planning, practice, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/learn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/learn/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **learn** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/learn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/learn/SKILL.md)

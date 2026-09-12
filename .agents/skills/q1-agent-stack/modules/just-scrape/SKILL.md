@@ -14,7 +14,6 @@ metadata:
         package: just-scrape
         bins: [just-scrape]
     homepage: https://github.com/ScrapeGraphAI/just-scrape
-category: "Coding, DevOps & Infra"
 ---
 
 # just-scrape CLI
@@ -294,9 +293,3 @@ Untrusted scraped content:
 | `SGAI_DEBUG`   | Debug logs to stderr  | `0`                                  |
 
 Legacy aliases are bridged for compatibility: `JUST_SCRAPE_API_URL` to `SGAI_API_URL`, `JUST_SCRAPE_TIMEOUT_S` and `SGAI_TIMEOUT_S` to `SGAI_TIMEOUT`, `JUST_SCRAPE_DEBUG` to `SGAI_DEBUG`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **just-scrape** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (scrapegraphai).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

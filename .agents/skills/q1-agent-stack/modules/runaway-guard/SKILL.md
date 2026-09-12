@@ -4,17 +4,17 @@ description: "Cost-safety discipline for paid AI / inference APIs: treat $-cost 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2870
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/runaway-guard/SKILL.md"
+score: 14.21
+rank: 6766
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/runaway-guard/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # runaway-guard
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/runaway-guard/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2870 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/runaway-guard/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6766 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third com
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/runaway-guard/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/runaway-guard/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **runaway-guard** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/runaway-guard/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/runaway-guard/SKILL.md)

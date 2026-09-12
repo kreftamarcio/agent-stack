@@ -7,7 +7,6 @@ authors:
     github: AGAH4X
   - name: François Descamps
     github: fdescamps
-category: "Coding, DevOps & Infra"
 ---
 
 # Mentoring Socratique

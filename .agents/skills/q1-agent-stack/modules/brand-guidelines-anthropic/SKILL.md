@@ -4,16 +4,16 @@ description: "To access Anthropic's official brand identity and style resources,
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.51
-rank: 3280
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brand-guidelines-anthropic/SKILL.md"
+score: 13.51
+rank: 7577
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brand-guidelines-anthropic/SKILL.md"
 ---
 
 # brand-guidelines-anthropic
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brand-guidelines-anthropic/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3280 | **Score:** 53.51/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brand-guidelines-anthropic/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7577 | **Score:** 13.51/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ To access Anthropic's official brand identity and style resources, use this skil
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brand-guidelines-anthropic/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brand-guidelines-anthropic/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brand-guidelines-anthropic** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brand-guidelines-anthropic/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brand-guidelines-anthropic/SKILL.md)

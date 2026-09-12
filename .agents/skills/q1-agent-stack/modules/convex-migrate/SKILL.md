@@ -1,7 +1,6 @@
 ---
 name: convex-migrate
 description: "Migrate schema + backfill data on a deployed Convex app using @convex-dev/migrations."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/migrate.json — do not edit by hand. -->
@@ -22,9 +21,3 @@ Change a deployed schema without breaking existing data: stage the schema change
 - Never tighten a validator before the backfill completes — it rejects existing rows and breaks the live app.
 - Add new fields as optional first, migrate, then require.
 - Verify row counts before and after.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-migrate** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

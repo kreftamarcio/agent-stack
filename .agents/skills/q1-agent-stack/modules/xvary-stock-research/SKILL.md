@@ -4,16 +4,16 @@ description: "Thesis-driven equity analysis from public SEC EDGAR and market dat
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 57.73
-rank: 1521
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xvary-stock-research/SKILL.md"
+score: 17.73
+rank: 3982
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xvary-stock-research/SKILL.md"
 ---
 
 # xvary-stock-research
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/xvary-stock-research/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1521 | **Score:** 57.73/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/xvary-stock-research/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3982 | **Score:** 17.73/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/xvary-stock-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xvary-stock-research/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **xvary-stock-research** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/xvary-stock-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xvary-stock-research/SKILL.md)

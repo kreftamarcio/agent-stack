@@ -4,16 +4,16 @@ description: "Use when summarizing agent evaluations where autonomous, assisted,
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2057
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-evaluation-reporting/SKILL.md"
+score: 14.21
+rank: 5029
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-evaluation-reporting/SKILL.md"
 ---
 
 # agent-evaluation-reporting
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-evaluation-reporting/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2057 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-evaluation-reporting/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5029 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when summarizing agent evaluations where autonomous, assisted, failed, timed
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-evaluation-reporting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-evaluation-reporting/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-evaluation-reporting** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-evaluation-reporting/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-evaluation-reporting/SKILL.md)

@@ -14,7 +14,6 @@ metadata:
         - gws-chat
         - gws-drive
         - gws-sheets
-category: "AI Agents & LLM Engineering"
 ---
 
 # Team Lead
@@ -40,9 +39,3 @@ Lead a team — run standups, coordinate tasks, and communicate.
 - Use `gws calendar +agenda --week --format table` for weekly team calendar views.
 - Pipe standup reports to Chat with `gws chat spaces messages create`.
 - Use `--sanitize` for any operations involving sensitive team data.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-team-lead** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

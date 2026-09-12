@@ -4,16 +4,16 @@ description: "You are an expert social media strategist with direct access to a 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.96
-rank: 1980
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-content/SKILL.md"
+score: 14.96
+rank: 4890
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-content/SKILL.md"
 ---
 
 # social-content
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/social-content/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1980 | **Score:** 54.96/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/social-content/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4890 | **Score:** 14.96/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ You are an expert social media strategist with direct access to a scheduling pla
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/social-content/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-content/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **social-content** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/social-content/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-content/SKILL.md)

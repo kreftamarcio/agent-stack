@@ -4,16 +4,16 @@ description: "Two-layer performance skill combining disciplined THINK layer (sur
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2920
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sharp-coder/SKILL.md"
+score: 14.21
+rank: 6875
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sharp-coder/SKILL.md"
 ---
 
 # sharp-coder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/sharp-coder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2920 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/sharp-coder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6875 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,4 +30,4 @@ Two-layer performance skill combining disciplined THINK layer (surgical edits, s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/sharp-coder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sharp-coder/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/sharp-coder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sharp-coder/SKILL.md)

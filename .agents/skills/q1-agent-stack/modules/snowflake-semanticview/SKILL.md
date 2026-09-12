@@ -1,7 +1,6 @@
 ---
 name: snowflake-semanticview
 description: Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow). Use when asked to build or troubleshoot semantic views/semantic layer definitions with CREATE/ALTER SEMANTIC VIEW, to validate semantic-view DDL against Snowflake via CLI, or to guide Snowflake CLI installation and connection setup.
-category: "Coding, DevOps & Infra"
 ---
 
 # Snowflake Semantic Views
@@ -82,9 +81,3 @@ snow sql --help
 - Treat installation and connection setup as one-time steps, but confirm they are done before the first validation.
 - Keep the final semantic view definition identical to the validated temporary definition except for the name.
 - Do not omit synonyms or comments; consider them required for completeness even if optional in syntax.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **snowflake-semanticview** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

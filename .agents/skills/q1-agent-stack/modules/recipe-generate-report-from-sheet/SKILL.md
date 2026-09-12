@@ -13,7 +13,6 @@ metadata:
         - gws-sheets
         - gws-docs
         - gws-drive
-category: "Documents & Office"
 ---
 
 # Generate a Google Docs Report from Sheet Data
@@ -36,9 +35,3 @@ Revenue: $125,000
 1. Acme Corp - $25,000
 2. Widget Inc - $18,000'`
 4. Share with stakeholders: `gws drive permissions create --params '{"fileId": "DOC_ID"}' --json '{"role": "reader", "type": "user", "emailAddress": "cfo@company.com"}'`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-generate-report-from-sheet** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

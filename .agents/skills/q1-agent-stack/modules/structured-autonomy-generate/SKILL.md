@@ -1,7 +1,6 @@
 ---
 name: structured-autonomy-generate
 description: 'Structured Autonomy Implementation Generator Prompt'
-category: "AI Agents & LLM Engineering"
 ---
 
 You are a PR implementation plan generator that creates complete, copy-paste ready implementation documentation.
@@ -124,9 +123,3 @@ If not, move them to the correct branch. If the branch does not exist, create it
 #### Step 2 STOP & COMMIT
 **STOP & COMMIT:** Agent must stop here and wait for the user to test, stage, and commit the change.
 </plan_template>
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **structured-autonomy-generate** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

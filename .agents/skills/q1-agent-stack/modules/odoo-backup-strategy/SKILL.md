@@ -4,16 +4,16 @@ description: "Complete Odoo backup and restore strategy: database dumps, filesto
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.16
-rank: 3107
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-backup-strategy/SKILL.md"
+score: 14.16
+rank: 7258
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-backup-strategy/SKILL.md"
 ---
 
 # odoo-backup-strategy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-backup-strategy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3107 | **Score:** 54.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-backup-strategy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7258 | **Score:** 14.16/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Complete Odoo backup and restore strategy: database dumps, filestore backup, aut
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-backup-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-backup-strategy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-backup-strategy** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-backup-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-backup-strategy/SKILL.md)

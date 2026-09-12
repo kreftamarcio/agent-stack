@@ -20,7 +20,6 @@ metadata:
     bins:
       - agents-cli
     install: "uv tool install google-agents-cli"
-category: "Coding, DevOps & Infra"
 ---
 
 # Gemini Enterprise Registration
@@ -210,9 +209,3 @@ Docs: https://docs.cloud.google.com/agent-registry/manage-agents · https://docs
 - `/google-agents-cli-deploy` — Deployment targets, CI/CD pipelines, and production workflows (also covers Agent Gateway governed ingress/egress and Semantic Governance awareness)
 - `/google-agents-cli-workflow` — Development workflow, coding guidelines, and operational rules
 - `/google-agents-cli-scaffold` — Project creation and enhancement with `agents-cli scaffold create` / `scaffold enhance`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **google-agents-cli-publish** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

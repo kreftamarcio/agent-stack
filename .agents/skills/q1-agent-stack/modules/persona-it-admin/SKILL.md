@@ -12,7 +12,6 @@ metadata:
         - gws-gmail
         - gws-drive
         - gws-calendar
-category: "Security & Compliance"
 ---
 
 # IT Administrator
@@ -32,9 +31,3 @@ Administer IT — monitor security and configure Workspace.
 ## Tips
 - Always use `--dry-run` before bulk operations.
 - Review `gws auth status` regularly to verify service account permissions.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-it-admin** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

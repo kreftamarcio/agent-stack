@@ -4,16 +4,16 @@ description: "Integrate Stripe, PayPal, and payment processors. Handles checkout
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.67
-rank: 3247
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/payment-integration/SKILL.md"
+score: 13.67
+rank: 7524
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/payment-integration/SKILL.md"
 ---
 
 # payment-integration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/payment-integration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3247 | **Score:** 53.67/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/payment-integration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7524 | **Score:** 13.67/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/payment-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/payment-integration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **payment-integration** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/payment-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/payment-integration/SKILL.md)

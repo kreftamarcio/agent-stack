@@ -4,17 +4,17 @@ description: "Cross-version binary symbol migration: diff updated binaries, reco
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1554
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/binary-diff/SKILL.md"
+score: 17.21
+rank: 4046
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/binary-diff/SKILL.md"
 license: "MIT"
 ---
 
 # binary-diff
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/binary-diff/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1554 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/binary-diff/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4046 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Cross-version binary symbol migration: diff updated binaries, recover function n
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/binary-diff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/binary-diff/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **binary-diff** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/binary-diff/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/binary-diff/SKILL.md)

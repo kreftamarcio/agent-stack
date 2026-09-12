@@ -1,7 +1,6 @@
 ---
 name: speak-summary
 description: 'Convert text, markdown, or a summary produced by another skill into a listenable MP3 using local CPU-only neural text-to-speech. Rewrites written prose for the ear before synthesising. Use when the user asks to "read this out", "turn this into audio", "make an MP3", "I want to listen to this", "podcast version", or wants a spoken digest for a commute or breakfast.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Speak Summary
@@ -137,9 +136,3 @@ about a second.
 **`pocket-tts` not found after install.** The virtualenv may be stale, or your
 `python3` may be outside the supported 3.10–3.14 range. Delete
 `~/.cache/speak-summary/venv` and re-run, or point `SPEAK_TTS_BIN` at a known binary.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **speak-summary** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

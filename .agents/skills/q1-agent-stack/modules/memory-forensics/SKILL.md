@@ -4,16 +4,16 @@ description: "Comprehensive techniques for acquiring, analyzing, and extracting 
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2677
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/memory-forensics/SKILL.md"
+score: 14.21
+rank: 6345
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/memory-forensics/SKILL.md"
 ---
 
 # memory-forensics
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/memory-forensics/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2677 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/memory-forensics/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6345 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Comprehensive techniques for acquiring, analyzing, and extracting artifacts from
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/memory-forensics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/memory-forensics/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **memory-forensics** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/memory-forensics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/memory-forensics/SKILL.md)

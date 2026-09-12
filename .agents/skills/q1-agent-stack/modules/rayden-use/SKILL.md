@@ -4,16 +4,16 @@ description: "Build and maintain Rayden UI components and screens in Figma via F
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2833
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rayden-use/SKILL.md"
+score: 14.21
+rank: 6688
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rayden-use/SKILL.md"
 ---
 
 # rayden-use
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/rayden-use/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2833 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/rayden-use/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6688 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Build and maintain Rayden UI components and screens in Figma via Figma MCP with 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/rayden-use/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rayden-use/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **rayden-use** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/rayden-use/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rayden-use/SKILL.md)

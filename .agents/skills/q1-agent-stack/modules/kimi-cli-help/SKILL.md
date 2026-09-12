@@ -1,7 +1,6 @@
 ---
 name: kimi-cli-help
 description: Answer Kimi Code CLI usage, configuration, and troubleshooting questions. Use when user asks about Kimi Code CLI installation, setup, configuration, slash commands, keyboard shortcuts, MCP integration, providers, environment variables, how something works internally, or any questions about Kimi Code CLI itself.
-category: "Coding, DevOps & Infra"
 ---
 
 # Kimi Code CLI Help
@@ -54,9 +53,3 @@ When to read source:
 - In kimi-cli project directory (check `pyproject.toml` for `name = "kimi-cli"`)
 - User is importing `kimi_cli` as a library in their project
 - Question about internals not covered in docs (ask user before cloning)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kimi-cli-help** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -1,49 +1,34 @@
 ---
-name: gh-attach
-description: 'Uploads a local file (screenshot, image, PDF, zip, video) to GitHub user-attachments, downloads GitHub user-attachments, and embeds local files in a PR, issue, or comment. Use when asked to "attach a screenshot to the PR", "add an image to the issue", "embed before/after screenshots", "attach this file", or "download this GitHub attachment". Powered by `gh-attach`.'
-category: "Design, Frontend & Creative"
+name: "gh-attach"
+description: "Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use when asked to attach or embed a file in a PR, issue, or comment, or download an attachment URL."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 54.21
+rank: 2527
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gh-attach/SKILL.md"
+license: "MIT"
 ---
 
 # gh-attach
 
-`gh attach` uploads a file to GitHub's internal user-attachments endpoint (no public API exists) and prints the URL, which GitHub auto-renders (image/video/file) wherever it's pasted. The URL inherits the repo's visibility, so private-repo uploads stay private.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/gh-attach/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2527 | **Score:** 54.21/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `high`  
 
-## Prerequisites
+## Description
+Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use when asked to attach or embed a file in a PR, issue, or comment, or download an attachment URL.
 
-```sh
-gh extension list | grep -q 'gh attach' || gh extension install sudosubin/gh-attach
-```
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (6336 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-Uploads use a GitHub browser session cookie, not the `gh` token. By default, `gh` must be authenticated so `gh-attach` can select the matching browser account. If the wrong account is selected, add `--browser <name> --profile <name>`. For headless use, set `GH_ATTACH_SESSION_TOKEN` to the bare `user_session` cookie value. Treat it as a full account credential.
-
-## Steps
-
-**1. Upload**: Use an absolute quoted path. `-R` is optional inside a repository. For GHES, use `-R host/owner/repo`. The command prints the URL on one line. GitHub auto-renders it (image/video/file), so use it as-is:
-
-```sh
-URL=$(gh attach "$FILE" -R <owner>/<repo>)
-```
-
-**2. Embed** (always `--body-file -`, e.g. `gh pr comment/edit`, `gh issue comment/edit`):
-
-```sh
-printf '## Screenshots\n\n%s\n' "$URL" | gh pr comment <pr> -R <owner>/<repo> --body-file -
-```
-
-**3. Download**: Specify the destination explicitly. Private attachments use the active `gh` token, with browser cookies as an authorization fallback:
-
-```sh
-gh attach download "$URL" -O "$FILE"
-```
-
-## Notes
-
-- Private repo: URL renders only for authorized viewers. An anonymous fetch is expected to return 404 or 403.
-- Sizing: embed `<img width="800" src="$URL">` instead of the bare URL.
-- GitHub Cloud and GHES decide which file extensions and content types they accept.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gh-attach** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [skills/gh-attach/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gh-attach/SKILL.md)

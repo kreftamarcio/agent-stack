@@ -4,16 +4,16 @@ description: "Guides creation of Monte Carlo monitors via MCP tools, producing m
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1650
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-monitor-creation/SKILL.md"
+score: 17.21
+rank: 4251
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-monitor-creation/SKILL.md"
 ---
 
 # monte-carlo-monitor-creation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monte-carlo-monitor-creation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1650 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monte-carlo-monitor-creation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4251 | **Score:** 17.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-cod
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monte-carlo-monitor-creation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monte-carlo-monitor-creation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **monte-carlo-monitor-creation** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monte-carlo-monitor-creation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monte-carlo-monitor-creation/SKILL.md)

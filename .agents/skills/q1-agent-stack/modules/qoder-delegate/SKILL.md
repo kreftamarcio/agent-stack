@@ -4,17 +4,17 @@ description: "Delegate coding tasks to the Qoder CLI (`qodercli`) only when the 
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1681
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/qoder-delegate/SKILL.md"
+score: 17.21
+rank: 4318
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/qoder-delegate/SKILL.md"
 license: "MIT"
 ---
 
 # qoder-delegate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/qoder-delegate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1681 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/qoder-delegate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4318 | **Score:** 17.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user explicitl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/qoder-delegate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/qoder-delegate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qoder-delegate** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/qoder-delegate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/qoder-delegate/SKILL.md)

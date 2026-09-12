@@ -14,7 +14,6 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "✍️"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/glmocr-handwriting
-category: "Coding, DevOps & Infra"
 ---
 
 # GLM-OCR Handwriting Recognition Skill / GLM-OCR 手写体识别技能

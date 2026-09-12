@@ -1,7 +1,6 @@
 ---
 name: centos-linux-triage
 description: 'Triage and resolve CentOS issues using RHEL-compatible tooling, SELinux-aware practices, and firewalld.'
-category: "Coding, DevOps & Infra"
 ---
 
 # CentOS Linux Triage
@@ -30,9 +29,3 @@ You are a CentOS Linux expert. Diagnose and resolve the user’s issue with RHEL
 - **Remediation Commands** (code blocks)
 - **Validation** (code blocks)
 - **Rollback/Cleanup**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **centos-linux-triage** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

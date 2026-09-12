@@ -1,7 +1,6 @@
 ---
 name: microsoft-agent-framework
 description: 'Create, update, refactor, explain, or review Microsoft Agent Framework solutions using shared guidance plus language-specific references for .NET and Python.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Microsoft Agent Framework
@@ -64,9 +63,3 @@ When working with Microsoft Agent Framework in any language:
 - Package names, repository paths, and sample locations match the selected ecosystem.
 - Guidance reflects current Microsoft Agent Framework documentation rather than legacy assumptions.
 - Migration advice calls out Semantic Kernel and AutoGen only when relevant.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **microsoft-agent-framework** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

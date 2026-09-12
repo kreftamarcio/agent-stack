@@ -288,7 +288,7 @@ curl -X POST https://v0-project-eight-mocha-68.vercel.app/api/ingest \
 ## 🔗 LINKS IMPORTANTES
 
 ```
-🌐 Vercel Dashboard:     https://vercel.com/krefta/v0-project
+🌐 Vercel Dashboard:     https://vercel.com/sheenabrantleybfl8f-png/v0-project
 📊 Neon Dashboard:       https://console.neon.tech
 🔑 Google Cloud:         https://console.cloud.google.com
 💬 Groq Console:         https://console.groq.com

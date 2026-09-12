@@ -3,7 +3,6 @@ name: caveman-compress
 description: >
   Compress a memory file such as CLAUDE.md or a todo list into caveman format
   to save input tokens, keeping a readable backup. Trigger: /caveman-compress.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Caveman Compress
@@ -108,9 +107,3 @@ Compressed:
 - If unsure whether something is code or prose, leave it unchanged
 - Original file is backed up as FILE.original.md before overwriting — in the out-of-tree backup data dir (see Purpose), not beside the source file
 - Never compress FILE.original.md (skip it)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Caveman Compress**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

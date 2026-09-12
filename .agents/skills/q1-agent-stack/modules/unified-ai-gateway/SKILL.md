@@ -4,17 +4,17 @@ description: "Operate and evaluate Unified AI System through nine governed MCP t
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3037
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unified-ai-gateway/SKILL.md"
+score: 14.21
+rank: 7121
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unified-ai-gateway/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # unified-ai-gateway
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unified-ai-gateway/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3037 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unified-ai-gateway/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7121 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Operate and evaluate Unified AI System through nine governed MCP tools, includin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unified-ai-gateway/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unified-ai-gateway/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unified-ai-gateway** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unified-ai-gateway/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unified-ai-gateway/SKILL.md)

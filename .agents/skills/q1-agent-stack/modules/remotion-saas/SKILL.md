@@ -2,7 +2,6 @@
 name: remotion-saas
 description: Build an app with Remotion
 version: 4.0.522
-category: "Coding, DevOps & Infra"
 ---
 
 One can build apps with Remotion.  
@@ -32,9 +31,3 @@ See https://www.remotion.dev/docs/angular.md for how to use Remotion with Angula
 ## Svelte
 
 See https://www.remotion.dev/docs/svelte.md for how to use Remotion with Svelte.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-saas** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

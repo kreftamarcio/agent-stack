@@ -1,7 +1,6 @@
 ---
 name: qdrant-version-upgrade
 description: "Guidance on how to upgrade your Qdrant version without interrupting the availability of your application and ensuring data integrity."
-category: "Coding, DevOps & Infra"
 ---
 
 
@@ -20,9 +19,3 @@ Qdrant has the following guarantees about version compatibility:
 - A Qdrant cluster with a replication factor of 2 or higher can be upgraded without downtime by performing a rolling upgrade. This means that you can upgrade one node at a time while the other nodes continue to serve requests. This allows you to maintain availability of your application during the upgrade process. More about replication factor: [Replication factor](https://search.qdrant.tech/md/documentation/operations/distributed_deployment/?s=replication-factor)
 
 For managing Qdrant version upgrades in Qdrant Cloud, you can use the [qcloud](https://github.com/qdrant/qcloud-cli) CLI tool.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-version-upgrade** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

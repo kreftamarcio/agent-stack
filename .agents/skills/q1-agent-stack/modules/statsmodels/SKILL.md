@@ -4,17 +4,17 @@ description: "Statsmodels is Python's premier library for statistical modeling, 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.07
-rank: 1952
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/statsmodels/SKILL.md"
+score: 15.07
+rank: 4834
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/statsmodels/SKILL.md"
 license: "BSD-3-Clause license"
 ---
 
 # statsmodels
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/statsmodels/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1952 | **Score:** 55.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/statsmodels/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4834 | **Score:** 15.07/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Statsmodels is Python's premier library for statistical modeling, providing tool
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/statsmodels/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/statsmodels/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **statsmodels** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/statsmodels/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/statsmodels/SKILL.md)

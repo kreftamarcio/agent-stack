@@ -1,24 +1,10 @@
 ---
-name: "docker-compose-production"
-description: "Use when deploying Docker Compose applications to production including security hardening, resource management, health checks, logging, monitoring, and high-availability patterns."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: docker-compose-production
+user-invocable: false
+description: Use when deploying Docker Compose applications to production including security hardening, resource management, health checks, logging, monitoring, and high-availability patterns.
+allowed-tools: [Bash, Read]
 ---
 
-# docker-compose-production
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Docker Compose Production Deployment
 
 Production-ready Docker Compose configurations with security, reliability, and scalability best practices.

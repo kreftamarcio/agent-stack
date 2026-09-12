@@ -4,17 +4,17 @@ description: "Publish and manage research papers on Hugging Face Hub. Supports c
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 59.11
-rank: 1485
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-paper-publisher/SKILL.md"
+score: 19.11
+rank: 3926
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-paper-publisher/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-paper-publisher
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-paper-publisher/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1485 | **Score:** 59.11/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-paper-publisher/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3926 | **Score:** 19.11/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Publish and manage research papers on Hugging Face Hub. Supports creating paper 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-paper-publisher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-paper-publisher/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-paper-publisher** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-paper-publisher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-paper-publisher/SKILL.md)

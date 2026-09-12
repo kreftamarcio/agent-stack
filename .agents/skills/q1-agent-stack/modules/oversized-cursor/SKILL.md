@@ -1,7 +1,6 @@
 ---
 name: oversized-cursor
 description: House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion to carry the viewer's eye and segment them out of the stale state. Covers cursor size/look (incl. brand-motif cursors), the off-screen entry law, tip-targeting and the click tap, click-ignites-the-next-beat, and exit / cross-scene handoff.
-category: "Design, Frontend & Creative"
 ---
 
 # Oversized Cursor — the eye-carrier
@@ -136,9 +135,3 @@ tl.to(cursorB, { left: "22%", top: "45%", duration: 0.6, ease: "power2.out" }, 0
 - [ ] every click causes something, same-frame
 - [ ] drifts aside during beats it doesn't own; zero idle wobble
 - [ ] exits physically (off-frame or cut-the-curve handoff) — no fade-in-place
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Oversized Cursor**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

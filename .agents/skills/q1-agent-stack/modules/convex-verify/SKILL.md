@@ -1,7 +1,6 @@
 ---
 name: convex-verify
 description: "Prove a Convex feature works — seed, drive as multiple mocked users via convex-test, assert behavior including the negative authz cases (wrong user refused, data-scope enforced)."
-category: "Evals, Testing & Quality"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/convex-verify.json — do not edit by hand. -->
@@ -33,9 +32,3 @@ A green typecheck proves the code parses; it does not prove a non-owner is actua
 - Never weaken an assertion to make it pass: a failing negative test is a real defect → hand the fix to convex-authz/convex-expert, don't edit the test until it's green.
 - Emit a bus finding for any assertion that failed (authz/correctness, evidence: the failing probe call) so a composite pass or self-heal can pick it up.
 - This drives a SPECIFIC built feature; a request to set up a test framework generally is the `test` capability.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-verify** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

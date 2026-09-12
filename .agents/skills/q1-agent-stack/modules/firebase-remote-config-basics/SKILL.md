@@ -5,7 +5,6 @@ description: >-
 compatibility: This skill is best used with the Firebase CLI, but does not require it. Firebase CLI can be accessed through `npx -y firebase-tools@latest`.
 metadata:
   category: ApplicationDevelopment
-category: "Coding, DevOps & Infra"
 ---
 
 # Remote Config
@@ -127,9 +126,3 @@ responsive to user segments.
   them to the local UI/Logic.
 - **Template Management**: Use the Firebase CLI to version-control, get, and
   deploy your config JSON files.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-remote-config-basics** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

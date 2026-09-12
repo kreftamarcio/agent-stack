@@ -4,7 +4,6 @@ description: |
   Kimi WebBridge lets AI control the user's real browser — navigate, click, type, read, screenshot, and interact with any website using the user's actual login sessions. Use this skill whenever the user wants to interact with websites, automate browser tasks, scrape web content, or perform any action requiring a real browser. Also use when the user mentions "browser", "webpage", "open URL", "screenshot", or asks to read/interact with any website. Use even for simple-sounding browser requests — the daemon handles all complexity.
 metadata:
   version: "1.11.3"
-category: "Data, ML & Research"
 ---
 
 # Kimi WebBridge
@@ -157,9 +156,3 @@ If a tool returns an error containing **"Please update the Kimi WebBridge extens
 
 - English: https://www.kimi.com/features/webbridge
 - 中文: https://www.kimi.com/zh-cn/features/webbridge
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **kimi-webbridge** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

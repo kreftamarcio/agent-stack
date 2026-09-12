@@ -1,7 +1,6 @@
 ---
 name: migration
 description: Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, configuration, or dependency migrations requiring rollback and preservation proof.
-category: "Data, ML & Research"
 ---
 
 # Migration
@@ -16,9 +15,3 @@ Map current readers, writers, data shape, compatibility window, and ownership be
 - Verify old and new paths at required transition stages.
 
 Stop after requested stage passes; do not perform later destructive contraction implicitly.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **migration** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (juliusbrussee).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Real-time quotes, K-line charts, order book, trade ticks, intraday
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2641
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/longbridge-market-data/SKILL.md"
+score: 14.21
+rank: 6269
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/longbridge-market-data/SKILL.md"
 license: "MIT"
 ---
 
 # longbridge-market-data
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/longbridge-market-data/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2641 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/longbridge-market-data/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6269 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Real-time quotes, K-line charts, order book, trade ticks, intraday capital flow,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/longbridge-market-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/longbridge-market-data/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **longbridge-market-data** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/longbridge-market-data/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/longbridge-market-data/SKILL.md)

@@ -4,16 +4,16 @@ description: "Master comprehensive evaluation strategies for LLM applications, f
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2631
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/llm-evaluation/SKILL.md"
+score: 14.21
+rank: 6249
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-llm-application-developer/skills/llm-evaluation/SKILL.md"
 ---
 
 # llm-evaluation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/llm-evaluation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2631 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-llm-application-developer/skills/llm-evaluation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6249 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Master comprehensive evaluation strategies for LLM applications, from automated 
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (14402 bytes)
+- **Files in Skill Hierarchy:** 1 (14428 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/llm-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/llm-evaluation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **llm-evaluation** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-llm-application-developer/skills/llm-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-llm-application-developer/skills/llm-evaluation/SKILL.md)

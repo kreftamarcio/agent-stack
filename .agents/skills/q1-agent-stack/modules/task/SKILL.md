@@ -1,41 +1,68 @@
 ---
 name: task
-description: Tasker docstore task management via tool-dispatch. Use for task lists, due today/overdue, week planning, add/move/complete, or explicit /task commands.
-user-invocable: true
-disable-model-invocation: false
-command-dispatch: tool
-command-tool: tasker_cmd
-command-arg-mode: raw
-metadata: {"clawdbot":{"emoji":"🗂️"}}
-category: "Coding, DevOps & Infra"
+description: Get detailed information about a specific ClickUp task
 ---
 
-## Quando Usar (Triggers de Ativação)
-Ative esta habilidade quando houver:
-- **Necessidade de tasker docstore task management via tool-dispatch**
-- **Tarefas relacionadas a task no ecossistema de agentes**
-- **Aplicação prática de task sob arquitetura de ia**
+# task
 
-Route task-related requests to `tasker_cmd` (raw args only, no leading `tasker`).
+## Name
 
-- For natural language, translate the request into CLI args.
-- For `/task ...`, pass the args through unchanged.
-- Prefer human-readable output. Avoid `--stdout-json`/`--stdout-ndjson` unless explicitly requested.
-- For chat-friendly output (Telegram/WhatsApp), add `--format telegram`. Use `--all` only when done/archived are explicitly requested.
-- This is the natural-language profile. For slash-only, use `skills/task-slash/`.
-- If the user includes ` | ` (space-pipe-space), prefer `--text "<title | details | due 2026-01-23>"` so the CLI can parse details/due/tags. Only split on explicit ` | ` to avoid corrupting titles.
-- Do not guess separators like "but" or "—"; only split on explicit ` | `.
-- If asked why tasker over a plain Markdown list: "Tasker keeps Markdown but adds structured metadata and deterministic views while hiding machine IDs from human output."
-- If a selector looks partial, run `resolve "<query>"` (uses smart fallback; `--match search` includes notes/body), then act by ID if there is exactly one match. Never show IDs in human output.
-- For notes, prefer `note add <selector...> -- <text...>` to avoid ambiguity; without `--`, tasker will attempt to infer the split.
+clickup:task - Get detailed information about a specific ClickUp task
 
-Common mappings:
-- "tasks today" / "overdue" -> `tasks --open --format telegram` (today + overdue)
-- "what's our week" -> `week --days 7 --format telegram`
-- "show tasks for Work" -> `tasks --project Work --format telegram`
-- "show board" -> `board --project <name> --format telegram`
-- "add <task> today" -> `add "<task>" --today [--project <name>] --format telegram`
-- "add <task> | <details>" -> `add --text "<task> | <details>" --format telegram`
-- "capture <text>" -> `capture "<text>" --format telegram`
-- "mark <title> done" -> `done "<title>"`
-- "show config" -> `config show`
+## Synopsis
+
+```
+/task [arguments]
+```
+
+## Description
+
+Get detailed information about a specific ClickUp task
+
+## Implementation
+
+Retrieve and display comprehensive details for a ClickUp task.
+
+**Usage**: `/task #ABC123` or `/task ABC123`
+
+Use the ClickUp MCP tool `clickup_get_task` to fetch full task details.
+
+Display in sections:
+
+## 📋 Task: #ABC123
+
+**Name**: {task name}
+**Status**: {status}
+**Assignees**: {assignees}
+**Priority**: {priority}
+**Due Date**: {due date}
+**Created**: {created date}
+**Updated**: {updated date}
+**List**: {list name}
+**Folder**: {folder name}
+**Space**: {space name}
+
+## Description
+
+{full description with formatting}
+
+## Checklist Items
+
+{show all checklist items with completion status}
+
+- [x] Completed item
+- [ ] Incomplete item
+
+## Custom Fields
+
+{show any relevant custom fields}
+
+## Recent Comments
+
+{Show last 3 comments with author and date}
+
+## Time Tracked
+
+{show time entries if any}
+
+Provide the direct link to the task at the end.

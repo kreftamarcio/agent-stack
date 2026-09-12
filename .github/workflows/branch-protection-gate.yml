@@ -1,0 +1,66 @@
+# Workflow de Integridade e Proteção de Branch (Branch Protection Gate)
+# Garante que a branch main rejeite force-pushes, deleções e código sem validação.
+
+name: Branch Protection Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: branch-protection-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  assert-no-force-push:
+    name: Assert Non-Forced Push & Integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify Non-Forced Event
+        if: github.event_name == 'push'
+        run: |
+          if [ "${{ github.event.forced }}" = "true" ]; then
+            echo "❌ [FATAL] Force push detectado contra a branch protegida 'main'!" >&2
+            echo "   Force pushes violam as regras de imutabilidade e rastreabilidade." >&2
+            exit 1
+          fi
+          echo "✅ Push validado: fast-forward confirmado."
+
+  strict-status-checks:
+    name: Required Status Checks Gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies (frozen)
+        run: npm ci --no-audit --no-fund
+
+      - name: Run Typecheck (tsc --noEmit)
+        run: npm run typecheck
+
+      - name: Run Unit Tests (node:test via tsx)
+        run: npm test
+
+      - name: Verify Anti-Fake Auth Gate
+        run: npm run gate:no-fake-auth
