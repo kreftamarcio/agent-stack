@@ -3,7 +3,7 @@ name: quality-semantic-ast-diff-regression-checker
 description: "Análise semântica de diffs baseada em árvore sintática ignorando alterações cosméticas de espaçamento."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-semantic-ast-diff-regression-checker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-semantic-ast-diff-regression-checker/SKILL.md
 license: MIT
 ---
 

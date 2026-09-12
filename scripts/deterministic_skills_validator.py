@@ -217,8 +217,8 @@ class DeterministicValidator:
             rel_dest = skill_file_path.as_posix()
 
         return {
-            "origem": candidate_info.get("origem", "https://github.com/sheenabrantleybfl8f-png/ski"),
-            "procedencia": candidate_info.get("procedencia", f"sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:{rel_dest}"),
+            "origem": candidate_info.get("origem", "https://github.com/kreftamarcio/q1-agent-stack"),
+            "procedencia": candidate_info.get("procedencia", f"kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:{rel_dest}"),
             "licenca": license_res,
             "hash": content_hash,
             "dedup": dedup_verdict,

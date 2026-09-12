@@ -3,7 +3,7 @@ name: integration-bulk-batch-request-chunk-optimizer
 description: "Fragmentação otimizada de grandes lotes de operações em fatias compatíveis com limites de API externa."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-bulk-batch-request-chunk-optimizer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-bulk-batch-request-chunk-optimizer/SKILL.md
 license: MIT
 ---
 

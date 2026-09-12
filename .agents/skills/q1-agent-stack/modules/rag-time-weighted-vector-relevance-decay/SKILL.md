@@ -3,7 +3,7 @@ name: rag-time-weighted-vector-relevance-decay
 description: "Ponderação temporal combinando similaridade de cosseno com taxa de decaimento de obsolescência de documentos."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-time-weighted-vector-relevance-decay/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-time-weighted-vector-relevance-decay/SKILL.md
 license: MIT
 ---
 

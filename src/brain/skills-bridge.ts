@@ -51,7 +51,7 @@ export class SkillsBridge {
   }
 
   private bootstrapSkills() {
-    // 0. Habilidade Mãe — Master Gateway (sheenabrantleybfl8f-png/ski)
+    // 0. Habilidade Mãe — Master Gateway (kreftamarcio/q1-agent-stack)
     this.register({
       skillName: "habilidade-mae",
       category: "architecture",
@@ -59,7 +59,7 @@ export class SkillsBridge {
       applyPolicy: (p) => ({
         ...p,
         _habilidadeMaeRouted: true,
-        _canonicalRepo: "sheenabrantleybfl8f-png/ski",
+        _canonicalRepo: "kreftamarcio/q1-agent-stack",
         _zeroClickupPollutionEnforced: true,
         _habilidadeMaeStatus: NOT_EVALUATED,
       }),
@@ -71,7 +71,7 @@ export class SkillsBridge {
       applyPolicy: (p) => ({
         ...p,
         _habilidadeMaeRouted: true,
-        _canonicalRepo: "sheenabrantleybfl8f-png/ski",
+        _canonicalRepo: "kreftamarcio/q1-agent-stack",
         _zeroClickupPollutionEnforced: true,
         _habilidadeMaeStatus: NOT_EVALUATED,
       }),

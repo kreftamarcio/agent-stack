@@ -3,7 +3,7 @@ name: mlops-model-fairness-disparate-impact-analyzer
 description: "Auditoria de equidade algorítmica e cálculo da razão de impacto disparatado (Disparate Impact Ratio) para grupos protegidos."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-fairness-disparate-impact-analyzer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-fairness-disparate-impact-analyzer/SKILL.md
 license: MIT
 ---
 

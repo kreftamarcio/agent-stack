@@ -3,7 +3,7 @@ name: mlops-active-learning-uncertainty-sampler
 description: "Amostragem ativa por incerteza (Active Learning) selecionando as predições de menor confiança para rotulagem humana prioritária."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-active-learning-uncertainty-sampler/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-active-learning-uncertainty-sampler/SKILL.md
 license: MIT
 ---
 

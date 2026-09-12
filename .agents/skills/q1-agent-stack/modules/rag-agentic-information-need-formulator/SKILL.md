@@ -3,7 +3,7 @@ name: rag-agentic-information-need-formulator
 description: "Formulação de necessidades de informação orientada a metas gerando consultas a partir de objetivos incompletos."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-agentic-information-need-formulator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-agentic-information-need-formulator/SKILL.md
 license: MIT
 ---
 

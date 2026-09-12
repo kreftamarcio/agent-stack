@@ -3,7 +3,7 @@ name: rag-propositional-fact-chunking
 description: "Chunking proposicional decompondo parágrafos em proposições atômicas autocontidas com resolução de correferência. Usar em fluxos avançados de RAG e governança de contexto. Não usar fora de pipelines de IA/ML."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-propositional-fact-chunking/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-propositional-fact-chunking/SKILL.md
 license: MIT
 ---
 

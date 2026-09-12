@@ -227,7 +227,7 @@ A bateria formal de verificação e auditoria foi executada com status 100% hone
 2. Grounding honesto no Q1Brain Engine: groundingScore=0 e _groundingMeasured=false.
 3. Marcadores de política no SkillsBridge registram necessidade e status inicial NOT_EVALUATED.
 4. Circuit Breakers Determinísticos com maxAttempts <= 3 e abertura comprovada na 3ª falha.
-5. Sincronização 100% íntegra entre GitLab (Q1digital/q1-agent-stack) e GitHub (sheenabrantleybfl8f-png/ski).
+5. Sincronização 100% íntegra entre GitLab (Q1digital/q1-agent-stack) e GitHub (kreftamarcio/q1-agent-stack).
 
 Status: Autenticado e auditado formalmente com transparência radical.`;
 

@@ -3,7 +3,7 @@ name: security-credential-stuffing-detector
 description: "Monitoramento e correlação de falhas de autenticação distribuídas por geolocalização e velocidade para identificação de credential stuffing."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-credential-stuffing-detector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-credential-stuffing-detector/SKILL.md
 license: MIT
 ---
 

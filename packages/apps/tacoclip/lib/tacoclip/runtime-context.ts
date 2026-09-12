@@ -1,7 +1,7 @@
 /**
  * RUNTIME_CONTEXT — contrato de execução do TacoClip.
  *
- * Implementa a Seção 6 do SYSTEM PROMPT TACOCLIP v3 (Sheena Brantley, 30/07/2026).
+ * Implementa a Seção 6 do SYSTEM PROMPT TACOCLIP v3 (Marcio Krefta, 30/07/2026).
  *
  * ── POR QUE ESTE ARQUIVO EXISTE ─────────────────────────────────────────────
  *

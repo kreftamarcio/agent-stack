@@ -1,4 +1,4 @@
-# 📋 Plano de Deduplicação Declarada — sheenabrantleybfl8f-png/ski
+# 📋 Plano de Deduplicação Declarada — kreftamarcio/q1-agent-stack
 
 > **Aviso de Conformidade:** NENHUM arquivo foi apagado neste PR.
 > Todas as remoções abaixo dependem de aprovação item a item.

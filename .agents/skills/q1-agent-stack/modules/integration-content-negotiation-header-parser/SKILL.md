@@ -3,7 +3,7 @@ name: integration-content-negotiation-header-parser
 description: "Resolução rigorosa de cabeçalhos Accept e Content-Type com suporte a pesos de preferência (q-values)."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-content-negotiation-header-parser/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-content-negotiation-header-parser/SKILL.md
 license: MIT
 ---
 

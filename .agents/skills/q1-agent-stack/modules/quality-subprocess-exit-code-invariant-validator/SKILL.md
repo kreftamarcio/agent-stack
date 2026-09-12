@@ -3,7 +3,7 @@ name: quality-subprocess-exit-code-invariant-validator
 description: "Validação estrita de códigos de saída, buffers de erro padrão (stderr) e limites de tempo em processos externos."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-subprocess-exit-code-invariant-validator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-subprocess-exit-code-invariant-validator/SKILL.md
 license: MIT
 ---
 

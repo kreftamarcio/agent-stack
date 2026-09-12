@@ -3,7 +3,7 @@ name: distributed-cache-aside-stampede-lock
 description: "Prevenção de efeito manada (Cache Stampede / Thundering Herd) com bloqueio distribuído leve e algoritmo de probabilidade de re-computação antecipada."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-cache-aside-stampede-lock/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-cache-aside-stampede-lock/SKILL.md
 license: MIT
 ---
 

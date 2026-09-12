@@ -190,8 +190,8 @@ describe("Contrato LoteAquisicao — Validação Estrita Zod", () => {
       varridos: 1,
       itens: [
         {
-          origem: "https://github.com/sheenabrantleybfl8f-png/ski",
-          procedencia: "sheenabrantleybfl8f-png/ski@f293dd3da246889dfb6bb2d67e10e1e4727b5903:.agents/skills/test/SKILL.md",
+          origem: "https://github.com/kreftamarcio/q1-agent-stack",
+          procedencia: "kreftamarcio/q1-agent-stack@f293dd3da246889dfb6bb2d67e10e1e4727b5903:.agents/skills/test/SKILL.md",
           licenca: {
             spdx: "MIT",
             veredito: "COMPATIVEL" as const,

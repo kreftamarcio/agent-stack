@@ -3,7 +3,7 @@
 # Q1 Digital — Project Bootstrap
 # Run this inside ANY new repo to inject the full Q1 stack.
 # Supports: Antigravity, Claude Code, Codex, Cursor, Copilot
-# Usage: curl -fsSL https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/bootstrap/init-project.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/bootstrap/init-project.sh | bash
 # Or: q1-init (if aliased)
 # ============================================================
 
@@ -23,7 +23,7 @@ echo "  Antigravity + Claude Code + Codex + Cursor + Copilot"
 echo "══════════════════════════════════════════════════════"
 echo ""
 
-STACK_REPO="https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main"
+STACK_REPO="https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main"
 
 # ─── 1. Multi-IDE Config Files ───
 echo "── Injecting IDE configs ──"

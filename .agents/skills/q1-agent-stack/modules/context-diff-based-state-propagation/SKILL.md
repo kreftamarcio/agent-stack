@@ -3,7 +3,7 @@ name: context-diff-based-state-propagation
 description: "Propagação de estado entre nós de grafo através de deltas e diffs semânticos minimizando sobrecarga de tokens."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-diff-based-state-propagation/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-diff-based-state-propagation/SKILL.md
 license: MIT
 ---
 

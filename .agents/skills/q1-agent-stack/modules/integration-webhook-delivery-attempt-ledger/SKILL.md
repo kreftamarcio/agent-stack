@@ -3,7 +3,7 @@ name: integration-webhook-delivery-attempt-ledger
 description: "Livro-razão auditável de tentativas de entrega de webhooks com registro de latência, códigos de status e hashes."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-delivery-attempt-ledger/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-delivery-attempt-ledger/SKILL.md
 license: MIT
 ---
 

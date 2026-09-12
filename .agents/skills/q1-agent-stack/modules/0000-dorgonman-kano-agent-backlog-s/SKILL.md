@@ -3,7 +3,7 @@ name: 0000-dorgonman-kano-agent-backlog-s
 description: "Módulo especializado de agents do acervo canônico Q1 Agent Stack."
 domain: agents
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # 0000-dorgonman-kano-agent-backlog-s

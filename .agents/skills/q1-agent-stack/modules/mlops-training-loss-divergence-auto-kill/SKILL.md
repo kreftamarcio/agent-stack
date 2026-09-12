@@ -3,7 +3,7 @@ name: mlops-training-loss-divergence-auto-kill
 description: "Monitor de convergência com interrupção automática de jobs de treino perante divergência de loss ou aparecimento de gradientes NaN/Inf."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-training-loss-divergence-auto-kill/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-training-loss-divergence-auto-kill/SKILL.md
 license: MIT
 ---
 

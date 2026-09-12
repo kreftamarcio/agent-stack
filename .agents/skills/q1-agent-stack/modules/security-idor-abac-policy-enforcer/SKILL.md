@@ -3,7 +3,7 @@ name: security-idor-abac-policy-enforcer
 description: "Verificação de controle de acesso baseado em atributos (ABAC) e posse de recursos contra vulnerabilidades de referência direta insegura a objetos."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-idor-abac-policy-enforcer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-idor-abac-policy-enforcer/SKILL.md
 license: MIT
 ---
 

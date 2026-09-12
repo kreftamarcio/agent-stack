@@ -3,7 +3,7 @@ name: integration-api-payload-gzip-stream-decompressor
 description: "Descompressão segura em fluxo de payloads HTTP compactados com contenção rigorosa contra bombas de descompressão (zip bombs)."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-payload-gzip-stream-decompressor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-payload-gzip-stream-decompressor/SKILL.md
 license: MIT
 ---
 

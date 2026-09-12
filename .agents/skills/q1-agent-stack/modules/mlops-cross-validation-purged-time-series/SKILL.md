@@ -3,7 +3,7 @@ name: mlops-cross-validation-purged-time-series
 description: "Validação cruzada com expurgo de sobreposição temporal (Purged & Embargoed K-Fold) para dados financeiros e séries temporais."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-cross-validation-purged-time-series/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-cross-validation-purged-time-series/SKILL.md
 license: MIT
 ---
 

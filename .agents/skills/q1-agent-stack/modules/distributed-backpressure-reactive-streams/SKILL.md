@@ -3,7 +3,7 @@ name: distributed-backpressure-reactive-streams
 description: "Controle de fluxo reativo e backpressure dinâmico com buffers circulares limitados seguindo a especificação Reactive Streams."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-backpressure-reactive-streams/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-backpressure-reactive-streams/SKILL.md
 license: MIT
 ---
 

@@ -115,11 +115,12 @@ sudo rm -rf /
     assert.ok(result.formattedMarkdown?.includes('[PROCEDIMENTO DECLARATIVO HOMOLOGADO'));
   });
 
-  await t.test('higieniza identidades privadas para sheenabrantleybfl8f-png', () => {
+  await t.test('higieniza identidades privadas para kreftamarcio', () => {
     const text = 'Desenvolvido por marcio-souza-de-oliveira-filho e marciosouza na conta q1570030.';
     const sanitized = healer.sanitizeIdentity(text);
-    assert.ok(!sanitized.includes('marcio'));
+    assert.ok(!sanitized.includes('marcio-souza-de-oliveira-filho'));
+    assert.ok(!sanitized.includes('marciosouza'));
     assert.ok(!sanitized.includes('q1570030'));
-    assert.ok(sanitized.includes('sheenabrantleybfl8f-png'));
+    assert.ok(sanitized.includes('kreftamarcio'));
   });
 });

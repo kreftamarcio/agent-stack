@@ -3,7 +3,7 @@ name: context-session-fingerprint-hasher
 description: "Digest criptográfico SHA-256 de estados de sessão de contexto para auditoria forense e replay determinístico."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-session-fingerprint-hasher/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-session-fingerprint-hasher/SKILL.md
 license: MIT
 ---
 

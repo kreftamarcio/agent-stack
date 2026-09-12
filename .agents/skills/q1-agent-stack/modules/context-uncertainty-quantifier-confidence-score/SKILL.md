@@ -3,7 +3,7 @@ name: context-uncertainty-quantifier-confidence-score
 description: "Quantificação de incerteza em respostas com base na densidade de evidências presentes no contexto."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-uncertainty-quantifier-confidence-score/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-uncertainty-quantifier-confidence-score/SKILL.md
 license: MIT
 ---
 

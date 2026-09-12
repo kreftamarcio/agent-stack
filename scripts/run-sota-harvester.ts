@@ -5,7 +5,7 @@ async function main() {
   console.log('🔥 Q1 HARVESTER ULTRA-SOTA (+70% HARDENING) — INDUSTRIAL RUN');
   console.log('================================================================');
   console.log('🏛️ Governança: V-Model Harness, AST-Morphing, CAS, MinHash LSH, Zod Strict');
-  console.log('🎯 Alvo: sheenabrantleybfl8f-png/ski | Raiz: .agents/skills/\n');
+  console.log('🎯 Alvo: kreftamarcio/q1-agent-stack | Raiz: .agents/skills/\n');
 
   const pipeline = new SotaHarvesterPipeline({
     baseDir: process.cwd(),

@@ -3,7 +3,7 @@ name: rag-dense-passage-retrieval-biencoder
 description: "Recuperação de passagens densas via modelo bi-encoder com indexação aproximada HNSW para busca semântica em escala de sub-segundo."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-dense-passage-retrieval-biencoder/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-dense-passage-retrieval-biencoder/SKILL.md
 license: MIT
 ---
 

@@ -62,7 +62,7 @@ export const AI_SWE_SEARCH_QUERIES = [
 ];
 
 export class UltramaxSkillHarvester {
-  private userAgent = "SKI-Ultramax-Skill-Harvester/2.0 (+https://github.com/sheenabrantleybfl8f-png/ski)";
+  private userAgent = "SKI-Ultramax-Skill-Harvester/2.0 (+https://github.com/kreftamarcio/q1-agent-stack)";
   private githubEngine: GitHubDiscoveryEngine;
   private crawlForgeEngine: CrawlForgeEngine;
   private zyteEngine: ZyteEngine;
@@ -561,7 +561,7 @@ rails:
         name: c.name,
         description: c.description,
         sourceRepo: "ski-canonical-sota",
-        sourceUrl: `https://github.com/sheenabrantleybfl8f-png/ski/skills/${c.id}`,
+        sourceUrl: `https://github.com/kreftamarcio/q1-agent-stack/skills/${c.id}`,
         domain: SkillDomainSchema.parse(c.domain),
         license: "MIT",
         wordCount: c.body.split(/\s+/).filter(Boolean).length,

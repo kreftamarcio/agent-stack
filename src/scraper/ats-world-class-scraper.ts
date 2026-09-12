@@ -1903,7 +1903,7 @@ const GITHUB_ATS_TARGETS: GitHubATSTarget[] = [
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 export class ATSWorldClassScraper {
-  private userAgent = "SKI-ATS-WorldClass-Scraper/1.0 (+https://github.com/sheenabrantleybfl8f-png/ski)";
+  private userAgent = "SKI-ATS-WorldClass-Scraper/1.0 (+https://github.com/kreftamarcio/q1-agent-stack)";
 
   /**
    * Generate all platform-specific skills (platform × category matrix)
@@ -1927,8 +1927,8 @@ export class ATSWorldClassScraper {
           id,
           name: `${platform.name} ${category.name}`,
           description: `${category.description} for ${platform.name} (${platform.tier}). Used by ${platform.usedBy.slice(0, 3).join(", ")}.`,
-          sourceRepo: "sheenabrantleybfl8f-png/ski",
-          sourceUrl: `https://github.com/sheenabrantleybfl8f-png/ski/tree/main/.agents/skills/q1-agent-stack/modules/${id}`,
+          sourceRepo: "kreftamarcio/q1-agent-stack",
+          sourceUrl: `https://github.com/kreftamarcio/q1-agent-stack/tree/main/.agents/skills/q1-agent-stack/modules/${id}`,
           domain: "automation",
           license: "MIT",
           wordCount,
@@ -1967,8 +1967,8 @@ export class ATSWorldClassScraper {
         id,
         name: `ATS ${category.name}`,
         description: `${category.description}. Cross-platform expert skill covering 16+ ATS platforms.`,
-        sourceRepo: "sheenabrantleybfl8f-png/ski",
-        sourceUrl: `https://github.com/sheenabrantleybfl8f-png/ski/tree/main/.agents/skills/q1-agent-stack/modules/${id}`,
+        sourceRepo: "kreftamarcio/q1-agent-stack",
+        sourceUrl: `https://github.com/kreftamarcio/q1-agent-stack/tree/main/.agents/skills/q1-agent-stack/modules/${id}`,
         domain: "automation",
         license: "MIT",
         wordCount,
@@ -2005,8 +2005,8 @@ export class ATSWorldClassScraper {
         id: template.id,
         name: template.name,
         description: template.description,
-        sourceRepo: "sheenabrantleybfl8f-png/ski",
-        sourceUrl: `https://github.com/sheenabrantleybfl8f-png/ski/tree/main/.agents/skills/q1-agent-stack/modules/${template.id}`,
+        sourceRepo: "kreftamarcio/q1-agent-stack",
+        sourceUrl: `https://github.com/kreftamarcio/q1-agent-stack/tree/main/.agents/skills/q1-agent-stack/modules/${template.id}`,
         domain: "automation",
         license: "MIT",
         wordCount,

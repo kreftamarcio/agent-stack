@@ -3,7 +3,7 @@ name: anti-hallucination-hallucination-rate-benchmark-evaluator
 description: "Avaliador contínuo de taxa de alucinação de modelos e pipelines de RAG contra suites de benchmark fechadas com ground truth."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-hallucination-rate-benchmark-evaluator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-hallucination-rate-benchmark-evaluator/SKILL.md
 license: MIT
 ---
 

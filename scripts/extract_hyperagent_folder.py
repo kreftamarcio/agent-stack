@@ -2,7 +2,7 @@
 """
 scripts/extract_hyperagent_folder.py
 Idempotent extraction and standardization of Hyperagent exports from /home/marcio/Downloads/last
-into the sheenabrantleybfl8f-png/ski repository.
+into the kreftamarcio/q1-agent-stack repository.
 """
 
 import json

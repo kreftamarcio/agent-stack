@@ -3,7 +3,7 @@ name: quality-dead-code-unreachable-branch-eliminator
 description: "Detecção e eliminação de branches inatingíveis e código morto com análise estática de fluxo de controle."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-dead-code-unreachable-branch-eliminator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-dead-code-unreachable-branch-eliminator/SKILL.md
 license: MIT
 ---
 

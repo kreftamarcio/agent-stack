@@ -3,7 +3,7 @@ name: distributed-partition-recovery-anti-entropy
 description: "Reparo de divergências em réplicas distribuídas (Anti-Entropy Repair) utilizando árvores de Merkle para sincronização delta eficiente."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-partition-recovery-anti-entropy/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-partition-recovery-anti-entropy/SKILL.md
 license: MIT
 ---
 

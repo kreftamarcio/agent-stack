@@ -3,7 +3,7 @@ name: security-container-cgroup-resource-isolator
 description: "Verificação e aplicação de limites estritos de cgroups v2, no-new-privileges e remoção de capabilities Linux em contêineres."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-container-cgroup-resource-isolator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-container-cgroup-resource-isolator/SKILL.md
 license: MIT
 ---
 

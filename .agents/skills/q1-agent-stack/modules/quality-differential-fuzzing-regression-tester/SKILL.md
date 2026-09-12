@@ -3,7 +3,7 @@ name: quality-differential-fuzzing-regression-tester
 description: "Fuzzing diferencial comparando saídas entre implementação legada e novo componente refatorado."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-differential-fuzzing-regression-tester/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-differential-fuzzing-regression-tester/SKILL.md
 license: MIT
 ---
 

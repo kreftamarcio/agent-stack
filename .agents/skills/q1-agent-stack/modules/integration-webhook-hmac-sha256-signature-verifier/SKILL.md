@@ -3,7 +3,7 @@ name: integration-webhook-hmac-sha256-signature-verifier
 description: "Verificação criptográfica em tempo constante de assinaturas HMAC-SHA256 em payloads de webhook com proteção anti-replay."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-hmac-sha256-signature-verifier/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-hmac-sha256-signature-verifier/SKILL.md
 license: MIT
 ---
 

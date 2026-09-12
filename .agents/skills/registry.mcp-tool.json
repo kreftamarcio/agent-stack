@@ -41,9 +41,9 @@
     },
     "additionalProperties": false
   },
-  "lastSync": "2026-09-12T20:45:34.777646Z",
-  "generatedAt": "2026-09-12T20:45:34.777646Z",
-  "headSha": "aa7ea733ed4875fce085320d7b533bd724c10377",
+  "lastSync": "2026-09-12T21:05:18.917154Z",
+  "generatedAt": "2026-09-12T21:05:18.917154Z",
+  "headSha": "d80b03ed5b4abfd02ba25ff495c0b5502c66865a",
   "totals": {
     "registered": 10327,
     "byStatus": {

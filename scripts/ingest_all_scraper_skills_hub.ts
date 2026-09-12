@@ -130,7 +130,7 @@ async function run(): Promise<void> {
               id,
               name,
               sourceRepo: sourceName,
-              sourceUrl: `https://github.com/sheenabrantleybfl8f-png/ski/tree/main/${path.relative(BASE_DIR, skillPath)}`,
+              sourceUrl: `https://github.com/kreftamarcio/q1-agent-stack/tree/main/${path.relative(BASE_DIR, skillPath)}`,
               contentPath: skillPath,
             });
           }

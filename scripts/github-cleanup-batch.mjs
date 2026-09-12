@@ -46,7 +46,7 @@ const PROTECTED_WHITELIST = new Set([
   'clickup', 'test', 'vercel-hobby-pipeline', 'davidmoveis', 'ferreiradesentupidora',
   'sitealessandro', 'bruxo-da-luz-', 'floripaprime', 'reservas', 'radio',
   'vagas-radar', 'jornada-interior', 'instaantigravity', 'botz', 'q1ads',
-  'sheenabrantleybfl8f-png.github.io', 'Projeto'
+  'kreftamarcio.github.io', 'Projeto'
 ]);
 
 async function deleteRepo(name) {
@@ -55,8 +55,8 @@ async function deleteRepo(name) {
     return false;
   }
 
-  console.log(`[DELETE] Excluindo repositório: sheenabrantleybfl8f-png/${name}...`);
-  const res = await fetch(`https://api.github.com/repos/sheenabrantleybfl8f-png/${name}`, {
+  console.log(`[DELETE] Excluindo repositório: kreftamarcio/${name}...`);
+  const res = await fetch(`https://api.github.com/repos/kreftamarcio/${name}`, {
     method: 'DELETE',
     headers: {
       'Authorization': `Bearer ${token}`,

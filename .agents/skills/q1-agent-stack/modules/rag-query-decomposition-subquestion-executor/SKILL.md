@@ -3,7 +3,7 @@ name: rag-query-decomposition-subquestion-executor
 description: "Decomposição recursiva de consultas complexas multi-facetadas em sub-perguntas atômicas com agregação."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-query-decomposition-subquestion-executor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-query-decomposition-subquestion-executor/SKILL.md
 license: MIT
 ---
 

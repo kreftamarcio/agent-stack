@@ -8,7 +8,7 @@
 
 ### Message #1 [USER]
 
-Do Antigravity IDE. Contexto: sheenabrantleybfl8f-png/ski, main em 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Me devolva o estado atual dos PRs #17 e #18 — conclusão de cada job do ci.yml, com a linha do log de qualquer job vermelho. Só leitura, nenhuma escrita.
+Do Antigravity IDE. Contexto: kreftamarcio/q1-agent-stack, main em 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Me devolva o estado atual dos PRs #17 e #18 — conclusão de cada job do ci.yml, com a linha do log de qualquer job vermelho. Só leitura, nenhuma escrita.
 
 ---
 
@@ -172,13 +172,13 @@ Vou verificar se a main herdou o vermelho, já que #17 foi mergeado com o teste 
 
 ## Divergência de premissa (antes do relatório)
 
-Você citou main em `30a5d9ac`. Isso está vencido: **main está em `0745c755`** (`Merge pull request #17 from sheenabrantleybfl8f-png/fix/registry-evidence-provenance-gate`, 07/09 22:37:36Z). E **#17 e #18 não estão abertos — os dois foram mergeados**, ambos com CI vermelho. `30a5d9ac` era exatamente o `base_sha` dos dois PRs.
+Você citou main em `30a5d9ac`. Isso está vencido: **main está em `0745c755`** (`Merge pull request #17 from kreftamarcio/fix/registry-evidence-provenance-gate`, 07/09 22:37:36Z). E **#17 e #18 não estão abertos — os dois foram mergeados**, ambos com CI vermelho. `30a5d9ac` era exatamente o `base_sha` dos dois PRs.
 
 Também registro a limitação de ferramenta: a integração GitHub nativa devolveu **404** para os dois PRs (repositório privado de novo, fora da visibilidade da instalação do App), e a REST pública também deu 404. Toda a leitura abaixo saiu da skill PAT `github-q1-agent-stack-pat` (só GETs; nenhuma escrita).
 
 ## PR #17 — `fix(registry): reject evidence timestamps that cannot have been measured`
 
-`fix/registry-evidence-provenance-gate` → main · head `0c22b43a` · 2 commits, 2 arquivos · **merged 22:37:37Z** · run [34167009505](https://github.com/sheenabrantleybfl8f-png/ski/actions/runs/34167009505) (`.github/workflows/ci.yml`, event `pull_request`) → conclusão **failure**
+`fix/registry-evidence-provenance-gate` → main · head `0c22b43a` · 2 commits, 2 arquivos · **merged 22:37:37Z** · run [34167009505](https://github.com/kreftamarcio/q1-agent-stack/actions/runs/34167009505) (`.github/workflows/ci.yml`, event `pull_request`) → conclusão **failure**
 
 | Job | Conclusão |
 |---|---|
@@ -210,7 +210,7 @@ Causa-raiz única e trivial: o `license: "MIT"` que o #16 adicionou ao `package.
 
 ## PR #18 — `docs: replace divergent skill counts with the measured value and declare limitations`
 
-`docs/honest-skill-counts-and-limitations` → main · head `62f4a171` · 6 commits, 6 arquivos · **merged 22:37:17Z** · run [34167082872](https://github.com/sheenabrantleybfl8f-png/ski/actions/runs/34167082872) → conclusão **failure**
+`docs/honest-skill-counts-and-limitations` → main · head `62f4a171` · 6 commits, 6 arquivos · **merged 22:37:17Z** · run [34167082872](https://github.com/kreftamarcio/q1-agent-stack/actions/runs/34167082872) → conclusão **failure**
 
 | Job | Conclusão |
 |---|---|
@@ -223,7 +223,7 @@ Causa-raiz única e trivial: o `license: "MIT"` que o #16 adicionou ao `package.
 
 ## Estado da main agora (`0745c755`)
 
-Run de push [34167311531](https://github.com/sheenabrantleybfl8f-png/ski/actions/runs/34167311531) → **failure**. Check runs em main: Typecheck success, Audit success, **Unit tests failure**, **Lockfile drift failure**. O run anterior em `30a5d9ac` também já era failure.
+Run de push [34167311531](https://github.com/kreftamarcio/q1-agent-stack/actions/runs/34167311531) → **failure**. Check runs em main: Typecheck success, Audit success, **Unit tests failure**, **Lockfile drift failure**. O run anterior em `30a5d9ac` também já era failure.
 
 Ou seja: **a main está vermelha em dois jobs**, por duas causas-raiz independentes e ambas de correção pequena — (1) regenerar `package-lock.json`, (2) corrigir a proveniência do `registry.json` (ou regerar o arquivo com carimbos reais por skill).
 

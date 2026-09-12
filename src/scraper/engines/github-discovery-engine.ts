@@ -3,7 +3,7 @@ import { z } from "zod";
 export const GitHubDiscoveryConfigSchema = z.object({
   token: z.string().optional(),
   timeoutMs: z.number().int().default(12000),
-  userAgent: z.string().default("SKI-Extreme-Skill-Scraper/2.0 (+https://github.com/sheenabrantleybfl8f-png/ski)"),
+  userAgent: z.string().default("SKI-Extreme-Skill-Scraper/2.0 (+https://github.com/kreftamarcio/q1-agent-stack)"),
 });
 
 export type GitHubDiscoveryConfig = z.infer<typeof GitHubDiscoveryConfigSchema>;

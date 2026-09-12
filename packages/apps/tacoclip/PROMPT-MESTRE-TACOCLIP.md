@@ -4,7 +4,7 @@
 **Data de consolidação:** 2026-07-17  
 **Repo local:** `C:\Users\Sheena\tacoclip1\extracted`  
 **Produção:** `https://tacoclip1.vercel.app`  
-**GitHub:** `sheenabrantleybfl8f-png/tacoclip` (remoto pode exigir auth)
+**GitHub:** `kreftamarcio/tacoclip` (remoto pode exigir auth)
 
 ---
 

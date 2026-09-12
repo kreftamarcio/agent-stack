@@ -3,7 +3,7 @@ name: context-dependency-inversion-prompt-scaffolder
 description: "Inversão de dependência na estruturação de prompts posicionando instruções críticas no início e fim."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-dependency-inversion-prompt-scaffolder/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-dependency-inversion-prompt-scaffolder/SKILL.md
 license: MIT
 ---
 

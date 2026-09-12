@@ -50,7 +50,7 @@ export const GALAXY_SEMANTIC_SEARCHES = [
 ];
 
 export class GalaxySkillHarvester {
-  private userAgent = "SKI-Galaxy-Ultramaster-Harvester/3.0 (+https://github.com/sheenabrantleybfl8f-png/ski)";
+  private userAgent = "SKI-Galaxy-Ultramaster-Harvester/3.0 (+https://github.com/kreftamarcio/q1-agent-stack)";
   private githubEngine: GitHubDiscoveryEngine;
   private crawlForgeEngine: CrawlForgeEngine;
   private zyteEngine: ZyteEngine;

@@ -3,7 +3,7 @@ name: mlops-model-cold-start-pre-warming-manager
 description: "Pré-aquecimento preditivo de pods de inferência em GPU antecipando picos de tráfego baseados em histórico sazonal."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-cold-start-pre-warming-manager/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-cold-start-pre-warming-manager/SKILL.md
 license: MIT
 ---
 

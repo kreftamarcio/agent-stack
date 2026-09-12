@@ -3,7 +3,7 @@ name: anti-hallucination-domain-lexicon-adherence-auditor
 description: "Auditoria de adesão a glossários e vocabulários controlados em domínios regulados (SNOMED, ISO, termos contábeis)."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-domain-lexicon-adherence-auditor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-domain-lexicon-adherence-auditor/SKILL.md
 license: MIT
 ---
 

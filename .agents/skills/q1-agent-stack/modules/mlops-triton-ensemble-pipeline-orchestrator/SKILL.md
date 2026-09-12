@@ -3,7 +3,7 @@ name: mlops-triton-ensemble-pipeline-orchestrator
 description: "Orquestração de pipelines em ensemble no Triton Inference Server com pré-processamento, modelo central e pós-processamento com passagem de tensores in-memory."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-triton-ensemble-pipeline-orchestrator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-triton-ensemble-pipeline-orchestrator/SKILL.md
 license: MIT
 ---
 

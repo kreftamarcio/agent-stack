@@ -3,7 +3,7 @@ name: distributed-two-phase-commit-coordinator
 description: "Coordenador de protocolo de Two-Phase Commit (2PC) com escrita prévia em journal (WAL) e garantia de atomicidade total em transações distribuídas."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-two-phase-commit-coordinator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-two-phase-commit-coordinator/SKILL.md
 license: MIT
 ---
 

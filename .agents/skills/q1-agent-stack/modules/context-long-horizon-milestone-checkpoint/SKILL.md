@@ -3,7 +3,7 @@ name: context-long-horizon-milestone-checkpoint
 description: "Checkpoint de marcos intermediários e invariantes de progresso serializados em formato determinístico."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-long-horizon-milestone-checkpoint/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-long-horizon-milestone-checkpoint/SKILL.md
 license: MIT
 ---
 

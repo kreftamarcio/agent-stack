@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Prova de acesso — PRIMEIRO comando a rodar depois de digitar o PAT no card da skill.
-// Responde: de quem é o token, se ele enxerga sheenabrantleybfl8f-png/ski, que permissões tem, quais branches existem.
+// Responde: de quem é o token, se ele enxerga kreftamarcio/q1-agent-stack, que permissões tem, quais branches existem.
 // Saída sempre com status HTTP bruto; nunca imprime o token.
 //   RunWithCredentials: node skills/github-q1-agent-stack-pat/verify-access.mjs
 import { api, paginate, assertRepo, REPO_PATH, FULL, out, die } from './lib.mjs';

@@ -2,7 +2,7 @@
 
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**
 
-- **Repositório:** https://github.com/sheenabrantleybfl8f-png/ski
+- **Repositório:** https://github.com/kreftamarcio/q1-agent-stack
 - **Stack Tecnológica:** TypeScript 5.4+ (Strict), Node.js >=20, Zod (Runtime Validation), Google Antigravity 2.0 Native.
 - **Licença:** MIT — ver [`LICENSE`](LICENSE)
 
@@ -191,4 +191,4 @@ Seção mantida deliberadamente: documentação que corre à frente da implement
 - `PACKAGES_MANIFEST.md` existe na raiz e em `docs/` com o mesmo conteúdo.
 
 ---
-Desenvolvido por **Sheena Brantley** — Q1 Digital
+Desenvolvido por **Marcio Krefta** — Q1 Digital

@@ -8,7 +8,7 @@
 
 - **ClickUp Task ID:** `z9c630k7y2`
 - **Aliases Suportados:** `CU-z9c630k7y2`, `CU-CANONICAL-Q1`, `[z9c630k7y2]`
-- **Nome Oficial:** 🏛️ Repositório Mãe Canônico: Q1 Agent Stack (`sheenabrantleybfl8f-png/ski`)
+- **Nome Oficial:** 🏛️ Repositório Mãe Canônico: Q1 Agent Stack (`kreftamarcio/q1-agent-stack`)
 - **Status:** `active` (✅ Único Repositório Mãe Ativo & Canônico)
 - **Sumário Operacional:** Localizar e carregar skills do Q1 Agent Stack no repositório ski (GitHub) sob demanda, com leitura auditável e sem escrita.
 - **Espaço / Lista:** Space `901811948146` | List `901819647177` (Skills) | Creator: Q1 Digital

@@ -125,7 +125,7 @@ describe("🔬 Full Stack & Brains AI Sweep Engine — Contratos e Validação",
       brainsAiSampleAudits: [],
       brainsAiCrossReferences: [],
       canonicalParity: {
-        skillsSourceOfTruth: "sheenabrantleybfl8f-png/ski",
+        skillsSourceOfTruth: "kreftamarcio/q1-agent-stack",
         totalCanonicalSkills: 9205,
         ghostSkillsInClickUp: 0,
         clickupBrainDecoupled: true,

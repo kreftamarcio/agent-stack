@@ -14,9 +14,9 @@ describe('Exporters (Definição de Pronto - Arquivos Obrigatórios)', () => {
       description: 'Skill de teste para validação de artefatos de exportação.',
       source: {
         provider: 'github',
-        repo: 'sheenabrantleybfl8f-png/ski',
+        repo: 'kreftamarcio/q1-agent-stack',
         path: 'skills/test/SKILL.md',
-        rawUrl: 'https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/skills/test/SKILL.md',
+        rawUrl: 'https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/skills/test/SKILL.md',
         commitSha: '3ba9fc43e9ea8b8165f269874cd2e99f2b5f4cd8',
         fileLastCommitAt: '2026-09-11T20:00:00.000Z',
         stars: 50,
@@ -57,7 +57,7 @@ describe('Exporters (Definição de Pronto - Arquivos Obrigatórios)', () => {
       },
       evidence: [
         {
-          url: 'https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/skills/test/SKILL.md',
+          url: 'https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/skills/test/SKILL.md',
           quote: 'Skill de teste para validação de artefatos de exportação.',
           readAt: '2026-09-11T20:00:00.000Z',
         },

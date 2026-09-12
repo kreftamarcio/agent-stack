@@ -3,7 +3,7 @@ name: anti-hallucination-nli-entailment-cross-check
 description: "Verificação de inferência em linguagem natural (NLI) classificando a relação lógica entre premissa de fonte e hipótese gerada."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-nli-entailment-cross-check/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-nli-entailment-cross-check/SKILL.md
 license: MIT
 ---
 

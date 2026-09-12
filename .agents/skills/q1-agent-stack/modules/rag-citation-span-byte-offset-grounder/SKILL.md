@@ -3,7 +3,7 @@ name: rag-citation-span-byte-offset-grounder
 description: "Vinculação de cada asserção gerada aos offsets exatos de bytes dos documentos fontes para procedência."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-citation-span-byte-offset-grounder/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-citation-span-byte-offset-grounder/SKILL.md
 license: MIT
 ---
 

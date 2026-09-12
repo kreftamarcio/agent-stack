@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 🚀 Pipeline de Aquisição em Escala — Lote 2: Anti-Hallucination & Verificação Cognitiva (40 Capacidades SOTA)
-Identidade Canônica: sheenabrantleybfl8f-png/ski
+Identidade Canônica: kreftamarcio/q1-agent-stack
 Aplica:
 - ExtremeHarvesterEngine com Template seguro ($Var)
 - 4 Portões Determinísticos (Licença, Desduplicação, Capacidade, Adversarial)
@@ -468,7 +468,7 @@ ANTI_HALLUCINATION_SPECS = [
 def main():
     print("================================================================================")
     print("🚀 AQUISIÇÃO EM ESCALA — LOTE 2: ANTI-HALLUCINATION (40 CAPACIDADES)")
-    print("Identidade: sheenabrantleybfl8f-png/ski")
+    print("Identidade: kreftamarcio/q1-agent-stack")
     print("================================================================================")
     
     engine = ExtremeHarvesterEngine(repo_root=REPO_ROOT)

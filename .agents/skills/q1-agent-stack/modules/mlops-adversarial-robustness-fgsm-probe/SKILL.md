@@ -3,7 +3,7 @@ name: mlops-adversarial-robustness-fgsm-probe
 description: "Sondagem de robustez adversarial em modelos de classificação via Fast Gradient Sign Method (FGSM)."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-adversarial-robustness-fgsm-probe/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-adversarial-robustness-fgsm-probe/SKILL.md
 license: MIT
 ---
 

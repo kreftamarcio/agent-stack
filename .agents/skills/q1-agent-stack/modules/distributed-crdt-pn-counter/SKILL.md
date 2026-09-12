@@ -3,7 +3,7 @@ name: distributed-crdt-pn-counter
 description: "Contador distribuído convergente positivo-negativo sem conflitos (CRDT PN-Counter) para contagens atômicas livres de coordenação central."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-crdt-pn-counter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-crdt-pn-counter/SKILL.md
 license: MIT
 ---
 

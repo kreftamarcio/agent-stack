@@ -3,7 +3,7 @@ name: distributed-consensus-paxos-synod
 description: "Fase de preparação e aceitação de propostas em consenso Paxos (Synod). Usar para concordância de valor único em redes assíncronas sujeitas a atrasos e quedas de mensagens. Não usar para sequenciamento contínuo de streams de alta vazão."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-consensus-paxos-synod/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-consensus-paxos-synod/SKILL.md
 license: MIT
 ---
 

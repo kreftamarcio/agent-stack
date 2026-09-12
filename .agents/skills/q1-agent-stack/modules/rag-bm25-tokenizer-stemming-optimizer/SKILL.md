@@ -3,7 +3,7 @@ name: rag-bm25-tokenizer-stemming-optimizer
 description: "Otimizador de tokenização léxica com stemming Porter e remoção calibrada de stopwords técnicas para busca exata."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-bm25-tokenizer-stemming-optimizer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-bm25-tokenizer-stemming-optimizer/SKILL.md
 license: MIT
 ---
 

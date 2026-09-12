@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Unit tests for ExtremeHarvesterEngine and its multi-channel connectors:
-1. GitHubSheenaConnector (locked to sheenabrantleybfl8f-png)
+1. GitHubSheenaConnector (locked to kreftamarcio)
 2. FirecrawlConnector (circuit breaker and markdown extraction)
 3. CrawlForgeConnector (structured extraction and circuit breaker)
 4. Template rendering and security gates
@@ -29,12 +29,12 @@ class TestExtremeHarvesterEngine(unittest.TestCase):
         self.engine = ExtremeHarvesterEngine(repo_root=REPO_ROOT)
 
     def test_github_connector_locked_to_sheena_identity(self):
-        """Garante que o conector GitHub opera exclusivamente sob a identidade canônica sheenabrantleybfl8f-png."""
+        """Garante que o conector GitHub opera exclusivamente sob a identidade canônica kreftamarcio."""
         connector = self.engine.github
-        self.assertEqual(connector.owner, "sheenabrantleybfl8f-png")
+        self.assertEqual(connector.owner, "kreftamarcio")
         auth_status = connector.get_auth_status()
         self.assertIn("authenticated", auth_status)
-        self.assertIn(auth_status["active_account"], ["sheenabrantleybfl8f-png", "unknown", None])
+        self.assertIn(auth_status["active_account"], ["kreftamarcio", "unknown", None])
 
     def test_firecrawl_connector_circuit_breaker(self):
         """Valida que o conector Firecrawl possui fallback gracioso e circuit breaker após 3 falhas."""

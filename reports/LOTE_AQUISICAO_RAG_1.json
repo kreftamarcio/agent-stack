@@ -16,7 +16,7 @@
   "itens": [
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hierarchical-late-chunking/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hierarchical-late-chunking/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -38,7 +38,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hyde-query-expansion/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hyde-query-expansion/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -60,7 +60,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -82,7 +82,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-graph-entity-relation-cypher/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-graph-entity-relation-cypher/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -104,7 +104,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-rag-reflection-tokens/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-rag-reflection-tokens/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -126,7 +126,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-corrective-crag-fallback/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-corrective-crag-fallback/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -148,7 +148,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hybrid-dense-sparse-rrf/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hybrid-dense-sparse-rrf/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -170,7 +170,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-sentence-window-retrieval/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-sentence-window-retrieval/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -192,7 +192,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranking/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranking/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -214,7 +214,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-multi-query-decomposition/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-multi-query-decomposition/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -236,7 +236,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-propositional-fact-chunking/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-propositional-fact-chunking/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -258,7 +258,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-raptor-tree-summarization/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-raptor-tree-summarization/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -280,7 +280,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-lost-in-the-middle-mitigation/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-lost-in-the-middle-mitigation/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -302,7 +302,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-temporal-decay-filter/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-temporal-decay-filter/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -324,7 +324,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-parent-document-expansion/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-parent-document-expansion/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -346,7 +346,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-router-intent/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-router-intent/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -368,7 +368,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-speculative-draft-verify/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-speculative-draft-verify/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -390,7 +390,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-multimodal-colpali-visual/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-multimodal-colpali-visual/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -412,7 +412,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-query-metadata-filter/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-query-metadata-filter/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -434,7 +434,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-stepback-abstract-prompting/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-stepback-abstract-prompting/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -456,7 +456,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-faithfulness-nli-eval/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-faithfulness-nli-eval/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -478,7 +478,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-mmr-diversity-reranking/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-mmr-diversity-reranking/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -500,7 +500,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-token-packing-budget-optimizer/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-token-packing-budget-optimizer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -522,7 +522,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hnsw-index-tuning-quantization/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hnsw-index-tuning-quantization/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -544,7 +544,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-conversational-memory-condensing/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-conversational-memory-condensing/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -566,7 +566,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-structured-table-fusion/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-structured-table-fusion/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -588,7 +588,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-document-staleness-invalidation/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-document-staleness-invalidation/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -610,7 +610,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-span-level-citation-attribution/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-span-level-citation-attribution/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -632,7 +632,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-chunk-deduplication/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-chunk-deduplication/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -654,7 +654,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-match/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-match/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -676,7 +676,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-federated-multi-store-retrieval/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-federated-multi-store-retrieval/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -698,7 +698,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-retrieval-pii-scrubber/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-retrieval-pii-scrubber/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -720,7 +720,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-cross-lingual-vector-search/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-cross-lingual-vector-search/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -742,7 +742,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-agentic-mcp-retriever/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-agentic-mcp-retriever/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -764,7 +764,7 @@
     },
     {
       "origem": "https://github.com/q1digital/q1-agent-stack",
-      "procedencia": "sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hard-negative-mining-calibration/SKILL.md",
+      "procedencia": "kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hard-negative-mining-calibration/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",

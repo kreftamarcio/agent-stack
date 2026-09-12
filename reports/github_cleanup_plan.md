@@ -1,7 +1,7 @@
-# 📋 Inventário e Plano de Limpeza dos Repositórios GitHub — `sheenabrantleybfl8f-png`
+# 📋 Inventário e Plano de Limpeza dos Repositórios GitHub — `kreftamarcio`
 
 **Auditoria Executada:** 2026-09-10  
-**Conta GitHub:** `sheenabrantleybfl8f-png`  
+**Conta GitHub:** `kreftamarcio`  
 **Total de Repositórios Mapeados:** 174 repositórios  
 **Token de Acesso:** PAT com escopo total (incluindo `delete_repo`)  
 **Política de Segurança:** Conforme a skill `accidental-data-loss-prevention`, nenhuma exclusão irreversível é executada sem autorização explícita e aprovação do escopo.
@@ -52,7 +52,7 @@ Estes repositórios contêm sistemas em produção, agentes mestres, sites ou s�
 10. `instaantigravity`: Automação Instagram para Google Antigravity.
 11. `botz`: Automação de bots.
 12. `q1ads`: Gestão de anúncios e campanhas.
-13. `sheenabrantleybfl8f-png.github.io`: GitHub Pages pessoal.
+13. `kreftamarcio.github.io`: GitHub Pages pessoal.
 14. `Projeto`: Repositório histórico pessoal.
 
 ---
@@ -96,6 +96,6 @@ Criados em lote em agosto/2026 como stubs modulares com `package.json` contendo 
 ## 3. Procedimento Operacional de Exclusão Segura
 
 O script automatizado [`scripts/github-cleanup-batch.mjs`](file:///home/marcio/.gemini/antigravity-ide/scratch/q1-agent-stack/scripts/github-cleanup-batch.mjs) está configurado com:
-1. **Trava de Segurança:** Requer a flag explícita `--execute` para realizar qualquer chamada de exclusão `DELETE /repos/sheenabrantleybfl8f-png/:repo`.
+1. **Trava de Segurança:** Requer a flag explícita `--execute` para realizar qualquer chamada de exclusão `DELETE /repos/kreftamarcio/:repo`.
 2. **Rate Limiting Defensivo:** Intervalo de 800ms entre requisições para evitar throttle da API do GitHub.
 3. **Lista Branca Automática:** Bloqueio incondicional contra exclusão dos 13 repositórios do Grupo 1 e dos 14 do Grupo 2.

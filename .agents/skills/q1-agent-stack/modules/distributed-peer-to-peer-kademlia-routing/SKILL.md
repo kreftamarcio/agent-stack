@@ -3,7 +3,7 @@ name: distributed-peer-to-peer-kademlia-routing
 description: "Roteamento e lookup em tabelas hash distribuídas (DHT) utilizando a métrica de distância XOR e k-buckets do protocolo Kademlia."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-peer-to-peer-kademlia-routing/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-peer-to-peer-kademlia-routing/SKILL.md
 license: MIT
 ---
 

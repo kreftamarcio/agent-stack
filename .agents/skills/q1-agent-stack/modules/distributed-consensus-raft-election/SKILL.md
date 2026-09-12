@@ -3,7 +3,7 @@ name: distributed-consensus-raft-election
 description: "Protocolo de eleição de líder e gerenciamento de termos no algoritmo de consenso Raft. Usar em clusters distribuídos para garantir que exatamente um líder seja eleito por termo. Não usar em topologias estáticas single-node."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-consensus-raft-election/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-consensus-raft-election/SKILL.md
 license: MIT
 ---
 

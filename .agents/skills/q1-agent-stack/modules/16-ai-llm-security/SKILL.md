@@ -3,7 +3,7 @@ name: 16-ai-llm-security
 description: "Módulo especializado de security do acervo canônico Q1 Agent Stack."
 domain: security
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # AI & LLM Security

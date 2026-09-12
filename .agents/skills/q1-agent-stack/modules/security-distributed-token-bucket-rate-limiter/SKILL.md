@@ -3,7 +3,7 @@ name: security-distributed-token-bucket-rate-limiter
 description: "Limitador de taxa distribuído atômico baseado em token bucket com penalização progressiva de IP para contenção de ataques DoS."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-distributed-token-bucket-rate-limiter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-distributed-token-bucket-rate-limiter/SKILL.md
 license: MIT
 ---
 

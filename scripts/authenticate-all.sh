@@ -30,7 +30,7 @@ readonly RESET='\033[0m'
 readonly PROJECT_ID="86161811"
 readonly GITLAB_CANONICAL_PATH="Q1digital/q1-agent-stack"
 readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
-readonly GITHUB_HTTPS_URL="https://github.com/sheenabrantleybfl8f-png/ski.git"
+readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
 readonly CLICKUP_TASK_ID="z9c630jzba"
 
 TOTAL_STEPS=7
@@ -166,9 +166,9 @@ if [ -f "scripts/github-pat/verify-access.mjs" ]; then
   GITHUB_PAT_TOKEN="${GITHUB_TOKEN:-$(gh auth token 2>/dev/null || true)}"
   if [ -n "$GITHUB_PAT_TOKEN" ]; then
     PAT_CHECK=$(GITHUB_TOKEN="$GITHUB_PAT_TOKEN" node scripts/github-pat/verify-access.mjs 2>&1 || true)
-    if echo "$PAT_CHECK" | grep -q '"repositorio": "sheenabrantleybfl8f-png/ski"'; then
+    if echo "$PAT_CHECK" | grep -q '"repositorio": "kreftamarcio/q1-agent-stack"'; then
       REMAINING=$(echo "$PAT_CHECK" | grep '"rate_limit_restante"' | cut -d'"' -f4)
-      log_pass "GitHub PAT REST API autenticada: acesso com push ativo no repositório sheenabrantleybfl8f-png/ski (Rate-Limit: ${REMAINING})."
+      log_pass "GitHub PAT REST API autenticada: acesso com push ativo no repositório kreftamarcio/q1-agent-stack (Rate-Limit: ${REMAINING})."
     else
       log_warn "GitHub PAT REST API retornou erro: ${PAT_CHECK}"
     fi

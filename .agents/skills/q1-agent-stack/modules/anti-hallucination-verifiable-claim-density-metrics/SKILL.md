@@ -3,7 +3,7 @@ name: anti-hallucination-verifiable-claim-density-metrics
 description: "Cálculo da densidade de claims auditáveis versus retórica e palavras vazias de preenchimento (Factual Density Score)."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-verifiable-claim-density-metrics/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-verifiable-claim-density-metrics/SKILL.md
 license: MIT
 ---
 

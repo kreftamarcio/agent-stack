@@ -3,7 +3,7 @@ name: mlops-lora-adapter-hot-swapping-router
 description: "Roteamento e troca a quente de adaptadores LoRA sobre um modelo base compartilhado em memória de GPU."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-lora-adapter-hot-swapping-router/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-lora-adapter-hot-swapping-router/SKILL.md
 license: MIT
 ---
 

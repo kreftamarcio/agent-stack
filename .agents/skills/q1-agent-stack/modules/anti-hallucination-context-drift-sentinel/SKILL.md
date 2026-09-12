@@ -3,7 +3,7 @@ name: anti-hallucination-context-drift-sentinel
 description: "Sentinela de prevenção de deriva de contexto em sessões de diálogo longas que protege premissas e acordos previamente firmados."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-context-drift-sentinel/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-context-drift-sentinel/SKILL.md
 license: MIT
 ---
 

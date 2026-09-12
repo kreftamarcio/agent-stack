@@ -3,7 +3,7 @@ name: integration-websocket-heartbeat-ping-pong-monitor
 description: "Monitoramento bidirecional de liveness com ping/pong para detecção de conexões fantasmas em WebSockets."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-websocket-heartbeat-ping-pong-monitor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-websocket-heartbeat-ping-pong-monitor/SKILL.md
 license: MIT
 ---
 

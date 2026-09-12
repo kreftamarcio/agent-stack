@@ -3,7 +3,7 @@ name: security-websocket-origin-ticket-authenticator
 description: "Handshake de WebSocket seguro com validação de cabeçalho Origin e autenticação baseada em ticket de uso único de curta duração."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-websocket-origin-ticket-authenticator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-websocket-origin-ticket-authenticator/SKILL.md
 license: MIT
 ---
 

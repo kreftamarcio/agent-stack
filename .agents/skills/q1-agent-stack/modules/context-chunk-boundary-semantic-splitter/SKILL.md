@@ -3,7 +3,7 @@ name: context-chunk-boundary-semantic-splitter
 description: "Divisor semântico de documentos que preserva integridade de sentenças, blocos de código e tabelas markdown."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-chunk-boundary-semantic-splitter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-chunk-boundary-semantic-splitter/SKILL.md
 license: MIT
 ---
 

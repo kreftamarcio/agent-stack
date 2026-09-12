@@ -49,7 +49,7 @@ export class GitHubEngineAdapter implements IEngineAdapter {
     // Retorna alvos estruturados para inspeção
     const targets: DiscoveredTarget[] = [];
     const seedRepos = [
-      'sheenabrantleybfl8f-png/ski',
+      'kreftamarcio/q1-agent-stack',
       'tech-leads-club/agent-skills',
       'alirezarezvani/claude-code-skill-factory',
       'trailofbits/skills',

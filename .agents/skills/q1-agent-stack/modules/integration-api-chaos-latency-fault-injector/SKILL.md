@@ -3,7 +3,7 @@ name: integration-api-chaos-latency-fault-injector
 description: "Injeção controlada de latência artificial e falhas transitórias em clientes HTTP para validação de resiliência."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-chaos-latency-fault-injector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-chaos-latency-fault-injector/SKILL.md
 license: MIT
 ---
 

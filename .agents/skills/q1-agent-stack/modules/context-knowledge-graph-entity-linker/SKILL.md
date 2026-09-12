@@ -3,7 +3,7 @@ name: context-knowledge-graph-entity-linker
 description: "Vinculação e resolução de entidades de contexto estruturado em grafo de conhecimento imutável com preservação de nós causais."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-knowledge-graph-entity-linker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-knowledge-graph-entity-linker/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: rag-few-shot-exemplar-selector-clustering
 description: "Seleção representativa de exemplos de treinamento e prompts poucos-tiros via clusterização k-means."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-few-shot-exemplar-selector-clustering/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-few-shot-exemplar-selector-clustering/SKILL.md
 license: MIT
 ---
 

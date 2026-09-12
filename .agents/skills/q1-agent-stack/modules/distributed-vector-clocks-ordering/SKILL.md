@@ -3,7 +3,7 @@ name: distributed-vector-clocks-ordering
 description: "Rastreamento de causalidade e detecção de atualizações concorrentes em nós distribuídos sem relógio físico sincronizado via relógios vetoriais."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-vector-clocks-ordering/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-vector-clocks-ordering/SKILL.md
 license: MIT
 ---
 

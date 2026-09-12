@@ -3,7 +3,7 @@ name: anti-hallucination-re-ranking-passage-relevance-gate
 description: "Portão de relevância e descarte de ruído antes da geração que elimina passagens fracamente correlacionadas no RAG."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-re-ranking-passage-relevance-gate/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-re-ranking-passage-relevance-gate/SKILL.md
 license: MIT
 ---
 

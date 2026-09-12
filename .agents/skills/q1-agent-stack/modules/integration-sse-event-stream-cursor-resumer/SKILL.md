@@ -3,7 +3,7 @@ name: integration-sse-event-stream-cursor-resumer
 description: "Consumo resiliente de fluxo Server-Sent Events com retomada exata pelo cursor Last-Event-ID sem perda ou duplicação."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-sse-event-stream-cursor-resumer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-sse-event-stream-cursor-resumer/SKILL.md
 license: MIT
 ---
 

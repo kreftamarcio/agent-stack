@@ -3,7 +3,7 @@ name: research-paper-writer
 description: "Módulo especializado de anti-hallucination do acervo canônico Q1 Agent Stack."
 domain: anti-hallucination
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # research-paper-writer

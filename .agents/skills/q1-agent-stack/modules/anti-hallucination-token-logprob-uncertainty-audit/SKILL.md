@@ -3,7 +3,7 @@ name: anti-hallucination-token-logprob-uncertainty-audit
 description: "Auditoria de confiança factual em nível de token analisando as log-probabilidades mínimas e desvios de perplexidade."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-token-logprob-uncertainty-audit/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-token-logprob-uncertainty-audit/SKILL.md
 license: MIT
 ---
 

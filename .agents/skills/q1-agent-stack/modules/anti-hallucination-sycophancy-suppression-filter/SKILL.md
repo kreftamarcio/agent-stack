@@ -3,7 +3,7 @@ name: anti-hallucination-sycophancy-suppression-filter
 description: "Supressão de viés de condescendência e bajulação quando o usuário introduz premissas falsas ou incorretas deliberadamente."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-sycophancy-suppression-filter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-sycophancy-suppression-filter/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: anti-hallucination-unreferenced-pronoun-resolver
 description: "Resolução rigorosa de correferência que detecta pronomes sem antecedente claro que induzem o modelo a atribuir atos à pessoa errada."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-unreferenced-pronoun-resolver/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-unreferenced-pronoun-resolver/SKILL.md
 license: MIT
 ---
 

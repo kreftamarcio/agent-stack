@@ -3,7 +3,7 @@ name: anti-hallucination-fail-closed-refusal-guard
 description: "Mecanismo fail-closed de recusa explícita e abstenção quando a evidência disponível é insuficiente ou ambígua."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-fail-closed-refusal-guard/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-fail-closed-refusal-guard/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: rag-cross-encoder-reranker-transformer
 description: "Re-ranqueamento em estágio tardio via cross-encoder transformer pontuando conjuntamente a consulta e o candidato."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranker-transformer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-encoder-reranker-transformer/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: rag-colbert-late-interaction
 description: "Recuperação densa multivetorial por interação tardia ColBERTv2 com operador MaxSim sobre tensores de tokens. Usar quando alta precisão semântica e alinhamento granular de tokens são mandatórios. Não usar para coleções vetoriais massivas com restrição estrita de RAM."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-colbert-late-interaction/SKILL.md
 license: MIT
 ---
 

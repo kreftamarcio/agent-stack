@@ -3,7 +3,7 @@ name: distributed-sharding-rebalance-migrator
 description: "Migração e rebalanceamento de partições e shards em bancos de dados distribuídos com leitura em sombra e escrita dupla sem downtime."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-sharding-rebalance-migrator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-sharding-rebalance-migrator/SKILL.md
 license: MIT
 ---
 

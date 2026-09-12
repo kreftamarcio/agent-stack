@@ -3,7 +3,7 @@ name: quality-load-test-profile-generator-k6
 description: "Geração automatizada de perfis de carga sintética com estágios de ramp-up, patamar (soak) e stress no k6."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-load-test-profile-generator-k6/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-load-test-profile-generator-k6/SKILL.md
 license: MIT
 ---
 

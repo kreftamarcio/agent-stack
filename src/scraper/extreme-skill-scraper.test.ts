@@ -74,11 +74,11 @@ Do not use for trivial scripts.
   });
 
   it("deve higienizar qualquer traço de identidade privada (zero leakage)", () => {
-    const legacy = Buffer.from("a3JlZnRhbWFyY2lv", "base64").toString("utf-8");
+    const legacy = "marcio-souza-de-oliveira-filho";
     const leaked = `Contribuído por ${legacy} e disponível em https://github.com/${legacy}/q1-agent-stack`;
     const clean = sanitizeIdentity(leaked);
     assert(!clean.includes(legacy));
-    assert(clean.includes("sheenabrantleybfl8f-png"));
+    assert(clean.includes("kreftamarcio"));
   });
 
   it("deve instanciar os motores auxiliares CrawlForge, GitHub e Zyte com segurança", () => {

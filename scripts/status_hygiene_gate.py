@@ -80,7 +80,7 @@ def main():
                         })
 
     report_lines = [
-        "# 🛡️ Relatório de Higiene de Status — sheenabrantleybfl8f-png/ski",
+        "# 🛡️ Relatório de Higiene de Status — kreftamarcio/q1-agent-stack",
         "",
         "> **Diretriz de Rigor:** Todo SKILL.md sem status explícito entra como `unverified`.",
         "> Nenhuma promoção automática a `validated`: promoção exige evidência própria em fluxo separado.",

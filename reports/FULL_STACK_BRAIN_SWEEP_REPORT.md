@@ -12,7 +12,7 @@
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | **ClickUp REST API v2** | `OK` | 200 | 879ms | Q1 Digital | Autenticação e acesso ao Workspace 100% operacionais. |
 | **ClickUp Local MCP Gateway** | `OK` | 200 | 4ms | clickup-api | Gateway local e camada MCP de IA ativos na porta 3847. |
-| **GitHub REST API** | `OK` | 200 | 299ms | sheenabrantleybfl8f-png | Autenticado com sucesso na conta GitHub. |
+| **GitHub REST API** | `OK` | 200 | 299ms | kreftamarcio | Autenticado com sucesso na conta GitHub. |
 | **Linear GraphQL API** | `OK` | 200 | 271ms | Caye Carbajal | Conectado ao workspace Linear corporativo. |
 | **OpenRouter AI API** | `OK` | 200 | 250ms | sk-or-v1-337...686 | Acesso aos modelos fundacionais de IA operacional via OpenRouter. |
 | **Tavily AI Search Engine** | `OK` | 200 | 437ms | - | Engine de busca semântica em tempo real operacional. |
@@ -72,7 +72,7 @@
 
 ## 5. Paridade Canônica & Blindagem Anti-Alucinação
 
-- **Fonte Única da Verdade:** `sheenabrantleybfl8f-png/ski (.agents/skills)`
+- **Fonte Única da Verdade:** `kreftamarcio/q1-agent-stack (.agents/skills)`
 - **Total de Skills Canônicas Validadas em Disco:** **9897**
 - **Skills Fantasmas ou Residuais no ClickUp:** **0**
 - **Desacoplamento do ClickUp Brain:** **SIM (100% Blindado)**

@@ -3,7 +3,7 @@ name: rag-graph-entity-relation-cypher
 description: "Extração de grafos de entidades e relações tipadas gerando consultas Cypher determinísticas sobre bancos em grafo (Neo4j, FalkorDB). Usar para conexões multi-hop e relacionamentos estruturados. Não usar para busca em texto livre desestruturado."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-graph-entity-relation-cypher/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-graph-entity-relation-cypher/SKILL.md
 license: MIT
 ---
 

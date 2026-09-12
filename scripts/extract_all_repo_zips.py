@@ -76,7 +76,7 @@ def main():
     print(f"[*] Encontrados {len(zip_files)} arquivos .zip na raiz do repositório.")
 
     manifest = {
-        "repository": "sheenabrantleybfl8f-png/ski",
+        "repository": "kreftamarcio/q1-agent-stack",
         "timestamp": "2026-09-09T20:05:00Z",
         "total_archives": len(zip_files),
         "archives": {}
@@ -124,7 +124,7 @@ def main():
     readme_path = OUTPUT_DIR / "README.md"
     with open(readme_path, "w", encoding="utf-8") as f:
         f.write("# Manifesto de Arquivos ZIP Extraídos\n\n")
-        f.write("Repositório: `sheenabrantleybfl8f-png/ski`\n\n")
+        f.write("Repositório: `kreftamarcio/q1-agent-stack`\n\n")
         f.write("| Arquivo ZIP | Tamanho | MD5 | Arquivos Extraídos | Diretório de Destino |\n")
         f.write("|---|---|---|---|---|\n")
         for name, item in manifest["archives"].items():

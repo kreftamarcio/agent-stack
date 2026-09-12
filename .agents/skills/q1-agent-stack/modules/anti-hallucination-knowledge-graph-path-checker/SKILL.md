@@ -3,7 +3,7 @@ name: anti-hallucination-knowledge-graph-path-checker
 description: "Validação de arestas e caminhos em grafos de conhecimento confirmando a veracidade de relações entidade-predicado-objeto."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-knowledge-graph-path-checker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-knowledge-graph-path-checker/SKILL.md
 license: MIT
 ---
 

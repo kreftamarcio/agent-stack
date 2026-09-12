@@ -3,7 +3,7 @@ name: context-scratchpad-state-isolation
 description: "Isolamento estrito de memória de trabalho (scratchpad) por subtarefa impedindo contaminação cruzada de hipóteses."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-scratchpad-state-isolation/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-scratchpad-state-isolation/SKILL.md
 license: MIT
 ---
 

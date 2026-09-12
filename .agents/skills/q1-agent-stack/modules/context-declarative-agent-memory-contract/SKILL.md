@@ -3,7 +3,7 @@ name: context-declarative-agent-memory-contract
 description: "Contrato declarativo de estado e variáveis de memória imutáveis entre invocações de subagentes."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-declarative-agent-memory-contract/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-declarative-agent-memory-contract/SKILL.md
 license: MIT
 ---
 

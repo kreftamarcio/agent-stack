@@ -3,7 +3,7 @@ name: integration-webhook-fanout-parallel-dispatcher
 description: "Despacho concorrente de notificações webhook para múltiplos assinantes com isolamento de falhas por endpoint."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-fanout-parallel-dispatcher/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-fanout-parallel-dispatcher/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: security-kms-envelope-encryption
 description: "Criptografia de envelope com chaves de dados efêmeras encapsuladas por chave mestra de KMS com auditoria imutável."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-kms-envelope-encryption/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-kms-envelope-encryption/SKILL.md
 license: MIT
 ---
 

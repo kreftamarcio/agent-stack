@@ -3,7 +3,7 @@ name: integration-api-gateway-request-correlation-injector
 description: "Injeção e propagação distribuída de cabeçalhos de rastreabilidade (X-Correlation-ID e padrão W3C traceparent)."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-gateway-request-correlation-injector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-gateway-request-correlation-injector/SKILL.md
 license: MIT
 ---
 

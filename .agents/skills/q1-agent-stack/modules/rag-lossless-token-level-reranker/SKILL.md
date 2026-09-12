@@ -3,7 +3,7 @@ name: rag-lossless-token-level-reranker
 description: "Re-ranqueamento exato em nível de tokens utilizando matriz de alinhamento com penalização de termos fora do vocabulário."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-lossless-token-level-reranker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-lossless-token-level-reranker/SKILL.md
 license: MIT
 ---
 

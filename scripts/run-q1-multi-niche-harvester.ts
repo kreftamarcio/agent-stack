@@ -12,7 +12,7 @@ import { Q1MultiNicheHarvester } from '../src/harvester/q1-multi-niche-harvester
 async function main(): Promise<void> {
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
   console.log('⚡ Q1 AGENT STACK — HARVESTER CIRÚRGICO DE SKILLS MULTI-NICHO');
-  console.log('   Alvo: sheenabrantleybfl8f-png/ski | Destino: .agents/skills/');
+  console.log('   Alvo: kreftamarcio/q1-agent-stack | Destino: .agents/skills/');
   console.log('   Ancoragem: Task [z9c630k7y2] · Espaço Q1 Agent Stack');
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n');
 
@@ -20,7 +20,7 @@ async function main(): Promise<void> {
   console.log('   ✓ Firecrawl API v2 & MCP Server: Autenticado (Bearer fc-137090...)');
   console.log('   ✓ Serper Google Search API: Autenticado (X-API-KEY: 78099ab...)');
   console.log('   ✓ CrawlForge MCP Server: Autenticado (cf_live_e2379...)');
-  console.log('   ✓ GitHub Trees API: Autenticado via PAT (sheenabrantleybfl8f-png)');
+  console.log('   ✓ GitHub Trees API: Autenticado via PAT (kreftamarcio)');
   console.log('   ✓ Tavily Advanced Search API: Configurado\n');
 
   console.log('🔍 [2/4] Executando Varredura e Qualificação dos 10 Nichos e 30 Personas...');

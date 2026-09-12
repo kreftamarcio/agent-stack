@@ -3,7 +3,7 @@ name: quality-mutation-testing-score-evaluator
 description: "Avaliação da eficácia da suíte de testes injetando mutantes sintéticos no código-fonte para medir taxa de extermínio."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-mutation-testing-score-evaluator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-mutation-testing-score-evaluator/SKILL.md
 license: MIT
 ---
 

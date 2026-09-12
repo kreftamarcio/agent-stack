@@ -3,7 +3,7 @@ name: quiz-generator
 description: "Módulo especializado de distributed do acervo canônico Q1 Agent Stack."
 domain: distributed
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # quiz-generator

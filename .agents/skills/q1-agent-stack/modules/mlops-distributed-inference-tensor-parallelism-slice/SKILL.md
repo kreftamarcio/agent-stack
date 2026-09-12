@@ -3,7 +3,7 @@ name: mlops-distributed-inference-tensor-parallelism-slice
 description: "Fatiamento de camadas de atenção e MLP em Tensor Parallelism distribuído entre múltiplas GPUs locais conectadas via NVLink."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-distributed-inference-tensor-parallelism-slice/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-distributed-inference-tensor-parallelism-slice/SKILL.md
 license: MIT
 ---
 
