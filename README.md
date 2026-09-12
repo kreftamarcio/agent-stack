@@ -101,7 +101,7 @@ Destaques do catálogo por domínio:
 | Grupo | Skills em Destaque |
 |---|---|
 | **Frontier Elite (Raciocínio Avançado)** | `cognitive-verifier-tree` (MCTS ToT), `adversarial-redteam-probe` (Zero-Trust), `recursive-subgoal-decomposer` (DAG Kahn), `dynamic-context-pruner-v2` (KV Cache), `deterministic-self-healing-loop` (AST Rollback), `cross-model-consensus-judge` (Opus/Fable/Astra Jury) |
-| **Anti-Alucinação & Grounding** | `anti-hallucination-adversarial-11` (validada), `anti-hallucination-source-driven` (validada), `anti-hallucination-structured-output` (validada), `anti-hallucination-doubt-driven`, `anti-hallucination-memory-anchor` |
+| **Anti-Alucinação & Grounding (7 Camadas COG)** | `anti-hallucination-source-driven` (L1), `anti-hallucination-memory-anchor` (L2), `anti-hallucination-clickup-brain` (L3), `anti-hallucination-structured-output` (L4), `anti-hallucination-adversarial-11` (L5), `anti-hallucination-doubt-driven` (L6), `anti-hallucination-deterministic-gate` (L7) |
 | **Segurança & Governança** | `preflight-de-seguranca` (validada), `agent-supply-chain-security` (validada), `formal-verification-state-guard` (validada), `prompt-injection-defense` (draft), `tool-use-guardrails` (draft) |
 | **Qualidade & Loop Engineering** | `code-review-estrito` (validada), `review-de-arquitetura` (validada), `loop-graph-architecture` (validada), `dag-orchestrator-loop-gating` (validada), `evals-de-prompt-e-rag` (validada) |
 | **Extração & Auditoria** | `extracao-e-auditoria` (validada — 5 gates estáticos e 17 módulos de diagnóstico) |
