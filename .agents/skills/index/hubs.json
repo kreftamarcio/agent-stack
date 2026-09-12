@@ -57,14 +57,14 @@
   },
   {
     "hub": "q1-agent-stack",
-    "totalModulos": 9954,
+    "totalModulos": 9994,
     "byStatus": {
       "draft": 2,
       "insufficient": 1,
       "structurally_verified": 789,
-      "validated": 9162
+      "validated": 9202
     },
-    "totalValidated": 9162,
+    "totalValidated": 9202,
     "domains": [
       "agents",
       "anti-hallucination",
