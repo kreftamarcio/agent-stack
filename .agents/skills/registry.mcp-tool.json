@@ -33,6 +33,7 @@
         "enum": [
           "draft",
           "insufficient",
+          "structurally_verified",
           "validated"
         ],
         "description": "Filter skills by validation status."
@@ -40,16 +41,16 @@
     },
     "additionalProperties": false
   },
-  "lastSync": "2026-09-12T18:10:41.254567Z",
-  "generatedAt": "2026-09-12T18:10:41.254567Z",
-  "headSha": "7765000492617b6f4591594a684a0f32a96b098f",
+  "lastSync": "2026-09-12T18:59:10.574705Z",
+  "generatedAt": "2026-09-12T18:59:10.574705Z",
+  "headSha": "5afd27b437832e23f31f0b0af923ec7b3d7bf214",
   "totals": {
-    "registered": 999999,
+    "registered": 9932,
     "byStatus": {
       "draft": 2,
       "insufficient": 1,
       "structurally_verified": 790,
-      "validated": 9104
+      "validated": 9139
     }
   }
 }
