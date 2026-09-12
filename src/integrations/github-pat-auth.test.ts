@@ -79,7 +79,7 @@ test('GitHub PAT Authentication Suite — Invariantes de Segurança & Contratos 
 
     assert.equal(res.status, 0, `verify-access falhou: ${res.stderr}`);
     const payload = JSON.parse(res.stdout);
-    const expectedRepo = process.env.TARGET_REPO || 'sheenabrantleybfl8f-png/ski';
+    const expectedRepo = process.env.TARGET_REPO || 'kreftamarcio/q1-agent-stack';
     assert.equal(payload.repositorio, expectedRepo);
     assert.equal(payload.privado, true);
     assert.equal(payload.default_branch, 'main');

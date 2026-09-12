@@ -1,7 +1,7 @@
 // Biblioteca comum da skill github-q1-agent-stack-pat.
-// TRAVA DE ALVO: esta skill opera EXCLUSIVAMENTE em sheenabrantleybfl8f-png/ski.
+// TRAVA DE ALVO: esta skill opera em kreftamarcio/q1-agent-stack (ou TARGET_REPO).
 // Zero dependências (Node >= 20, fetch nativo). Nunca imprime o token nem headers de requisição.
-const [targetOwner, targetRepo] = (process.env.TARGET_REPO || 'sheenabrantleybfl8f-png/ski').split('/');
+const [targetOwner, targetRepo] = (process.env.TARGET_REPO || 'kreftamarcio/q1-agent-stack').split('/');
 export const OWNER = targetOwner;
 export const REPO = targetRepo;
 export const FULL = `${OWNER}/${REPO}`;

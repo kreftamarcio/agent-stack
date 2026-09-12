@@ -257,7 +257,7 @@ class ExtremeHarvesterEngine:
             SkillId=sid,
             Description=spec["description"],
             Domain=spec["domain"],
-            SourceRepo=f"sheenabrantleybfl8f-png/ski@{spec.get('head_sha', 'HEAD')}:.agents/skills/q1-agent-stack/modules/{sid}/SKILL.md",
+            SourceRepo=f"kreftamarcio/q1-agent-stack@{spec.get('head_sha', 'HEAD')}:.agents/skills/q1-agent-stack/modules/{sid}/SKILL.md",
             LicenseSpdx=spec.get("license", "MIT"),
             Title=title,
             Overview=spec["overview"],
@@ -322,8 +322,8 @@ class ExtremeHarvesterEngine:
             # Validação via DeterministicValidator
             cand_info = {
                 "id": sid,
-                "origem": spec.get("origem", "https://github.com/sheenabrantleybfl8f-png/ski"),
-                "procedencia": f"sheenabrantleybfl8f-png/ski@{head_sha}:.agents/skills/q1-agent-stack/modules/{sid}/SKILL.md",
+                "origem": spec.get("origem", "https://github.com/kreftamarcio/q1-agent-stack"),
+                "procedencia": f"kreftamarcio/q1-agent-stack@{head_sha}:.agents/skills/q1-agent-stack/modules/{sid}/SKILL.md",
                 "licenca_spdx": spec.get("license", "MIT"),
             }
             
@@ -397,7 +397,7 @@ class ExtremeHarvesterEngine:
         
         notice_additions = []
         for sid, spec, eval_res in approved_items:
-            entry = f"- **{sid}**: Licença {spec.get('license', 'MIT')} sob procedência `sheenabrantleybfl8f-png/ski@{head_sha}`."
+            entry = f"- **{sid}**: Licença {spec.get('license', 'MIT')} sob procedência `kreftamarcio/q1-agent-stack@{head_sha}`."
             if entry not in notice_content:
                 notice_additions.append(entry)
                 
