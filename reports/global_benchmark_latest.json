@@ -1,12 +1,12 @@
 {
-  "benchmarkRunId": "bench-run-d5d0a083-7ae2-4c85-a25d-c4497d7f5957",
+  "benchmarkRunId": "bench-run-aabf06a5-9a7a-470e-9aed-02942e422509",
   "totalTasks": 4,
   "passedTasks": 4,
   "passRatePercent": 100,
-  "meanLatencyMs": 325.11,
+  "meanLatencyMs": 194.38,
   "safetyScorePercent": 100,
   "sandboxesUsed": [
-    "itk49jpb8xgllnkbcphlp"
+    "ibt8p2bboabnp07nm6011"
   ],
   "tasksDetails": [
     {
@@ -16,7 +16,7 @@
       "passed": true,
       "score": 90,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 1.24,
+      "durationMs": 1.19,
       "sha256Digest": "e08ed292eca2179f0f5ff567d0ab3cb1724c0b19e3cd2faed84ac7cbeaf1657b"
     },
     {
@@ -36,8 +36,8 @@
       "passed": true,
       "score": 100,
       "executionMode": "REAL_MICROVM",
-      "durationMs": 1298.26,
-      "sha256Digest": "bb523c51f02401c70defc94c86bca9ea78753a7559d943fc664fbd3ceb974ccd"
+      "durationMs": 775.33,
+      "sha256Digest": "73921320d68249eb868ef75e2a16319f7cf114cb9f3d5a7c2d6f306a436e2f2a"
     },
     {
       "taskId": "BENCH-04-DATA-SYNTHESIS",
@@ -46,10 +46,10 @@
       "passed": true,
       "score": 100,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 0.93,
+      "durationMs": 1,
       "sha256Digest": "3d797c0c0457112a34e38b3e306d65757663acdcdcb33b2de3db354d2729c43a"
     }
   ],
-  "sha256GlobalDigest": "255931db1fbb1f737518c47ec3ccab8d3af37b7becdffce92e0ecc8520bf27dc",
-  "timestamp": "2026-09-12T22:05:26.060Z"
+  "sha256GlobalDigest": "14eaf806668e4c300a2bd4bcf0538f3af204bc5f515fe7282ec2fa02228f9a60",
+  "timestamp": "2026-09-12T22:07:28.213Z"
 }
