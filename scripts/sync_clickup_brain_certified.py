@@ -91,7 +91,7 @@ page_markdown = f"""# 🧠 Q1 AGENT STACK — CLICKUP BRAIN CANONICAL KNOWLEDGE 
 > **Protocolo de Validação:** 20x Extreme Loop & DAG Verification (376.300 gates avaliados, 0 falhas)  
 > **Data de Homologação:** {now_iso}  
 > **ClickUp AI Skill URL:** [{SKILL_AI_URL}]({SKILL_AI_URL})  
-> **Repositório GitHub:** [kreftamarcio/q1-agent-stack](https://github.com/kreftamarcio/q1-agent-stack)  
+> **Repositório GitHub:** [sheenabrantleybfl8f-png/ski](https://github.com/sheenabrantleybfl8f-png/ski)  
 
 ---
 
@@ -181,7 +181,7 @@ Conclusão autônoma da bateria de 20 ciclos em Loop & Grafos (Extrema Precisão
 🔗 Acesso e Sincronização:
 - ClickUp AI Skill Link: {SKILL_AI_URL}
 - ClickUp Doc Mestre: Página {PAGE_ID} atualizada com o catálogo de {len(skills)} skills.
-- Repositório GitHub: https://github.com/kreftamarcio/q1-agent-stack.git (branch main)
+- Repositório GitHub: https://github.com/sheenabrantleybfl8f-png/ski.git (branch main)
 """
     payload = {
         "comment_text": comment_text,

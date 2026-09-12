@@ -153,7 +153,7 @@
     "description": "Multi-provider LLM routing with circuit breakers, cost-aware load balancing, streaming multiplexer, automatic fallback, and native OpenTelemetry observability. TypeScript."
   },
   {
-    "name": "kreftamarcio",
+    "name": "sheenabrantleybfl8f-png",
     "tier": "scaffold_library",
     "recommendation": "REVIEW_FOR_DELETION",
     "size_kb": 52,
@@ -171,7 +171,7 @@
     "description": "A TypeScript framework for orchestrating cooperative LLM agents with fault tolerance, circuit breakers, and observable state machines."
   },
   {
-    "name": "kreftamarcio.github.io",
+    "name": "sheenabrantleybfl8f-png.github.io",
     "tier": "CLIENT_OR_PERSONAL",
     "recommendation": "KEEP_OR_CONFIRM",
     "size_kb": 44,

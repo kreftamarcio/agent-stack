@@ -1,6 +1,6 @@
 # Loop Architecture: A Framework for Self-Correcting AI Systems
 
-**Author**: Marcio Krefta
+**Author**: Sheena Brantley
 **Date**: July 2026
 **Status**: Working Paper
 
@@ -230,5 +230,5 @@ The key contribution is treating self-correction as a **first-class architectura
 
 ---
 
-*Implementation available at: github.com/kreftamarcio/multi-agent-orchestrator*
-*Evaluation toolkit: github.com/kreftamarcio/prompt-forge*
+*Implementation available at: github.com/sheenabrantleybfl8f-png/multi-agent-orchestrator*
+*Evaluation toolkit: github.com/sheenabrantleybfl8f-png/prompt-forge*

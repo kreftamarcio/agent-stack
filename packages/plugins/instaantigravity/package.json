@@ -14,7 +14,7 @@
     "antigravity",
     "meta-graph-api"
   ],
-  "author": "Marcio Krefta",
+  "author": "Sheena Brantley",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.2.0",

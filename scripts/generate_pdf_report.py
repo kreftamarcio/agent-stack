@@ -55,7 +55,7 @@ class NumberedCanvas(canvas.Canvas):
         self.setLineWidth(0.5)
         self.line(40, 45, 555, 45)
         
-        self.drawString(40, 32, "Mantenedor: Marcio Krefta | Desenvolvedor de Software com IA")
+        self.drawString(40, 32, "Mantenedor: Sheena Brantley | Desenvolvedor de Software com IA")
         self.drawRightString(555, 32, f"Página {self._pageNumber} de {page_count}")
         self.restoreState()
 
@@ -186,11 +186,11 @@ def build_pdf():
             Paragraph(f"<b>Data da Auditoria:</b> {datetime.now().strftime('%d/%m/%Y %H:%M')}", body_style)
         ],
         [
-            Paragraph("<b>Autor & Mantenedor:</b> Marcio Krefta Fontella", body_style),
+            Paragraph("<b>Autor & Mantenedor:</b> Sheena Brantley Fontella", body_style),
             Paragraph("<b>Qualificação:</b> Desenvolvedor de Software com IA | Estudante de ADS", body_style)
         ],
         [
-            Paragraph("<b>Repositório GitHub:</b> github.com/kreftamarcio/q1-agent-stack", body_style),
+            Paragraph("<b>Repositório GitHub:</b> github.com/sheenabrantleybfl8f-png/ski", body_style),
             Paragraph("<b>Status CI/CD:</b> 100% Validado (0 Vulnerabilidades / 0 Erros)", body_style)
         ]
     ]
@@ -308,7 +308,7 @@ def build_pdf():
     # =========================================================================
     # SEÇÃO 4: AUDITORIA DE TRÁFEGO E TELEMETRIA DO GITHUB
     # =========================================================================
-    elements.append(Paragraph("4. Auditoria de Tráfego e Telemetria do GitHub (@kreftamarcio)", h1_style))
+    elements.append(Paragraph("4. Auditoria de Tráfego e Telemetria do GitHub (@sheenabrantleybfl8f-png)", h1_style))
     elements.append(Paragraph(
         "Métricas consolidadas diretamente via API de Telemetria do GitHub nos <b>últimos 14 dias</b> em 150 repositórios analisados:",
         body_style
@@ -338,9 +338,9 @@ def build_pdf():
     traffic_table_data = [
         [Paragraph("Repositório", table_header), Paragraph("Views", table_header), Paragraph("Visitantes Únicos", table_header), Paragraph("Clones Totais", table_header), Paragraph("Cloners Únicos", table_header), Paragraph("Origem do Tráfego", table_header)],
         [Paragraph("<code>q1-agent-stack</code>", table_cell_bold), Paragraph("35", table_cell), Paragraph("4", table_cell), Paragraph("162", table_cell), Paragraph("54", table_cell), Paragraph("github.com / Direto", table_cell)],
-        [Paragraph("<code>kreftamarcio.github.io</code>", table_cell_bold), Paragraph("11", table_cell), Paragraph("2", table_cell), Paragraph("25", table_cell), Paragraph("11", table_cell), Paragraph("Web / Navegação Direta", table_cell)],
+        [Paragraph("<code>sheenabrantleybfl8f-png.github.io</code>", table_cell_bold), Paragraph("11", table_cell), Paragraph("2", table_cell), Paragraph("25", table_cell), Paragraph("11", table_cell), Paragraph("Web / Navegação Direta", table_cell)],
         [Paragraph("<code>q1-clinic-booking</code>", table_cell_bold), Paragraph("10", table_cell), Paragraph("1", table_cell), Paragraph("42", table_cell), Paragraph("2", table_cell), Paragraph("github.com", table_cell)],
-        [Paragraph("<code>kreftamarcio (Profile)</code>", table_cell_bold), Paragraph("9", table_cell), Paragraph("3", table_cell), Paragraph("159", table_cell), Paragraph("48", table_cell), Paragraph("github.com", table_cell)],
+        [Paragraph("<code>sheenabrantleybfl8f-png (Profile)</code>", table_cell_bold), Paragraph("9", table_cell), Paragraph("3", table_cell), Paragraph("159", table_cell), Paragraph("48", table_cell), Paragraph("github.com", table_cell)],
         [Paragraph("<code>imob-global</code>", table_cell_bold), Paragraph("9", table_cell), Paragraph("2", table_cell), Paragraph("62", table_cell), Paragraph("48", table_cell), Paragraph("github.com", table_cell)],
         [Paragraph("<code>agent-memory</code>", table_cell_bold), Paragraph("5", table_cell), Paragraph("4", table_cell), Paragraph("126", table_cell), Paragraph("50", table_cell), Paragraph("github.com", table_cell)],
         [Paragraph("<code>vulnerability-scanner</code>", table_cell_bold), Paragraph("5", table_cell), Paragraph("4", table_cell), Paragraph("4", table_cell), Paragraph("2", table_cell), Paragraph("Direto / GitHub", table_cell)],

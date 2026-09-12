@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Escritas em kreftamarcio/q1-agent-stack — SEMPRE via branch nova + Pull Request.
+// Escritas em sheenabrantleybfl8f-png/ski — SEMPRE via branch nova + Pull Request.
 // Travas em código: recusa main/master e a default_branch; recusa [skip ci]; lê o SHA atual antes de gravar.
 //   node write.mjs branch <nome> [from]
 //   node write.mjs put <branch> <path> <arquivo-local> "<mensagem>" [--expect-sha <sha>]

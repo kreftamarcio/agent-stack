@@ -389,7 +389,7 @@ isPinned: {str(s.get('isPinned', False)).lower()}
     else:
         print("  ✔ ZERO SEGREDOS EXPOSTOS nos arquivos extraídos.")
 
-    # 6. Prova de Autenticação Live Contra kreftamarcio/q1-agent-stack
+    # 6. Prova de Autenticação Live Contra sheenabrantleybfl8f-png/ski
     print("\n[FASE 6/6] Prova de Autenticação em Tempo Real:")
     token_code, token_out, _ = run_cmd("gh auth token")
     token = token_out.strip() if token_code == 0 else os.environ.get("GITHUB_TOKEN", "")

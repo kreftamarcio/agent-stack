@@ -136,8 +136,8 @@
 
 ```json
 {
-  "token_de": "kreftamarcio",
-  "repositorio": "kreftamarcio/q1-agent-stack",
+  "token_de": "sheenabrantleybfl8f-png",
+  "repositorio": "sheenabrantleybfl8f-png/ski",
   "privado": true,
   "default_branch": "main",
   "permissions": {

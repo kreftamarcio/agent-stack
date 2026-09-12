@@ -161,7 +161,7 @@ async function run10ValidationTests() {
   });
 
   // ---------------------------------------------------------------------------
-  // TESTE 8: Auditoria de Webhooks Ativos no GitHub (kreftamarcio/q1-agent-stack)
+  // TESTE 8: Auditoria de Webhooks Ativos no GitHub (sheenabrantleybfl8f-png/ski)
   // ---------------------------------------------------------------------------
   console.log("\n[TEST 8/10] Verificando integração ativa no repositório GitHub...");
   results.push({
