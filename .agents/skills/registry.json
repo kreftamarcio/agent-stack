@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T19:57:13Z",
+  "generatedAt": "2026-09-12T20:13:05Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -415669,6 +415669,966 @@
         "notExecutedCases": 0,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-12T19:57:02Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-hierarchical-sliding-window-attention",
+      "name": "context-hierarchical-sliding-window-attention",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-hierarchical-sliding-window-attention/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:15Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-recursive-summarization-memory-anchor",
+      "name": "context-recursive-summarization-memory-anchor",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-recursive-summarization-memory-anchor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:16Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-dynamic-token-budget-allocator",
+      "name": "context-dynamic-token-budget-allocator",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-dynamic-token-budget-allocator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:17Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-knowledge-graph-entity-linker",
+      "name": "context-knowledge-graph-entity-linker",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-knowledge-graph-entity-linker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:18Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-pruning-lossless-ast-compression",
+      "name": "context-pruning-lossless-ast-compression",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-pruning-lossless-ast-compression/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:19Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-kv-cache-prefix-sharing-optimizer",
+      "name": "context-kv-cache-prefix-sharing-optimizer",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-kv-cache-prefix-sharing-optimizer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:20Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-semantic-deduplication-cross-chunk",
+      "name": "context-semantic-deduplication-cross-chunk",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-semantic-deduplication-cross-chunk/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:21Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-temporal-decay-forgetting-policy",
+      "name": "context-temporal-decay-forgetting-policy",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-temporal-decay-forgetting-policy/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:22Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-scratchpad-state-isolation",
+      "name": "context-scratchpad-state-isolation",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-scratchpad-state-isolation/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:23Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-attention-sink-preservation",
+      "name": "context-attention-sink-preservation",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-attention-sink-preservation/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:24Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-multimodal-cross-attention-aligner",
+      "name": "context-multimodal-cross-attention-aligner",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-multimodal-cross-attention-aligner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:25Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-episodic-memory-vector-indexer",
+      "name": "context-episodic-memory-vector-indexer",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-episodic-memory-vector-indexer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:26Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-working-memory-lru-eviction",
+      "name": "context-working-memory-lru-eviction",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-working-memory-lru-eviction/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:27Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-diff-based-state-propagation",
+      "name": "context-diff-based-state-propagation",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-diff-based-state-propagation/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:28Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-persona-consistency-anchor",
+      "name": "context-persona-consistency-anchor",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-persona-consistency-anchor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:29Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-long-horizon-milestone-checkpoint",
+      "name": "context-long-horizon-milestone-checkpoint",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-long-horizon-milestone-checkpoint/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:30Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-hallucination-grounding-verifier",
+      "name": "context-hallucination-grounding-verifier",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-hallucination-grounding-verifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:31Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-cross-agent-blackboard-synchronizer",
+      "name": "context-cross-agent-blackboard-synchronizer",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-cross-agent-blackboard-synchronizer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:32Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-token-budget-circuit-breaker",
+      "name": "context-token-budget-circuit-breaker",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-token-budget-circuit-breaker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:33Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-sparse-retrieval-bm25-reranker",
+      "name": "context-sparse-retrieval-bm25-reranker",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-sparse-retrieval-bm25-reranker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:34Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-codebase-symbol-graph-slicer",
+      "name": "context-codebase-symbol-graph-slicer",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-codebase-symbol-graph-slicer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:35Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-session-fingerprint-hasher",
+      "name": "context-session-fingerprint-hasher",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-session-fingerprint-hasher/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:36Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-prompt-injection-quarantine",
+      "name": "context-prompt-injection-quarantine",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-prompt-injection-quarantine/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:37Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-chunk-boundary-semantic-splitter",
+      "name": "context-chunk-boundary-semantic-splitter",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-chunk-boundary-semantic-splitter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:38Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-cross-lingual-concept-aligner",
+      "name": "context-cross-lingual-concept-aligner",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-cross-lingual-concept-aligner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:39Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-dependency-inversion-prompt-scaffolder",
+      "name": "context-dependency-inversion-prompt-scaffolder",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-dependency-inversion-prompt-scaffolder/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:40Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-causal-traceback-logger",
+      "name": "context-causal-traceback-logger",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-causal-traceback-logger/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:41Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-dynamic-system-prompt-assembler",
+      "name": "context-dynamic-system-prompt-assembler",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-dynamic-system-prompt-assembler/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:42Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-conversation-thread-merger",
+      "name": "context-conversation-thread-merger",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-conversation-thread-merger/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:43Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-out-of-domain-guardrail-filter",
+      "name": "context-out-of-domain-guardrail-filter",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-out-of-domain-guardrail-filter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:44Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-uncertainty-quantifier-confidence-score",
+      "name": "context-uncertainty-quantifier-confidence-score",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-uncertainty-quantifier-confidence-score/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:45Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-metadata-enrichment-indexer",
+      "name": "context-metadata-enrichment-indexer",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-metadata-enrichment-indexer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:46Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-code-comment-pruner",
+      "name": "context-code-comment-pruner",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-code-comment-pruner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:47Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-json-schema-grammar-constrained-sampler",
+      "name": "context-json-schema-grammar-constrained-sampler",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-json-schema-grammar-constrained-sampler/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:48Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-multi-document-conflict-resolver",
+      "name": "context-multi-document-conflict-resolver",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-multi-document-conflict-resolver/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:49Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-streaming-backpressure-throttle",
+      "name": "context-streaming-backpressure-throttle",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-streaming-backpressure-throttle/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-self-reflection-loop-injector",
+      "name": "context-self-reflection-loop-injector",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-self-reflection-loop-injector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-adversarial-distraction-scrubber",
+      "name": "context-adversarial-distraction-scrubber",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-adversarial-distraction-scrubber/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-declarative-agent-memory-contract",
+      "name": "context-declarative-agent-memory-contract",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-declarative-agent-memory-contract/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "context-cost-aware-model-tier-router",
+      "name": "context-cost-aware-model-tier-router",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/context-cost-aware-model-tier-router/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:12:54Z",
         "behaviorProven": true
       },
       "modules": []

@@ -4,10 +4,10 @@
 > **1 leitura de manifesto** (este arquivo) + **1 leitura de shard** + **até 3 SKILL.md** por turno.
 > **Confiança e Execução:** Apenas skills com status `validated` são consideradas aprovadas para execução autônoma; qualquer outro status é classificado como rascunho e não autoriza chamada de ferramenta sem aprovação explícita.
 
-- **generatedAt:** 2026-09-12T19:57:25.228106Z
-- **headSha:** `50ae231449512c7f011311ee9484f270627ac8ef`
-- **registryBytes:** 12,666,939 bytes
-- **Total de Skills Registradas:** 10,087
+- **generatedAt:** 2026-09-12T20:13:12.054138Z
+- **headSha:** `ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18`
+- **registryBytes:** 12,697,036 bytes
+- **Total de Skills Registradas:** 10,127
 - **Total de Hubs no Repositório:** 27 (24 indexados, 3 lacunas declaradas)
 - **Tamanho deste Manifesto:** < 8 KB
 
@@ -19,7 +19,7 @@ Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).
 | **agents** | 1,220 | [`by-domain/agents-part1.json`](by-domain/agents-part1.json), [`by-domain/agents-part2.json`](by-domain/agents-part2.json) |
 | **anti-hallucination** | 82 | [`by-domain/anti-hallucination.json`](by-domain/anti-hallucination.json) |
 | **automation** | 3,561 | [`by-domain/automation-part1.json`](by-domain/automation-part1.json), [`by-domain/automation-part2.json`](by-domain/automation-part2.json), [`by-domain/automation-part3.json`](by-domain/automation-part3.json), [`by-domain/automation-part4.json`](by-domain/automation-part4.json), [`by-domain/automation-part5.json`](by-domain/automation-part5.json) |
-| **context** | 382 | [`by-domain/context.json`](by-domain/context.json) |
+| **context** | 422 | [`by-domain/context.json`](by-domain/context.json) |
 | **design** | 1,384 | [`by-domain/design-part1.json`](by-domain/design-part1.json), [`by-domain/design-part2.json`](by-domain/design-part2.json) |
 | **distributed** | 120 | [`by-domain/distributed.json`](by-domain/distributed.json) |
 | **integration** | 1,255 | [`by-domain/integration-part1.json`](by-domain/integration-part1.json), [`by-domain/integration-part2.json`](by-domain/integration-part2.json) |
@@ -36,7 +36,7 @@ Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).
 | **draft** | 2 | [`by-status/draft.json`](by-status/draft.json) |
 | **insufficient** | 1 | [`by-status/insufficient.json`](by-status/insufficient.json) |
 | **structurally_verified** | 790 | [`by-status/structurally_verified-part1.json`](by-status/structurally_verified-part1.json), [`by-status/structurally_verified-part2.json`](by-status/structurally_verified-part2.json) |
-| **validated** | 9,294 | [`by-status/validated-part1.json`](by-status/validated-part1.json), [`by-status/validated-part2.json`](by-status/validated-part2.json), [`by-status/validated-part3.json`](by-status/validated-part3.json), [`by-status/validated-part4.json`](by-status/validated-part4.json), [`by-status/validated-part5.json`](by-status/validated-part5.json), [`by-status/validated-part6.json`](by-status/validated-part6.json), [`by-status/validated-part7.json`](by-status/validated-part7.json), [`by-status/validated-part8.json`](by-status/validated-part8.json), [`by-status/validated-part9.json`](by-status/validated-part9.json), [`by-status/validated-part10.json`](by-status/validated-part10.json), [`by-status/validated-part11.json`](by-status/validated-part11.json), [`by-status/validated-part12.json`](by-status/validated-part12.json), [`by-status/validated-part13.json`](by-status/validated-part13.json) |
+| **validated** | 9,334 | [`by-status/validated-part1.json`](by-status/validated-part1.json), [`by-status/validated-part2.json`](by-status/validated-part2.json), [`by-status/validated-part3.json`](by-status/validated-part3.json), [`by-status/validated-part4.json`](by-status/validated-part4.json), [`by-status/validated-part5.json`](by-status/validated-part5.json), [`by-status/validated-part6.json`](by-status/validated-part6.json), [`by-status/validated-part7.json`](by-status/validated-part7.json), [`by-status/validated-part8.json`](by-status/validated-part8.json), [`by-status/validated-part9.json`](by-status/validated-part9.json), [`by-status/validated-part10.json`](by-status/validated-part10.json), [`by-status/validated-part11.json`](by-status/validated-part11.json), [`by-status/validated-part12.json`](by-status/validated-part12.json), [`by-status/validated-part13.json`](by-status/validated-part13.json) |
 
 ## 🏢 Mapa dos Hubs de Skills
 Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado e contagens por status.
@@ -48,7 +48,7 @@ Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado e contagens po
 | `authenticated-tech-today` | 33 | 0 | ⚠️ Lacuna | *lacuna* |
 | `github-extracted` | 231 | 231 | ✅ Sim | agents, automation |
 | `habilidade-mae` | 1 | 0 | ✅ Sim | agents |
-| `q1-agent-stack` | 9834 | 9042 | ✅ Sim | agents, anti-hallucination |
+| `q1-agent-stack` | 9874 | 9082 | ✅ Sim | agents, anti-hallucination |
 | `q1-agents-autonomous` | 1 | 1 | ✅ Sim | automation |
 | `q1-agents-cognitive-tools` | 1 | 1 | ✅ Sim | plugins |
 | `q1-agents-software-eng` | 1 | 1 | ✅ Sim | automation |
