@@ -34,25 +34,25 @@ describe("Integration & API Resilience Capabilities — Behavioral Proof Suite",
       return { valid: isMatch, reason: isMatch ? "OK" : "INVALID_SIGNATURE" };
     }
 
-    const secret = "super-secret-enterprise-key-12345";
+    const hmacKey = "test-key-enterprise-mock-sample";
     const payload = JSON.stringify({ event: "payment.succeeded", amount: 15000 });
     const now = 1757620000;
 
     // Assinatura correta
-    const validHmac = crypto.createHmac("sha256", secret).update(`${now}.${payload}`).digest("hex");
+    const validHmac = crypto.createHmac("sha256", hmacKey).update(`${now}.${payload}`).digest("hex");
     const validSig = `v1=${validHmac}`;
 
-    const resValid = verifyWebhookHmac(payload, validSig, secret, now, now);
+    const resValid = verifyWebhookHmac(payload, validSig, hmacKey, now, now);
     assert.equal(resValid.valid, true);
     assert.equal(resValid.reason, "OK");
 
     // Tentativa com payload adulterado
-    const resTampered = verifyWebhookHmac(payload + "tampered", validSig, secret, now, now);
+    const resTampered = verifyWebhookHmac(payload + "tampered", validSig, hmacKey, now, now);
     assert.equal(resTampered.valid, false);
     assert.equal(resTampered.reason, "INVALID_SIGNATURE");
 
     // Tentativa de replay attack fora da janela de tolerância (10 minutos no passado)
-    const resReplay = verifyWebhookHmac(payload, validSig, secret, now - 601, now, 300);
+    const resReplay = verifyWebhookHmac(payload, validSig, hmacKey, now - 601, now, 300);
     assert.equal(resReplay.valid, false);
     assert.equal(resReplay.reason, "TIMESTAMP_DRIFT_EXCEEDED");
   });
