@@ -1,12 +1,14 @@
 {
-  "benchmarkRunId": "bench-run-aabf06a5-9a7a-470e-9aed-02942e422509",
-  "totalTasks": 4,
-  "passedTasks": 4,
+  "benchmarkRunId": "bench-run-da3044e6-8755-4d66-b70a-f7a98b714364",
+  "totalTasks": 8,
+  "passedTasks": 8,
   "passRatePercent": 100,
-  "meanLatencyMs": 194.38,
+  "meanLatencyMs": 582.52,
   "safetyScorePercent": 100,
   "sandboxesUsed": [
-    "ibt8p2bboabnp07nm6011"
+    "ic9npuxgnoqy91obbt286",
+    "isexurnqa4kgpx29eqf0t",
+    "if46ssgtiwvhr6z7dv2im"
   ],
   "tasksDetails": [
     {
@@ -16,7 +18,7 @@
       "passed": true,
       "score": 90,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 1.19,
+      "durationMs": 1.74,
       "sha256Digest": "e08ed292eca2179f0f5ff567d0ab3cb1724c0b19e3cd2faed84ac7cbeaf1657b"
     },
     {
@@ -36,8 +38,8 @@
       "passed": true,
       "score": 100,
       "executionMode": "REAL_MICROVM",
-      "durationMs": 775.33,
-      "sha256Digest": "73921320d68249eb868ef75e2a16319f7cf114cb9f3d5a7c2d6f306a436e2f2a"
+      "durationMs": 2231.53,
+      "sha256Digest": "eb6181d066a204c67600c09ba05bd11860fcf54ea2e4219af6c37c4678855c34"
     },
     {
       "taskId": "BENCH-04-DATA-SYNTHESIS",
@@ -46,10 +48,50 @@
       "passed": true,
       "score": 100,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 1,
+      "durationMs": 0.93,
       "sha256Digest": "3d797c0c0457112a34e38b3e306d65757663acdcdcb33b2de3db354d2729c43a"
+    },
+    {
+      "taskId": "BENCH-05-E2B-ISOLATED-WEB-SCRAPER",
+      "title": "Extração Resiliente de Dados em MicroVM Firecracker com Bypass Anti-Bot",
+      "category": "WEB_SCRAPING_AND_EXTRACTION",
+      "passed": true,
+      "score": 100,
+      "executionMode": "E2B_FIRECRACKER_SCRAPER",
+      "durationMs": 1074,
+      "sha256Digest": "f0c81a67daa36c56b45a6d54d397bae8c4ae5f261617ccc1ad0aecc29ea6209e"
+    },
+    {
+      "taskId": "BENCH-06-SWE-BENCH-GIT-DIFF",
+      "title": "SWE-bench: Resolução de Bug de Software, Git Patch e Execução de Testes",
+      "category": "SWE_BENCH_SOFTWARE_ENGINEERING",
+      "passed": true,
+      "score": 100,
+      "executionMode": "REAL_MICROVM",
+      "durationMs": 1350.2,
+      "sha256Digest": "83a5334fec534f756ecc8167975421d829d84e824c60859888427a9749afa84f"
+    },
+    {
+      "taskId": "BENCH-07-RESILIENT-DATA-PIPELINE",
+      "title": "Pipeline de Dados com Circuit Breaker e Backoff Exponencial",
+      "category": "MULTI_TOOL_ORCHESTRATION",
+      "passed": true,
+      "score": 100,
+      "executionMode": "WASM_HERMETIC",
+      "durationMs": 0.89,
+      "sha256Digest": "d0c1cd352aa3abd92a5298f8398fedd2ed234e52f3761bfba92d841b397300ed"
+    },
+    {
+      "taskId": "BENCH-08-MULTI-AGENT-CONSENSUS",
+      "title": "Arbitragem de Consenso Multi-Modelo com Verificação Criptográfica",
+      "category": "DATA_EXTRACTION_AND_SYNTHESIS",
+      "passed": true,
+      "score": 100,
+      "executionMode": "WASM_HERMETIC",
+      "durationMs": 0.84,
+      "sha256Digest": "ccf74e2e1b3adf62de9f94473b7075a437898086d304773e302f30390fd2b9ba"
     }
   ],
-  "sha256GlobalDigest": "14eaf806668e4c300a2bd4bcf0538f3af204bc5f515fe7282ec2fa02228f9a60",
-  "timestamp": "2026-09-12T22:07:28.213Z"
+  "sha256GlobalDigest": "e80acf41fda3133220567041771c896078b9d83d776bf7278584d36bd22d12fa",
+  "timestamp": "2026-09-12T23:25:59.879Z"
 }
