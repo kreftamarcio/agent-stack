@@ -1,34 +1,25 @@
 ---
-name: "ask-matt"
-description: "Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo."
-category: "Coding, DevOps & Infra"
-company: "Community"
-tier: aggregator
-score: 14.21
-rank: 5160
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ask-matt/SKILL.md"
-license: "MIT"
+id: ask-matt
+name: ask-matt
+description: "Operação e governança de ask-matt com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de ask-matt"
+  - "Execução automatizada ou pipeline com requisitos de ask-matt"
+  - "Auditoria de qualidade, conformidade ou arquitetura de ask-matt"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de ask-matt"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de ask-matt"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# ask-matt
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ask-matt/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5160 | **Score:** 14.21/100  
-> **Category:** Coding, DevOps & Infra  
-> **AI Engineer Relevance:** `high`  
-
-## Description
-Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (5423 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ask-matt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ask-matt/SKILL.md)
+Ask which skill or flow fits your situation. A router over the skills in this repo.

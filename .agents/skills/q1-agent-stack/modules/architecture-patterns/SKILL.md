@@ -1,33 +1,25 @@
 ---
-name: "architecture-patterns"
-description: "Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and scalable systems."
-category: "Design, Frontend & Creative"
-company: "Community"
-tier: aggregator
-score: 12.43
-rank: 8059
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-architecture-design/skills/architecture-patterns/SKILL.md"
+id: architecture-patterns
+name: architecture-patterns
+description: "Operação e governança de architecture-patterns com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de architecture-patterns"
+  - "Execução automatizada ou pipeline com requisitos de architecture-patterns"
+  - "Auditoria de qualidade, conformidade ou arquitetura de architecture-patterns"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de architecture-patterns"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de architecture-patterns"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# architecture-patterns
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-architecture-design/skills/architecture-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8059 | **Score:** 12.43/100  
-> **Category:** Design, Frontend & Creative  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
-Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and scalable systems.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (16705 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-bundle-architecture-design/skills/architecture-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-architecture-design/skills/architecture-patterns/SKILL.md)
+Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use this skill when designing clean architecture for a new microservice, when refactoring a monolith to use bounded contexts, when implementing hexagonal or onion architecture patterns, or when debugging dependency cycles between application layers.

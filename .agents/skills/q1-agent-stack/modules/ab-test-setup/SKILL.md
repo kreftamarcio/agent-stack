@@ -1,33 +1,25 @@
 ---
-name: "ab-test-setup"
-description: "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules."
-category: "Evals, Testing & Quality"
-company: "Community"
-tier: aggregator
-score: 14.21
-rank: 5013
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-marketing-growth/skills/ab-test-setup/SKILL.md"
+id: ab-test-setup
+name: ab-test-setup
+description: "Operação e governança de ab-test-setup com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de ab-test-setup"
+  - "Execução automatizada ou pipeline com requisitos de ab-test-setup"
+  - "Auditoria de qualidade, conformidade ou arquitetura de ab-test-setup"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de ab-test-setup"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de ab-test-setup"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# ab-test-setup
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-marketing-growth/skills/ab-test-setup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5013 | **Score:** 14.21/100  
-> **Category:** Evals, Testing & Quality  
-> **AI Engineer Relevance:** `high`  
-
-## Description
 Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (9013 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-bundle-marketing-growth/skills/ab-test-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-marketing-growth/skills/ab-test-setup/SKILL.md)

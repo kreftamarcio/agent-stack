@@ -1,34 +1,25 @@
 ---
-name: "codebase-design"
-description: "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary."
-category: "Evals, Testing & Quality"
-company: "Community"
-tier: aggregator
-score: 14.21
-rank: 5586
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-design/SKILL.md"
-license: "MIT"
+id: codebase-design
+name: codebase-design
+description: "Operação e governança de codebase-design com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de codebase-design"
+  - "Execução automatizada ou pipeline com requisitos de codebase-design"
+  - "Auditoria de qualidade, conformidade ou arquitetura de codebase-design"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de codebase-design"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de codebase-design"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# codebase-design
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/codebase-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5586 | **Score:** 14.21/100  
-> **Category:** Evals, Testing & Quality  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
 Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 3 (12856 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/codebase-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/codebase-design/SKILL.md)

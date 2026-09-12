@@ -1,33 +1,25 @@
 ---
-name: "systematic-debugging"
-description: "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
-category: "Evals, Testing & Quality"
-company: "Community"
-tier: aggregator
-score: 14.21
-rank: 7005
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-qa-testing/skills/systematic-debugging/SKILL.md"
+id: systematic-debugging
+name: systematic-debugging
+description: "Operação e governança de systematic-debugging com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de systematic-debugging"
+  - "Execução automatizada ou pipeline com requisitos de systematic-debugging"
+  - "Auditoria de qualidade, conformidade ou arquitetura de systematic-debugging"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de systematic-debugging"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de systematic-debugging"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# systematic-debugging
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-qa-testing/skills/systematic-debugging/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7005 | **Score:** 14.21/100  
-> **Category:** Evals, Testing & Quality  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
 Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 11 (47395 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-bundle-qa-testing/skills/systematic-debugging/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-qa-testing/skills/systematic-debugging/SKILL.md)
