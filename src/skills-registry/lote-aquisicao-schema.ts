@@ -39,7 +39,7 @@ export const ItemAquisicaoSchema = z
 
 export const LoteAquisicao = z
   .object({
-    geradoEm: z.string().datetime(),
+    geradoEm: z.string().datetime({ offset: true }),
     headSha: GitShaSchema,
     baseline: z
       .object({
