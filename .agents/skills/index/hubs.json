@@ -1,0 +1,71 @@
+[
+  {
+    "hub": "authenticated-tech-48h",
+    "totalModulos": 15,
+    "totalValidated": 0,
+    "domains": [
+      "agents",
+      "anti-hallucination",
+      "automation",
+      "design",
+      "integration"
+    ]
+  },
+  {
+    "hub": "authenticated-tech-today",
+    "totalModulos": 21,
+    "totalValidated": 0,
+    "domains": [
+      "agents",
+      "automation",
+      "context",
+      "design",
+      "integration",
+      "quality",
+      "security"
+    ]
+  },
+  {
+    "hub": "github-extracted",
+    "totalModulos": 231,
+    "totalValidated": 0,
+    "domains": [
+      "agents",
+      "automation",
+      "context",
+      "design",
+      "integration",
+      "mlops",
+      "quality",
+      "rag",
+      "security"
+    ]
+  },
+  {
+    "hub": "q1-agent-stack",
+    "totalModulos": 8937,
+    "totalValidated": 31,
+    "domains": [
+      "agents",
+      "anti-hallucination",
+      "automation",
+      "context",
+      "design",
+      "distributed",
+      "integration",
+      "mlops",
+      "plugins",
+      "quality",
+      "rag",
+      "security"
+    ]
+  },
+  {
+    "hub": "q1-whatsapp-os",
+    "totalModulos": 1,
+    "totalValidated": 0,
+    "domains": [
+      "integration"
+    ]
+  }
+]
