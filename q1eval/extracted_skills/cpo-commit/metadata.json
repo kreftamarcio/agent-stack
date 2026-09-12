@@ -1,9 +1,0 @@
-{
-  "name": "cpo-commit",
-  "slug": "cpo-commit",
-  "origin": "q1eval_sources",
-  "source_file": "cpo-commit.md",
-  "description": "Create a git commit",
-  "size_bytes": 624,
-  "tier": "eval"
-}

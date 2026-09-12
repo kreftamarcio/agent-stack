@@ -1,9 +1,0 @@
-{
-  "name": "cpo-feature-dev",
-  "slug": "cpo-feature-dev",
-  "origin": "q1eval_sources",
-  "source_file": "cpo-feature-dev.md",
-  "description": "Guided feature development with codebase understanding and architecture focus",
-  "size_bytes": 5097,
-  "tier": "eval"
-}
