@@ -271,7 +271,7 @@ class ExtremeHarvesterEngine:
         )
         return normalize_text(rendered) + "\n"
 
-    def acquire_batch(self, domain: str, specs: List[Dict[str, Any]], head_sha: str) -> Dict[str, Any]:
+    def acquire_batch(self, domain: str, specs: List[Dict[str, Any]], head_sha: str, baseline_validated: int = 101) -> Dict[str, Any]:
         """Processa um lote de aquisição aplicando os 4 gates e emitindo relatório estrito."""
         generated_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
         target_hub = self.skills_dir / "q1-agent-stack" / "modules"
@@ -302,7 +302,6 @@ class ExtremeHarvesterEngine:
         # Leitura do baseline auditado
         reg_path = self.skills_dir / "registry.json"
         reg_data = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"skills": []}
-        baseline_validated = 66  # Base auditada comprovada
 
         for spec in specs:
             sid = spec["id"]
