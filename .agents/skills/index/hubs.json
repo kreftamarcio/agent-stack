@@ -1,33 +1,19 @@
 [
   {
-    "hub": "authenticated-tech-24",
-    "totalModulos": 29,
-    "totalValidated": 0,
-    "domains": [
-      "agents",
-      "automation",
-      "design",
-      "quality"
-    ]
-  },
-  {
     "hub": "authenticated-tech-48h",
-    "totalModulos": 48,
+    "totalModulos": 15,
     "totalValidated": 0,
     "domains": [
       "agents",
       "anti-hallucination",
       "automation",
       "design",
-      "distributed",
-      "integration",
-      "quality",
-      "rag"
+      "integration"
     ]
   },
   {
     "hub": "authenticated-tech-today",
-    "totalModulos": 33,
+    "totalModulos": 21,
     "totalValidated": 0,
     "domains": [
       "agents",
@@ -57,7 +43,7 @@
   },
   {
     "hub": "q1-agent-stack",
-    "totalModulos": 8944,
+    "totalModulos": 8937,
     "totalValidated": 31,
     "domains": [
       "agents",
@@ -75,171 +61,11 @@
     ]
   },
   {
-    "hub": "q1-agents-autonomous",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "agents"
-    ]
-  },
-  {
-    "hub": "q1-agents-cognitive-tools",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "agents"
-    ]
-  },
-  {
-    "hub": "q1-agents-software-eng",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "agents"
-    ]
-  },
-  {
-    "hub": "q1-automation-devops-infra",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "q1-automation-scraping-etl",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "integration"
-    ]
-  },
-  {
-    "hub": "q1-automation-workflows",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "q1-automation-workflows-1",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "q1-automation-workflows-2",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "q1-context-integrations-mesh",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "integration"
-    ]
-  },
-  {
-    "hub": "q1-data-context-integration",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "integration"
-    ]
-  },
-  {
-    "hub": "q1-data-mlops-engineering",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "mlops"
-    ]
-  },
-  {
-    "hub": "q1-design-creative-motion",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "design"
-    ]
-  },
-  {
-    "hub": "q1-design-frontend-ui",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "design"
-    ]
-  },
-  {
-    "hub": "q1-quality-testing-ci",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "quality"
-    ]
-  },
-  {
-    "hub": "q1-security-governance",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "security"
-    ]
-  },
-  {
     "hub": "q1-whatsapp-os",
     "totalModulos": 1,
     "totalValidated": 0,
     "domains": [
       "integration"
-    ]
-  },
-  {
-    "hub": "root-cause-ci-investigator",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "source-driven-api-grounding",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "integration"
-    ]
-  },
-  {
-    "hub": "state-anchor-planning-with-files",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "strict-contract-zod-boundary",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
-    ]
-  },
-  {
-    "hub": "systematic-debugging-regression-first",
-    "totalModulos": 1,
-    "totalValidated": 0,
-    "domains": [
-      "automation"
     ]
   }
 ]
