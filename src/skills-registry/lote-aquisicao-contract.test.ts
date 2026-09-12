@@ -108,6 +108,20 @@ describe("Contrato LoteAquisicao — Validação Estrita Zod", () => {
     assert.equal(parsed.meta.validadasAlvo, 301, "Meta deve ser 261 + 40 = 301");
   });
 
+  it("deve carregar reports/LOTE_AQUISICAO_QUALITY_1.json e validar estritamente contra LoteAquisicao.strict()", () => {
+    const reportPath = path.join(REPO_ROOT, "reports", "LOTE_AQUISICAO_QUALITY_1.json");
+    assert.ok(fs.existsSync(reportPath), "reports/LOTE_AQUISICAO_QUALITY_1.json deve existir");
+
+    const raw = JSON.parse(fs.readFileSync(reportPath, "utf8"));
+    const parsed = LoteAquisicao.parse(raw);
+
+    assert.equal(parsed.veredito, "PASS");
+    assert.equal(parsed.meta.atingido, true, "Meta do lote deve ser atingida");
+    assert.equal(parsed.totais.promovidasValidated, 40, "Deve promover exatamente 40 capacidades de Quality");
+    assert.equal(parsed.baseline.validadas, 301, "Baseline de validadas reais auditadas deve ser 301");
+    assert.equal(parsed.meta.validadasAlvo, 341, "Meta deve ser 301 + 40 = 341");
+  });
+
   it("deve rejeitar lotes com campos desconhecidos (strict contract)", () => {
     const reportPath = path.join(REPO_ROOT, "reports", "LOTE_AQUISICAO_RAG_1.json");
     const raw = JSON.parse(fs.readFileSync(reportPath, "utf8"));
