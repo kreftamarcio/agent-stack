@@ -1,9 +1,0 @@
-{
-  "name": "cpo-revise-claude-md",
-  "slug": "cpo-revise-claude-md",
-  "origin": "q1eval_sources",
-  "source_file": "cpo-revise-claude-md.md",
-  "description": "Update CLAUDE.md with learnings from this session",
-  "size_bytes": 1357,
-  "tier": "eval"
-}

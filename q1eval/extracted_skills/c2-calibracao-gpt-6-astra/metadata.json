@@ -1,9 +1,0 @@
-{
-  "name": "C2-calibracao-gpt-6-astra",
-  "slug": "c2-calibracao-gpt-6-astra",
-  "origin": "q1eval_skills",
-  "source_file": "C2-calibracao-gpt-6-astra.md",
-  "description": "**Quando usar:** você selecionou **ChatGPT (GPT-6 Astra)** no seletor do Brain. Invoque por /slash e declare o modelo — a Skill não detecta ",
-  "size_bytes": 4398,
-  "tier": "eval"
-}
