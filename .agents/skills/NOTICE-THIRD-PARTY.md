@@ -247,3 +247,47 @@
 - **context-adversarial-distraction-scrubber**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18`.
 - **context-declarative-agent-memory-contract**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18`.
 - **context-cost-aware-model-tier-router**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18`.
+
+## Lote RAG — Homologação 2026-09-12
+- **rag-dense-passage-retrieval-biencoder**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-colbert-late-interaction-token-scorer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-hypothetical-document-embedding-hyde**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-cross-encoder-reranker-transformer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-reciprocal-rank-fusion-hybrid-search**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-self-reflective-retrieval-corrective**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-graph-rag-knowledge-graph-traversal**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-parent-child-hierarchical-chunker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-contextual-compression-sentence-extractor**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-query-decomposition-subquestion-executor**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-multi-query-expansion-perspective-fusion**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-metadata-pre-filtering-vector-partitioning**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-speculative-pre-fetching-anticipatory-cache**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-multimodal-clip-image-text-retrieval**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-time-weighted-vector-relevance-decay**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-table-aware-semantic-chunker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-citation-span-byte-offset-grounder**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-lossless-token-level-reranker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-adaptive-k-neighbor-cutoff**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-semantic-cache-similarity-deduplicator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-chunk-boundary-sliding-overlap-smoother**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-query-intent-router-domain-classifier**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-code-repository-ast-graph-retriever**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-quantized-vector-product-quantization**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-contradiction-detector-cross-source**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-splade-sparse-lexical-expansion**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-document-freshness-re-indexer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-agentic-information-need-formulator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-few-shot-exemplar-selector-clustering**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-sentence-window-retrieval-context-builder**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-hallucination-mitigation-abstention-gate**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-multi-hop-reasoning-chain-retriever**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-chunk-summarization-index-hybrid**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-embedding-drift-monitor-drift-detector**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-bm25-tokenizer-stemming-optimizer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-cross-lingual-multilingual-retriever**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-dynamic-context-assembler-token-cap**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-retrieval-augmented-verifier-critic**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+- **rag-cost-benefit-retrieval-gatekeeper**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+
+## Lote RAG — Homologação 2026-09-12
+- **rag-adversarial-chunk-poisoning-detector**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
