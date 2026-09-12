@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T07:55:31.655Z",
+  "generatedAt": "2026-09-12T08:06:36.044Z",
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -13663,6 +13663,74 @@
       "modules": []
     },
     {
+      "id": "3dsmax-rendering",
+      "name": "3dsmax Rendering",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/3dsmax-rendering/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1274,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "3dsmax-scripting",
+      "name": "3dsmax Scripting",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/3dsmax-scripting/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1136,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "3dviz-pro-max",
       "name": "3dviz-pro-max",
       "domain": "agents",
@@ -13757,6 +13825,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "3proxy",
+      "name": "3proxy",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/3proxy/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 920,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -17289,6 +17391,40 @@
       "modules": []
     },
     {
+      "id": "a2a-protocol",
+      "name": "A2a Protocol",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/a2a-protocol/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 954,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "a2a-protocol-pro",
       "name": "A2a Protocol Pro",
       "domain": "design",
@@ -17821,6 +17957,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ably",
+      "name": "Ably",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ably/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 464,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -20243,6 +20413,40 @@
       "modules": []
     },
     {
+      "id": "aceternity-ui",
+      "name": "Aceternity Ui",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/aceternity-ui/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1371,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "achievement-qztc",
       "name": "Achievement Qztc",
       "domain": "automation",
@@ -20533,6 +20737,40 @@
       ]
     },
     {
+      "id": "act",
+      "name": "Act",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/act/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 147,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "act-docker-setup",
       "name": "act-docker-setup",
       "domain": "automation",
@@ -20721,6 +20959,74 @@
       ]
     },
     {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/activepieces/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 230,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "actix-web",
+      "name": "Actix Web",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/actix-web/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 744,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ad-campaign-analyzer",
       "name": "ad-campaign-analyzer",
       "domain": "quality",
@@ -20781,6 +21087,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ad-campaign-optimization",
+      "name": "Ad Campaign Optimization",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/ad-campaign-optimization/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 973,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -21933,6 +22273,40 @@
       "modules": [
         "adobe-illustrator-scripting"
       ]
+    },
+    {
+      "id": "adonisjs",
+      "name": "Adonisjs",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/adonisjs/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 767,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "adr-architecture",
@@ -23627,6 +24001,40 @@
       "modules": []
     },
     {
+      "id": "after-effects",
+      "name": "After Effects",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/after-effects/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1001,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "after-the-disaster",
       "name": "After The Disaster",
       "domain": "automation",
@@ -23661,6 +24069,40 @@
       "modules": []
     },
     {
+      "id": "ag-ui",
+      "name": "Ag Ui",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/ag-ui/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 519,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ag-ui-pro",
       "name": "Ag Ui Pro",
       "domain": "design",
@@ -23691,6 +24133,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ag2",
+      "name": "Ag2",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/ag2/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 585,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -27597,6 +28073,40 @@
       ]
     },
     {
+      "id": "agentscope",
+      "name": "Agentscope",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agentscope/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 551,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "agenttrace-session-audit",
       "name": "agenttrace-session-audit",
       "domain": "agents",
@@ -31011,6 +31521,40 @@
       "modules": []
     },
     {
+      "id": "aider",
+      "name": "Aider",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/aider/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 499,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "aider-delegate",
       "name": "aider-delegate",
       "domain": "agents",
@@ -31169,6 +31713,108 @@
       "modules": []
     },
     {
+      "id": "airbyte",
+      "name": "Airbyte",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/airbyte/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 455,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "aircrack-ng",
+      "name": "Aircrack Ng",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/aircrack-ng/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 762,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "airflow",
+      "name": "Airflow",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/airflow/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 440,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "airflow-dag-patterns",
       "name": "airflow-dag-patterns",
       "domain": "automation",
@@ -31197,6 +31843,40 @@
       "modules": [
         "airflow-dag-patterns"
       ]
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/airtable/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1353,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "airtable-automation",
@@ -31357,6 +32037,40 @@
       "modules": []
     },
     {
+      "id": "alembic",
+      "name": "Alembic",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/alembic/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 315,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "alert-manager",
       "name": "Alert Manager",
       "domain": "integration",
@@ -31391,6 +32105,40 @@
       "modules": []
     },
     {
+      "id": "alert-optimizer",
+      "name": "Alert Optimizer",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/alert-optimizer/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 620,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "alex",
       "name": "alex",
       "domain": "automation",
@@ -31419,6 +32167,40 @@
       "modules": [
         "alex"
       ]
+    },
+    {
+      "id": "algo-trading",
+      "name": "Algo Trading",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/algo-trading/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 832,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "algodocs-automation",
@@ -32409,6 +33191,40 @@
       ]
     },
     {
+      "id": "alpine",
+      "name": "Alpine",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/alpine/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 794,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "alternatives-pages",
       "name": "alternatives-pages",
       "domain": "context",
@@ -32571,6 +33387,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "amass",
+      "name": "Amass",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/amass/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 995,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -32941,6 +33791,40 @@
       ]
     },
     {
+      "id": "amqplib",
+      "name": "Amqplib",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/amqplib/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 533,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "analogy-weight-check",
       "name": "Analogy Weight Check",
       "domain": "automation",
@@ -33103,6 +33987,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "analytics-metrics",
+      "name": "Analytics Metrics",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/analytics-metrics/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 498,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -34225,6 +35143,40 @@
       "modules": []
     },
     {
+      "id": "ansible",
+      "name": "Ansible",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ansible/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 811,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "answer-uncomfortable-question",
       "name": "Answer Uncomfortable Question",
       "domain": "quality",
@@ -34339,6 +35291,40 @@
       "modules": [
         "anthropic-frontend-design"
       ]
+    },
+    {
+      "id": "anthropic-sdk",
+      "name": "Anthropic Sdk",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/anthropic-sdk/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1081,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "anti-deception",
@@ -35099,6 +36085,74 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "apache-arrow",
+      "name": "Apache Arrow",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/apache-arrow/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 955,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "apache-spark",
+      "name": "Apache Spark",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/apache-spark/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 281,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -44723,6 +45777,74 @@
       "modules": []
     },
     {
+      "id": "awq-quantization",
+      "name": "Awq Quantization",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/awq-quantization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 958,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "aws-account-management",
+      "name": "Aws Account Management",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/aws-account-management/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1365,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "aws-advisor",
       "name": "aws-advisor",
       "domain": "agents",
@@ -45021,6 +46143,40 @@
       "modules": [
         "aws-cost-optimizer"
       ]
+    },
+    {
+      "id": "aws-harness",
+      "name": "Aws Harness",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/aws-harness/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2030,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "aws-iam-best-practices",
@@ -45419,6 +46575,40 @@
       "modules": [
         "aws-sst-development"
       ]
+    },
+    {
+      "id": "aws-strands",
+      "name": "Aws Strands",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/aws-strands/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 600,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "aws-well-architected-review",
@@ -70327,6 +71517,40 @@
       "modules": []
     },
     {
+      "id": "cinematic-scrub-landing",
+      "name": "Cinematic Scrub Landing",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/cinematic-scrub-landing/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 4027,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "cinematic-ui",
       "name": "Cinematic Ui",
       "domain": "design",
@@ -79541,6 +80765,40 @@
       ]
     },
     {
+      "id": "codex-skill",
+      "name": "Codex Skill",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/codex-skill/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1700,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "codex-subagent",
       "name": "codex-subagent",
       "domain": "agents",
@@ -83689,6 +84947,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "constitutional-ai",
+      "name": "Constitutional Ai",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/constitutional-ai/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 899,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -88695,6 +89987,40 @@
       "modules": [
         "copilot-delegate"
       ]
+    },
+    {
+      "id": "copilot-docs",
+      "name": "Copilot Docs",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/copilot-docs/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 415,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "copilot-doublecheck",
@@ -101976,6 +103302,40 @@
       ]
     },
     {
+      "id": "deslop",
+      "name": "Deslop",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/deslop/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 171,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "detect-ai-text",
       "name": "detect-ai-text",
       "domain": "integration",
@@ -102004,6 +103364,74 @@
       "modules": [
         "detect-ai-text"
       ]
+    },
+    {
+      "id": "detecting-data-anomalies",
+      "name": "Detecting Data Anomalies",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/detecting-data-anomalies/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 139,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "detecting-performance-regressions",
+      "name": "Detecting Performance Regressions",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/detecting-performance-regressions/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 116,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "deterministic-design",
@@ -103186,6 +104614,40 @@
         "executableTestPresent": false,
         "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
         "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "dialectic",
+      "name": "Dialectic",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/dialectic/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 113,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -105050,6 +106512,40 @@
       "modules": []
     },
     {
+      "id": "doc",
+      "name": "Doc",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/doc/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 390,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "doc-and-modernize",
       "name": "doc-and-modernize",
       "domain": "automation",
@@ -105986,6 +107482,40 @@
       "modules": []
     },
     {
+      "id": "docs-review",
+      "name": "Docs Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/docs-review/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 996,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "docs-rsc-sandpack",
       "name": "Docs Rsc Sandpack",
       "domain": "automation",
@@ -106642,6 +108172,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "document-skills",
+      "name": "Document Skills",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/document-skills/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 278,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -113910,6 +115474,74 @@
       ]
     },
     {
+      "id": "evaluating-code-models",
+      "name": "Evaluating Code Models",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/evaluating-code-models/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1345,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "evaluating-llms-harness",
+      "name": "Evaluating Llms Harness",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/evaluating-llms-harness/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1308,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "evaluation",
       "name": "evaluation",
       "domain": "quality",
@@ -115252,6 +116884,40 @@
       "modules": [
         "expansion-retention"
       ]
+    },
+    {
+      "id": "experiment-tracking-swanlab",
+      "name": "Experiment Tracking Swanlab",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/experiment-tracking-swanlab/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 868,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "experimental-design",
@@ -120704,6 +122370,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "fine-tuning-with-trl",
+      "name": "Fine Tuning With Trl",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/fine-tuning-with-trl/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1211,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -132078,6 +133778,40 @@
       ]
     },
     {
+      "id": "gguf-quantization",
+      "name": "Gguf Quantization",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gguf-quantization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1297,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "gh-address-comments",
       "name": "gh-address-comments",
       "domain": "automation",
@@ -134348,6 +136082,40 @@
       "modules": []
     },
     {
+      "id": "github-fix-issue",
+      "name": "Github Fix Issue",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/github-fix-issue/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 474,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "github-issue-creator",
       "name": "github-issue-creator",
       "domain": "automation",
@@ -134594,6 +136362,74 @@
       "modules": [
         "github-release"
       ]
+    },
+    {
+      "id": "github-review-pr",
+      "name": "Github Review Pr",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/github-review-pr/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 4033,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "github-trending",
+      "name": "Github Trending",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/github-trending/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 865,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "github-trending-cn",
@@ -140488,6 +142324,40 @@
       ]
     },
     {
+      "id": "google-workspace-cli",
+      "name": "Google Workspace Cli",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/google-workspace-cli/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 5035,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "google-workspace-ops",
       "name": "Google Workspace Ops",
       "domain": "integration",
@@ -141050,6 +142920,40 @@
       ]
     },
     {
+      "id": "gpt-image-skill",
+      "name": "Gpt Image Skill",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/gpt-image-skill/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 682,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "gpt-multimodal",
       "name": "Gpt Multimodal",
       "domain": "automation",
@@ -141142,6 +143046,40 @@
       "modules": [
         "gpt-tasteskill"
       ]
+    },
+    {
+      "id": "gptq",
+      "name": "Gptq",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/gptq/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1345,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "graceful-shutdown",
@@ -142752,6 +144690,40 @@
       "modules": [
         "grpc-golang"
       ]
+    },
+    {
+      "id": "grpo-rl-training",
+      "name": "Grpo Rl Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/grpo-rl-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1970,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "grpo-rlvr-training",
@@ -148349,6 +150321,40 @@
       "modules": []
     },
     {
+      "id": "honest-agent",
+      "name": "Honest Agent",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/honest-agent/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 498,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "honeybadger-automation",
       "name": "Honeybadger Automation",
       "domain": "integration",
@@ -148827,6 +150833,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "hqq-quantization",
+      "name": "Hqq Quantization",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/hqq-quantization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1164,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -153963,6 +156003,40 @@
       "modules": [
         "image-manipulation-image-magick"
       ]
+    },
+    {
+      "id": "image-master",
+      "name": "Image Master",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/image-master/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2300,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "image-outpainting",
@@ -164481,6 +166555,40 @@
       "modules": []
     },
     {
+      "id": "lambda-labs-gpu-cloud",
+      "name": "Lambda Labs Gpu Cloud",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/lambda-labs-gpu-cloud/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1496,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "lambda-lang",
       "name": "lambda-lang",
       "domain": "agents",
@@ -170306,6 +172414,40 @@
       "modules": []
     },
     {
+      "id": "llama-cpp",
+      "name": "Llama Cpp",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/llama-cpp/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 814,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "llama-factory",
       "name": "Llama Factory",
       "domain": "mlops",
@@ -170336,6 +172478,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "llamaguard",
+      "name": "Llamaguard",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/llamaguard/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 913,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -171292,6 +173468,40 @@
       "modules": [
         "local-llm-ops"
       ]
+    },
+    {
+      "id": "local-llm-router",
+      "name": "Local Llm Router",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/local-llm-router/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 6239,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "lodgify-automation",
@@ -179181,6 +181391,40 @@
       ]
     },
     {
+      "id": "mermaid-diagrams",
+      "name": "Mermaid Diagrams",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/mermaid-diagrams/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 895,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "mermaid-expert",
       "name": "mermaid-expert",
       "domain": "quality",
@@ -179369,6 +181613,40 @@
         "executableTestPresent": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T20:56:57.962Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "meta-ads",
+      "name": "Meta Ads",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/meta-ads/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2406,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -180535,6 +182813,40 @@
       ]
     },
     {
+      "id": "miles-rl-training",
+      "name": "Miles Rl Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/miles-rl-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1057,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "mindfulness-meditation",
       "name": "Mindfulness Meditation",
       "domain": "automation",
@@ -181419,6 +183731,40 @@
       ]
     },
     {
+      "id": "ml-training-recipes",
+      "name": "Ml Training Recipes",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/ml-training-recipes/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1453,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "mle-workflow",
       "name": "Mle Workflow",
       "domain": "mlops",
@@ -181897,6 +184243,40 @@
         "executableTestPresent": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T20:56:57.962Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "mobile-responsiveness",
+      "name": "Mobile Responsiveness",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/mobile-responsiveness/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 534,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -182631,6 +185011,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "mongodb",
+      "name": "Mongodb",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/mongodb/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1803,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -185779,6 +188193,40 @@
       ]
     },
     {
+      "id": "nanobanana-skill",
+      "name": "Nanobanana Skill",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/nanobanana-skill/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 518,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "nanoclaw-repl",
       "name": "Nanoclaw Repl",
       "domain": "automation",
@@ -186605,6 +189053,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "nemo-evaluator-sdk",
+      "name": "Nemo Evaluator Sdk",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/nemo-evaluator-sdk/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1323,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -195583,6 +198065,40 @@
       "modules": []
     },
     {
+      "id": "openrlhf-training",
+      "name": "Openrlhf Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/openrlhf-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 835,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "openrouter-automation",
       "name": "Openrouter Automation",
       "domain": "integration",
@@ -196077,6 +198593,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "optimizing-attention-flash",
+      "name": "Optimizing Attention Flash",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/optimizing-attention-flash/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1210,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -198061,6 +200611,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "parallax-landing-page",
+      "name": "Parallax Landing Page",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/parallax-landing-page/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1759,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -213076,6 +215660,40 @@
       "modules": []
     },
     {
+      "id": "prompt-guard",
+      "name": "Prompt Guard",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/prompt-guard/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1016,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "prompt-injection-defense",
       "name": "prompt-injection-defense",
       "domain": "security",
@@ -216224,6 +218842,40 @@
       "modules": []
     },
     {
+      "id": "pytorch-fsdp2",
+      "name": "Pytorch Fsdp2",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/pytorch-fsdp2/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1231,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "pytorch-lightning",
       "name": "Pytorch Lightning",
       "domain": "mlops",
@@ -218144,6 +220796,40 @@
       "modules": []
     },
     {
+      "id": "quantizing-models-bitsandbytes",
+      "name": "Quantizing Models Bitsandbytes",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/quantizing-models-bitsandbytes/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1095,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "quarkus-patterns",
       "name": "Quarkus Patterns",
       "domain": "integration",
@@ -219266,6 +221952,40 @@
       "modules": [
         "rails-dev"
       ]
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/railway/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 385,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "raisely-automation",
@@ -224266,6 +226986,40 @@
       "modules": [
         "redpanda-data-console-testing"
       ]
+    },
+    {
+      "id": "redteam-plugin-development",
+      "name": "Redteam Plugin Development",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/redteam-plugin-development/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 625,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "reducing-entropy",
@@ -234057,6 +236811,40 @@
       "modules": []
     },
     {
+      "id": "search-params",
+      "name": "Search Params",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/search-params/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 545,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "search-specialist",
       "name": "search-specialist",
       "domain": "quality",
@@ -239176,6 +241964,40 @@
       ]
     },
     {
+      "id": "seog",
+      "name": "Seog",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/seog/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1106,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "seqera-automation",
       "name": "Seqera Automation",
       "domain": "integration",
@@ -240032,6 +242854,74 @@
       "modules": [
         "sexual-health-analyzer"
       ]
+    },
+    {
+      "id": "sglang",
+      "name": "Sglang",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/sglang/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1277,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "shabbat-times",
+      "name": "Shabbat Times",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/shabbat-times/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 436,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "shadcn",
@@ -243088,6 +245978,40 @@
       ]
     },
     {
+      "id": "simpo-training",
+      "name": "Simpo Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/simpo-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 569,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "simpy",
       "name": "Simpy",
       "domain": "quality",
@@ -244152,6 +247076,40 @@
       "modules": []
     },
     {
+      "id": "skill-name",
+      "name": "Skill Name",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/skill-name/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 72,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "skill-optimizer",
       "name": "skill-optimizer",
       "domain": "agents",
@@ -244810,6 +247768,40 @@
       "modules": []
     },
     {
+      "id": "skypilot-multi-cloud-orchestration",
+      "name": "Skypilot Multi Cloud Orchestration",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/skypilot-multi-cloud-orchestration/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1217,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "skyvern-browser-automation",
       "name": "skyvern-browser-automation",
       "domain": "agents",
@@ -245364,6 +248356,40 @@
       "modules": [
         "sliding-time-window"
       ]
+    },
+    {
+      "id": "slime-rl-training",
+      "name": "Slime Rl Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/slime-rl-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1237,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "slo-implementation",
@@ -258831,6 +261857,40 @@
       "modules": []
     },
     {
+      "id": "technical-design-doc-creator",
+      "name": "Technical Design Doc Creator",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/technical-design-doc-creator/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 7120,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "technical-job-search",
       "name": "technical-job-search",
       "domain": "context",
@@ -259793,6 +262853,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "terminal-skills-planner",
+      "name": "Terminal Skills planner",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/terminal-skills-planner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 776,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -266689,6 +269783,40 @@
       "modules": []
     },
     {
+      "id": "torchforge-rl-training",
+      "name": "Torchforge Rl Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/torchforge-rl-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1095,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "toutiao-mcp",
       "name": "toutiao-mcp",
       "domain": "automation",
@@ -267243,6 +270371,40 @@
       "modules": []
     },
     {
+      "id": "transformer-lens-interpretability",
+      "name": "Transformer Lens Interpretability",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/transformer-lens-interpretability/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1363,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "transformers",
       "name": "Transformers",
       "domain": "mlops",
@@ -267337,6 +270499,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "translate",
+      "name": "Translate",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/translate/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 317,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -272623,6 +275819,40 @@
       "modules": []
     },
     {
+      "id": "ux-design-systems",
+      "name": "Ux Design Systems",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/ux-design-systems/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 431,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ux-designer",
       "name": "Ux Designer",
       "domain": "design",
@@ -275477,6 +278707,40 @@
       "modules": []
     },
     {
+      "id": "verl-rl-training",
+      "name": "Verl Rl Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/verl-rl-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1075,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "vero-automation",
       "name": "Vero Automation",
       "domain": "integration",
@@ -276655,6 +279919,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "video-to-landing-page",
+      "name": "Video To Landing Page",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/video-to-landing-page/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 694,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
       },
       "modules": []
     },
@@ -286565,6 +289863,40 @@
       "modules": []
     },
     {
+      "id": "youtube-transcribe-skill",
+      "name": "Youtube Transcribe Skill",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/youtube-transcribe-skill/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 624,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
       "id": "youtube-transcript",
       "name": "youtube-transcript",
       "domain": "design",
@@ -286653,6 +289985,210 @@
       "modules": [
         "youtube-transcript-extractor-3e0f360553cd"
       ]
+    },
+    {
+      "id": "yuv-decks",
+      "name": "Yuv Decks",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/yuv-decks/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3530,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "yuv-design-system",
+      "name": "Yuv Design System",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/yuv-design-system/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 4898,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "yuv-pilot",
+      "name": "Yuv Pilot",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/yuv-pilot/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2499,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "yuv-reel-covers",
+      "name": "Yuv Reel Covers",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/yuv-reel-covers/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 582,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "yuv-video-director",
+      "name": "Yuv Video Director",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/yuv-video-director/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 960,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "yuv-viral-video",
+      "name": "Yuv Viral Video",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/yuv-viral-video/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 4210,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Galaxy Ultramaster Harvester. Requer validação adversarial contínua.",
+        "measuredAt": "2026-09-12T08:06:31.016Z"
+      },
+      "modules": []
     },
     {
       "id": "zapier-make-patterns",
