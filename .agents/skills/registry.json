@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T18:59:06Z",
+  "generatedAt": "2026-09-12T19:40:35Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -411952,6 +411952,846 @@
       "modules": [
         "rag-hard-negative-mining-calibration"
       ]
+    },
+    {
+      "id": "distributed-consensus-raft-election",
+      "name": "distributed-consensus-raft-election",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-consensus-raft-election/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-consensus-paxos-synod",
+      "name": "distributed-consensus-paxos-synod",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-consensus-paxos-synod/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-saga-orchestrator-dual",
+      "name": "distributed-saga-orchestrator-dual",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-saga-orchestrator-dual/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-vector-clocks-ordering",
+      "name": "distributed-vector-clocks-ordering",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-vector-clocks-ordering/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-gossip-membership-swim",
+      "name": "distributed-gossip-membership-swim",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-gossip-membership-swim/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-circuit-breaker-adaptive",
+      "name": "distributed-circuit-breaker-adaptive",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-circuit-breaker-adaptive/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:55Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-bulkhead-threadpool-isolation",
+      "name": "distributed-bulkhead-threadpool-isolation",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-bulkhead-threadpool-isolation/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:56Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-rate-mesh-token-bucket",
+      "name": "distributed-rate-mesh-token-bucket",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-rate-mesh-token-bucket/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:57Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-two-phase-commit-coordinator",
+      "name": "distributed-two-phase-commit-coordinator",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-two-phase-commit-coordinator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:58Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-two-phase-commit-participant",
+      "name": "distributed-two-phase-commit-participant",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-two-phase-commit-participant/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:39:59Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-consistent-hashing-vnodes",
+      "name": "distributed-consistent-hashing-vnodes",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-consistent-hashing-vnodes/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:00Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-cqrs-event-stream-projector",
+      "name": "distributed-cqrs-event-stream-projector",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-cqrs-event-stream-projector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:01Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-outbox-transactional-publisher",
+      "name": "distributed-outbox-transactional-publisher",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-outbox-transactional-publisher/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:02Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-idempotency-dedup-barrier",
+      "name": "distributed-idempotency-dedup-barrier",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-idempotency-dedup-barrier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:03Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-sharding-rebalance-migrator",
+      "name": "distributed-sharding-rebalance-migrator",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-sharding-rebalance-migrator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:04Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-heartbeat-phi-accrual",
+      "name": "distributed-heartbeat-phi-accrual",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-heartbeat-phi-accrual/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:05Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-lease-lock-fence-token",
+      "name": "distributed-lease-lock-fence-token",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-lease-lock-fence-token/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:06Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-quorums-read-write-tunable",
+      "name": "distributed-quorums-read-write-tunable",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-quorums-read-write-tunable/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:07Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-event-sourcing-snapshotter",
+      "name": "distributed-event-sourcing-snapshotter",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-event-sourcing-snapshotter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:08Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-change-data-capture-debezium",
+      "name": "distributed-change-data-capture-debezium",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-change-data-capture-debezium/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:09Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-dead-letter-retry-backoff",
+      "name": "distributed-dead-letter-retry-backoff",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-dead-letter-retry-backoff/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:10Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-leader-latch-lease",
+      "name": "distributed-leader-latch-lease",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-leader-latch-lease/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:11Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-compaction-lsm-tree",
+      "name": "distributed-compaction-lsm-tree",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-compaction-lsm-tree/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:12Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-partition-recovery-anti-entropy",
+      "name": "distributed-partition-recovery-anti-entropy",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-partition-recovery-anti-entropy/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:13Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-distributed-tracing-context-carrier",
+      "name": "distributed-distributed-tracing-context-carrier",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-distributed-tracing-context-carrier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:14Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-backpressure-reactive-streams",
+      "name": "distributed-backpressure-reactive-streams",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-backpressure-reactive-streams/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:15Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-wal-journal-replay",
+      "name": "distributed-wal-journal-replay",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-wal-journal-replay/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:16Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-split-brain-resolver",
+      "name": "distributed-split-brain-resolver",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-split-brain-resolver/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:17Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-cache-aside-stampede-lock",
+      "name": "distributed-cache-aside-stampede-lock",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-cache-aside-stampede-lock/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:18Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-geo-replication-conflict-lww",
+      "name": "distributed-geo-replication-conflict-lww",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-geo-replication-conflict-lww/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:19Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-crdt-pn-counter",
+      "name": "distributed-crdt-pn-counter",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-crdt-pn-counter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:20Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-crdt-observed-remove-set",
+      "name": "distributed-crdt-observed-remove-set",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-crdt-observed-remove-set/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:21Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-eventual-consistency-verifier",
+      "name": "distributed-eventual-consistency-verifier",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-eventual-consistency-verifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:22Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-peer-to-peer-kademlia-routing",
+      "name": "distributed-peer-to-peer-kademlia-routing",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-peer-to-peer-kademlia-routing/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:23Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "distributed-bulk-data-shuffle-barrier",
+      "name": "distributed-bulk-data-shuffle-barrier",
+      "domain": "distributed",
+      "path": "skills/q1-agent-stack/modules/distributed-bulk-data-shuffle-barrier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:40:24Z",
+        "behaviorProven": true
+      },
+      "modules": []
     }
   ]
 }
