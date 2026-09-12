@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T00:36:56.629Z",
+  "generatedAt": "2026-09-12T07:55:31.655Z",
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -11229,6 +11229,40 @@
       ]
     },
     {
+      "id": "34-openai-agents-sdk",
+      "name": "Build Your OpenAI Agents Skill",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/34-openai-agents-sdk/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 185,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "34-openai-agents-sdk-panaversity-agentfactory-8f59f147",
       "name": "Build Your OpenAI Agents Skill",
       "domain": "agents",
@@ -16923,6 +16957,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "80-livekit-agents-panaversity-agentfactory-1f8ecf89",
+      "name": "Build Your LiveKit Agents Skill",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/80-livekit-agents-panaversity-agentfactory-1f8ecf89/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1163,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -25821,6 +25889,40 @@
       ]
     },
     {
+      "id": "agent-sandbox",
+      "name": "Agent Sandbox",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/agent-sandbox/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1376,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "agent-self-evaluation",
       "name": "Agent Self Evaluation",
       "domain": "agents",
@@ -26345,6 +26447,40 @@
       "modules": []
     },
     {
+      "id": "agent-swarm-orchestration",
+      "name": "Agent Swarm Orchestration",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/agent-swarm-orchestration/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 894,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "agent-tdd",
       "name": "agent-tdd",
       "domain": "quality",
@@ -26595,6 +26731,40 @@
       "modules": [
         "agent-tui-14331413a21f"
       ]
+    },
+    {
+      "id": "agent-workflow-packager",
+      "name": "Agent Workflow Packager",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/agent-workflow-packager/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 845,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
     },
     {
       "id": "agentation",
@@ -28403,6 +28573,74 @@
       "modules": []
     },
     {
+      "id": "ai-content-detection",
+      "name": "Ai Content Detection",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/ai-content-detection/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 662,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ai-content-monetization",
+      "name": "Ai Content Monetization",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ai-content-monetization/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 897,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ai-content-pipeline",
       "name": "Ai Content Pipeline",
       "domain": "automation",
@@ -28693,6 +28931,40 @@
       "modules": []
     },
     {
+      "id": "ai-eval-ci",
+      "name": "Ai Eval Ci",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/ai-eval-ci/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1171,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ai-eval-plan",
       "name": "Ai Eval Plan",
       "domain": "design",
@@ -28791,6 +29063,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ai-guardrails",
+      "name": "Ai Guardrails",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ai-guardrails/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 883,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -29409,6 +29715,40 @@
       ]
     },
     {
+      "id": "ai-pentesting",
+      "name": "Ai Pentesting",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/ai-pentesting/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1259,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ai-podcast",
       "name": "Ai Podcast",
       "domain": "automation",
@@ -29929,6 +30269,40 @@
       "modules": []
     },
     {
+      "id": "ai-scientist",
+      "name": "Ai Scientist",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/ai-scientist/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 508,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "ai-sdk",
       "name": "ai-sdk",
       "domain": "automation",
@@ -30143,6 +30517,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ai-slides",
+      "name": "Ai Slides",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ai-slides/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1218,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -30435,6 +30843,40 @@
       "modules": [
         "ai-video-generation"
       ]
+    },
+    {
+      "id": "ai-video-generator",
+      "name": "Ai Video Generator",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/ai-video-generator/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 952,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
     },
     {
       "id": "ai-video-producer",
@@ -37469,6 +37911,74 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ara-research-manager",
+      "name": "Ara Research Manager",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/ara-research-manager/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1454,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "ara-rigor-reviewer",
+      "name": "Ara Rigor Reviewer",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/ara-rigor-reviewer/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2309,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -71499,6 +72009,40 @@
       ]
     },
     {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/claude-code/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 984,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "claude-code-debug",
       "name": "Claude Code Debug",
       "domain": "agents",
@@ -75077,6 +75621,40 @@
       ]
     },
     {
+      "id": "cloudflare-ai",
+      "name": "Cloudflare Ai",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/cloudflare-ai/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 560,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "cloudflare-api",
       "name": "Cloudflare Api",
       "domain": "security",
@@ -76195,6 +76773,40 @@
       ]
     },
     {
+      "id": "code-complexity-scanner",
+      "name": "Code Complexity Scanner",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/code-complexity-scanner/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 575,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "code-data-analysis-scaffolds",
       "name": "Code Data Analysis Scaffolds",
       "domain": "design",
@@ -76485,6 +77097,40 @@
         "executableTestPresent": false,
         "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
         "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "code-migration",
+      "name": "Code Migration",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/code-migration/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1014,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -78091,6 +78737,414 @@
       "modules": [
         "codeql"
       ]
+    },
+    {
+      "id": "coderabbit",
+      "name": "Coderabbit",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 777,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-assistant",
+      "name": "Coderabbit Assistant",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-assistant/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 420,
+        "executableTestPresent": true,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Requer execução adversarial com CodeRabbit CLI em PR real.",
+        "measuredAt": "2026-09-12T07:35:58.564Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-autofix",
+      "name": "Coderabbit Autofix",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-autofix/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 1250,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via catálogo local de Code Review. Requer execução em thread de PR real.",
+        "measuredAt": "2026-09-12T07:35:58.564Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-cost-tuning",
+      "name": "Coderabbit Cost Tuning",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/coderabbit-cost-tuning/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 589,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-data-handling",
+      "name": "Coderabbit Data Handling",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/coderabbit-data-handling/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 666,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-fix",
+      "name": "Coderabbit Fix",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-fix/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1231,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-fix-flow",
+      "name": "Coderabbit Fix Flow",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-fix-flow/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 601,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-request",
+      "name": "Coderabbit Request",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/coderabbit-request/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 608,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-review",
+      "name": "Coderabbit Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-review/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 568,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-reviewer",
+      "name": "Coderabbit Reviewer",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-reviewer/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 428,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-triage",
+      "name": "Coderabbit Triage",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-triage/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1479,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "coderabbit-workflow",
+      "name": "Coderabbit Workflow",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/coderabbit-workflow/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 359,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
     },
     {
       "id": "codereadr-automation",
@@ -85587,6 +86641,40 @@
       "modules": []
     },
     {
+      "id": "contract-review",
+      "name": "Contract Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/contract-review/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 934,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "contribute-catalog",
       "name": "Contribute Catalog",
       "domain": "automation",
@@ -92643,6 +93731,40 @@
       ]
     },
     {
+      "id": "cursor-ai",
+      "name": "Cursor Ai",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/cursor-ai/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 813,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "cursor-delegate",
       "name": "cursor-delegate",
       "domain": "agents",
@@ -98502,6 +99624,108 @@
       "modules": []
     },
     {
+      "id": "deepeval",
+      "name": "Deepeval",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/deepeval/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1225,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "deepeval-otel",
+      "name": "Deepeval Otel",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/deepeval-otel/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 762,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "deepeval-tracing",
+      "name": "Deepeval Tracing",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/deepeval-tracing/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 555,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "deepgram-automation",
       "name": "Deepgram Automation",
       "domain": "integration",
@@ -102810,6 +104034,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "discount-review",
+      "name": "Discount Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/discount-review/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 4,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 67,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -116082,6 +117340,40 @@
       ]
     },
     {
+      "id": "fal-ai",
+      "name": "Fal Ai",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/fal-ai/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 931,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "fal-ai-media",
       "name": "Fal Ai Media",
       "domain": "integration",
@@ -121287,6 +122579,40 @@
       "modules": []
     },
     {
+      "id": "fireworks-ai",
+      "name": "Fireworks Ai",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/fireworks-ai/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 891,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "firmao-automation",
       "name": "Firmao Automation",
       "domain": "integration",
@@ -121543,6 +122869,40 @@
       ]
     },
     {
+      "id": "fix-all",
+      "name": "Fix All",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/fix-all/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 3504,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "fix-audit",
       "name": "fix-audit",
       "domain": "security",
@@ -121571,6 +122931,40 @@
       "modules": [
         "fix-audit"
       ]
+    },
+    {
+      "id": "fix-ci",
+      "name": "Fix Ci",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/fix-ci/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 2979,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
     },
     {
       "id": "fix-ci-failures",
@@ -127472,6 +128866,40 @@
       "modules": []
     },
     {
+      "id": "fvm-review",
+      "name": "Fvm Review",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/fvm-review/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 837,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "gagelist-automation",
       "name": "Gagelist Automation",
       "domain": "integration",
@@ -128354,6 +129782,40 @@
       "modules": [
         "gdb-cli"
       ]
+    },
+    {
+      "id": "gdd",
+      "name": "Gdd",
+      "domain": "context",
+      "path": "skills/q1-agent-stack/modules/gdd/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1066,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
     },
     {
       "id": "gdpr-compliant",
@@ -138582,6 +140044,40 @@
       ]
     },
     {
+      "id": "google-ai-studio",
+      "name": "Google Ai Studio",
+      "domain": "design",
+      "path": "skills/q1-agent-stack/modules/google-ai-studio/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 837,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "google-analytics-automation",
       "name": "google-analytics-automation",
       "domain": "integration",
@@ -145085,6 +146581,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "hermes-agent",
+      "name": "Hermes Agent",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/hermes-agent/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 882,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -168452,6 +169982,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "litellm",
+      "name": "Litellm",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/litellm/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 613,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
       },
       "modules": []
     },
@@ -192373,6 +193937,40 @@
       ]
     },
     {
+      "id": "oo-coderabbit",
+      "name": "Oo Coderabbit",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/oo-coderabbit/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 576,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "oo-component-documentation",
       "name": "oo-component-documentation",
       "domain": "integration",
@@ -207349,6 +208947,40 @@
       ]
     },
     {
+      "id": "pr-checks",
+      "name": "Pr Checks",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/pr-checks/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 1240,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "pr-commit-workflow",
       "name": "pr-commit-workflow",
       "domain": "automation",
@@ -207533,6 +209165,40 @@
       "modules": []
     },
     {
+      "id": "pr-lifecycle",
+      "name": "Pr Lifecycle",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/pr-lifecycle/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 658,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "pr-merge-champion",
       "name": "pr-merge-champion",
       "domain": "automation",
@@ -207593,6 +209259,74 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T23:43:30.230Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "pr-patrol",
+      "name": "Pr Patrol",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/pr-patrol/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 872,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "pr-prepare",
+      "name": "Pr Prepare",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/pr-prepare/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 460,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
       },
       "modules": []
     },
@@ -211524,6 +213258,108 @@
       "modules": [
         "promptfoo-evals"
       ]
+    },
+    {
+      "id": "promptfoo-provider-setup",
+      "name": "Promptfoo Provider Setup",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/promptfoo-provider-setup/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 663,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "promptfoo-redteam-run",
+      "name": "Promptfoo Redteam Run",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/promptfoo-redteam-run/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 755,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "promptfoo-redteam-setup",
+      "name": "Promptfoo Redteam Setup",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/promptfoo-redteam-setup/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 882,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
     },
     {
       "id": "proofly-automation",
@@ -226108,6 +227944,40 @@
       ]
     },
     {
+      "id": "review-fix",
+      "name": "Review Fix",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/review-fix/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 654,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "review-multi-agent-orchestration",
       "name": "review-multi-agent-orchestration",
       "domain": "agents",
@@ -229727,6 +231597,40 @@
       ]
     },
     {
+      "id": "say",
+      "name": "Say",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/say/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 385,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
+    },
+    {
       "id": "scaffold",
       "name": "scaffold",
       "domain": "distributed",
@@ -231989,6 +233893,40 @@
       "modules": [
         "sdk-dx"
       ]
+    },
+    {
+      "id": "sdk-release",
+      "name": "Sdk Release",
+      "domain": "integration",
+      "path": "skills/q1-agent-stack/modules/sdk-release/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 7839,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
     },
     {
       "id": "seaborn",
@@ -235046,6 +236984,40 @@
         "executableTestPresent": false,
         "behaviorProofMissing": "Ingerido via Ultimate Deep API Scraper.",
         "measuredAt": "2026-09-10T09:03:05.771Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "semgrep-coderabbit",
+      "name": "Semgrep Coderabbit",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/semgrep-coderabbit/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 556,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
       },
       "modules": []
     },
@@ -245350,6 +247322,244 @@
       "modules": []
     },
     {
+      "id": "sota-ast-tree-sitter-refactor",
+      "name": "SOTA AST Tree Sitter Refactor",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/sota-ast-tree-sitter-refactor/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 128,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-llm-eval-harness",
+      "name": "SOTA LLM Eval Harness",
+      "domain": "quality",
+      "path": "skills/q1-agent-stack/modules/sota-llm-eval-harness/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 137,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-nemo-guardrails-security",
+      "name": "SOTA NeMo Guardrails Security",
+      "domain": "security",
+      "path": "skills/q1-agent-stack/modules/sota-nemo-guardrails-security/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 137,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-rag-hybrid-reranking",
+      "name": "SOTA RAG Hybrid Reranking",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/sota-rag-hybrid-reranking/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 169,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-swe-autonomous-loop",
+      "name": "SOTA SWE Autonomous Loop",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/sota-swe-autonomous-loop/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 7,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 183,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-unsloth-lora-training",
+      "name": "SOTA Unsloth LoRA Training",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/sota-unsloth-lora-training/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 125,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "sota-vllm-serving-inference",
+      "name": "SOTA vLLM Serving Inference",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/sota-vllm-serving-inference/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 108,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Ultramax Skill Harvester. Requer execução adversarial contínua.",
+        "measuredAt": "2026-09-12T07:55:26.639Z"
+      },
+      "modules": []
+    },
+    {
       "id": "sound-effects",
       "name": "Sound Effects",
       "domain": "design",
@@ -247306,6 +249516,40 @@
         "behaviorProven": false,
         "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
         "measuredAt": "2026-09-11T21:22:53.477Z"
+      },
+      "modules": []
+    },
+    {
+      "id": "stacked-prs",
+      "name": "Stacked Prs",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/stacked-prs/SKILL.md",
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 6,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 638,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
       },
       "modules": []
     },
@@ -269989,6 +272233,40 @@
       "modules": [
         "using-neon"
       ]
+    },
+    {
+      "id": "using-skill-set",
+      "name": "Using Skill Set",
+      "domain": "automation",
+      "path": "skills/q1-agent-stack/modules/using-skill-set/SKILL.md",
+      "status": "draft",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 5,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": false,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": false
+        },
+        "words": 681,
+        "executableTestPresent": false,
+        "behaviorProven": false,
+        "behaviorProofMissing": "Ingerido via Extreme Skill Scraper. Requer execução adversarial futura.",
+        "measuredAt": "2026-09-12T07:34:29.712Z"
+      },
+      "modules": []
     },
     {
       "id": "using-superpowers",

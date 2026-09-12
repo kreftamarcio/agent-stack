@@ -29,6 +29,10 @@
     "skills:ingest:all": "npx tsx scripts/ingest_all_scraper_skills_hub.ts",
     "ats:scrape": "npx tsx scripts/run-ats-scraper.ts",
     "skills:harvest:multiniche": "npx tsx scripts/run-q1-multi-niche-harvester.ts",
+    "review:context": "bash scripts/review-context-extractor.sh",
+    "review:reconcile": "npx tsx scripts/run-task-reconciliation.ts",
+    "coderabbit:sync": "npx tsx scripts/sync-coderabbit-skills.ts",
+    "scraper:ultramax": "npx tsx scripts/run-ultramax-ai-swe-scraper.ts",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },
   "devDependencies": {
