@@ -3,7 +3,9 @@
 Generate Sliced Index for ClickUp Brain / GitHub MCP
 Requirements:
 - Shards under 200 KB each
-- MANIFEST.md under 8 KB
+- MANIFEST.md under 8 KB, with generatedAt, headSha, registryBytes
+- Distinção de confiança sem quantidade: validated é aprovado; qualquer outro é rascunho
+- Complete hub coverage in hubs.json with indexed: true|false (index explicitly excluded)
 - Derived and regenerable from registry.json + disk hashes
 - registry.json remains untouched
 """
@@ -12,10 +14,25 @@ import os
 import json
 import hashlib
 import pathlib
-from collections import defaultdict
+import subprocess
+from collections import defaultdict, Counter
+from datetime import datetime, timezone
 
 MAX_SHARD_BYTES = 195 * 1024  # 195 KB safe margin below 200 KB
 MAX_ITEMS_PER_SHARD = 750     # Keeps each shard around 100-140 KB
+
+def get_head_sha(repo_root: pathlib.Path) -> str:
+    try:
+        res = subprocess.run(
+            ["git", "rev-parse", "HEAD"],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        return res.stdout.strip()
+    except Exception:
+        return "unknown"
 
 def compute_normalized_hash(file_path: pathlib.Path) -> str:
     try:
@@ -24,6 +41,14 @@ def compute_normalized_hash(file_path: pathlib.Path) -> str:
         return hashlib.sha256(norm.encode("utf-8")).hexdigest()
     except Exception:
         return ""
+
+def resolve_hub_for_path(path_str: str) -> str:
+    parts = path_str.split("/")
+    if parts[0] == "skills" and len(parts) > 1:
+        return parts[1]
+    elif parts[0] == ".agents" and len(parts) > 2:
+        return parts[2]
+    return parts[0]
 
 def main():
     repo_root = pathlib.Path(".")
@@ -35,11 +60,22 @@ def main():
     by_domain_dir.mkdir(parents=True, exist_ok=True)
     by_status_dir.mkdir(parents=True, exist_ok=True)
 
-    print("📖 Reading .agents/skills/registry.json...")
     reg_path = skills_dir / "registry.json"
+    if not reg_path.exists():
+        raise FileNotFoundError(f"Registry not found: {reg_path}")
+
+    registry_bytes = reg_path.stat().st_size
+    head_sha = get_head_sha(repo_root)
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+
+    print("📖 Reading .agents/skills/registry.json...")
     reg = json.loads(reg_path.read_text(encoding="utf-8"))
     skills = reg.get("skills", [])
     print(f"Total skills to index: {len(skills)}")
+
+    # Exclude 'index' explicitly
+    disk_hub_dirs = sorted([d.name for d in skills_dir.iterdir() if d.is_dir() and d.name != "index"])
+    print(f"Discovered {len(disk_hub_dirs)} hub directories on disk (index excluded).")
 
     print("🔍 Indexing disk hashes...")
     disk_hashes = {}
@@ -50,10 +86,10 @@ def main():
         disk_hashes["skills/" + rel_from_skills] = h
         disk_hashes[p.as_posix()] = h
 
-    # Group by domain and status
+    # Group by domain, status, and hub
     by_domain = defaultdict(list)
     by_status = defaultdict(list)
-    hubs_map = defaultdict(lambda: {"totalModulos": 0, "totalValidated": 0, "domains": set()})
+    skills_by_hub = defaultdict(list)
 
     for s in skills:
         s_id = s.get("id", "")
@@ -62,10 +98,8 @@ def main():
         status = s.get("status", "unverified")
         domain = s.get("domain", "unknown")
 
-        # Resolve hash
         h = disk_hashes.get(path_str, "")
         if not h:
-            # Try prepending .agents/
             alt_path = ".agents/" + path_str if path_str.startswith("skills/") else path_str
             h = disk_hashes.get(alt_path, "")
 
@@ -80,13 +114,8 @@ def main():
         by_domain[domain].append(item)
         by_status[status].append(item)
 
-        # Hub extraction from path (e.g. skills/<hub>/...)
-        parts = path_str.split("/")
-        hub = parts[1] if len(parts) > 1 else "root"
-        hubs_map[hub]["totalModulos"] += 1
-        if status == "validated":
-            hubs_map[hub]["totalValidated"] += 1
-        hubs_map[hub]["domains"].add(domain)
+        hub_name = resolve_hub_for_path(path_str)
+        skills_by_hub[hub_name].append(s)
 
     # 1. Write by-domain shards
     domain_manifest = {}
@@ -136,30 +165,54 @@ def main():
                 assert out_file.stat().st_size < MAX_SHARD_BYTES, f"Shard {out_file} exceeds 200KB limit!"
                 status_manifest[status].append(f"by-status/{out_file.name}")
 
-    # 3. Write hubs.json
+    # 3. Write hubs.json (All disk hubs included)
     hubs_list = []
-    for hub_name, data in sorted(hubs_map.items()):
+    for hub_dir_name in disk_hub_dirs:
+        hub_skills = skills_by_hub.get(hub_dir_name, [])
+        is_indexed = len(hub_skills) > 0
+
+        if is_indexed:
+            total_modulos = len(hub_skills)
+            by_status_counts = Counter(s.get("status", "unverified") for s in hub_skills)
+            domains = sorted(list(set(s.get("domain", "unknown") for s in hub_skills)))
+        else:
+            # Unindexed hub: scan disk for count
+            hub_path = skills_dir / hub_dir_name
+            total_modulos = len(list(hub_path.rglob("SKILL.md")))
+            by_status_counts = Counter()
+            domains = []
+
         hubs_list.append({
-            "hub": hub_name,
-            "totalModulos": data["totalModulos"],
-            "totalValidated": data["totalValidated"],
-            "domains": sorted(list(data["domains"]))
+            "hub": hub_dir_name,
+            "totalModulos": total_modulos,
+            "byStatus": dict(sorted(by_status_counts.items())),
+            "totalValidated": by_status_counts.get("validated", 0),
+            "domains": domains,
+            "indexed": is_indexed
         })
+
     hubs_file = index_dir / "hubs.json"
-    hubs_content = json.dumps(hubs_list, indent=2, ensure_ascii=False)
+    hubs_content = json.dumps(hubs_list, indent=2, ensure_ascii=False) + "\n"
     hubs_file.write_text(hubs_content, encoding="utf-8")
     print(f"\n🏢 hubs.json written: {len(hubs_list)} hubs ({hubs_file.stat().st_size / 1024:.1f} KB)")
     assert hubs_file.stat().st_size < MAX_SHARD_BYTES, "hubs.json exceeds 200KB!"
 
     # 4. Generate MANIFEST.md (< 8 KB)
+    indexed_count = sum(1 for h in hubs_list if h["indexed"])
+    lacuna_count = sum(1 for h in hubs_list if not h["indexed"])
+
     manifest_lines = [
         "# 🗺️ Skills Index Manifest — sheenabrantleybfl8f-png/ski",
         "",
         "> **Contrato de Leitura para Agentes (GitHub MCP):** Orçamento estrito de contexto.",
         "> **1 leitura de manifesto** (este arquivo) + **1 leitura de shard** + **até 3 SKILL.md** por turno.",
+        "> **Confiança e Execução:** Apenas skills com status `validated` são consideradas aprovadas para execução autônoma; qualquer outro status é classificado como rascunho e não autoriza chamada de ferramenta sem aprovação explícita.",
         "",
+        f"- **generatedAt:** {now_iso}",
+        f"- **headSha:** `{head_sha}`",
+        f"- **registryBytes:** {registry_bytes:,} bytes",
         f"- **Total de Skills Registradas:** {len(skills):,}",
-        f"- **Total de Hubs:** {len(hubs_list)}",
+        f"- **Total de Hubs no Repositório:** {len(hubs_list)} ({indexed_count} indexados, {lacuna_count} lacunas declaradas)",
         f"- **Tamanho deste Manifesto:** < 8 KB",
         "",
         "## 📂 Shards por Domínio (`by-domain/`)",
@@ -185,17 +238,16 @@ def main():
 
     manifest_lines.extend([
         "",
-        "## 🏢 Mapa dos Hubs Principais",
-        "Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado.",
+        "## 🏢 Mapa dos Hubs de Skills",
+        "Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado e contagens por status.",
         "",
-        "| Hub | Módulos | Validados | Domínios Principais |",
-        "| :--- | :---: | :---: | :--- |"
+        "| Hub | Módulos | Validados | Indexado | Domínios Principais |",
+        "| :--- | :---: | :---: | :---: | :--- |"
     ])
-    for h in hubs_list[:12]:
-        doms = ", ".join(h["domains"][:3])
-        manifest_lines.append(f"| `{h['hub']}` | {h['totalModulos']} | {h['totalValidated']} | {doms} |")
-    if len(hubs_list) > 12:
-        manifest_lines.append(f"| *... mais {len(hubs_list) - 12} hubs* | | | ver `hubs.json` |")
+    for h in hubs_list:
+        doms = ", ".join(h["domains"][:2]) if h["domains"] else "*lacuna*"
+        idx_label = "✅ Sim" if h["indexed"] else "⚠️ Lacuna"
+        manifest_lines.append(f"| `{h['hub']}` | {h['totalModulos']} | {h['totalValidated']} | {idx_label} | {doms} |")
 
     manifest_lines.extend([
         "",
@@ -212,7 +264,7 @@ def main():
     print(f"\n📜 MANIFEST.md written: {manifest_size_kb:.2f} KB")
     assert manifest_file.stat().st_size < 8 * 1024, f"MANIFEST.md exceeds 8KB limit ({manifest_size_kb:.2f} KB)!"
 
-    print("\n✅ Todos os requisitos do PR 2 foram validados com sucesso!")
+    print("\n✅ Índice fatiado, hubs.json e MANIFEST.md gerados com sucesso!")
 
 if __name__ == "__main__":
     main()
