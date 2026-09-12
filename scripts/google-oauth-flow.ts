@@ -3,10 +3,10 @@ import { URL } from "node:url";
 import fs from "node:fs";
 import path from "node:path";
 
-// Credenciais do cliente OAuth instalador (fornecidas para o projeto teste1-508422)
-const CLIENT_ID = "648685090146-fqsff0vq0o08d7ai6g8hkkodof38nlch.apps.googleusercontent.com";
-const CLIENT_SECRET = "***REMOVED***";
-const PROJECT_ID = "teste1-508422";
+// Credenciais do cliente OAuth instalador (lidas via variáveis de ambiente)
+const CLIENT_ID = process.env.GOOGLE_CLIENT_ID || "";
+const CLIENT_SECRET = process.env.GOOGLE_CLIENT_SECRET || "";
+const PROJECT_ID = process.env.GOOGLE_PROJECT_ID || "teste1-508422";
 const PORT = 8085;
 const REDIRECT_URI = `http://localhost:${PORT}`;
 

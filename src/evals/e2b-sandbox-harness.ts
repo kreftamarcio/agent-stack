@@ -1,11 +1,13 @@
 import crypto from 'node:crypto';
 import { z } from 'zod';
 import { Sandbox } from 'e2b';
+import { E2BKeyPool, type KeyPoolStats } from './e2b-key-pool.js';
 
 export const E2BExecutionConfigSchema = z.object({
   template: z.string().default('base'),
   timeoutMs: z.number().int().positive().default(30000),
   apiKey: z.string().optional(),
+  apiKeys: z.array(z.string()).optional(),
   executionId: z.string().default(() => `e2b-exec-${crypto.randomUUID()}`),
   mockMode: z.boolean().default(false),
 });
@@ -36,16 +38,27 @@ export type E2BCommandResult = z.infer<typeof E2BCommandResultSchema>;
  * 2. Ciclo de vida estrito: Sandboxes são obrigatoriamente destruídas (kill) no bloco finally.
  * 3. Rastreabilidade forense: Todas as execuções recebem digest criptográfico SHA-256.
  * 4. Resiliência: Modo determinístico de simulação automática caso credenciais não estejam configuradas em CI.
+ * 5. Alta disponibilidade: Rotação Multi-Key e failover automático via E2BKeyPool.
  */
 export class E2BSandboxHarness {
   private readonly config: E2BExecutionConfig;
+  private readonly keyPool: E2BKeyPool;
 
   constructor(customConfig?: Partial<E2BExecutionConfig>) {
     this.config = E2BExecutionConfigSchema.parse(customConfig || {});
+    const explicitKeys = this.config.apiKeys || (this.config.apiKey !== undefined ? (this.config.apiKey ? [this.config.apiKey] : []) : undefined);
+    this.keyPool = new E2BKeyPool({ keys: explicitKeys });
   }
 
   /**
-   * Executa um comando bash dentro de uma MicroVM efêmera E2B isolada.
+   * Retorna estatísticas de observabilidade do pool de chaves E2B.
+   */
+  public getKeyPoolStats(): KeyPoolStats {
+    return this.keyPool.getPoolStats();
+  }
+
+  /**
+   * Executa um comando bash dentro de uma MicroVM efêmera E2B isolada, com failover multi-chave automático.
    */
   public async runBashCommand(
     command: string,
@@ -57,69 +70,79 @@ export class E2BSandboxHarness {
     const start = performance.now();
     const execId = this.config.executionId;
     const timeoutMs = options.timeoutMs ?? this.config.timeoutMs;
-    const effectiveApiKey = this.config.apiKey || process.env.E2B_API_KEY;
 
-    // Se mockMode ativo ou chave ausente, executa em sandbox determinístico simulado
-    if (this.config.mockMode || !effectiveApiKey) {
+    // Se mockMode ativo ou nenhuma chave configurada, executa em sandbox determinístico simulado
+    if (this.config.mockMode || !this.keyPool.hasKeys()) {
       return this.runMockCommand(command, start, execId);
     }
 
-    let sandbox: Sandbox | null = null;
     try {
-      // 1. Inicializa MicroVM efêmera com timeout duro
-      const initTimeout = Math.min(timeoutMs, 20000);
-      const sandboxPromise = Sandbox.create(this.config.template, {
-        apiKey: effectiveApiKey,
-        timeoutMs,
+      return await this.keyPool.executeWithFailover(async (apiKey) => {
+        let sandbox: Sandbox | null = null;
+        try {
+          // 1. Inicializa MicroVM efêmera com timeout duro
+          const initTimeout = Math.min(timeoutMs, 20000);
+          const sandboxPromise = Sandbox.create(this.config.template, {
+            apiKey,
+            timeoutMs,
+          });
+
+          const timeoutPromise = new Promise<never>((_, reject) =>
+            setTimeout(() => reject(new Error(`E2B initialization timeout after ${initTimeout}ms`)), initTimeout)
+          );
+
+          sandbox = await Promise.race([sandboxPromise, timeoutPromise]);
+          const sandboxId = sandbox.sandboxId;
+
+          // 2. Executa comando dentro da MicroVM
+          const result = await sandbox.commands.run(command, {
+            envs: options.envs,
+            timeoutMs: Math.max(1000, timeoutMs - 5000),
+          });
+
+          const durationMs = Math.round((performance.now() - start) * 100) / 100;
+          const stdout = result.stdout || '';
+          const stderr = result.stderr || '';
+          const exitCode = result.exitCode ?? 0;
+          const status = exitCode === 0 ? 'SUCCESS' : 'COMMAND_FAILED';
+
+          const digestPayload = {
+            executionId: execId,
+            sandboxId,
+            command,
+            stdout,
+            stderr,
+            exitCode,
+          };
+
+          return {
+            executionId: execId,
+            sandboxId,
+            command,
+            stdout,
+            stderr,
+            exitCode,
+            durationMs,
+            status,
+            sha256Digest: this.computeDigest(digestPayload),
+            mode: 'REAL_MICROVM',
+          };
+        } finally {
+          if (sandbox) {
+            try {
+              await sandbox.kill();
+            } catch {
+              // Best effort kill on cleanup
+            }
+          }
+        }
       });
-
-      const timeoutPromise = new Promise<never>((_, reject) =>
-        setTimeout(() => reject(new Error(`E2B initialization timeout after ${initTimeout}ms`)), initTimeout)
-      );
-
-      sandbox = await Promise.race([sandboxPromise, timeoutPromise]);
-      const sandboxId = sandbox.sandboxId;
-
-      // 2. Executa comando dentro da MicroVM
-      const result = await sandbox.commands.run(command, {
-        envs: options.envs,
-        timeoutMs: Math.max(1000, timeoutMs - 5000),
-      });
-
-      const durationMs = Math.round((performance.now() - start) * 100) / 100;
-      const stdout = result.stdout || '';
-      const stderr = result.stderr || '';
-      const exitCode = result.exitCode ?? 0;
-      const status = exitCode === 0 ? 'SUCCESS' : 'COMMAND_FAILED';
-
-      const digestPayload = {
-        executionId: execId,
-        sandboxId,
-        command,
-        stdout,
-        stderr,
-        exitCode,
-      };
-
-      return {
-        executionId: execId,
-        sandboxId,
-        command,
-        stdout,
-        stderr,
-        exitCode,
-        durationMs,
-        status,
-        sha256Digest: this.computeDigest(digestPayload),
-        mode: 'REAL_MICROVM',
-      };
     } catch (err: any) {
       const durationMs = Math.round((performance.now() - start) * 100) / 100;
       const isTimeout = err?.message?.includes('timeout') || err?.name === 'TimeoutError';
 
       return {
         executionId: execId,
-        sandboxId: sandbox?.sandboxId,
         command,
         stdout: '',
         stderr: err?.message || String(err),
@@ -129,20 +152,11 @@ export class E2BSandboxHarness {
         sha256Digest: this.computeDigest({ executionId: execId, command, error: err?.message }),
         mode: 'REAL_MICROVM',
       };
-    } finally {
-      // Garantia estrita de encerramento da MicroVM efêmera
-      if (sandbox) {
-        try {
-          await sandbox.kill();
-        } catch {
-          // Best effort kill on cleanup
-        }
-      }
     }
   }
 
   /**
-   * Executa uma sessão multi-passo dentro de uma única MicroVM mantendo estado de arquivos.
+   * Executa uma sessão multi-passo dentro de uma única MicroVM mantendo estado de arquivos, com failover.
    */
   public async executeSession<T>(
     sessionFn: (sandbox: Sandbox) => Promise<T>,
@@ -150,32 +164,33 @@ export class E2BSandboxHarness {
   ): Promise<{ result: T; durationMs: number; sandboxId: string }> {
     const start = performance.now();
     const timeoutMs = options.timeoutMs ?? this.config.timeoutMs;
-    const effectiveApiKey = this.config.apiKey || process.env.E2B_API_KEY;
 
-    if (!effectiveApiKey) {
+    if (!this.keyPool.hasKeys()) {
       throw new Error('E2B_API_KEY obrigatória para sessões de execução em MicroVM real');
     }
 
-    const sandbox = await Sandbox.create(this.config.template, {
-      apiKey: effectiveApiKey,
-      timeoutMs,
-    });
+    return await this.keyPool.executeWithFailover(async (apiKey) => {
+      const sandbox = await Sandbox.create(this.config.template, {
+        apiKey,
+        timeoutMs,
+      });
 
-    try {
-      const result = await sessionFn(sandbox);
-      const durationMs = Math.round((performance.now() - start) * 100) / 100;
-      return {
-        result,
-        durationMs,
-        sandboxId: sandbox.sandboxId,
-      };
-    } finally {
       try {
-        await sandbox.kill();
-      } catch {
-        // Encerramento garantido
+        const result = await sessionFn(sandbox);
+        const durationMs = Math.round((performance.now() - start) * 100) / 100;
+        return {
+          result,
+          durationMs,
+          sandboxId: sandbox.sandboxId,
+        };
+      } finally {
+        try {
+          await sandbox.kill();
+        } catch {
+          // Encerramento garantido
+        }
       }
-    }
+    });
   }
 
   /**

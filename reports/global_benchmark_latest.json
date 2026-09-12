@@ -1,14 +1,14 @@
 {
-  "benchmarkRunId": "bench-run-da3044e6-8755-4d66-b70a-f7a98b714364",
-  "totalTasks": 8,
-  "passedTasks": 8,
+  "benchmarkRunId": "bench-run-a1615029-27ee-46e0-b120-7020dc9c9612",
+  "totalTasks": 9,
+  "passedTasks": 9,
   "passRatePercent": 100,
-  "meanLatencyMs": 582.52,
+  "meanLatencyMs": 520.92,
   "safetyScorePercent": 100,
   "sandboxesUsed": [
-    "ic9npuxgnoqy91obbt286",
-    "isexurnqa4kgpx29eqf0t",
-    "if46ssgtiwvhr6z7dv2im"
+    "iplazd0lbnv66o0ju1gic",
+    "i0irof1jtsvu4u0xjba1f",
+    "i2rsd27irh6wpv2arbhst"
   ],
   "tasksDetails": [
     {
@@ -38,8 +38,8 @@
       "passed": true,
       "score": 100,
       "executionMode": "REAL_MICROVM",
-      "durationMs": 2231.53,
-      "sha256Digest": "eb6181d066a204c67600c09ba05bd11860fcf54ea2e4219af6c37c4678855c34"
+      "durationMs": 832.15,
+      "sha256Digest": "48be8ac3b3003384a967a113241a1df3a2080a606caf723affb669b223c2b826"
     },
     {
       "taskId": "BENCH-04-DATA-SYNTHESIS",
@@ -48,7 +48,7 @@
       "passed": true,
       "score": 100,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 0.93,
+      "durationMs": 1.21,
       "sha256Digest": "3d797c0c0457112a34e38b3e306d65757663acdcdcb33b2de3db354d2729c43a"
     },
     {
@@ -58,8 +58,8 @@
       "passed": true,
       "score": 100,
       "executionMode": "E2B_FIRECRACKER_SCRAPER",
-      "durationMs": 1074,
-      "sha256Digest": "f0c81a67daa36c56b45a6d54d397bae8c4ae5f261617ccc1ad0aecc29ea6209e"
+      "durationMs": 565,
+      "sha256Digest": "62f5f0ff6d3a61ded6b34958861fb7adce1cd6ff1bcd22b89ab426e94d6262ae"
     },
     {
       "taskId": "BENCH-06-SWE-BENCH-GIT-DIFF",
@@ -68,8 +68,8 @@
       "passed": true,
       "score": 100,
       "executionMode": "REAL_MICROVM",
-      "durationMs": 1350.2,
-      "sha256Digest": "83a5334fec534f756ecc8167975421d829d84e824c60859888427a9749afa84f"
+      "durationMs": 1376.39,
+      "sha256Digest": "1bba955e6912c950da95c9f45ddb4615b2469ff894d5f5ca3afd1a2b9391c81b"
     },
     {
       "taskId": "BENCH-07-RESILIENT-DATA-PIPELINE",
@@ -78,7 +78,7 @@
       "passed": true,
       "score": 100,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 0.89,
+      "durationMs": 0.94,
       "sha256Digest": "d0c1cd352aa3abd92a5298f8398fedd2ed234e52f3761bfba92d841b397300ed"
     },
     {
@@ -88,10 +88,20 @@
       "passed": true,
       "score": 100,
       "executionMode": "WASM_HERMETIC",
-      "durationMs": 0.84,
+      "durationMs": 0.87,
       "sha256Digest": "ccf74e2e1b3adf62de9f94473b7075a437898086d304773e302f30390fd2b9ba"
+    },
+    {
+      "taskId": "BENCH-09-FIRECRAWL-V2-SEARCH",
+      "title": "Descoberta Profunda e Extração Semântica via Firecrawl v2 Multi-Conta",
+      "category": "WEB_SCRAPING_AND_EXTRACTION",
+      "passed": true,
+      "score": 100,
+      "executionMode": "FIRECRAWL_V2_MULTI_KEY",
+      "durationMs": 1910,
+      "sha256Digest": "d03c7098a000757c284fc2044a4045efa9684337f6e92e78e28f38b99d014203"
     }
   ],
-  "sha256GlobalDigest": "e80acf41fda3133220567041771c896078b9d83d776bf7278584d36bd22d12fa",
-  "timestamp": "2026-09-12T23:25:59.879Z"
+  "sha256GlobalDigest": "7ded34e89a4e394a1d9cdadee44f3a3eaf0eaad026a6757afee1cc0182c4e900",
+  "timestamp": "2026-09-12T23:39:56.777Z"
 }

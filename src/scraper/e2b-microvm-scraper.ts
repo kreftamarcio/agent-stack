@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import { z } from "zod";
 import { Sandbox } from "e2b";
+import { E2BKeyPool, type KeyPoolStats } from "../evals/e2b-key-pool.js";
 
 /**
  * 🛡️ E2B MICROVM HEADLESS SCRAPER SCHEMAS & CONTRACTS
@@ -24,6 +25,7 @@ export const MicroVMScrapeResultSchema = z.object({
   httpStatusCode: z.number().int(),
   title: z.string().optional(),
   htmlSnippet: z.string(),
+  fullContent: z.string().optional(),
   extractedData: z.record(z.unknown()),
   sandboxId: z.string().optional(),
   durationMs: z.number().nonnegative(),
@@ -37,18 +39,24 @@ export type MicroVMScrapeResult = z.infer<typeof MicroVMScrapeResultSchema>;
  * 🌐 E2BMicroVMScraper
  * Motor de extração isolado em MicroVM Linux Firecracker na nuvem E2B.
  * Garante IP de datacenter limpo, isolamento de memória, proteção contra scripts maliciosos e destruição instantânea.
+ * Suporta pool multi-chave e failover automático com E2BKeyPool.
  */
 export class E2BMicroVMScraper {
-  private readonly apiKey?: string;
+  private readonly keyPool: E2BKeyPool;
   private readonly defaultMockMode: boolean;
 
-  constructor(options: { apiKey?: string; mockMode?: boolean } = {}) {
-    this.apiKey = options.apiKey !== undefined ? options.apiKey : process.env.E2B_API_KEY;
-    this.defaultMockMode = options.mockMode ?? (!this.apiKey);
+  constructor(options: { apiKey?: string; apiKeys?: string[]; mockMode?: boolean } = {}) {
+    const explicitKeys = options.apiKeys || (options.apiKey !== undefined ? (options.apiKey ? [options.apiKey] : []) : undefined);
+    this.keyPool = new E2BKeyPool({ keys: explicitKeys });
+    this.defaultMockMode = options.mockMode ?? (!this.keyPool.hasKeys());
+  }
+
+  public getKeyPoolStats(): KeyPoolStats {
+    return this.keyPool.getPoolStats();
   }
 
   /**
-   * Executa a extração em MicroVM isolada.
+   * Executa a extração em MicroVM isolada com failover automático.
    */
   public async scrape(rawRequest: MicroVMScrapeRequestInput): Promise<MicroVMScrapeResult> {
     const request = MicroVMScrapeRequestSchema.parse(rawRequest);
@@ -59,70 +67,83 @@ export class E2BMicroVMScraper {
       return this.runMockScrape(request, start);
     }
 
-    if (!this.apiKey) {
+    if (!this.keyPool.hasKeys()) {
       throw new Error("E2B_API_KEY não configurada e mockMode=false. Não é possível instanciar MicroVM.");
     }
 
-    let sandbox: Sandbox | null = null;
     let sandboxId = "unknown";
 
     try {
-      sandbox = await Sandbox.create("base", {
-        apiKey: this.apiKey,
-        timeoutMs: request.timeoutMs,
-      });
-      sandboxId = sandbox.sandboxId;
+      return await this.keyPool.executeWithFailover(async (apiKey) => {
+        let sandbox: Sandbox | null = null;
+        try {
+          sandbox = await Sandbox.create("base", {
+            apiKey,
+            timeoutMs: request.timeoutMs,
+          });
+          sandboxId = sandbox.sandboxId;
 
-      const targetUrlEscaped = request.targetUrl.replace(/"/g, '\\"');
-      const userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36";
-      const cmd = `curl -sL -m 20 -w "\\n___HTTP_CODE___:%{http_code}" -A "${userAgent}" "${targetUrlEscaped}"`;
+          const targetUrlEscaped = request.targetUrl.replace(/"/g, '\\"');
+          const userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36";
+          const cmd = `curl -sL -m 20 -w "\\n___HTTP_CODE___:%{http_code}" -A "${userAgent}" "${targetUrlEscaped}"`;
 
-      const cmdResult = await sandbox.commands.run(cmd);
-      const durationMs = Date.now() - start;
+          const cmdResult = await sandbox.commands.run(cmd);
+          const durationMs = Date.now() - start;
 
-      const rawStdout = cmdResult.stdout || "";
-      const marker = "\n___HTTP_CODE___:";
-      const markerIndex = rawStdout.lastIndexOf(marker);
+          const rawStdout = cmdResult.stdout || "";
+          const marker = "\n___HTTP_CODE___:";
+          const markerIndex = rawStdout.lastIndexOf(marker);
 
-      let htmlContent = rawStdout;
-      let httpStatusCode = cmdResult.exitCode === 0 ? 200 : 500;
+          let htmlContent = rawStdout;
+          let httpStatusCode = cmdResult.exitCode === 0 ? 200 : 500;
 
-      if (markerIndex !== -1) {
-        htmlContent = rawStdout.slice(0, markerIndex).trim();
-        const codeStr = rawStdout.slice(markerIndex + marker.length).trim();
-        const parsedCode = parseInt(codeStr, 10);
-        if (!isNaN(parsedCode) && parsedCode > 0) {
-          httpStatusCode = parsedCode;
+          if (markerIndex !== -1) {
+            htmlContent = rawStdout.slice(0, markerIndex).trim();
+            const codeStr = rawStdout.slice(markerIndex + marker.length).trim();
+            const parsedCode = parseInt(codeStr, 10);
+            if (!isNaN(parsedCode) && parsedCode > 0) {
+              httpStatusCode = parsedCode;
+            }
+          }
+
+          const titleMatch = htmlContent.match(/<title[^>]*>([^<]+)<\/title>/i);
+          const title = titleMatch ? titleMatch[1].trim() : undefined;
+          const isSuccess = httpStatusCode >= 200 && httpStatusCode < 400 && cmdResult.exitCode === 0;
+
+          const payload = {
+            url: request.targetUrl,
+            status: isSuccess ? ("SUCCESS" as const) : ("ERROR" as const),
+            httpStatusCode,
+            title,
+            htmlSnippet: htmlContent.slice(0, 1000),
+            fullContent: htmlContent,
+            extractedData: {
+              contentLength: htmlContent.length,
+              rawExitCode: cmdResult.exitCode,
+            },
+            sandboxId,
+            durationMs,
+            antiBotBypassed: isSuccess,
+          };
+
+          const sha256Digest = crypto
+            .createHash("sha256")
+            .update(JSON.stringify(payload))
+            .digest("hex");
+
+          return MicroVMScrapeResultSchema.parse({
+            ...payload,
+            sha256Digest,
+          });
+        } finally {
+          if (sandbox) {
+            try {
+              await sandbox.kill();
+            } catch {
+              // Encerrado
+            }
+          }
         }
-      }
-
-      const titleMatch = htmlContent.match(/<title[^>]*>([^<]+)<\/title>/i);
-      const title = titleMatch ? titleMatch[1].trim() : undefined;
-      const isSuccess = httpStatusCode >= 200 && httpStatusCode < 400 && cmdResult.exitCode === 0;
-
-      const payload = {
-        url: request.targetUrl,
-        status: isSuccess ? ("SUCCESS" as const) : ("ERROR" as const),
-        httpStatusCode,
-        title,
-        htmlSnippet: htmlContent.slice(0, 1000),
-        extractedData: {
-          contentLength: htmlContent.length,
-          rawExitCode: cmdResult.exitCode,
-        },
-        sandboxId,
-        durationMs,
-        antiBotBypassed: isSuccess,
-      };
-
-      const sha256Digest = crypto
-        .createHash("sha256")
-        .update(JSON.stringify(payload))
-        .digest("hex");
-
-      return MicroVMScrapeResultSchema.parse({
-        ...payload,
-        sha256Digest,
       });
     } catch (err: unknown) {
       const durationMs = Date.now() - start;
@@ -133,6 +154,7 @@ export class E2BMicroVMScraper {
         status: "ERROR" as const,
         httpStatusCode: 500,
         htmlSnippet: "",
+        fullContent: "",
         extractedData: { error: errorMsg },
         sandboxId,
         durationMs,
@@ -148,14 +170,6 @@ export class E2BMicroVMScraper {
         ...payload,
         sha256Digest,
       });
-    } finally {
-      if (sandbox) {
-        try {
-          await sandbox.kill();
-        } catch {
-          // Encerrado
-        }
-      }
     }
   }
 
@@ -165,12 +179,14 @@ export class E2BMicroVMScraper {
   private runMockScrape(request: MicroVMScrapeRequest, start: number): MicroVMScrapeResult {
     const durationMs = Math.max(1, Date.now() - start);
     const mockTitle = `Mock Title for ${new URL(request.targetUrl).hostname}`;
+    const mockHtml = `<html><head><title>${mockTitle}</title></head><body><h1>Simulated Content</h1></body></html>`;
     const payload = {
       url: request.targetUrl,
       status: "SUCCESS" as const,
       httpStatusCode: 200,
       title: mockTitle,
-      htmlSnippet: `<html><head><title>${mockTitle}</title></head><body><h1>Simulated Content</h1></body></html>`,
+      htmlSnippet: mockHtml,
+      fullContent: mockHtml,
       extractedData: {
         mock: true,
         rulesExtracted: Object.keys(request.extractRules).length,

@@ -84,4 +84,18 @@ describe('E2BSandboxHarness - Cloud MicroVM & Mock Evaluator', () => {
     assert.ok(parsed.sandboxId && parsed.sandboxId.length > 0);
     assert.equal(parsed.sha256Digest.length, 64);
   });
+
+  it('deve expor estatísticas do pool de chaves através de getKeyPoolStats', () => {
+    const harness = new E2BSandboxHarness({
+      apiKeys: ['e2b_key_alpha_1111111111', 'e2b_key_beta_2222222222'],
+      mockMode: true,
+    });
+
+    const stats = harness.getKeyPoolStats();
+    assert.equal(stats.totalKeys, 2);
+    assert.equal(stats.healthyKeys, 2);
+    assert.equal(stats.keys.length, 2);
+    assert.equal(stats.keys[0].maskedKey, 'e2b_key_****1111');
+  });
 });
+

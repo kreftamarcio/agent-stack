@@ -12,6 +12,7 @@ import { parseSkillRegistry, SkillDomainSchema } from "../skills-registry/contra
 import { CrawlForgeEngine } from "./engines/crawlforge-engine.js";
 import { GitHubDiscoveryEngine } from "./engines/github-discovery-engine.js";
 import { ZyteEngine } from "./engines/zyte-engine.js";
+import { E2BEngine } from "./engines/e2b-engine.js";
 
 const BOILERPLATE_PATTERNS = [
   /protocolo can[oô]nico e formalizado/i,
@@ -158,11 +159,13 @@ export class ExtremeSkillScraper {
   private githubEngine: GitHubDiscoveryEngine;
   private crawlForgeEngine: CrawlForgeEngine;
   private zyteEngine: ZyteEngine;
+  private e2bEngine: E2BEngine;
 
-  constructor(githubToken?: string, crawlforgeKey?: string, zyteKey?: string) {
+  constructor(githubToken?: string, crawlforgeKey?: string, zyteKey?: string, e2bKey?: string) {
     this.githubEngine = new GitHubDiscoveryEngine(githubToken);
     this.crawlForgeEngine = new CrawlForgeEngine(crawlforgeKey);
     this.zyteEngine = new ZyteEngine(zyteKey);
+    this.e2bEngine = new E2BEngine({ apiKey: e2bKey });
   }
 
   public async fetchUrl(url: string): Promise<string | null> {
@@ -185,6 +188,12 @@ export class ExtremeSkillScraper {
     if (this.zyteEngine.isConfigured()) {
       const zyteContent = await this.zyteEngine.fetchViaZyte(url);
       if (zyteContent) return zyteContent;
+    }
+
+    // 4. Fallback E2B Cloud MicroVM Firecracker (com IP limpo e execução segura)
+    if (this.e2bEngine.isConfigured()) {
+      const e2bContent = await this.e2bEngine.fetchUrl(url);
+      if (e2bContent) return e2bContent;
     }
 
     return null;
