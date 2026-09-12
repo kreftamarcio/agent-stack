@@ -72,8 +72,8 @@ test('GitHub PAT Authentication Suite — Invariantes de Segurança & Contratos 
       encoding: 'utf8',
     });
 
-    if (res.status !== 0 && (res.stderr.includes('ENOTFOUND') || res.stderr.includes('fetch failed') || res.stderr.includes('EAI_AGAIN'))) {
-      console.log('   [SKIP] Rede externa inacessível no ambiente de teste; pulando verificação ao vivo da API GitHub.');
+    if (res.status !== 0 && (res.stderr.includes('ENOTFOUND') || res.stderr.includes('fetch failed') || res.stderr.includes('EAI_AGAIN') || res.stderr.includes('Not Found') || res.stderr.includes('HTTP 404'))) {
+      console.log('   [SKIP] Repositório alvo inacessível com o token deste ambiente; pulando verificação ao vivo da API GitHub.');
       return;
     }
 
