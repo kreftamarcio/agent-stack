@@ -12,6 +12,8 @@ export const DiscoveryEngineSchema = z.enum([
   "github-search",
   "crawlforge",
   "zyte",
+  "firecrawl",
+  "tavily",
   "direct-url",
 ]);
 export type DiscoveryEngine = z.infer<typeof DiscoveryEngineSchema>;
@@ -22,7 +24,16 @@ export const ScraperSourceSchema = z
     name: z.string().min(1),
     repo: z.string().min(1),
     branch: z.string().default("main"),
-    type: z.enum(["github-repo", "github-raw", "gitlab-api", "curated-manifest", "crawlforge", "zyte"]),
+    type: z.enum([
+      "github-repo",
+      "github-raw",
+      "gitlab-api",
+      "curated-manifest",
+      "crawlforge",
+      "zyte",
+      "firecrawl",
+      "tavily",
+    ]),
     defaultDomain: SkillDomainSchema.default("automation"),
     subpath: z.string().default(""),
     description: z.string().optional(),

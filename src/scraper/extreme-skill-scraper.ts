@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   DiscoveryTarget,
@@ -63,13 +63,13 @@ export function classifyDomain(id: string, description: string): string {
   if (/\b(hallucinat(ion|ions)?|grounding|factual|doubt|citations?)\b/.test(text)) {
     return "anti-hallucination";
   }
-  if (/\b(tests?|testing|lint(ing)?|quality|reviews?|code-reviews?|tdd|inspect(ion)?|verif(y|ication)?|benchmarks?|diagnos(e|tic|tics)?)\b/.test(text)) {
+  if (/\b(tests?|testing|lint(ing)?|quality|reviews?|code-reviews?|tdd|inspect(ion)?|verif(y|ication)?|benchmarks?|diagnos(e|tic|tics)?|deepeval|ragas|promptfoo|swe-bench)\b/.test(text)) {
     return "quality";
   }
-  if (/\b(rag|retrieval|vectors?|embeddings?|knowledge|search-engines?)\b/.test(text)) {
+  if (/\b(rag|retrieval|vectors?|embeddings?|knowledge|search-engines?|rerank(ing)?|colbert|qdrant|milvus|chroma|pinecone)\b/.test(text)) {
     return "rag";
   }
-  if (/\b(mlops|trainings?|fine-tun(ing)?|models?|evals?|datasets?)\b/.test(text)) {
+  if (/\b(mlops|trainings?|fine-tun(ing)?|models?|evals?|datasets?|infer(ence)?|serving|vllm|litellm|tensorrt|sglang|weights?|huggingface|lora|qlora|dpo|grpo|unsloth)\b/.test(text)) {
     return "mlops";
   }
   if (/\b(distributed|databases?|sql|postgres|lake|delta|spark|redis|queues?|mesh|sagas?)\b/.test(text)) {
@@ -81,7 +81,7 @@ export function classifyDomain(id: string, description: string): string {
   if (/\b(integrations?|apis?|mcp|webhooks?|github|gitlab|clickup|slack|rest)\b/.test(text)) {
     return "integration";
   }
-  if (/\b(agents?|multi-agents?|swarms?|orchestrat(or|ion)?|decisions?|founders?|personas?|guidelines?)\b/.test(text)) {
+  if (/\b(agents?|multi-agents?|swarms?|orchestrat(or|ion)?|decisions?|founders?|personas?|guidelines?|langgraph|smolagents)\b/.test(text)) {
     return "agents";
   }
   return "automation";
@@ -132,16 +132,16 @@ export function sanitizeIdentity(content: string): string {
 
 export const CURATED_GLOBAL_TARGETS: DiscoveryTarget[] = [
   { repo: "anthropics/skills", branch: "main", prefix: "skills", category: "core-anthropic" },
+  { repo: "TerminalSkills/skills", branch: "main", prefix: "skills", category: "devops-testing-code-review" },
+  { repo: "affaan-m/everything-claude-code", branch: "main", prefix: "skills", category: "elite-coding" },
+  { repo: "wshobson/agents", branch: "main", prefix: "plugins", category: "enterprise-agents" },
   { repo: "ComposioHQ/awesome-claude-skills", branch: "master", prefix: "", category: "composio-ecosystem" },
   { repo: "muratcankoylan/Agent-Skills-for-Context-Engineering", branch: "main", prefix: "skills", category: "context-engineering" },
-  { repo: "affaan-m/ECC", branch: "main", prefix: "skills", category: "elite-coding" },
+  { repo: "mxyhi/ok-skills", branch: "main", prefix: "", category: "software-craft" },
   { repo: "K-Dense-AI/scientific-agent-skills", branch: "main", prefix: "skills", category: "science" },
   { repo: "calesthio/OpenMontage", branch: "main", prefix: "skills", category: "video-motion" },
-  { repo: "wshobson/agents", branch: "main", prefix: "plugins", category: "enterprise-agents" },
   { repo: "Imbad0202/academic-research-skills", branch: "main", prefix: "skills", category: "research" },
   { repo: "Shubhamsaboo/awesome-llm-apps", branch: "main", prefix: "", category: "llm-apps" },
-  { repo: "mxyhi/ok-skills", branch: "main", prefix: "", category: "software-craft" },
-  { repo: "TerminalSkills/skills", branch: "main", prefix: "skills", category: "devops-testing" },
   { repo: "zytedata/claude-skills", branch: "main", prefix: "skills", category: "web-data" },
   { repo: "e2b-dev/awesome-ai-agents", branch: "main", prefix: "", category: "agent-ecosystem" },
   { repo: "Significant-Gravitas/AutoGPT", branch: "master", prefix: "", category: "autonomous-agents" },
@@ -208,18 +208,32 @@ export class ExtremeSkillScraper {
       return null;
     }
 
-    const rawName = fm.fields.title || fm.fields.name || idCandidate;
-    const name = rawName.includes("-")
+    const rawName = (fm.fields.title || fm.fields.name || idCandidate).trim();
+    let name = rawName.includes("-")
       ? rawName
           .split("-")
           .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
           .join(" ")
       : rawName.charAt(0).toUpperCase() + rawName.slice(1);
 
-    const description =
+    if (name.length < 3) {
+      name = idCandidate.charAt(0).toUpperCase() + idCandidate.slice(1);
+    }
+    if (name.length > 120) {
+      name = name.slice(0, 117) + "...";
+    }
+
+    let description =
       fm.fields.description ||
       fm.fields.title ||
       sanitizedMarkdown.slice(0, 300).replace(/[#\-*`]/g, "").trim();
+
+    if (description.length < 10) {
+      description = `Skill canônica ${name} para fluxos autônomos e auditoria de software.`;
+    }
+    if (description.length > 300) {
+      description = description.slice(0, 297) + "...";
+    }
 
     const license = fm.fields.license || "MIT";
     const wordCount = fm.body.split(/\s+/).filter(Boolean).length;
@@ -251,6 +265,49 @@ export class ExtremeSkillScraper {
   }
 
   /**
+   * Varre um diretório local com skills (ex.: ~/.gemini/config/skills)
+   */
+  public mineLocalDirectory(
+    dirPath: string,
+    options: Partial<ScraperCliOptions> = {},
+  ): ScrapedSkillCandidate[] {
+    const minScore = options.minScore ?? 3;
+    const query = options.searchQuery ? new RegExp(options.searchQuery, "i") : null;
+    const candidates: ScrapedSkillCandidate[] = [];
+
+    if (!existsSync(dirPath)) return [];
+
+    const entries = readdirSync(dirPath, { withFileTypes: true });
+
+    for (const ent of entries) {
+      if (!ent.isDirectory()) continue;
+      const skillId = ent.name.toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+      if (query && !query.test(skillId)) continue;
+
+      const skillFilePath = join(dirPath, ent.name, "SKILL.md");
+      if (!existsSync(skillFilePath)) continue;
+
+      try {
+        const rawContent = readFileSync(skillFilePath, "utf8");
+        const evalResult = this.evaluateSkill(
+          rawContent,
+          "local-global-catalog",
+          `file://${skillFilePath}`,
+          skillId,
+        );
+
+        if (evalResult && evalResult.passedAudit && evalResult.score >= minScore) {
+          candidates.push(evalResult);
+        }
+      } catch {
+        continue;
+      }
+    }
+
+    return candidates;
+  }
+
+  /**
    * Executa varredura profunda em repositórios alvo com controle de concorrência
    */
   public async mineTargets(
@@ -258,10 +315,39 @@ export class ExtremeSkillScraper {
     options: Partial<ScraperCliOptions> = {},
   ): Promise<ScrapedSkillCandidate[]> {
     const concurrency = options.concurrency ?? 12;
-    const minScore = options.minScore ?? 4;
+    const minScore = options.minScore ?? 3;
     const candidates: ScrapedSkillCandidate[] = [];
     const seenIds = new Set<string>();
+    const queryRegex = options.searchQuery ? new RegExp(options.searchQuery, "i") : null;
 
+    // 1. Se houver busca no GitHub Code Search
+    if (options.useGitHubSearch && options.searchQuery) {
+      const searchItems = await this.githubEngine.searchSkillFiles(
+        `${options.searchQuery} filename:SKILL.md`,
+      );
+      for (const item of searchItems) {
+        const parts = item.path.split("/");
+        const idCandidate = (parts.length >= 2 ? parts[parts.length - 2] : parts[0])
+          .toLowerCase()
+          .replace(/[^a-z0-9-]+/g, "-")
+          .replace(/^-+|-+$/g, "");
+
+        if (!idCandidate || seenIds.has(idCandidate)) continue;
+        seenIds.add(idCandidate);
+
+        const rawContent = await this.githubEngine.fetchRaw(item.repo, "main", item.path);
+        if (!rawContent) continue;
+
+        const rawUrl = `https://raw.githubusercontent.com/${item.repo}/main/${item.path}`;
+        const evalResult = this.evaluateSkill(rawContent, item.repo, rawUrl, idCandidate);
+
+        if (evalResult && evalResult.passedAudit && evalResult.score >= minScore) {
+          candidates.push(evalResult);
+        }
+      }
+    }
+
+    // 2. Varredura nos alvos configurados
     for (const target of targets) {
       const skillPaths = await this.githubEngine.fetchRepoTree(target.repo, target.branch);
       const filteredPaths: Array<{ path: string; skillId: string }> = [];
@@ -274,6 +360,10 @@ export class ExtremeSkillScraper {
           .replace(/^-+|-+$/g, "");
 
         if (!idCandidate || idCandidate === "skills" || idCandidate === "modules" || seenIds.has(idCandidate)) {
+          continue;
+        }
+
+        if (queryRegex && !queryRegex.test(idCandidate) && !queryRegex.test(p)) {
           continue;
         }
 
