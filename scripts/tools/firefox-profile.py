@@ -14,7 +14,7 @@ def main():
         print("\nExemplos:")
         print("  firefox-profile Taco")
         print("  firefox-profile q1digital")
-        print("  firefox-profile kreftamarcio1")
+        print("  firefox-profile sheenabrantleybfl8f-png")
         print("  firefox-profile 'Perfil 4'")
         print("  firefox-profile list")
         sys.exit(0)

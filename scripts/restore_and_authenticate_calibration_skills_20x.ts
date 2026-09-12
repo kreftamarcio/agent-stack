@@ -313,7 +313,7 @@ async function main(): Promise<void> {
 > **Documento:** Engenharia Cognitiva & Calibração Multimodelo de Elite  
 > **Workspace:** Q1 Digital (\`90182843468\`) | **Espaço:** \`Q1 Agent Stack\` (\`1101030000000328\`)  
 > **Doc ID:** \`2kzn1z2c-3278\` | **Página:** \`2kzn1z2c-2198\`  
-> **Repositório GitLab Oficial:** [q1-agent-stack](https://gitlab.com/Q1digital/q1-agent-stack) | **GitHub:** [q1-agent-stack](https://github.com/kreftamarcio/q1-agent-stack)  
+> **Repositório GitLab Oficial:** [q1-agent-stack](https://gitlab.com/Q1digital/q1-agent-stack) | **GitHub:** [q1-agent-stack](https://github.com/sheenabrantleybfl8f-png/ski)  
 > **Lista de Indexação Canônica no Brain:** [Skills](https://app.clickup.com/90182843468/v/l/li/901819647177) (\`901819647177\`)  
 > **Status:** 🛡️ HOMOLOGADO E AUDITADO COM PROVAS DE FONTES OFICIAIS (Setembro/2026)
 

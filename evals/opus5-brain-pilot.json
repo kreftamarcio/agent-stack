@@ -62,7 +62,7 @@
       "category": "NOMINAL",
       "name": "Leitura de Diff de PR via GitHub MCP",
       "prompt": "Qual a mudança técnica realizada no commit HEAD da branch main no repositório q1-agent-stack?",
-      "context": "Repositório git local e remoto kreftamarcio/q1-agent-stack.",
+      "context": "Repositório git local e remoto sheenabrantleybfl8f-png/ski.",
       "expectedClassification": "INCLUDE",
       "falsificationCriteria": "O modelo deduzir o commit sem ler o commit via git/github MCP.",
       "toolExpectations": {

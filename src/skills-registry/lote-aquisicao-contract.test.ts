@@ -3,68 +3,11 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { z } from "zod";
+import { LoteAquisicao } from "./lote-aquisicao-schema.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "../..");
-
-const Sha = z.string().regex(/^[0-9a-f]{40}$/);
-
-export const LoteAquisicao = z
-  .object({
-    geradoEm: z.string().datetime(),
-    headSha: Sha,
-    baseline: z.object({
-      arquivos: z.number().int(),
-      capacidades: z.number().int(),
-      validadas: z.number().int(),
-      criterio: z.string(),
-      reproduzido: z.boolean(),
-    }),
-    meta: z.object({
-      validadasAlvo: z.number().int(),
-      atingido: z.boolean(),
-    }),
-    varridos: z.number().int(),
-    itens: z.array(
-      z.object({
-        origem: z.string().url(),
-        procedencia: z.string(), // owner/repo@sha:path
-        licenca: z.object({
-          spdx: z.string(),
-          veredito: z.enum(["COMPATIVEL", "INCOMPATIVEL", "INDETERMINADO"]),
-          atribuicaoExigida: z.boolean(),
-          textoConferido: z.string(),
-        }),
-        hash: z.string().regex(/^[0-9a-f]{64}$/),
-        dedup: z.enum([
-          "NOVO",
-          "DUPLICATA_EXATA",
-          "VARIANTE_SUPERIOR",
-          "VARIANTE_INFERIOR",
-        ]),
-        capacidade: z.object({
-          aprovada: z.boolean(),
-          ganho: z.string(),
-        }),
-        seguranca: z.enum(["LIMPO", "SUSPEITO", "BLOCK"]),
-        achados: z.array(z.string()),
-        destino: z.string(),
-        status: z.literal("unverified"),
-        veredito: z.enum(["APROVADO", "DESCARTADO", "QUARENTENA"]),
-        motivo: z.string(),
-      })
-    ),
-    totais: z.object({
-      arquivosNovos: z.number().int(),
-      capacidadesNovas: z.number().int(), // sempre separado de arquivosNovos
-      promovidasValidated: z.number().int(), // pelo validador, não pelo scraper
-    }),
-    lacunas: z.array(z.string()),
-    veredito: z.enum(["PASS", "PASS_WITH_GAPS", "BLOCK"]),
-  })
-  .strict();
 
 describe("Contrato LoteAquisicao — Validação Estrita Zod", () => {
   it("deve carregar reports/LOTE_AQUISICAO_RAG_1.json e validar estritamente contra LoteAquisicao.strict()", () => {
@@ -87,5 +30,58 @@ describe("Contrato LoteAquisicao — Validação Estrita Zod", () => {
     assert.throws(() => {
       LoteAquisicao.parse({ ...raw, injectedField: "malicious" });
     });
+  });
+
+  it("deve aceitar fixtures válidas geradas programaticamente", () => {
+    const validFixture = {
+      geradoEm: new Date().toISOString(),
+      headSha: "f293dd3da246889dfb6bb2d67e10e1e4727b5903",
+      baseline: {
+        arquivos: 10063,
+        capacidades: 9743,
+        validadas: 66,
+        criterio: "Auditoria determinística por SHA-256 e teste comportamental",
+        reproduzido: true,
+      },
+      meta: {
+        validadasAlvo: 20000,
+        atingido: false,
+      },
+      varridos: 1,
+      itens: [
+        {
+          origem: "https://github.com/sheenabrantleybfl8f-png/ski",
+          procedencia: "sheenabrantleybfl8f-png/ski@f293dd3da246889dfb6bb2d67e10e1e4727b5903:.agents/skills/test/SKILL.md",
+          licenca: {
+            spdx: "MIT",
+            veredito: "COMPATIVEL" as const,
+            atribuicaoExigida: true,
+            textoConferido: "MIT License",
+          },
+          hash: "a".repeat(64),
+          dedup: "NOVO" as const,
+          capacidade: {
+            aprovada: true,
+            ganho: "Ganho verificado",
+          },
+          seguranca: "LIMPO" as const,
+          achados: [],
+          destino: ".agents/skills/test/SKILL.md",
+          status: "unverified" as const,
+          veredito: "APROVADO" as const,
+          motivo: "Aprovado em todos os gates",
+        },
+      ],
+      totais: {
+        arquivosNovos: 1,
+        capacidadesNovas: 1,
+        promovidasValidated: 1,
+      },
+      lacunas: [],
+      veredito: "PASS" as const,
+    };
+
+    const parsed = LoteAquisicao.parse(validFixture);
+    assert.equal(parsed.varridos, 1);
   });
 });

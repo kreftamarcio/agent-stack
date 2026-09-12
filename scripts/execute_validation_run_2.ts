@@ -368,7 +368,7 @@ async function executeRun2(): Promise<SkillRun2Result[]> {
       });
 
       // Caso 2: Resolução determinística de membros
-      const registeredMembers = ["Marcio Krefta", "Q1digital"];
+      const registeredMembers = ["Sheena Brantley", "Q1digital"];
       const candidate = "NonExistentDeveloper";
       const memberFound = registeredMembers.includes(candidate);
       cases.push({

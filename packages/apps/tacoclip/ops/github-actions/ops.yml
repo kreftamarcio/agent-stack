@@ -5,7 +5,7 @@
 #   .github/workflows/ops.yml
 # O token de integração não tem escopo `workflow` (403 do GitHub), então o
 # passo final é seu, pela UI — link direto com o nome já preenchido:
-#   https://github.com/kreftamarcio/tacoclip1/new/main?filename=.github/workflows/ops.yml
+#   https://github.com/sheenabrantleybfl8f-png/tacoclip/new/main?filename=.github/workflows/ops.yml
 # Cole o conteúdo deste arquivo lá e faça commit na main.
 #
 # SEGREDOS (uma vez, em Settings → Secrets and variables → Actions):
@@ -115,7 +115,7 @@ jobs:
           URL="https://api.vercel.com/v13/deployments?forceNew=1"
           [ -n "${VERCEL_TEAM_ID:-}" ] && URL="$URL&teamId=$VERCEL_TEAM_ID"
           body=$(jq -n '{name:"tacoclip1", project:"tacoclip1", target:"production",
-            gitSource:{type:"github", org:"kreftamarcio", repo:"tacoclip1", ref:"main"}}')
+            gitSource:{type:"github", org:"sheenabrantleybfl8f-png", repo:"tacoclip1", ref:"main"}}')
           code=$(curl -s -o /tmp/deploy.json -w "%{http_code}" -X POST "$URL"             -H "Authorization: Bearer $VERCEL_TOKEN" -H "Content-Type: application/json" -d "$body")
           if [ "$code" -ge 200 ] && [ "$code" -lt 300 ]; then
             echo "✓ Redeploy disparado: $(jq -r '.url // empty' /tmp/deploy.json)"

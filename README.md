@@ -191,4 +191,4 @@ Seção mantida deliberadamente: documentação que corre à frente da implement
 - `PACKAGES_MANIFEST.md` existe na raiz e em `docs/` com o mesmo conteúdo.
 
 ---
-Desenvolvido por **Marcio Krefta** — Q1 Digital
+Desenvolvido por **Sheena Brantley** — Q1 Digital

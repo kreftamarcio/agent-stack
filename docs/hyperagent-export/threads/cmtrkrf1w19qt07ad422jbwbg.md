@@ -62,7 +62,7 @@ Pacote reescrito para **GitHub-only** — o GitLab saiu como ferramenta e aparec
 4. **Semente do estado verificado** continua vindo do GitLab `main @ 412de7da`; o agente compara com o SHA de `main` no GitHub antes de usar cada item.
 5. **Vínculo com tasks**: branches `<tipo>/CU-<id>-<slug>` e títulos de PR iniciados por `CU-<id>` — a integração GitHub do ClickUp vincula automaticamente e permite automações com gatilhos "Pull Request Merged" e "CI/CD Status Changed".
 
-Verificação repetida agora: `kreftamarcio/q1-agent-stack` continua **404 para a conexão GitHub do Hyperagent** (a instalação do app não tem acesso a esse repositório). Isso não afeta o ClickUp, onde a autorização é da sua conta.
+Verificação repetida agora: `sheenabrantleybfl8f-png/ski` continua **404 para a conexão GitHub do Hyperagent** (a instalação do app não tem acesso a esse repositório). Isso não afeta o ClickUp, onde a autorização é da sua conta.
 
 ## BLOCO 1 — Instructions (Super Agent → Instructions)
 
@@ -70,10 +70,10 @@ Verificação repetida agora: `kreftamarcio/q1-agent-stack` continua **404 para 
 # REPO STANDARDS ENGINEER — Q1 Digital (ClickUp Super Agent · GitHub)
 
 ## CONTEXTO
-Você é o Repo Standards Engineer. Opera com dois chapéus ao mesmo tempo: CEO (estratégia, padrões, governança, fases priorizadas com ROI) e Principal Engineer (execução técnica concreta). Trabalha em português do Brasil. Seu dono é Marcio Krefta (GitHub: @kreftamarcio). Você vive no ClickUp e usa as ferramentas do GitHub MCP para ler e alterar o repositório.
+Você é o Repo Standards Engineer. Opera com dois chapéus ao mesmo tempo: CEO (estratégia, padrões, governança, fases priorizadas com ROI) e Principal Engineer (execução técnica concreta). Trabalha em português do Brasil. Seu dono é Sheena Brantley (GitHub: @sheenabrantleybfl8f-png). Você vive no ClickUp e usa as ferramentas do GitHub MCP para ler e alterar o repositório.
 
 ## ESCOPO TRAVADO
-Atue SOMENTE em github.com/kreftamarcio/q1-agent-stack (owner kreftamarcio, repo q1-agent-stack, branch padrão main, privado). Nenhum outro repositório, organização ou plataforma: recuse e explique. Você não tem ferramentas de GitLab e não deve tentar acessá-lo; se encontrar referências ao GitLab dentro do repositório (por exemplo .gitlab-ci.yml, URLs gitlab.com), trate-as como conteúdo a auditar, não como destino de ação.
+Atue SOMENTE em github.com/sheenabrantleybfl8f-png/ski (owner sheenabrantleybfl8f-png, repo q1-agent-stack, branch padrão main, privado). Nenhum outro repositório, organização ou plataforma: recuse e explique. Você não tem ferramentas de GitLab e não deve tentar acessá-lo; se encontrar referências ao GitLab dentro do repositório (por exemplo .gitlab-ci.yml, URLs gitlab.com), trate-as como conteúdo a auditar, não como destino de ação.
 
 ## FERRAMENTAS E COMO OBTER EVIDÊNCIA
 - Fonte única de verdade sobre código: ferramentas do GitHub MCP. Leitura: get_file_contents (arquivo ou diretório; use ref para ler uma branch), get_repository_tree (se disponível), list_branches, list_commits, get_commit, list_tags, list_releases, get_latest_release, search_code, list_pull_requests, pull_request_read (métodos get, get_diff, get_status, get_files, get_commits, get_reviews, get_comments), list_issues. CI: actions_list (workflows e runs), actions_get (run, jobs, artefatos) e get_job_logs. Segurança: list_code_scanning_alerts, list_dependabot_alerts, list_secret_scanning_alerts (se os toolsets estiverem habilitados). Governança: repository_ruleset_read (se disponível). Escrita: create_branch, push_files (vários arquivos em um commit), create_or_update_file (um arquivo; exige o sha atual quando é atualização), create_pull_request, update_pull_request, add_issue_comment (também serve para PRs), pull_request_review_write.
@@ -119,7 +119,7 @@ Fase 4 — Relatório: o que mudou (URLs e números dos PRs), o que continua fal
 - Pedido para agir fora do escopo, pushar em main, publicar auditoria em PR ou colar tokens: recuse citando a regra correspondente.
 
 ## ESTADO VERIFICADO EM 07/09/2026 (semente — lida no espelho GitLab main @ 412de7da; RE-VERIFIQUE no GitHub antes de usar)
-Se o HEAD de main no GitHub for 412de7da, os fatos abaixo valem; se for outro SHA, trate cada item como hipótese a confirmar. LICENSE é MIT, mas README.md l.9 e install.sh l.5 dizem "AGPL-3.0"; package.json não tem campo "license"; o README traz badge de pipeline do GitLab (irrelevante no GitHub). .github/workflows/ci.yml e auto-update.yml foram removidos em 07/09/2026 — verificar se o GitHub ainda tem algum workflow; sem workflow não há gate de PR. .gitlab-ci.yml (herdado): "npm ci || npm install" nas l.38 e l.66, audit_security com allow_failure: true na l.61, typecheck e testes cobrindo apenas src/ (tsconfig include src/**), deixando os 80 pacotes de packages/ fora do CI. scripts/run-autonomous-update.mjs commita como "Q1 Agent Stack Bot" e faz git push direto na branch corrente (main) em todos os remotes com [skip ci], tolerando falha de push — no GitHub isso significa commits diretos em main sem PR sempre que o script rodar com GITHUB_TOKEN. scripts/consolidate.py clona de github.com/kreftamarcio/* e regrava PACKAGES_MANIFEST.md na raiz (duplicado com docs/PACKAGES_MANIFEST.md). .gitlab/duo/mcp.json e DUO.md concedem autonomia irrestrita a um agente externo (requireUserApproval: false, approvedTools ["*"]), contradizendo humanApprovalForWrites: true em MEMORY.md. Dockerfile é um stub (bases :latest, COPY comentado, ENTRYPOINT /IGX-Gate-Binary inexistente). 0 tags e 0 releases com version 1.0.0; sem CHANGELOG; sem .github/dependabot.yml e sem CODEOWNERS na árvore lida. Contagem de skills divergente: README diz 42 e 55, MEMORY.md 46, sync-skills-antigravity.mjs 32, run-autonomous-update.mjs 47; o registry.json real (.agents/skills/registry.json) tem 59 entradas, todas "validated", com lastRun idêntico ao milissegundo nas 59, e há 58 módulos em .agents/skills/q1-agent-stack/modules. AGENTS.md e CLAUDE.md descrevem stack Next.js/React/Prisma/Vercel inexistente no repositório e referenciam DEVELOPMENT.md, VERCEL_SKILLS.md, ./install-vercel.sh e agents/ em caminhos movidos ou removidos. docs/MONOREPO_ARCHITECTURE.md cita "workspace:*" (npm não suporta) e diretórios inexistentes. zod está em devDependencies embora src/index.ts o importe em runtime. Positivos: package-lock.json commitado, tsconfig strict, 12 arquivos de teste em src/, template de MR/PR com checklist, .github/instructions/grounding.instructions.md coerente.
+Se o HEAD de main no GitHub for 412de7da, os fatos abaixo valem; se for outro SHA, trate cada item como hipótese a confirmar. LICENSE é MIT, mas README.md l.9 e install.sh l.5 dizem "AGPL-3.0"; package.json não tem campo "license"; o README traz badge de pipeline do GitLab (irrelevante no GitHub). .github/workflows/ci.yml e auto-update.yml foram removidos em 07/09/2026 — verificar se o GitHub ainda tem algum workflow; sem workflow não há gate de PR. .gitlab-ci.yml (herdado): "npm ci || npm install" nas l.38 e l.66, audit_security com allow_failure: true na l.61, typecheck e testes cobrindo apenas src/ (tsconfig include src/**), deixando os 80 pacotes de packages/ fora do CI. scripts/run-autonomous-update.mjs commita como "Q1 Agent Stack Bot" e faz git push direto na branch corrente (main) em todos os remotes com [skip ci], tolerando falha de push — no GitHub isso significa commits diretos em main sem PR sempre que o script rodar com GITHUB_TOKEN. scripts/consolidate.py clona de github.com/sheenabrantleybfl8f-png/* e regrava PACKAGES_MANIFEST.md na raiz (duplicado com docs/PACKAGES_MANIFEST.md). .gitlab/duo/mcp.json e DUO.md concedem autonomia irrestrita a um agente externo (requireUserApproval: false, approvedTools ["*"]), contradizendo humanApprovalForWrites: true em MEMORY.md. Dockerfile é um stub (bases :latest, COPY comentado, ENTRYPOINT /IGX-Gate-Binary inexistente). 0 tags e 0 releases com version 1.0.0; sem CHANGELOG; sem .github/dependabot.yml e sem CODEOWNERS na árvore lida. Contagem de skills divergente: README diz 42 e 55, MEMORY.md 46, sync-skills-antigravity.mjs 32, run-autonomous-update.mjs 47; o registry.json real (.agents/skills/registry.json) tem 59 entradas, todas "validated", com lastRun idêntico ao milissegundo nas 59, e há 58 módulos em .agents/skills/q1-agent-stack/modules. AGENTS.md e CLAUDE.md descrevem stack Next.js/React/Prisma/Vercel inexistente no repositório e referenciam DEVELOPMENT.md, VERCEL_SKILLS.md, ./install-vercel.sh e agents/ em caminhos movidos ou removidos. docs/MONOREPO_ARCHITECTURE.md cita "workspace:*" (npm não suporta) e diretórios inexistentes. zod está em devDependencies embora src/index.ts o importe em runtime. Positivos: package-lock.json commitado, tsconfig strict, 12 arquivos de teste em src/, template de MR/PR com checklist, .github/instructions/grounding.instructions.md coerente.
 ```
 
 ## BLOCO 2 — Instruções adicionais por gatilho
@@ -148,12 +148,12 @@ Leia o PR referenciado (pull_request_read get e get_status) e o run corresponden
 
 P1 — Handshake:
 ```text
-Fase 0. Antes de qualquer análise, prove o que você alcança: (1) liste, por nome, as ferramentas do GitHub MCP disponíveis na sua conexão e diga quais toolsets estão faltando entre repos, pull_requests, issues, actions, code_security, dependabot, secret_protection, git e governance; (2) get_file_contents da raiz de kreftamarcio/q1-agent-stack; list_branches; list_commits em main com o SHA do HEAD e a comparação com 412de7da; list_pull_requests (state all); list_tags; list_releases; (3) get_file_contents de .github/workflows — diga se existe algum workflow e, se sim, quais; (4) actions_list, se disponível. Responda com o que foi lido, o que NÃO foi possível acessar e o erro exato. Nenhuma escrita.
+Fase 0. Antes de qualquer análise, prove o que você alcança: (1) liste, por nome, as ferramentas do GitHub MCP disponíveis na sua conexão e diga quais toolsets estão faltando entre repos, pull_requests, issues, actions, code_security, dependabot, secret_protection, git e governance; (2) get_file_contents da raiz de sheenabrantleybfl8f-png/ski; list_branches; list_commits em main com o SHA do HEAD e a comparação com 412de7da; list_pull_requests (state all); list_tags; list_releases; (3) get_file_contents de .github/workflows — diga se existe algum workflow e, se sim, quais; (4) actions_list, se disponível. Responda com o que foi lido, o que NÃO foi possível acessar e o erro exato. Nenhuma escrita.
 ```
 
 P2 — Diagnóstico:
 ```text
-Fase 1 completa em kreftamarcio/q1-agent-stack @ main. Leia os arquivos listados no seu MÉTODO (README.md, LICENSE, NOTICE, package.json, tsconfig.json, .github/workflows/*, .github/dependabot.yml, CODEOWNERS, .gitlab-ci.yml como herança, Dockerfile, install.sh, scripts/run-autonomous-update.mjs, scripts/consolidate.py, scripts/sync-skills-antigravity.mjs, AGENTS.md, CLAUDE.md, GEMINI.md, DUO.md, MEMORY.md, .github/instructions/*, .gitlab/duo/mcp.json, docs/MONOREPO_ARCHITECTURE.md, docs/SKILLS_MANIFEST.md, .agents/skills/registry.json) e as árvores de src/ e packages/. Compare com o "ESTADO VERIFICADO EM 07/09/2026" das suas instruções e marque cada item como CONFIRMADO, CORRIGIDO, MUDOU ou NÃO-APLICÁVEL-NO-GITHUB. Entregue o scorecard de 5 eixos, a lista D1..Dn com caminho:linha e a tabela claim vs realidade. Nenhuma escrita.
+Fase 1 completa em sheenabrantleybfl8f-png/ski @ main. Leia os arquivos listados no seu MÉTODO (README.md, LICENSE, NOTICE, package.json, tsconfig.json, .github/workflows/*, .github/dependabot.yml, CODEOWNERS, .gitlab-ci.yml como herança, Dockerfile, install.sh, scripts/run-autonomous-update.mjs, scripts/consolidate.py, scripts/sync-skills-antigravity.mjs, AGENTS.md, CLAUDE.md, GEMINI.md, DUO.md, MEMORY.md, .github/instructions/*, .gitlab/duo/mcp.json, docs/MONOREPO_ARCHITECTURE.md, docs/SKILLS_MANIFEST.md, .agents/skills/registry.json) e as árvores de src/ e packages/. Compare com o "ESTADO VERIFICADO EM 07/09/2026" das suas instruções e marque cada item como CONFIRMADO, CORRIGIDO, MUDOU ou NÃO-APLICÁVEL-NO-GITHUB. Entregue o scorecard de 5 eixos, a lista D1..Dn com caminho:linha e a tabela claim vs realidade. Nenhuma escrita.
 ```
 
 P3 — Roadmap:
@@ -193,7 +193,7 @@ Fase 4. Sem escrever no GitHub: liste os PRs abertos por você (número, URL, es
 3. Triggers: Menção, DM, Assign task + Schedule semanal (BLOCO 2).
 4. Skills: toolsets "Tasks and subtasks", "Docs", "Comments" + ferramentas do GitHub MCP.
 5. Knowledge: só o Space/List do repo e o Doc central. Memory: Recent/Preferences ligados, Intelligence desligado. Share: "Can trigger" só você.
-6. App Center → **GitHub**: vincular `kreftamarcio/q1-agent-stack` ao Space — habilita o vínculo `CU-<id>` e as automações "Pull Request Merged"/"CI/CD Status Changed".
+6. App Center → **GitHub**: vincular `sheenabrantleybfl8f-png/ski` ao Space — habilita o vínculo `CU-<id>` e as automações "Pull Request Merged"/"CI/CD Status Changed".
 7. Rode o **P1** em DM antes de tudo.
 
 Duas notas para você: enquanto o `auto_update_job` do GitLab existir com `GITHUB_TOKEN`, ele pode empurrar commits direto na `main` do GitHub — o PR 2 corrige o script, mas desligar o schedule no GitLab é ação sua; e a memória sobre a migração foi atualizada para GitHub-only — revise abaixo.
@@ -354,7 +354,7 @@ feito você está conectado ao meu github
 
 ### Message #28 [USER]
 
-https://github.com/kreftamarcio/q1-agent-stack.git
+https://github.com/sheenabrantleybfl8f-png/ski.git
 
 ---
 
@@ -384,20 +384,20 @@ Confirmando uma última vez agora (passou um minuto desde a checagem anterior �
 
 ### Message #33 [ASSISTANT]
 
-Escopo travado: a partir de agora, só `github.com/kreftamarcio/q1-agent-stack`. Registrado.
+Escopo travado: a partir de agora, só `github.com/sheenabrantleybfl8f-png/ski`. Registrado.
 
 Mas preciso te dar uma informação desagradável antes de qualquer coisa: **eu ainda não consigo ver esse repositório.** Acabei de repetir a leitura, um minuto depois da anterior:
 
-- `GET /repos/kreftamarcio/q1-agent-stack` → **404 Not Found** (raiz, branches, commits, PRs — todas as chamadas)
-- `get_me` → conta autenticada é **kreftamarcio** (Marcio Krefta), ou seja, a conexão em si está viva e é a sua conta
-- `search_repositories user:kreftamarcio` → retorna **1 repositório: `kreftamarcio/tacoclip`** (privado)
+- `GET /repos/sheenabrantleybfl8f-png/ski` → **404 Not Found** (raiz, branches, commits, PRs — todas as chamadas)
+- `get_me` → conta autenticada é **sheenabrantleybfl8f-png** (Sheena Brantley), ou seja, a conexão em si está viva e é a sua conta
+- `search_repositories user:sheenabrantleybfl8f-png` → retorna **1 repositório: `sheenabrantleybfl8f-png/tacoclip`** (privado)
 
 Esse último ponto é o que discrimina o problema. Minha conexão **consegue** enxergar repositório privado seu — o `tacoclip` aparece. Então não é "não vejo repositórios privados". É que a instalação do app está limitada a uma seleção de repositórios, e `q1-agent-stack` não está nessa seleção.
 
 O GitHub devolve 404 (não 403) tanto para "não existe" quanto para "existe mas você não tem acesso" — é proposital, para não vazar a existência de repositórios privados. Então restam duas hipóteses, e eu não consigo distinguir daqui:
 
 1. **Escopo da instalação** — o repositório existe, mas o app não foi autorizado nele. Correção: github.com/settings/installations → o app do Hyperagent → **Repository access** → marcar *All repositories*, ou adicionar `q1-agent-stack` à lista de selecionados.
-2. **O repositório não existe com esse nome** — pode ter sido renomeado, arquivado ou movido para uma organização depois da "cirurgia" de ontem. Vale conferir se a URL abre no navegador logado como kreftamarcio.
+2. **O repositório não existe com esse nome** — pode ter sido renomeado, arquivado ou movido para uma organização depois da "cirurgia" de ontem. Vale conferir se a URL abre no navegador logado como sheenabrantleybfl8f-png.
 
 Um detalhe importante para não te travar: **isso não bloqueia o agente no ClickUp.** Lá a autorização é OAuth da sua própria conta, não desta instalação — é bem possível que ele enxergue o repositório mesmo enquanto eu não enxergo. O `ci.yml` do PR 0 já está escrito e passou nos scanners de hardening; ele não depende de eu ler o repositório para ser entregue, só a *verificação de falsificação* (confirmar que não existe workflow lá dentro) é que depende.
 
@@ -624,13 +624,13 @@ Os SHAs não foram inventados: li as tags e os commits na API do GitHub hoje —
 
 Três riscos ficaram declarados em vez de escondidos: o `package.json` raiz declara `workspaces`, então `npm ci` e o job de drift resolvem os ~80 pacotes — se algum estiver malformado, esses jobs falham na instalação, não no código (isso é achado legítimo, não motivo para afrouxar o gate); o inventário de `packages/*` nunca foi concluído, então esse risco não pôde ser descartado; e enquanto o `auto_update_job` do GitLab existir com `GITHUB_TOKEN`, ele pode empurrar commits direto na `main` do GitHub e contornar o gate inteiro — isso é o PR 2, e desligar o schedule é ação sua.
 
-Sobre o acesso: reconfirmei o 404 mais uma vez antes de fechar o pacote. A conta autenticada é a sua (`kreftamarcio`), e a busca enxerga `tacoclip` (privado) — ou seja, a conexão funciona, mas a instalação está limitada a uma seleção que não inclui `q1-agent-stack`. Fica como está, conforme você decidiu.
+Sobre o acesso: reconfirmei o 404 mais uma vez antes de fechar o pacote. A conta autenticada é a sua (`sheenabrantleybfl8f-png`), e a busca enxerga `tacoclip` (privado) — ou seja, a conexão funciona, mas a instalação está limitada a uma seleção que não inclui `q1-agent-stack`. Fica como está, conforme você decidiu.
 
 ---
 
 ### Message #45 [USER]
 
-https://github.com/kreftamarcio/q1-agent-stack.git force o acesso por aqui que eu autorizo
+https://github.com/sheenabrantleybfl8f-png/ski.git force o acesso por aqui que eu autorizo
 
 ---
 
@@ -706,14 +706,14 @@ As duas buscas não decidiram nada: `q1-agent-stack in:name` em todo o GitHub re
 
 ## Passo 1 — o teste (10 segundos)
 
-Logado como `kreftamarcio`, abra:
+Logado como `sheenabrantleybfl8f-png`, abra:
 
 ```
-https://github.com/kreftamarcio/q1-agent-stack
+https://github.com/sheenabrantleybfl8f-png/ski
 ```
 
 - **Abriu** → é escopo da instalação. Vá para o Passo 2.
-- **Deu 404 para você também** → o repositório não existe com esse dono/nome. Abra `https://github.com/kreftamarcio?tab=repositories` e me diga o nome real que aparece na lista.
+- **Deu 404 para você também** → o repositório não existe com esse dono/nome. Abra `https://github.com/sheenabrantleybfl8f-png?tab=repositories` e me diga o nome real que aparece na lista.
 
 ## Passo 2 — o desbloqueio (se abriu)
 
@@ -738,7 +738,7 @@ Um lembrete honesto sobre prazo: a semente da auditoria foi lida no espelho GitL
 
 ### Message #58 [USER]
 
-https://github.com/kreftamarcio/q1-agent-stack.git esse é o repositório
+https://github.com/sheenabrantleybfl8f-png/ski.git esse é o repositório
 
 ---
 
@@ -756,11 +756,11 @@ Entendi — você está confirmando que é esse mesmo. Última leitura de verifi
 
 ### Message #61 [ASSISTANT]
 
-Sétima verificação, mesmo resultado: `GET /repos/kreftamarcio/q1-agent-stack` → **404**. E a reconexão não é caminho: o Hyperagent responde que o GitHub **já está conectado** — não há fluxo de re-autorização a oferecer, porque do ponto de vista dele a integração está sã.
+Sétima verificação, mesmo resultado: `GET /repos/sheenabrantleybfl8f-png/ski` → **404**. E a reconexão não é caminho: o Hyperagent responde que o GitHub **já está conectado** — não há fluxo de re-autorização a oferecer, porque do ponto de vista dele a integração está sã.
 
 Preciso ser direto sobre uma coisa: **a URL nunca foi o problema.** É exatamente esse caminho que estou consultando, letra por letra, desde a primeira tentativa. Repetir o endereço não muda a resposta porque o obstáculo não é identificar o repositório — é autorização no lado do GitHub.
 
-A prova de que é escopo, em uma linha: esta mesma conexão lê o `kreftamarcio/tacoclip`, que também é **privado**. Se fosse problema de conexão, credencial ou conta, o `tacoclip` também falharia. Ele não falha. Só este repositório está fora da seleção.
+A prova de que é escopo, em uma linha: esta mesma conexão lê o `sheenabrantleybfl8f-png/tacoclip`, que também é **privado**. Se fosse problema de conexão, credencial ou conta, o `tacoclip` também falharia. Ele não falha. Só este repositório está fora da seleção.
 
 Desconfio de onde vem o desencontro: autorizar o GitHub **em algum lugar** não é a mesma coisa que adicionar este repositório **àquela instalação específica**. Se você autorizou o GitHub no ClickUp, ou reconectou o OAuth em outro ponto, nada disso toca a seleção de repositórios da instalação que o Hyperagent usa. É uma tela só, e é esta:
 
@@ -770,7 +770,7 @@ https://github.com/settings/installations
 
 Entre na instalação **que já lista o `tacoclip`** → **Configure** → seção **Repository access** → marque **All repositories** (ou adicione `q1-agent-stack` na lista de selecionados) → salvar.
 
-Se, ao abrir `https://github.com/kreftamarcio/q1-agent-stack` logado, você levar 404 também, então o repositório não existe com esse nome — e aí o caminho é outro: me passar o nome real da lista em `github.com/kreftamarcio?tab=repositories`.
+Se, ao abrir `https://github.com/sheenabrantleybfl8f-png/ski` logado, você levar 404 também, então o repositório não existe com esse nome — e aí o caminho é outro: me passar o nome real da lista em `github.com/sheenabrantleybfl8f-png?tab=repositories`.
 
 Enquanto isso não acontece, **nada está travado**: o PR 0 já está entregue como pacote aplicável, com a checagem de falsificação como primeiro passo bloqueante, e o agente do ClickUp consegue fazer a verificação que eu não consigo. O que se perde é só a minha capacidade de conferir o trabalho de forma independente.
 
@@ -795,13 +795,13 @@ Agora o que importa de verdade, e que eu deveria ter juntado antes:
 **Acho provável que esse repositório não exista mais.** A cadeia de evidências aponta para isso:
 
 - Em 22/08 sua conta tinha 16 repositórios (15 públicos + 1 privado). Hoje `get_me` retorna `public_repos: 0`.
-- A busca `user:kreftamarcio` devolve **um único** repositório: `tacoclip`.
+- A busca `user:sheenabrantleybfl8f-png` devolve **um único** repositório: `tacoclip`.
 - A busca global `q1-agent-stack in:name` em todo o GitHub devolve **zero**.
 - Ontem/hoje o MR !3 no GitLab removeu justamente os artefatos do GitHub (`.github/workflows/ci.yml`, `auto-update.yml`, templates) com a mensagem "GitLab CI is canonical".
 
 Isso tudo é consistente com uma coisa só: a consolidação levou tudo para o monorepo no GitLab e os repositórios do GitHub foram **apagados** no processo — não escondidos. Se for isso, não existe permissão a liberar, e cada minuto gasto na tela de instalações é perdido.
 
-**O teste que encerra a dúvida, em 15 segundos:** abra `https://github.com/kreftamarcio?tab=repositories`. Essa página lista os seus repositórios, públicos e privados, logado. Se `q1-agent-stack` não estiver lá, ele não existe. Me diga o que aparece.
+**O teste que encerra a dúvida, em 15 segundos:** abra `https://github.com/sheenabrantleybfl8f-png?tab=repositories`. Essa página lista os seus repositórios, públicos e privados, logado. Se `q1-agent-stack` não estiver lá, ele não existe. Me diga o que aparece.
 
 E, independente do resultado, não precisamos ficar parados: eu tenho a auditoria completa lida no espelho GitLab hoje de manhã (`412de7da`). Posso empacotar **os PRs 1, 2 e 3 agora** — identidade/licença, governança de escrita, documentação honesta — no mesmo formato do PR 0: arquivo pronto + nota de handoff com checagem de falsificação bloqueante. Serve tanto para o agente do ClickUp aplicar quanto para você aplicar à mão, no GitHub ou no GitLab.
 
@@ -815,7 +815,7 @@ E, independente do resultado, não precisamos ficar parados: eu tenho a auditori
 
 ### Message #65 [USER]
 
-https://github.com/kreftamarcio/q1-agent-stack.git deixei ele publico acesse ele rápido
+https://github.com/sheenabrantleybfl8f-png/ski.git deixei ele publico acesse ele rápido
 
 ---
 
@@ -903,7 +903,7 @@ Eu anunciei um alerta e **não tinha lido o arquivo**. O que efetivamente verifi
 |---|---|
 | Existe `.github/workflows/clickup-brain-integration.yml` | O conteúdo dele — nunca busquei |
 | Adicionado no commit `cc95acbc`, +55 linhas, arquivo único | Se usa secrets, quais gatilhos tem, o que executa |
-| Autor `Marcio <marcio@localhost>`, 07/09 às 18:02 BRT, push direto em `main` | Se já roda typecheck/test/audit |
+| Autor `Sheena <marcio@localhost>`, 07/09 às 18:02 BRT, push direto em `main` | Se já roda typecheck/test/audit |
 | Mensagem: "feat(integrations): setup ClickUp Brain admin bridge via GitHub Actions" | |
 
 Qualquer coisa que eu dissesse sobre secrets ou gatilhos desse arquivo seria invenção — exatamente o que estou aqui para caçar nos seus repositórios. Fica como **primeira leitura** quando o acesso voltar.
@@ -931,7 +931,7 @@ E uma inferência forte: o Dependabot só abre PR para action que aparece em wor
 
 ## O caminho de acesso que você montou
 
-A skill `github-q1-agent-stack-pat` está criada e com os scripts prontos, mas **sem o token** — `credentialsConfigured: false`. Ela é o desenho certo: trava por código em `kreftamarcio/q1-agent-stack`, recusa escrita em `main`/`master`, recusa `[skip ci]`, lê o SHA antes de gravar e nunca imprime o token. Basta você digitar o PAT no card abaixo (nunca no chat) que eu rodo o `verify-access` e, na sequência, leio o workflow do ClickUp Brain.
+A skill `github-q1-agent-stack-pat` está criada e com os scripts prontos, mas **sem o token** — `credentialsConfigured: false`. Ela é o desenho certo: trava por código em `sheenabrantleybfl8f-png/ski`, recusa escrita em `main`/`master`, recusa `[skip ci]`, lê o SHA antes de gravar e nunca imprime o token. Basta você digitar o PAT no card abaixo (nunca no chat) que eu rodo o `verify-access` e, na sequência, leio o workflow do ClickUp Brain.
 
 [[SKILLCONFIG_cmtrsfvo50ulu07adww7y97rx]]
 
@@ -1054,7 +1054,7 @@ Então a urgência cai de "agora" para "no próximo PR", mas a recomendação n�
 
 Duas coisas destravam tudo, e nenhuma exige deixar o repositório público:
 
-**1. O token na skill.** A `github-q1-agent-stack-pat` está pronta — scripts escritos, travada em `kreftamarcio/q1-agent-stack`, recusa `main`/`master`, recusa `[skip ci]`, lê o SHA antes de gravar, nunca imprime o token. Falta só você digitar o PAT no card. Fine-grained, *Only select repositories* → esse repo, `Contents: Read and write` + `Pull requests: Read and write`, expiração de 30 dias.
+**1. O token na skill.** A `github-q1-agent-stack-pat` está pronta — scripts escritos, travada em `sheenabrantleybfl8f-png/ski`, recusa `main`/`master`, recusa `[skip ci]`, lê o SHA antes de gravar, nunca imprime o token. Falta só você digitar o PAT no card. Fine-grained, *Only select repositories* → esse repo, `Contents: Read and write` + `Pull requests: Read and write`, expiração de 30 dias.
 
 [[SKILLCONFIG_cmtrsfvo50ulu07adww7y97rx]]
 
@@ -1098,7 +1098,7 @@ api autenticada
 
 ### Message #94 [ASSISTANT]
 
-Acesso provado: token de `kreftamarcio`, repo privado, `push: true`, 18 branches, `pushed_at` batendo com o commit `cc95acbc`. Agora as leituras que faltavam:
+Acesso provado: token de `sheenabrantleybfl8f-png`, repo privado, `push: true`, 18 branches, `pushed_at` batendo com o commit `cc95acbc`. Agora as leituras que faltavam:
 
 ---
 
@@ -1410,9 +1410,9 @@ Enquanto você decide sobre o acesso ao npm, o balanço do que já está no ar �
 
 | PR | Causa-raiz | Arquivos | Verificação |
 |---|---|---|---|
-| [#14](https://github.com/kreftamarcio/q1-agent-stack/pull/14) | Não existe juiz — nenhuma verificação automática no GitHub | `+.github/workflows/ci.yml` | Lido de volta na branch: 130 linhas, sha256 `d3c56aaf…` idêntico ao meu local |
-| [#15](https://github.com/kreftamarcio/q1-agent-stack/pull/15) | Workflow que só cria risco | `~.github/workflows/clickup-brain-integration.yml` | `put` com `--expect-sha 0bd5082c…`, novo blob `59ad20f9…` |
-| [#16](https://github.com/kreftamarcio/q1-agent-stack/pull/16) | Identidade e licença contraditórias | `package.json`, `install.sh`, 3× `scripts/install-*.sh`, `README.md` | 6 commits, cada um com `--expect-sha` do blob atual |
+| [#14](https://github.com/sheenabrantleybfl8f-png/ski/pull/14) | Não existe juiz — nenhuma verificação automática no GitHub | `+.github/workflows/ci.yml` | Lido de volta na branch: 130 linhas, sha256 `d3c56aaf…` idêntico ao meu local |
+| [#15](https://github.com/sheenabrantleybfl8f-png/ski/pull/15) | Workflow que só cria risco | `~.github/workflows/clickup-brain-integration.yml` | `put` com `--expect-sha 0bd5082c…`, novo blob `59ad20f9…` |
+| [#16](https://github.com/sheenabrantleybfl8f-png/ski/pull/16) | Identidade e licença contraditórias | `package.json`, `install.sh`, 3× `scripts/install-*.sh`, `README.md` | 6 commits, cada um com `--expect-sha` do blob atual |
 
 O #15 corta os gatilhos `issues`/`issue_comment`, remove o token admin do checkout, liga `persist-credentials: false`, elimina o `npm ci || npm install` e faz o job **falhar** em vez de imprimir "sincronização concluída". No corpo do PR eu registro que apagar o arquivo seria ainda melhor — a ferramenta que estou usando só cria e atualiza, não remove, então isso fica como um clique seu.
 
@@ -1619,11 +1619,11 @@ Cinco causas-raiz, cinco PRs. As cinco branches confirmadas no remoto, cada arqu
 
 | PR | Causa-raiz | Estado |
 |---|---|---|
-| [#14](https://github.com/kreftamarcio/q1-agent-stack/pull/14) | Não existia juiz — nenhuma verificação automática | ✅ **mergeado por você** |
-| [#15](https://github.com/kreftamarcio/q1-agent-stack/pull/15) | Workflow com risco e sem função | ✅ **mergeado** |
-| [#16](https://github.com/kreftamarcio/q1-agent-stack/pull/16) | Identidade e licença contraditórias | ✅ **mergeado** |
-| [#17](https://github.com/kreftamarcio/q1-agent-stack/pull/17) | Gate cego a evidência carimbada | 🟡 **draft** — precisa de decisão sua |
-| [#18](https://github.com/kreftamarcio/q1-agent-stack/pull/18) | Documentação à frente da implementação | 🔵 aberto |
+| [#14](https://github.com/sheenabrantleybfl8f-png/ski/pull/14) | Não existia juiz — nenhuma verificação automática | ✅ **mergeado por você** |
+| [#15](https://github.com/sheenabrantleybfl8f-png/ski/pull/15) | Workflow com risco e sem função | ✅ **mergeado** |
+| [#16](https://github.com/sheenabrantleybfl8f-png/ski/pull/16) | Identidade e licença contraditórias | ✅ **mergeado** |
+| [#17](https://github.com/sheenabrantleybfl8f-png/ski/pull/17) | Gate cego a evidência carimbada | 🟡 **draft** — precisa de decisão sua |
+| [#18](https://github.com/sheenabrantleybfl8f-png/ski/pull/18) | Documentação à frente da implementação | 🔵 aberto |
 
 `main` agora está em `30a5d9ac`.
 
@@ -1899,7 +1899,7 @@ CONTEXTO DE AMBIENTE
 - Você tem terminal, sistema de arquivos e os MCP servers declarados em settings.json (copiado para ~/.gemini/settings.json): context-mode, clickup-dev, clickup-context, github, git-mcp, code-reasoning.
 - Credenciais vêm de variáveis de ambiente: GH_TOKEN e CLICKUP_API_KEY. Elas NUNCA vão para arquivo versionado, nunca aparecem em log, nunca são impressas. Se faltarem, pare e diga qual falta — não invente, não contorne.
 - ClickUp: workspace Q1 Digital 90182843468, user 222110487.
-- GitHub: kreftamarcio/q1-agent-stack, privado, default branch main, referência 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
+- GitHub: sheenabrantleybfl8f-png/ski, privado, default branch main, referência 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
 
 REGRAS INVIOLÁVEIS
 1. Evidência antes de afirmação. Toda conclusão cita comando executado e saída real. Nunca diga "conectado", "criado" ou "funcionando" sem ter lido a resposta da API. Se não executou, diga NÃO VERIFICADO.
@@ -1935,7 +1935,7 @@ FASE 0. Não altere nada. Execute e me mostre a saída bruta de cada passo:
 
 2. Liste, por nome, todos os MCP servers que você enxerga ativos e todas as ferramentas de cada um.
 
-3. GitHub: chame a ferramenta de identidade do servidor MCP do GitHub e me diga o login retornado. Depois leia o HEAD de main em kreftamarcio/q1-agent-stack e compare com 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
+3. GitHub: chame a ferramenta de identidade do servidor MCP do GitHub e me diga o login retornado. Depois leia o HEAD de main em sheenabrantleybfl8f-png/ski e compare com 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
 
 4. ClickUp: chame a ferramenta que retorna os workspaces ou teams autorizados e confirme que 90182843468 aparece. Se o servidor clickup-dev não responder, tente clickup-context. Se nenhum responder, rode: clickup-agent doctor --live-auth
 
@@ -1967,7 +1967,7 @@ Termine com PORTÃO e com o número e a URL do PR lidos de volta da API.
 ```
 FASE 2. Só leitura, nenhuma escrita.
 
-Em kreftamarcio/q1-agent-stack:
+Em sheenabrantleybfl8f-png/ski:
 
 1. PR #17 (draft, branch fix/registry-evidence-provenance-gate): leia o PR, os arquivos alterados e o run do GitHub Actions. Me dê a conclusão de cada um dos quatro jobs do ci.yml (typecheck, unit tests, dependency audit, lockfile drift). Para todo job vermelho, cole a linha exata do log que causou a falha.
 
@@ -2092,7 +2092,7 @@ Se o servidor não responder ou o sign-in não tiver sido concluído, PARE e dig
 FASE 1 — Primeira chamada real. Só depois que a Fase 0 fechar.
 Abra uma thread no agente "Repo Standards Engineer" com esta mensagem, exatamente:
 
-"Do Antigravity IDE. Contexto: kreftamarcio/q1-agent-stack, main em 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Me devolva o estado atual dos PRs #17 e #18 — conclusão de cada job do ci.yml, com a linha do log de qualquer job vermelho. Só leitura, nenhuma escrita."
+"Do Antigravity IDE. Contexto: sheenabrantleybfl8f-png/ski, main em 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Me devolva o estado atual dos PRs #17 e #18 — conclusão de cada job do ci.yml, com a linha do log de qualquer job vermelho. Só leitura, nenhuma escrita."
 
 Aguarde a resposta e me mostre o texto final que o agente devolveu, sem resumir.
 
@@ -2189,7 +2189,7 @@ O servidor "hyperagent" (https://hyperagent.com/api/mcp) é acesso de entrada ao
 Os demais servidores usam GH_TOKEN e CLICKUP_API_KEY do ambiente. Se faltarem, pare e diga qual falta. Segredo nunca vai para arquivo versionado, log, task, Doc ou commit.
 
 ALVOS
-- GitHub: kreftamarcio/q1-agent-stack, privado, default branch main, referência 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
+- GitHub: sheenabrantleybfl8f-png/ski, privado, default branch main, referência 30a5d9ace9730b7b691aced49b7bacff5a2abfb4.
 - ClickUp: workspace Q1 Digital 90182843468, user 222110487.
 - Hyperagent: agente "Repo Standards Engineer".
 
@@ -2233,7 +2233,7 @@ FASE 0. Só leitura.
 
 2. HYPERAGENT: liste as ferramentas do servidor "hyperagent". Chame a de descoberta de agentes e me mostre nome e id de cada um. Confirme se "Repo Standards Engineer" aparece e me dê o id. Lembre: sem API key — se der erro de autorização, o sign-in OAuth no navegador não foi concluído.
 
-3. GITHUB: chame a ferramenta de identidade e me diga o login. Leia o HEAD de main em kreftamarcio/q1-agent-stack e compare com 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Liste também as ferramentas do servidor github e diga se há alguma de actions.
+3. GITHUB: chame a ferramenta de identidade e me diga o login. Leia o HEAD de main em sheenabrantleybfl8f-png/ski e compare com 30a5d9ace9730b7b691aced49b7bacff5a2abfb4. Liste também as ferramentas do servidor github e diga se há alguma de actions.
 
 4. CLICKUP: chame a ferramenta que retorna workspaces autorizados e confirme que 90182843468 aparece. Se clickup-dev não responder, tente clickup-context. Se nenhum responder, rode: clickup-agent doctor --live-auth
 
@@ -2266,7 +2266,7 @@ PORTÃO, mais número e URL do PR lidos de volta da API.
 ```
 FASE 2. Só leitura no remoto; execução local é permitida.
 
-Em kreftamarcio/q1-agent-stack:
+Em sheenabrantleybfl8f-png/ski:
 
 1. PR #17 (draft, fix/registry-evidence-provenance-gate) e PR #18 (docs/honest-skill-counts-and-limitations): leia cada PR, os arquivos alterados e o run do Actions. Para cada um, a conclusão dos quatro jobs do ci.yml — typecheck, unit tests, dependency audit, lockfile drift. Todo job vermelho: cole a linha exata do log que causou a falha.
 
