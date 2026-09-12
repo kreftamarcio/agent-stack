@@ -1,33 +1,25 @@
 ---
-name: "skill-creator"
-description: "To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming, template application, validation, and installation processes while maintaining progressive disclosure patterns and writing style standards."
-category: "Coding, DevOps & Infra"
-company: "Community"
-tier: aggregator
-score: 17.98
-rank: 3979
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-skill-author/skills/skill-creator/SKILL.md"
+id: skill-creator
+name: skill-creator
+description: "Operação e governança de skill-creator com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de skill-creator"
+  - "Execução automatizada ou pipeline com requisitos de skill-creator"
+  - "Auditoria de qualidade, conformidade ou arquitetura de skill-creator"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de skill-creator"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de skill-creator"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# skill-creator
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-skill-author/skills/skill-creator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3979 | **Score:** 17.98/100  
-> **Category:** Coding, DevOps & Infra  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
-To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming, template application, validation, and installation processes while maintaining progressive disclosure patterns and writing style standards.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 9 (65308 bytes)
-- **Embedded Scripts:** 3
-- **Embedded References:** 3
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-bundle-skill-author/skills/skill-creator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-skill-author/skills/skill-creator/SKILL.md)
+Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.

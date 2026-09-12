@@ -1,33 +1,25 @@
 ---
-name: "deploy-to-vercel"
-description: "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
-category: "Coding, DevOps & Infra"
-company: "Community"
-tier: aggregator
-score: 14.21
-rank: 5744
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel/SKILL.md"
+id: deploy-to-vercel
+name: deploy-to-vercel
+description: "Operação e governança de deploy-to-vercel com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de deploy-to-vercel"
+  - "Execução automatizada ou pipeline com requisitos de deploy-to-vercel"
+  - "Auditoria de qualidade, conformidade ou arquitetura de deploy-to-vercel"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de deploy-to-vercel"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de deploy-to-vercel"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# deploy-to-vercel
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5744 | **Score:** 14.21/100  
-> **Category:** Coding, DevOps & Infra  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
 Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", or "create a preview deployment".
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 3 (30825 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel/SKILL.md)

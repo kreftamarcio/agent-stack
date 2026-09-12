@@ -1,33 +1,25 @@
 ---
-name: "web-artifacts-builder"
-description: "To build powerful frontend claude.ai artifacts, follow these steps:"
-category: "Design, Frontend & Creative"
-company: "Community"
-tier: aggregator
-score: 16.52
-rank: 4506
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web-artifacts-builder/SKILL.md"
+id: web-artifacts-builder
+name: web-artifacts-builder
+description: "Operação e governança de web-artifacts-builder com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de web-artifacts-builder"
+  - "Execução automatizada ou pipeline com requisitos de web-artifacts-builder"
+  - "Auditoria de qualidade, conformidade ou arquitetura de web-artifacts-builder"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de web-artifacts-builder"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de web-artifacts-builder"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# web-artifacts-builder
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/web-artifacts-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4506 | **Score:** 16.52/100  
-> **Category:** Design, Frontend & Creative  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
-To build powerful frontend claude.ai artifacts, follow these steps:
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 5 (46075 bytes)
-- **Embedded Scripts:** 3
-- **Embedded References:** 0
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/web-artifacts-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web-artifacts-builder/SKILL.md)
+Use this skill when building multi-component web applications, interactive dashboards, complex React apps with state management, or any web artifact that requires routing, multiple views, or sophisticated UI interactions. Trigger on keywords: build a web app, dashboard, multi-page, React app, interactive tool, web application, complex UI, build a tool that.

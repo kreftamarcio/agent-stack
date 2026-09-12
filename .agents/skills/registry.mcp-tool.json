@@ -11,15 +11,35 @@
       },
       "domain": {
         "type": "string",
-        "enum": ["agents", "rag", "mlops", "distributed", "security", "plugins", "anti-hallucination", "quality", "automation", "design", "context", "integration"],
+        "enum": [
+          "agents",
+          "rag",
+          "mlops",
+          "distributed",
+          "security",
+          "plugins",
+          "anti-hallucination",
+          "quality",
+          "automation",
+          "design",
+          "context",
+          "integration"
+        ],
         "description": "Filter skills by domain."
       },
       "status": {
         "type": "string",
-        "enum": ["unverified", "draft", "validated", "deprecated"],
+        "enum": [
+          "unverified",
+          "draft",
+          "validated",
+          "deprecated"
+        ],
         "description": "Filter skills by validation status."
       }
     },
     "additionalProperties": false
-  }
+  },
+  "lastSync": "2026-09-12T00:36:56.629Z",
+  "totalValidated": 9034
 }

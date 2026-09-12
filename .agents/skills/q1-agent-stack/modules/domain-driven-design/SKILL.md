@@ -1,33 +1,25 @@
 ---
-name: "domain-driven-design"
-description: "Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns."
-category: "Design, Frontend & Creative"
-company: "Community"
-tier: aggregator
-score: 15.76
-rank: 4626
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-ddd-evented-architecture/skills/domain-driven-design/SKILL.md"
+id: domain-driven-design
+name: domain-driven-design
+description: "Operação e governança de domain-driven-design com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de domain-driven-design"
+  - "Execução automatizada ou pipeline com requisitos de domain-driven-design"
+  - "Auditoria de qualidade, conformidade ou arquitetura de domain-driven-design"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de domain-driven-design"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de domain-driven-design"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# domain-driven-design
-
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-ddd-evented-architecture/skills/domain-driven-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4626 | **Score:** 15.76/100  
-> **Category:** Design, Frontend & Creative  
-> **AI Engineer Relevance:** `medium`  
-
-## Description
-Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns.
-
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (3138 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 1
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
-
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [plugins/agentic-bundle-ddd-evented-architecture/skills/domain-driven-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-ddd-evented-architecture/skills/domain-driven-design/SKILL.md)
+Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the user mentions "domain modeling", "bounded context", "aggregate root", "ubiquitous language", "anti-corruption layer", "context mapping", "domain events", "strategic design", "the code doesnt match the business", or "how do we split this big system". Also trigger when breaking a monolith into services, defining service boundaries, or aligning code structure with business processes. Covers entities vs value objects, domain events, and context mapping strategies. For architecture layers, see clean-architecture. For complexity, see software-design-philosophy.

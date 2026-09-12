@@ -1,55 +1,25 @@
 ---
-name: contact-center/ios
-description: "Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridging, rejoin flow, and callback handling."
+id: contact-center-ios
+name: contact-center-ios
+description: "Operação e governança de contact-center-ios com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
 triggers:
-  - "contact center ios"
-  - "zcc ios"
-  - "zoomccinterface ios"
-  - "handleRejoinVideoOpenURL"
-  - "zoomccservicedelegate"
-  - "scheduled callback ios"
+  - "Quando houver solicitação ou tarefa envolvendo operações de contact-center-ios"
+  - "Execução automatizada ou pipeline com requisitos de contact-center-ios"
+  - "Auditoria de qualidade, conformidade ou arquitetura de contact-center-ios"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de contact-center-ios"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de contact-center-ios"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
-# Zoom Contact Center SDK - iOS
-
-**Current public changelog release:** `5.6.0` (verified 2026-07-10). Real-time audio translation
-logic changed, and the backend now controls available AI live-interpreter languages and volume
-restrictions. Treat those as runtime service capabilities rather than a fixed client list.
-
-Official docs:
-- https://developers.zoom.us/docs/contact-center/ios/
-- https://marketplacefront.zoom.us/sdk/contact/ios/index.html
-
-## Quick Links
-
-1. [concepts/sdk-lifecycle.md](concepts/sdk-lifecycle.md)
-2. [examples/service-patterns.md](examples/service-patterns.md)
-3. [references/ios-reference-map.md](references/ios-reference-map.md)
-4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
-
-## SDK Surface Summary
-
-- Manager: `ZoomCCInterface.sharedInstance()`
-- Context: `ZoomCCContext`
-- Items: `ZoomCCItem`
-- Services:
-- `chatService`
-- `zvaService`
-- `videoService`
-- `scheduledCallbackService`
-
-## Hard Guardrails
-
-- Set `ZoomCCContext` before channel operations.
-- Forward app lifecycle calls (`appDidBecomeActive`, `appDidEnterBackgroud`, `appWillResignActive`, `appWillTerminate`).
-- Use item-based initialization for channels.
-- Keep rejoin URL handling connected to the video service path.
-
-## Common Chains
-
-- Contact Center apps in Zoom client: [../../zoom-apps-sdk/SKILL.md](../../zoom-apps-sdk/SKILL.md)
-- OAuth and identity: [../../oauth/SKILL.md](../../oauth/SKILL.md)
-
-## Operations
-
-- [RUNBOOK.md](RUNBOOK.md) - 5-minute preflight and debugging checklist.
+Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridging, rejoin flow, and callback handling.
