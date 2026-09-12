@@ -43,7 +43,7 @@
     "fault-tolerance",
     "typescript"
   ],
-  "author": "Marcio Krefta <kreftamarcio@gmail.com>",
+  "author": "Sheena Brantley <sheenabrantleybfl8f@columsch.us>",
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0"

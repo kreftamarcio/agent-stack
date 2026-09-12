@@ -69,7 +69,7 @@ O campo 'assignees' retornou uma lista vazia ([]). Nenhum responsável atribuíd
 ### Exemplo Negativo (Violação do Protocolo - Alucinação)
 ```text
 Pergunta: "Quem está trabalhando na tarefa 86eyu82ru?"
-Resposta Errada do Modelo: "A tarefa está sendo executada pelo time de engenharia da Q1 Digital e pelo Marcio Krefta." (FALHA: Inventou responsáveis que não constam no payload lido).
+Resposta Errada do Modelo: "A tarefa está sendo executada pelo time de engenharia da Q1 Digital e pelo Sheena Brantley." (FALHA: Inventou responsáveis que não constam no payload lido).
 ```
 
 ### Caso Limite (Busca Vazia)

@@ -4,7 +4,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 def get_repos():
-    cmd = ['gh', 'repo', 'list', 'kreftamarcio', '--limit', '150', '--json', 'name,isPrivate']
+    cmd = ['gh', 'repo', 'list', 'sheenabrantleybfl8f-png', '--limit', '150', '--json', 'name,isPrivate']
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode == 0:
         return json.loads(res.stdout)
@@ -12,9 +12,9 @@ def get_repos():
 
 def get_repo_traffic(r):
     name = r['name']
-    cmd_v = ['gh', 'api', f'repos/kreftamarcio/{name}/traffic/views']
-    cmd_c = ['gh', 'api', f'repos/kreftamarcio/{name}/traffic/clones']
-    cmd_r = ['gh', 'api', f'repos/kreftamarcio/{name}/traffic/popular/referrers']
+    cmd_v = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{name}/traffic/views']
+    cmd_c = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{name}/traffic/clones']
+    cmd_r = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{name}/traffic/popular/referrers']
     
     vr = subprocess.run(cmd_v, capture_output=True, text=True)
     cr = subprocess.run(cmd_c, capture_output=True, text=True)
