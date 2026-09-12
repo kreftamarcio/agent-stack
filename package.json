@@ -35,6 +35,7 @@
     "scraper:ultramax": "npx tsx scripts/run-ultramax-ai-swe-scraper.ts",
     "scraper:galaxy": "npx tsx scripts/run-galaxy-ultramaster-scraper.ts",
     "branch:protect": "npx tsx scripts/enforce-branch-protection.ts",
+    "bench:global": "node --env-file=.env node_modules/.bin/tsx scripts/run-global-agent-benchmark.ts",
     "prepare": "git config core.hooksPath .githooks",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },
@@ -48,8 +49,10 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
+    "@e2b/code-interpreter": "^2.8.0",
     "@modelcontextprotocol/sdk": "^1.30.0",
     "cors": "^2.8.6",
+    "e2b": "^2.49.1",
     "express": "^5.2.1"
   }
 }
