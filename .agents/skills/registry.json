@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T19:40:35Z",
+  "generatedAt": "2026-09-12T19:44:16Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -412789,6 +412789,966 @@
         "notExecutedCases": 0,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-12T19:40:24Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-atomic-fact-decomposition",
+      "name": "anti-hallucination-atomic-fact-decomposition",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-atomic-fact-decomposition/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:26Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-nli-entailment-cross-check",
+      "name": "anti-hallucination-nli-entailment-cross-check",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-nli-entailment-cross-check/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:27Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-semantic-entropy-sampling",
+      "name": "anti-hallucination-semantic-entropy-sampling",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-semantic-entropy-sampling/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:28Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-token-logprob-uncertainty-audit",
+      "name": "anti-hallucination-token-logprob-uncertainty-audit",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-token-logprob-uncertainty-audit/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:29Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-retrieval-citation-alignment-scorer",
+      "name": "anti-hallucination-retrieval-citation-alignment-scorer",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-retrieval-citation-alignment-scorer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:30Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-counterfactual-consistency-probe",
+      "name": "anti-hallucination-counterfactual-consistency-probe",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-counterfactual-consistency-probe/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:31Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-fail-closed-refusal-guard",
+      "name": "anti-hallucination-fail-closed-refusal-guard",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-fail-closed-refusal-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:32Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-temporal-anchor-conflict-detector",
+      "name": "anti-hallucination-temporal-anchor-conflict-detector",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-temporal-anchor-conflict-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:33Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-numeric-boundary-unit-checker",
+      "name": "anti-hallucination-numeric-boundary-unit-checker",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-numeric-boundary-unit-checker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:34Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-source-provenance-sha256-tracker",
+      "name": "anti-hallucination-source-provenance-sha256-tracker",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-source-provenance-sha256-tracker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:35Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-cross-model-consensus-adjudicator",
+      "name": "anti-hallucination-cross-model-consensus-adjudicator",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-cross-model-consensus-adjudicator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:36Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-circular-reasoning-cycle-breaker",
+      "name": "anti-hallucination-circular-reasoning-cycle-breaker",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-circular-reasoning-cycle-breaker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:37Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-sycophancy-suppression-filter",
+      "name": "anti-hallucination-sycophancy-suppression-filter",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-sycophancy-suppression-filter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:38Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-entity-disambiguation-knowledge-grounding",
+      "name": "anti-hallucination-entity-disambiguation-knowledge-grounding",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-entity-disambiguation-knowledge-grounding/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:39Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-synthetic-dataset-contamination-scrubber",
+      "name": "anti-hallucination-synthetic-dataset-contamination-scrubber",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-synthetic-dataset-contamination-scrubber/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:40Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-contract-json-schema-enforcer",
+      "name": "anti-hallucination-contract-json-schema-enforcer",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-contract-json-schema-enforcer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:41Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-code-ast-execution-sandbox-verifier",
+      "name": "anti-hallucination-code-ast-execution-sandbox-verifier",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-code-ast-execution-sandbox-verifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:42Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-unsupported-generalization-pruner",
+      "name": "anti-hallucination-unsupported-generalization-pruner",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-unsupported-generalization-pruner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:43Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-context-window-lost-in-middle-rescuer",
+      "name": "anti-hallucination-context-window-lost-in-middle-rescuer",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-context-window-lost-in-middle-rescuer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:44Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-adversarial-prompt-injection-shield",
+      "name": "anti-hallucination-adversarial-prompt-injection-shield",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-adversarial-prompt-injection-shield/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:45Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-zero-shot-fact-verification-cot",
+      "name": "anti-hallucination-zero-shot-fact-verification-cot",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-zero-shot-fact-verification-cot/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:46Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-self-contradiction-detector",
+      "name": "anti-hallucination-self-contradiction-detector",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-self-contradiction-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:47Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-unreferenced-pronoun-resolver",
+      "name": "anti-hallucination-unreferenced-pronoun-resolver",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-unreferenced-pronoun-resolver/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:48Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-verifiable-claim-density-metrics",
+      "name": "anti-hallucination-verifiable-claim-density-metrics",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-verifiable-claim-density-metrics/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:49Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-structured-quote-exactness-verifier",
+      "name": "anti-hallucination-structured-quote-exactness-verifier",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-structured-quote-exactness-verifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-knowledge-graph-path-checker",
+      "name": "anti-hallucination-knowledge-graph-path-checker",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-knowledge-graph-path-checker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-calibration-curve-confidence-mapper",
+      "name": "anti-hallucination-calibration-curve-confidence-mapper",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-calibration-curve-confidence-mapper/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-out-of-domain-abstention-circuit",
+      "name": "anti-hallucination-out-of-domain-abstention-circuit",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-out-of-domain-abstention-circuit/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-context-drift-sentinel",
+      "name": "anti-hallucination-context-drift-sentinel",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-context-drift-sentinel/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-multi-source-corroboration-matrix",
+      "name": "anti-hallucination-multi-source-corroboration-matrix",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-multi-source-corroboration-matrix/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:55Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-speculative-decoding-hallucination-detector",
+      "name": "anti-hallucination-speculative-decoding-hallucination-detector",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-speculative-decoding-hallucination-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:56Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-fallacy-identification-engine",
+      "name": "anti-hallucination-fallacy-identification-engine",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-fallacy-identification-engine/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:57Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-source-tampering-tamper-evident-hash",
+      "name": "anti-hallucination-source-tampering-tamper-evident-hash",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-source-tampering-tamper-evident-hash/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:58Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-agent-tool-argument-grounding-guard",
+      "name": "anti-hallucination-agent-tool-argument-grounding-guard",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-agent-tool-argument-grounding-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:43:59Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-hallucination-rate-benchmark-evaluator",
+      "name": "anti-hallucination-hallucination-rate-benchmark-evaluator",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-hallucination-rate-benchmark-evaluator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:00Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-domain-lexicon-adherence-auditor",
+      "name": "anti-hallucination-domain-lexicon-adherence-auditor",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-domain-lexicon-adherence-auditor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:01Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-implicit-assumption-extractor",
+      "name": "anti-hallucination-implicit-assumption-extractor",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-implicit-assumption-extractor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:02Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-re-ranking-passage-relevance-gate",
+      "name": "anti-hallucination-re-ranking-passage-relevance-gate",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-re-ranking-passage-relevance-gate/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:03Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-claim-invalidation-rollback-manager",
+      "name": "anti-hallucination-claim-invalidation-rollback-manager",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-claim-invalidation-rollback-manager/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:04Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "anti-hallucination-synthetic-persona-consistency-anchor",
+      "name": "anti-hallucination-synthetic-persona-consistency-anchor",
+      "domain": "anti-hallucination",
+      "path": "skills/q1-agent-stack/modules/anti-hallucination-synthetic-persona-consistency-anchor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:44:05Z",
         "behaviorProven": true
       },
       "modules": []
