@@ -34,6 +34,8 @@
     "coderabbit:sync": "npx tsx scripts/sync-coderabbit-skills.ts",
     "scraper:ultramax": "npx tsx scripts/run-ultramax-ai-swe-scraper.ts",
     "scraper:galaxy": "npx tsx scripts/run-galaxy-ultramaster-scraper.ts",
+    "branch:protect": "npx tsx scripts/enforce-branch-protection.ts",
+    "prepare": "git config core.hooksPath .githooks",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },
   "devDependencies": {
