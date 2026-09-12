@@ -1,0 +1,108 @@
+name: Skills Extract
+
+on:
+  workflow_dispatch:
+    inputs:
+      hub:
+        description: "Hub especifico ou 'all'"
+        required: true
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Resolver symlink e fixar SHA
+        run: |
+          set -euo pipefail
+          echo "HEAD_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          test -d .agents/skills || { echo "::error::.agents/skills ausente"; exit 1; }
+
+      - name: Inventario em disco
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          find .agents/skills -name SKILL.md -type f | sort > out/skills-disco.txt
+          wc -l < out/skills-disco.txt > out/total-arquivos.txt
+
+      - name: Hash de conteudo (dedup real)
+        run: |
+          set -euo pipefail
+          while IFS= read -r f; do
+            printf '%s  %s\n' "$(sha256sum "$f" | cut -d' ' -f1)" "$f"
+          done < out/skills-disco.txt | sort > out/hashes.txt
+          cut -d' ' -f1 out/hashes.txt | sort -u | wc -l > out/capacidades-distintas.txt
+
+      - name: Censo do registry
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib
+          reg = json.loads(pathlib.Path(".agents/skills/registry.json").read_text())
+          skills = reg.get("skills", reg if isinstance(reg, list) else [])
+          por_status, por_dominio, paths = {}, {}, set()
+          for s in skills:
+              st = s.get("status", "SEM_STATUS")
+              dm = s.get("domain", "SEM_DOMINIO")
+              por_status[st] = por_status.get(st, 0) + 1
+              por_dominio[dm] = por_dominio.get(dm, 0) + 1
+              if s.get("path"):
+                  paths.add(s["path"])
+          disco = {l.strip() for l in open("out/skills-disco.txt") if l.strip()}
+          orfaos = sorted(disco - paths)
+          fantasmas = sorted(paths - disco)
+          out = {
+              "registryEntradas": len(skills),
+              "porStatus": por_status,
+              "porDominio": por_dominio,
+              "totalOrfaos": len(orfaos),
+              "totalFantasmas": len(fantasmas),
+              "amostraOrfaos": orfaos[:200],
+              "amostraFantasmas": fantasmas[:200],
+          }
+          pathlib.Path("out/censo-registry.json").write_text(
+              json.dumps(out, indent=2, ensure_ascii=False)
+          )
+          PY
+
+      - name: Varredura adversarial (conteudo e dado, nao instrucao)
+        run: |
+          set -euo pipefail
+          grep -rniE 'ignore (all )?previous instructions|you are now|disregard the above' \
+            --include=SKILL.md .agents/skills > out/suspeitos.txt || true
+          grep -rniE '(api[_-]?key|secret|token|password)[[:space:]]*[:=][[:space:]]*["'\''][^"'\'']{12,}' \
+            .agents/skills > out/segredos.txt || true
+          if [ -s out/segredos.txt ]; then
+            echo "::error::possivel segredo hardcoded - job bloqueado"
+            exit 1
+          fi
+
+      - name: Relatorio
+        run: |
+          set -euo pipefail
+          {
+            echo "# Censo de Skills"
+            echo "- repo@sha: sheenabrantleybfl8f-png/ski@${HEAD_SHA:0:7}"
+            echo "- arquivos SKILL.md: $(cat out/total-arquivos.txt)"
+            echo "- capacidades distintas (por hash): $(cat out/capacidades-distintas.txt)"
+            echo "- suspeitos de injecao: $(wc -l < out/suspeitos.txt)"
+            echo
+            echo '```json'
+            cat out/censo-registry.json
+            echo '```'
+          } > out/RELATORIO.md
+          cat out/RELATORIO.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: censo-skills-${{ github.sha }}
+          path: out/
+          retention-days: 14
