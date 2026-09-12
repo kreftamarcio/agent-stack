@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T20:13:05Z",
+  "generatedAt": "2026-09-12T20:18:38Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -416629,6 +416629,966 @@
         "notExecutedCases": 0,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-12T20:12:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-dense-passage-retrieval-biencoder",
+      "name": "rag-dense-passage-retrieval-biencoder",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-dense-passage-retrieval-biencoder/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:48Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-colbert-late-interaction-token-scorer",
+      "name": "rag-colbert-late-interaction-token-scorer",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-colbert-late-interaction-token-scorer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:49Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-hypothetical-document-embedding-hyde",
+      "name": "rag-hypothetical-document-embedding-hyde",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-hypothetical-document-embedding-hyde/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-cross-encoder-reranker-transformer",
+      "name": "rag-cross-encoder-reranker-transformer",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-cross-encoder-reranker-transformer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-reciprocal-rank-fusion-hybrid-search",
+      "name": "rag-reciprocal-rank-fusion-hybrid-search",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-reciprocal-rank-fusion-hybrid-search/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-self-reflective-retrieval-corrective",
+      "name": "rag-self-reflective-retrieval-corrective",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-self-reflective-retrieval-corrective/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-graph-rag-knowledge-graph-traversal",
+      "name": "rag-graph-rag-knowledge-graph-traversal",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-graph-rag-knowledge-graph-traversal/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-parent-child-hierarchical-chunker",
+      "name": "rag-parent-child-hierarchical-chunker",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-parent-child-hierarchical-chunker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:55Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-contextual-compression-sentence-extractor",
+      "name": "rag-contextual-compression-sentence-extractor",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-contextual-compression-sentence-extractor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:56Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-query-decomposition-subquestion-executor",
+      "name": "rag-query-decomposition-subquestion-executor",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-query-decomposition-subquestion-executor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:57Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-multi-query-expansion-perspective-fusion",
+      "name": "rag-multi-query-expansion-perspective-fusion",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-multi-query-expansion-perspective-fusion/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:58Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-metadata-pre-filtering-vector-partitioning",
+      "name": "rag-metadata-pre-filtering-vector-partitioning",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-metadata-pre-filtering-vector-partitioning/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:17:59Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-speculative-pre-fetching-anticipatory-cache",
+      "name": "rag-speculative-pre-fetching-anticipatory-cache",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-speculative-pre-fetching-anticipatory-cache/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:00Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-multimodal-clip-image-text-retrieval",
+      "name": "rag-multimodal-clip-image-text-retrieval",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-multimodal-clip-image-text-retrieval/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:01Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-time-weighted-vector-relevance-decay",
+      "name": "rag-time-weighted-vector-relevance-decay",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-time-weighted-vector-relevance-decay/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:02Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-table-aware-semantic-chunker",
+      "name": "rag-table-aware-semantic-chunker",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-table-aware-semantic-chunker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:03Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-citation-span-byte-offset-grounder",
+      "name": "rag-citation-span-byte-offset-grounder",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-citation-span-byte-offset-grounder/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:04Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-lossless-token-level-reranker",
+      "name": "rag-lossless-token-level-reranker",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-lossless-token-level-reranker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:05Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-adaptive-k-neighbor-cutoff",
+      "name": "rag-adaptive-k-neighbor-cutoff",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-adaptive-k-neighbor-cutoff/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:06Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-semantic-cache-similarity-deduplicator",
+      "name": "rag-semantic-cache-similarity-deduplicator",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-semantic-cache-similarity-deduplicator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:07Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-chunk-boundary-sliding-overlap-smoother",
+      "name": "rag-chunk-boundary-sliding-overlap-smoother",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-chunk-boundary-sliding-overlap-smoother/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:08Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-query-intent-router-domain-classifier",
+      "name": "rag-query-intent-router-domain-classifier",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-query-intent-router-domain-classifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:09Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-code-repository-ast-graph-retriever",
+      "name": "rag-code-repository-ast-graph-retriever",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-code-repository-ast-graph-retriever/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:10Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-quantized-vector-product-quantization",
+      "name": "rag-quantized-vector-product-quantization",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-quantized-vector-product-quantization/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:11Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-adversarial-chunk-poisoning-detector",
+      "name": "rag-adversarial-chunk-poisoning-detector",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-adversarial-chunk-poisoning-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:12Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-contradiction-detector-cross-source",
+      "name": "rag-contradiction-detector-cross-source",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-contradiction-detector-cross-source/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:13Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-splade-sparse-lexical-expansion",
+      "name": "rag-splade-sparse-lexical-expansion",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-splade-sparse-lexical-expansion/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:14Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-document-freshness-re-indexer",
+      "name": "rag-document-freshness-re-indexer",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-document-freshness-re-indexer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:15Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-agentic-information-need-formulator",
+      "name": "rag-agentic-information-need-formulator",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-agentic-information-need-formulator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:16Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-few-shot-exemplar-selector-clustering",
+      "name": "rag-few-shot-exemplar-selector-clustering",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-few-shot-exemplar-selector-clustering/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:17Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-sentence-window-retrieval-context-builder",
+      "name": "rag-sentence-window-retrieval-context-builder",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-sentence-window-retrieval-context-builder/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:18Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-hallucination-mitigation-abstention-gate",
+      "name": "rag-hallucination-mitigation-abstention-gate",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-hallucination-mitigation-abstention-gate/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:19Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-multi-hop-reasoning-chain-retriever",
+      "name": "rag-multi-hop-reasoning-chain-retriever",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-multi-hop-reasoning-chain-retriever/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:20Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-chunk-summarization-index-hybrid",
+      "name": "rag-chunk-summarization-index-hybrid",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-chunk-summarization-index-hybrid/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:21Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-embedding-drift-monitor-drift-detector",
+      "name": "rag-embedding-drift-monitor-drift-detector",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-embedding-drift-monitor-drift-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:22Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-bm25-tokenizer-stemming-optimizer",
+      "name": "rag-bm25-tokenizer-stemming-optimizer",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-bm25-tokenizer-stemming-optimizer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:23Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-cross-lingual-multilingual-retriever",
+      "name": "rag-cross-lingual-multilingual-retriever",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-cross-lingual-multilingual-retriever/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:24Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-dynamic-context-assembler-token-cap",
+      "name": "rag-dynamic-context-assembler-token-cap",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-dynamic-context-assembler-token-cap/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:25Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-retrieval-augmented-verifier-critic",
+      "name": "rag-retrieval-augmented-verifier-critic",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-retrieval-augmented-verifier-critic/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:26Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "rag-cost-benefit-retrieval-gatekeeper",
+      "name": "rag-cost-benefit-retrieval-gatekeeper",
+      "domain": "rag",
+      "path": "skills/q1-agent-stack/modules/rag-cost-benefit-retrieval-gatekeeper/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:18:27Z",
         "behaviorProven": true
       },
       "modules": []
