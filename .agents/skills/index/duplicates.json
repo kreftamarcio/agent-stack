@@ -83,7 +83,8 @@
     "canonico": "skills/authenticated-tech-24/create-design-brief/SKILL.md",
     "duplicatas": [
       "skills/authenticated-tech-48h/create-design-brief/SKILL.md",
-      "skills/authenticated-tech-today/create-design-brief/SKILL.md"
+      "skills/authenticated-tech-today/create-design-brief/SKILL.md",
+      "skills/q1-agent-stack/modules/create-design-brief/SKILL.md"
     ],
     "hashCompartilhado": "0b9da5182fd7690c87ff4a4c914d7c9ff4fa39c4def5d1113bf3d85e64aa2a2d"
   },
@@ -153,7 +154,8 @@
   {
     "canonico": "skills/authenticated-tech-24/panel/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/panel/SKILL.md"
+      "skills/authenticated-tech-today/panel/SKILL.md",
+      "skills/q1-agent-stack/modules/panel/SKILL.md"
     ],
     "hashCompartilhado": "12368cce982dc4e53206eba85b4c3b0bba9a62532ff32f27ffba71cb6bb90462"
   },
@@ -179,6 +181,13 @@
     "hashCompartilhado": "148a6c2dc6d73a7a306e58a81ad232f4f710e0671a00171cb40fb01345d1bcbd"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/startup-fullstack-delivery/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/startup-fullstack-delivery/SKILL.md"
+    ],
+    "hashCompartilhado": "14cb4d7a7d2f36b3254a287033089cc266f4bbd225ac13b189a28815b44dac23"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/m15-anti-pattern/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/actionbook-rust-skills-m15-anti-pattern/SKILL.md"
@@ -188,7 +197,8 @@
   {
     "canonico": "skills/authenticated-tech-48h/configuration/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/configuration/SKILL.md"
+      "skills/authenticated-tech-today/configuration/SKILL.md",
+      "skills/q1-agent-stack/modules/configuration/SKILL.md"
     ],
     "hashCompartilhado": "178d9c33a58e6663db557568b1028c6504bdf0f824d4fc145f890ebdf2bf4518"
   },
@@ -198,6 +208,13 @@
       "skills/q1-agent-stack/modules/ben-manes-caffeine-audit-arithmetic/SKILL.md"
     ],
     "hashCompartilhado": "180440109c2a1e396becd36253731e395c4f06d346c5c99ae2d4e6ef7a401f85"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/agent-skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/agent-skills/SKILL.md"
+    ],
+    "hashCompartilhado": "183dcaa3024e6bd140d2233be84b27abde661acb0be150b4195bc9c22da208c8"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/llm-test/SKILL.md",
@@ -251,7 +268,8 @@
   {
     "canonico": "skills/authenticated-tech-24/3dviz-pro-max/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/3dviz-pro-max/SKILL.md"
+      "skills/authenticated-tech-today/3dviz-pro-max/SKILL.md",
+      "skills/q1-agent-stack/modules/3dviz-pro-max/SKILL.md"
     ],
     "hashCompartilhado": "1fb9da3616b988d62211ec603e496f5c2ceb7ddf0da3a2f82a7c44484b3a6c51"
   },
@@ -261,6 +279,13 @@
       "skills/q1-agent-stack/modules/lee-to-ai-factory-aif-dockerize/SKILL.md"
     ],
     "hashCompartilhado": "1ffc31c4865b70267a75f54b02beb1e4eacafecd998c29ae7697b10640b34fba"
+  },
+  {
+    "canonico": "skills/authenticated-tech-24/secure-plugin-development/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/secure-plugin-development/SKILL.md"
+    ],
+    "hashCompartilhado": "20297834dc77a958dcb2c7566b1b7ff7fae611a379d509dca1f8c9dc6c68e0ae"
   },
   {
     "canonico": "skills/github-extracted/tob-interpreting-culture-index/SKILL.md",
@@ -354,6 +379,13 @@
     "hashCompartilhado": "313092025c8e516565f7af56f3cb2745cb6788b79e4041752adece075e38b572"
   },
   {
+    "canonico": "skills/authenticated-tech-24/decision-making-skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/decision-making-skills/SKILL.md"
+    ],
+    "hashCompartilhado": "319ee3303e8a53baaf963b9062134d8c214121120d1eb9c85431ecaf08972323"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/anti-slop/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/rand-cc-polymath-anti-slop/SKILL.md"
@@ -361,11 +393,25 @@
     "hashCompartilhado": "31d64af287f56466e3da57791ae4c900648636c7a378d80514ffb47de0ee5302"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/career-ops-ref-aitoolnet-com/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/career-ops-ref-aitoolnet-com/SKILL.md"
+    ],
+    "hashCompartilhado": "329e8c88e2690b3081c0d02a4ff06eb22295e88989e37ee706671cba874e483c"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/autopilot/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/yeachan-heo-oh-my-codex-autopilot/SKILL.md"
     ],
     "hashCompartilhado": "35c6a3bffabd7e9a96e28019ce4dfcad768d0189f54a6edae823e9e0176f78f2"
+  },
+  {
+    "canonico": "skills/authenticated-tech-today/1956/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/1956/SKILL.md"
+    ],
+    "hashCompartilhado": "35e7724c1d3454537a8bf458e7feb681da1c04341a4768594ad041c400078636"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/behavioral-evals/SKILL.md",
@@ -410,6 +456,13 @@
     "hashCompartilhado": "3c298fa2d678a0bb77279f1645a490c5b7ffab24156302ef6c21f1b5a1a1f461"
   },
   {
+    "canonico": "skills/authenticated-tech-24/skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/skills/SKILL.md"
+    ],
+    "hashCompartilhado": "3c8d0915af43db45ad22f327a7c7b233682deef36df45a67b90203ec5f3933c4"
+  },
+  {
     "canonico": "skills/github-extracted/tob-trailmark/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/trailmark/SKILL.md"
@@ -422,6 +475,13 @@
       "skills/authenticated-tech-48h/nemo-automodel-distributed-training/SKILL.md"
     ],
     "hashCompartilhado": "413241b4cd7a199e83ea573f7b329dc59d454aafc79f8b616fc254a03518a595"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/agent-skills-wordpress/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/agent-skills-wordpress/SKILL.md"
+    ],
+    "hashCompartilhado": "413fac828e4552aaf042907f8add056cc866dfe6767db833eac8a01c4dec7930"
   },
   {
     "canonico": "skills/github-extracted/tob-sarif-parsing/SKILL.md",
@@ -438,11 +498,25 @@
     "hashCompartilhado": "43c1d782a6c648c283a4a5b98d63d336439f2090dfa2a8693c299d2c1353be4c"
   },
   {
+    "canonico": "skills/authenticated-tech-today/claude/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/claude/SKILL.md"
+    ],
+    "hashCompartilhado": "43ed51d5cb7c196b7c93742522326d9f272c25eb3336cd5d84ac0930b3a6534a"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/nextjs-performance/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/giuseppe-trisciuoglio-developer-kit-nextjs-performance/SKILL.md"
     ],
     "hashCompartilhado": "451df5f366e406cc725f8153522e1aa847ac12101641c4c19c1d49752b974020"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/dr-jskill/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/dr-jskill/SKILL.md"
+    ],
+    "hashCompartilhado": "46935a98c0040ade1d08d248004856a54754b69490a5580807abd2856d41cf43"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/auto-jira/SKILL.md",
@@ -480,6 +554,20 @@
     "hashCompartilhado": "4a3862bbc7356bdc826a717a85017e6996738e733bcfbc824bbd87217c6f5c47"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/changelog/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/changelog/SKILL.md"
+    ],
+    "hashCompartilhado": "4a41ca1e34bc8ee95e8a1b4f991e1edeb5a3ca932341097fc4a9a424bae64d6a"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/agent-browser-ref-agnxi-com/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/agent-browser-ref-agnxi-com/SKILL.md"
+    ],
+    "hashCompartilhado": "4b222a87d595d96dbb33f6a302bca2fc061b5330a8739e30c05feb33e3863c9d"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/docker-hub-automation/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/composiohq-awesome-claude-skills-docker-hub-automation/SKILL.md"
@@ -508,11 +596,32 @@
     "hashCompartilhado": "4f21eb2729102d5b4b2d054d8a69011ad978f720c7d14765a3c93c959d092847"
   },
   {
+    "canonico": "skills/authenticated-tech-24/main/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/main/SKILL.md"
+    ],
+    "hashCompartilhado": "4f4dd0dbccc3a4528a41073254097a3f2f915ee2c3b878e558a5df3d423175b6"
+  },
+  {
+    "canonico": "skills/authenticated-tech-24/minicpm5-deploy-litert/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/minicpm5-deploy-litert/SKILL.md"
+    ],
+    "hashCompartilhado": "506fe277d2037346f27c09a979a53d57ce5b9817617c3082085567ee4dc84ae3"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/rag-architect/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/alirezarezvani-claude-skills-rag-architect/SKILL.md"
     ],
     "hashCompartilhado": "50f1bff496968c4f8a92dc2a9809f09be655fc3a354a68642aae74cd4bfe64e3"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/contributing/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/contributing/SKILL.md"
+    ],
+    "hashCompartilhado": "510962d7d33e0d043ebc296525a2285677d3d5d07b3c2ae3a3a8315fc98c99c5"
   },
   {
     "canonico": "skills/github-extracted/tob-cairo-vulnerability-scanner/SKILL.md",
@@ -649,9 +758,17 @@
     "hashCompartilhado": "6255dc3ebc094068fb9a293c703fd4452b1590d36f8e14559b2bbfee37a229f4"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/openviking/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/openviking/SKILL.md"
+    ],
+    "hashCompartilhado": "635c7aa75bed612cb022dbf944d1ec862e8dd70967da0274839bdc3ba714eba2"
+  },
+  {
     "canonico": "skills/authenticated-tech-24/gcd-claude-skill/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-48h/gcd-claude-skill/SKILL.md"
+      "skills/authenticated-tech-48h/gcd-claude-skill/SKILL.md",
+      "skills/q1-agent-stack/modules/gcd-claude-skill/SKILL.md"
     ],
     "hashCompartilhado": "640e74f995bc50b1fa2bbb7b27cf8b4799726c92a1b0824e2c3d01c99d2956ef"
   },
@@ -675,6 +792,13 @@
       "skills/q1-agent-stack/modules/entra-app-registration/SKILL.md"
     ],
     "hashCompartilhado": "673f7c1bcf361183e23bf6fd6ddc82d7e35b3a01c0f9fa844d19a8a908d49b31"
+  },
+  {
+    "canonico": "skills/authenticated-tech-24/nix-openclaw/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/nix-openclaw/SKILL.md"
+    ],
+    "hashCompartilhado": "67e139898cc693d19097b4e977fb1de15382d805f68bdda7948f2e30ca84255c"
   },
   {
     "canonico": "skills/github-extracted/evolutionary-modular-architecture/SKILL.md",
@@ -865,7 +989,8 @@
   {
     "canonico": "skills/authenticated-tech-24/agent-sh/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/agent-sh/SKILL.md"
+      "skills/authenticated-tech-today/agent-sh/SKILL.md",
+      "skills/q1-agent-stack/modules/agent-sh/SKILL.md"
     ],
     "hashCompartilhado": "8036cb05a088fcd9be07ac6c310e287575df82a06c10c02ba0de5cb1e0aa08e9"
   },
@@ -897,6 +1022,13 @@
       "skills/q1-agent-stack/modules/giuseppe-trisciuoglio-developer-kit-langchain4j-rag-implementation-patterns/SKILL.md"
     ],
     "hashCompartilhado": "82020778db319a9eabc47e6ef34b7426f670e4419cecd455f3f993de68fba2e0"
+  },
+  {
+    "canonico": "skills/authenticated-tech-today/skillctl/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/skillctl/SKILL.md"
+    ],
+    "hashCompartilhado": "849cc33519e79a15572b601c86e2dea45d371689fd47251629f36e05c861327b"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/react-expert/SKILL.md",
@@ -934,9 +1066,17 @@
     "hashCompartilhado": "882d8bad67bf96b566dccbf8d798dbd9e730c5f0424a03945d7a41c5a45c9cf7"
   },
   {
+    "canonico": "skills/authenticated-tech-today/netstack/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/netstack/SKILL.md"
+    ],
+    "hashCompartilhado": "8a10c756387a0deb8e5c3803eb61f999ea05b514458bb2d5e5c0aca8c4c2c83c"
+  },
+  {
     "canonico": "skills/authenticated-tech-24/tty7/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/tty7/SKILL.md"
+      "skills/authenticated-tech-today/tty7/SKILL.md",
+      "skills/q1-agent-stack/modules/tty7/SKILL.md"
     ],
     "hashCompartilhado": "8b05dca122bdaf8af9585ff13ec60cd5e72c3d238866580bde0b50ca2d044947"
   },
@@ -957,7 +1097,8 @@
   {
     "canonico": "skills/authenticated-tech-24/dev/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/dev/SKILL.md"
+      "skills/authenticated-tech-today/dev/SKILL.md",
+      "skills/q1-agent-stack/modules/dev/SKILL.md"
     ],
     "hashCompartilhado": "8e17277cef29f56abacc808965c185df7503e9007f29ae046e227943e836a056"
   },
@@ -1061,6 +1202,13 @@
     "hashCompartilhado": "96665b43b76d45a8bebcf460e42d914b381d309894ed0ce93576d8f4128d4198"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/agentic-awesome-skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/agentic-awesome-skills/SKILL.md"
+    ],
+    "hashCompartilhado": "97c6adb1a5fb18cb703151ded2f9f716170ab783510d29d732a2da5c1f712558"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/docker-development/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/alirezarezvani-claude-skills-docker-development/SKILL.md"
@@ -1068,11 +1216,25 @@
     "hashCompartilhado": "9977ee8c3d58268ae048a0d5ff871f2d904a5459918ec71de8d355f8d6913a46"
   },
   {
+    "canonico": "skills/authenticated-tech-24/readme-zh-md-spm-a2c6h-13046898-publish-article-4-71f26ffay4lvuo-file-readme-zh/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/readme-zh-md-spm-a2c6h-13046898-publish-article-4-71f26ffay4lvuo-file-readme-zh/SKILL.md"
+    ],
+    "hashCompartilhado": "99b8ec030e0a1e0e90b2776d467bd308218b076c704a5fdd8dd64713aa3a6ab8"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/verification-loop/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/affaan-m-everything-claude-code-verification-loop/SKILL.md"
     ],
     "hashCompartilhado": "9b20ad4d88ab60a3968bfa1c18a8ced09d0b9c4f0e05765f85d01810f5019d04"
+  },
+  {
+    "canonico": "skills/authenticated-tech-today/solomd/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/solomd/SKILL.md"
+    ],
+    "hashCompartilhado": "9d1781488c14198d0976344632efbe24be3f6d67687eb373bf02a7b0a0e15d3f"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/local-llm-ops/SKILL.md",
@@ -1106,14 +1268,16 @@
     "canonico": "skills/authenticated-tech-24/poteto-mode/SKILL.md",
     "duplicatas": [
       "skills/authenticated-tech-48h/poteto-mode/SKILL.md",
-      "skills/authenticated-tech-today/poteto-mode/SKILL.md"
+      "skills/authenticated-tech-today/poteto-mode/SKILL.md",
+      "skills/q1-agent-stack/modules/poteto-mode/SKILL.md"
     ],
     "hashCompartilhado": "a04173a7f975575b02992ebc3d835299a64c32248568b80aa3fc1ad3124f16e1"
   },
   {
     "canonico": "skills/authenticated-tech-24/93403/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/93403/SKILL.md"
+      "skills/authenticated-tech-today/93403/SKILL.md",
+      "skills/q1-agent-stack/modules/93403/SKILL.md"
     ],
     "hashCompartilhado": "a09a46047b630eb878aac029ba4b2ab4924544c69e114381796ed4f4b93b2b6a"
   },
@@ -1144,6 +1308,13 @@
       "skills/q1-agent-stack/modules/375-frontend-design/SKILL.md"
     ],
     "hashCompartilhado": "a39b272f303fa52419f0a741343ea665c1b9b996991f086e3415c756f1f1e57f"
+  },
+  {
+    "canonico": "skills/authenticated-tech-today/officecli/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/officecli/SKILL.md"
+    ],
+    "hashCompartilhado": "a4cd7be0186f96b705976223dfa297c705181e3a667dc3142e6c773ab45983bd"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/alirezarezvani-claude-skills-code-reviewer/SKILL.md",
@@ -1230,6 +1401,13 @@
     "hashCompartilhado": "b0c429eb861b078c6821937254a401ed8ab560c2078865f5e7677ce1215ce494"
   },
   {
+    "canonico": "skills/authenticated-tech-today/structured-function-eval/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/structured-function-eval/SKILL.md"
+    ],
+    "hashCompartilhado": "b0f5b668a776b6c1f1381723d9bd4ac12441deef0406b73b6bcb2e8b558b130c"
+  },
+  {
     "canonico": "skills/authenticated-tech-48h/azure-messaging/SKILL.md",
     "duplicatas": [
       "skills/authenticated-tech-today/azure-messaging/SKILL.md"
@@ -1272,6 +1450,13 @@
     "hashCompartilhado": "b4e536153a27c9ed118d7149a7ba2e6f67262da4c3e4fcda3f09c45d1cdcc0b9"
   },
   {
+    "canonico": "skills/authenticated-tech-24/qa-skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/qa-skills/SKILL.md"
+    ],
+    "hashCompartilhado": "b535c2e6126f1788c8bdb367f730d796e286ab9c19a5b3f0d369e06e63c1d0d8"
+  },
+  {
     "canonico": "skills/github-extracted/tob-slicing-code-context/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/slicing-code-context/SKILL.md"
@@ -1291,6 +1476,13 @@
       "skills/q1-agent-stack/modules/dimensional-analysis/SKILL.md"
     ],
     "hashCompartilhado": "b64030e1c05d564be12f59ea7696d31d6b22cec6fc24b3d60e2e929e673472f8"
+  },
+  {
+    "canonico": "skills/authenticated-tech-24/creation/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/creation/SKILL.md"
+    ],
+    "hashCompartilhado": "b663380a038e5a4eaebc0e51f7bbf1493894c732c2df1ab84d82b96eade92b48"
   },
   {
     "canonico": "skills/authenticated-tech-48h/microsoft-foundry/SKILL.md",
@@ -1327,6 +1519,13 @@
       "skills/q1-agent-stack/modules/loonghao-dcc-mcp-core-git-automation/SKILL.md"
     ],
     "hashCompartilhado": "bda1835379bbf1185c1d2cc29b1ce8e8c1539ec3a078d40f8070d4158c68740e"
+  },
+  {
+    "canonico": "skills/authenticated-tech-today/linked-closing-reference-reference-location-repo-issues-index/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/linked-closing-reference-reference-location-repo-issues-index/SKILL.md"
+    ],
+    "hashCompartilhado": "bdbb02ba61a588b7170ab9c449d2fe95030f2e556cfa2d5a1efe75c999f24244"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/nextjs-ssr/SKILL.md",
@@ -1548,6 +1747,13 @@
     "hashCompartilhado": "d7ec52a49a9e2392ea5fd6db34e9971bce046e5abe79ae348a99f7f1251045a8"
   },
   {
+    "canonico": "skills/authenticated-tech-today/authentication/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/authentication/SKILL.md"
+    ],
+    "hashCompartilhado": "db029f5814f19b45f3f6bcccd443b813133ca3ea77ba55edcb1aa10ce52f7618"
+  },
+  {
     "canonico": "skills/github-extracted/warp-eval/SKILL.md",
     "duplicatas": [
       "skills/authenticated-tech-48h/warp-eval/SKILL.md"
@@ -1581,6 +1787,13 @@
       "skills/q1-agent-stack/modules/google-agents-cli-workflow-dfe126143ea2/SKILL.md"
     ],
     "hashCompartilhado": "e03b3c3476039c77b24071000ae63e07e14564622e15d1355edbd7d6c90bb075"
+  },
+  {
+    "canonico": "skills/authenticated-tech-24/microsoft-ui-reactor/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/microsoft-ui-reactor/SKILL.md"
+    ],
+    "hashCompartilhado": "e1abd6426436ee2462c093b3f6383aeb15b1732db64293ac25748c634477f3b2"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/google-agents-cli-adk-code-19bd258832a4/SKILL.md",
@@ -1648,7 +1861,8 @@
   {
     "canonico": "skills/authenticated-tech-24/2277/SKILL.md",
     "duplicatas": [
-      "skills/authenticated-tech-today/2277/SKILL.md"
+      "skills/authenticated-tech-today/2277/SKILL.md",
+      "skills/q1-agent-stack/modules/2277/SKILL.md"
     ],
     "hashCompartilhado": "ea4d017795827ecfa0bb99b36a41d02f4388ea2bc732b0ac5a1dd78993b6b203"
   },
@@ -1676,11 +1890,25 @@
     "hashCompartilhado": "edcc9b80c5fc91ab584047ccc0b22d0323b55048ba820bef1bbe2cfa1d2c1897"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/cli-commands/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/cli-commands/SKILL.md"
+    ],
+    "hashCompartilhado": "ede684e415a660c46bd7b80843ce8fdc9b461fd8db2e7260502e7a8eecddb5a2"
+  },
+  {
     "canonico": "skills/github-extracted/tob-c-review/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/c-review/SKILL.md"
     ],
     "hashCompartilhado": "f0a6e1d2705e5782443d4067191c0c75d447af27036b795f378d45f414b74657"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/skillspector/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/skillspector/SKILL.md"
+    ],
+    "hashCompartilhado": "f1513bb4c62956b4c1417dd4f53f548caef0d9a39fa1c7095a4ed62b5409a240"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/writing-hookify-rules-a8e23d95b1c9/SKILL.md",
@@ -1697,6 +1925,13 @@
     "hashCompartilhado": "f1b3d2f2995de32beb1389aa8ef482f754908ca1ca923bb473cb5907263d2a2f"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/lint/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/lint/SKILL.md"
+    ],
+    "hashCompartilhado": "f39e69b56036bb43314e4905b4694fca3a5655f24741dd326b45febf15af036d"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/rag-blueprint/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/nvidia-ai-blueprints-rag-rag-blueprint/SKILL.md"
@@ -1711,11 +1946,25 @@
     "hashCompartilhado": "f5487b77b7ed1b3507f5c945548b1ecca58fc2161b8f2fc09748a3c41d766c64"
   },
   {
+    "canonico": "skills/authenticated-tech-24/ecc/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/ecc/SKILL.md"
+    ],
+    "hashCompartilhado": "f5512e10e01228ebd908161ab4b354507a4bf5ed893d7c4176bd591e1f982cd7"
+  },
+  {
     "canonico": "skills/q1-agent-stack/modules/326-caveman-stats/SKILL.md",
     "duplicatas": [
       "skills/q1-agent-stack/modules/327-caveman-stats/SKILL.md"
     ],
     "hashCompartilhado": "f5e80a514054c16773a3dc8d2b6b9c12416854990c7d50a95d38cb3516c72a9d"
+  },
+  {
+    "canonico": "skills/authenticated-tech-48h/asd-ste100-skill/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/asd-ste100-skill/SKILL.md"
+    ],
+    "hashCompartilhado": "f790d52e301f560c444b421f54ac493d207d36c1d848365b7e0e1a616e7389ef"
   },
   {
     "canonico": "skills/q1-agent-stack/modules/plugin-structure-0235eabb7f0d/SKILL.md",
@@ -1735,7 +1984,8 @@
     "canonico": "skills/authenticated-tech-24/gpt-6-astra-prompts/SKILL.md",
     "duplicatas": [
       "skills/authenticated-tech-48h/gpt-6-astra-prompts/SKILL.md",
-      "skills/authenticated-tech-today/gpt-6-astra-prompts/SKILL.md"
+      "skills/authenticated-tech-today/gpt-6-astra-prompts/SKILL.md",
+      "skills/q1-agent-stack/modules/gpt-6-astra-prompts/SKILL.md"
     ],
     "hashCompartilhado": "f96941b40aba4fb7dfc18d4f91b6c2f4f9abcf87c28a6a548640a5b1bbdc8d86"
   },
@@ -1769,10 +2019,18 @@
     "hashCompartilhado": "fec8e27b92c0da262a1c8d518217fcf47bb93883ebb721729f3ba3facd3604d7"
   },
   {
+    "canonico": "skills/authenticated-tech-48h/awesome-agent-skills/SKILL.md",
+    "duplicatas": [
+      "skills/q1-agent-stack/modules/awesome-agent-skills/SKILL.md"
+    ],
+    "hashCompartilhado": "ff46143d188bce49f0e4eb2ec653d2973e8536d2dfe604bce63a3d641dda5809"
+  },
+  {
     "canonico": "skills/authenticated-tech-48h/last30days/SKILL.md",
     "duplicatas": [
       "skills/github-extracted/mvanhorn-last30days/SKILL.md",
-      "skills/authenticated-tech-48h/temporal-freshness-verifier/SKILL.md"
+      "skills/authenticated-tech-48h/temporal-freshness-verifier/SKILL.md",
+      "skills/q1-agent-stack/modules/temporal-freshness-verifier/SKILL.md"
     ],
     "hashCompartilhado": "ff47a7949c75fcc16d10226eeea7e2d77e609ba1e1093072bfa06c729cf61a09"
   },
