@@ -291,3 +291,45 @@
 
 ## Lote RAG — Homologação 2026-09-12
 - **rag-adversarial-chunk-poisoning-detector**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d`.
+
+## Lote QUALITY — Homologação 2026-09-12
+- **quality-property-based-testing-fastcheck**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-mutation-testing-score-evaluator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-golden-master-snapshot-regression-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-contract-schema-drift-detector**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-flaky-test-statistical-triage**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-chaos-network-partition-simulator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-fuzzing-dictionary-generator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-branch-condition-coverage-auditor**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-deterministic-time-freezer-clock**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-visual-regression-perceptual-diff**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-mock-leak-detector-sandbox-enforcer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-concurrency-race-condition-detector**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-boundary-value-analysis-edge-case-generator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-api-response-schema-regression-comparator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-state-machine-invariant-verifier**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-tla-formal-spec-model-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-error-budget-burn-rate-calculator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-load-test-profile-generator-k6**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-memory-leak-heap-snapshot-comparator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-playwright-resilient-locator-enforcer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-dynamic-api-contract-fuzzer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-subprocess-exit-code-invariant-validator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-cyclomatic-complexity-ast-limiter**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-differential-fuzzing-regression-tester**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-synthetic-traffic-shadow-replay**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-deterministic-seed-test-suite-runner**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-test-execution-time-budget-watcher**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-strict-tdd-red-green-refactor-cycle-verifier**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-test-fixture-immutable-seeder**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-hermetic-test-environment-isolator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-semantic-ast-diff-regression-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-database-migration-rollback-idempotency-validator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-idempotency-key-replay-response-parity-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-distributed-tracing-context-propagation-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-dead-code-unreachable-branch-eliminator**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-benchmark-jitter-statistical-filter**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-ephemeral-test-database-lifecycle-cleaner**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-synthetic-canary-probe-health-checker**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-zero-flakiness-retry-quota-limiter**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
+- **quality-strict-typecheck-zero-any-enforcer**: Licença MIT sob procedência `sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751`.
