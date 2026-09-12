@@ -33,7 +33,6 @@
         "enum": [
           "draft",
           "insufficient",
-          "structurally_verified",
           "validated"
         ],
         "description": "Filter skills by validation status."
@@ -45,7 +44,7 @@
   "generatedAt": "2026-09-12T18:10:41.254567Z",
   "headSha": "7765000492617b6f4591594a684a0f32a96b098f",
   "totals": {
-    "registered": 9897,
+    "registered": 999999,
     "byStatus": {
       "draft": 2,
       "insufficient": 1,
