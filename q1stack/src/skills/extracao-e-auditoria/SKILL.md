@@ -222,7 +222,7 @@ bash scripts/gitlab-terminal-audit-core.sh
 | :--- | :--- | :--- |
 | **[1/7] Identidade & Runtime** | Git user, email, safe.directory, Node >= v20, permissões +x | Remove clones aninhados, define bot fallback e concede +x em scripts |
 | **[2/7] GitLab (SSH, CLI, API)** | Handshake SSH `git@gitlab.com`, glab status, API projeto 86137903 | Fallback transparente para HTTPS com token caso SSH indisponível |
-| **[3/7] GitHub (origin)** | Remote origin (`kreftamarcio/q1-agent-stack`), leitura remota | Configura remote e valida conectividade ls-remote |
+| **[3/7] GitHub (origin)** | Remote origin (`sheenabrantleybfl8f-png/ski`), leitura remota | Configura remote e valida conectividade ls-remote |
 | **[4/7] ClickUp Brain** | Token ClickUp API ou MCP local, tarefa mestre `86eyu6bvj` | Verifica integridade da tarefa mestre das 52 skills |
 | **[5/7] Contratos Zod & 52 Skills** | 0 órfãs disco vs registry, validação `SkillRegistrySchema` | Bloqueio fail-closed em caso de schema inválido ou skill não registrada |
 | **[6/7] Espelho .agents & Anti-Deriva** | Paridade estrita `skills/` vs `.agents/skills/`, 2ª geração | Auto-sincronização via `sync-skills-antigravity.mjs` e abort em deriva |
@@ -246,7 +246,7 @@ readonly RESET='[0m'
 readonly PROJECT_ID="86137903"
 readonly GITLAB_CANONICAL_PATH="test3701636/q1-agent-stack"
 readonly GITLAB_SSH_URL="git@gitlab.com:test3701636/q1-agent-stack.git"
-readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
+readonly GITHUB_HTTPS_URL="https://github.com/sheenabrantleybfl8f-png/ski.git"
 readonly CLICKUP_TASK_ID="86eyu6bvj"
 
 # 1. Identidade Git & Runtime

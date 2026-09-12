@@ -61,7 +61,7 @@ async function fetchRepoTree(repo: string, branch = "main"): Promise<string[]> {
   try {
     const res = await fetch(`https://api.github.com/repos/${repo}/git/trees/${branch}?recursive=1`, {
       headers: {
-        "User-Agent": "Q1-Deep-Skill-Scraper/1.0 (+https://github.com/kreftamarcio/q1-agent-stack)",
+        "User-Agent": "Q1-Deep-Skill-Scraper/1.0 (+https://github.com/sheenabrantleybfl8f-png/ski)",
         Accept: "application/vnd.github.v3+json",
       },
     });
@@ -228,7 +228,7 @@ async function main(): Promise<void> {
           try {
             const res = await fetch(target.rawUrl, {
               headers: {
-                "User-Agent": "Q1-Deep-Skill-Scraper/1.0 (+https://github.com/kreftamarcio/q1-agent-stack)",
+                "User-Agent": "Q1-Deep-Skill-Scraper/1.0 (+https://github.com/sheenabrantleybfl8f-png/ski)",
                 Accept: "text/plain, text/markdown, */*",
               },
               signal: AbortSignal.timeout(5000),

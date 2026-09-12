@@ -41,7 +41,7 @@ clickup-agent run catch-up-docs --task-id <ID> --mode bidirectional
 clickup-agent run set-status --task-id <ID> --status "review"
 
 # Comment with PR link
-clickup-agent run comment --task-id <ID> --text "PR ready: https://github.com/kreftamarcio/repo/pull/1"
+clickup-agent run comment --task-id <ID> --text "PR ready: https://github.com/sheenabrantleybfl8f-png/repo/pull/1"
 ```
 
 ## GitHub Actions Integration

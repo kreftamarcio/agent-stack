@@ -89,7 +89,7 @@ async function main() {
   console.log('Starting orchestration...\n');
 
   const result = await orchestrator.run({
-    input: 'I want to book a table for 4 people this Saturday at 7pm under the name Krefta',
+    input: 'I want to book a table for 4 people this Saturday at 7pm under the name Brantley',
     context: {
       restaurantId: 'rest_001',
       currentCapacity: 45,

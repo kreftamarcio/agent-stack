@@ -346,11 +346,11 @@
     {
       "name": "github-q1-agent-stack-pat",
       "slug": "github-q1-agent-stack-pat",
-      "description": "Acesso REST ao repositório GitHub privado kreftamarcio/q1-agent-stack via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack.",
+      "description": "Acesso REST ao repositório GitHub privado sheenabrantleybfl8f-png/ski via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack.",
       "authType": "api_key",
-      "credentialSchema": "[{\"name\":\"GITHUB_TOKEN\",\"label\":\"GitHub fine-grained PAT — kreftamarcio/q1-agent-stack\",\"type\":\"password\",\"hint\":\"Fine-grained token com Repository access = Only select repositories → kreftamarcio/q1-agent-stack; Permissions: Contents Read and write, Pull requests Read and write. Expiração curta (30–90 dias).\",\"required\":true}]",
-      "whenToUse": "Quando qualquer tarefa precisar ler ou alterar kreftamarcio/q1-agent-stack e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios.",
-      "tags": "[\"github\",\"q1-agent-stack\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"kreftamarcio\"]",
+      "credentialSchema": "[{\"name\":\"GITHUB_TOKEN\",\"label\":\"GitHub fine-grained PAT — sheenabrantleybfl8f-png/ski\",\"type\":\"password\",\"hint\":\"Fine-grained token com Repository access = Only select repositories → sheenabrantleybfl8f-png/ski; Permissions: Contents Read and write, Pull requests Read and write. Expiração curta (30–90 dias).\",\"required\":true}]",
+      "whenToUse": "Quando qualquer tarefa precisar ler ou alterar sheenabrantleybfl8f-png/ski e a integração GitHub do Hyperagent devolver 404/403; para provar acesso (verify-access); para ler conclusões de jobs e logs do GitHub Actions de um PR ou da main; para abrir PRs de correção no catálogo. NÃO usar para outros repositórios.",
+      "tags": "[\"github\",\"q1-agent-stack\",\"pat\",\"rest-api\",\"pull-request\",\"fallback\",\"sheenabrantleybfl8f-png\"]",
       "isPinned": false,
       "scriptsCount": 4,
       "scripts": [
@@ -488,8 +488,8 @@
     }
   ],
   "live_authentication_proof": {
-    "token_de": "kreftamarcio",
-    "repositorio": "kreftamarcio/q1-agent-stack",
+    "token_de": "sheenabrantleybfl8f-png",
+    "repositorio": "sheenabrantleybfl8f-png/ski",
     "privado": true,
     "default_branch": "main",
     "permissions": {

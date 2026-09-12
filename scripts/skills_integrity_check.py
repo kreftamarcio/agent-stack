@@ -287,8 +287,8 @@ def main():
     registered_paths |= {".agents/" + p for p in registered_paths if p.startswith("skills/")}
 
     for cf in changed_files:
-        # Checar novos SKILL.md sem entrada
-        if cf.endswith("SKILL.md") and not cf.startswith("test") and not cf.startswith("scratch"):
+        # Checar novos SKILL.md sem entrada (apenas dentro do acervo canônico .agents/skills/ ou skills/)
+        if (cf.startswith(".agents/skills/") or cf.startswith("skills/")) and cf.endswith("SKILL.md"):
             clean_cf = cf.replace(".agents/", "skills/") if cf.startswith(".agents/") else cf
             if clean_cf not in registered_paths and cf not in registered_paths:
                 errors.append(f"Novo SKILL.md sem registro correspondente em registry.json: {cf}")

@@ -2,9 +2,9 @@
 
 **Uso:** cole este bloco em um agente de engenharia/design para analisar, refinar ou evoluir o projeto.  
 **Data de consolidação:** 2026-07-17  
-**Repo local:** `C:\Users\Marcio\tacoclip1\extracted`  
+**Repo local:** `C:\Users\Sheena\tacoclip1\extracted`  
 **Produção:** `https://tacoclip1.vercel.app`  
-**GitHub:** `kreftamarcio/tacoclip1` (remoto pode exigir auth)
+**GitHub:** `sheenabrantleybfl8f-png/tacoclip` (remoto pode exigir auth)
 
 ---
 
@@ -158,7 +158,7 @@ Restrições:
 - Não remover features nem alterar dados de negócio existentes sem pedido.
 - Manter segurança Drive (só tacoassessoria@gmail.com, admin-only, tokens cifrados).
 - UI monócroma TACO, radius ≤6px, sem gradients/soft shadows/rainbow.
-- Código em C:\Users\Marcio\tacoclip1\extracted
+- Código em C:\Users\Sheena\tacoclip1\extracted
 - Produção: tacoclip1.vercel.app
 
 Ao terminar: listar arquivos mudados, como testar em http://127.0.0.1:3000, e riscos.

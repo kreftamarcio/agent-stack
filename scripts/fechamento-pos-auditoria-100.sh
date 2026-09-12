@@ -14,7 +14,7 @@ cd "${REPO_ROOT}" || { echo "Erro ao navegar para ${REPO_ROOT}"; exit 1; }
 readonly PROJECT_ID="86161811"
 readonly PROJECT_PATH="Q1digital/q1-agent-stack"
 readonly GITLAB_SSH_URL="git@gitlab.com:Q1digital/q1-agent-stack.git"
-readonly GITHUB_HTTPS_URL="https://github.com/kreftamarcio/q1-agent-stack.git"
+readonly GITHUB_HTTPS_URL="https://github.com/sheenabrantleybfl8f-png/ski.git"
 
 echo "============================================================"
 echo "  🚀 Q1 AGENT STACK — FECHAMENTO TOTAL PÓS-AUDITORIA 100%   "
@@ -23,7 +23,7 @@ echo "============================================================"
 # ---------- ETAPA 1: SANITIZAÇÃO DE DIRETÓRIOS & SAFE DIRECTORY ----------
 [ -d "q1-agent-stack/.git" ] && rm -rf q1-agent-stack/
 git config --global --add safe.directory "$(pwd)" >/dev/null 2>&1 || true
-[ -z "$(git config user.name 2>/dev/null || true)" ] && git config user.name "Marcio Krefta"
+[ -z "$(git config user.name 2>/dev/null || true)" ] && git config user.name "Sheena Brantley"
 [ -z "$(git config user.email 2>/dev/null || true)" ] && git config user.email "contato@q1digital.com.br"
 chmod +x scripts/*.sh scripts/*.py scripts/*.mjs 2>/dev/null || true
 echo "✔ Etapa 1: Ambiente e identidade sanitizados."

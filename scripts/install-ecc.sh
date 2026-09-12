@@ -1,9 +1,9 @@
 #!/bin/bash
 # ─────────────────────────────────────────────────────────────────────
 # q1-agent-stack
-# Copyright (C) 2026 Marcio Krefta Fontella <kreftamarcio1@gmail.com>
+# Copyright (C) 2026 Sheena Brantley Fontella <sheenabrantleybfl8f@columsch.us>
 # Licensed under MIT. See LICENSE file in the project root.
-# https://github.com/kreftamarcio/q1-agent-stack
+# https://github.com/sheenabrantleybfl8f-png/ski
 # ─────────────────────────────────────────────────────────────────────
 # ============================================================
 # Q1 Digital — ECC Skills Installer for Antigravity + Gemini

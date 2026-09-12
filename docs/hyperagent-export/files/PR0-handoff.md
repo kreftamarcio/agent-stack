@@ -1,6 +1,6 @@
 # PR 0 — CI GitHub Actions (juiz factual) — pacote de execução
 
-**Repositório alvo:** github.com/kreftamarcio/q1-agent-stack · **Base:** `main`
+**Repositório alvo:** github.com/sheenabrantleybfl8f-png/ski · **Base:** `main`
 **Preparado em:** 07/09/2026 · **Executor:** Repo Standards Engineer (Super Agent no ClickUp)
 **Anexo obrigatório:** `ci.yml` (130 linhas · SHA-256 `d3c56aafcb19ad80b78a704c3a2fd9a0fa406a50eba601c1f1c55880cf63e6ed`)
 
@@ -8,7 +8,7 @@
 
 ## 0. Aviso de proveniência — leia antes de tudo
 
-Este pacote foi preparado **sem leitura do repositório alvo**. A conexão usada na preparação não tinha acesso a `kreftamarcio/q1-agent-stack` (todas as chamadas retornaram `404 Not Found` em 07/09/2026, 16:36 BRT). O conteúdo do `ci.yml` foi derivado de:
+Este pacote foi preparado **sem leitura do repositório alvo**. A conexão usada na preparação não tinha acesso a `sheenabrantleybfl8f-png/ski` (todas as chamadas retornaram `404 Not Found` em 07/09/2026, 16:36 BRT). O conteúdo do `ci.yml` foi derivado de:
 
 - padrões de hardening de GitHub Actions (permissões mínimas, pin por SHA, instalação congelada, gates fail-closed);
 - os scripts de `package.json` observados no **espelho GitLab** `Q1digital/q1-agent-stack @ main (412de7da)` em 07/09/2026 — `typecheck`, `test`, `audit:security`, `engines.node >= 20.0.0`;
@@ -26,7 +26,7 @@ Execute as quatro leituras e registre o resultado literal de cada uma na task:
 
 | # | Chamada | Resultado esperado | Se divergir |
 |---|---|---|---|
-| 1.1 | `get_file_contents(owner=kreftamarcio, repo=q1-agent-stack, path=.github/workflows)` | **404** ou diretório sem nenhum `.yml` de CI | Se já existe workflow: **PARE**. Cole o conteúdo dele na task. Este PR só faz sentido quando não há gate. |
+| 1.1 | `get_file_contents(owner=sheenabrantleybfl8f-png, repo=q1-agent-stack, path=.github/workflows)` | **404** ou diretório sem nenhum `.yml` de CI | Se já existe workflow: **PARE**. Cole o conteúdo dele na task. Este PR só faz sentido quando não há gate. |
 | 1.2 | `get_file_contents(path=package.json)` | Contém os scripts `typecheck`, `test` e `audit:security` | Se `typecheck` ou `test` não existirem: **PARE**. O workflow chamaria script inexistente e falharia por motivo errado. Reporte quais existem. |
 | 1.3 | `get_file_contents(path=package-lock.json)` | Arquivo existe | Se não existir: **PARE**. `npm ci` falha por definição sem lockfile; o PR viraria vermelho por causa errada. |
 | 1.4 | `list_commits(sha=main, perPage=1)` | Anote o SHA do HEAD | Compare com `412de7da` (espelho GitLab). Divergente é normal — só registre qual é, para rastrear o que foi verificado contra o quê. |

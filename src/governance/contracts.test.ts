@@ -37,7 +37,7 @@ test("Governance Contracts — AiBomSchema valida inventário estrito de IA", ()
   const validBom = {
     system: "Q1 Copilot",
     environment: "production",
-    owner: "Marcio Krefta",
+    owner: "Sheena Brantley",
     components: [
       {
         name: "Claude 3.5 Sonnet",

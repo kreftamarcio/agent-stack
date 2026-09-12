@@ -9,9 +9,9 @@ import {
 } from "./antigravity-webhook-bridge.js";
 
 describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
-  const CLICKUP_SECRET = "KT5CPRWRTBX6IS6Z1B0XQQ6228GJUJFQD4KN56NFZ7CH11PUKCRCI4Q4I3XHK31Q";
-  const GITLAB_SECRET = "q1_agent_stack_gitlab_secret_2026";
-  const GITHUB_SECRET = "43FNM5QZ5UO693AA0K81SU9KOPWLHGZUPUC0RY1SUETE0EF88168I4Z7X5OVF473";
+  const CLICKUP_SECRET = "mock_test_key_KT5CPRWRTBX6IS6Z1B0XQQ6228GJUJFQD4KN56NFZ7CH11PUKCRCI4Q4I3XHK31Q";
+  const GITLAB_SECRET = "mock_test_key_q1_agent_stack_gitlab_secret_2026";
+  const GITHUB_SECRET = "mock_test_key_43FNM5QZ5UO693AA0K81SU9KOPWLHGZUPUC0RY1SUETE0EF88168I4Z7X5OVF473";
 
   const engine = new AntigravityWebhookBridgeEngine({
     clickupSecret: CLICKUP_SECRET,
@@ -166,22 +166,22 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
       assert.strictEqual(verifyGitHubSignature(raw, "sha256=invalid", GITHUB_SECRET), false);
     });
 
-    test("deve processar push em kreftamarcio/q1-agent-stack e acionar CODE_AUDIT", async () => {
+    test("deve processar push em sheenabrantleybfl8f-png/ski e acionar CODE_AUDIT", async () => {
       const payload = {
         ref: "refs/heads/main",
         after: "a6ef645d25149640ba2780eb9bd825979cac82e2",
         repository: {
           id: 1026453327,
           name: "q1-agent-stack",
-          full_name: "kreftamarcio/q1-agent-stack",
-          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
-          owner: { login: "kreftamarcio", id: 40522582 },
+          full_name: "sheenabrantleybfl8f-png/ski",
+          html_url: "https://github.com/sheenabrantleybfl8f-png/ski",
+          owner: { login: "sheenabrantleybfl8f-png", id: 40522582 },
         },
         commits: [
           {
             id: "a6ef645",
             message: "fix(canonical): bind webhooks, docs and tests strictly to Q1digital/q1-agent-stack",
-            author: { name: "Marcio Krefta", email: "marcio@localhost" },
+            author: { name: "Sheena Brantley", email: "marcio@localhost" },
           },
         ],
       };
@@ -192,18 +192,18 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
       assert.strictEqual(result.success, true);
       assert.strictEqual(result.action, "CODE_AUDIT");
       assert.strictEqual(result.projectId, 1026453327);
-      assert.ok(result.message.includes("kreftamarcio/q1-agent-stack"));
+      assert.ok(result.message.includes("sheenabrantleybfl8f-png/ski"));
     });
 
-    test("deve processar pull_request em kreftamarcio/q1-agent-stack e acionar TDD_VERIFICATION", async () => {
+    test("deve processar pull_request em sheenabrantleybfl8f-png/ski e acionar TDD_VERIFICATION", async () => {
       const payload = {
         action: "opened",
         repository: {
           id: 1026453327,
           name: "q1-agent-stack",
-          full_name: "kreftamarcio/q1-agent-stack",
-          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
-          owner: { login: "kreftamarcio", id: 40522582 },
+          full_name: "sheenabrantleybfl8f-png/ski",
+          html_url: "https://github.com/sheenabrantleybfl8f-png/ski",
+          owner: { login: "sheenabrantleybfl8f-png", id: 40522582 },
         },
         pull_request: {
           number: 42,
@@ -224,9 +224,9 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
         repository: {
           id: 1026453327,
           name: "q1",
-          full_name: "kreftamarcio/q1-agent-stack",
+          full_name: "sheenabrantleybfl8f-png/ski",
           html_url: "https://github.com",
-          owner: { login: "kreftamarcio", id: 1 },
+          owner: { login: "sheenabrantleybfl8f-png", id: 1 },
         },
       };
       const result = await engine.handleGitHubEvent(JSON.stringify(payload), "sha256=bad_sig");
