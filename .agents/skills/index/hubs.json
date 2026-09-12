@@ -1,33 +1,34 @@
 [
   {
+    "hub": "authenticated-tech-24",
+    "totalModulos": 29,
+    "byStatus": {},
+    "totalValidated": 0,
+    "domains": [],
+    "indexed": false
+  },
+  {
     "hub": "authenticated-tech-48h",
-    "totalModulos": 15,
-    "totalValidated": 11,
-    "domains": [
-      "agents",
-      "anti-hallucination",
-      "automation",
-      "design",
-      "integration"
-    ]
+    "totalModulos": 48,
+    "byStatus": {},
+    "totalValidated": 0,
+    "domains": [],
+    "indexed": false
   },
   {
     "hub": "authenticated-tech-today",
-    "totalModulos": 21,
-    "totalValidated": 20,
-    "domains": [
-      "agents",
-      "automation",
-      "context",
-      "design",
-      "integration",
-      "quality",
-      "security"
-    ]
+    "totalModulos": 33,
+    "byStatus": {},
+    "totalValidated": 0,
+    "domains": [],
+    "indexed": false
   },
   {
     "hub": "github-extracted",
     "totalModulos": 231,
+    "byStatus": {
+      "validated": 231
+    },
     "totalValidated": 231,
     "domains": [
       "agents",
@@ -39,12 +40,31 @@
       "quality",
       "rag",
       "security"
-    ]
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "habilidade-mae",
+    "totalModulos": 1,
+    "byStatus": {
+      "structurally_verified": 1
+    },
+    "totalValidated": 0,
+    "domains": [
+      "agents"
+    ],
+    "indexed": true
   },
   {
     "hub": "q1-agent-stack",
-    "totalModulos": 9626,
-    "totalValidated": 8839,
+    "totalModulos": 9644,
+    "byStatus": {
+      "draft": 2,
+      "insufficient": 1,
+      "structurally_verified": 789,
+      "validated": 8852
+    },
+    "totalValidated": 8852,
     "domains": [
       "agents",
       "anti-hallucination",
@@ -58,14 +78,259 @@
       "quality",
       "rag",
       "security"
-    ]
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-agents-autonomous",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-agents-cognitive-tools",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "plugins"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-agents-software-eng",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-automation-devops-infra",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-automation-scraping-etl",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "mlops"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-automation-workflows",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-automation-workflows-1",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-automation-workflows-2",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-context-integrations-mesh",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-data-context-integration",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "mlops"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-data-mlops-engineering",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "mlops"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-design-creative-motion",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "design"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-design-frontend-ui",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "design"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-quality-testing-ci",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "quality"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "q1-security-governance",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "security"
+    ],
+    "indexed": true
   },
   {
     "hub": "q1-whatsapp-os",
     "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
     "totalValidated": 1,
     "domains": [
       "integration"
-    ]
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "root-cause-ci-investigator",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "source-driven-api-grounding",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "anti-hallucination"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "state-anchor-planning-with-files",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "context"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "strict-contract-zod-boundary",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "integration"
+    ],
+    "indexed": true
+  },
+  {
+    "hub": "systematic-debugging-regression-first",
+    "totalModulos": 1,
+    "byStatus": {
+      "validated": 1
+    },
+    "totalValidated": 1,
+    "domains": [
+      "automation"
+    ],
+    "indexed": true
   }
 ]
