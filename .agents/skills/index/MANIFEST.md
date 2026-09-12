@@ -4,10 +4,10 @@
 > **1 leitura de manifesto** (este arquivo) + **1 leitura de shard** + **até 3 SKILL.md** por turno.
 > **Confiança e Execução:** Apenas skills com status `validated` são consideradas aprovadas para execução autônoma; qualquer outro status é classificado como rascunho e não autoriza chamada de ferramenta sem aprovação explícita.
 
-- **generatedAt:** 2026-09-12T20:18:42.895007Z
-- **headSha:** `c26ff92058c4914ea9596df541685357a924a98d`
-- **registryBytes:** 12,727,102 bytes
-- **Total de Skills Registradas:** 10,167
+- **generatedAt:** 2026-09-12T20:22:12.805111Z
+- **headSha:** `01bf1d9429af47e19301926412b9672b1ba8a751`
+- **registryBytes:** 12,757,796 bytes
+- **Total de Skills Registradas:** 10,207
 - **Total de Hubs no Repositório:** 27 (24 indexados, 3 lacunas declaradas)
 - **Tamanho deste Manifesto:** < 8 KB
 
@@ -25,7 +25,7 @@ Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).
 | **integration** | 1,255 | [`by-domain/integration-part1.json`](by-domain/integration-part1.json), [`by-domain/integration-part2.json`](by-domain/integration-part2.json) |
 | **mlops** | 349 | [`by-domain/mlops.json`](by-domain/mlops.json) |
 | **plugins** | 12 | [`by-domain/plugins.json`](by-domain/plugins.json) |
-| **quality** | 1,007 | [`by-domain/quality-part1.json`](by-domain/quality-part1.json), [`by-domain/quality-part2.json`](by-domain/quality-part2.json) |
+| **quality** | 1,047 | [`by-domain/quality-part1.json`](by-domain/quality-part1.json), [`by-domain/quality-part2.json`](by-domain/quality-part2.json) |
 | **rag** | 168 | [`by-domain/rag.json`](by-domain/rag.json) |
 | **security** | 587 | [`by-domain/security.json`](by-domain/security.json) |
 
@@ -36,7 +36,7 @@ Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).
 | **draft** | 2 | [`by-status/draft.json`](by-status/draft.json) |
 | **insufficient** | 1 | [`by-status/insufficient.json`](by-status/insufficient.json) |
 | **structurally_verified** | 790 | [`by-status/structurally_verified-part1.json`](by-status/structurally_verified-part1.json), [`by-status/structurally_verified-part2.json`](by-status/structurally_verified-part2.json) |
-| **validated** | 9,374 | [`by-status/validated-part1.json`](by-status/validated-part1.json), [`by-status/validated-part2.json`](by-status/validated-part2.json), [`by-status/validated-part3.json`](by-status/validated-part3.json), [`by-status/validated-part4.json`](by-status/validated-part4.json), [`by-status/validated-part5.json`](by-status/validated-part5.json), [`by-status/validated-part6.json`](by-status/validated-part6.json), [`by-status/validated-part7.json`](by-status/validated-part7.json), [`by-status/validated-part8.json`](by-status/validated-part8.json), [`by-status/validated-part9.json`](by-status/validated-part9.json), [`by-status/validated-part10.json`](by-status/validated-part10.json), [`by-status/validated-part11.json`](by-status/validated-part11.json), [`by-status/validated-part12.json`](by-status/validated-part12.json), [`by-status/validated-part13.json`](by-status/validated-part13.json) |
+| **validated** | 9,414 | [`by-status/validated-part1.json`](by-status/validated-part1.json), [`by-status/validated-part2.json`](by-status/validated-part2.json), [`by-status/validated-part3.json`](by-status/validated-part3.json), [`by-status/validated-part4.json`](by-status/validated-part4.json), [`by-status/validated-part5.json`](by-status/validated-part5.json), [`by-status/validated-part6.json`](by-status/validated-part6.json), [`by-status/validated-part7.json`](by-status/validated-part7.json), [`by-status/validated-part8.json`](by-status/validated-part8.json), [`by-status/validated-part9.json`](by-status/validated-part9.json), [`by-status/validated-part10.json`](by-status/validated-part10.json), [`by-status/validated-part11.json`](by-status/validated-part11.json), [`by-status/validated-part12.json`](by-status/validated-part12.json), [`by-status/validated-part13.json`](by-status/validated-part13.json) |
 
 ## 🏢 Mapa dos Hubs de Skills
 Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado e contagens por status.
@@ -48,7 +48,7 @@ Consulte [`hubs.json`](hubs.json) para o detalhamento estruturado e contagens po
 | `authenticated-tech-today` | 33 | 0 | ⚠️ Lacuna | *lacuna* |
 | `github-extracted` | 231 | 231 | ✅ Sim | agents, automation |
 | `habilidade-mae` | 1 | 0 | ✅ Sim | agents |
-| `q1-agent-stack` | 9914 | 9122 | ✅ Sim | agents, anti-hallucination |
+| `q1-agent-stack` | 9954 | 9162 | ✅ Sim | agents, anti-hallucination |
 | `q1-agents-autonomous` | 1 | 1 | ✅ Sim | automation |
 | `q1-agents-cognitive-tools` | 1 | 1 | ✅ Sim | plugins |
 | `q1-agents-software-eng` | 1 | 1 | ✅ Sim | automation |
