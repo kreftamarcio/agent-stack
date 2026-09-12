@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T20:33:23Z",
+  "generatedAt": "2026-09-12T20:40:09Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -419509,6 +419509,966 @@
         "notExecutedCases": 0,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-12T20:33:12Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-dag-task-graph-topological-executor",
+      "name": "agents-dag-task-graph-topological-executor",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-dag-task-graph-topological-executor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:19Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-reflexion-self-healing-retry-loop",
+      "name": "agents-reflexion-self-healing-retry-loop",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-reflexion-self-healing-retry-loop/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:20Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-multi-agent-handoff-state-machine",
+      "name": "agents-multi-agent-handoff-state-machine",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-multi-agent-handoff-state-machine/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:21Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-constitutional-alignment-safety-gate",
+      "name": "agents-constitutional-alignment-safety-gate",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-constitutional-alignment-safety-gate/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:22Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-dynamic-subgoal-tree-decomposer",
+      "name": "agents-dynamic-subgoal-tree-decomposer",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-dynamic-subgoal-tree-decomposer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:23Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-sandboxed-tool-execution-guard",
+      "name": "agents-sandboxed-tool-execution-guard",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-sandboxed-tool-execution-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:24Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-state-machine-invariant-verifier",
+      "name": "agents-state-machine-invariant-verifier",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-state-machine-invariant-verifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:25Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-human-in-the-loop-consensus-interceptor",
+      "name": "agents-human-in-the-loop-consensus-interceptor",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-human-in-the-loop-consensus-interceptor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:26Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-hierarchical-memory-summarization-condenser",
+      "name": "agents-hierarchical-memory-summarization-condenser",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-hierarchical-memory-summarization-condenser/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:27Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-tool-output-token-budget-pruner",
+      "name": "agents-tool-output-token-budget-pruner",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-tool-output-token-budget-pruner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:28Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-react-thought-action-observation-parser",
+      "name": "agents-react-thought-action-observation-parser",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-react-thought-action-observation-parser/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:29Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-context-drift-adversarial-detector",
+      "name": "agents-context-drift-adversarial-detector",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-context-drift-adversarial-detector/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:30Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-prompt-leakage-containment-firewall",
+      "name": "agents-prompt-leakage-containment-firewall",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-prompt-leakage-containment-firewall/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:31Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-confidence-calibrated-fallback-router",
+      "name": "agents-confidence-calibrated-fallback-router",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-confidence-calibrated-fallback-router/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:32Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agentic-workflow-step-budget-enforcer",
+      "name": "agents-agentic-workflow-step-budget-enforcer",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agentic-workflow-step-budget-enforcer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:33Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-shared-blackboard-knowledge-coordinator",
+      "name": "agents-shared-blackboard-knowledge-coordinator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-shared-blackboard-knowledge-coordinator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:34Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-plan-verification-preflight-evaluator",
+      "name": "agents-plan-verification-preflight-evaluator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-plan-verification-preflight-evaluator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:35Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-hallucinated-tool-call-interceptor",
+      "name": "agents-hallucinated-tool-call-interceptor",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-hallucinated-tool-call-interceptor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:36Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-deterministic-tool-cache-resolver",
+      "name": "agents-deterministic-tool-cache-resolver",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-deterministic-tool-cache-resolver/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:37Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agent-persona-role-drift-guard",
+      "name": "agents-agent-persona-role-drift-guard",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agent-persona-role-drift-guard/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:38Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-dynamic-tool-filtering-registry",
+      "name": "agents-dynamic-tool-filtering-registry",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-dynamic-tool-filtering-registry/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:39Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-swarm-consensus-voting-aggregator",
+      "name": "agents-swarm-consensus-voting-aggregator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-swarm-consensus-voting-aggregator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:40Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-episodic-memory-vector-retriever",
+      "name": "agents-episodic-memory-vector-retriever",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-episodic-memory-vector-retriever/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:41Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-counterfactual-reasoning-evaluator",
+      "name": "agents-counterfactual-reasoning-evaluator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-counterfactual-reasoning-evaluator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:42Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-system-prompt-versioning-ledger",
+      "name": "agents-system-prompt-versioning-ledger",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-system-prompt-versioning-ledger/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:43Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-output-schema-zod-auto-repair",
+      "name": "agents-output-schema-zod-auto-repair",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-output-schema-zod-auto-repair/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:44Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agent-task-priority-queue-scheduler",
+      "name": "agents-agent-task-priority-queue-scheduler",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agent-task-priority-queue-scheduler/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:45Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-multi-turn-clarification-decider",
+      "name": "agents-multi-turn-clarification-decider",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-multi-turn-clarification-decider/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:46Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-sandboxed-repl-code-executor",
+      "name": "agents-sandboxed-repl-code-executor",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-sandboxed-repl-code-executor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:47Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-self-consistency-majority-voter",
+      "name": "agents-self-consistency-majority-voter",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-self-consistency-majority-voter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:48Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agent-credential-isolation-boundary",
+      "name": "agents-agent-credential-isolation-boundary",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agent-credential-isolation-boundary/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:49Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-recursive-critique-refinement-engine",
+      "name": "agents-recursive-critique-refinement-engine",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-recursive-critique-refinement-engine/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-tool-latency-adaptive-timeout-controller",
+      "name": "agents-tool-latency-adaptive-timeout-controller",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-tool-latency-adaptive-timeout-controller/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-tree-of-thoughts-breadth-first-searcher",
+      "name": "agents-tree-of-thoughts-breadth-first-searcher",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-tree-of-thoughts-breadth-first-searcher/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-autonomous-checkpoint-recovery-manager",
+      "name": "agents-autonomous-checkpoint-recovery-manager",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-autonomous-checkpoint-recovery-manager/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agent-communication-message-envelope-signer",
+      "name": "agents-agent-communication-message-envelope-signer",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agent-communication-message-envelope-signer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-multi-agent-conflict-resolution-mediator",
+      "name": "agents-multi-agent-conflict-resolution-mediator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-multi-agent-conflict-resolution-mediator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:55Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-semantic-intent-safety-classifier",
+      "name": "agents-semantic-intent-safety-classifier",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-semantic-intent-safety-classifier/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:56Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-tool-side-effect-rollback-compensator",
+      "name": "agents-tool-side-effect-rollback-compensator",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-tool-side-effect-rollback-compensator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:57Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "agents-agent-lifecycle-telemetry-emitter",
+      "name": "agents-agent-lifecycle-telemetry-emitter",
+      "domain": "agents",
+      "path": "skills/q1-agent-stack/modules/agents-agent-lifecycle-telemetry-emitter/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T20:39:58Z",
         "behaviorProven": true
       },
       "modules": []

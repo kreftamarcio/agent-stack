@@ -3,8 +3,8 @@
 > **Aviso de Conformidade:** NENHUM arquivo foi apagado neste PR.
 > Todas as remoções abaixo dependem de aprovação item a item.
 
-- **Total de Arquivos SKILL.md Auditados:** 10,378
-- **Capacidades Distintas (Hashes SHA-256 Únicos):** 10,058
+- **Total de Arquivos SKILL.md Auditados:** 10,418
+- **Capacidades Distintas (Hashes SHA-256 Únicos):** 10,098
 - **Grupos com Conteúdo Idêntico (SHA-256 normalizado):** 287
 - **Total de Arquivos Redundantes Propostos para Remoção:** 320
 
