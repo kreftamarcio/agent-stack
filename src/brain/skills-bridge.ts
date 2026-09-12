@@ -51,6 +51,32 @@ export class SkillsBridge {
   }
 
   private bootstrapSkills() {
+    // 0. Habilidade Mãe — Master Gateway (sheenabrantleybfl8f-png/ski)
+    this.register({
+      skillName: "habilidade-mae",
+      category: "architecture",
+      validatePrecondition: () => true,
+      applyPolicy: (p) => ({
+        ...p,
+        _habilidadeMaeRouted: true,
+        _canonicalRepo: "sheenabrantleybfl8f-png/ski",
+        _zeroClickupPollutionEnforced: true,
+        _habilidadeMaeStatus: NOT_EVALUATED,
+      }),
+    });
+    this.register({
+      skillName: "q1-master-skill-gateway",
+      category: "architecture",
+      validatePrecondition: () => true,
+      applyPolicy: (p) => ({
+        ...p,
+        _habilidadeMaeRouted: true,
+        _canonicalRepo: "sheenabrantleybfl8f-png/ski",
+        _zeroClickupPollutionEnforced: true,
+        _habilidadeMaeStatus: NOT_EVALUATED,
+      }),
+    });
+
     // 1. Loop & Graph Architecture
     this.register({
       skillName: "loop-graph-architecture",
