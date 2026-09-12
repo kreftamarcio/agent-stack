@@ -3,7 +3,7 @@ name: distributed-gossip-membership-swim
 description: "Detecção de falhas e disseminação de estado de membership em nós de clusters usando o protocolo SWIM gossip com sondas indiretas."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-gossip-membership-swim/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-gossip-membership-swim/SKILL.md
 license: MIT
 ---
 

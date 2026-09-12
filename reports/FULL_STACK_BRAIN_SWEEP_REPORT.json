@@ -35,9 +35,9 @@
       "status": "OK",
       "httpStatus": 200,
       "latencyMs": 299,
-      "authenticatedAs": "sheenabrantleybfl8f-png",
+      "authenticatedAs": "kreftamarcio",
       "details": {
-        "login": "sheenabrantleybfl8f-png",
+        "login": "kreftamarcio",
         "publicRepos": 0
       },
       "notes": "Autenticado com sucesso na conta GitHub."
@@ -344,7 +344,7 @@
   ],
   "brainsAiCrossReferences": [
     {
-      "query": "sheenabrantleybfl8f-png/ski",
+      "query": "kreftamarcio/q1-agent-stack",
       "totalMatches": 9897,
       "contextSummary": "Repositório canônico verificado em disco com 100% de paridade Zod.",
       "topFiles": [
@@ -360,7 +360,7 @@
     }
   ],
   "canonicalParity": {
-    "skillsSourceOfTruth": "sheenabrantleybfl8f-png/ski (.agents/skills)",
+    "skillsSourceOfTruth": "kreftamarcio/q1-agent-stack (.agents/skills)",
     "totalCanonicalSkills": 9897,
     "ghostSkillsInClickUp": 0,
     "clickupBrainDecoupled": true

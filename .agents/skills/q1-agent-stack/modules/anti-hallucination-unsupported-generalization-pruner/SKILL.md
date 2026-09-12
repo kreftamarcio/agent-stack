@@ -3,7 +3,7 @@ name: anti-hallucination-unsupported-generalization-pruner
 description: "Poda automática de generalizações absolutas injustificadas ('sempre', 'nunca', 'todos', 'impossível') sem respaldo explícito nas fontes."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-unsupported-generalization-pruner/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-unsupported-generalization-pruner/SKILL.md
 license: MIT
 ---
 

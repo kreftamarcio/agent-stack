@@ -3,7 +3,7 @@ name: distributed-split-brain-resolver
 description: "Detecção e isolamento de nós em cenários de partições de rede com exigência de quórum estrito e auto-isolamento (fencing/fencing-off)."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-split-brain-resolver/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-split-brain-resolver/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: integration-schema-drift-breaking-change-detector
 description: "Detecção algorítmica de deriva de esquema e mudanças disruptivas em contratos de API JSON Schema e OpenAPI."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-schema-drift-breaking-change-detector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-schema-drift-breaking-change-detector/SKILL.md
 license: MIT
 ---
 

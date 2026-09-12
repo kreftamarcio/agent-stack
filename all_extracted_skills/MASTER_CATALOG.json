@@ -1282,7 +1282,7 @@
       "raw_category": "General",
       "recommended_trigger": "on_developer_task_assigned",
       "trust_score": 9.8,
-      "description": "Acesso REST ao reposit\\u00f3rio GitHub privado sheenabrantleybfl8f-png/ski via fine-grained PAT, travado por c\\u00f3digo nesse \\u00fanico alvo: leitura de \\u00e1rvore, arquivos, branches, commits, PRs, check-runs e logs ",
+      "description": "Acesso REST ao reposit\\u00f3rio GitHub privado kreftamarcio/q1-agent-stack via fine-grained PAT, travado por c\\u00f3digo nesse \\u00fanico alvo: leitura de \\u00e1rvore, arquivos, branches, commits, PRs, check-runs e logs ",
       "file_path": "/home/marcio/Downloads/Hyper/last/extracted_skills/github-q1-agent-stack-pat/SKILL.md",
       "relative_path": "last/extracted_skills/github-q1-agent-stack-pat/SKILL.md",
       "size_bytes": 8026,

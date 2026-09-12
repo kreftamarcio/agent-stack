@@ -14,7 +14,7 @@
 
 ### Message #2 [USER]
 
-1. Depois que https://github.com/sheenabrantleybfl8f-png/ski carrega, o URL final é exatamente esse?: Sim, exatamente esse
+1. Depois que https://github.com/kreftamarcio/q1-agent-stack carrega, o URL final é exatamente esse?: Sim, exatamente esse
 2. Em github.com/settings/apps/authorizations, o app autorizado hoje pelo Hyperagent é o mesmo cuja instalação você editou?: É o mesmo app, já com o repo
 
 ---
@@ -25,10 +25,10 @@ Então todas as hipóteses que eu conseguia testar daqui caíram. Circuit breake
 
 **Erro bruto (idêntico nas 4 rodadas, 15:30 → 18:45):**
 ```
-REST:    GET https://api.github.com/repos/sheenabrantleybfl8f-png/ski: 404 Not Found
-GraphQL: Could not resolve to a Repository with the name 'sheenabrantleybfl8f-png/ski'
-Search:  user:sheenabrantleybfl8f-png → total_count 1 → sheenabrantleybfl8f-png/tacoclip
-get_me:  login sheenabrantleybfl8f-png, id 237628560
+REST:    GET https://api.github.com/repos/kreftamarcio/q1-agent-stack: 404 Not Found
+GraphQL: Could not resolve to a Repository with the name 'kreftamarcio/q1-agent-stack'
+Search:  user:kreftamarcio → total_count 1 → kreftamarcio/tacoclip
+get_me:  login kreftamarcio, id 237628560
 ```
 
 **Hipóteses descartadas, e por quê:**
@@ -36,16 +36,16 @@ get_me:  login sheenabrantleybfl8f-png, id 237628560
 | Hipótese | Descartada por |
 |---|---|
 | Repo não existe | você abre logado, URL final idêntico (sem redirect) |
-| Owner diferente | `.gitlab-ci.yml` linha 76 aponta `github.com/sheenabrantleybfl8f-png/ski.git` |
+| Owner diferente | `.gitlab-ci.yml` linha 76 aponta `github.com/kreftamarcio/q1-agent-stack.git` |
 | Restrição no lado Hyperagent | agent config: `allReposAccess: true`, sem perfil fixado |
-| Token de outra conta | `get_me` = sheenabrantleybfl8f-png |
+| Token de outra conta | `get_me` = kreftamarcio |
 | Cache de token | 2h desde a alteração, mesmo resultado |
 | App errado editado | você confirmou: mesmo app autorizado hoje, repo já na Repository access |
 
 **O que sobra é inexplicável daqui**: uma autorização que, segundo o GitHub, inclui o repositório, mas cujo token, na prática, não o vê. Isso tem cara de defeito na camada de conexão (a integração continua entregando ao servidor MCP uma credencial com o escopo antigo). Não consigo provar nem corrigir isso de dentro do thread — é caso de Suporte, e eu já redigi o chamado para você colar em `support@hyperagent.com` ou no chat de suporte:
 
-> **O que estou tentando fazer:** ler e abrir PRs no meu repositório privado `sheenabrantleybfl8f-png/ski` pela integração GitHub de um agente nomeado.
-> **O que acontece:** todas as chamadas devolvem `404 Not Found` (REST) / `Could not resolve to a Repository` (GraphQL). A busca `user:sheenabrantleybfl8f-png` pelo mesmo token retorna apenas `sheenabrantleybfl8f-png/tacoclip`. `get_me` confirma a conta correta.
+> **O que estou tentando fazer:** ler e abrir PRs no meu repositório privado `kreftamarcio/q1-agent-stack` pela integração GitHub de um agente nomeado.
+> **O que acontece:** todas as chamadas devolvem `404 Not Found` (REST) / `Could not resolve to a Repository` (GraphQL). A busca `user:kreftamarcio` pelo mesmo token retorna apenas `kreftamarcio/tacoclip`. `get_me` confirma a conta correta.
 > **O que já fiz:** adicionei o repositório na Repository access da instalação do app autorizado hoje pelo Hyperagent (confirmado em `settings/apps/authorizations`), cliquei Save, reconectei o GitHub em Settings → Integrations. Duas horas depois, mesmo resultado. O agente está com `allReposAccess: true`.
 > **Impacto:** o agente não consegue operar no repositório-alvo; o trabalho está parado desde 15:30 de 07/09.
 > **Detalhes:** thread `https://hyperagent.com/thread/cmtrj8pzc183k06ad8h39hr5p`; integração `github` via MCP `api.githubcopilot.com`; agente `Engenheiro-Chefe de Skills`.
@@ -68,7 +68,7 @@ Fallback C — criar a skill com PAT
 
 ### Message #6 [USER]
 
-https://github.com/sheenabrantleybfl8f-png/ski.git aqui está o repositório não erre
+https://github.com/kreftamarcio/q1-agent-stack.git aqui está o repositório não erre
 
 ---
 
@@ -182,7 +182,7 @@ O rascunho da skill está pronto para você revisar e salvar — a skill só exi
 
 **O que fazer, na ordem:**
 
-1. **Criar o PAT** no GitHub: Settings → Developer settings → Personal access tokens → *Fine-grained tokens* → Generate. Resource owner `sheenabrantleybfl8f-png`; Repository access **Only select repositories → `sheenabrantleybfl8f-png/ski`**; Permissions: **Contents: Read and write** e **Pull requests: Read and write** (Metadata: Read entra sozinho); expiração curta, 30–90 dias.
+1. **Criar o PAT** no GitHub: Settings → Developer settings → Personal access tokens → *Fine-grained tokens* → Generate. Resource owner `kreftamarcio`; Repository access **Only select repositories → `kreftamarcio/q1-agent-stack`**; Permissions: **Contents: Read and write** e **Pull requests: Read and write** (Metadata: Read entra sozinho); expiração curta, 30–90 dias.
 2. **Salvar a skill** no card acima e colar o token no campo `GITHUB_TOKEN`.
 3. **Me avisar.** Meu primeiro comando será `verify-access`, e eu colo aqui o status bruto — inclusive `permissions.push`, que precisa vir `true` para eu conseguir abrir PR. Em seguida leio a árvore e **meço** a paridade com os 58 módulos do GitLab antes de propor qualquer coisa.
 
@@ -196,7 +196,7 @@ Se preferir, enquanto configura o token eu posso retomar o dossiê (relançar o 
 
 ### Message #25 [USER]
 
-https://github.com/sheenabrantleybfl8f-png/ski.git deixei ele publico acesse ele agora que já vou fechar
+https://github.com/kreftamarcio/q1-agent-stack.git deixei ele publico acesse ele agora que já vou fechar
 
 ---
 
@@ -2439,10 +2439,10 @@ Abrindo os três PRs de remediação, um por causa-raiz:
 
 | PR | Causa-raiz | Arquivo | SHA antes → depois |
 |---|---|---|---|
-| [#19](https://github.com/sheenabrantleybfl8f-png/ski/pull/19) | evidência sintética no registry | `.agents/skills/registry.json` | `2ad3c554` → `58782c60` |
-| [#20](https://github.com/sheenabrantleybfl8f-png/ski/pull/20) | gate que se autodesarma | `.gitlab-ci.yml` | `d7aaf892` → `8a812d82` |
-| [#21](https://github.com/sheenabrantleybfl8f-png/ski/pull/21) | supply chain do workflow | `clickup-brain-integration.yml` | `59ad20f9` → `398884dd` |
-| [#22](https://github.com/sheenabrantleybfl8f-png/ski/pull/22) | escrita autônoma sem freios | `run-autonomous-update.mjs` | `932fb0fb` → `f1f97931` |
+| [#19](https://github.com/kreftamarcio/q1-agent-stack/pull/19) | evidência sintética no registry | `.agents/skills/registry.json` | `2ad3c554` → `58782c60` |
+| [#20](https://github.com/kreftamarcio/q1-agent-stack/pull/20) | gate que se autodesarma | `.gitlab-ci.yml` | `d7aaf892` → `8a812d82` |
+| [#21](https://github.com/kreftamarcio/q1-agent-stack/pull/21) | supply chain do workflow | `clickup-brain-integration.yml` | `59ad20f9` → `398884dd` |
+| [#22](https://github.com/kreftamarcio/q1-agent-stack/pull/22) | escrita autônoma sem freios | `run-autonomous-update.mjs` | `932fb0fb` → `f1f97931` |
 
 Todos em **draft**, base `main @ 0745c755`, um por causa-raiz. Cada corpo traz tabela antes/depois, comandos de verificação, limitações e o que **não** foi implementado.
 

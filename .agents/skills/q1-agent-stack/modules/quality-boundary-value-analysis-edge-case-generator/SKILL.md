@@ -3,7 +3,7 @@ name: quality-boundary-value-analysis-edge-case-generator
 description: "Geração automatizada de casos de teste para partições de equivalência e valores extremos de fronteira."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-boundary-value-analysis-edge-case-generator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-boundary-value-analysis-edge-case-generator/SKILL.md
 license: MIT
 ---
 

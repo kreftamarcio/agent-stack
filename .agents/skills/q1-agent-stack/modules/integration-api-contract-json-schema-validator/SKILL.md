@@ -3,7 +3,7 @@ name: integration-api-contract-json-schema-validator
 description: "Validação estrita de contratos de requisição e resposta contra especificações JSON Schema Draft-07 e Draft 2020-12."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-contract-json-schema-validator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-api-contract-json-schema-validator/SKILL.md
 license: MIT
 ---
 

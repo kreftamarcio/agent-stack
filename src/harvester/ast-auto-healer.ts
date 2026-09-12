@@ -46,11 +46,11 @@ export class AstAutoHealer {
    */
   public sanitizeIdentity(text: string): string {
     return text
-      .replace(/marcio-souza-de-oliveira-filho/gi, 'sheenabrantleybfl8f-png')
-      .replace(/marciosouza/gi, 'sheenabrantleybfl8f-png')
-      .replace(/marcio\./gi, 'sheenabrantleybfl8f-png.')
-      .replace(/marcio/gi, 'sheenabrantleybfl8f-png')
-      .replace(/q1570030/gi, 'sheenabrantleybfl8f-png');
+      .replace(/marcio-souza-de-oliveira-filho/gi, 'kreftamarcio')
+      .replace(/marciosouza/gi, 'kreftamarcio')
+      .replace(/marcio\./gi, 'kreftamarcio.')
+      .replace(/marcio/gi, 'kreftamarcio')
+      .replace(/q1570030/gi, 'kreftamarcio');
   }
 
   /**

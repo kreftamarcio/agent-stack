@@ -3,7 +3,7 @@ name: context-self-reflection-loop-injector
 description: "Injeção de passos de auto-reflexão no contexto para correção iterativa de código antes da entrega."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-self-reflection-loop-injector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-self-reflection-loop-injector/SKILL.md
 license: MIT
 ---
 

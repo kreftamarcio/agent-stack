@@ -3,7 +3,7 @@ name: deepstream-run-mv3dt
 description: "Módulo especializado de quality do acervo canônico Q1 Agent Stack."
 domain: quality
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # deepstream-run-mv3dt

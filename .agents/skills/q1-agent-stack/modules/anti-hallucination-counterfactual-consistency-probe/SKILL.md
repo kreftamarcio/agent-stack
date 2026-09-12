@@ -3,7 +3,7 @@ name: anti-hallucination-counterfactual-consistency-probe
 description: "Sondagem contrafactual que testa se a conclusão de uma resposta se altera deterministicamente quando premissas-chave são invertidas."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-counterfactual-consistency-probe/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-counterfactual-consistency-probe/SKILL.md
 license: MIT
 ---
 

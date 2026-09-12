@@ -23,7 +23,7 @@
     "llm",
     "typescript"
   ],
-  "author": "Sheena Brantley <sheenabrantleybfl8f@columsch.us>",
+  "author": "Marcio Krefta <kreftamarcio@users.noreply.github.com>",
   "license": "MIT",
   "dependencies": {
     "@opentelemetry/api": "^1.8.0",

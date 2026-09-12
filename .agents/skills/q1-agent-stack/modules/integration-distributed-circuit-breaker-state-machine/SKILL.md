@@ -3,7 +3,7 @@ name: integration-distributed-circuit-breaker-state-machine
 description: "Máquina de estados distribuída de disjuntor com transições CLOSED, OPEN e HALF_OPEN para isolamento de falhas em cascata."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-distributed-circuit-breaker-state-machine/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-distributed-circuit-breaker-state-machine/SKILL.md
 license: MIT
 ---
 

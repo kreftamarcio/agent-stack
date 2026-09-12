@@ -3,7 +3,7 @@ name: deepstream-dev
 description: "Módulo especializado de mlops do acervo canônico Q1 Agent Stack."
 domain: mlops
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # deepstream-dev

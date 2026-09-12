@@ -3,7 +3,7 @@ name: distributed-crdt-observed-remove-set
 description: "Conjunto distribuído com adição e remoção convergente livre de conflitos (ORSet CRDT / Observed-Remove Set) usando identificadores únicos de tag."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-crdt-observed-remove-set/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-crdt-observed-remove-set/SKILL.md
 license: MIT
 ---
 

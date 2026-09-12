@@ -681,7 +681,7 @@ export class SerperSkillScraper {
       const res = await fetch(rawUrl, {
         headers: {
           "User-Agent":
-            "Q1-Extreme-Skills-Scraper/1.0 (+https://github.com/sheenabrantleybfl8f-png/ski)",
+            "Q1-Extreme-Skills-Scraper/1.0 (+https://github.com/kreftamarcio/q1-agent-stack)",
         },
         signal: controller.signal,
       });

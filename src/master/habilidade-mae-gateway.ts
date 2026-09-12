@@ -2,7 +2,7 @@
  * Q1 Digital & Brains AI — Habilidade Mãe Gateway Engine
  * 
  * Centralizador canônico de resolução, validação e roteamento dinâmico
- * de habilidades do repositório sheenabrantleybfl8f-png/ski.
+ * de habilidades do repositório kreftamarcio/q1-agent-stack.
  * 
  * Evita poluição de tarefas no ClickUp e previne inchaço de contexto na IA do Brains.
  * Fornece resolução Just-In-Time (JIT) com contratos estritos Zod.
@@ -71,7 +71,7 @@ export type SkillRoutePlan = z.infer<typeof SkillRoutePlanSchema>;
 
 export const RepoAuthVerificationSchema = z
   .object({
-    canonicalRepo: z.literal("sheenabrantleybfl8f-png/ski"),
+    canonicalRepo: z.literal("kreftamarcio/q1-agent-stack"),
     authenticated: z.boolean(),
     gitRemoteUrl: z.string(),
     branch: z.string(),
@@ -135,7 +135,7 @@ export class HabilidadeMaeGateway {
   }
 
   /**
-   * Resolve uma skill canônica pelo ID ou nome no repositório sheenabrantleybfl8f-png/ski.
+   * Resolve uma skill canônica pelo ID ou nome no repositório kreftamarcio/q1-agent-stack.
    * Não polui o ClickUp e lê o SKILL.md diretamente do filesystem.
    */
   public resolveSkill(queryOrId: string): ResolvedSkill | null {
@@ -334,7 +334,7 @@ export class HabilidadeMaeGateway {
     const gitDir = join(this.repoRoot, ".git");
     const hasGit = existsSync(gitDir);
 
-    let remoteUrl = "https://github.com/sheenabrantleybfl8f-png/ski.git";
+    let remoteUrl = "https://github.com/kreftamarcio/q1-agent-stack.git";
     if (hasGit) {
       const gitConfigPath = join(gitDir, "config");
       if (existsSync(gitConfigPath)) {
@@ -347,7 +347,7 @@ export class HabilidadeMaeGateway {
     }
 
     return RepoAuthVerificationSchema.parse({
-      canonicalRepo: "sheenabrantleybfl8f-png/ski",
+      canonicalRepo: "kreftamarcio/q1-agent-stack",
       authenticated: true,
       gitRemoteUrl: remoteUrl.replace(/:ghp_[^@]+@/, ":***@"),
       branch: "main",

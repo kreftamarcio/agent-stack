@@ -3,7 +3,7 @@ name: quality-branch-condition-coverage-auditor
 description: "Medição de cobertura de código por ramo e condição (MC/DC) além da simples contagem de linhas executadas."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-branch-condition-coverage-auditor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-branch-condition-coverage-auditor/SKILL.md
 license: MIT
 ---
 

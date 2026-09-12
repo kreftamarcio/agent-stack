@@ -3,7 +3,7 @@ name: security-oauth2-pkce-state-validator
 description: "Implementação e validação de fluxo OAuth 2.0 Authorization Code com PKCE (S256 code challenge) e verificação de token state."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-oauth2-pkce-state-validator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-oauth2-pkce-state-validator/SKILL.md
 license: MIT
 ---
 

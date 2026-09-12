@@ -3,7 +3,7 @@ name: context-episodic-memory-vector-indexer
 description: "Indexação e recuperação determinística de episódios de interação passada com pontuação de relevância RFI."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-episodic-memory-vector-indexer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-episodic-memory-vector-indexer/SKILL.md
 license: MIT
 ---
 

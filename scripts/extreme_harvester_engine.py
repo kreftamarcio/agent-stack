@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-🚀 Extreme Harvester Engine — Sheena Brantley SOTA Skill Acquisition Pipeline
-Identity: sheenabrantleybfl8f-png (Canonical)
+🚀 Extreme Harvester Engine — Marcio Krefta SOTA Skill Acquisition Pipeline
+Identity: kreftamarcio (Canonical)
 Enforces:
 - Strict SPDX license compliance (fail-closed).
 - Canonical SHA-256 content normalization.
@@ -9,7 +9,7 @@ Enforces:
 - Adversarial security scanning (zero prompt injection, zero secret leaks).
 - Safe string.Template rendering (ZERO f-string TypeScript interpolation errors).
 - Automated integration with DeterministicValidator and index regeneration.
-- Multi-channel connectors: GitHub (sheenabrantleybfl8f-png), Firecrawl, CrawlForge.
+- Multi-channel connectors: GitHub (kreftamarcio), Firecrawl, CrawlForge.
 """
 
 import os
@@ -84,14 +84,14 @@ def to_pascal(name: str) -> str:
 
 
 # ==============================================================================
-# CONECTOR 1: GitHub (sheenabrantleybfl8f-png)
+# CONECTOR 1: GitHub (kreftamarcio)
 # ==============================================================================
 class GitHubSheenaConnector:
     """
-    Conector seguro para o GitHub operando sob a identidade sheenabrantleybfl8f-png.
+    Conector seguro para o GitHub operando sob a identidade kreftamarcio.
     Usa GitHub CLI ou token de ambiente de forma fail-closed sem vazar segredos.
     """
-    def __init__(self, owner: str = "sheenabrantleybfl8f-png"):
+    def __init__(self, owner: str = "kreftamarcio"):
         self.owner = owner
         self.api_base = "https://api.github.com"
 
@@ -105,9 +105,9 @@ class GitHubSheenaConnector:
                 timeout=5
             )
             output = res.stderr + res.stdout
-            is_sheena = "sheenabrantleybfl8f-png" in output
+            is_sheena = "kreftamarcio" in output
             return {
-                "active_account": "sheenabrantleybfl8f-png" if is_sheena else "unknown",
+                "active_account": "kreftamarcio" if is_sheena else "unknown",
                 "authenticated": is_sheena,
                 "raw": output
             }
@@ -441,7 +441,7 @@ class ExtremeHarvesterEngine:
 
 if __name__ == "__main__":
     engine = ExtremeHarvesterEngine()
-    print("ExtremeHarvesterEngine initialized successfully with Sheena Brantley Connectors:")
+    print("ExtremeHarvesterEngine initialized successfully with Marcio Krefta Connectors:")
     print(f"- GitHub Sheena Connector: {engine.github.owner}")
     print(f"- Firecrawl Connector: active")
     print(f"- CrawlForge Connector: active")

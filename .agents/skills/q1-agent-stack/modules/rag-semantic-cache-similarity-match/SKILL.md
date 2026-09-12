@@ -3,7 +3,7 @@ name: rag-semantic-cache-similarity-match
 description: "Cache semântico de consultas vetoriais interceptando perguntas parafraseadas com validação de limiar. Usar em fluxos avançados de RAG e governança de contexto. Não usar fora de pipelines de IA/ML."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-match/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-semantic-cache-similarity-match/SKILL.md
 license: MIT
 ---
 

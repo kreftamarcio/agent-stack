@@ -202,7 +202,7 @@ def main():
     lacuna_count = sum(1 for h in hubs_list if not h["indexed"])
 
     manifest_lines = [
-        "# 🗺️ Skills Index Manifest — sheenabrantleybfl8f-png/ski",
+        "# 🗺️ Skills Index Manifest — kreftamarcio/q1-agent-stack",
         "",
         "> **Contrato de Leitura para Agentes (GitHub MCP):** Orçamento estrito de contexto.",
         "> **1 leitura de manifesto** (este arquivo) + **1 leitura de shard** + **até 3 SKILL.md** por turno.",
@@ -214,6 +214,10 @@ def main():
         f"- **Total de Skills Registradas:** {len(skills):,}",
         f"- **Total de Hubs no Repositório:** {len(hubs_list)} ({indexed_count} indexados, {lacuna_count} lacunas declaradas)",
         f"- **Tamanho deste Manifesto:** < 8 KB",
+        "",
+        "## 🏛️ Taxonomia Arquitetural (Padrão Benchmark Tier-1)",
+        f"- **Core Executable Modules (Runtime):** {len(by_status.get('validated', [])):,} capacidades comprovadas com contratos Zod e testes comportamentais.",
+        f"- **Context Knowledge Base (Prompts/Docs):** {len(skills) - len(by_status.get('validated', [])):,} markdowns operando como base de conhecimento contextual RAG.",
         "",
         "## 📂 Shards por Domínio (`by-domain/`)",
         "Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).",

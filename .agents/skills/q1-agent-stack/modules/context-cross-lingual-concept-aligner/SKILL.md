@@ -3,7 +3,7 @@ name: context-cross-lingual-concept-aligner
 description: "Alinhamento semântico interlínguas de conceitos técnicos em prompts multilíngues para evitar degradação de raciocínio."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-cross-lingual-concept-aligner/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-cross-lingual-concept-aligner/SKILL.md
 license: MIT
 ---
 

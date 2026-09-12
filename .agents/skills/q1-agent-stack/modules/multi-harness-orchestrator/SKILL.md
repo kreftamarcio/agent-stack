@@ -3,7 +3,7 @@ name: multi-harness-orchestrator
 description: "Módulo especializado de context do acervo canônico Q1 Agent Stack."
 domain: context
 status: structurally_verified
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # multi-harness-orchestrator

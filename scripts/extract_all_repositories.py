@@ -2,7 +2,7 @@
 """
 MOTOR DE EXTRAÇÃO E BACKUP INTEGRAL DE REPOSITÓRIOS GITHUB
 ===========================================================
-Extrai 100% dos repositórios da conta sheenabrantleybfl8f-png com histórico git,
+Extrai 100% dos repositórios da conta kreftamarcio com histórico git,
 metadados, branches e manifestos de auditoria imutáveis.
 """
 
@@ -21,9 +21,9 @@ MANIFEST_MD = os.path.join(DEST_DIR, "MANIFEST_EXTRACAO.md")
 os.makedirs(DEST_DIR, exist_ok=True)
 
 def fetch_all_repos():
-    print("[*] Consultando lista completa de repositórios da conta sheenabrantleybfl8f-png...")
+    print("[*] Consultando lista completa de repositórios da conta kreftamarcio...")
     cmd = [
-        "gh", "repo", "list", "sheenabrantleybfl8f-png",
+        "gh", "repo", "list", "kreftamarcio",
         "--limit", "300",
         "--json", "name,isPrivate,isArchived,description,updatedAt,url,defaultBranchRef"
     ]
@@ -54,7 +54,7 @@ def clone_or_update(repo):
             }
 
     # Clone limpo
-    clone_url = f"https://github.com/sheenabrantleybfl8f-png/{name}.git"
+    clone_url = f"https://github.com/kreftamarcio/{name}.git"
     cmd = ["git", "clone", "--quiet", "--depth", "1", clone_url, target_path]
     res = subprocess.run(cmd, capture_output=True, text=True)
     elapsed = time.time() - start

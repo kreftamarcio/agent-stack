@@ -415,7 +415,7 @@ A regra ficou como rascunho de memória para valer em qualquer conversa futura �
 
 ### Message #65 [USER]
 
-prossiga com as melhorias em todos os repositórios do https://github.com/sheenabrantleybfl8f-png apague ou deixe privado os repositórios inúteis
+prossiga com as melhorias em todos os repositórios do https://github.com/kreftamarcio apague ou deixe privado os repositórios inúteis
 
 ---
 
@@ -451,7 +451,7 @@ Resultado das verificações — e agora tenho **duas** restrições duras para 
 
 **2. Apagar/privar: a integração não tem essa capacidade — para ninguém.** Conferi a lista completa de ações do GitHub conectado: **não existe** ação de deletar repositório, mudar visibilidade ou arquivar. Isso só pode ser feito por você (interface ou CLI). E antes de você fazer, meu dever técnico é este aviso:
 
-## ⛔ NÃO apague nem prive o `sheenabrantleybfl8f-png` (perfil)
+## ⛔ NÃO apague nem prive o `kreftamarcio` (perfil)
 
 Ele está no topo do ranking de inúteis (1,2), mas **privar ou apagar esse repo remove o README de perfil da sua página pública** — exatamente a vitrine que recrutadores verão. O certo lá é transformar (plano pronto), nunca remover.
 
@@ -467,10 +467,10 @@ Ele está no topo do ranking de inúteis (1,2), mas **privar ou apagar esse repo
 **Comandos para a sua máquina** (gh CLI), se aprovar a lista de privação:
 
 ```bash
-gh repo edit sheenabrantleybfl8f-png/ski --visibility private --accept-visibility-change-consequences
-gh repo edit sheenabrantleybfl8f-png/guardrails-core --visibility private --accept-visibility-change-consequences
-gh repo edit sheenabrantleybfl8f-png/function-calling-engine --visibility private --accept-visibility-change-consequences
-gh repo edit sheenabrantleybfl8f-png/inference-gateway --visibility private --accept-visibility-change-consequences
+gh repo edit kreftamarcio/q1-agent-stack --visibility private --accept-visibility-change-consequences
+gh repo edit kreftamarcio/guardrails-core --visibility private --accept-visibility-change-consequences
+gh repo edit kreftamarcio/function-calling-engine --visibility private --accept-visibility-change-consequences
+gh repo edit kreftamarcio/inference-gateway --visibility private --accept-visibility-change-consequences
 ```
 
 (Ou pela UI: repositório → *Settings* → *General* → *Danger Zone* → *Change visibility*. Efeito colateral: zera stars/watchers — no seu caso, perda nula.)

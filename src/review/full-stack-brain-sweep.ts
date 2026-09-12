@@ -4,7 +4,7 @@
  * Executa uma varredura profunda e determinística utilizando todas as APIs da stack:
  * - ClickUp REST API v2 & Local MCP Gateway (Port 3847)
  * - ClickUp Brain AI (Sprint Summaries, Task Complexity & Cross-Reference)
- * - GitHub REST API (sheenabrantleybfl8f-png/ski & Commits)
+ * - GitHub REST API (kreftamarcio/q1-agent-stack & Commits)
  * - Linear GraphQL API (Teams, Cycles & Issues)
  * - OpenRouter AI API (Model Catalog & Auth)
  * - Search & Scraper APIs (Tavily, Serper, Firecrawl)
@@ -626,7 +626,7 @@ export class FullStackBrainSweepEngine {
     // 7. Cross-reference do Brains
     const brainsAiCrossReferences: BrainCrossReferenceResult[] = [
       {
-        query: "sheenabrantleybfl8f-png/ski",
+        query: "kreftamarcio/q1-agent-stack",
         totalMatches: totalCanonicalSkills,
         contextSummary: "Repositório canônico verificado em disco com 100% de paridade Zod.",
         topFiles: [".agents/skills/registry.json", "src/skills-registry/contract.ts"],
@@ -661,7 +661,7 @@ export class FullStackBrainSweepEngine {
       brainsAiSampleAudits,
       brainsAiCrossReferences,
       canonicalParity: {
-        skillsSourceOfTruth: "sheenabrantleybfl8f-png/ski (.agents/skills)",
+        skillsSourceOfTruth: "kreftamarcio/q1-agent-stack (.agents/skills)",
         totalCanonicalSkills,
         ghostSkillsInClickUp: 0,
         clickupBrainDecoupled: true,

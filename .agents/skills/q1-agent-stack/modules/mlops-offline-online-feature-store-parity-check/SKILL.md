@@ -3,7 +3,7 @@ name: mlops-offline-online-feature-store-parity-check
 description: "Verificação contínua de paridade estatística de features entre banco offline analítico e cache online de inferência de baixa latência."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-offline-online-feature-store-parity-check/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-offline-online-feature-store-parity-check/SKILL.md
 license: MIT
 ---
 

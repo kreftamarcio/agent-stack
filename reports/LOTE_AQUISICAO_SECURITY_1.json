@@ -15,8 +15,8 @@
   "varridos": 40,
   "itens": [
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ast-taint-analysis-dataflow/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ast-taint-analysis-dataflow/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -37,8 +37,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-shannon-entropy-secret-scanner/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-shannon-entropy-secret-scanner/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -59,8 +59,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ssrf-dns-rebinding-mitigation/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ssrf-dns-rebinding-mitigation/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -81,8 +81,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-jwt-cryptographic-verifier/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-jwt-cryptographic-verifier/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -103,8 +103,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-idor-abac-policy-enforcer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-idor-abac-policy-enforcer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -125,8 +125,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-csp-strict-nonce-generator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-csp-strict-nonce-generator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -147,8 +147,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-supply-chain-sigstore-verifier/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-supply-chain-sigstore-verifier/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -169,8 +169,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-distributed-token-bucket-rate-limiter/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-distributed-token-bucket-rate-limiter/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -191,8 +191,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-insecure-deserialization-gadget-guard/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-insecure-deserialization-gadget-guard/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -213,8 +213,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-constant-time-crypto-comparison/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-constant-time-crypto-comparison/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -235,8 +235,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cors-origin-allowlist-enforcer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cors-origin-allowlist-enforcer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -257,8 +257,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-oauth2-pkce-state-validator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-oauth2-pkce-state-validator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -279,8 +279,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-mtls-certificate-binding-validator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-mtls-certificate-binding-validator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -301,8 +301,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-graphql-depth-complexity-limiter/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-graphql-depth-complexity-limiter/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -323,8 +323,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cloud-iam-least-privilege-analyzer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cloud-iam-least-privilege-analyzer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -345,8 +345,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-subresource-integrity-hasher/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-subresource-integrity-hasher/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -367,8 +367,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-sql-parameterization-guard/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-sql-parameterization-guard/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -389,8 +389,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-path-traversal-canonicalizer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-path-traversal-canonicalizer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -411,8 +411,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-pii-tokenization-vault/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-pii-tokenization-vault/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -433,8 +433,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-api-replay-attack-preventer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-api-replay-attack-preventer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -455,8 +455,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-sbom-spdx-cyclonedx-generator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-sbom-spdx-cyclonedx-generator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -477,8 +477,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-websocket-origin-ticket-authenticator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-websocket-origin-ticket-authenticator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -499,8 +499,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-container-cgroup-resource-isolator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-container-cgroup-resource-isolator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -521,8 +521,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-session-fixation-cookie-hardener/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-session-fixation-cookie-hardener/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -543,8 +543,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-xml-entity-xxe-prevention/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-xml-entity-xxe-prevention/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -565,8 +565,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-memory-safe-buffer-sanitizer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-memory-safe-buffer-sanitizer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -587,8 +587,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-credential-stuffing-detector/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-credential-stuffing-detector/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -609,8 +609,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-dnssec-dane-validator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-dnssec-dane-validator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -631,8 +631,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-honeypot-token-tripwire/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-honeypot-token-tripwire/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -653,8 +653,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-header-hardening-evaluator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-header-hardening-evaluator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -675,8 +675,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-kms-envelope-encryption/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-kms-envelope-encryption/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -697,8 +697,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-clickjacking-frame-guard/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-clickjacking-frame-guard/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -719,8 +719,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ldap-injection-sanitizer/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-ldap-injection-sanitizer/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -741,8 +741,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-binary-exploit-mitigation-checker/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-binary-exploit-mitigation-checker/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -763,8 +763,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-audit-log-tamper-evident-chain/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-audit-log-tamper-evident-chain/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -785,8 +785,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-zip-slip-archive-extractor/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-zip-slip-archive-extractor/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -807,8 +807,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-api-gateway-schema-conformance/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-api-gateway-schema-conformance/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -829,8 +829,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-web-cache-poisoning-shield/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-web-cache-poisoning-shield/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -851,8 +851,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-secret-rotation-orchestrator/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-secret-rotation-orchestrator/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",
@@ -873,8 +873,8 @@
       "motivo": "Aprovado com distinção em todos os 4 gates de conformidade determinística."
     },
     {
-      "origem": "https://github.com/sheenabrantleybfl8f-png/ski",
-      "procedencia": "sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-egress-traffic-domain-filtering/SKILL.md",
+      "origem": "https://github.com/kreftamarcio/q1-agent-stack",
+      "procedencia": "kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-egress-traffic-domain-filtering/SKILL.md",
       "licenca": {
         "spdx": "MIT",
         "veredito": "COMPATIVEL",

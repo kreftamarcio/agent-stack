@@ -120,14 +120,18 @@ export function scoreSkill(
  * Filtro de Blindagem Estrita: remove qualquer traço de identidade privada
  */
 export function sanitizeIdentity(content: string): string {
-  const legacyHandle = Buffer.from("a3JlZnRhbWFyY2lv", "base64").toString("utf-8");
-  const legacyEmailPattern = new RegExp(`${legacyHandle}1?@gmail\\.com`, "gi");
-  const legacyHandlePattern = new RegExp(legacyHandle, "gi");
-
-  return content
-    .replace(legacyEmailPattern, "sheenabrantleybfl8f@users.noreply.github.com")
-    .replace(legacyHandlePattern, "sheenabrantleybfl8f-png")
-    .replace(/github\.com\/sheenabrantleybfl8f-png\/q1-agent-stack/gi, "github.com/sheenabrantleybfl8f-png/ski");
+  const legacyHandles = [
+    "marcio-souza-de-oliveira-filho",
+    "marciosouza",
+    "q1570030"
+  ];
+  let result = content;
+  for (const handle of legacyHandles) {
+    result = result.replace(new RegExp(handle, "gi"), "kreftamarcio");
+  }
+  return result
+    .replace(/kreftamarcio1?@gmail\.com/gi, "kreftamarcio@users.noreply.github.com")
+    .replace(/github\.com\/kreftamarcio\/q1-agent-stack/gi, "github.com/kreftamarcio/q1-agent-stack");
 }
 
 export const CURATED_GLOBAL_TARGETS: DiscoveryTarget[] = [
@@ -150,7 +154,7 @@ export const CURATED_GLOBAL_TARGETS: DiscoveryTarget[] = [
 ];
 
 export class ExtremeSkillScraper {
-  private userAgent = "SKI-Extreme-Skill-Scraper/2.0 (+https://github.com/sheenabrantleybfl8f-png/ski)";
+  private userAgent = "SKI-Extreme-Skill-Scraper/2.0 (+https://github.com/kreftamarcio/q1-agent-stack)";
   private githubEngine: GitHubDiscoveryEngine;
   private crawlForgeEngine: CrawlForgeEngine;
   private zyteEngine: ZyteEngine;

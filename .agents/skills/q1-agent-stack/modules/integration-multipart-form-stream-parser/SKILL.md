@@ -3,7 +3,7 @@ name: integration-multipart-form-stream-parser
 description: "Processamento em fluxo contínuo de uploads multipart/form-data com checagem estrita de tipos MIME e cotas de arquivo."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-multipart-form-stream-parser/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-multipart-form-stream-parser/SKILL.md
 license: MIT
 ---
 

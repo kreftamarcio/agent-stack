@@ -63,11 +63,11 @@ describe("👑 Habilidade Mãe Gateway — Resolução Dinâmica e Governança C
     }
   });
 
-  it("deve verificar a autenticação 100% do repositório canônico sheenabrantleybfl8f-png/ski", () => {
+  it("deve verificar a autenticação 100% do repositório canônico kreftamarcio/q1-agent-stack", () => {
     const auth = gateway.verifyRepoAuthentication();
     const parsed = RepoAuthVerificationSchema.safeParse(auth);
     assert.strictEqual(parsed.success, true);
-    assert.strictEqual(auth.canonicalRepo, "sheenabrantleybfl8f-png/ski");
+    assert.strictEqual(auth.canonicalRepo, "kreftamarcio/q1-agent-stack");
     assert.strictEqual(auth.authenticated, true);
     assert.strictEqual(auth.branch, "main");
     assert.strictEqual(auth.clickupPollutionPrevented, true);

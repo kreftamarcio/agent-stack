@@ -3,7 +3,7 @@ name: integration-webhook-event-deduplication-filter
 description: "Filtragem determinística de eventos de webhook duplicados com base em ID e carimbo de tempo com janela de retenção."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-event-deduplication-filter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-webhook-event-deduplication-filter/SKILL.md
 license: MIT
 ---
 

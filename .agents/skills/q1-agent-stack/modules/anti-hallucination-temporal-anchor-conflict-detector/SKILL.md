@@ -3,7 +3,7 @@ name: anti-hallucination-temporal-anchor-conflict-detector
 description: "Detector de anacronismos e conflitos temporais entre a data de corte das fontes e fatos temporalmente sensíveis."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-temporal-anchor-conflict-detector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-temporal-anchor-conflict-detector/SKILL.md
 license: MIT
 ---
 

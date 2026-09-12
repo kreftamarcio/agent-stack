@@ -3,9 +3,9 @@ name: habilidade-mae
 description: >-
   Habilidade Mãe e Gateway Centralizador do ecossistema Q1 Agent Stack e ClickUp Brain.
   Roteia, valida e serve dinamicamente sob demanda qualquer habilidade do repositório
-  canônico sheenabrantleybfl8f-png/ski sem poluir o ClickUp e sem inflar o contexto do Brains AI.
+  canônico kreftamarcio/q1-agent-stack sem poluir o ClickUp e sem inflar o contexto do Brains AI.
 metadata:
-  canonical_repo: sheenabrantleybfl8f-png/ski
+  canonical_repo: kreftamarcio/q1-agent-stack
   branch: main
   role: master-gateway
   version: 2.0.0
@@ -15,7 +15,7 @@ metadata:
 
 # 👑 Habilidade Mãe — Gateway Canônico Dinâmico de Skills
 
-> **Repositório Fonte Única da Verdade:** `https://github.com/sheenabrantleybfl8f-png/ski.git`  
+> **Repositório Fonte Única da Verdade:** `https://github.com/kreftamarcio/q1-agent-stack.git`  
 > **Diretriz Suprema:** Manter o ClickUp e a IA do Brains 100% limpos e desobstruídos. Nenhuma skill de código de repositório deve ser transformada em tarefa ou documento estático no ClickUp.
 
 ---
@@ -24,7 +24,7 @@ metadata:
 
 1. **Zero Poluição no ClickUp (Zero-Task Pollution):**
    - O ClickUp destina-se estritamente à gestão de projetos reais (*Festival de Cinema*, *Bugio*, *FEla*, *Roda de Timbau*, *Choro Mulheril*).
-   - O catálogo de milhares de skills de desenvolvimento reside **exclusivamente** no repositório `sheenabrantleybfl8f-png/ski`.
+   - O catálogo de milhares de skills de desenvolvimento reside **exclusivamente** no repositório `kreftamarcio/q1-agent-stack`.
    - A Habilidade Mãe atua como intermediária, fornecendo apenas a inteligência e o código das skills sob demanda, sem cadastrar tarefas ou documentos desnecessários no workspace.
 
 2. **Zero Inchaço na IA do Brains (Zero-Context Bloat):**
@@ -32,7 +32,7 @@ metadata:
    - A Habilidade Mãe faz **Roteamento Semântico Just-In-Time (JIT)**: dada uma intenção ou problema técnico, ela identifica a habilidade exata, extrai os contratos e instruções de execução necessários e os injeta pontualmente no ciclo de raciocínio.
 
 3. **Autenticação e Conformidade 100%:**
-   - O acesso ao repositório `sheenabrantleybfl8f-png/ski` é autenticado via GitHub PAT com permissões completas (Admin, Push, Pull).
+   - O acesso ao repositório `kreftamarcio/q1-agent-stack` é autenticado via GitHub PAT com permissões completas (Admin, Push, Pull).
    - Todas as skills passam por validação estrita com schemas Zod, verificação de caminhos POSIX e respeito aos guardrails (`maxAttempts <= 3`, `evidenceRequired: true`).
 
 ---
@@ -52,7 +52,7 @@ Quando a IA do Brains, o ClickUp ou um agente invocar a Habilidade Mãe, ela ope
 - **Saída:** Plano de execução acíclico (`SkillRoutePlan`) sem efeitos colaterais.
 
 ### Nó 3: Auditoria do Repositório (`verifyRepoAuthentication`)
-- **Ação:** Valida a conexão com o repositório remoto `sheenabrantleybfl8f-png/ski`, integridade do branch `main` e ausência de resíduos fantasmas no ClickUp Brain.
+- **Ação:** Valida a conexão com o repositório remoto `kreftamarcio/q1-agent-stack`, integridade do branch `main` e ausência de resíduos fantasmas no ClickUp Brain.
 
 ---
 
@@ -78,7 +78,7 @@ const GuardrailRule = {
   evidenceRequired: true,      // Exige teste ou evidência verificável
   zeroClickupPollution: true,  // Não cria tasks de código no ClickUp
   zeroBrainBloat: true,        // Não carrega catálogo inteiro no prompt
-  canonicalRepo: "sheenabrantleybfl8f-png/ski"
+  canonicalRepo: "kreftamarcio/q1-agent-stack"
 };
 ```
 

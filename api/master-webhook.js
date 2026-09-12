@@ -276,7 +276,7 @@ export default async function handler(req, res) {
         webhook_id: webhookId,
         active_automations: activeAutomations,
         github_status: 'ACTIVE_CONNECTED',
-        github_repository: 'sheenabrantleybfl8f-png/ski',
+        github_repository: 'kreftamarcio/q1-agent-stack',
         github_workflow: '.github/workflows/clickup-brain-integration.yml',
         event_dispatched: {
           action: routedAction,

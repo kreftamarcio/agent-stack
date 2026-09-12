@@ -3,7 +3,7 @@ name: mlops-model-pruning-magnitude-structured
 description: "Poda estruturada de canais e cabeças de atenção por magnitude preservando performance e acelerando inferência de hardware."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-pruning-magnitude-structured/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-pruning-magnitude-structured/SKILL.md
 license: MIT
 ---
 

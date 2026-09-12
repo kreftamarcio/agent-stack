@@ -3,7 +3,7 @@ name: rag-self-reflective-retrieval-corrective
 description: "RAG auto-corretivo (Self-RAG / CRAG) que avalia a relevância das passagens e busca na web caso insuficiente."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-self-reflective-retrieval-corrective/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-self-reflective-retrieval-corrective/SKILL.md
 license: MIT
 ---
 

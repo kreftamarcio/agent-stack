@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Skills Integrity Gate & Verifier (CI - PR E)
-Repo: sheenabrantleybfl8f-png/ski
+Repo: kreftamarcio/q1-agent-stack
 Enforces:
 1. MANIFEST.md, hubs.json, and registry.mcp-tool.json must be synchronized with registry.json.
 2. All hub directories on disk must be present in index/hubs.json (none missing).

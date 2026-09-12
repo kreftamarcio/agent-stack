@@ -129,13 +129,13 @@ test('CAMADA 1: Tríade Factual Obrigatória (Fato, Inferência, Lacuna)', async
 
   await t.test('registra e formata fatos comprovados com CAS e URL primária', () => {
     const factLog = logger.logFact({
-      primaryUrl: 'https://github.com/sheenabrantleybfl8f-png/ski',
+      primaryUrl: 'https://github.com/kreftamarcio/q1-agent-stack',
       blobSha256: 'a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2',
       literalSnippet: 'name: q1-agent-stack'
     });
 
     assert.ok(factLog.includes('[FATO COMPROVADO]'));
-    assert.ok(factLog.includes('sheenabrantleybfl8f-png/ski'));
+    assert.ok(factLog.includes('kreftamarcio/q1-agent-stack'));
   });
 
   await t.test('registra inferência fundamentada matematicamente', () => {
@@ -350,7 +350,7 @@ domain: security-governance
 
     const result = pipeline.processSkillCandidate('container-runtime-security', rawContent, {
       licenseSpdx: 'Apache-2.0',
-      sourceRepo: 'sheenabrantleybfl8f-png/ski',
+      sourceRepo: 'kreftamarcio/q1-agent-stack',
       stars: 150
     });
 

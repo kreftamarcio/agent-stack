@@ -3,7 +3,7 @@ name: distributed-outbox-transactional-publisher
 description: "Padrão Transactional Outbox para publicação atômica garantida em message brokers sem dependência de transações distribuídas 2PC."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-outbox-transactional-publisher/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-outbox-transactional-publisher/SKILL.md
 license: MIT
 ---
 

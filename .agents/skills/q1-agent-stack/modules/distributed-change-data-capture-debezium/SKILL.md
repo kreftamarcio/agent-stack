@@ -3,7 +3,7 @@ name: distributed-change-data-capture-debezium
 description: "Captura e streaming de alterações em bancos de dados (CDC) a partir de logs transacionais (WAL/binlog) com ordenação estrita e baixo overhead."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-change-data-capture-debezium/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-change-data-capture-debezium/SKILL.md
 license: MIT
 ---
 

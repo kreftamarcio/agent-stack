@@ -3,7 +3,7 @@ name: token-skill
 description: "Módulo especializado de design do acervo canônico Q1 Agent Stack."
 domain: design
 status: structurally_verified
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # token-skill

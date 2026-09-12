@@ -61,7 +61,7 @@ O Q1 Agent Stack opera integrado e conectado de ponta a ponta ao **GitLab** atra
    - **Branch Padrão:** `main` (18 branches ativas sincronizadas)
 2. **Pipelines de CI/CD & Evidências Vivas:**
    - **Pipeline ID:** `#2826870101` / `#2825567143` / `#2825219518` (5/5 jobs verdes: `typecheck`, `unit_tests`, `secret_detection`, `semgrep-sast`, `audit_security`)
-   - **Commit SHA:** `214f189` / `d71661b` (sincronização total com GitHub `sheenabrantleybfl8f-png/ski`)
+   - **Commit SHA:** `214f189` / `d71661b` (sincronização total com GitHub `kreftamarcio/q1-agent-stack`)
    - **Testes Unitários:** 60/60 testes aprovados (`0 fail`, 0 skipped) sob validação Zod.
    - **Verificação de Tipagem:** `tsc --noEmit` — 0 erros.
 3. **Webhooks de Sincronização em Tempo Real com o ClickUp:**

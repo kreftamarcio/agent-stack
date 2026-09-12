@@ -3,7 +3,7 @@ name: security-web-cache-poisoning-shield
 description: "Identificação e normalização de entradas HTTP não-chaveadas que possam contaminar respostas cacheadas de proxies e CDNs."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-web-cache-poisoning-shield/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-web-cache-poisoning-shield/SKILL.md
 license: MIT
 ---
 

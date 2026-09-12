@@ -3,7 +3,7 @@ name: security-cors-origin-allowlist-enforcer
 description: "Validação estrita de cabeçalhos CORS contra lista explícita de origens permitidas, rejeitando reflexão cega e subdomínios não autenticados."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cors-origin-allowlist-enforcer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-cors-origin-allowlist-enforcer/SKILL.md
 license: MIT
 ---
 

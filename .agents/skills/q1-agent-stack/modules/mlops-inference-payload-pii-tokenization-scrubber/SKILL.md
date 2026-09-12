@@ -3,7 +3,7 @@ name: mlops-inference-payload-pii-tokenization-scrubber
 description: "Detecção, anonimização e tokenização de dados pessoais sensíveis (PII) em payloads de inferência e logs de auditoria de IA."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-inference-payload-pii-tokenization-scrubber/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-inference-payload-pii-tokenization-scrubber/SKILL.md
 license: MIT
 ---
 

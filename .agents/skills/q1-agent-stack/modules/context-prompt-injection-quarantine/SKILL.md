@@ -3,7 +3,7 @@ name: context-prompt-injection-quarantine
 description: "Quarentena e encapsulamento de entradas de usuários não confiáveis em tags estruturadas para neutralização de injeção."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-prompt-injection-quarantine/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-prompt-injection-quarantine/SKILL.md
 license: MIT
 ---
 

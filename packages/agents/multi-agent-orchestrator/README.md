@@ -2,7 +2,7 @@
 
 **Contract-first orchestration for cooperative LLM agents in strict TypeScript.** Run sequential, parallel, DAG, or quorum workflows without hiding partial failure.
 
-[![CI](https://github.com/sheenabrantleybfl8f-png/multi-agent-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/sheenabrantleybfl8f-png/multi-agent-orchestrator/actions) [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)](https://www.typescriptlang.org/) [![License](https://img.shields.io/badge/license-MIT-2E7D32)](LICENSE)
+[![CI](https://github.com/kreftamarcio/multi-agent-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/kreftamarcio/multi-agent-orchestrator/actions) [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)](https://www.typescriptlang.org/) [![License](https://img.shields.io/badge/license-MIT-2E7D32)](LICENSE)
 
 ## Why it is different
 
@@ -25,7 +25,7 @@ request
 ## Verify locally
 
 ```bash
-git clone https://github.com/sheenabrantleybfl8f-png/multi-agent-orchestrator.git
+git clone https://github.com/kreftamarcio/multi-agent-orchestrator.git
 cd multi-agent-orchestrator
 npm install
 npm run typecheck
@@ -49,7 +49,7 @@ Active implementation. Check CI and source exports for the current supported sur
 
 High-value contributions include deterministic failure fixtures, cancellation races, DAG cycle cases, and false-consensus regressions.
 
-Built by [Sheena Brantley](https://github.com/sheenabrantleybfl8f-png), self-taught software and AI developer.
+Built by [Marcio Krefta](https://github.com/kreftamarcio), self-taught software and AI developer.
 
 ## License
 

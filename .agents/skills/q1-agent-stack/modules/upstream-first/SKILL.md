@@ -3,7 +3,7 @@ name: upstream-first
 description: "Módulo especializado de design do acervo canônico Q1 Agent Stack."
 domain: design
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # upstream-first

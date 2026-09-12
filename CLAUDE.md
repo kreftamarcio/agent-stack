@@ -24,7 +24,7 @@ O **Claude Opus 5** neste ambiente opera sob o **Harness Dominance da Engenharia
 ## 🗺️ 2. Catálogo Unificado: 3.764 Habilidades (GitHub & GitLab)
 
 Acesso integral ao catálogo consolidado de 3.764 skills validadas:
-- **GitHub:** `sheenabrantleybfl8f-png/ski` + 59 repositórios de referência mundial (Anthropic, Google, Microsoft, OpenAI, Vercel, Supabase, Cloudflare).
+- **GitHub:** `kreftamarcio/q1-agent-stack` + 59 repositórios de referência mundial (Anthropic, Google, Microsoft, OpenAI, Vercel, Supabase, Cloudflare).
 - **GitLab Enterprise:** `q1570030/q1-whatsapp-os` (Sistema Operacional Conversacional com FSM, Meta Cloud API e 199 testes PASS) + `Q1digital/q1-agent-stack`.
 - **Registro Canônico:** `skills/registry.json` e `.agents/skills/registry.json` (3.764 skills com tipagem Zod).
 - **ClickUp Brain:** Espaço `Q1 Agent Stack` (`1101030000000328`), 7 Pastas, 14 Hubs e Catálogo particionado em 9 listas/tarefas.

@@ -3,7 +3,7 @@ name: rag-embedding-drift-monitor-drift-detector
 description: "Monitoramento contínuo da distribuição de embeddings de produção alertando para desvios conceituais na base."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-embedding-drift-monitor-drift-detector/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-embedding-drift-monitor-drift-detector/SKILL.md
 license: MIT
 ---
 

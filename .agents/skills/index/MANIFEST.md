@@ -1,15 +1,19 @@
-# 🗺️ Skills Index Manifest — sheenabrantleybfl8f-png/ski
+# 🗺️ Skills Index Manifest — kreftamarcio/q1-agent-stack
 
 > **Contrato de Leitura para Agentes (GitHub MCP):** Orçamento estrito de contexto.
 > **1 leitura de manifesto** (este arquivo) + **1 leitura de shard** + **até 3 SKILL.md** por turno.
 > **Confiança e Execução:** Apenas skills com status `validated` são consideradas aprovadas para execução autônoma; qualquer outro status é classificado como rascunho e não autoriza chamada de ferramenta sem aprovação explícita.
 
-- **generatedAt:** 2026-09-12T20:45:34.826766Z
-- **headSha:** `aa7ea733ed4875fce085320d7b533bd724c10377`
+- **generatedAt:** 2026-09-12T21:05:18.965222Z
+- **headSha:** `d80b03ed5b4abfd02ba25ff495c0b5502c66865a`
 - **registryBytes:** 12,850,766 bytes
 - **Total de Skills Registradas:** 10,327
 - **Total de Hubs no Repositório:** 27 (24 indexados, 3 lacunas declaradas)
 - **Tamanho deste Manifesto:** < 8 KB
+
+## 🏛️ Taxonomia Arquitetural (Padrão Benchmark Tier-1)
+- **Core Executable Modules (Runtime):** 9,534 capacidades comprovadas com contratos Zod e testes comportamentais.
+- **Context Knowledge Base (Prompts/Docs):** 793 markdowns operando como base de conhecimento contextual RAG.
 
 ## 📂 Shards por Domínio (`by-domain/`)
 Cada shard contém: `[{ id, name, path, status, hash }]` (< 200 KB por arquivo).

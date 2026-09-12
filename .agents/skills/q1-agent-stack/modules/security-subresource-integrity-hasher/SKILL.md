@@ -3,7 +3,7 @@ name: security-subresource-integrity-hasher
 description: "Cálculo e injeção automatizada de hashes SRI SHA-384 em tags script e link para proteção contra adulteração em CDN."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-subresource-integrity-hasher/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-subresource-integrity-hasher/SKILL.md
 license: MIT
 ---
 

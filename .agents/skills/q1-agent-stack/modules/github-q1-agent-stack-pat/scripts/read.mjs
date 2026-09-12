@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Leituras em sheenabrantleybfl8f-png/ski (alvo travado em lib.mjs).
+// Leituras em kreftamarcio/q1-agent-stack (alvo travado em lib.mjs).
 //   node read.mjs tree [ref] [--paths]                 árvore recursiva (ref padrão = default_branch)
 //   node read.mjs file <path> [ref] [--print | --out <arquivo-local>]
 //   node read.mjs branches

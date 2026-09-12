@@ -3,7 +3,7 @@ name: claude-memory-kit
 description: "Módulo especializado de rag do acervo canônico Q1 Agent Stack."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # claude-memory-kit

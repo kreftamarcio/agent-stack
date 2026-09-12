@@ -38,4 +38,4 @@ All persistent knowledge (Graph/Vector DB) is quarantined and scanned by determi
 Audit logs must capture the causal chain (Observation -> Reasoning -> Tool Call) as OpenTelemetry (OTLP) graphs for complete post-incident replayability.
 
 ---
-*Governed by Sheena Brantley | Audited: August 31, 2026 | Compliant with OWASP AISVS v1.0*
+*Governed by Marcio Krefta | Audited: August 31, 2026 | Compliant with OWASP AISVS v1.0*

@@ -3,7 +3,7 @@ name: quality-visual-regression-perceptual-diff
 description: "Comparação perceptual de capturas de tela com cálculo de índice SSIM e tolerância a antialiasing."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-visual-regression-perceptual-diff/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-visual-regression-perceptual-diff/SKILL.md
 license: MIT
 ---
 

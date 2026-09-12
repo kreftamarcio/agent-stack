@@ -3,7 +3,7 @@ name: security-insecure-deserialization-gadget-guard
 description: "Validação estrutural de payloads de serialização com schemas fechados e proibição de polimorfismo de classes arbitrário."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-insecure-deserialization-gadget-guard/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-insecure-deserialization-gadget-guard/SKILL.md
 license: MIT
 ---
 

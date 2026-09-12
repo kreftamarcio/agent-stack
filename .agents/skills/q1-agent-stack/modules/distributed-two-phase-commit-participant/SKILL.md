@@ -3,7 +3,7 @@ name: distributed-two-phase-commit-participant
 description: "Participante em transações Two-Phase Commit (2PC) com gerenciamento de locks locais, persistência em WAL e resposta a comandos do coordenador."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-two-phase-commit-participant/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-two-phase-commit-participant/SKILL.md
 license: MIT
 ---
 

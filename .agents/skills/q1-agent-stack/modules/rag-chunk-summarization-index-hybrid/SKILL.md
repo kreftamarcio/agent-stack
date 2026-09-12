@@ -3,7 +3,7 @@ name: rag-chunk-summarization-index-hybrid
 description: "Estrutura de índice dual combinando vetores de resumos de alto nível com ponteiros para passagens detalhadas."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-chunk-summarization-index-hybrid/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-chunk-summarization-index-hybrid/SKILL.md
 license: MIT
 ---
 

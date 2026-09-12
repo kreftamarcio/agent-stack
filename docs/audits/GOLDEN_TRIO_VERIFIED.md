@@ -2,7 +2,7 @@
 
 > **Todos os dados abaixo foram auditados contra fontes oficiais em 12/08/2026.**
 > Fontes: platform.claude.com, developers.openai.com, ai.google.dev, artificialanalysis.ai, benchlm.ai
-> Autor: Sheena Brantley — Q1 Digital
+> Autor: Marcio Krefta — Q1 Digital
 
 ---
 

@@ -3,16 +3,16 @@ import subprocess
 import json
 
 def get_repos():
-    cmd = ['gh', 'repo', 'list', 'sheenabrantleybfl8f-png', '--limit', '100', '--json', 'name,isPrivate,description']
+    cmd = ['gh', 'repo', 'list', 'kreftamarcio', '--limit', '100', '--json', 'name,isPrivate,description']
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode == 0:
         return json.loads(res.stdout)
     return []
 
 def get_traffic(repo_name):
-    cmd_v = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{repo_name}/traffic/views']
-    cmd_c = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{repo_name}/traffic/clones']
-    cmd_r = ['gh', 'api', f'repos/sheenabrantleybfl8f-png/{repo_name}/traffic/popular/referrers']
+    cmd_v = ['gh', 'api', f'repos/kreftamarcio/{repo_name}/traffic/views']
+    cmd_c = ['gh', 'api', f'repos/kreftamarcio/{repo_name}/traffic/clones']
+    cmd_r = ['gh', 'api', f'repos/kreftamarcio/{repo_name}/traffic/popular/referrers']
     
     vr = subprocess.run(cmd_v, capture_output=True, text=True)
     cr = subprocess.run(cmd_c, capture_output=True, text=True)

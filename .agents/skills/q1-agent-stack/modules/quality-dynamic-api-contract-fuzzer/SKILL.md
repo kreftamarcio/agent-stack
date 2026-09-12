@@ -3,7 +3,7 @@ name: quality-dynamic-api-contract-fuzzer
 description: "Fuzzing dinâmico de endpoints de API gerando payloads com dados truncados, tipos invertidos e injeções."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-dynamic-api-contract-fuzzer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-dynamic-api-contract-fuzzer/SKILL.md
 license: MIT
 ---
 

@@ -47,7 +47,7 @@ name: {s['id']}
 description: "Módulo especializado de {domain} do acervo canônico Q1 Agent Stack."
 domain: {domain}
 status: {status}
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # {name}

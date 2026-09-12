@@ -1,5 +1,5 @@
-// read-only: PR state + check runs + job logs for sheenabrantleybfl8f-png/ski
-const R = 'sheenabrantleybfl8f-png/ski';
+// read-only: PR state + check runs + job logs for kreftamarcio/q1-agent-stack
+const R = 'kreftamarcio/q1-agent-stack';
 const T = process.env.GITHUB_TOKEN;
 if (!T) { console.error('sem GITHUB_TOKEN'); process.exit(3); }
 const H = { Authorization: `Bearer ${T}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };

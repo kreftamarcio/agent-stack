@@ -3,7 +3,7 @@ name: distributed-lease-lock-fence-token
 description: "Bloqueio distribuído baseado em leases temporais auto-expiráveis com tokens de fence monótonos para proteção contra pausas de GC."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-lease-lock-fence-token/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-lease-lock-fence-token/SKILL.md
 license: MIT
 ---
 

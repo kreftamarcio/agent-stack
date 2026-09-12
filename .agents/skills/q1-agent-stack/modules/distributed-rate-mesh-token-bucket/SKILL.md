@@ -3,7 +3,7 @@ name: distributed-rate-mesh-token-bucket
 description: "Malha distribuída de limitação de taxa baseada em algoritmo Token Bucket com recarga contínua e sincronização atômica em memória compartilhada."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-rate-mesh-token-bucket/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-rate-mesh-token-bucket/SKILL.md
 license: MIT
 ---
 

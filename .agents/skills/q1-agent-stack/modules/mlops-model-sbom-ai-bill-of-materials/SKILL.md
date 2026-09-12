@@ -3,7 +3,7 @@ name: mlops-model-sbom-ai-bill-of-materials
 description: "Geração automatizada de Software Bill of Materials para IA (AI-BOM) mapeando dependências, pesos, datasets e licenças."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-sbom-ai-bill-of-materials/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-sbom-ai-bill-of-materials/SKILL.md
 license: MIT
 ---
 

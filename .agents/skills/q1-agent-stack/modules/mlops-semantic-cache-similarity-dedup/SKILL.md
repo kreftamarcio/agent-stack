@@ -3,7 +3,7 @@ name: mlops-semantic-cache-similarity-dedup
 description: "Cache semântico de respostas de LLMs com deduplicação por similaridade cosseno de embeddings e expiração dinâmica."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-semantic-cache-similarity-dedup/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-semantic-cache-similarity-dedup/SKILL.md
 license: MIT
 ---
 

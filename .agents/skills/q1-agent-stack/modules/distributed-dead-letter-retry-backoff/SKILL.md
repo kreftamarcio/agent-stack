@@ -3,7 +3,7 @@ name: distributed-dead-letter-retry-backoff
 description: "Gestão e isolamento de mensagens venenosas (Poison Pills) em filas distribuídas com retentativas exponenciais, jitter e roteamento para DLQ."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-dead-letter-retry-backoff/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-dead-letter-retry-backoff/SKILL.md
 license: MIT
 ---
 

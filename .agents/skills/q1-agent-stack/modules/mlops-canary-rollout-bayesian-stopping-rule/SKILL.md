@@ -3,7 +3,7 @@ name: mlops-canary-rollout-bayesian-stopping-rule
 description: "Rollout progressivo canário com teste estatístico Bayesiano e regra de parada antecipada perante degradação de métricas de conversão."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-canary-rollout-bayesian-stopping-rule/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-canary-rollout-bayesian-stopping-rule/SKILL.md
 license: MIT
 ---
 

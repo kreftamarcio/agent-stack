@@ -3,7 +3,7 @@ name: doca-bare-metal-deployment
 description: "Módulo especializado de integration do acervo canônico Q1 Agent Stack."
 domain: integration
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # doca-bare-metal-deployment

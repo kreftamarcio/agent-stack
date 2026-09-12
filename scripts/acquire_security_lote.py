@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 🚀 Pipeline de Aquisição em Escala — Lote 4: Security & DevSecOps (40 Capacidades SOTA)
-Identidade Canônica: sheenabrantleybfl8f-png/ski
+Identidade Canônica: kreftamarcio/q1-agent-stack
 Aplica:
 - ExtremeHarvesterEngine com Template seguro ($Var)
 - 4 Portões Determinísticos (Licença, Desduplicação, Capacidade, Adversarial)

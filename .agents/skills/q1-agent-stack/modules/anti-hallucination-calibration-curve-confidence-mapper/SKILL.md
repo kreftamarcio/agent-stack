@@ -3,7 +3,7 @@ name: anti-hallucination-calibration-curve-confidence-mapper
 description: "Mapeamento e calibração de probabilidades de confiança que correlaciona o score do modelo com a precisão empírica real."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-calibration-curve-confidence-mapper/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-calibration-curve-confidence-mapper/SKILL.md
 license: MIT
 ---
 

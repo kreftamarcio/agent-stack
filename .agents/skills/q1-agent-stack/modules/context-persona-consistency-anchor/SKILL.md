@@ -3,7 +3,7 @@ name: context-persona-consistency-anchor
 description: "Ancoragem de diretrizes de persona e restrições de comportamento impedindo desvio de tom em conversações longas."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-persona-consistency-anchor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-persona-consistency-anchor/SKILL.md
 license: MIT
 ---
 

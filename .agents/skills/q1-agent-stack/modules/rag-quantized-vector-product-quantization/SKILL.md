@@ -3,7 +3,7 @@ name: rag-quantized-vector-product-quantization
 description: "Compactação e busca vetorial acelerada usando quantização de produto (PQ) e compressão FP16/INT8."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-quantized-vector-product-quantization/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-quantized-vector-product-quantization/SKILL.md
 license: MIT
 ---
 

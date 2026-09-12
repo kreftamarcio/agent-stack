@@ -3,7 +3,7 @@ name: security-zip-slip-archive-extractor
 description: "Extração segura de arquivos tar e zip com validação de caminho relativo para neutralizar vulnerabilidades de Zip Slip."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-zip-slip-archive-extractor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-zip-slip-archive-extractor/SKILL.md
 license: MIT
 ---
 

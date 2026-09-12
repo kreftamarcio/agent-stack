@@ -3,7 +3,7 @@ name: anti-hallucination-retrieval-citation-alignment-scorer
 description: "Cálculo matricial de cobertura e precisão entre citações indexadas no texto gerado e passagens reais dos documentos de suporte."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-retrieval-citation-alignment-scorer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-retrieval-citation-alignment-scorer/SKILL.md
 license: MIT
 ---
 

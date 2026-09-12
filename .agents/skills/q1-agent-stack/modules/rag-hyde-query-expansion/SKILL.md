@@ -3,7 +3,7 @@ name: rag-hyde-query-expansion
 description: "Expansão de consulta via Hypothetical Document Embeddings (HyDE) gerando passagens candidatas sintéticas antes da busca vetorial densa. Usar em buscas de domínio aberto com vocabulário disjunto. Não usar para consultas factuais exatas (IDs, códigos, números de telefone)."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hyde-query-expansion/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-hyde-query-expansion/SKILL.md
 license: MIT
 ---
 

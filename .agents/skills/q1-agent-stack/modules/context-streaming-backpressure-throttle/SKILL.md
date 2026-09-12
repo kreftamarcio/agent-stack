@@ -3,7 +3,7 @@ name: context-streaming-backpressure-throttle
 description: "Controle de vazão com backpressure em fluxos de tokens para evitar sobrecarga de memória em clientes consumidores."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-streaming-backpressure-throttle/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-streaming-backpressure-throttle/SKILL.md
 license: MIT
 ---
 

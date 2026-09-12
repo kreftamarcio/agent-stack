@@ -3,7 +3,7 @@ name: integration-secret-masking-http-log-sanitizer
 description: "Sanitização de logs de tráfego HTTP com mascaramento rigoroso de segredos, tokens e chaves de API."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-secret-masking-http-log-sanitizer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-secret-masking-http-log-sanitizer/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: anti-hallucination-circular-reasoning-cycle-breaker
 description: "Detecção e quebra de cadeias de raciocínio circulares onde a conclusão é usada como premissa de sua própria validação."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-circular-reasoning-cycle-breaker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-circular-reasoning-cycle-breaker/SKILL.md
 license: MIT
 ---
 

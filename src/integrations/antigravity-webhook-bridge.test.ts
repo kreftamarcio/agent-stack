@@ -166,22 +166,22 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
       assert.strictEqual(verifyGitHubSignature(raw, "sha256=invalid", GITHUB_SECRET), false);
     });
 
-    test("deve processar push em sheenabrantleybfl8f-png/ski e acionar CODE_AUDIT", async () => {
+    test("deve processar push em kreftamarcio/q1-agent-stack e acionar CODE_AUDIT", async () => {
       const payload = {
         ref: "refs/heads/main",
         after: "a6ef645d25149640ba2780eb9bd825979cac82e2",
         repository: {
           id: 1026453327,
           name: "q1-agent-stack",
-          full_name: "sheenabrantleybfl8f-png/ski",
-          html_url: "https://github.com/sheenabrantleybfl8f-png/ski",
-          owner: { login: "sheenabrantleybfl8f-png", id: 40522582 },
+          full_name: "kreftamarcio/q1-agent-stack",
+          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
+          owner: { login: "kreftamarcio", id: 40522582 },
         },
         commits: [
           {
             id: "a6ef645",
             message: "fix(canonical): bind webhooks, docs and tests strictly to Q1digital/q1-agent-stack",
-            author: { name: "Sheena Brantley", email: "marcio@localhost" },
+            author: { name: "Marcio Krefta", email: "marcio@localhost" },
           },
         ],
       };
@@ -192,18 +192,18 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
       assert.strictEqual(result.success, true);
       assert.strictEqual(result.action, "CODE_AUDIT");
       assert.strictEqual(result.projectId, 1026453327);
-      assert.ok(result.message.includes("sheenabrantleybfl8f-png/ski"));
+      assert.ok(result.message.includes("kreftamarcio/q1-agent-stack"));
     });
 
-    test("deve processar pull_request em sheenabrantleybfl8f-png/ski e acionar TDD_VERIFICATION", async () => {
+    test("deve processar pull_request em kreftamarcio/q1-agent-stack e acionar TDD_VERIFICATION", async () => {
       const payload = {
         action: "opened",
         repository: {
           id: 1026453327,
           name: "q1-agent-stack",
-          full_name: "sheenabrantleybfl8f-png/ski",
-          html_url: "https://github.com/sheenabrantleybfl8f-png/ski",
-          owner: { login: "sheenabrantleybfl8f-png", id: 40522582 },
+          full_name: "kreftamarcio/q1-agent-stack",
+          html_url: "https://github.com/kreftamarcio/q1-agent-stack",
+          owner: { login: "kreftamarcio", id: 40522582 },
         },
         pull_request: {
           number: 42,
@@ -224,9 +224,9 @@ describe("Antigravity Webhook Bridge & Agent Automation Gateway", () => {
         repository: {
           id: 1026453327,
           name: "q1",
-          full_name: "sheenabrantleybfl8f-png/ski",
+          full_name: "kreftamarcio/q1-agent-stack",
           html_url: "https://github.com",
-          owner: { login: "sheenabrantleybfl8f-png", id: 1 },
+          owner: { login: "kreftamarcio", id: 1 },
         },
       };
       const result = await engine.handleGitHubEvent(JSON.stringify(payload), "sha256=bad_sig");

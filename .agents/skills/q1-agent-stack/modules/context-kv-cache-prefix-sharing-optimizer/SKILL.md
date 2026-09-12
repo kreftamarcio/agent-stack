@@ -3,7 +3,7 @@ name: context-kv-cache-prefix-sharing-optimizer
 description: "Alinhamento e compartilhamento determinístico de prefixos de contexto de prompt para maximizar hit rate de KV-cache."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-kv-cache-prefix-sharing-optimizer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-kv-cache-prefix-sharing-optimizer/SKILL.md
 license: MIT
 ---
 

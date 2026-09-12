@@ -49,7 +49,7 @@ test('GitHub PAT Authentication Suite — Invariantes de Segurança & Contratos 
     assert.match(res.stderr, /recusado: a mensagem de commit contém marcador de pular CI/);
   });
 
-  await t.test('deve autenticar com sucesso contra sheenabrantleybfl8f-png/ski caso token esteja disponível', () => {
+  await t.test('deve autenticar com sucesso contra kreftamarcio/q1-agent-stack caso token esteja disponível', () => {
     let token = process.env.GITHUB_TOKEN;
     if (!token) {
       try {

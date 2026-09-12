@@ -30,7 +30,7 @@ observation -> classify -> store -> decay/consolidate -> rank -> context budget
 ## Verify locally
 
 ```bash
-git clone https://github.com/sheenabrantleybfl8f-png/agent-memory.git
+git clone https://github.com/kreftamarcio/agent-memory.git
 cd agent-memory
 npm install
 npm run typecheck

@@ -3,7 +3,7 @@ name: quality-database-migration-rollback-idempotency-validator
 description: "Validação da reversibilidade e idempotência de scripts de migração de banco de dados (up/down)."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-database-migration-rollback-idempotency-validator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-database-migration-rollback-idempotency-validator/SKILL.md
 license: MIT
 ---
 

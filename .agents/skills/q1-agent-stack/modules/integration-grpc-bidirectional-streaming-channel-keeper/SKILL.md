@@ -3,7 +3,7 @@ name: integration-grpc-bidirectional-streaming-channel-keeper
 description: "Gestão resiliente de canais bidirecionais de streaming gRPC com tratamento de encerramento e reconexão transparente."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-grpc-bidirectional-streaming-channel-keeper/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-grpc-bidirectional-streaming-channel-keeper/SKILL.md
 license: MIT
 ---
 

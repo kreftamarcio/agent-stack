@@ -3,7 +3,7 @@ name: context-hierarchical-sliding-window-attention
 description: "Gerenciamento hierárquico de janelas deslizantes de contexto com compressão de blocos antigos e preservação de tokens de atenção salientes."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-hierarchical-sliding-window-attention/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-hierarchical-sliding-window-attention/SKILL.md
 license: MIT
 ---
 

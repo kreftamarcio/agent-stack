@@ -32438,7 +32438,7 @@
       "name": "github-q1-agent-stack-pat",
       "category": "AI Agents & LLM Engineering",
       "original_category": "AI Agents & LLM Engineering",
-      "description": "Acesso REST ao repositório GitHub privado sheenabrantleybfl8f-png/ski via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack.",
+      "description": "Acesso REST ao repositório GitHub privado kreftamarcio/q1-agent-stack via fine-grained PAT, travado por código nesse único alvo: leitura de árvore, arquivos, branches, commits, PRs, check-runs e logs de jobs do GitHub Actions; escrita somente em branch nova + Pull Request (recusa main/master, recusa [skip ci], lê o SHA antes de gravar). Use quando a integração GitHub nativa não enxergar o repositório (404) ou quando for preciso verificar CI/abrir PRs no catálogo de skills do Q1 Agent Stack.",
       "recommended_trigger": "on_webhook_intent_dispatch",
       "score": 50,
       "rank": 9999,

@@ -3,7 +3,7 @@ name: quality-hermetic-test-environment-isolator
 description: "Garantia de isolamento hermético do ambiente de testes bloqueando chamadas de rede e variáveis globais."
 domain: quality
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-hermetic-test-environment-isolator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@01bf1d9429af47e19301926412b9672b1ba8a751:.agents/skills/q1-agent-stack/modules/quality-hermetic-test-environment-isolator/SKILL.md
 license: MIT
 ---
 

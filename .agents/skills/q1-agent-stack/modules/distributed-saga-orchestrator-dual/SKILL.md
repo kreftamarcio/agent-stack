@@ -3,7 +3,7 @@ name: distributed-saga-orchestrator-dual
 description: "Orquestração de transações longas em microsserviços com execução sequencial e compensação reversa automática em falhas. Usar em operações multi-serviço sem suporte a 2PC nativo."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-saga-orchestrator-dual/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-saga-orchestrator-dual/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: mlops-embedding-space-drift-mmd
 description: "Medição de desvio de distribuição em espaços vetoriais densos de embeddings via Maximum Mean Discrepancy (MMD)."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-embedding-space-drift-mmd/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-embedding-space-drift-mmd/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: integration-http-client-connection-pool-tuner
 description: "Dimensionamento e sintonia de pool de conexões HTTP persistentes com controle de timeout e reaproveitamento de sockets."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-http-client-connection-pool-tuner/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-http-client-connection-pool-tuner/SKILL.md
 license: MIT
 ---
 

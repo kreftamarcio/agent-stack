@@ -3,7 +3,7 @@ name: mlops-model-lineage-artifact-provenance-dag
 description: "Grafo acíclico dirigido (DAG) de proveniência conectando dados brutos, código de treino, hiperparâmetros, pesos e endpoint de serving."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-lineage-artifact-provenance-dag/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-model-lineage-artifact-provenance-dag/SKILL.md
 license: MIT
 ---
 

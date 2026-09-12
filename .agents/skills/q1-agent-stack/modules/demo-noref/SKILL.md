@@ -3,7 +3,7 @@ name: demo-noref
 description: "Módulo especializado de automation do acervo canônico Q1 Agent Stack."
 domain: automation
 status: structurally_verified
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # demo-noref

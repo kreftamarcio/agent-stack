@@ -3,7 +3,7 @@ name: integration-dead-letter-queue-envelope-packager
 description: "Encapsulamento padronizado de mensagens de integração com falha em envelopes com metadados de diagnóstico para fila de descarte (DLQ)."
 domain: integration
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-dead-letter-queue-envelope-packager/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@d2a5c2ad5635787568f419a5eac0d6ddc1995f2b:.agents/skills/q1-agent-stack/modules/integration-dead-letter-queue-envelope-packager/SKILL.md
 license: MIT
 ---
 

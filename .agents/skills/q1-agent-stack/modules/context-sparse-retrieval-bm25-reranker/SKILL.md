@@ -3,7 +3,7 @@ name: context-sparse-retrieval-bm25-reranker
 description: "Reranking híbrido combinando esparsidade BM25 e embeddings densos para seleção de contexto de alta precisão."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-sparse-retrieval-bm25-reranker/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-sparse-retrieval-bm25-reranker/SKILL.md
 license: MIT
 ---
 

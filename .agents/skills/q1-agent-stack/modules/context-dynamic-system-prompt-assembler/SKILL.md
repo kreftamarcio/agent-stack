@@ -3,7 +3,7 @@ name: context-dynamic-system-prompt-assembler
 description: "Montador modular de system prompt que compila apenas habilidades e regras relevantes para a intenção detectada."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-dynamic-system-prompt-assembler/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-dynamic-system-prompt-assembler/SKILL.md
 license: MIT
 ---
 

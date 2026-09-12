@@ -3,7 +3,7 @@ name: context-codebase-symbol-graph-slicer
 description: "Fatiamento de grafo de símbolos de código para inclusão apenas das dependências diretamente impactadas pelo patch."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-codebase-symbol-graph-slicer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-codebase-symbol-graph-slicer/SKILL.md
 license: MIT
 ---
 

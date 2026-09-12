@@ -3,7 +3,7 @@ name: security-csp-strict-nonce-generator
 description: "Geração e injeção criptográfica de nonces CSP únicos por requisição com desativação de unsafe-inline e mitigação de DOM-XSS."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-csp-strict-nonce-generator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-csp-strict-nonce-generator/SKILL.md
 license: MIT
 ---
 

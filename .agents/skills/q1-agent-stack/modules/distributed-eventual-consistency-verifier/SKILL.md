@@ -3,7 +3,7 @@ name: distributed-eventual-consistency-verifier
 description: "Verificador determinístico de consistência eventual e auditor de divergência entre réplicas heterogêneas com reconciliação assíncrona."
 domain: distributed
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-eventual-consistency-verifier/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@0496f69a32d5e7500f4ab969569cdf95fbc4e4af:.agents/skills/q1-agent-stack/modules/distributed-eventual-consistency-verifier/SKILL.md
 license: MIT
 ---
 

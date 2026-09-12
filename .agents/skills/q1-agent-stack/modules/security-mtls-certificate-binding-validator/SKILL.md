@@ -3,7 +3,7 @@ name: security-mtls-certificate-binding-validator
 description: "Validação mTLS mútua em gateway com vinculação de certificado de cliente (certificate thumbprint binding) para zero-trust mesh."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-mtls-certificate-binding-validator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-mtls-certificate-binding-validator/SKILL.md
 license: MIT
 ---
 

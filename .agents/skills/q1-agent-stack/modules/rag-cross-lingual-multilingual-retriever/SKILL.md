@@ -3,7 +3,7 @@ name: rag-cross-lingual-multilingual-retriever
 description: "Recuperação multilíngue transparente mapeando consultas em português para passagens técnicas em inglês."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-lingual-multilingual-retriever/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-cross-lingual-multilingual-retriever/SKILL.md
 license: MIT
 ---
 

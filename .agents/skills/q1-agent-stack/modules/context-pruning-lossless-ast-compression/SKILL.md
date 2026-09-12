@@ -3,7 +3,7 @@ name: context-pruning-lossless-ast-compression
 description: "Poda de contexto e compressão sem perda de árvores sintáticas para payloads de código em prompts de LLMs."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-pruning-lossless-ast-compression/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-pruning-lossless-ast-compression/SKILL.md
 license: MIT
 ---
 

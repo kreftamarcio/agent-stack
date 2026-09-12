@@ -3,7 +3,7 @@ name: rag-token-packing-budget-optimizer
 description: "Otimizador de empacotamento de tokens dinâmico maximizando informação útil dentro do teto do LLM. Usar em fluxos avançados de RAG e governança de contexto. Não usar fora de pipelines de IA/ML."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-token-packing-budget-optimizer/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-token-packing-budget-optimizer/SKILL.md
 license: MIT
 ---
 

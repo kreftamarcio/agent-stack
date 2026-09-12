@@ -3,7 +3,7 @@ name: anti-hallucination-implicit-assumption-extractor
 description: "Extração e validação de premissas tácitas ou implícitas necessárias para que a conclusão do modelo seja verdadeira."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-implicit-assumption-extractor/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-implicit-assumption-extractor/SKILL.md
 license: MIT
 ---
 

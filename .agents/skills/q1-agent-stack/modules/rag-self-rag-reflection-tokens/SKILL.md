@@ -3,7 +3,7 @@ name: rag-self-rag-reflection-tokens
 description: "Arquitetura Self-RAG incorporando tokens de reflexão determinísticos (Retrieve, Is-Rel, Is-Sup, Is-Use) para autorregulação e filtragem de ruído. Usar em tarefas de alta fidelidade onde a IA precisa decidir quando recuperar ou abster. Não usar quando respostas fixas são necessárias."
 domain: rag
 status: validated
-source_repo: sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-rag-reflection-tokens/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@5afd27b437832e23f31f0b0af923ec7b3d7bf214:.agents/skills/q1-agent-stack/modules/rag-self-rag-reflection-tokens/SKILL.md
 license: MIT
 ---
 

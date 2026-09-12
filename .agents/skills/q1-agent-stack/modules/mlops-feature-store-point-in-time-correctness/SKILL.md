@@ -3,7 +3,7 @@ name: mlops-feature-store-point-in-time-correctness
 description: "Junção temporal pontual (ASOF joins) em feature stores evitando vazamento de dados futuros (data leakage) entre features offline e online."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-feature-store-point-in-time-correctness/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-feature-store-point-in-time-correctness/SKILL.md
 license: MIT
 ---
 

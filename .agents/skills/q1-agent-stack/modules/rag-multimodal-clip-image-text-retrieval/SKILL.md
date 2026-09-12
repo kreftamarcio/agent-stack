@@ -3,7 +3,7 @@ name: rag-multimodal-clip-image-text-retrieval
 description: "Recuperação multimodal conjunta alinhando capturas de tela, diagramas e código-fonte no espaço vetorial CLIP/SigLIP."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multimodal-clip-image-text-retrieval/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multimodal-clip-image-text-retrieval/SKILL.md
 license: MIT
 ---
 

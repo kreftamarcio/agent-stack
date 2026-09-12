@@ -3,7 +3,7 @@ name: rag-multi-query-expansion-perspective-fusion
 description: "Geração de múltiplas perspectivas de uma consulta para contornar vieses léxicos e cobrir sinônimos."
 domain: rag
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multi-query-expansion-perspective-fusion/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@c26ff92058c4914ea9596df541685357a924a98d:.agents/skills/q1-agent-stack/modules/rag-multi-query-expansion-perspective-fusion/SKILL.md
 license: MIT
 ---
 

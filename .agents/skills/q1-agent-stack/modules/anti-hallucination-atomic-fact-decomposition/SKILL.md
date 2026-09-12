@@ -3,7 +3,7 @@ name: anti-hallucination-atomic-fact-decomposition
 description: "Decomposição determinística de claims complexos em proposições atômicas univalentes auditáveis individualmente contra fontes primárias."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-atomic-fact-decomposition/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-atomic-fact-decomposition/SKILL.md
 license: MIT
 ---
 

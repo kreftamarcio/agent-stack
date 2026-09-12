@@ -3,7 +3,7 @@ name: anti-hallucination-multi-source-corroboration-matrix
 description: "Matriz de corroboração multi-fonte que exige concordância de pelo menos duas fontes independentes para afirmações de alto risco."
 domain: anti-hallucination
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-multi-source-corroboration-matrix/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@f4f8be29b129502aecb8624940530915f04c380f:.agents/skills/q1-agent-stack/modules/anti-hallucination-multi-source-corroboration-matrix/SKILL.md
 license: MIT
 ---
 

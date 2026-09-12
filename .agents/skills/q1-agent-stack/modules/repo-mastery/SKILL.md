@@ -3,7 +3,7 @@ name: repo-mastery
 description: "Módulo especializado de integration do acervo canônico Q1 Agent Stack."
 domain: integration
 status: structurally_verified
-source_repo: sheenabrantleybfl8f-png/ski
+source_repo: kreftamarcio/q1-agent-stack
 ---
 
 # repo-mastery

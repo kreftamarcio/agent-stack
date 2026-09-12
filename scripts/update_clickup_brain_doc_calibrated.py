@@ -90,7 +90,7 @@ Ao responder no ClickUp Brain, toda saída cognitiva do Claude Opus 5 deve obede
 
 ## 🔗 4. Repositórios & Prova de Proveniência
 
-*   **GitHub Master:** [https://github.com/sheenabrantleybfl8f-png/ski](https://github.com/sheenabrantleybfl8f-png/ski)
+*   **GitHub Master:** [https://github.com/kreftamarcio/q1-agent-stack](https://github.com/kreftamarcio/q1-agent-stack)
 *   **GitLab Master:** [https://gitlab.com/Q1digital/q1-agent-stack](https://gitlab.com/Q1digital/q1-agent-stack)
 *   **Relatório de Auditoria 20x:** `reports/AUTHENTICATION_20X_SUMMARY.md`
 *   **Registro Tipado Zod:** `skills/registry.json` (3.2 MB)

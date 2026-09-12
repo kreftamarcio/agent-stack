@@ -3,7 +3,7 @@ name: context-adversarial-distraction-scrubber
 description: "Remoção de informações irrelevantes ou de distração em prompts longos para mitigar o efeito lost in the middle."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-adversarial-distraction-scrubber/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-adversarial-distraction-scrubber/SKILL.md
 license: MIT
 ---
 

@@ -3,7 +3,7 @@ name: mlops-onnx-runtime-kernel-optimization
 description: "Otimização de kernels de inferência e quantização estática INT8 com runtime aberto ONNX para portabilidade de hardware."
 domain: mlops
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-onnx-runtime-kernel-optimization/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@1b359a22266ee4cbd73ae6c7d288d726b172d417:.agents/skills/q1-agent-stack/modules/mlops-onnx-runtime-kernel-optimization/SKILL.md
 license: MIT
 ---
 

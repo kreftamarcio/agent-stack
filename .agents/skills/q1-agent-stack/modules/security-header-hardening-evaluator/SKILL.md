@@ -3,7 +3,7 @@ name: security-header-hardening-evaluator
 description: "Auditoria e aplicação de cabeçalhos de resposta HTTP defensivos para proteção de navegação e integridade."
 domain: security
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-header-hardening-evaluator/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@50ae231449512c7f011311ee9484f270627ac8ef:.agents/skills/q1-agent-stack/modules/security-header-hardening-evaluator/SKILL.md
 license: MIT
 ---
 

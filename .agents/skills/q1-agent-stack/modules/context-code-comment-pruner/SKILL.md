@@ -3,7 +3,7 @@ name: context-code-comment-pruner
 description: "Poda de comentários de código desnecessários mantendo tipagens e assinaturas de funções para economia de tokens."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-code-comment-pruner/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-code-comment-pruner/SKILL.md
 license: MIT
 ---
 

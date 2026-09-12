@@ -8,9 +8,9 @@ describe('SkillRecord Contract (Zod Strict Invariants)', () => {
     description: 'Orquestrador autônomo com suporte a grafos acíclicos e tolerância a falhas.',
     source: {
       provider: 'github' as const,
-      repo: 'sheenabrantleybfl8f-png/ski',
+      repo: 'kreftamarcio/q1-agent-stack',
       path: '.agents/skills/q1-agent-stack/SKILL.md',
-      rawUrl: 'https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/.agents/skills/q1-agent-stack/SKILL.md',
+      rawUrl: 'https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/.agents/skills/q1-agent-stack/SKILL.md',
       commitSha: '3ba9fc43e9ea8b8165f269874cd2e99f2b5f4cd8',
       fileLastCommitAt: '2026-09-11T20:00:00.000Z',
       stars: 120,
@@ -51,7 +51,7 @@ describe('SkillRecord Contract (Zod Strict Invariants)', () => {
     },
     evidence: [
       {
-        url: 'https://raw.githubusercontent.com/sheenabrantleybfl8f-png/ski/main/.agents/skills/q1-agent-stack/SKILL.md',
+        url: 'https://raw.githubusercontent.com/kreftamarcio/q1-agent-stack/main/.agents/skills/q1-agent-stack/SKILL.md',
         quote: 'Orquestrador autônomo com suporte a grafos acíclicos e tolerância a falhas.',
         readAt: '2026-09-11T20:00:00.000Z',
       },

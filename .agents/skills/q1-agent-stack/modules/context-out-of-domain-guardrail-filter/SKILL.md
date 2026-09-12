@@ -3,7 +3,7 @@ name: context-out-of-domain-guardrail-filter
 description: "Filtro de guardrail que detecta perguntas fora do domínio delimitado e aciona recusa elegante no contexto."
 domain: context
 status: unverified
-source_repo: sheenabrantleybfl8f-png/ski@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-out-of-domain-guardrail-filter/SKILL.md
+source_repo: kreftamarcio/q1-agent-stack@ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18:.agents/skills/q1-agent-stack/modules/context-out-of-domain-guardrail-filter/SKILL.md
 license: MIT
 ---
 

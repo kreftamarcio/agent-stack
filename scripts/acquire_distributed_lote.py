@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 🚀 Pipeline de Aquisição em Escala — Lote 1: Sistemas Distribuídos (35 Capacidades SOTA)
-Identidade Canônica: sheenabrantleybfl8f-png/ski
+Identidade Canônica: kreftamarcio/q1-agent-stack
 Aplica:
 - ExtremeHarvesterEngine com Template seguro ($Var)
 - 4 Portões Determinísticos (Licença, Desduplicação, Capacidade, Adversarial)
@@ -413,7 +413,7 @@ DISTRIBUTED_SPECS = [
 def main():
     print("================================================================================")
     print("🚀 AQUISIÇÃO EM ESCALA — LOTE 1: SISTEMAS DISTRIBUÍDOS (35 CAPACIDADES)")
-    print("Identidade: sheenabrantleybfl8f-png/ski")
+    print("Identidade: kreftamarcio/q1-agent-stack")
     print("================================================================================")
     
     engine = ExtremeHarvesterEngine(repo_root=REPO_ROOT)
