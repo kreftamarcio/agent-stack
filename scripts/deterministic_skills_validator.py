@@ -211,9 +211,14 @@ class DeterministicValidator:
             veredito = "APROVADO"
             motivo = "Aprovado com distinção em todos os 4 gates de conformidade determinística."
 
+        try:
+            rel_dest = skill_file_path.relative_to(self.repo_root).as_posix()
+        except Exception:
+            rel_dest = skill_file_path.as_posix()
+
         return {
-            "origem": candidate_info.get("origem", "https://github.com/q1digital/q1-agent-stack"),
-            "procedencia": candidate_info.get("procedencia", f"sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:{skill_file_path.as_posix()}"),
+            "origem": candidate_info.get("origem", "https://github.com/sheenabrantleybfl8f-png/ski"),
+            "procedencia": candidate_info.get("procedencia", f"sheenabrantleybfl8f-png/ski@5afd27b437832e23f31f0b0af923ec7b3d7bf214:{rel_dest}"),
             "licenca": license_res,
             "hash": content_hash,
             "dedup": dedup_verdict,
@@ -223,7 +228,7 @@ class DeterministicValidator:
             },
             "seguranca": sec_verdict,
             "achados": sec_findings,
-            "destino": skill_file_path.as_posix(),
+            "destino": rel_dest,
             "status": "unverified",
             "veredito": veredito,
             "motivo": motivo

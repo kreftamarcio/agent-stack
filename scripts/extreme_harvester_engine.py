@@ -302,6 +302,8 @@ class ExtremeHarvesterEngine:
         # Leitura do baseline auditado
         reg_path = self.skills_dir / "registry.json"
         reg_data = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"skills": []}
+        if "skills" in reg_data:
+            reg_data["skills"] = [s for s in reg_data["skills"] if s.get("id") not in current_spec_ids]
 
         for spec in specs:
             sid = spec["id"]
