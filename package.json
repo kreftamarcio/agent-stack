@@ -33,6 +33,7 @@
     "review:reconcile": "npx tsx scripts/run-task-reconciliation.ts",
     "coderabbit:sync": "npx tsx scripts/sync-coderabbit-skills.ts",
     "scraper:ultramax": "npx tsx scripts/run-ultramax-ai-swe-scraper.ts",
+    "scraper:galaxy": "npx tsx scripts/run-galaxy-ultramaster-scraper.ts",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },
   "devDependencies": {
