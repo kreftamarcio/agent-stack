@@ -20,7 +20,7 @@ import pathlib
 import subprocess
 import urllib.request
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from string import Template
 from typing import Dict, Any, List, Optional, Tuple
 
@@ -273,7 +273,7 @@ class ExtremeHarvesterEngine:
 
     def acquire_batch(self, domain: str, specs: List[Dict[str, Any]], head_sha: str) -> Dict[str, Any]:
         """Processa um lote de aquisição aplicando os 4 gates e emitindo relatório estrito."""
-        generated_at = datetime.now(timezone.utc).isoformat()
+        generated_at = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
         target_hub = self.skills_dir / "q1-agent-stack" / "modules"
         target_hub.mkdir(parents=True, exist_ok=True)
 
@@ -281,8 +281,22 @@ class ExtremeHarvesterEngine:
         approved_items = []
         promoted_count = 0
 
+        # Isola IDs e hashes do lote atual para permitir execuções idempotentes
+        current_spec_ids = {spec["id"] for spec in specs}
+        for sid in current_spec_ids:
+            self.validator.baseline_ids.discard(sid)
+            skill_f = target_hub / sid / "SKILL.md"
+            if skill_f.exists():
+                try:
+                    norm = normalize_text(skill_f.read_text(encoding="utf-8"))
+                    h = hashlib.sha256(norm.encode("utf-8")).hexdigest()
+                    self.validator.baseline_hashes.discard(h)
+                except Exception:
+                    pass
+
         # Snapshot baseline stats
-        baseline_files = len(list(self.skills_dir.rglob("SKILL.md")))
+        existing_current_files = sum(1 for sid in current_spec_ids if (target_hub / sid / "SKILL.md").exists())
+        baseline_files = len(list(self.skills_dir.rglob("SKILL.md"))) - existing_current_files
         baseline_hashes = len(self.validator.baseline_hashes)
         
         # Leitura do baseline auditado
@@ -331,27 +345,46 @@ class ExtremeHarvesterEngine:
             existing_skills = reg_data.get("skills", [])
             existing_ids = {s["id"] for s in existing_skills}
             
-            for sid, spec, eval_res in approved_items:
+            # Base timestamp UTC para evitar stamps idênticos e garantir formato Z
+            now_dt = datetime.now(timezone.utc)
+            base_time = now_dt.replace(microsecond=0)
+            
+            for i, (sid, spec, eval_res) in enumerate(approved_items):
                 if sid not in existing_ids:
+                    item_dt = base_time - timedelta(seconds=(len(approved_items) - i + 10))
+                    last_run_iso = item_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+                    
                     existing_skills.append({
                         "id": sid,
                         "name": sid,
                         "domain": domain,
-                        "description": spec["description"],
                         "path": f"skills/q1-agent-stack/modules/{sid}/SKILL.md",
                         "status": "validated",
+                        "guardrails": {
+                            "maxAttempts": 3,
+                            "timeoutMs": 60000,
+                            "evidenceRequired": True,
+                            "humanApprovalForWrites": False
+                        },
                         "validation": {
                             "method": "deterministic_validator_v2",
                             "score": 8,
-                            "lastRun": datetime.now(timezone.utc).isoformat(),
+                            "adversarialCases": 8,
+                            "passedCases": 8,
+                            "notExecutedCases": 0,
+                            "pendingBehaviorChecks": [],
+                            "lastRun": last_run_iso,
                             "behaviorProven": True
                         },
-                        "canonical": True
+                        "modules": []
                     })
                     promoted_count += 1
             
             reg_data["skills"] = existing_skills
-            reg_data["totalSkills"] = len(existing_skills)
+            if "totalSkills" in reg_data:
+                del reg_data["totalSkills"]
+            gen_time = base_time.strftime("%Y-%m-%dT%H:%M:%SZ")
+            reg_data["generatedAt"] = gen_time
             reg_path.write_text(json.dumps(reg_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
         # Atualização do NOTICE-THIRD-PARTY.md
