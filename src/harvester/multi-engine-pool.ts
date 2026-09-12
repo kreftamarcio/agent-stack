@@ -1,11 +1,13 @@
 import { CASStorage } from './cas-storage.js';
 import { TriadLogger } from './triad-logger.js';
 import { InfraCircuitBreaker } from './multi-circuit-breaker.js';
+import { FirecrawlEngine } from '../scraper/engines/firecrawl-engine.js';
+import { E2BEngine } from '../scraper/engines/e2b-engine.js';
 
 export interface DiscoveredTarget {
   id: string;
   sourceUrl: string;
-  provider: 'github' | 'serper' | 'firecrawl' | 'crawlforge' | 'zyte';
+  provider: 'github' | 'serper' | 'firecrawl' | 'crawlforge' | 'zyte' | 'e2b';
   domainCandidate?: string;
   rawBlobSha256?: string;
   metadata?: Record<string, unknown>;
@@ -261,18 +263,18 @@ export class SerpEngineAdapter implements IEngineAdapter {
 }
 
 /**
- * 3. Unblocking Adapter (Firecrawl / CrawlForge / Zyte)
+ * 3. Unblocking Adapter (Firecrawl v2.0 Multi-Key Pool)
  */
 export class UnblockingEngineAdapter implements IEngineAdapter {
   public readonly name = 'firecrawl';
-  private readonly firecrawlKey: string | undefined;
+  private readonly engine: FirecrawlEngine;
   private readonly cas: CASStorage;
   private readonly triadLogger: TriadLogger;
 
   constructor(cas: CASStorage, triadLogger: TriadLogger) {
     this.cas = cas;
     this.triadLogger = triadLogger;
-    this.firecrawlKey = process.env.FIRECRAWL_API_KEY || 'fc-137090d12c1947a8a6037d39ceffa93e';
+    this.engine = new FirecrawlEngine();
   }
 
   public async discover(intent: string, domains: string[]): Promise<DiscoveredTarget[]> {
@@ -282,26 +284,20 @@ export class UnblockingEngineAdapter implements IEngineAdapter {
   public async fetch(
     target: DiscoveredTarget
   ): Promise<{ content: string; sha256: string }> {
-    if (!this.firecrawlKey) {
+    if (!this.engine.isConfigured()) {
       throw new Error('Firecrawl key ausente');
     }
 
-    const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${this.firecrawlKey}`
-      },
-      body: JSON.stringify({
-        url: target.sourceUrl,
-        formats: ['markdown']
-      })
+    const scrapeResp = await this.engine.scrapeV2(target.sourceUrl, {
+      onlyMainContent: true,
+      formats: ['markdown'],
     });
 
-    if (!res.ok) throw new Error(`Firecrawl unblocking HTTP ${res.status}`);
+    if (!scrapeResp || !scrapeResp.markdown) {
+      throw new Error(`Firecrawl unblocking failed for ${target.sourceUrl}`);
+    }
 
-    const json: any = await res.json();
-    const md = json.data?.markdown || '';
+    const md = scrapeResp.markdown;
     const cas = this.cas.save(md);
 
     this.triadLogger.logFact({
@@ -319,8 +315,61 @@ export class UnblockingEngineAdapter implements IEngineAdapter {
 
   public async health(): Promise<EngineHealth> {
     return {
-      status: this.firecrawlKey ? 'healthy' : 'unreachable',
+      status: this.engine.isConfigured() ? 'healthy' : 'unreachable',
       costUsdEstimated: this.cost()
+    };
+  }
+}
+
+/**
+ * 4. MicroVM Sandbox Adapter (E2B Firecracker Isolated Execution)
+ */
+export class E2BEngineAdapter implements IEngineAdapter {
+  public readonly name = 'e2b';
+  private readonly engine: E2BEngine;
+  private readonly cas: CASStorage;
+  private readonly triadLogger: TriadLogger;
+
+  constructor(cas: CASStorage, triadLogger: TriadLogger) {
+    this.cas = cas;
+    this.triadLogger = triadLogger;
+    this.engine = new E2BEngine();
+  }
+
+  public async discover(intent: string, domains: string[]): Promise<DiscoveredTarget[]> {
+    return [];
+  }
+
+  public async fetch(
+    target: DiscoveredTarget
+  ): Promise<{ content: string; sha256: string }> {
+    if (!this.engine.isConfigured()) {
+      throw new Error('E2B engine não configurado');
+    }
+
+    const content = await this.engine.fetchUrl(target.sourceUrl);
+    if (!content) {
+      throw new Error(`E2B fetch falhou para ${target.sourceUrl}`);
+    }
+
+    const cas = this.cas.save(content);
+    this.triadLogger.logFact({
+      primaryUrl: target.sourceUrl,
+      blobSha256: cas.sha256,
+      literalSnippet: content.slice(0, 100),
+    });
+
+    return { content, sha256: cas.sha256 };
+  }
+
+  public cost(): number {
+    return 0.002;
+  }
+
+  public async health(): Promise<EngineHealth> {
+    return {
+      status: this.engine.isConfigured() ? 'healthy' : 'unreachable',
+      costUsdEstimated: this.cost(),
     };
   }
 }
@@ -335,6 +384,7 @@ export class MultiEnginePool {
     this.adapters.set('github', new GitHubEngineAdapter(cas, triadLogger));
     this.adapters.set('serper', new SerpEngineAdapter(cas, triadLogger));
     this.adapters.set('firecrawl', new UnblockingEngineAdapter(cas, triadLogger));
+    this.adapters.set('e2b', new E2BEngineAdapter(cas, triadLogger));
   }
 
   public getAdapter(name: string): IEngineAdapter | undefined {

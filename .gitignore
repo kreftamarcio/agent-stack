@@ -20,6 +20,7 @@ extracted_zips/
 extracted_bundle/
 
 # Runtime state
+.cache/
 .omg/
 .context-mode/
 node_modules/

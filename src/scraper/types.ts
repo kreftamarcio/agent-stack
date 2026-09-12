@@ -13,6 +13,7 @@ export const DiscoveryEngineSchema = z.enum([
   "crawlforge",
   "zyte",
   "firecrawl",
+  "e2b",
   "tavily",
   "direct-url",
 ]);
@@ -32,6 +33,7 @@ export const ScraperSourceSchema = z
       "crawlforge",
       "zyte",
       "firecrawl",
+      "e2b",
       "tavily",
     ]),
     defaultDomain: SkillDomainSchema.default("automation"),
@@ -42,6 +44,43 @@ export const ScraperSourceSchema = z
   .strict();
 
 export type ScraperSource = z.infer<typeof ScraperSourceSchema>;
+
+export const SaaSPlatformCategorySchema = z.enum([
+  "crm",
+  "billing",
+  "support",
+  "productivity",
+  "analytics",
+  "devops",
+  "ecommerce",
+]);
+export type SaaSPlatformCategory = z.infer<typeof SaaSPlatformCategorySchema>;
+
+export const SaaSAuthTypeSchema = z.enum([
+  "bearer",
+  "oauth2",
+  "api-key",
+  "basic",
+  "hmac-webhook",
+]);
+export type SaaSAuthType = z.infer<typeof SaaSAuthTypeSchema>;
+
+export const SaaSPlatformDefinitionSchema = z
+  .object({
+    id: z.string().min(2),
+    name: z.string().min(2),
+    category: SaaSPlatformCategorySchema,
+    apiDocsUrl: z.string().url(),
+    authTypes: z.array(SaaSAuthTypeSchema).min(1),
+    rateLimitRps: z.number().positive().default(10),
+    sdkPackages: z.array(z.string()).default([]),
+    primaryWebhookEvents: z.array(z.string()).default([]),
+    keyFeatures: z.array(z.string()).default([]),
+    usedBy: z.array(z.string()).default([]),
+  })
+  .strict();
+
+export type SaaSPlatformDefinition = z.infer<typeof SaaSPlatformDefinitionSchema>;
 
 export const DiscoveryTargetSchema = z
   .object({

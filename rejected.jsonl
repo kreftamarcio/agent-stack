@@ -1154,3 +1154,5 @@
 {"candidateId":"swarm-coordinator-clone","reason":"duplicate_lsh","details":"Duplicata detectada via MinHash LSH de swarm-orchestrator (similaridade: 91.4%)","timestamp":"2026-09-12T23:36:28.224Z"}
 {"candidateId":"swarm-coordinator-clone","reason":"duplicate_lsh","details":"Duplicata detectada via MinHash LSH de swarm-orchestrator (similaridade: 91.4%)","timestamp":"2026-09-12T23:39:33.730Z"}
 {"candidateId":"swarm-coordinator-clone","reason":"duplicate_lsh","details":"Duplicata detectada via MinHash LSH de swarm-orchestrator (similaridade: 91.4%)","timestamp":"2026-09-12T23:41:47.664Z"}
+{"candidateId":"swarm-coordinator-clone","reason":"duplicate_lsh","details":"Duplicata detectada via MinHash LSH de swarm-orchestrator (similaridade: 91.4%)","timestamp":"2026-09-12T23:54:41.967Z"}
+{"candidateId":"swarm-coordinator-clone","reason":"duplicate_lsh","details":"Duplicata detectada via MinHash LSH de swarm-orchestrator (similaridade: 91.4%)","timestamp":"2026-09-12T23:57:16.322Z"}

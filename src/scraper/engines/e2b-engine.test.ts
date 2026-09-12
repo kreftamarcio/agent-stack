@@ -28,7 +28,7 @@ describe("⚡ E2BEngine — Firecracker MicroVM Scraper Engine", () => {
   });
 
   it("deve reportar status de configuração baseado na disponibilidade de chaves", () => {
-    const engineWithKey = new E2BEngine({ apiKey: "e2b_test_key_1234567890" });
+    const engineWithKey = new E2BEngine({ apiKey: "mock-placeholder-key-valid" });
     assert.equal(engineWithKey.isConfigured(), true);
   });
 });
