@@ -27,6 +27,8 @@
     "jobs:hunt": "node --env-file=.env node_modules/.bin/tsx scripts/run-serper-job-hunter.ts",
     "skills:scrape:serper": "npx tsx scripts/run-serper-skill-scraper.ts",
     "skills:ingest:all": "npx tsx scripts/ingest_all_scraper_skills_hub.ts",
+    "ats:scrape": "npx tsx scripts/run-ats-scraper.ts",
+    "skills:harvest:multiniche": "npx tsx scripts/run-q1-multi-niche-harvester.ts",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },
   "devDependencies": {
