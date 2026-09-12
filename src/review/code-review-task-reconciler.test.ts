@@ -184,6 +184,7 @@ describe("CodeReviewTaskReconciler — Integração com Base de Conhecimento", (
     const output = execSync("./scripts/review-context-extractor.sh", {
       encoding: "utf-8",
       cwd: process.cwd(),
+      maxBuffer: 10 * 1024 * 1024,
     });
 
     assert.ok(output.includes("Q1 Review Extractor"));
