@@ -41,16 +41,16 @@
     },
     "additionalProperties": false
   },
-  "lastSync": "2026-09-12T19:57:25.180492Z",
-  "generatedAt": "2026-09-12T19:57:25.180492Z",
-  "headSha": "50ae231449512c7f011311ee9484f270627ac8ef",
+  "lastSync": "2026-09-12T20:13:11.993951Z",
+  "generatedAt": "2026-09-12T20:13:11.993951Z",
+  "headSha": "ce3c5c2a386bafedd05ab1500a5a18ed8aed3a18",
   "totals": {
-    "registered": 10087,
+    "registered": 10127,
     "byStatus": {
       "draft": 2,
       "insufficient": 1,
       "structurally_verified": 790,
-      "validated": 9294
+      "validated": 9334
     }
   }
 }
