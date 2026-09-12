@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-09-12T19:44:16Z",
+  "generatedAt": "2026-09-12T19:48:31Z",
   "skills": [
     {
       "id": "habilidade-mae",
@@ -413749,6 +413749,966 @@
         "notExecutedCases": 0,
         "pendingBehaviorChecks": [],
         "lastRun": "2026-09-12T19:44:05Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-feature-store-point-in-time-correctness",
+      "name": "mlops-feature-store-point-in-time-correctness",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-feature-store-point-in-time-correctness/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:41Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-covariate-drift-kolmogorov-smirnov",
+      "name": "mlops-covariate-drift-kolmogorov-smirnov",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-covariate-drift-kolmogorov-smirnov/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:42Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-concept-drift-adaptive-windowing",
+      "name": "mlops-concept-drift-adaptive-windowing",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-concept-drift-adaptive-windowing/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:43Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-shadow-deployment-mirroring",
+      "name": "mlops-model-shadow-deployment-mirroring",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-shadow-deployment-mirroring/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:44Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-canary-rollout-bayesian-stopping-rule",
+      "name": "mlops-canary-rollout-bayesian-stopping-rule",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-canary-rollout-bayesian-stopping-rule/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:45Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-lineage-artifact-provenance-dag",
+      "name": "mlops-model-lineage-artifact-provenance-dag",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-lineage-artifact-provenance-dag/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:46Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-quantization-awq-activation-aware",
+      "name": "mlops-quantization-awq-activation-aware",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-quantization-awq-activation-aware/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:47Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-kv-cache-paged-attention-tuning",
+      "name": "mlops-kv-cache-paged-attention-tuning",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-kv-cache-paged-attention-tuning/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:48Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-speculative-decoding-draft-tuning",
+      "name": "mlops-speculative-decoding-draft-tuning",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-speculative-decoding-draft-tuning/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:49Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-gpu-memory-fragmentation-monitor",
+      "name": "mlops-gpu-memory-fragmentation-monitor",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-gpu-memory-fragmentation-monitor/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:50Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-sbom-ai-bill-of-materials",
+      "name": "mlops-model-sbom-ai-bill-of-materials",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-sbom-ai-bill-of-materials/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:51Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-continuous-training-trigger-pipeline",
+      "name": "mlops-continuous-training-trigger-pipeline",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-continuous-training-trigger-pipeline/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:52Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-triton-ensemble-pipeline-orchestrator",
+      "name": "mlops-triton-ensemble-pipeline-orchestrator",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-triton-ensemble-pipeline-orchestrator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:53Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-tensorrt-llm-engine-builder",
+      "name": "mlops-tensorrt-llm-engine-builder",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-tensorrt-llm-engine-builder/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:54Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-distributed-training-gradient-checkpointing",
+      "name": "mlops-distributed-training-gradient-checkpointing",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-distributed-training-gradient-checkpointing/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:55Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-registry-immutable-sha-signing",
+      "name": "mlops-model-registry-immutable-sha-signing",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-registry-immutable-sha-signing/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:56Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-data-quality-great-expectations-suite",
+      "name": "mlops-data-quality-great-expectations-suite",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-data-quality-great-expectations-suite/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:57Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-outlier-detection-isolation-forest",
+      "name": "mlops-outlier-detection-isolation-forest",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-outlier-detection-isolation-forest/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:58Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-explainability-integrated-gradients-audit",
+      "name": "mlops-explainability-integrated-gradients-audit",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-explainability-integrated-gradients-audit/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:47:59Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-offline-online-feature-store-parity-check",
+      "name": "mlops-offline-online-feature-store-parity-check",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-offline-online-feature-store-parity-check/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:00Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-adversarial-robustness-fgsm-probe",
+      "name": "mlops-adversarial-robustness-fgsm-probe",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-adversarial-robustness-fgsm-probe/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:01Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-pruning-magnitude-structured",
+      "name": "mlops-model-pruning-magnitude-structured",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-pruning-magnitude-structured/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:02Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-batch-inference-chunk-backpressure-controller",
+      "name": "mlops-batch-inference-chunk-backpressure-controller",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-batch-inference-chunk-backpressure-controller/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:03Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-lora-adapter-hot-swapping-router",
+      "name": "mlops-lora-adapter-hot-swapping-router",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-lora-adapter-hot-swapping-router/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:04Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-embedding-space-drift-mmd",
+      "name": "mlops-embedding-space-drift-mmd",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-embedding-space-drift-mmd/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:05Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-automated-hyperparameter-bayesian-optuna",
+      "name": "mlops-automated-hyperparameter-bayesian-optuna",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-automated-hyperparameter-bayesian-optuna/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:06Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-latency-p99-circuit-breaker",
+      "name": "mlops-model-latency-p99-circuit-breaker",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-latency-p99-circuit-breaker/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:07Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-fairness-disparate-impact-analyzer",
+      "name": "mlops-model-fairness-disparate-impact-analyzer",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-fairness-disparate-impact-analyzer/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:08Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-data-leakage-target-correlation-scanner",
+      "name": "mlops-data-leakage-target-correlation-scanner",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-data-leakage-target-correlation-scanner/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:09Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-distributed-checkpoint-sharding-zero3",
+      "name": "mlops-distributed-checkpoint-sharding-zero3",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-distributed-checkpoint-sharding-zero3/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:10Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-training-loss-divergence-auto-kill",
+      "name": "mlops-training-loss-divergence-auto-kill",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-training-loss-divergence-auto-kill/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:11Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-inference-payload-pii-tokenization-scrubber",
+      "name": "mlops-inference-payload-pii-tokenization-scrubber",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-inference-payload-pii-tokenization-scrubber/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:12Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-cold-start-pre-warming-manager",
+      "name": "mlops-model-cold-start-pre-warming-manager",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-cold-start-pre-warming-manager/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:13Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-onnx-runtime-kernel-optimization",
+      "name": "mlops-onnx-runtime-kernel-optimization",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-onnx-runtime-kernel-optimization/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:14Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-cross-validation-purged-time-series",
+      "name": "mlops-cross-validation-purged-time-series",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-cross-validation-purged-time-series/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:15Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-semantic-cache-similarity-dedup",
+      "name": "mlops-semantic-cache-similarity-dedup",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-semantic-cache-similarity-dedup/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:16Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-card-automated-generator",
+      "name": "mlops-model-card-automated-generator",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-card-automated-generator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:17Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-active-learning-uncertainty-sampler",
+      "name": "mlops-active-learning-uncertainty-sampler",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-active-learning-uncertainty-sampler/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:18Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-distributed-inference-tensor-parallelism-slice",
+      "name": "mlops-distributed-inference-tensor-parallelism-slice",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-distributed-inference-tensor-parallelism-slice/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:19Z",
+        "behaviorProven": true
+      },
+      "modules": []
+    },
+    {
+      "id": "mlops-model-cost-per-token-telemetry-aggregator",
+      "name": "mlops-model-cost-per-token-telemetry-aggregator",
+      "domain": "mlops",
+      "path": "skills/q1-agent-stack/modules/mlops-model-cost-per-token-telemetry-aggregator/SKILL.md",
+      "status": "validated",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 60000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": false
+      },
+      "validation": {
+        "method": "deterministic_validator_v2",
+        "score": 8,
+        "adversarialCases": 8,
+        "passedCases": 8,
+        "notExecutedCases": 0,
+        "pendingBehaviorChecks": [],
+        "lastRun": "2026-09-12T19:48:20Z",
         "behaviorProven": true
       },
       "modules": []
