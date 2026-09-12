@@ -4,17 +4,17 @@ description: "Use when an owner explicitly asks for a cofounder or project partn
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1441
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/find-complementary-founders/SKILL.md"
+score: 20.21
+rank: 3844
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/find-complementary-founders/SKILL.md"
 license: "MIT"
 ---
 
 # find-complementary-founders
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/find-complementary-founders/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1441 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/find-complementary-founders/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3844 | **Score:** 20.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Use when an owner explicitly asks for a cofounder or project partner, or explici
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/find-complementary-founders/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/find-complementary-founders/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **find-complementary-founders** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/find-complementary-founders/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/find-complementary-founders/SKILL.md)

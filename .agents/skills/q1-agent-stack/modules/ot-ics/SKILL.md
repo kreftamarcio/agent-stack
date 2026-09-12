@@ -4,17 +4,17 @@ description: "Authorized OT/ICS security assessment: Purdue-model zoning review,
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 56.03
-rank: 1824
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ot-ics/SKILL.md"
+score: 16.03
+rank: 4580
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ot-ics/SKILL.md"
 license: "MIT"
 ---
 
 # ot-ics
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ot-ics/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1824 | **Score:** 56.03/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ot-ics/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4580 | **Score:** 16.03/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exp
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ot-ics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ot-ics/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ot-ics** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ot-ics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ot-ics/SKILL.md)

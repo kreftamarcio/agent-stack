@@ -4,16 +4,16 @@ description: "Use this skill when building MCP servers to integrate external API
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2675
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mcp-builder-ms/SKILL.md"
+score: 14.21
+rank: 6341
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mcp-builder-ms/SKILL.md"
 ---
 
 # mcp-builder-ms
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mcp-builder-ms/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2675 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mcp-builder-ms/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6341 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use this skill when building MCP servers to integrate external APIs or services,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mcp-builder-ms/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mcp-builder-ms/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-builder-ms** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mcp-builder-ms/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mcp-builder-ms/SKILL.md)

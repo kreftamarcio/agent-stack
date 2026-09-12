@@ -2,7 +2,6 @@
 name: remotion-multimedia
 description: Interacting with Mediabunny
 version: 4.0.522
-category: "Design, Frontend & Creative"
 ---
 
 Mediabunny is a multimedia library for dealing with audio and video in the browser.
@@ -19,9 +18,3 @@ See [get-video-dimensions.md](get-video-dimensions.md) for getting the width and
 ## Getting video duration
 
 See [get-video-duration.md](get-video-duration.md) for getting the duration of a video file in seconds with Mediabunny.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-multimedia** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304,
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.44
-rank: 3294
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fda-medtech-compliance-auditor/SKILL.md"
+score: 13.44
+rank: 7601
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fda-medtech-compliance-auditor/SKILL.md"
 ---
 
 # fda-medtech-compliance-auditor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fda-medtech-compliance-auditor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3294 | **Score:** 53.44/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fda-medtech-compliance-auditor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7601 | **Score:** 13.44/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Pa
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fda-medtech-compliance-auditor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fda-medtech-compliance-auditor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fda-medtech-compliance-auditor** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fda-medtech-compliance-auditor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fda-medtech-compliance-auditor/SKILL.md)

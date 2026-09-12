@@ -17,8 +17,7 @@ read_when:
   - When the user wants to create a frontend visual replica of a website they own or have explicit permission to replicate
   - When the user needs a static/HTML approximation of a website’s visual design and layout
   - When the user wants to study and reproduce a website’s frontend page structure and styling
-allowed-tools: "Bash(glmv-web-replication:*)"
-category: "Coding, DevOps & Infra"
+allowed-tools: Bash(glmv-web-replication:*)
 ---
 
 # Website Frontend Visual Replication

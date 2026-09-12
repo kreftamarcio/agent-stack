@@ -13,7 +13,6 @@ inputs:
     required: true
 references:
   - references/workflow-authoring.md
-category: "Product, Growth & Communication"
 ---
 
 # Firecrawl Workflows
@@ -83,9 +82,3 @@ Every workflow should return:
 - automation inputs for reruns
 
 For authoring new workflow skills, see [workflow-authoring.md](references/workflow-authoring.md).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-workflows** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

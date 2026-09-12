@@ -1,7 +1,6 @@
 ---
 name: shuffle-json-data
 description: 'Shuffle repetitive JSON objects safely by validating schema consistency before randomising entries.'
-category: "Evals, Testing & Quality"
 ---
 
 # Shuffle JSON Data
@@ -149,9 +148,3 @@ closely related names sensibly so that the task can still succeed.
 - ignoreProperties
 - requiredProperties
 - nesting
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **shuffle-json-data** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

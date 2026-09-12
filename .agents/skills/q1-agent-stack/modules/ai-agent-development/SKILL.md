@@ -4,16 +4,16 @@ description: "AI agent development workflow for building autonomous agents, mult
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.61
-rank: 3255
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-agent-development/SKILL.md"
+score: 13.61
+rank: 7537
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-agent-development/SKILL.md"
 ---
 
 # ai-agent-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-agent-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3255 | **Score:** 53.61/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ai-agent-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7537 | **Score:** 13.61/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ AI agent development workflow for building autonomous agents, multi-agent system
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-agent-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-agent-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-agent-development** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ai-agent-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-agent-development/SKILL.md)

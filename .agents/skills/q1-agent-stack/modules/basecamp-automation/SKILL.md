@@ -4,16 +4,16 @@ description: "Automate Basecamp project management, to-dos, messages, people, an
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2243
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/basecamp-automation/SKILL.md"
+score: 14.21
+rank: 5415
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/basecamp-automation/SKILL.md"
 ---
 
 # basecamp-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/basecamp-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2243 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/basecamp-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5415 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automate Basecamp project management, to-dos, messages, people, and to-do list o
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/basecamp-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/basecamp-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **basecamp-automation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/basecamp-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/basecamp-automation/SKILL.md)

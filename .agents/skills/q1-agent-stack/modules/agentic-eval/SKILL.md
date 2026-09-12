@@ -8,7 +8,6 @@ description: |
   - Designing rubric-based or LLM-as-judge evaluation systems
   - Adding iterative improvement to agent outputs (code, reports, analysis)
   - Measuring and improving agent response quality
-category: "Evals, Testing & Quality"
 ---
 
 # Agentic Evaluation Patterns

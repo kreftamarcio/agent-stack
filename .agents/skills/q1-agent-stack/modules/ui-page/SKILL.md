@@ -4,17 +4,17 @@ description: "Scaffold a new mobile page/screen using the StyleSeed layout patte
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.2
-rank: 3335
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-page/SKILL.md"
+score: 13.2
+rank: 7689
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-page/SKILL.md"
 license: "MIT"
 ---
 
 # ui-page
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-page/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3335 | **Score:** 53.2/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-page/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7689 | **Score:** 13.2/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Scaffold a new mobile page/screen using the StyleSeed layout patterns
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-page/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-page/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-page** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-page/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-page/SKILL.md)

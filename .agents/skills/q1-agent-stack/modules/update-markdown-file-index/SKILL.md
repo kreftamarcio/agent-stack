@@ -1,7 +1,6 @@
 ---
 name: update-markdown-file-index
 description: 'Update a markdown file section with an index/table of files from a specified folder.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Update Markdown File Index
@@ -77,9 +76,3 @@ Look for existing sections with these patterns:
 - Sort files alphabetically by default
 - Handle special characters in filenames
 - Validate all generated markdown syntax
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **update-markdown-file-index** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

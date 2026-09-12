@@ -14,7 +14,6 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "📄"
     homepage: https://github.com/zai-org/GLM-OCR/tree/main/skills/sdk
-category: "Coding, DevOps & Infra"
 ---
 
 # OpenClaw Skill: glmocr
@@ -347,9 +346,3 @@ output_dir/
 - **`ZHIPU_API_KEY` not set**: SDK defaults to MaaS mode. Without a key, `parse()` will fail with a clear error message and quick-fix instructions. Set via `export ZHIPU_API_KEY=sk-xxx`, add to a `.env` file, or pass `--api-key sk-xxx` to the CLI.
 - **Large PDFs**: Default timeout is 600s. For very long documents increase with `timeout=1200`.
 - **`result.json_result` is a string**: Happens when the model returns malformed JSON. The SDK preserves the raw string — parse or log it manually.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **glmocr-sdk** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Z.ai (GLM)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

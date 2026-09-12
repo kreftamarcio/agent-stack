@@ -5,7 +5,6 @@ metadata:
   author: arize
   version: "1.0"
 compatibility: Requires the ax CLI and a configured Arize profile.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Arize AI Integration Skill
@@ -279,9 +278,3 @@ Omit `--force` to get a confirmation prompt instead of deleting immediately.
 ## Save Credentials for Future Use
 
 See references/ax-profiles.md § Save Credentials for Future Use.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **arize-ai-provider-integration** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

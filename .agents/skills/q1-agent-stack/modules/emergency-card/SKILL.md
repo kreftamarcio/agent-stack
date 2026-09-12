@@ -4,16 +4,16 @@ description: "\u751f\u6210\u7d27\u6025\u60c5\u51b5\u4e0b\u5feb\u901f\u8bbf\u95ee
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2457
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/emergency-card/SKILL.md"
+score: 14.21
+rank: 5856
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/emergency-card/SKILL.md"
 ---
 
 # emergency-card
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/emergency-card/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2457 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/emergency-card/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5856 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/emergen
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/emergency-card/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/emergency-card/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **emergency-card** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/emergency-card/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/emergency-card/SKILL.md)

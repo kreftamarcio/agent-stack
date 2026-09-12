@@ -5,7 +5,6 @@ metadata:
   author: arize
   version: "1.0"
 compatibility: Requires the ax CLI and a configured Arize profile.
-category: "Data, ML & Research"
 ---
 
 # Arize Dataset Skill
@@ -375,9 +374,3 @@ Examples are free-form JSON objects. There is no fixed schema -- columns are wha
 ## Save Credentials for Future Use
 
 See references/ax-profiles.md § Save Credentials for Future Use.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **arize-dataset** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

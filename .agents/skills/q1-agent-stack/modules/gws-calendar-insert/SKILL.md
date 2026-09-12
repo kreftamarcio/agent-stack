@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws calendar +insert --help"
-category: "Security & Compliance"
 ---
 
 # calendar +insert
@@ -57,9 +56,3 @@ gws calendar +insert --summary 'Meet' --start ... --end ... --meet
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-calendar](../gws-calendar/SKILL.md) — All manage calendars and events commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-calendar-insert** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

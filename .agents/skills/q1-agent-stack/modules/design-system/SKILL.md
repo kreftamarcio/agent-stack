@@ -6,7 +6,6 @@ license: MIT
 metadata:
   author: claudekit
   version: "1.0.0"
-category: "Design, Frontend & Creative"
 ---
 
 # Design System

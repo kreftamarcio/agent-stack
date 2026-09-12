@@ -2,7 +2,6 @@
 name: resx-source-generator-migration
 description: 'Migrates a project that uses checked-in .designer.cs files behind .resx to using a source-generator instead'
 disable-model-invocation: true
-category: "Coding, DevOps & Infra"
 ---
 
 Your goal is to migrate the project to use a source-generator for .resx files instead of checked-in .designer.cs files.
@@ -144,9 +143,3 @@ After the build succeeds, validate each resource family according to how it is c
 2. For culture-specific satellite resources, switch to a representative culture and verify the neutral accessor returns the expected localized string. Do not expect a separate generated accessor for each satellite file.
 3. For framework, designer, non-string, or other resources marked `GenerateSource=false`, exercise their actual consumer, such as instantiating the WinForms form/control or loading an image/object through the retained resource API.
 4. Confirm every .resx file is still embedded in the expected main or satellite assembly.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **resx-source-generator-migration** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

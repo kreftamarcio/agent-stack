@@ -4,9 +4,9 @@ description: "Configure approved delegation lanes across installed implementer C
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1580
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/delegate-setup/SKILL.md"
+score: 17.21
+rank: 4102
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/delegate-setup/SKILL.md"
 license: "MIT"
 compatibility: "Requires Node 18+. No implementer CLIs are required \u2014 the skill discovers what is available."
 ---
@@ -14,8 +14,8 @@ compatibility: "Requires Node 18+. No implementer CLIs are required \u2014 the s
 # delegate-setup
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/delegate-setup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1580 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/delegate-setup/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4102 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Configure approved delegation lanes across installed implementer CLIs, including
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/delegate-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/delegate-setup/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **delegate-setup** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/delegate-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/delegate-setup/SKILL.md)

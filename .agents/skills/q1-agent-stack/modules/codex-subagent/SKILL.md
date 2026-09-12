@@ -32,9 +32,3 @@ Launch Codex CLI as an isolated subagent for bounded coding, review, or verifica
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/codex-subagent/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codex-subagent/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **codex-subagent** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

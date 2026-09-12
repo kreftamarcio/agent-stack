@@ -4,16 +4,16 @@ description: "Identify and exploit authentication and session management vulnera
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2266
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/broken-authentication/SKILL.md"
+score: 14.21
+rank: 5457
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/broken-authentication/SKILL.md"
 ---
 
 # broken-authentication
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/broken-authentication/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2266 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/broken-authentication/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5457 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Identify and exploit authentication and session management vulnerabilities in we
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/broken-authentication/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/broken-authentication/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **broken-authentication** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/broken-authentication/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/broken-authentication/SKILL.md)

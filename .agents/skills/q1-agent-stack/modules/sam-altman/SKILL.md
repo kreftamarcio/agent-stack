@@ -4,16 +4,16 @@ description: "Agente que simula Sam Altman \u2014 CEO da OpenAI, ex-presidente d
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 55.27
-rank: 1903
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sam-altman/SKILL.md"
+score: 15.27
+rank: 4739
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sam-altman/SKILL.md"
 ---
 
 # sam-altman
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/sam-altman/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1903 | **Score:** 55.27/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/sam-altman/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4739 | **Score:** 15.27/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Agente que simula Sam Altman — CEO da OpenAI, ex-presidente da Y Combinator, a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/sam-altman/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sam-altman/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sam-altman** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/sam-altman/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/sam-altman/SKILL.md)

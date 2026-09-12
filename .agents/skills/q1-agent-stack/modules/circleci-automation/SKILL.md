@@ -4,16 +4,16 @@ description: "Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2299
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/circleci-automation/SKILL.md"
+score: 14.21
+rank: 5532
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/circleci-automation/SKILL.md"
 ---
 
 # circleci-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/circleci-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2299 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/circleci-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5532 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor work
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/circleci-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/circleci-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **circleci-automation** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/circleci-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/circleci-automation/SKILL.md)

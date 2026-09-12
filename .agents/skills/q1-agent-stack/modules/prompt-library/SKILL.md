@@ -4,16 +4,16 @@ description: "A comprehensive collection of battle-tested prompts inspired by [a
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2818
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/prompt-library/SKILL.md"
+score: 14.21
+rank: 6651
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/prompt-library/SKILL.md"
 ---
 
 # prompt-library
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/prompt-library/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2818 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/prompt-library/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6651 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/prompt-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/prompt-library/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **prompt-library** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/prompt-library/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/prompt-library/SKILL.md)

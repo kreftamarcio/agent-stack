@@ -4,16 +4,16 @@ description: "Expert guidance for building modern Android UIs with Jetpack Compo
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.12
-rank: 3116
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/android-jetpack-compose-expert/SKILL.md"
+score: 14.12
+rank: 7276
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert/SKILL.md"
 ---
 
 # android-jetpack-compose-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/android-jetpack-compose-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3116 | **Score:** 54.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7276 | **Score:** 14.12/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert guidance for building modern Android UIs with Jetpack Compose, covering s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/android-jetpack-compose-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/android-jetpack-compose-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **android-jetpack-compose-expert** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert/SKILL.md)

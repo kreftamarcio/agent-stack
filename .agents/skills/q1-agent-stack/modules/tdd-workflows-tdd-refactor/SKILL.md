@@ -4,16 +4,16 @@ description: "Use when working with tdd workflows tdd refactor"
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2990
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows-tdd-refactor/SKILL.md"
+score: 14.21
+rank: 7023
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-refactor/SKILL.md"
 ---
 
 # tdd-workflows-tdd-refactor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tdd-workflows-tdd-refactor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2990 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-refactor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7023 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when working with tdd workflows tdd refactor
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tdd-workflows-tdd-refactor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-workflows-tdd-refactor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tdd-workflows-tdd-refactor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-refactor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-refactor/SKILL.md)

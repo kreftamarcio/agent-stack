@@ -4,16 +4,16 @@ description: "Execute comprehensive client-side injection vulnerability assessme
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.0
-rank: 1739
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xss-html-injection/SKILL.md"
+score: 17.0
+rank: 4443
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xss-html-injection/SKILL.md"
 ---
 
 # xss-html-injection
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/xss-html-injection/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1739 | **Score:** 57.0/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/xss-html-injection/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4443 | **Score:** 17.0/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Execute comprehensive client-side injection vulnerability assessments on web app
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/xss-html-injection/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xss-html-injection/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **xss-html-injection** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/xss-html-injection/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/xss-html-injection/SKILL.md)

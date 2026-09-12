@@ -4,17 +4,17 @@ description: "Create release notes and product updates that developers actually 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.05
-rank: 1954
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/changelog-updates/SKILL.md"
+score: 15.05
+rank: 4839
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/changelog-updates/SKILL.md"
 license: "MIT"
 ---
 
 # changelog-updates
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/changelog-updates/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1954 | **Score:** 55.05/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/changelog-updates/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4839 | **Score:** 15.05/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Create release notes and product updates that developers actually read and care 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/changelog-updates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/changelog-updates/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **changelog-updates** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/changelog-updates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/changelog-updates/SKILL.md)

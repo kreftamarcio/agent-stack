@@ -4,16 +4,16 @@ description: "Three.js geometry creation - built-in shapes, BufferGeometry, cust
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.88
-rank: 2005
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-geometry/SKILL.md"
+score: 14.88
+rank: 4942
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-geometry/SKILL.md"
 ---
 
 # threejs-geometry
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threejs-geometry/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2005 | **Score:** 54.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threejs-geometry/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4942 | **Score:** 14.88/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, i
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threejs-geometry/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-geometry/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threejs-geometry** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threejs-geometry/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-geometry/SKILL.md)

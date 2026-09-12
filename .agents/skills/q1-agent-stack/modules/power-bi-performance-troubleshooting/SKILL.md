@@ -1,7 +1,6 @@
 ---
 name: power-bi-performance-troubleshooting
 description: 'Systematic Power BI performance troubleshooting prompt for identifying, diagnosing, and resolving performance issues in Power BI models, reports, and queries.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Power BI Performance Troubleshooting Guide
@@ -381,9 +380,3 @@ Provide details about your specific Power BI performance issue, including:
 - Business requirements and constraints
 
 I'll guide you through systematic diagnosis and provide specific, actionable solutions tailored to your situation.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-bi-performance-troubleshooting** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: hyperframes-creative
 description: Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-animation`.
-category: "Design, Frontend & Creative"
 ---
 
 # HyperFrames Creative
@@ -70,9 +69,3 @@ Animation analysis (`animation-map.mjs`) lives in `hyperframes-animation/scripts
 - Do not require a design system for a minimal technical composition.
 - Do not add extra scenes, narration, music, captions, or transitions unless the request calls for them or you first propose the expansion.
 - Keep recipe references task-specific; do not read every reference for simple edits.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hyperframes-creative** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo HeyGen.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -4,16 +4,16 @@ description: "You are a debugging expert specializing in setting up comprehensiv
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.43
-rank: 3513
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/distributed-debugging-debug-trace/SKILL.md"
+score: 12.43
+rank: 8063
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace/SKILL.md"
 ---
 
 # distributed-debugging-debug-trace
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/distributed-debugging-debug-trace/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3513 | **Score:** 52.43/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8063 | **Score:** 12.43/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are a debugging expert specializing in setting up comprehensive debugging en
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/distributed-debugging-debug-trace/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/distributed-debugging-debug-trace/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **distributed-debugging-debug-trace** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace/SKILL.md)

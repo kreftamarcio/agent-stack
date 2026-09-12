@@ -4,9 +4,9 @@ description: "Delegate coding tasks to the Cline CLI (`cline`) only when the use
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1565
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cline-delegate/SKILL.md"
+score: 17.21
+rank: 4071
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cline-delegate/SKILL.md"
 license: "MIT"
 compatibility: "Requires the `cline` CLI installed and authenticated with `cline auth`, Node 18+, and git. The orchestrator must be able to run shell commands and read files."
 ---
@@ -14,8 +14,8 @@ compatibility: "Requires the `cline` CLI installed and authenticated with `cline
 # cline-delegate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cline-delegate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1565 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cline-delegate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4071 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly r
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cline-delegate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cline-delegate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cline-delegate** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cline-delegate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cline-delegate/SKILL.md)

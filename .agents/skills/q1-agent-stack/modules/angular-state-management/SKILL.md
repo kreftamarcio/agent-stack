@@ -4,16 +4,16 @@ description: "Master modern Angular state management with Signals, NgRx, and RxJ
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 55.07
-rank: 1949
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/angular-state-management/SKILL.md"
+score: 15.07
+rank: 4825
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/angular-state-management/SKILL.md"
 ---
 
 # angular-state-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/angular-state-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1949 | **Score:** 55.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/angular-state-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4825 | **Score:** 15.07/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Master modern Angular state management with Signals, NgRx, and RxJS. Use when se
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/angular-state-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/angular-state-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **angular-state-management** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/angular-state-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/angular-state-management/SKILL.md)

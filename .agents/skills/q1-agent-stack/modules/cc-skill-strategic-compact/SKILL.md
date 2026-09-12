@@ -4,16 +4,16 @@ description: "Prepare a verified checkpoint before condensing an agent conversat
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2297
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-strategic-compact/SKILL.md"
+score: 14.21
+rank: 5526
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact/SKILL.md"
 ---
 
 # cc-skill-strategic-compact
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cc-skill-strategic-compact/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2297 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5526 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Prepare a verified checkpoint before condensing an agent conversation at a phase
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cc-skill-strategic-compact/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cc-skill-strategic-compact/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cc-skill-strategic-compact** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact/SKILL.md)

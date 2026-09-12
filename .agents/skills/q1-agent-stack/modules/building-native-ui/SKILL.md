@@ -4,17 +4,17 @@ description: "Complete guide for building beautiful apps with Expo Router. Cover
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1557
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/building-native-ui/SKILL.md"
+score: 17.21
+rank: 4052
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/building-native-ui/SKILL.md"
 license: "MIT"
 ---
 
 # building-native-ui
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/building-native-ui/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1557 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/building-native-ui/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4052 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Complete guide for building beautiful apps with Expo Router. Covers fundamentals
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/building-native-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/building-native-ui/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **building-native-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/building-native-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/building-native-ui/SKILL.md)

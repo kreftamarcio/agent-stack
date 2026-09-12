@@ -1,7 +1,6 @@
 ---
 name: weixin-channel-setup
 description: 帮助用户快速配置和使用微信通道功能。当用户想要"配置微信"、"连接微信"、"设置微信机器人"、"weixin setup"、"wechat channel"时使用此技能。
-category: "Coding, DevOps & Infra"
 ---
 
 # 微信通道配置助手
@@ -206,9 +205,3 @@ qwen channel configure-weixin
 - 阅读完整文档：查看 `docs/users/features/channels/overview.md`
 - 了解 Telegram 通道：查看 `docs/users/features/channels/telegram.md`
 - 探索更多功能：运行 `qwen --help`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **weixin-channel-setup** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Alibaba (Qwen)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

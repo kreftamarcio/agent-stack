@@ -2,7 +2,6 @@
 name: docs-sync-audit
 description: Run a read-only documentation drift audit for a feature, PR, branch, release, API, configuration change, workflow, CLI, package, or repository area. Use when the user asks whether docs are stale, missing, inconsistent with code, or need updates after code changes. Checks README files, setup guides, API docs, env docs, changelogs, examples, comments, generated docs, and user-facing instructions. This is not a general code review; it compares what the docs claim against what the code does.
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Docs Sync Audit
@@ -162,9 +161,3 @@ request communication, at https://github.com/specialone0007/review-skills.
 - Use available shell, search, git, browser, GitHub, docs, or MCP tools as appropriate.
 - If web docs, private docs, rendered docs, or external API docs are unavailable, continue with local source inspection and state the limitation.
 - If the host supports inline review comments, emit them only for confirmed actionable docs drift and keep ranges tight.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-sync-audit** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

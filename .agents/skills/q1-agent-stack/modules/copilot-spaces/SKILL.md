@@ -1,7 +1,6 @@
 ---
 name: copilot-spaces
 description: 'Use Copilot Spaces to provide project-specific context to conversations. Use this skill when users mention a "Copilot space", want to load context from a shared knowledge base, discover available spaces, or ask questions grounded in curated project documentation, code, and instructions.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Copilot Spaces

@@ -13,7 +13,6 @@ metadata:
     primaryEnv: ZHIPU_API_KEY
     emoji: "🧾"
     homepage: https://github.com/zai-org/GLM-V/tree/main/skills/glmv-resume-screen
-category: "Documents & Office"
 ---
 
 # GLM-V Resume Screening Skill

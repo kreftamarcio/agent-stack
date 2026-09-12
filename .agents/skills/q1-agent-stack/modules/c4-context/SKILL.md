@@ -4,16 +4,16 @@ description: "Expert C4 Context-level documentation specialist. Creates high-lev
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2286
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/c4-context/SKILL.md"
+score: 14.21
+rank: 5501
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/c4-context/SKILL.md"
 ---
 
 # c4-context
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/c4-context/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2286 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/c4-context/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5501 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert C4 Context-level documentation specialist. Creates high-level system cont
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/c4-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/c4-context/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **c4-context** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/c4-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/c4-context/SKILL.md)

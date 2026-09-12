@@ -4,16 +4,16 @@ description: "Upstash QStash expert for serverless message queues, scheduled job
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.0
-rank: 1967
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/upstash-qstash/SKILL.md"
+score: 15.0
+rank: 4863
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/upstash-qstash/SKILL.md"
 ---
 
 # upstash-qstash
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/upstash-qstash/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1967 | **Score:** 55.0/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/upstash-qstash/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4863 | **Score:** 15.0/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Upstash QStash expert for serverless message queues, scheduled jobs, and reliabl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/upstash-qstash/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/upstash-qstash/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **upstash-qstash** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/upstash-qstash/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/upstash-qstash/SKILL.md)

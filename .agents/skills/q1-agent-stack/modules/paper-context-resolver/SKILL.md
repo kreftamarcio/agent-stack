@@ -1,7 +1,6 @@
 ---
 name: paper-context-resolver
 description: Rigor Paper Context helper for README-first deep learning repo reproduction. Use only when the README and repository files leave a narrow reproduction-critical gap and the task is to resolve a specific paper detail such as dataset split, preprocessing, evaluation protocol, checkpoint mapping, or runtime assumption from primary paper sources while recording conflicts. Do not use for general paper summary, repo scanning, environment setup, command execution, title-only paper lookup, or replacing README guidance by default.
-category: "Data, ML & Research"
 ---
 
 # paper-context-resolver
@@ -48,9 +47,3 @@ Use this as the Rigor Paper Context helper. The installed slug remains
 ## Notes
 
 Use `references/paper-assisted-reproduction.md`.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **paper-context-resolver** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (lllllllama).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Web and App implementation guide for Controlled Maximalism. Trigge
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2674
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/maximalism/SKILL.md"
+score: 14.21
+rank: 6339
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/maximalism/SKILL.md"
 ---
 
 # maximalism
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/maximalism/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2674 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/maximalism/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6339 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Web and App implementation guide for Controlled Maximalism. Trigger when user wa
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/maximalism/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/maximalism/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **maximalism** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/maximalism/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/maximalism/SKILL.md)

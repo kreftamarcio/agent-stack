@@ -1,7 +1,6 @@
 ---
 name: convex-quickstart
 description: "Get a barebones Convex + web template running from a one-sentence idea."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/quickstart.json — do not edit by hand. -->
@@ -28,9 +27,3 @@ Stand up a barebones Next.js + Convex template from the idea, locally, with an a
 - HTTP routes — `httpRouter` has no Express-style `:param` segments (`path: "/users/:id"` only matches that literal string and is dead code); use `pathPrefix` and parse the trailing segment yourself. Every `http.route({...})` `handler:` must be wrapped in `httpAction(...)` from `./_generated/server` — a bare `async (ctx, request) => {...}` type-checks but isn't a valid HTTP action.
 - `ctx.runQuery`/`ctx.runMutation`/`ctx.runAction` need a codegen'd function reference (`api.foo.bar`/`internal.foo.bar`), never a raw imported module member (`import * as queries from "./queries"; ctx.runQuery(queries.getX, ...)` compiles but fails at runtime).
 - SELF-VERIFY RULE — before declaring backend work done, verify it compiles and pushes: run `npx tsc --noEmit` and push it to a deployment. Prefer the project's existing one; otherwise `npx convex dev --once` when `npx convex whoami` succeeds, and `CONVEX_AGENT_MODE=anonymous npx convex dev --once` ONLY when it does not. Forcing anonymous on a signed-in user rebinds `.env.local` and costs them the persistent, publishable cloud deployment they expect. Fix every error it reports before finishing — one verify round catches the wrong-relative-import / duplicate-symbol / unbalanced-paren class that otherwise breaks the deploy.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-quickstart** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

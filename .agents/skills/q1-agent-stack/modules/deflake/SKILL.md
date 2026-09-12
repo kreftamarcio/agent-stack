@@ -1,7 +1,6 @@
 ---
 name: deflake
 description: Stabilize a flaky test with a minimal, assertion-preserving fix — never by weakening or deleting the check.
-category: "Evals, Testing & Quality"
 ---
 
 # Deflake a flaky test
@@ -62,9 +61,3 @@ Then follow `.qwen/skills/prepare-pr/SKILL.md` for the PR body and write the
 bilingual `<workdir>/e2e-report.md` (per the Shared Rules) stating: the flaky
 mechanism, which of the four fixes you applied and why, and the repeated-run
 evidence that it is now deterministic.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **deflake** (quality).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

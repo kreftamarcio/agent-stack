@@ -4,17 +4,17 @@ description: "Generate ready-to-use CI/CD pipeline configurations that install a
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2729
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/newman-cicd-integration/SKILL.md"
+score: 14.21
+rank: 6449
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/newman-cicd-integration/SKILL.md"
 license: "MIT"
 ---
 
 # newman-cicd-integration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/newman-cicd-integration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2729 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/newman-cicd-integration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6449 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Generate ready-to-use CI/CD pipeline configurations that install and run Newman 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/newman-cicd-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/newman-cicd-integration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **newman-cicd-integration** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/newman-cicd-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/newman-cicd-integration/SKILL.md)

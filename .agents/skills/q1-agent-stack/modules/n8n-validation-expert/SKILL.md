@@ -4,16 +4,16 @@ description: "Expert guide for interpreting and fixing n8n validation errors."
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.91
-rank: 1993
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-validation-expert/SKILL.md"
+score: 14.91
+rank: 4915
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-validation-expert/SKILL.md"
 ---
 
 # n8n-validation-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/n8n-validation-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1993 | **Score:** 54.91/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/n8n-validation-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4915 | **Score:** 14.91/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Expert guide for interpreting and fixing n8n validation errors.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/n8n-validation-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-validation-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **n8n-validation-expert** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/n8n-validation-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-validation-expert/SKILL.md)

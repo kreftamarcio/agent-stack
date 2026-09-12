@@ -4,16 +4,16 @@ description: "Comprehensive guide for mastering modern JavaScript (ES6+) feature
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.08
-rank: 3580
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/modern-javascript-patterns/SKILL.md"
+score: 12.08
+rank: 8210
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/modern-javascript-patterns/SKILL.md"
 ---
 
 # modern-javascript-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/modern-javascript-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3580 | **Score:** 52.08/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/modern-javascript-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8210 | **Score:** 12.08/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Comprehensive guide for mastering modern JavaScript (ES6+) features, functional 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/modern-javascript-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/modern-javascript-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **modern-javascript-patterns** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/modern-javascript-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/modern-javascript-patterns/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: update-llms
 description: 'Update the llms.txt file in the root folder to reflect changes in documentation or specifications following the llms.txt specification at https://llmstxt.org/'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Update LLMs.txt File
@@ -215,9 +214,3 @@ The updated `llms.txt` file should:
 6. Maintain logical organization for easy LLM consumption
 7. Use clear, unambiguous language throughout
 8. Continue to serve both human and machine readers effectively
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **update-llms** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

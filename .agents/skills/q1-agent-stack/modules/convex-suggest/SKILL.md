@@ -1,7 +1,6 @@
 ---
 name: convex-suggest
 description: "Suggest the matching Convex component when the user hand-rolls a pattern it already solves (crons, sharded-counter, rate-limiter, storage, search, presence, workflow, RAG, prosemirror-sync). Passive — suggest after the task, never interrupt. Never install without consent."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/suggest.json — do not edit by hand. -->
@@ -26,9 +25,3 @@ When you see code or intent that duplicates what a Convex component already does
 - Never install without explicit consent — suggest, explain, wait for a yes.
 - Do not suggest a component the user has already installed.
 - Do not fire on generic coding questions unrelated to Convex (sorting arrays, writing CSS, etc.).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-suggest** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

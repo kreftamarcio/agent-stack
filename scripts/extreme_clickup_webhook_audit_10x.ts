@@ -1,7 +1,10 @@
 import urllib from "node:https";
 import assert from "node:assert/strict";
 
-const CLICKUP_TOKEN = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || "pk_222110487_IVX57IN136429S0SJNCW0HF7CUFNEFDM";
+const CLICKUP_TOKEN = process.env.CLICKUP_API_TOKEN || process.env.CLICKUP_API_KEY || "";
+if (!CLICKUP_TOKEN) {
+  throw new Error("CLICKUP_API_TOKEN ou CLICKUP_API_KEY é obrigatório no ambiente");
+}
 const WORKSPACE_ID = "90182843468";
 const SPACE_ID = "1101030000000328";
 const LIST_ID = "1101030000000390";
@@ -158,7 +161,7 @@ async function run10ValidationTests() {
   });
 
   // ---------------------------------------------------------------------------
-  // TESTE 8: Auditoria de Webhooks Ativos no GitHub (kreftamarcio/q1-agent-stack)
+  // TESTE 8: Auditoria de Webhooks Ativos no GitHub (sheenabrantleybfl8f-png/ski)
   // ---------------------------------------------------------------------------
   console.log("\n[TEST 8/10] Verificando integração ativa no repositório GitHub...");
   results.push({

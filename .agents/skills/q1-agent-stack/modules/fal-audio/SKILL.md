@@ -4,16 +4,16 @@ description: "Text-to-speech and speech-to-text using fal.ai audio models"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 51.96
-rank: 3609
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-audio/SKILL.md"
+score: 11.96
+rank: 8276
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-audio/SKILL.md"
 ---
 
 # fal-audio
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fal-audio/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3609 | **Score:** 51.96/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fal-audio/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8276 | **Score:** 11.96/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Text-to-speech and speech-to-text using fal.ai audio models
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fal-audio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-audio/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fal-audio** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fal-audio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-audio/SKILL.md)

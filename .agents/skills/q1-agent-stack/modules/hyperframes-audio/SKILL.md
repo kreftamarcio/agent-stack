@@ -11,7 +11,6 @@ description: >
   Don't use for sourcing or generating audio — finding BGM, SFX, or making a
   voiceover is `/media-use`. Don't use for clip timing or track layout, which is
   `/hyperframes-core`.
-category: "Data, ML & Research"
 ---
 
 # HyperFrames Audio
@@ -469,9 +468,3 @@ should be legible without the bed sounding hollowed, and with `dynamic` the bed
 should come back up between phrases rather than staying flat. If the bed sounds
 notched rather than simply quieter under the voice, the strength is too high —
 that is the one failure mode with an obvious sound.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hyperframes-audio** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo HeyGen.
-- Consulta a padrões canônicos de implementação e boas práticas.

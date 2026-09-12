@@ -4,17 +4,17 @@ description: "Migrates and converts test automation scripts between Selenium, Pl
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3002
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/test-framework-migration-skill/SKILL.md"
+score: 14.21
+rank: 7052
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/test-framework-migration-skill/SKILL.md"
 license: "MIT"
 ---
 
 # test-framework-migration-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/test-framework-migration-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3002 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/test-framework-migration-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7052 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Migrates and converts test automation scripts between Selenium, Playwright, Pupp
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/test-framework-migration-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/test-framework-migration-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **test-framework-migration-skill** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/test-framework-migration-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/test-framework-migration-skill/SKILL.md)

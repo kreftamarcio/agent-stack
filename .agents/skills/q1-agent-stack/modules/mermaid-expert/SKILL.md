@@ -4,16 +4,16 @@ description: "Create Mermaid diagrams for flowcharts, sequences, ERDs, and archi
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.39
-rank: 3520
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mermaid-expert/SKILL.md"
+score: 12.39
+rank: 8077
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mermaid-expert/SKILL.md"
 ---
 
 # mermaid-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mermaid-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3520 | **Score:** 52.39/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mermaid-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8077 | **Score:** 12.39/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Mast
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mermaid-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mermaid-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mermaid-expert** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mermaid-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mermaid-expert/SKILL.md)

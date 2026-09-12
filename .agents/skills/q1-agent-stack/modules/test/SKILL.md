@@ -1,45 +1,60 @@
 ---
-name: "test"
-description: "Run tests related to recent changes with appropriate tools and environment variables. Use when asked to "run tests", "test my changes", or "test this"."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: test
+description: Write tests for code using test-driven development principles
+
 ---
 
 # test
 
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
+## Name
 
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
+han-core:test - Write tests for code using test-driven development principles
 
-## Descrição e Fluxo Operacional
-Run tests related to my recent changes. Look at `git diff` and `git diff --cached` to determine which files were modified.
+## Synopsis
 
-## Go tests
+```
+/test [arguments]
+```
 
-For each modified Go package, run the tests with appropriate env vars:
-- If the package is under `server/datastore/mysql`: use `MYSQL_TEST=1`
-- If the package is under `server/service`: use `MYSQL_TEST=1 REDIS_TEST=1`
-- Otherwise: run without special env vars
+## Description
 
-## Frontend tests
+Write tests for code using test-driven development principles
 
-If any files under `frontend/` were modified, run the relevant frontend tests:
-- Find test files matching the changed components (e.g., `ComponentName.tests.tsx`)
-- Run with: `yarn test --testPathPattern "path/to/changed/component"`
-- If many files changed, run the full suite: `yarn test`
+## Implementation
 
-## Choosing what to run
+Write tests for the specified code or feature using test-driven development (TDD) methodology.
 
-- If only Go files changed, run Go tests only
-- If only frontend files changed, run frontend tests only
-- If both changed, run both
-- If an argument is provided, use it as a filter: $ARGUMENTS (passed as `-run` for Go or `--testPathPattern` for frontend)
+## Process
 
-Show a summary of results: which packages/suites passed, which failed, and any failure details.
+Follow TDD methodology:
+
+1. **Understand the requirement**: Clarify what needs to be tested
+2. **Write failing test first**: Create a test that fails because the feature doesn't exist yet
+3. **Run the test**: Verify it fails for the right reason
+4. **Implement minimal code**: Write just enough code to make the test pass
+5. **Run test again**: Verify it now passes
+6. **Refactor**: Improve code quality while keeping tests green
+7. **Repeat**: Continue for each requirement
+
+## Key Principles
+
+- **Red → Green → Refactor**: The core TDD cycle
+- **Test behavior, not implementation**: Focus on what the code does, not how
+- **One test per requirement**: Keep tests focused and clear
+- **Verify test fails first**: Ensures the test is actually testing something
+
+## Examples
+
+When the user says:
+
+- "Write tests for the authentication module"
+- "Add tests for the calculateTotal function"
+- "I need test coverage for the user registration flow"
+- "Test the edge cases for date parsing"
+
+## Notes
+
+- Use TaskCreate to track progress through TDD cycles
+- Run full test suite before considering work complete
+- Tests should be clear enough to serve as documentation
+- Follow existing test patterns in the codebase

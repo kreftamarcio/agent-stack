@@ -4,16 +4,16 @@ description: "Self-hosted semantic memory for AI agents via MCP. Save worklogs, 
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2680
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mesh-memory/SKILL.md"
+score: 14.21
+rank: 6349
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mesh-memory/SKILL.md"
 ---
 
 # mesh-memory
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mesh-memory/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2680 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mesh-memory/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6349 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mesh-memory/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mesh-memory/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mesh-memory** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mesh-memory/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mesh-memory/SKILL.md)

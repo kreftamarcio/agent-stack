@@ -4,16 +4,16 @@ description: "AI and machine learning workflow covering LLM application developm
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2075
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-ml/SKILL.md"
+score: 14.21
+rank: 5065
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-ml/SKILL.md"
 ---
 
 # ai-ml
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ai-ml/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2075 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ai-ml/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5065 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ AI and machine learning workflow covering LLM application development, RAG imple
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ai-ml/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ai-ml/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-ml** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ai-ml/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ai-ml/SKILL.md)

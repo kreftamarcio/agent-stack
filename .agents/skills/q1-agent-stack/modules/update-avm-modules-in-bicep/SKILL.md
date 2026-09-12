@@ -1,7 +1,6 @@
 ---
 name: update-avm-modules-in-bicep
 description: 'Update Azure Verified Modules (AVM) to latest versions in Bicep files.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Update Azure Verified Modules in Bicep Files
@@ -59,9 +58,3 @@ Describe updates made, any manual reviews needed or issues encountered.
 - Use MCR tags API only for version discovery
 - Parse JSON tags array and sort by semantic versioning
 - Maintain Bicep file validity and linting compliance
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **update-avm-modules-in-bicep** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -32,9 +32,3 @@ Dynamic multi-agent workflows — plan first, then orchestrate parallel agents w
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/odw/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odw/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odw** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

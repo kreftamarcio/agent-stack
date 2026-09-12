@@ -4,16 +4,16 @@ description: "Write efficient C code with proper memory management, pointer"
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.48
-rank: 3496
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/c-pro/SKILL.md"
+score: 12.48
+rank: 8026
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/c-pro/SKILL.md"
 ---
 
 # c-pro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/c-pro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3496 | **Score:** 52.48/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/c-pro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8026 | **Score:** 12.48/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Write efficient C code with proper memory management, pointer
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/c-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/c-pro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **c-pro** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/c-pro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/c-pro/SKILL.md)

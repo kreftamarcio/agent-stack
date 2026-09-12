@@ -20,9 +20,8 @@ description: >
   "keep the same character across shots", "video from reference
   images", or any explicit ask to generate video from references
   with this model.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Wan 3.0 Prime Reference to Video

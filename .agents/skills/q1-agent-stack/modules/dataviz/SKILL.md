@@ -4,7 +4,6 @@ description: Design guidance for charts, graphs, dashboards, maps, and data visu
 when_to_use: When creating or revising charts, graphs, dashboards, maps, plots, inline SVG, D3, Plotly, Recharts, matplotlib, or any Artifact page that visualizes data.
 allowedTools:
   - read_file
-category: "Design, Frontend & Creative"
 ---
 
 # Dataviz
@@ -49,9 +48,3 @@ encoding.
 - Do not rely on color alone for critical distinctions.
 - Keep dashboards scan-friendly: align cards, use consistent number formats,
   and reserve saturated color for important state changes.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dataviz** (mlops).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

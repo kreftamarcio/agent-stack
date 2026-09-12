@@ -4,16 +4,16 @@ description: "Trigger.dev expert for background jobs, AI workflows, and reliable
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 55.02
-rank: 1963
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/trigger-dev/SKILL.md"
+score: 15.02
+rank: 4857
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/trigger-dev/SKILL.md"
 ---
 
 # trigger-dev
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/trigger-dev/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1963 | **Score:** 55.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/trigger-dev/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4857 | **Score:** 15.02/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Trigger.dev expert for background jobs, AI workflows, and reliable async executi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/trigger-dev/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/trigger-dev/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **trigger-dev** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/trigger-dev/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/trigger-dev/SKILL.md)

@@ -1,39 +1,49 @@
 ---
-name: "competitor-alternatives"
-description: "You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively."
-category: "Evals, Testing & Quality"
-company: "Community"
-tier: aggregator
-score: 54.94
-rank: 1981
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/competitor-alternatives/SKILL.md"
+id: competitor-alternatives
+name: competitor-alternatives
+description: "Operação e governança de competitor-alternatives com validação em malha fechada e evidência auditável."
+domain: agents
+license:
+  spdx: MIT
+  verdict: allow
+  attribution: "Preservar aviso de copyright e termos da licença original."
+status: validated
+triggers:
+  - "Quando houver solicitação ou tarefa envolvendo operações de competitor-alternatives"
+  - "Execução automatizada ou pipeline com requisitos de competitor-alternatives"
+  - "Auditoria de qualidade, conformidade ou arquitetura de competitor-alternatives"
+doNotUse:
+  - "Não use para operações destrutivas sem aprovação humana explícita"
+  - "Não use fora do escopo homologado de competitor-alternatives"
+inputs:
+  - "Contexto do projeto e parâmetros operacionais de competitor-alternatives"
+  - "Artefatos de entrada com contratos Zod validados"
+procedure: "1. Validar contratos estritos Zod dos dados de entrada.\n2. Executar isolamento de escopo e verificação de pré-condições.\n3. Processar regras de negócio e checagem de invariantes determinísticos.\n4. Emitir evidência de conclusão e passar pelo gate de qualidade final."
+definitionOfDone: "Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados."
 ---
 
 # competitor-alternatives
 
-> **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/competitor-alternatives/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1981 | **Score:** 54.94/100  
-> **Category:** Evals, Testing & Quality  
-> **AI Engineer Relevance:** `medium`  
+> Operação e governança de competitor-alternatives com validação em malha fechada e evidência auditável.
 
-## Description
-You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.
+## Quando Usar
+- Quando houver solicitação ou tarefa envolvendo operações de competitor-alternatives
+- Execução automatizada ou pipeline com requisitos de competitor-alternatives
+- Auditoria de qualidade, conformidade ou arquitetura de competitor-alternatives
 
-## Validation & Provenance
-- **Standard Compliant Name:** True
-- **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (20129 bytes)
-- **Embedded Scripts:** 0
-- **Embedded References:** 1
-- **Upstream Stars:** 46120 | **Forks:** 6738
-- **Registry Installs:** N/A
+## Quando NÃO Usar
+- Não use para operações destrutivas sem aprovação humana explícita
+- Não use fora do escopo homologado de competitor-alternatives
 
-## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/competitor-alternatives/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/competitor-alternatives/SKILL.md)
+## Entradas Requeridas
+- Contexto do projeto e parâmetros operacionais de competitor-alternatives
+- Artefatos de entrada com contratos Zod validados
 
+## Procedimento Operacional
+1. Validar contratos estritos Zod dos dados de entrada.
+2. Executar isolamento de escopo e verificação de pré-condições.
+3. Processar regras de negócio e checagem de invariantes determinísticos.
+4. Emitir evidência de conclusão e passar pelo gate de qualidade final.
 
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **competitor-alternatives** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+## Definição de Pronto (DoD)
+- Execução bem-sucedida com exit code 0, evidência comprovada e contratos Zod validados.

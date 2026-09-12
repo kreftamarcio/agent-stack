@@ -4,16 +4,16 @@ description: "To access Anthropic's official brand identity and style resources,
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.58
-rank: 3264
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brand-guidelines-community/SKILL.md"
+score: 13.58
+rank: 7554
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brand-guidelines-community/SKILL.md"
 ---
 
 # brand-guidelines-community
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brand-guidelines-community/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3264 | **Score:** 53.58/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brand-guidelines-community/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7554 | **Score:** 13.58/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ To access Anthropic's official brand identity and style resources, use this skil
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brand-guidelines-community/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brand-guidelines-community/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brand-guidelines-community** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brand-guidelines-community/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brand-guidelines-community/SKILL.md)

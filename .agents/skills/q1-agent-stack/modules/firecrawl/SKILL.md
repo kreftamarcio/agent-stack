@@ -5,7 +5,6 @@ description: |
 allowed-tools:
   - Bash(firecrawl *)
   - Bash(npx firecrawl-cli *)
-category: "Coding, DevOps & Infra"
 ---
 
 # Firecrawl CLI
@@ -146,9 +145,3 @@ For interact, scrape multiple pages and interact with each independently using t
 firecrawl credit-usage
 firecrawl credit-usage --json --pretty -o .firecrawl/credits.json
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

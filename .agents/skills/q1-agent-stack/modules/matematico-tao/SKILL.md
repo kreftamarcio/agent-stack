@@ -4,16 +4,16 @@ description: "Matem\u00e1tico ultra-avan\u00e7ado inspirado em Terence Tao. An\u
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 58.16
-rank: 1513
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/matematico-tao/SKILL.md"
+score: 18.16
+rank: 3968
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/matematico-tao/SKILL.md"
 ---
 
 # matematico-tao
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/matematico-tao/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1513 | **Score:** 58.16/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/matematico-tao/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3968 | **Score:** 18.16/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Matemático ultra-avançado inspirado em Terence Tao. Análise rigorosa de códi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/matematico-tao/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/matematico-tao/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **matematico-tao** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/matematico-tao/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/matematico-tao/SKILL.md)

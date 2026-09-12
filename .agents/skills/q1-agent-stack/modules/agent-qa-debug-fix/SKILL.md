@@ -4,17 +4,17 @@ description: "Debug, patch, and verify failed Agent QA runs from MCP evidence, a
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.69
-rank: 3238
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-qa-debug-fix/SKILL.md"
+score: 13.69
+rank: 7508
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-qa-debug-fix/SKILL.md"
 license: "FSL-1.1-ALv2"
 ---
 
 # agent-qa-debug-fix
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agent-qa-debug-fix/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3238 | **Score:** 53.69/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agent-qa-debug-fix/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7508 | **Score:** 13.69/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agent-qa-debug-fix/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agent-qa-debug-fix/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agent-qa-debug-fix** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agent-qa-debug-fix/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agent-qa-debug-fix/SKILL.md)

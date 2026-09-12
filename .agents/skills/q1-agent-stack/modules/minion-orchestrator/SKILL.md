@@ -1,24 +1,57 @@
 ---
-name: "minion-orchestrator"
-description: "|"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+name: minion-orchestrator
+version: 1.1.0
+description: |
+  Unified Minions skill for both deterministic shell jobs and LLM subagent
+  orchestration. Replaces the older `gbrain-jobs` routing intent. Use when:
+  submitting gbrain jobs, shell/background tasks, spawning subagents,
+  checking progress, steering running work, pausing/resuming, parallel
+  fan-out. One durable, observable, steerable queue interface. Also carries
+  the durable-execution doctrine for any operation expected to exceed ~2
+  minutes: capability ladder, deadman checks that verify the result was
+  reported, and content-addressed stage checkpoints for expensive pipelines.
+triggers:
+  - "gbrain jobs submit"
+  - "submit a gbrain job"
+  - "submit a shell job"
+  - "shell job"
+  - "run shell command in background"
+  - "deterministic background task"
+  - "spawn agent"
+  - "background task"
+  - "run in background"
+  - "check on agent"
+  - "agent progress"
+  - "what's running"
+  - "steer agent"
+  - "change direction"
+  - "tell the agent"
+  - "pause agent"
+  - "stop agent"
+  - "resume agent"
+  - "parallel tasks"
+  - "fan out"
+  - "do these in parallel"
+  - "long operation"
+  - "durable execution"
+  - "arm a deadman"
+  - "the job went silent"
+  - "operation died in the background"
+  - "make this pipeline resumable"
+tools:
+  - submit_job
+  - get_job
+  - list_jobs
+  - cancel_job
+  - pause_job
+  - resume_job
+  - replay_job
+  - send_job_message
+  - get_job_progress
+mutating: true
+upstream: long-ops@fc834ee, subagent-deadman@fc834ee, pipeline-stage-cache@fc834ee
 ---
 
-# minion-orchestrator
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Minion Orchestrator
 
 ## Contract

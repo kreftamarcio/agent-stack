@@ -1,7 +1,6 @@
 ---
 name: arduino-azure-iot-edge-integration
 description: 'Design and implement Arduino integration with Azure IoT Hub and IoT Edge, including secure provisioning, resilient telemetry, command handling, and production guardrails.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Arduino Azure IoT Edge Integration

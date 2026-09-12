@@ -17,9 +17,8 @@ description: >
   "uncrop", "change aspect ratio", "extend frame", "wide-screen
   from square", or any explicit ask to add canvas around an
   existing still.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Image Outpainting

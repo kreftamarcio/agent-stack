@@ -1,7 +1,6 @@
 ---
 name: csharp-xunit
 description: 'Get best practices for XUnit unit testing, including data-driven tests'
-category: "Coding, DevOps & Infra"
 ---
 
 # XUnit Best Practices
@@ -67,9 +66,3 @@ Your goal is to help me write effective unit tests with XUnit, covering both sta
 - Use collection fixtures to group tests with shared dependencies
 - Consider output helpers (`ITestOutputHelper`) for test diagnostics
 - Skip tests conditionally with `Skip = "reason"` in fact/theory attributes
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **csharp-xunit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

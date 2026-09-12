@@ -4,16 +4,16 @@ description: "Automate GitLab project management, issues, merge requests, pipeli
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2537
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gitlab-automation/SKILL.md"
+score: 14.21
+rank: 6041
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gitlab-automation/SKILL.md"
 ---
 
 # gitlab-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/gitlab-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2537 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/gitlab-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6041 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automate GitLab project management, issues, merge requests, pipelines, branches,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/gitlab-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gitlab-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gitlab-automation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/gitlab-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/gitlab-automation/SKILL.md)

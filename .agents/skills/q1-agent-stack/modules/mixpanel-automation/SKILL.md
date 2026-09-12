@@ -4,16 +4,16 @@ description: "Automate Mixpanel tasks via Rube MCP (Composio): events, segmentat
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2688
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mixpanel-automation/SKILL.md"
+score: 14.21
+rank: 6365
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mixpanel-automation/SKILL.md"
 ---
 
 # mixpanel-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/mixpanel-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2688 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/mixpanel-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6365 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Automate Mixpanel tasks via Rube MCP (Composio): events, segmentation, funnels, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/mixpanel-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/mixpanel-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mixpanel-automation** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/mixpanel-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/mixpanel-automation/SKILL.md)

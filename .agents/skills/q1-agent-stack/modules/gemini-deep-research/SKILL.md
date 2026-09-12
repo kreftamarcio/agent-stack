@@ -32,9 +32,3 @@ Run autonomous multi-step research with Google's Gemini Deep Research Agent: kic
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/gemini-deep-research/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gemini-deep-research/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gemini-deep-research** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

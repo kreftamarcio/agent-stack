@@ -5,7 +5,6 @@ description: >
   evaluating, serving or deploying it — or when guidance mentions ADK, LlmAgent,
   google.adk, adk web, or an ADK runner. This project is LangChain/LangGraph
   scaffolded by agents-cli, so ADK-specific instructions do not apply.
-category: "AI Agents & LLM Engineering"
 ---
 
 # LangChain project (agents-cli)
@@ -83,9 +82,3 @@ comes from `astream(stream_mode="messages")`.
 
 - `references/langchain.md` — framework contract and per-command detail.
 - `references/samples.md` — agents worth copying from, by shape.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agents-cli-langchain** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

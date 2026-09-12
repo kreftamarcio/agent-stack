@@ -4,16 +4,16 @@ description: "Advanced .faf (Foundational AI-context Format) specialist. IANA-re
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2474
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-expert/SKILL.md"
+score: 14.21
+rank: 5898
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-expert/SKILL.md"
 ---
 
 # faf-expert
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/faf-expert/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2474 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/faf-expert/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5898 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Advanced .faf (Foundational AI-context Format) specialist. IANA-registered forma
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/faf-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/faf-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **faf-expert** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/faf-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/faf-expert/SKILL.md)

@@ -4,17 +4,17 @@ description: "Use when CrossFrame Suite routes explicit Chinese notes for books,
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 57.54
-rank: 1525
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-notebook/SKILL.md"
+score: 17.54
+rank: 3990
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-notebook/SKILL.md"
 license: "MIT"
 ---
 
 # crossframe-notebook
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/crossframe-notebook/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1525 | **Score:** 57.54/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/crossframe-notebook/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3990 | **Score:** 17.54/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use when CrossFrame Suite routes explicit Chinese notes for books, theories, art
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/crossframe-notebook/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-notebook/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **crossframe-notebook** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/crossframe-notebook/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-notebook/SKILL.md)

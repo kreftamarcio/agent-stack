@@ -4,16 +4,16 @@ description: "Production-ready patterns for integrating frontend applications wi
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2503
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-api-integration-patterns/SKILL.md"
+score: 14.21
+rank: 5964
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-api-integration-patterns/SKILL.md"
 ---
 
 # frontend-api-integration-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/frontend-api-integration-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2503 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/frontend-api-integration-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5964 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Production-ready patterns for integrating frontend applications with backend API
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/frontend-api-integration-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-api-integration-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **frontend-api-integration-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/frontend-api-integration-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/frontend-api-integration-patterns/SKILL.md)

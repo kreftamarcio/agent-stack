@@ -4,16 +4,16 @@ description: "Write JavaScript code in n8n Code nodes. Use when writing JavaScri
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.12
-rank: 1940
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-code-javascript/SKILL.md"
+score: 15.12
+rank: 4802
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-code-javascript/SKILL.md"
 ---
 
 # n8n-code-javascript
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/n8n-code-javascript/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1940 | **Score:** 55.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/n8n-code-javascript/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4802 | **Score:** 15.12/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, usi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/n8n-code-javascript/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/n8n-code-javascript/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **n8n-code-javascript** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/n8n-code-javascript/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/n8n-code-javascript/SKILL.md)

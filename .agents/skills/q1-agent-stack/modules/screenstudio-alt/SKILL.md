@@ -32,9 +32,3 @@ Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/screenstudio-alt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/screenstudio-alt/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **screenstudio-alt** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

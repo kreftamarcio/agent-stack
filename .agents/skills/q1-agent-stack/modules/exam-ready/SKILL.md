@@ -5,7 +5,6 @@ description: >
   and a syllabus, and wants to prepare for an exam. Extracts key definitions,
   points, keywords, diagrams, exam-ready sentences, and practice questions
   strictly from the provided material.
-category: "Evals, Testing & Quality"
 ---
 
 # exam-ready
@@ -99,9 +98,3 @@ If the student says "I have X hours":
 - "go through my syllabus"
 - "I only have [X] hours, help me prepare"
 - "quiz me on [topic]"
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **exam-ready** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

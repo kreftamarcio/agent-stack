@@ -4,16 +4,16 @@ description: "Advogado especialista em todas as areas do Direito brasileiro: fam
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.13
-rank: 1938
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/advogado-especialista/SKILL.md"
+score: 15.13
+rank: 4798
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/advogado-especialista/SKILL.md"
 ---
 
 # advogado-especialista
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/advogado-especialista/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1938 | **Score:** 55.13/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/advogado-especialista/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4798 | **Score:** 15.13/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Advogado especialista em todas as areas do Direito brasileiro: familia, criminal
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/advogado-especialista/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/advogado-especialista/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **advogado-especialista** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/advogado-especialista/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/advogado-especialista/SKILL.md)

@@ -4,16 +4,16 @@ description: "Creates optimized meta titles, descriptions, and URL suggestions b
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.04
-rank: 3375
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-meta-optimizer/SKILL.md"
+score: 13.04
+rank: 7767
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-meta-optimizer/SKILL.md"
 ---
 
 # seo-meta-optimizer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-meta-optimizer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3375 | **Score:** 53.04/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-meta-optimizer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7767 | **Score:** 13.04/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Creates optimized meta titles, descriptions, and URL suggestions based on charac
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-meta-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-meta-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-meta-optimizer** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-meta-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-meta-optimizer/SKILL.md)

@@ -1,111 +1,34 @@
 ---
-name: remotion
-description: Remotion renderer for json-render that turns JSON timeline specs into videos. Use when working with @json-render/remotion, building video compositions from JSON, creating video catalogs, or rendering AI-generated video timelines.
+name: "remotion"
+description: "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays"
+category: "Design, Frontend & Creative"
+company: "Community"
+tier: aggregator
+score: 14.21
+rank: 6718
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/remotion/SKILL.md"
+allowed_tools: ["stitch*:*", "remotion*:*", "Bash", "Read", "Write", "web_fetch"]
 ---
 
-# @json-render/remotion
+# remotion
 
-Remotion renderer that converts JSON timeline specs into video compositions.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/remotion/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6718 | **Score:** 14.21/100  
+> **Category:** Design, Frontend & Creative  
+> **AI Engineer Relevance:** `high`  
 
-## Quick Start
+## Description
+Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays
 
-```typescript
-import { Player } from "@remotion/player";
-import { Renderer, type TimelineSpec } from "@json-render/remotion";
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (13450 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-function VideoPlayer({ spec }: { spec: TimelineSpec }) {
-  return (
-    <Player
-      component={Renderer}
-      inputProps={{ spec }}
-      durationInFrames={spec.composition.durationInFrames}
-      fps={spec.composition.fps}
-      compositionWidth={spec.composition.width}
-      compositionHeight={spec.composition.height}
-      controls
-    />
-  );
-}
-```
-
-## Using Standard Components
-
-```typescript
-import { defineCatalog } from "@json-render/core";
-import {
-  schema,
-  standardComponentDefinitions,
-  standardTransitionDefinitions,
-  standardEffectDefinitions,
-} from "@json-render/remotion";
-
-export const videoCatalog = defineCatalog(schema, {
-  components: standardComponentDefinitions,
-  transitions: standardTransitionDefinitions,
-  effects: standardEffectDefinitions,
-});
-```
-
-## Adding Custom Components
-
-```typescript
-import { z } from "zod";
-
-const catalog = defineCatalog(schema, {
-  components: {
-    ...standardComponentDefinitions,
-    MyCustomClip: {
-      props: z.object({ text: z.string() }),
-      type: "scene",
-      defaultDuration: 90,
-      description: "My custom video clip",
-    },
-  },
-});
-
-// Pass custom component to Renderer
-<Player
-  component={Renderer}
-  inputProps={{
-    spec,
-    components: { MyCustomClip: MyCustomComponent },
-  }}
-/>
-```
-
-## Timeline Spec Structure
-
-```json
-{
-  "composition": { "id": "video", "fps": 30, "width": 1920, "height": 1080, "durationInFrames": 300 },
-  "tracks": [{ "id": "main", "name": "Main", "type": "video", "enabled": true }],
-  "clips": [
-    { "id": "clip-1", "trackId": "main", "component": "TitleCard", "props": { "title": "Hello" }, "from": 0, "durationInFrames": 90 }
-  ],
-  "audio": { "tracks": [] }
-}
-```
-
-## Standard Components
-
-| Component | Type | Description |
-|-----------|------|-------------|
-| `TitleCard` | scene | Full-screen title with subtitle |
-| `TypingText` | scene | Terminal-style typing animation |
-| `ImageSlide` | image | Full-screen image display |
-| `SplitScreen` | scene | Two-panel comparison |
-| `QuoteCard` | scene | Quote with attribution |
-| `StatCard` | scene | Animated statistic display |
-| `TextOverlay` | overlay | Text overlay |
-| `LowerThird` | overlay | Name/title overlay |
-
-## Key Exports
-
-| Export | Purpose |
-|--------|---------|
-| `Renderer` | Render spec to Remotion composition |
-| `schema` | Timeline schema |
-| `standardComponents` | Pre-built component registry |
-| `standardComponentDefinitions` | Catalog definitions |
-| `useTransition` | Transition animation hook |
-| `ClipWrapper` | Wrap clips with transitions |
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/remotion/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/remotion/SKILL.md)

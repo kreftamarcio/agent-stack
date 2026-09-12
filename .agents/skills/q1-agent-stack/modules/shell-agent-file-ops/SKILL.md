@@ -1,24 +1,13 @@
 ---
 name: "shell-agent-file-ops"
 description: "Leverage shell_agent for autonomous file creation and modification with automatic tool selection and error recovery"
-category: "Documents, Automation & Office"
-score: 9.4
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/hkuds/openspace"
+trust_score: 9.4
+benchmark_score: 98
+matched_queries: ["autonomous"]
 ---
 
-# shell-agent-file-ops
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # shell-agent-file-ops
 
 ## Descrição

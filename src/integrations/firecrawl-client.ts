@@ -114,6 +114,19 @@ export const FirecrawlAgentStatusResponseSchema = z.object({
 
 export type FirecrawlAgentStatusResponse = z.infer<typeof FirecrawlAgentStatusResponseSchema>;
 
+export const FirecrawlCreditUsageResponseSchema = z.object({
+  success: z.boolean(),
+  data: z.object({
+    remaining_credits: z.number(),
+    plan_credits: z.number(),
+    billing_period_start: z.string().optional(),
+    billing_period_end: z.string().optional()
+  }).optional(),
+  error: z.string().optional().nullable()
+}).passthrough();
+
+export type FirecrawlCreditUsageResponse = z.infer<typeof FirecrawlCreditUsageResponseSchema>;
+
 /**
  * Circuit Breaker para chamadas de rede resilientes
  */
@@ -494,4 +507,46 @@ export class FirecrawlClient {
       };
     }
   }
+
+  public async getCreditUsage(): Promise<FirecrawlCreditUsageResponse> {
+    if (!this.apiKey) {
+      return {
+        success: false,
+        error: 'FIRECRAWL_API_KEY is not configured'
+      };
+    }
+
+    try {
+      const response = await fetch('https://api.firecrawl.dev/v1/team/credit-usage', {
+        method: 'GET',
+        headers: {
+          'Authorization': `Bearer ${this.apiKey}`
+        }
+      });
+
+      const json = await response.json().catch(() => null);
+      if (!response.ok) {
+        return {
+          success: false,
+          error: json?.error || `HTTP ${response.status}: ${response.statusText}`
+        };
+      }
+
+      const parsed = FirecrawlCreditUsageResponseSchema.safeParse(json);
+      if (!parsed.success) {
+        return {
+          success: false,
+          error: 'Failed to validate credit usage schema: ' + parsed.error.message
+        };
+      }
+
+      return parsed.data;
+    } catch (err: unknown) {
+      return {
+        success: false,
+        error: err instanceof Error ? err.message : String(err)
+      };
+    }
+  }
 }
+

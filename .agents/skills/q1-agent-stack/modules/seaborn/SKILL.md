@@ -4,17 +4,17 @@ description: "Seaborn is a Python visualization library for creating publication
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 54.89
-rank: 2002
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seaborn/SKILL.md"
+score: 14.89
+rank: 4936
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seaborn/SKILL.md"
 license: "BSD-3-Clause license"
 ---
 
 # seaborn
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seaborn/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2002 | **Score:** 54.89/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seaborn/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4936 | **Score:** 14.89/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Seaborn is a Python visualization library for creating publication-quality stati
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seaborn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seaborn/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seaborn** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seaborn/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seaborn/SKILL.md)

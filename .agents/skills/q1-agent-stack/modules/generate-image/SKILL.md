@@ -9,7 +9,6 @@ license: MIT
 metadata:
   version: "2.1.0"
   providers: "openai, gemini"
-category: "AI Agents & LLM Engineering"
 ---
 
 # Generate Image
@@ -99,9 +98,3 @@ Only run this if no keys are set. Guide the user conversationally.
 - If the user asks to switch providers or what options are available, explain both and help them set up.
 - Always create the output directory before saving.
 - Ensure special characters in the user's prompt are properly escaped in the JSON body.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **generate-image** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

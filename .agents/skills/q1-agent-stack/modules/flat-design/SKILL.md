@@ -4,16 +4,16 @@ description: "Web and App implementation guide for the Flat Design style. Trigge
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2491
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/flat-design/SKILL.md"
+score: 14.21
+rank: 5936
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/flat-design/SKILL.md"
 ---
 
 # flat-design
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/flat-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2491 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/flat-design/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5936 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Web and App implementation guide for the Flat Design style. Trigger when the use
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/flat-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/flat-design/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **flat-design** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/flat-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/flat-design/SKILL.md)

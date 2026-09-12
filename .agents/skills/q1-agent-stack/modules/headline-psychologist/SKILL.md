@@ -4,16 +4,16 @@ description: "One sentence - what this skill does and when to invoke it"
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2554
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/headline-psychologist/SKILL.md"
+score: 14.21
+rank: 6079
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/headline-psychologist/SKILL.md"
 ---
 
 # headline-psychologist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/headline-psychologist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2554 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/headline-psychologist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6079 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ One sentence - what this skill does and when to invoke it
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/headline-psychologist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/headline-psychologist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **headline-psychologist** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/headline-psychologist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/headline-psychologist/SKILL.md)

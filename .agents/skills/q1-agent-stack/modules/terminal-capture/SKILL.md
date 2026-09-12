@@ -4,7 +4,6 @@ description: Automates terminal UI screenshot testing for CLI commands. Applies
   when reviewing PRs that affect CLI output, testing slash commands (/about,
   /context, /auth, /export), generating visual documentation, or when 'terminal
   screenshot', 'CLI test', 'visual test', or 'terminal-capture' is mentioned.
-category: "Coding, DevOps & Infra"
 ---
 
 # Terminal Capture — CLI Terminal Screenshot Automation
@@ -277,9 +276,3 @@ interface ScenarioConfig {
   outputDir?: string; // Screenshot output directory (relative to config file)
 }
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Terminal Capture**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

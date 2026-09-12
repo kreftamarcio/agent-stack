@@ -1,7 +1,6 @@
 ---
 name: containerize-aspnetcore
 description: 'Containerize an ASP.NET Core project by creating Dockerfile and .dockerfile files customized for the project.'
-category: "Coding, DevOps & Infra"
 ---
 
 # ASP.NET Core Docker Containerization Prompt
@@ -391,9 +390,3 @@ RUN tdnf update -y && tdnf install -y curl ca-certificates && tdnf clean all
 - Minimize the number of installed packages
 - Keep base images updated
 - Use multi-stage builds to exclude build dependencies from the final image
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **containerize-aspnetcore** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,16 +4,16 @@ description: "Use when working with error debugging multi agent review"
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.12
-rank: 3353
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/error-debugging-multi-agent-review/SKILL.md"
+score: 13.12
+rank: 7731
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review/SKILL.md"
 ---
 
 # error-debugging-multi-agent-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/error-debugging-multi-agent-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3353 | **Score:** 53.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7731 | **Score:** 13.12/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Use when working with error debugging multi agent review
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/error-debugging-multi-agent-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/error-debugging-multi-agent-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **error-debugging-multi-agent-review** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review/SKILL.md)

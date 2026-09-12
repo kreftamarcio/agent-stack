@@ -4,17 +4,17 @@ description: "Generates Vitest tests in JavaScript/TypeScript with Vite-native s
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.75
-rank: 3224
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vitest-skill/SKILL.md"
+score: 13.75
+rank: 7488
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vitest-skill/SKILL.md"
 license: "MIT"
 ---
 
 # vitest-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/vitest-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3224 | **Score:** 53.75/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/vitest-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7488 | **Score:** 13.75/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,4 +31,4 @@ Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-com
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/vitest-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/vitest-skill/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/vitest-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/vitest-skill/SKILL.md)

@@ -4,16 +4,16 @@ description: "Comprehensive guidance for creating, organizing, and managing Helm
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 59.07
-rank: 1486
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/helm-chart-scaffolding/SKILL.md"
+score: 19.07
+rank: 3928
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/helm-chart-scaffolding/SKILL.md"
 ---
 
 # helm-chart-scaffolding
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/helm-chart-scaffolding/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1486 | **Score:** 59.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/helm-chart-scaffolding/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3928 | **Score:** 19.07/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive guidance for creating, organizing, and managing Helm charts for pa
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/helm-chart-scaffolding/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/helm-chart-scaffolding/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **helm-chart-scaffolding** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/helm-chart-scaffolding/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/helm-chart-scaffolding/SKILL.md)

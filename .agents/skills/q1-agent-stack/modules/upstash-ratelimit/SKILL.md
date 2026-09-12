@@ -4,16 +4,16 @@ description: "Add rate limiting to API routes, middleware, and edge functions wi
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3046
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/upstash-ratelimit/SKILL.md"
+score: 14.21
+rank: 7138
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/upstash-ratelimit/SKILL.md"
 ---
 
 # upstash-ratelimit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/upstash-ratelimit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3046 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/upstash-ratelimit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7138 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Add rate limiting to API routes, middleware, and edge functions with @upstash/ra
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/upstash-ratelimit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/upstash-ratelimit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **upstash-ratelimit** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/upstash-ratelimit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/upstash-ratelimit/SKILL.md)

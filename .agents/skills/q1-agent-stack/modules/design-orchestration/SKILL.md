@@ -4,16 +4,16 @@ description: "Orchestrates design workflows by routing work through brainstormin
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.63
-rank: 3253
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-orchestration/SKILL.md"
+score: 13.63
+rank: 7533
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-orchestration/SKILL.md"
 ---
 
 # design-orchestration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-orchestration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3253 | **Score:** 53.63/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-orchestration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7533 | **Score:** 13.63/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Orchestrates design workflows by routing work through brainstorming, multi-agent
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-orchestration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-orchestration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **design-orchestration** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-orchestration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-orchestration/SKILL.md)

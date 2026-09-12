@@ -4,16 +4,16 @@ description: "Expert in building immersive scroll-driven experiences - parallax 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 55.42
-rank: 1889
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/scroll-experience/SKILL.md"
+score: 15.42
+rank: 4705
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-web-designer/skills/scroll-experience/SKILL.md"
 ---
 
 # scroll-experience
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/scroll-experience/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1889 | **Score:** 55.42/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-web-designer/skills/scroll-experience/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4705 | **Score:** 15.42/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Expert in building immersive scroll-driven experiences - parallax storytelling, 
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (13821 bytes)
+- **Files in Skill Hierarchy:** 2 (13845 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/scroll-experience/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/scroll-experience/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **scroll-experience** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-web-designer/skills/scroll-experience/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-web-designer/skills/scroll-experience/SKILL.md)

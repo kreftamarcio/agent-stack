@@ -31,9 +31,3 @@ Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade 
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/claude-code-expert/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/claude-code-expert/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-code-expert** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

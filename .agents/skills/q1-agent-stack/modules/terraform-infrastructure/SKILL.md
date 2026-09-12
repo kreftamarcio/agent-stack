@@ -4,16 +4,16 @@ description: "Terraform infrastructure as code workflow for provisioning cloud r
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.38
-rank: 3304
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-infrastructure/SKILL.md"
+score: 13.38
+rank: 7620
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-infrastructure/SKILL.md"
 ---
 
 # terraform-infrastructure
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/terraform-infrastructure/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3304 | **Score:** 53.38/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/terraform-infrastructure/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7620 | **Score:** 13.38/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Terraform infrastructure as code workflow for provisioning cloud resources, crea
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/terraform-infrastructure/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/terraform-infrastructure/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **terraform-infrastructure** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/terraform-infrastructure/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/terraform-infrastructure/SKILL.md)

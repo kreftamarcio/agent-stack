@@ -1,7 +1,6 @@
 ---
 name: captions-overlay
 description: Overlay doctrine for the embedded-captions workflow — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video, when deciding whether a phrase should be dropped, ride the verbatim rail, or be promoted to a scarce embedded climax, when laying out a composition that will carry captions (do NOT reserve a keep-out band), or when centering a composition on the true frame center under captions. Quotes the rail+embed model from embedded-captions and constraint #13 (captions overlay, keep-out band retired) from the product-launch-video scene agent. Applies ON TOP of embedded-captions.
-category: "AI Agents & LLM Engineering"
 ---
 
 # Captions Overlay Doctrine
@@ -80,9 +79,3 @@ launch-video pipeline, captions are an overlay you add, not a zone you reserve:
 - Make the rail (or the small overlay caption line) carry the verbatim words.
 - Promote a word to an embed only at a genuine peak — scarce, spaced, never two at once.
 - Reserve nothing; judge legibility of captions-over-content visually, not by a keep-out gate.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **captions-overlay** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo HeyGen.
-- Consulta a padrões canônicos de implementação e boas práticas.

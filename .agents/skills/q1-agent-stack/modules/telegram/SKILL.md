@@ -4,16 +4,16 @@ description: "Integracao completa com Telegram Bot API. Setup com BotFather, men
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 59.14
-rank: 1484
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/telegram/SKILL.md"
+score: 19.14
+rank: 3924
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/telegram/SKILL.md"
 ---
 
 # telegram
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/telegram/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1484 | **Score:** 59.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/telegram/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3924 | **Score:** 19.14/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhoo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/telegram/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/telegram/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **telegram** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/telegram/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/telegram/SKILL.md)

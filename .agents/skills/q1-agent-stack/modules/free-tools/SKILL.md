@@ -3,7 +3,6 @@ name: free-tools
 description: When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or brand awareness. Also use when the user mentions "engineering as marketing," "free tool," "marketing tool," "calculator," "generator," "interactive tool," "lead gen tool," "build a tool for leads," "free resource," "ROI calculator," "grader tool," "audit tool," "should I build a free tool," or "tools for lead gen." Use this whenever someone wants to build something useful and give it away to attract leads or earn links. For downloadable content lead magnets (ebooks, checklists, templates), see lead-magnets.
 metadata:
   version: 2.0.1
-category: "Product, Growth & Communication"
 ---
 
 # Free Tool Strategy (Engineering as Marketing)
@@ -189,9 +188,3 @@ Rate each factor 1-5:
 - **seo-audit**: For SEO-optimizing the tool
 - **analytics**: For measuring tool usage
 - **emails**: For nurturing leads from the tool
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **free-tools** (context).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Corey Haines.
-- Consulta a padrões canônicos de implementação e boas práticas.

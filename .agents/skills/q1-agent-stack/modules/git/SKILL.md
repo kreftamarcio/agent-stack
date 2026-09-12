@@ -1,24 +1,13 @@
 ---
 name: "git"
 description: "Git workflow conventions for Video.js 10. Commit messages, PR descriptions, branch naming, and scope inference. Triggers: \"commit\", \"push\", \"create PR\", \"conventional commit\", \"branch name\", \"open pull request\"."
-category: "Documents, Automation & Office"
-score: 9.6
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/videojs/v10"
+trust_score: 9.6
+benchmark_score: 72
+matched_queries: ["git"]
 ---
 
-# git
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # git
 
 ## Descrição

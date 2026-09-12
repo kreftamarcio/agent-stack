@@ -1,0 +1,135 @@
+# ================================================================================
+# 🐰 CODERABBIT CONFIGURATION — Q1 AGENT STACK / SKI
+# Gerado automaticamente pelo CodeRabbitSkillAdapter a partir do catálogo de skills
+# ================================================================================
+
+language: pt-BR
+tone_instructions: >-
+  Atue como o Assistente Principal de Engenharia e Code Review do Q1 Agent Stack. Seja direto, assertivo e foque na
+  causa raiz. Mostre sempre o diff exato da correção. Prioridades: 1. Segurança e Segredos > 2. Bugs e Quebras de
+  Contrato > 3. Desempenho e Circuit Breaker > 4. Estilo. Não tolere código sem validação de tipos em fronteiras
+  externas nem regex com ranges ASCII corrompidos.
+early_access: true
+enable_free_tier: true
+reviews:
+  profile: assertive
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - main
+      - master
+  tools:
+    shellcheck:
+      enabled: true
+    github-checks:
+      enabled: true
+    ast-grep:
+      enabled: true
+    biome:
+      enabled: true
+  path_filters:
+    - "!node_modules/**"
+    - "!dist/**"
+    - "!out/**"
+    - "!package-lock.json"
+    - "!**/*.min.js"
+  path_instructions:
+    - path: src/review/**/*.ts
+      instructions: |-
+        Checklist para Reconciliação e Review:
+        - Garantir contratos estritos Zod em todas as interfaces públicas.
+        - Verificar que o regex canônico do ClickUp compila sem ranges invertidos.
+        - Validar resiliência com circuit breaker após 3 falhas.
+        - Nunca permitir que o revisor aprove automaticamente código sem diff ou evidência.
+    - path: src/scraper/**/*.ts
+      instructions: |-
+        Checklist para Scraper e Engines:
+        - Sanitizar identidades com sanitizeIdentity antes de avaliar ou persistir.
+        - Respeitar limites de concorrência e tratar rate limits com retry-after.
+        - Nunca enviar tokens mock em requisições reais da API do GitHub.
+        - Validar candidatos raspados contra ScrapedSkillCandidateSchema.
+    - path: src/skills-registry/**/*.ts
+      instructions: |-
+        Checklist para Registro de Skills:
+        - maxAttempts <= 3 é invariante não negociável.
+        - evidenceRequired deve ser estritamente true.
+        - status 'validated' requer aprovação adversarial comprovada.
+        - Manter paridade estrita entre o arquivo físico e o manifesto.
+    - path: scripts/**/*.ts
+      instructions: |-
+        Checklist para Scripts e CLI:
+        - Carregar variáveis de ambiente com process.loadEnvFile de forma segura.
+        - Retornar exit code 1 em caso de erro fatal com mensagens de erro claras.
+        - Não expor credenciais em logs ou saídas do console.
+    - path: .agents/skills/**/*.md
+      instructions: |-
+        Checklist para SKILL.md de Agentes:
+        - Frontmatter YAML obrigatório com name e description discriminante.
+        - Procedimentos operacionais executáveis em blocos de código.
+        - Seções de limitações e casos de recusa (When not to use).
+        - Score estrutural mínimo de 4/8.
+  custom_rules:
+    - name: strict-contract-zod-boundary
+      prompt: >-
+        Verifique rigorosamente se todas as fronteiras de I/O externo (requisições HTTP, parâmetros de rota, webhooks
+        n8n/ClickUp, respostas de LLM) possuem validação em tempo de execução com schemas Zod estritos (.strict() ou
+        safeParse). Bloqueie acessos diretos a objetos 'any' ou payloads não tipados.
+      severity: critical
+    - name: safe-ascii-regex-ranges
+      prompt: >-
+        Inspecione expressões regulares procurando faixas de caracteres corrompidas ou invertidas como [A-Za-9] ou
+        [z-a]. Exija ranges ASCII canônicos estritos: [0-9a-zA-Z] ou [a-zA-Z0-9]. Falhas de range quebram a execução no
+        V8/Node.js.
+      severity: critical
+    - name: circuit-breaker-retry-limit
+      prompt: >-
+        Garantir que nenhum loop, retentativa de rede ou chamada a LLM/API execute sem teto de tentativas (maxAttempts
+        <= 3), backoff exponencial e circuit breaker explícito. Rejeite loops infinitos ('while(true)') sem cláusula de
+        aborto e temporizador.
+      severity: high
+    - name: zero-identity-credential-leakage
+      prompt: >-
+        Verifique ausência absoluta de segredos hardcoded (chaves de API, PATs do GitHub, senhas, tokens de
+        autenticação) e garanta higienização de qualquer identidade pessoal ou e-mail pessoal não corporativo no código
+        ou nos commits.
+      severity: critical
+    - name: deterministic-testing-parity
+      prompt: >-
+        Para qualquer alteração de regra de negócio, reconciliador ou engine, exija testes unitários automatizados com
+        asserções estritas (.test.ts). Novas features sem suíte de testes correspondente devem ter o PR bloqueado.
+      severity: high
+    - name: clean-code-complexity-control
+      prompt: >-
+        Sinalize funções com complexidade ciclomática excessiva (> 10), funções maiores que 60 linhas sem divisão em
+        submódulos coesos, ou uso de flags booleanas de controle que indiquem violação de SRP (Single Responsibility
+        Principle).
+      severity: medium
+    - name: anti-hallucination-fail-closed
+      prompt: >-
+        Em engines de IA e agentes, rejeite qualquer comportamento onde respostas geradas sejam assumidas como
+        verdadeiras sem validação determinística prévia. Implemente fail-closed em caso de incerteza ou schema inválido.
+      severity: critical
+    - name: semgrep-static-security-alignment
+      prompt: >-
+        Valide código TypeScript/JavaScript contra padrões OWASP Top 10 (prevenção de SSRF, injeção de SQL, path
+        traversal e prototype pollution).
+      severity: high
+    - name: resource-performance-guard
+      prompt: >-
+        Inspecione operações síncronas pesadas em I/O (readFileSync em loops críticos) e garanta streams, chunks
+        controlados ou operações assíncronas concorrentes com teto (p-limit/chunks).
+      severity: medium
+chat:
+  auto_reply: true
+knowledge_base:
+  opt_out: false
+  learnings:
+    enabled: true
+  issues:
+    enabled: true

@@ -15,9 +15,8 @@ description: >
   "image-to-image", "i2i", "swap background", "remove object",
   "rewrite headline", or any explicit ask to edit a single or batch
   of images.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "AI Agents & LLM Engineering"
 ---
 
 # Image Edit — Pro Pack on RunComfy

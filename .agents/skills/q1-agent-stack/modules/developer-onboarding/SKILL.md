@@ -4,17 +4,17 @@ description: "Get developers to \"Hello World\" fast with optimized quickstarts,
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 55.58
-rank: 1866
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-onboarding/SKILL.md"
+score: 15.58
+rank: 4674
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-onboarding/SKILL.md"
 license: "MIT"
 ---
 
 # developer-onboarding
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/developer-onboarding/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1866 | **Score:** 55.58/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/developer-onboarding/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4674 | **Score:** 15.58/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Get developers to "Hello World" fast with optimized quickstarts, tutorials, and 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/developer-onboarding/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/developer-onboarding/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **developer-onboarding** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/developer-onboarding/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/developer-onboarding/SKILL.md)

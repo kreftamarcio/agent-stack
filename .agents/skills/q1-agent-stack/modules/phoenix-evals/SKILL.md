@@ -7,7 +7,6 @@ metadata:
   author: oss@arize.com
   version: "1.0.0"
   languages: "Python, TypeScript"
-category: "Coding, DevOps & Infra"
 ---
 
 # Phoenix Evals
@@ -72,9 +71,3 @@ Build evaluators for AI/LLM applications. Code first, LLM for nuance, validate a
 | Code first | Deterministic before LLM |
 | Validate judges | >80% TPR/TNR |
 | Binary > Likert | Pass/fail, not 1-5 |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **phoenix-evals** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

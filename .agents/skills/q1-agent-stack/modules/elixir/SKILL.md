@@ -4,16 +4,16 @@ description: "Language-specific super-code guidelines for elixir."
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2454
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/super-code/elixir/SKILL.md"
+score: 14.21
+rank: 5849
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/super-code/elixir/SKILL.md"
 ---
 
 # elixir
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/super-code/elixir/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2454 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/super-code/elixir/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5849 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Language-specific super-code guidelines for elixir.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/super-code/elixir/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/super-code/elixir/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **elixir** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/super-code/elixir/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/super-code/elixir/SKILL.md)

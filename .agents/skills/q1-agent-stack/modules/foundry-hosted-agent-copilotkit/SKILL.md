@@ -1,7 +1,6 @@
 ---
 name: foundry-hosted-agent-copilotkit
 description: 'Ongoing development guidance for agentic web apps that pair a CopilotKit frontend with Microsoft Agent Framework agents on Azure AI Foundry hosted agents over the AG-UI protocol - add and gate agent tools, wire human-in-the-loop approvals, build generative UI and shared state, debug the event stream, upgrade pre-1.0 packages safely, and deploy hosted agent updates.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Developing with CopilotKit + AG-UI + Azure AI Foundry Hosted Agents
@@ -99,9 +98,3 @@ A change on this stack is done only when ALL of these hold:
 3. At least one follow-up turn was sent in the same thread after an approval, and the gated tool did NOT silently execute again ([references/hitl.md](references/hitl.md), duplicate-execution hazard).
 4. Tool calls render correctly at stream end, not just during streaming (message snapshots can differ from live events).
 5. For deployed changes: the checks above were run against the deployed endpoint, not only locally — deployment success is not proof of behavior.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **foundry-hosted-agent-copilotkit** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

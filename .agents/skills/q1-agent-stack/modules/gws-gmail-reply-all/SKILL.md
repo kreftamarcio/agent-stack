@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws gmail +reply-all --help"
-category: "Security & Compliance"
 ---
 
 # gmail +reply-all
@@ -68,9 +67,3 @@ gws gmail +reply-all --message-id 18f1a2b3c4d --body 'Draft reply' --draft
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-gmail-reply-all** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

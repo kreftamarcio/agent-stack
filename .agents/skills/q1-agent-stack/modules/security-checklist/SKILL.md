@@ -4,16 +4,16 @@ description: "Reference document for monopoly security-checklist."
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.2
-rank: 3333
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monopoly/security-checklist/SKILL.md"
+score: 13.2
+rank: 7684
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monopoly/security-checklist/SKILL.md"
 ---
 
 # security-checklist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/monopoly/security-checklist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3333 | **Score:** 53.2/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/monopoly/security-checklist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7684 | **Score:** 13.2/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Reference document for monopoly security-checklist.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/monopoly/security-checklist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/monopoly/security-checklist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **security-checklist** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/monopoly/security-checklist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/monopoly/security-checklist/SKILL.md)

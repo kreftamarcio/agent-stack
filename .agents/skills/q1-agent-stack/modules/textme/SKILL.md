@@ -32,9 +32,3 @@ Text Claude from your phone — set up the njerschow/textme daemon so inbound iM
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/sendblue/textme/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sendblue/textme/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **textme** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

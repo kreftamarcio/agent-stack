@@ -1,7 +1,6 @@
 ---
 name: automate-this
 description: 'Analyze a screen recording of a manual process and produce targeted, working automation scripts. Extracts frames and audio narration from video files, reconstructs the step-by-step workflow, and proposes automation at multiple complexity levels using tools already installed on the user machine.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Automate This
@@ -243,9 +242,3 @@ rm -rf "$WORK_DIR"
 ```
 
 Tell the user you're cleaning up temporary files so they know nothing is left behind.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **automate-this** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

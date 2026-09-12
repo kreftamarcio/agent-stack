@@ -8,7 +8,6 @@ allowedTools:
   - grep_search
   - glob
   - read_many_files
-category: "Documents & Office"
 ---
 
 # Qwen Code Helper
@@ -172,9 +171,3 @@ When the user wants to modify their configuration:
 - When showing config examples, use JSONC format with comments for clarity
 - If a question spans multiple topics (e.g., "How do I set up MCP with sandbox?"), read both relevant docs
 - For migration questions from other tools (Claude Code, Gemini CLI, etc.), check `docs/configuration/settings.md` for equivalent config keys
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qc-helper** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

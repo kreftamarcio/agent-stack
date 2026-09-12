@@ -4,17 +4,17 @@ description: "Use HasData APIs for web scraping and structured web data extracti
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1609
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hasdata/SKILL.md"
+score: 17.21
+rank: 4161
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hasdata/SKILL.md"
 license: "MIT"
 ---
 
 # hasdata
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hasdata/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1609 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hasdata/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4161 | **Score:** 17.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Use HasData APIs for web scraping and structured web data extraction.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hasdata/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hasdata/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hasdata** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hasdata/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hasdata/SKILL.md)

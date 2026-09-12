@@ -4,16 +4,16 @@ description: "expo-ui-swift-ui"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.95
-rank: 3395
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/expo-ui-swift-ui/SKILL.md"
+score: 12.95
+rank: 7808
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/expo-ui-swift-ui/SKILL.md"
 ---
 
 # expo-ui-swift-ui
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/expo-ui-swift-ui/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3395 | **Score:** 52.95/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/expo-ui-swift-ui/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7808 | **Score:** 12.95/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ expo-ui-swift-ui
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/expo-ui-swift-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/expo-ui-swift-ui/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **expo-ui-swift-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/expo-ui-swift-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/expo-ui-swift-ui/SKILL.md)

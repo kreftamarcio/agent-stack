@@ -4,16 +4,16 @@ description: "Expert guide for Odoo Purchase: RFQ \u2192 PO \u2192 Receipt \u219
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.02
-rank: 3151
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-purchase-workflow/SKILL.md"
+score: 14.02
+rank: 7351
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-purchase-workflow/SKILL.md"
 ---
 
 # odoo-purchase-workflow
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-purchase-workflow/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3151 | **Score:** 54.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-purchase-workflow/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7351 | **Score:** 14.02/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-purchase-workflow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-purchase-workflow/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-purchase-workflow** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-purchase-workflow/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-purchase-workflow/SKILL.md)

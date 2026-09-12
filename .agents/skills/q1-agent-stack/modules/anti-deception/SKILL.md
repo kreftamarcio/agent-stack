@@ -4,17 +4,17 @@ description: "Use before responding to pressure for agreement, manufactured urge
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.67
-rank: 3457
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/anti-deception/SKILL.md"
+score: 12.67
+rank: 7947
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/anti-deception/SKILL.md"
 license: "MIT"
 ---
 
 # anti-deception
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/anti-deception/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3457 | **Score:** 52.67/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/anti-deception/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7947 | **Score:** 12.67/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use before responding to pressure for agreement, manufactured urgency, authority
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/anti-deception/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/anti-deception/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **anti-deception** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/anti-deception/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/anti-deception/SKILL.md)

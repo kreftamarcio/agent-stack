@@ -11,7 +11,6 @@ metadata:
         - gws
       skills:
         - gws-calendar
-category: "Documents & Office"
 ---
 
 # Plan Your Weekly Google Calendar Schedule
@@ -26,9 +25,3 @@ Review your Google Calendar week, identify gaps, and add events to fill them.
 2. Check free/busy for the week: `gws calendar freebusy query --json '{"timeMin": "2025-01-20T00:00:00Z", "timeMax": "2025-01-25T00:00:00Z", "items": [{"id": "primary"}]}'`
 3. Add a new event: `gws calendar +insert --summary 'Deep Work Block' --start '2026-01-21T14:00:00' --end '2026-01-21T16:00:00'`
 4. Review updated schedule: `gws calendar +agenda`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **recipe-plan-weekly-schedule** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

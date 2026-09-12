@@ -1,7 +1,6 @@
 ---
 name: motion-doctrine
 description: "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale-sign rule), the film's current, carrier elements, causal motion, the Seam Gate (build-gate enforcement), the ban on idle wobble (motion must PERFORM, not breathe), stillness-before-climax, and the sustained-motion routes. Routes to the low-level technique skills (cut-the-curve — the full catalog incl. waterfall entry + nudge curve, oversized-cursor, seam-craft). These rules SUPERSEDE generic / upstream motion guidance. [continuity, direction, vector, momentum, seam, transition, ease, performance, idle-motion, narrative-motion, film-grammar]"
-category: "Design, Frontend & Creative"
 ---
 
 # Motion Doctrine (Gateway)
@@ -172,9 +171,3 @@ Use only 2–3 inter-scene transitions per film and repeat them; the default bou
 | Reserved vectors used as variety                                           | Default to the current; spend them on meaning      |
 | Reaction a few frames after its cause                                      | Same-frame ignition                                |
 | Action jumps straight to result                                            | Schedule stillness-before-climax (0.3–0.75s)       |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta habilidade para demandas de engenharia de software envolvendo **Motion Doctrine**.
-- Execução de tarefas de automação, inspeção e orquestração no ClickUp Brain e repositórios conectados.
-- Consulta a especificações técnicas, padrões de arquitetura e resolução determinística de requisitos.

@@ -4,16 +4,16 @@ description: "Three.js interaction - raycasting, controls, mouse/touch input, ob
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.88
-rank: 2006
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-interaction/SKILL.md"
+score: 14.88
+rank: 4944
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-interaction/SKILL.md"
 ---
 
 # threejs-interaction
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threejs-interaction/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2006 | **Score:** 54.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threejs-interaction/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4944 | **Score:** 14.88/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Three.js interaction - raycasting, controls, mouse/touch input, object selection
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threejs-interaction/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-interaction/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threejs-interaction** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threejs-interaction/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-interaction/SKILL.md)

@@ -4,17 +4,17 @@ description: "Update StyleSeed engine in your project \u2014 analyzes what's out
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3034
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-update/SKILL.md"
+score: 14.21
+rank: 7115
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-update/SKILL.md"
 license: "MIT"
 ---
 
 # ui-update
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-update/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3034 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-update/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7115 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Update StyleSeed engine in your project — analyzes what's outdated and updates
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-update/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-update/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-update** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-update/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-update/SKILL.md)

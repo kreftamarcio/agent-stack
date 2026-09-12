@@ -2,7 +2,6 @@
 name: remotion-maps
 description: Remotion Map animation knowledge
 version: 4.0.522
-category: "Design, Frontend & Creative"
 ---
 
 # Remotion Maps
@@ -35,9 +34,3 @@ Every technique directory is self-contained and may be removed without breaking 
 
 - Flythroughs through terrain and mountains
 - "Flight simulator" perspective
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-maps** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Remotion).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Use when explicit CrossFrame output needs review for reasoning fid
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1498
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-review/SKILL.md"
+score: 18.21
+rank: 3941
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-review/SKILL.md"
 license: "MIT"
 ---
 
 # crossframe-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/crossframe-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1498 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/crossframe-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3941 | **Score:** 18.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use when explicit CrossFrame output needs review for reasoning fidelity, evidenc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/crossframe-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/crossframe-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **crossframe-review** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/crossframe-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/crossframe-review/SKILL.md)

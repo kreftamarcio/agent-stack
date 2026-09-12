@@ -4,16 +4,16 @@ description: "Comprehensive testing approaches for Temporal workflows using pyte
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2998
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/temporal-python-testing/SKILL.md"
+score: 14.21
+rank: 7039
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/temporal-python-testing/SKILL.md"
 ---
 
 # temporal-python-testing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/temporal-python-testing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2998 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/temporal-python-testing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7039 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive testing approaches for Temporal workflows using pytest, progressiv
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/temporal-python-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/temporal-python-testing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **temporal-python-testing** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/temporal-python-testing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/temporal-python-testing/SKILL.md)

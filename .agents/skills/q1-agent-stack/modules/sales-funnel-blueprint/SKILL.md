@@ -1,7 +1,6 @@
 ---
 name: sales-funnel-blueprint
 description: Turn an offer into a concrete multi-step sales funnel spec - page-by-page structure, price ladder, copy outline and the metrics each step must hit. Use when asked to build a sales funnel, marketing funnel, landing page flow, lead magnet funnel, webinar funnel, tripwire or VSL funnel, when planning a product launch page flow, or when someone asks "what pages do I need" for selling something online.
-category: "Product, Growth & Communication"
 ---
 
 # Sales Funnel Blueprint

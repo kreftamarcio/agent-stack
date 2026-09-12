@@ -1,7 +1,6 @@
 ---
 name: repo-standardizer
 description: Polish any GitHub repository's surface — labels (emoji rating tiers, P0–P3 priority, impact severity), issue forms, PR template, CI workflows, CODEOWNERS, rulesets, docs. Repo meta & config only — no code logic touched. Use when creating a new repo or polishing an existing one.
-category: "Coding, DevOps & Infra"
 ---
 
 # GitHub Repo Standardizer
@@ -414,11 +413,77 @@ README (ask about languages FIRST):
   for any AI coding agent) when missing — see `templates/CLAUDE.md` and
   `templates/AGENTS.md` (**replace `OWNER/REPO`** and the i18n placeholder
   per Template placeholders).
+- If they already exist, diff and fill gaps rather than overwrite.
+- Typical content, derived from the repo audit (Modules A–F):
+  - Project: one-paragraph summary, status, stack.
+  - Commands: build / test / lint / run (from CI detection + package scripts).
+  - Conventions: commit style (see CONTRIBUTING), label taxonomy, i18n
+    requirements, secrets policy (never hardcode keys), file map.
+  - Caveats: known risks, areas to be careful with.
+- CLAUDE.md vs AGENTS.md: CLAUDE.md is Claude-specific; AGENTS.md is
+  agent-agnostic (works for Cursor/Copilot/OpenClaw too). Keep AGENTS.md free
+  of Claude-only references.
 
----
+## Verification
 
-## 📚 Documentação Estendida e Referências
+```bash
+gh label list --repo OWNER/REPO --limit 200 | wc -l
+gh api repos/OWNER/REPO/contents/.github/ISSUE_TEMPLATE -q '.[].name' 2>/dev/null
+gh api repos/OWNER/REPO/contents/.github/PULL_REQUEST_TEMPLATE.md -q .name 2>/dev/null
+gh api repos/OWNER/REPO/contents/.github/workflows/ci.yml -q .name 2>/dev/null
+gh api repos/OWNER/REPO/rulesets -q '.[] | {name:.name, enforcement:.enforcement}'
+```
 
-> [!NOTE]
-> Esta habilidade foi modularizada de acordo com os padrões de arquitetura de skills. Para especificações aprofundadas, exemplos completos, schemas e documentação exaustiva, consulte o arquivo de referência dedicado:
-> - 📖 [](references/reference_guide.md)
+Report a final table: `module | status (applied/skipped/failed) | note`.
+
+## Template placeholders (replace on copy)
+
+Templates stay generic — `OWNER/REPO`, `OWNER_USERNAME`, `PROJECT_NAME`,
+`YYYY-MM-DD` are placeholders the agent fills in when copying a template
+into the target repo. **Unreplaced placeholders ship broken links** (badges,
+clone URL, discussions, security advisory, CODEOWNERS handle) into the
+user's repo.
+
+| Placeholder | Replace with |
+|---|---|
+| `OWNER` | target repo owner login (user or org) |
+| `REPO` | target repo name |
+| `OWNER_USERNAME` | owner's default reviewer / team handle |
+| `PROJECT_NAME` | project display name |
+| `YYYY-MM-DD` | current date |
+
+Resolve the values once up front, then substitute in every copied file
+(`config.yml`, `README*.md`, `SECURITY.md`, `CODEOWNERS`, `AGENTS.md` /
+`CLAUDE.md`, `VISION.md`, …):
+
+```bash
+O=OWNER R=REPO N=PROJECT_NAME D=$(date +%F)
+sed -i "s|OWNER_USERNAME|$O|g; s|OWNER/REPO|$O/$R|g; s|PROJECT_NAME|$N|g; s|YYYY-MM-DD|$D|g" \
+  .github/ISSUE_TEMPLATE/config.yml README.md SECURITY.md .github/CODEOWNERS AGENTS.md
+```
+
+- Replace `OWNER_USERNAME` before `OWNER/REPO` — the former contains the
+  `OWNER` prefix, so order matters with naive `sed`.
+- Only `config.yml`, `README*.md`, `SECURITY.md`, `CODEOWNERS`, `AGENTS.md` /
+  `CLAUDE.md`, `VISION.md`, `CHANGELOG.md` carry placeholders; the issue
+  forms, PR template, CI workflows, and CoC are placeholder-free.
+- CI templates need no substitution, but **translate** their human-facing
+  text if the user chose a non-English language.
+
+## Rules of thumb
+
+- **Idempotent**: every module can run twice with the same result.
+- **Never clobber user content**: diff first, ask before overwriting customized files.
+- **Auth first**: no token, no action — tell the user how to log in, never guess.
+- **Dry-run before destructive ops**: rulesets, branch rules, label deletion, visibility changes.
+- **Confirm scope**: org/private repos and anything the user didn't explicitly name.
+
+## Templates
+
+All templates live in `templates/`:
+`labels.json`, `LABELS.md`, `config.yml`, `issue-form-bug.yml`,
+`issue-form-feature.yml`, `issue-form-question.yml`, `PR_TEMPLATE.md`,
+`ci-node.yml`, `ci-python.yml`, `ci-go.yml`, `ci-rust.yml`, `CODEOWNERS`,
+`CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CLAUDE.md`,
+`AGENTS.md`, `VISION.md`, `CHANGELOG.md`, `templates/README.md`,
+`templates/README.zh.md`.

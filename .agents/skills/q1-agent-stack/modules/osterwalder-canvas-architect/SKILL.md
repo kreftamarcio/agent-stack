@@ -4,16 +4,16 @@ description: "Iterative consultant agent for building and validating logically c
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.79
-rank: 3434
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/osterwalder-canvas-architect/SKILL.md"
+score: 12.79
+rank: 7895
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect/SKILL.md"
 ---
 
 # osterwalder-canvas-architect
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/osterwalder-canvas-architect/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3434 | **Score:** 52.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7895 | **Score:** 12.79/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Iterative consultant agent for building and validating logically consistent 9-bl
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/osterwalder-canvas-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/osterwalder-canvas-architect/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **osterwalder-canvas-architect** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect/SKILL.md)

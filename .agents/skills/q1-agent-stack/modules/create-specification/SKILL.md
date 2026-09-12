@@ -1,7 +1,6 @@
 ---
 name: create-specification
 description: 'Create a new specification file for the solution, optimized for Generative AI consumption.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create Specification
@@ -126,9 +125,3 @@ tags: [Optional: List of relevant tags or categories, e.g., `infrastructure`, `p
 [Link to relevant external documentation]
 
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-specification** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

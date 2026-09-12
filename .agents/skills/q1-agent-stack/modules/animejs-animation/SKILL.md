@@ -4,16 +4,16 @@ description: "Advanced JavaScript animation library skill for creating complex, 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.91
-rank: 3401
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/animejs-animation/SKILL.md"
+score: 12.91
+rank: 7822
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/animejs-animation/SKILL.md"
 ---
 
 # animejs-animation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/animejs-animation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3401 | **Score:** 52.91/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/animejs-animation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7822 | **Score:** 12.91/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Advanced JavaScript animation library skill for creating complex, high-performan
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/animejs-animation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/animejs-animation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **animejs-animation** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/animejs-animation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/animejs-animation/SKILL.md)

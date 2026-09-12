@@ -4,16 +4,16 @@ description: "Implement DeFi protocols with production-ready templates for staki
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2400
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/defi-protocol-templates/SKILL.md"
+score: 14.21
+rank: 5739
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/defi-protocol-templates/SKILL.md"
 ---
 
 # defi-protocol-templates
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/defi-protocol-templates/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2400 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/defi-protocol-templates/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5739 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Implement DeFi protocols with production-ready templates for staking, AMMs, gove
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/defi-protocol-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/defi-protocol-templates/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **defi-protocol-templates** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/defi-protocol-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/defi-protocol-templates/SKILL.md)

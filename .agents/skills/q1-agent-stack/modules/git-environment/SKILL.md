@@ -1,24 +1,8 @@
 ---
-name: "Git Environment"
+name: Git Environment
 description: "Create development environments with git worktrees, branches, commits, and push to remote. Auto-applies for git workflow tasks."
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
 ---
 
-# Git Environment
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Git Development Environment Workflow
 
 Automates common git development workflows for HyperShift including worktree creation, branching, committing (with proper format), and pushing to remotes.

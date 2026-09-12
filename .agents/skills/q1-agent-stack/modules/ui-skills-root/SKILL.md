@@ -4,17 +4,17 @@ description: "Use before UI-related work to select the smallest useful UI Skills
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.66
-rank: 3464
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-skills-root/SKILL.md"
+score: 12.66
+rank: 7961
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-skills-root/SKILL.md"
 license: "MIT"
 ---
 
 # ui-skills-root
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-skills-root/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3464 | **Score:** 52.66/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-skills-root/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7961 | **Score:** 12.66/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Use before UI-related work to select the smallest useful UI Skills context throu
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-skills-root/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-skills-root/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-skills-root** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-skills-root/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-skills-root/SKILL.md)

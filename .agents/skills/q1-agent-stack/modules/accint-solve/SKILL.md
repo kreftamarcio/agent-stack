@@ -4,17 +4,17 @@ description: "Route a goal through acc's scored-memory loop via acc_act(runtime=
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 52.4
-rank: 3516
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accint-solve/SKILL.md"
+score: 12.4
+rank: 8069
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/accint-solve/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # accint-solve
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/accint-solve/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3516 | **Score:** 52.4/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/accint-solve/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8069 | **Score:** 12.4/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deli
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/accint-solve/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accint-solve/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **accint-solve** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/accint-solve/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/accint-solve/SKILL.md)

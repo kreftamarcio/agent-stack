@@ -4,16 +4,16 @@ description: "Track engagement metrics, measure campaign ROI, and analyze conten
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1543
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-content-analytics/SKILL.md"
+score: 17.21
+rank: 4027
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-content-analytics/SKILL.md"
 ---
 
 # apify-content-analytics
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/apify-content-analytics/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1543 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/apify-content-analytics/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4027 | **Score:** 17.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Track engagement metrics, measure campaign ROI, and analyze content performance 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/apify-content-analytics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/apify-content-analytics/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **apify-content-analytics** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/apify-content-analytics/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/apify-content-analytics/SKILL.md)

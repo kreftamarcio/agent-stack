@@ -1,7 +1,6 @@
 ---
 name: react19-concurrent-patterns
 description: 'Preserve React 18 concurrent patterns and adopt React 19 APIs (useTransition, useDeferredValue, Suspense, use(), useOptimistic, Actions) during migration.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # React 19 Concurrent Patterns
@@ -89,9 +88,3 @@ grep -rn "useTransition\|useDeferredValue\|Suspense\|startTransition" \
 ```
 
 If the migrator touched any of these files, review the changes  the migration should only have modified React API surface (forwardRef, defaultProps, etc.), never concurrent mode logic.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **react19-concurrent-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

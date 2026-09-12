@@ -1,7 +1,6 @@
 ---
 name: typespec-create-api-plugin
 description: 'Generate a TypeSpec API plugin with REST operations, authentication, and Adaptive Cards for Microsoft 365 Copilot'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create TypeSpec API Plugin
@@ -163,9 +162,3 @@ Then generate:
 - Complete `main.tsp` with agent definition
 - Complete `actions.tsp` with API operations and models
 - Optional `cards/card.json` if Adaptive Cards are needed
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **typespec-create-api-plugin** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

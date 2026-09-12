@@ -4,16 +4,16 @@ description: "Ultra-dense token optimizer skill for prompt caching, log pruning,
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3096
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/zipai-optimizer/SKILL.md"
+score: 14.21
+rank: 7236
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/zipai-optimizer/SKILL.md"
 ---
 
 # zipai-optimizer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/zipai-optimizer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3096 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/zipai-optimizer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7236 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based ins
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/zipai-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/zipai-optimizer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **zipai-optimizer** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/zipai-optimizer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/zipai-optimizer/SKILL.md)

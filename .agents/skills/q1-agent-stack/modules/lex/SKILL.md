@@ -4,16 +4,16 @@ description: "Centralized 'Truth Engine' for cross-jurisdictional legal context 
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 54.41
-rank: 2034
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lex/SKILL.md"
+score: 14.41
+rank: 4998
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lex/SKILL.md"
 ---
 
 # lex
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/lex/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2034 | **Score:** 54.41/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/lex/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4998 | **Score:** 14.41/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Centralized 'Truth Engine' for cross-jurisdictional legal context (US, EU, CA) a
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/lex/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lex/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lex** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/lex/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lex/SKILL.md)

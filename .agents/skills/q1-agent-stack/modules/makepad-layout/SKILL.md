@@ -4,16 +4,16 @@ description: "CRITICAL: Use for Makepad layout system. Triggers on:\nmakepad lay
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.19
-rank: 3102
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-layout/SKILL.md"
+score: 14.19
+rank: 7249
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-layout/SKILL.md"
 ---
 
 # makepad-layout
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/makepad-layout/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3102 | **Score:** 54.19/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-makepad-builder/skills/makepad-layout/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7249 | **Score:** 14.19/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -27,11 +27,11 @@ makepad 布局, makepad 宽度, makepad 对齐, makepad 居中
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (5089 bytes)
+- **Files in Skill Hierarchy:** 1 (5123 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/makepad-layout/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/makepad-layout/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-makepad-builder/skills/makepad-layout/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-makepad-builder/skills/makepad-layout/SKILL.md)

@@ -4,17 +4,17 @@ description: "Run read-only exposure checks for security advisories and write a 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2373
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cyber-audit/SKILL.md"
+score: 14.21
+rank: 5680
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cyber-audit/SKILL.md"
 license: "MIT"
 ---
 
 # cyber-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/cyber-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2373 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/cyber-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5680 | **Score:** 14.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Run read-only exposure checks for security advisories and write a structured loc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/cyber-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cyber-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cyber-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/cyber-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/cyber-audit/SKILL.md)

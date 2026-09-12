@@ -5,7 +5,6 @@ description: "创建 lark-cli 的自定义 Skill。当用户需要把飞书 API 
 metadata:
   requires:
     bins: ["lark-cli"]
-category: "Coding, DevOps & Infra"
 ---
 
 # Skill Maker
@@ -84,9 +83,3 @@ lark-cli api POST /open-apis/xxx --data '{...}'
 - **认证** — 说明所需 scope，登录用 `lark-cli auth login --domain <name>`
 - **安全** — 写入操作前确认用户意图，建议 `--dry-run` 预览
 - **编排** — 说明数据传递、失败回滚、可并行步骤
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lark-skill-maker** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo larksuite.
-- Consulta a padrões canônicos de implementação e boas práticas.

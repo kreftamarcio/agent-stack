@@ -1,24 +1,13 @@
 ---
 name: "llm-secrets"
 description: "List available LLM-accessible credentials. Use when you need API keys, passwords, or other secrets that have been made available to you."
-category: "Documents, Automation & Office"
-score: 8.2
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/stephengpope/thepopebot"
+trust_score: 8.2
+benchmark_score: 100
+matched_queries: ["llm"]
 ---
 
-# llm-secrets
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # llm-secrets
 
 ## Descrição

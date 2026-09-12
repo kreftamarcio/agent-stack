@@ -1,7 +1,6 @@
 ---
 name: create-llms
 description: 'Create an llms.txt file from scratch based on repository structure following the llms.txt specification at https://llmstxt.org/'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Create LLMs.txt File from Repository Structure
@@ -209,9 +208,3 @@ The created `llms.txt` file should:
 6. Include all critical files for project understanding
 7. Use clear, unambiguous language throughout
 8. Organize content logically for easy consumption
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-llms** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Interactive visualization library. Use when you need hover info, z
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2783
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/plotly/SKILL.md"
+score: 14.21
+rank: 6573
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/plotly/SKILL.md"
 license: "MIT license"
 ---
 
 # plotly
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/plotly/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2783 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/plotly/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6573 | **Score:** 14.21/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Interactive visualization library. Use when you need hover info, zoom, pan, or w
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/plotly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/plotly/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **plotly** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/plotly/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/plotly/SKILL.md)

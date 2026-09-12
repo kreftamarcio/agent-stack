@@ -4,16 +4,16 @@ description: "Office productivity workflow covering document creation, spreadshe
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.98
-rank: 3165
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/office-productivity/SKILL.md"
+score: 13.98
+rank: 7381
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-documents-presentations/skills/office-productivity/SKILL.md"
 ---
 
 # office-productivity
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/office-productivity/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3165 | **Score:** 53.98/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-documents-presentations/skills/office-productivity/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7381 | **Score:** 13.98/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Office productivity workflow covering document creation, spreadsheet automation,
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (4940 bytes)
+- **Files in Skill Hierarchy:** 1 (4972 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/office-productivity/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/office-productivity/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **office-productivity** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-documents-presentations/skills/office-productivity/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-documents-presentations/skills/office-productivity/SKILL.md)

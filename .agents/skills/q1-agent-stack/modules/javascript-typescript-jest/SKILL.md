@@ -1,7 +1,6 @@
 ---
 name: javascript-typescript-jest
 description: 'Best practices for writing JavaScript/TypeScript tests using Jest, including mocking strategies, test structure, and common patterns.'
-category: "Evals, Testing & Quality"
 ---
 
 ### Test Structure
@@ -43,9 +42,3 @@ category: "Evals, Testing & Quality"
 - Objects: `expect(object).toHaveProperty('key', value)`
 - Exceptions: `expect(fn).toThrow()`, `expect(fn).toThrow(Error)`
 - Mock functions: `expect(mockFn).toHaveBeenCalled()`, `expect(mockFn).toHaveBeenCalledWith(arg1, arg2)`
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **javascript-typescript-jest** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

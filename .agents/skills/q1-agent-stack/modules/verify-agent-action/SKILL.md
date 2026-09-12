@@ -1,7 +1,6 @@
 ---
 name: verify-agent-action
 description: 'Review a proposed AI-agent action or human-approval packet before execution. Use when an agent wants to run a consequential tool, command, deployment, message, purchase, credential operation, or data mutation; when checking whether approval still matches the exact action; or when auditing action evidence for forged results, parameter swaps, replay, correlated reviewers, missing evidence, expiry, or stale monitoring. Produce an evidence-based review only—never execute or authorize the action.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Verify Agent Action
@@ -228,9 +227,3 @@ enforcement point remain responsible for any real action.
 
 Lead with the result and the exact reason. Prefer a reproducible blocker over a
 confidence score.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **verify-agent-action** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

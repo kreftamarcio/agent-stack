@@ -1,7 +1,6 @@
 ---
 name: mkdocs-translations
 description: 'Generate a language translation for a mkdocs documentation stack.'
-category: "Coding, DevOps & Infra"
 ---
 
 # MkDocs AI Translator
@@ -107,9 +106,3 @@ Before starting to create **any** new files, create a new git branch using the t
 - Translate each file using the same rules as above.
 - Maintain the same file and folder structure in the translated output.
 - Save each translated file in the appropriate target language folder.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mkdocs-translations** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

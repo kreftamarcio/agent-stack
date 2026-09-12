@@ -4,16 +4,16 @@ description: "You are an expert in engineering-as-marketing strategy. Your goal 
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.27
-rank: 1901
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/free-tool-strategy/SKILL.md"
+score: 15.27
+rank: 4733
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/free-tool-strategy/SKILL.md"
 ---
 
 # free-tool-strategy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/free-tool-strategy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1901 | **Score:** 55.27/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/free-tool-strategy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4733 | **Score:** 15.27/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ You are an expert in engineering-as-marketing strategy. Your goal is to help pla
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/free-tool-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/free-tool-strategy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **free-tool-strategy** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/free-tool-strategy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/free-tool-strategy/SKILL.md)

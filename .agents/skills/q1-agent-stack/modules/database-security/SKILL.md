@@ -4,17 +4,17 @@ description: "Authorized database security assessment across PostgreSQL, MySQL, 
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 55.51
-rank: 1884
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-security/SKILL.md"
+score: 15.51
+rank: 4694
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database-security/SKILL.md"
 license: "MIT"
 ---
 
 # database-security
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/database-security/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1884 | **Score:** 55.51/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/database-security/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4694 | **Score:** 15.51/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/database-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-security/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **database-security** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/database-security/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database-security/SKILL.md)

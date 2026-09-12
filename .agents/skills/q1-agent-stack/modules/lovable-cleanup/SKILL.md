@@ -4,16 +4,16 @@ description: "Audits and strips Lovable scaffolding from Vite + React projects \
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1450
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lovable-cleanup/SKILL.md"
+score: 20.21
+rank: 3862
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lovable-cleanup/SKILL.md"
 ---
 
 # lovable-cleanup
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/lovable-cleanup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1450 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/lovable-cleanup/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3862 | **Score:** 20.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Audits and strips Lovable scaffolding from Vite + React projects — removes lov
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/lovable-cleanup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/lovable-cleanup/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **lovable-cleanup** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/lovable-cleanup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/lovable-cleanup/SKILL.md)

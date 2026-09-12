@@ -4,9 +4,9 @@ description: "Validate Claude Code skills against the agentskills specification.
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 53.88
-rank: 3188
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-check/SKILL.md"
+score: 13.88
+rank: 7421
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/skill-check/SKILL.md"
 license: "MIT"
 compatibility: "claude-code"
 allowed_tools: "Read Glob"
@@ -15,8 +15,8 @@ allowed_tools: "Read Glob"
 # skill-check
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/skill-check/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3188 | **Score:** 53.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/skill-check/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7421 | **Score:** 13.88/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -33,10 +33,4 @@ Validate Claude Code skills against the agentskills specification. Catches struc
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/skill-check/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-check/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **skill-check** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/skill-check/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/skill-check/SKILL.md)

@@ -4,16 +4,16 @@ description: "Analyzes content for E-E-A-T signals and suggests improvements to\
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.47
-rank: 3290
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-authority-builder/SKILL.md"
+score: 13.47
+rank: 7593
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-authority-builder/SKILL.md"
 ---
 
 # seo-authority-builder
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-authority-builder/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3290 | **Score:** 53.47/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-authority-builder/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7593 | **Score:** 13.47/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -32,10 +32,4 @@ PROACTIVELY for YMYL topics.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-authority-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-authority-builder/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-authority-builder** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-authority-builder/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-authority-builder/SKILL.md)

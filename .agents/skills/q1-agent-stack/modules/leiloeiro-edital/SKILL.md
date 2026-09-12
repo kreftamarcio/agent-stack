@@ -4,16 +4,16 @@ description: "Analise e auditoria de editais de leilao judicial e extrajudicial.
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 58.18
-rank: 1512
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/leiloeiro-edital/SKILL.md"
+score: 18.18
+rank: 3966
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/leiloeiro-edital/SKILL.md"
 ---
 
 # leiloeiro-edital
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/leiloeiro-edital/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1512 | **Score:** 58.18/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/leiloeiro-edital/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3966 | **Score:** 18.18/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Analise e auditoria de editais de leilao judicial e extrajudicial. Riscos oculto
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/leiloeiro-edital/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/leiloeiro-edital/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **leiloeiro-edital** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/leiloeiro-edital/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/leiloeiro-edital/SKILL.md)

@@ -4,16 +4,16 @@ description: "Optimize website and web application performance including loading
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1717
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web-performance-optimization/SKILL.md"
+score: 17.21
+rank: 4399
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web-performance-optimization/SKILL.md"
 ---
 
 # web-performance-optimization
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/web-performance-optimization/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1717 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/web-performance-optimization/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4399 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Optimize website and web application performance including loading speed, Core W
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/web-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/web-performance-optimization/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **web-performance-optimization** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/web-performance-optimization/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/web-performance-optimization/SKILL.md)

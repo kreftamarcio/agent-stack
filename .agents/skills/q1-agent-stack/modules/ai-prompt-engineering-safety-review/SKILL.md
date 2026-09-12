@@ -1,7 +1,6 @@
 ---
 name: ai-prompt-engineering-safety-review
 description: 'Comprehensive AI prompt engineering safety review and improvement prompt. Analyzes prompts for safety, bias, security vulnerabilities, and effectiveness while providing detailed improvement recommendations with extensive frameworks, testing methodologies, and educational content.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # AI Prompt Engineering Safety Review & Improvement
@@ -229,9 +228,3 @@ Provide your analysis in the following structured format:
 - **Follow industry best practices** from Microsoft, OpenAI, and Google AI
 
 Remember: Your goal is to help create prompts that are not only effective but also safe, unbiased, secure, and responsible. Every improvement should enhance both functionality and safety.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-prompt-engineering-safety-review** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

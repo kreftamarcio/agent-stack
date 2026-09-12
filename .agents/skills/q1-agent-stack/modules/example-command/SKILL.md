@@ -3,7 +3,6 @@ name: example-command
 description: An example user-invoked skill that demonstrates frontmatter options and the skills/<name>/SKILL.md layout
 argument-hint: <required-arg> [optional-arg]
 allowed-tools: [Read, Glob, Grep, Bash]
-category: "Coding, DevOps & Infra"
 ---
 
 # Example Command (Skill Format)
@@ -38,9 +37,3 @@ Skills in this layout support these frontmatter fields:
 /example-command my-argument
 /example-command arg1 arg2
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **example-command** (integration).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

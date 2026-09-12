@@ -4,17 +4,17 @@ description: "Install, configure, verify, repair, update, and uninstall Hyprland
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 60.21
-rank: 1440
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fedora-hyprland-installer/SKILL.md"
+score: 20.21
+rank: 3842
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fedora-hyprland-installer/SKILL.md"
 license: "MIT"
 ---
 
 # fedora-hyprland-installer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fedora-hyprland-installer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1440 | **Score:** 60.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fedora-hyprland-installer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3842 | **Score:** 20.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Lin
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fedora-hyprland-installer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fedora-hyprland-installer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fedora-hyprland-installer** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fedora-hyprland-installer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fedora-hyprland-installer/SKILL.md)

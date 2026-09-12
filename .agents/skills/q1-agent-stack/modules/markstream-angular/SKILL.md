@@ -4,17 +4,17 @@ description: "Integrate the alpha markstream-angular renderer into Angular 20+ a
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.8
-rank: 3432
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-angular/SKILL.md"
+score: 12.8
+rank: 7891
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-angular/SKILL.md"
 license: "MIT"
 ---
 
 # markstream-angular
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/markstream-angular/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3432 | **Score:** 52.8/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/markstream-angular/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7891 | **Score:** 12.8/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Integrate the alpha markstream-angular renderer into Angular 20+ applications wi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/markstream-angular/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-angular/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **markstream-angular** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/markstream-angular/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-angular/SKILL.md)

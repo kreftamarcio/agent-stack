@@ -16,9 +16,8 @@ description: >
   control", "canny edge", "use this pose", or any explicit ask to
   condition generation on a pose / skeleton / motion / depth /
   canny reference.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Design, Frontend & Creative"
 ---
 
 # ControlNet & Pose

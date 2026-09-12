@@ -31,9 +31,3 @@ Text the user's phone when a long-running task, agent turn, or scheduled job fin
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/sendblue/sendblue-notify/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sendblue/sendblue-notify/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **sendblue-notify** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

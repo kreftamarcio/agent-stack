@@ -4,17 +4,17 @@ description: "When the user wants to create step-by-step technical tutorials, qu
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.79
-rank: 1841
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/technical-tutorials/SKILL.md"
+score: 15.79
+rank: 4617
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/technical-tutorials/SKILL.md"
 license: "MIT"
 ---
 
 # technical-tutorials
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/technical-tutorials/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1841 | **Score:** 55.79/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/technical-tutorials/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4617 | **Score:** 15.79/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ When the user wants to create step-by-step technical tutorials, quickstarts, or 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/technical-tutorials/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/technical-tutorials/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **technical-tutorials** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/technical-tutorials/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/technical-tutorials/SKILL.md)

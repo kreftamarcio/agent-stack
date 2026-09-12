@@ -1,7 +1,6 @@
 ---
 name: python-azure-iot-edge-modules
 description: 'Build and operate Python Azure IoT Edge modules with robust messaging, deployment manifests, observability, and production readiness checks.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Python Azure IoT Edge Modules

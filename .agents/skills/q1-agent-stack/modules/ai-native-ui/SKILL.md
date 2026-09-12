@@ -4,16 +4,16 @@ description: "Web and App implementation guide for AI Native UI. Trigger when us
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2077
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/ai-native-ui/SKILL.md"
+score: 14.21
+rank: 5069
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/ai-native-ui/SKILL.md"
 ---
 
 # ai-native-ui
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/ai-native-ui/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2077 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/ai-native-ui/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5069 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Web and App implementation guide for AI Native UI. Trigger when user wants conve
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/ai-native-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/ai-native-ui/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-native-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/ai-native-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/ai-native-ui/SKILL.md)

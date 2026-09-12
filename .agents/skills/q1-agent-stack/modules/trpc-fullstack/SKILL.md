@@ -4,16 +4,16 @@ description: "Build end-to-end type-safe APIs with tRPC \u2014 routers, procedur
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3022
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/trpc-fullstack/SKILL.md"
+score: 14.21
+rank: 7090
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/trpc-fullstack/SKILL.md"
 ---
 
 # trpc-fullstack
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/trpc-fullstack/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3022 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/trpc-fullstack/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7090 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/trpc-fullstack/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/trpc-fullstack/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **trpc-fullstack** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/trpc-fullstack/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/trpc-fullstack/SKILL.md)

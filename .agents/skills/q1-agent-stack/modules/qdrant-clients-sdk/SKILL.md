@@ -6,7 +6,6 @@ allowed-tools:
   - Grep
   - Glob
   - Bash
-category: "Coding, DevOps & Infra"
 ---
 
 # Qdrant Clients SDK
@@ -73,9 +72,3 @@ client.upload_points(
 ```
 
 Default response format is markdown, if snippet output is required in JSON format, you can add `&format=json` to the query string.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **qdrant-clients-sdk** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

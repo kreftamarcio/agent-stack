@@ -4,16 +4,16 @@ description: "Audits content for SEO and AEO performance with scored reports, se
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.15
-rank: 3109
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-content-quality-auditor/SKILL.md"
+score: 14.15
+rank: 7262
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-content-quality-auditor/SKILL.md"
 ---
 
 # seo-aeo-content-quality-auditor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-aeo-content-quality-auditor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3109 | **Score:** 54.15/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-aeo-content-quality-auditor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7262 | **Score:** 14.15/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Audits content for SEO and AEO performance with scored reports, severity-ranked 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-aeo-content-quality-auditor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-aeo-content-quality-auditor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-aeo-content-quality-auditor** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-aeo-content-quality-auditor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-aeo-content-quality-auditor/SKILL.md)

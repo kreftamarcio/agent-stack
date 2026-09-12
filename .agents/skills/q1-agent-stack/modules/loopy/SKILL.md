@@ -4,17 +4,17 @@ description: "Discover, find, compare, audit, repair, adapt, craft, run, debrief
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1643
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/loopy/SKILL.md"
+score: 17.21
+rank: 4234
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/loopy/SKILL.md"
 license: "MIT"
 ---
 
 # loopy
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/loopy/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1643 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/loopy/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4234 | **Score:** 17.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/loopy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/loopy/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **loopy** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/loopy/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/loopy/SKILL.md)

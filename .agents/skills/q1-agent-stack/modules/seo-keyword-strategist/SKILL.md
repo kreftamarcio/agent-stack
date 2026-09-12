@@ -4,16 +4,16 @@ description: "Analyzes keyword usage in provided content, calculates density, su
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.03
-rank: 3380
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-keyword-strategist/SKILL.md"
+score: 13.03
+rank: 7778
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-keyword-strategist/SKILL.md"
 ---
 
 # seo-keyword-strategist
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-keyword-strategist/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3380 | **Score:** 53.03/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-keyword-strategist/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7778 | **Score:** 13.03/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Analyzes keyword usage in provided content, calculates density, suggests semanti
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-keyword-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-keyword-strategist/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-keyword-strategist** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-keyword-strategist/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-keyword-strategist/SKILL.md)

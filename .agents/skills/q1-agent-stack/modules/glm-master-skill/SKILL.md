@@ -12,7 +12,6 @@ metadata:
     emoji: "🎯"
     source: https://github.com/zai-org/GLM-skills/tree/main/skills/glm-master-skill
     homepage: https://github.com/zai-org/GLM-skills/tree/main/skills/glm-master-skill
-category: "Coding, DevOps & Infra"
 ---
 
 # GLM Master Skill (Guide Only) / GLM 技能总览（仅指南）
@@ -181,9 +180,3 @@ This master skill intentionally avoids executable helper scripts.
 It is designed for safer sharing/review in public skill marketplaces.
 
 本 Skill 刻意不包含可执行安装脚本，以降低审核风险。
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **glm-master-skill** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Z.ai (GLM)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

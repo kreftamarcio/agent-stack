@@ -1,7 +1,6 @@
 ---
 name: ssma-console
 description: "Use when: SSMA console operations — create project, generate assessment report, convert schema, migrate data, Oracle to SQL Server migration, schema conversion, data migration"
-category: "Coding, DevOps & Infra"
 ---
 
 # SSMA Console — Oracle to SQL Server Migration
@@ -151,9 +150,3 @@ Check exit code (`0` = success), read logs and reports (`Reports\Assessment\`, `
 | `Source namespace was not found` | Add `<object-to-collect>` to `connect-source-database` |
 | `not found in metabase` on `force-load` | Use `object-to-collect` instead — `force-load` is unreliable |
 | `SQL Server Agent is not running` | Warning only — BCP client-side migration still works |
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ssma-console** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

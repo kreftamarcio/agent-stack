@@ -11,9 +11,8 @@ description: >
   RunComfy CLI. Triggers on "seedance", "seedance 2", "seedance v2",
   "seedance pro", "bytedance video", or any explicit ask to generate
   video with this model.
-homepage: "https://www.runcomfy.com"
+homepage: https://www.runcomfy.com
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Seedance 2.0 Pro — Pro Pack on RunComfy

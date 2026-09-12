@@ -4,16 +4,16 @@ description: "Create or update a reusable product marketing context document wit
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2808
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/product-marketing-context/SKILL.md"
+score: 14.21
+rank: 6627
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/product-marketing-context/SKILL.md"
 ---
 
 # product-marketing-context
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/product-marketing-context/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2808 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/product-marketing-context/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6627 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Create or update a reusable product marketing context document with positioning,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/product-marketing-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/product-marketing-context/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **product-marketing-context** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/product-marketing-context/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/product-marketing-context/SKILL.md)

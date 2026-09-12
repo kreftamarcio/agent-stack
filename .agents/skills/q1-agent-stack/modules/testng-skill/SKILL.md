@@ -4,17 +4,17 @@ description: "Generates TestNG tests in Java with groups, data providers, parall
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.83
-rank: 3198
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/testng-skill/SKILL.md"
+score: 13.83
+rank: 7439
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/testng-skill/SKILL.md"
 license: "MIT"
 ---
 
 # testng-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/testng-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3198 | **Score:** 53.83/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/testng-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7439 | **Score:** 13.83/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,4 +31,4 @@ Generates TestNG tests in Java with groups, data providers, parallel execution, 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/testng-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/testng-skill/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/testng-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/testng-skill/SKILL.md)

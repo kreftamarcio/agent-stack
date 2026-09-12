@@ -1,24 +1,13 @@
 ---
 name: "whizard-auditing"
 description: "Use when working with WizTelemetry Auditing extension for KubeSphere, including installation, configuration, and audit query API"
-category: "Documents, Automation & Office"
-score: 9.9
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
+source: "context7-catalog"
+project: "/kubesphere/kubesphere"
+trust_score: 9.9
+benchmark_score: 72
+matched_queries: ["audit"]
 ---
 
-# whizard-auditing
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # whizard-auditing
 
 ## Descrição

@@ -4,16 +4,16 @@ description: "Add and manage evaluation results in Hugging Face model cards. Sup
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 55.14
-rank: 1935
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-evaluation/SKILL.md"
+score: 15.14
+rank: 4792
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation/SKILL.md"
 ---
 
 # hugging-face-evaluation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-evaluation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1935 | **Score:** 55.14/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4792 | **Score:** 15.14/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Add and manage evaluation results in Hugging Face model cards. Supports extracti
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (23836 bytes)
+- **Files in Skill Hierarchy:** 2 (23864 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-evaluation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-evaluation** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation/SKILL.md)

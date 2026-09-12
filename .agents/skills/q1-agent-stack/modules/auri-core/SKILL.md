@@ -31,9 +31,3 @@ Auri: assistente de voz inteligente (Alexa + Claude claude-opus-4-20250805). Vis
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/auri-core/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/auri-core/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **auri-core** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

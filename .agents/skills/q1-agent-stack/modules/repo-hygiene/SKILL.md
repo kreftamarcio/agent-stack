@@ -1,7 +1,6 @@
 ---
 name: repo-hygiene
 description: Use when the scheduled repo-hygiene workflow runs from GitHub Actions (or an operator dry-run) to scan the repository for small, certain docs/test/code hygiene issues and fix them as one batched branch.
-category: "Evals, Testing & Quality"
 ---
 
 # Repo Hygiene
@@ -148,9 +147,3 @@ record why the finding was not committed.
 - `<workdir>/pr-title.txt`, `<workdir>/pr-body.md` — fix phase only, and only
   when the branch has commits.
 - `<workdir>/failure.md` — only when blocked; English-only.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **repo-hygiene** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

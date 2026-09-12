@@ -4,16 +4,16 @@ description: "Security auditor for Laravel applications. Analyzes code for vulne
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 54.02
-rank: 3147
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/laravel-security-audit/SKILL.md"
+score: 14.02
+rank: 7343
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/laravel-security-audit/SKILL.md"
 ---
 
 # laravel-security-audit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/laravel-security-audit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3147 | **Score:** 54.02/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/laravel-security-audit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7343 | **Score:** 14.02/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Security auditor for Laravel applications. Analyzes code for vulnerabilities, mi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/laravel-security-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/laravel-security-audit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **laravel-security-audit** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/laravel-security-audit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/laravel-security-audit/SKILL.md)

@@ -2,7 +2,6 @@
 name: test-gap-audit
 description: Run a read-only audit for missing, weak, stale, or mis-scoped test coverage. If the user does not name a scope, audit the full repository and identify important code paths, routes, features, services, workflows, and contracts that lack proper tests. If the user names a feature, PR, branch, route, workflow, service, bug fix, API, security-sensitive path, or risky code change, focus only on that specific scope. Use when the user asks what tests are missing, whether coverage is enough, what regression tests to add, or how to prove a change is safe. This is not a general bug audit and not a security review; it evaluates whether behavior is covered by tests.
 license: MIT
-category: "Evals, Testing & Quality"
 ---
 
 # Test Gap Audit
@@ -174,9 +173,3 @@ request communication, at https://github.com/specialone0007/review-skills.
 - Use available shell, search, git, browser, CI, coverage, or MCP tools as appropriate.
 - If test execution is unavailable, continue with source and test inspection and state the limitation.
 - If the host supports inline review comments, emit them only for confirmed actionable test gaps and keep ranges tight.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **test-gap-audit** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

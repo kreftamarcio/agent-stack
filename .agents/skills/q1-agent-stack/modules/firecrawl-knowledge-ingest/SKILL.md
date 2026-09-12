@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Security & Compliance"
 ---
 
 # Firecrawl Knowledge Ingest
@@ -73,9 +72,3 @@ Use `source`, `url`, `extractedAt`, `totalArticles`, and `sections[]` with artic
 - Strip nav chrome, headers, and footers.
 - Track extraction progress and page failures.
 - Respect authentication boundaries.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-knowledge-ingest** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

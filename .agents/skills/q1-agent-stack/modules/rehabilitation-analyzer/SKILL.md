@@ -4,17 +4,17 @@ description: "\u5206\u6790\u5eb7\u590d\u8bad\u7ec3\u6570\u636e\u3001\u8bc6\u522b
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.74
-rank: 2033
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rehabilitation-analyzer/SKILL.md"
+score: 14.74
+rank: 4996
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rehabilitation-analyzer/SKILL.md"
 allowed_tools: "Read, Grep, Glob, Write, Edit"
 ---
 
 # rehabilitation-analyzer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/rehabilitation-analyzer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2033 | **Score:** 54.74/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/rehabilitation-analyzer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4996 | **Score:** 14.74/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ allowed_tools: "Read, Grep, Glob, Write, Edit"
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/rehabilitation-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rehabilitation-analyzer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **rehabilitation-analyzer** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/rehabilitation-analyzer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/rehabilitation-analyzer/SKILL.md)

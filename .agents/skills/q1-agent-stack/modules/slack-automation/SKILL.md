@@ -4,16 +4,16 @@ description: "Automate Slack workspace operations including messaging, search, c
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2938
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/slack-automation/SKILL.md"
+score: 14.21
+rank: 6911
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-automation-builder/skills/slack-automation/SKILL.md"
 ---
 
 # slack-automation
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/slack-automation/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2938 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-automation-builder/skills/slack-automation/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6911 | **Score:** 14.21/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `high`  
 
@@ -23,17 +23,11 @@ Automate Slack workspace operations including messaging, search, channel managem
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 1 (10106 bytes)
+- **Files in Skill Hierarchy:** 1 (10132 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/slack-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/slack-automation/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **slack-automation** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-automation-builder/skills/slack-automation/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-automation-builder/skills/slack-automation/SKILL.md)

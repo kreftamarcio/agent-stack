@@ -4,17 +4,17 @@ description: "Helps an AI agent provide non-judgmental, evidence-informed quit-s
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2830
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/quit-sponsor/SKILL.md"
+score: 14.21
+rank: 6679
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/quit-sponsor/SKILL.md"
 license: "MIT"
 ---
 
 # quit-sponsor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/quit-sponsor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2830 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/quit-sponsor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6679 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/quit-sponsor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/quit-sponsor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **quit-sponsor** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/quit-sponsor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/quit-sponsor/SKILL.md)

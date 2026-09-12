@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws sheets +append --help"
-category: "Security & Compliance"
 ---
 
 # sheets +append
@@ -54,9 +53,3 @@ gws sheets +append --spreadsheet ID --range "Sheet2!A1" --values 'Alice,100'
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-sheets](../gws-sheets/SKILL.md) — All read and write spreadsheets commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-sheets-append** (integration).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo googleworkspace.
-- Consulta a padrões canônicos de implementação e boas práticas.

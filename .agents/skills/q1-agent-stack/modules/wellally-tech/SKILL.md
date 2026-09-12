@@ -4,16 +4,16 @@ description: "Integrate multiple digital health data sources, connect to [WellAl
 category: "Education & Domain"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1718
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wellally-tech/SKILL.md"
+score: 17.21
+rank: 4401
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wellally-tech/SKILL.md"
 ---
 
 # wellally-tech
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wellally-tech/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1718 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wellally-tech/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4401 | **Score:** 17.21/100  
 > **Category:** Education & Domain  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Integrate multiple digital health data sources, connect to [WellAlly.tech](https
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wellally-tech/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wellally-tech/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wellally-tech** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wellally-tech/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wellally-tech/SKILL.md)

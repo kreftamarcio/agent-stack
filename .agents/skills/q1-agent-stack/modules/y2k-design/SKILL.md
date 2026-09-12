@@ -4,16 +4,16 @@ description: "Web and App implementation guide for Y2K Design. Trigger when user
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3087
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/y2k-design/SKILL.md"
+score: 14.21
+rank: 7217
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/y2k-design/SKILL.md"
 ---
 
 # y2k-design
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/y2k-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3087 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/y2k-design/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7217 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Web and App implementation guide for Y2K Design. Trigger when user wants chrome 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/y2k-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/y2k-design/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **y2k-design** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/y2k-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/y2k-design/SKILL.md)

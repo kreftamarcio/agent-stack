@@ -1,7 +1,6 @@
 ---
 name: breakdown-test
 description: 'Test Planning and Quality Assurance prompt that generates comprehensive test strategies, task breakdowns, and quality validation plans for GitHub projects.'
-category: "Evals, Testing & Quality"
 ---
 
 # Test Planning & Quality Assurance Prompt
@@ -364,9 +363,3 @@ Create comprehensive quality validation checkpoints:
 - **Documentation Completeness**: 100% test issues have complete template information
 
 This comprehensive test planning approach ensures thorough quality validation aligned with industry standards while maintaining efficient project management and clear accountability for all testing activities.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **breakdown-test** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

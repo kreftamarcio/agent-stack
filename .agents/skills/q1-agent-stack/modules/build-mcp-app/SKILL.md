@@ -2,7 +2,6 @@
 name: build-mcp-app
 description: This skill should be used when the user wants to build an "MCP app", add "interactive UI" or "widgets" to an MCP server, "render components in chat", build "MCP UI resources", make a tool that shows a "form", "picker", "dashboard" or "confirmation dialog" inline in the conversation, or mentions "apps SDK" in the context of MCP. Use AFTER the build-mcp-server skill has settled the deployment model, or when the user already knows they want UI widgets.
 version: 0.1.0
-category: "Coding, DevOps & Infra"
 ---
 
 # Build an MCP App (Interactive UI Widgets)
@@ -391,9 +390,3 @@ Open `http://localhost:3000/widget-preview?payload={"rows":[...]}` in a normal b
 - `references/payload-budgeting.md` — host tool-result size caps, prune-then-truncate, heavy assets via `callServerTool`
 - `references/abuse-protection.md` — Anthropic egress CIDRs, tiered rate limiting, `trust proxy`, response caching
 - `references/directory-checklist.md` — pre-flight for connector-directory submission
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **build-mcp-app** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

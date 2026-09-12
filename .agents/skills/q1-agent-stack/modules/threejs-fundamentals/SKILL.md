@@ -4,16 +4,16 @@ description: "Three.js scene setup, cameras, renderer, Object3D hierarchy, coord
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.91
-rank: 1995
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-fundamentals/SKILL.md"
+score: 14.91
+rank: 4919
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-fundamentals/SKILL.md"
 ---
 
 # threejs-fundamentals
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/threejs-fundamentals/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1995 | **Score:** 54.91/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/threejs-fundamentals/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4919 | **Score:** 14.91/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/threejs-fundamentals/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/threejs-fundamentals/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **threejs-fundamentals** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/threejs-fundamentals/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/threejs-fundamentals/SKILL.md)

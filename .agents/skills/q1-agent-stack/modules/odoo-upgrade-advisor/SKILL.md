@@ -4,16 +4,16 @@ description: "Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2749
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-upgrade-advisor/SKILL.md"
+score: 14.21
+rank: 6498
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-upgrade-advisor/SKILL.md"
 ---
 
 # odoo-upgrade-advisor
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-upgrade-advisor/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2749 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-upgrade-advisor/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6498 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs e
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-upgrade-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-upgrade-advisor/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-upgrade-advisor** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-upgrade-advisor/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-upgrade-advisor/SKILL.md)

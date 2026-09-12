@@ -5,7 +5,6 @@ allowed-tools:
   - "Read"
   - "Write"
   - "web_fetch"
-category: "Coding, DevOps & Infra"
 ---
 
 # Stitch SITE.md Skill
@@ -68,9 +67,3 @@ Analyze the input brief and translate it into the following sections:
 2. **Draft the structure**: Map the project details directly into the `SITE.md` format.
 3. **Write the file**: Write the output to `.stitch/SITE.md`. If the `.stitch/` directory does not exist, create it first.
 4. **Validate**: Verify that all seven sections of the `SITE.md` template are present and properly formatted.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **site-md** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

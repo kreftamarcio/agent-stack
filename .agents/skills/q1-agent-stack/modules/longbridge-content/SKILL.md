@@ -4,17 +4,17 @@ description: "Latest news articles, regulatory filings, community discussion top
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 53.32
-rank: 3315
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/longbridge-content/SKILL.md"
+score: 13.32
+rank: 7644
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/longbridge-content/SKILL.md"
 license: "MIT"
 ---
 
 # longbridge-content
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/longbridge-content/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3315 | **Score:** 53.32/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/longbridge-content/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7644 | **Score:** 13.32/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Latest news articles, regulatory filings, community discussion topics for listed
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/longbridge-content/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/longbridge-content/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **longbridge-content** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/longbridge-content/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/longbridge-content/SKILL.md)

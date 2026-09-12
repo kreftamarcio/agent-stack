@@ -4,16 +4,16 @@ description: "Production-ready patterns for dbt (data build tool) including mode
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.12
-rank: 3566
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dbt-transformation-patterns/SKILL.md"
+score: 12.12
+rank: 8177
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/dbt-transformation-patterns/SKILL.md"
 ---
 
 # dbt-transformation-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/dbt-transformation-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3566 | **Score:** 52.12/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-data-engineering/skills/dbt-transformation-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8177 | **Score:** 12.12/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -23,17 +23,11 @@ Production-ready patterns for dbt (data build tool) including model organization
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (14607 bytes)
+- **Files in Skill Hierarchy:** 2 (14633 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 0
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/dbt-transformation-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/dbt-transformation-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **dbt-transformation-patterns** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-data-engineering/skills/dbt-transformation-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-data-engineering/skills/dbt-transformation-patterns/SKILL.md)

@@ -9,7 +9,6 @@ metadata:
       bins:
         - gws
     cliHelp: "gws workflow +standup-report --help"
-category: "Security & Compliance"
 ---
 
 # workflow +standup-report
@@ -46,9 +45,3 @@ gws workflow +standup-report --format table
 
 - [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
 - [gws-workflow](../gws-workflow/SKILL.md) — All cross-service productivity workflows commands
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gws-workflow-standup-report** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

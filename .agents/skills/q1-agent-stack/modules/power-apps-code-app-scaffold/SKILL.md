@@ -1,7 +1,6 @@
 ---
 name: power-apps-code-app-scaffold
 description: 'Scaffold a complete Power Apps Code App project with PAC CLI setup, SDK integration, and connector configuration'
-category: "Coding, DevOps & Infra"
 ---
 
 # Power Apps Code Apps Project Scaffolding
@@ -145,9 +144,3 @@ const photoData = await Office365UsersService.UserPhoto_V2(profile.data.id);
 6. Best practices implementation examples
 
 Ensure the generated project follows Microsoft's official Power Apps Code Apps documentation and samples from https://github.com/microsoft/PowerAppsCodeApps, and can be successfully deployed to Power Platform using the `pac code push` command.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-apps-code-app-scaffold** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

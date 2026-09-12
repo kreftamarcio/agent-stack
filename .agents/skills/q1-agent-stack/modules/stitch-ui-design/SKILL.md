@@ -4,16 +4,16 @@ description: "Expert guidance for crafting effective prompts in Google Stitch, t
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1701
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/stitch-ui-design/SKILL.md"
+score: 17.21
+rank: 4363
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/stitch-ui-design/SKILL.md"
 ---
 
 # stitch-ui-design
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/stitch-ui-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1701 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/stitch-ui-design/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4363 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Expert guidance for crafting effective prompts in Google Stitch, the AI-powered 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/stitch-ui-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/stitch-ui-design/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **stitch-ui-design** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/stitch-ui-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/stitch-ui-design/SKILL.md)

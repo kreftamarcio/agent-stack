@@ -4,17 +4,17 @@ description: "Generate, refine, validate, and render diagrams from natural langu
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1586
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/diagram-generator/SKILL.md"
+score: 17.21
+rank: 4112
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/diagram-generator/SKILL.md"
 license: "MIT"
 ---
 
 # diagram-generator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/diagram-generator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1586 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/diagram-generator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4112 | **Score:** 17.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Generate, refine, validate, and render diagrams from natural language, notes, co
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/diagram-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/diagram-generator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **diagram-generator** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/diagram-generator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/diagram-generator/SKILL.md)

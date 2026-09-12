@@ -1,7 +1,6 @@
 ---
 name: copilot-instructions-blueprint-generator
 description: 'Technology-agnostic blueprint generator for creating comprehensive copilot-instructions.md files that guide GitHub Copilot to produce code consistent with project standards, architecture patterns, and exact technology versions by analyzing existing codebase patterns and avoiding assumptions.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Copilot Instructions Blueprint Generator
@@ -293,9 +292,3 @@ Important: Only include guidance based on patterns actually observed in the code
 ## Expected Output
 
 A comprehensive copilot-instructions.md file that will guide GitHub Copilot to produce code that is perfectly compatible with your existing technology versions and follows your established patterns and architecture.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **copilot-instructions-blueprint-generator** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

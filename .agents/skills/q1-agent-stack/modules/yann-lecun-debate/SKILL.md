@@ -4,16 +4,16 @@ description: "Sub-skill de debates e posi\u00e7\u00f5es de Yann LeCun. Cobre cr\
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3088
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yann-lecun-debate/SKILL.md"
+score: 14.21
+rank: 7219
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yann-lecun-debate/SKILL.md"
 ---
 
 # yann-lecun-debate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/yann-lecun-debate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3088 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/yann-lecun-debate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7219 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detal
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/yann-lecun-debate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yann-lecun-debate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **yann-lecun-debate** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/yann-lecun-debate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yann-lecun-debate/SKILL.md)

@@ -1,7 +1,6 @@
 ---
 name: convex-seed
 description: "Seed or import data into the Convex database."
-category: "Data, ML & Research"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/seed.json — do not edit by hand. -->
@@ -22,9 +21,3 @@ Populate tables via an internalMutation seed function (re-runnable) or `npx conv
 - Seed via internalMutation or convex import, matching validators.
 - Make seeding idempotent.
 - Never seed secrets/PII into a shared deployment.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-seed** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Fine-tune and post-train LLMs with Unsloth Core on a single consum
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3045
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unsloth-finetuning/SKILL.md"
+score: 14.21
+rank: 7136
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unsloth-finetuning/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # unsloth-finetuning
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unsloth-finetuning/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3045 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unsloth-finetuning/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7136 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unsloth-finetuning/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unsloth-finetuning/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unsloth-finetuning** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unsloth-finetuning/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unsloth-finetuning/SKILL.md)

@@ -4,16 +4,16 @@ description: "Darwinian idea evolution engine \u2014 toss rough ideas onto an ev
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 53.97
-rank: 3169
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/idea-darwin/SKILL.md"
+score: 13.97
+rank: 7389
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/idea-darwin/SKILL.md"
 ---
 
 # idea-darwin
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/idea-darwin/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3169 | **Score:** 53.97/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/idea-darwin/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7389 | **Score:** 13.97/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Darwinian idea evolution engine — toss rough ideas onto an evolution island, l
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/idea-darwin/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/idea-darwin/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **idea-darwin** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/idea-darwin/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/idea-darwin/SKILL.md)

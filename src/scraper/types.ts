@@ -2,8 +2,21 @@ import { z } from "zod";
 import { SkillDomainSchema, SkillStatusSchema } from "../skills-registry/contract.js";
 
 /**
- * 🌐 Q1 AGENT STACK — EXTREME SKILL SCRAPER CONTRATOS TIPADOS (Zod)
+ * 🌐 SKI — EXTREME SKILL SCRAPER CONTRATOS TIPADOS (Zod)
+ * Topologia de dados estrita para orquestração de scraping distribuído,
+ * motores de mineração multi-cloud e ingestão determinística.
  */
+
+export const DiscoveryEngineSchema = z.enum([
+  "github-tree",
+  "github-search",
+  "crawlforge",
+  "zyte",
+  "firecrawl",
+  "tavily",
+  "direct-url",
+]);
+export type DiscoveryEngine = z.infer<typeof DiscoveryEngineSchema>;
 
 export const ScraperSourceSchema = z
   .object({
@@ -11,13 +24,36 @@ export const ScraperSourceSchema = z
     name: z.string().min(1),
     repo: z.string().min(1),
     branch: z.string().default("main"),
-    type: z.enum(["github-repo", "github-raw", "gitlab-api", "curated-manifest"]),
+    type: z.enum([
+      "github-repo",
+      "github-raw",
+      "gitlab-api",
+      "curated-manifest",
+      "crawlforge",
+      "zyte",
+      "firecrawl",
+      "tavily",
+    ]),
     defaultDomain: SkillDomainSchema.default("automation"),
     subpath: z.string().default(""),
+    description: z.string().optional(),
+    tags: z.array(z.string()).default([]),
   })
   .strict();
 
 export type ScraperSource = z.infer<typeof ScraperSourceSchema>;
+
+export const DiscoveryTargetSchema = z
+  .object({
+    repo: z.string().min(3),
+    branch: z.string().default("main"),
+    prefix: z.string().default(""),
+    category: z.string().default("general"),
+    tags: z.array(z.string()).optional(),
+  })
+  .strict();
+
+export type DiscoveryTarget = z.infer<typeof DiscoveryTargetSchema>;
 
 export const ScrapedSkillCandidateSchema = z
   .object({
@@ -35,6 +71,7 @@ export const ScrapedSkillCandidateSchema = z
     passedAudit: z.boolean(),
     rejectionReason: z.string().optional(),
     content: z.string(),
+    metadata: z.record(z.unknown()).optional(),
   })
   .strict();
 
@@ -49,7 +86,24 @@ export const ScraperRunReportSchema = z
     totalRejected: z.number().int().nonnegative(),
     totalIngested: z.number().int().nonnegative(),
     candidates: z.array(ScrapedSkillCandidateSchema),
+    errors: z.array(z.string()).default([]),
   })
   .strict();
 
 export type ScraperRunReport = z.infer<typeof ScraperRunReportSchema>;
+
+export const ScraperCliOptionsSchema = z
+  .object({
+    concurrency: z.number().int().min(1).max(50).default(12),
+    minScore: z.number().int().min(1).max(8).default(4),
+    autoIngest: z.boolean().default(false),
+    autoCommit: z.boolean().default(false),
+    useCrawlForge: z.boolean().default(true),
+    useGitHubSearch: z.boolean().default(true),
+    searchQuery: z.string().optional(),
+    targetRepo: z.string().optional(),
+    outputDir: z.string().default("reports"),
+  })
+  .strict();
+
+export type ScraperCliOptions = z.infer<typeof ScraperCliOptionsSchema>;

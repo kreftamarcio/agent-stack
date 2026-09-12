@@ -4,17 +4,17 @@ description: "Freeze PRD, technical design, and acceptance criteria before mediu
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1699
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/spec-driven-loop/SKILL.md"
+score: 17.21
+rank: 4359
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/spec-driven-loop/SKILL.md"
 license: "MIT"
 ---
 
 # spec-driven-loop
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/spec-driven-loop/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1699 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/spec-driven-loop/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4359 | **Score:** 17.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Freeze PRD, technical design, and acceptance criteria before medium-to-large Cod
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/spec-driven-loop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/spec-driven-loop/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **spec-driven-loop** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/spec-driven-loop/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/spec-driven-loop/SKILL.md)

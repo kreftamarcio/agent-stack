@@ -2,7 +2,6 @@
 name: remotion-markup
 description: Content, animation and effects best practices
 version: 4.0.522
-category: "Design, Frontend & Creative"
 ---
 
 This is guidance for writing Remotion React Markup.
@@ -364,9 +363,3 @@ npx remotion still [composition-id] --scale=0.25 --frame=30
 ```
 
 At 30 fps, `--frame=30` is the one-second mark (`--frame` is zero-based).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **remotion-markup** (design).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Remotion.
-- Consulta a padrões canônicos de implementação e boas práticas.

@@ -4,16 +4,16 @@ description: "Build content-focused websites with Astro \u2014 zero JS by defaul
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2119
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/astro/SKILL.md"
+score: 14.21
+rank: 5164
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/astro/SKILL.md"
 ---
 
 # astro
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/astro/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2119 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/astro/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5164 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Build content-focused websites with Astro — zero JS by default, islands archit
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/astro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/astro/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **astro** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/astro/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/astro/SKILL.md)

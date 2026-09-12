@@ -11,7 +11,6 @@ inputs:
   - name: FIRECRAWL_API_KEY
     description: Firecrawl API key for hosted Firecrawl requests.
     required: true
-category: "Data, ML & Research"
 ---
 
 # Firecrawl Market Research
@@ -74,9 +73,3 @@ output: [json/markdown]
 - Note conflicting data across sources.
 - Include period and unit for every metric.
 - Do not provide financial advice.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firecrawl-market-research** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firecrawl).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

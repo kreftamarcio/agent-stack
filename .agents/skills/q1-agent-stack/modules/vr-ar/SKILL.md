@@ -4,16 +4,16 @@ description: "VR/AR development principles. Comfort, interaction, performance re
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.78
-rank: 3436
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/vr-ar/SKILL.md"
+score: 12.78
+rank: 7903
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/vr-ar/SKILL.md"
 ---
 
 # vr-ar
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/game-development/vr-ar/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3436 | **Score:** 52.78/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/game-development/vr-ar/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7903 | **Score:** 12.78/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ VR/AR development principles. Comfort, interaction, performance requirements.
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/game-development/vr-ar/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/game-development/vr-ar/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **vr-ar** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/game-development/vr-ar/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/game-development/vr-ar/SKILL.md)

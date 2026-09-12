@@ -4,16 +4,16 @@ description: "Structured task planning with clear breakdowns, dependencies, and 
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.0
-rank: 3158
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/plan-writing/SKILL.md"
+score: 14.0
+rank: 7365
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/plan-writing/SKILL.md"
 ---
 
 # plan-writing
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/plan-writing/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3158 | **Score:** 54.0/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/plan-writing/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7365 | **Score:** 14.0/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Structured task planning with clear breakdowns, dependencies, and verification c
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/plan-writing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/plan-writing/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **plan-writing** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/plan-writing/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/plan-writing/SKILL.md)

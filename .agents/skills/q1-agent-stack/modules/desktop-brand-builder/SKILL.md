@@ -1,7 +1,6 @@
 ---
 name: desktop-brand-builder
 description: Generate a branded Qwen Code desktop package from the Tauri desktop shell using a minimal brandId and logo. Use when the user wants a custom, white-label, or rebranded desktop client, installer, DMG/EXE/AppImage/deb, or one-click brand build on top of packages/desktop-shell.
-category: "Coding, DevOps & Infra"
 ---
 
 # Desktop Brand Builder (Tauri shell)
@@ -221,9 +220,3 @@ in the same clone** — the script is single-use. The "preserve the build
 directory" guidance is for post-mortem debugging, not for retrying the
 brand step. If the brand config was wrong, discard the clone and start
 fresh.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **desktop-brand-builder** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

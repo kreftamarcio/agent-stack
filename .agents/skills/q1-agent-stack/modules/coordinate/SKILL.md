@@ -3,7 +3,6 @@ name: coordinate
 description: Coordinate a small team of Qwen Code teammates with enforced read-only workers, an optional worktree-pinned writer, shared tasks, peer messages, and existing Agent View tabs. Invoke explicitly with /coordinate.
 argument-hint: '<goal>'
 disable-model-invocation: true
-category: "Coding, DevOps & Infra"
 ---
 
 # Coordinate Qwen Code Teammates
@@ -51,9 +50,3 @@ If the Agent Team tools are unavailable, say that `experimental.agentTeam` must 
 - Finish implementation before running the smallest relevant verification once.
 
 Return the outcome, material evidence or disagreements, changes made by the leader, verification, and remaining risks.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **coordinate** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Alibaba (Qwen).
-- Consulta a padrões canônicos de implementação e boas práticas.

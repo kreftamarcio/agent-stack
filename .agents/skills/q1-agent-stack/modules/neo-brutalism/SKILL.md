@@ -4,16 +4,16 @@ description: "Web and App implementation guide for Neo-Brutalism. Trigger when u
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2719
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/neo-brutalism/SKILL.md"
+score: 14.21
+rank: 6429
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/neo-brutalism/SKILL.md"
 ---
 
 # neo-brutalism
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/design-it/neo-brutalism/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2719 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/design-it/neo-brutalism/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6429 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Web and App implementation guide for Neo-Brutalism. Trigger when user wants thic
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/design-it/neo-brutalism/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/design-it/neo-brutalism/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **neo-brutalism** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/design-it/neo-brutalism/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/design-it/neo-brutalism/SKILL.md)

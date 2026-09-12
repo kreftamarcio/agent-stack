@@ -1,7 +1,6 @@
 ---
 name: mcp-cli
 description: Interface for MCP (Model Context Protocol) servers via CLI. Use when you need to interact with external tools, APIs, or data sources through MCP servers, list available MCP servers/tools, or call MCP tools from command line.
-category: "Coding, DevOps & Infra"
 ---
 
 # MCP-CLI
@@ -77,9 +76,3 @@ mcp-cli filesystem/search_files '{"path": "src/", "pattern": "*.ts"}' --json | j
 - `1`: Client error (bad args, missing config)
 - `2`: Server error (tool failed)
 - `3`: Network error
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **mcp-cli** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

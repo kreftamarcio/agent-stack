@@ -4,16 +4,16 @@ description: "Generate images and videos using fal.ai AI models"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 51.88
-rank: 3631
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-generate/SKILL.md"
+score: 11.88
+rank: 8323
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-generate/SKILL.md"
 ---
 
 # fal-generate
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fal-generate/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3631 | **Score:** 51.88/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fal-generate/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8323 | **Score:** 11.88/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Generate images and videos using fal.ai AI models
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fal-generate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-generate/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fal-generate** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fal-generate/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-generate/SKILL.md)

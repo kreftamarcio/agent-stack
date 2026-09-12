@@ -4,16 +4,16 @@ description: "AI-powered image editing with style transfer and object removal"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 51.94
-rank: 3621
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-image-edit/SKILL.md"
+score: 11.94
+rank: 8305
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-image-edit/SKILL.md"
 ---
 
 # fal-image-edit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fal-image-edit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3621 | **Score:** 51.94/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fal-image-edit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8305 | **Score:** 11.94/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ AI-powered image editing with style transfer and object removal
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fal-image-edit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fal-image-edit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **fal-image-edit** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fal-image-edit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fal-image-edit/SKILL.md)

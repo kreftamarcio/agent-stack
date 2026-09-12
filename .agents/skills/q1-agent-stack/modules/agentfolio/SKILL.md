@@ -4,16 +4,16 @@ description: "Skill for discovering and researching autonomous AI agents, tools,
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.19
-rank: 3101
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agentfolio/SKILL.md"
+score: 14.19
+rank: 7246
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agentfolio/SKILL.md"
 ---
 
 # agentfolio
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/agentfolio/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3101 | **Score:** 54.19/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/agentfolio/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7246 | **Score:** 14.19/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Skill for discovering and researching autonomous AI agents, tools, and ecosystem
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/agentfolio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/agentfolio/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **agentfolio** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/agentfolio/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/agentfolio/SKILL.md)

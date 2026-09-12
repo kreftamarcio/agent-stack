@@ -4,16 +4,16 @@ description: "Expert in launching small, focused SaaS products fast - the indie 
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 55.39
-rank: 1892
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/micro-saas-launcher/SKILL.md"
+score: 15.39
+rank: 4712
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher/SKILL.md"
 ---
 
 # micro-saas-launcher
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/micro-saas-launcher/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1892 | **Score:** 55.39/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4712 | **Score:** 15.39/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -23,17 +23,11 @@ Expert in launching small, focused SaaS products fast - the indie hacker approac
 ## Validation & Provenance
 - **Standard Compliant Name:** True
 - **Frontmatter Present:** True
-- **Files in Skill Hierarchy:** 2 (12739 bytes)
+- **Files in Skill Hierarchy:** 2 (12763 bytes)
 - **Embedded Scripts:** 0
 - **Embedded References:** 1
 - **Upstream Stars:** 46120 | **Forks:** 6738
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/micro-saas-launcher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/micro-saas-launcher/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **micro-saas-launcher** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher/SKILL.md)

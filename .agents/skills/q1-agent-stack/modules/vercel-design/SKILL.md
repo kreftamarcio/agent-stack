@@ -1,24 +1,8 @@
 ---
-name: "vercel-design"
+name: vercel-design
 description: "Vercel 设计指南 - 构建高质量 Web 应用的最佳实践，包含现代 UI/UX 原则、性能优化和无障碍标准。"
-category: "Documents, Automation & Office"
-score: 80.0
-rank: 9999
-version: "1.0.0"
-author: "Q1 Agent Stack & Ecosystem"
 ---
 
-# vercel-design
-
-## Quando Usar / Triggers de Ativação
-Esta habilidade é ativada em pipelines autônomos quando identificada a intenção funcional correspondente.
-
-## Contratos Zod & Circuit Breakers
-- maxAttempts: 3
-- timeoutMs: 120000
-- evidenceRequired: true
-
-## Descrição e Fluxo Operacional
 # Vercel 设计指南技能
 
 Vercel 设计原则和最佳实践的全面参考。在构建 Web 应用程序时使用此技能以确保：

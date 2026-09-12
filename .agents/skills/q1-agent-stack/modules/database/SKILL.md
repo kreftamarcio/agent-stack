@@ -4,16 +4,16 @@ description: "Database development and operations workflow covering SQL, NoSQL, 
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 53.95
-rank: 3172
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database/SKILL.md"
+score: 13.95
+rank: 7393
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database/SKILL.md"
 ---
 
 # database
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/database/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3172 | **Score:** 53.95/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/database/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7393 | **Score:** 13.95/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Database development and operations workflow covering SQL, NoSQL, database desig
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/database/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **database** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/database/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/database/SKILL.md)

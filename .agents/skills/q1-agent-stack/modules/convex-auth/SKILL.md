@@ -1,7 +1,6 @@
 ---
 name: convex-auth
 description: "Add authentication (passkeys/OAuth) to the current Convex app, including the auth.config.ts wiring."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/auth.json — do not edit by hand. -->
@@ -28,9 +27,3 @@ Install and wire @convex-dev/auth for the current app: a provider (passkeys by d
 - Passkeys by default; only switch to password/OAuth on explicit request.
 - Install any shadcn/ui primitive you import up front (`npx shadcn@latest add ...`); a missing @/components/ui/* is a hard build failure.
 - Verify a real sign-in works before finishing.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-auth** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

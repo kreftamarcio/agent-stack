@@ -4,16 +4,16 @@ description: "Evaluate, adapt, and safely install Context Kit personal context a
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2353
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context-kit/SKILL.md"
+score: 14.21
+rank: 5634
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/context-kit/SKILL.md"
 ---
 
 # context-kit
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/context-kit/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2353 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills-claude/skills/context-kit/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5634 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Evaluate, adapt, and safely install Context Kit personal context artifacts for C
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/context-kit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/context-kit/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **context-kit** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills-claude/skills/context-kit/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills-claude/skills/context-kit/SKILL.md)

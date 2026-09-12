@@ -4,16 +4,16 @@ description: "Builds two parameterized UI modes\u2014\u6d41\u5149\u6ea2\u5f69\u7
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 61.21
-rank: 1418
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/liuguang-banlan-ui/SKILL.md"
+score: 21.21
+rank: 3816
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/liuguang-banlan-ui/SKILL.md"
 ---
 
 # liuguang-banlan-ui
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/liuguang-banlan-ui/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1418 | **Score:** 61.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/liuguang-banlan-ui/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3816 | **Score:** 21.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五�
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/liuguang-banlan-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/liuguang-banlan-ui/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **liuguang-banlan-ui** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/liuguang-banlan-ui/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/liuguang-banlan-ui/SKILL.md)

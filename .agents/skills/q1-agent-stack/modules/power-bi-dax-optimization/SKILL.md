@@ -1,7 +1,6 @@
 ---
 name: power-bi-dax-optimization
 description: 'Comprehensive Power BI DAX formula optimization prompt for improving performance, readability, and maintainability of DAX calculations.'
-category: "AI Agents & LLM Engineering"
 ---
 
 # Power BI DAX Formula Optimizer
@@ -172,9 +171,3 @@ Sales Growth = ([Total Sales] - CALCULATE([Total Sales], PARALLELPERIOD('Date'[D
 ```
 
 This calculates year-over-year sales growth and is used in several report visuals. Current performance is slow when filtering by multiple dimensions."
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **power-bi-dax-optimization** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

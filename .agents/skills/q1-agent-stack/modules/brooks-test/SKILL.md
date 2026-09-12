@@ -4,17 +4,17 @@ description: "Review test-suite quality using established testing literature; id
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 52.45
-rank: 3506
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-test/SKILL.md"
+score: 12.45
+rank: 8048
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-test/SKILL.md"
 license: "MIT"
 ---
 
 # brooks-test
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/brooks-test/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3506 | **Score:** 52.45/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/brooks-test/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8048 | **Score:** 12.45/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Review test-suite quality using established testing literature; identify brittle
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/brooks-test/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/brooks-test/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **brooks-test** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/brooks-test/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/brooks-test/SKILL.md)

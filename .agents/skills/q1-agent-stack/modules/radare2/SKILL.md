@@ -4,17 +4,17 @@ description: "Drive the radare2 CLI for binary reconnaissance, disassembly, anal
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1683
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radare2/SKILL.md"
+score: 17.21
+rank: 4322
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radare2/SKILL.md"
 license: "MIT"
 ---
 
 # radare2
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/radare2/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1683 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/radare2/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4322 | **Score:** 17.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/radare2/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/radare2/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **radare2** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/radare2/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/radare2/SKILL.md)

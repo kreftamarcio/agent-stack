@@ -4,16 +4,16 @@ description: "Iterate on a PR until CI passes. Use when you need to fix CI failu
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2602
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/iterate-pr/SKILL.md"
+score: 14.21
+rank: 6179
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iterate-pr/SKILL.md"
 ---
 
 # iterate-pr
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/iterate-pr/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2602 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/iterate-pr/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6179 | **Score:** 14.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Iterate on a PR until CI passes. Use when you need to fix CI failures, address r
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/iterate-pr/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/iterate-pr/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **iterate-pr** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/iterate-pr/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/iterate-pr/SKILL.md)

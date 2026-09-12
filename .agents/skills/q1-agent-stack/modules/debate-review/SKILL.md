@@ -4,9 +4,9 @@ description: "Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 58.21
-rank: 1500
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debate-review/SKILL.md"
+score: 18.21
+rank: 3945
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debate-review/SKILL.md"
 license: "MIT"
 compatibility: "Requires Node 18+, Git 2.31+ for Azure DevOps, `gh` (GitHub), `glab` (GitLab) or `az` (Azure DevOps) authenticated, and delegate-skills installed for the main/debate lanes."
 ---
@@ -14,8 +14,8 @@ compatibility: "Requires Node 18+, Git 2.31+ for Azure DevOps, `gh` (GitHub), `g
 # debate-review
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/debate-review/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1500 | **Score:** 58.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/debate-review/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3945 | **Score:** 18.21/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -32,10 +32,4 @@ Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local wor
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/debate-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/debate-review/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **debate-review** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/debate-review/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/debate-review/SKILL.md)

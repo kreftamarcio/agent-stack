@@ -4,17 +4,17 @@ description: "Generate favicons from a source image"
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2478
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/favicon/SKILL.md"
+score: 14.21
+rank: 5908
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/favicon/SKILL.md"
 allowed_tools: "Bash(magick *), Bash(which *), Bash(cp *), Bash(mkdir *)"
 ---
 
 # favicon
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/favicon/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2478 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/favicon/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5908 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `low`  
 
@@ -31,10 +31,4 @@ Generate favicons from a source image
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/favicon/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/favicon/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **favicon** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/favicon/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/favicon/SKILL.md)

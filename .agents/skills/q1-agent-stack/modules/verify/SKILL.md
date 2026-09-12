@@ -1,7 +1,6 @@
 ---
 name: verify
 description: Verify harness changes end-to-end without docker — drive the real pinned CLI against a header-capturing stub server with the exact env resolve_auth_env() produces.
-category: "Coding, DevOps & Infra"
 ---
 
 # Verifying harness changes on a docker-less host
@@ -41,9 +40,3 @@ directly with the env dict the harness would inject via `docker -e`.
 - For the interactive-skills surface, copy `.claude/settings.json` into a
   fresh temp dir and run the host `claude` from there (with ambient
   `ANTHROPIC_CUSTOM_HEADERS` unset so settings.json is the only source).
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **verify** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Anthropic).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

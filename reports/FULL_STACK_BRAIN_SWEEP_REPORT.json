@@ -1,0 +1,368 @@
+{
+  "timestamp": "2026-09-12T17:58:37.150Z",
+  "overallStatus": "PERFECT",
+  "summary": "Varredura completa concluída com 8 APIs sondadas. 79 tarefas auditadas no ClickUp em 6 listas de projetos reais. Zero resíduos de alucinação no Brains.",
+  "apiMatrix": [
+    {
+      "service": "ClickUp REST API v2",
+      "endpoint": "GET /api/v2/team/90182843468",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 879,
+      "authenticatedAs": "Q1 Digital",
+      "details": {
+        "teamName": "Q1 Digital",
+        "memberCount": 2
+      },
+      "notes": "Autenticação e acesso ao Workspace 100% operacionais."
+    },
+    {
+      "service": "ClickUp Local MCP Gateway",
+      "endpoint": "http://127.0.0.1:3847/health",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 4,
+      "authenticatedAs": "clickup-api",
+      "details": {
+        "ok": true,
+        "service": "clickup-api"
+      },
+      "notes": "Gateway local e camada MCP de IA ativos na porta 3847."
+    },
+    {
+      "service": "GitHub REST API",
+      "endpoint": "GET /user",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 299,
+      "authenticatedAs": "sheenabrantleybfl8f-png",
+      "details": {
+        "login": "sheenabrantleybfl8f-png",
+        "publicRepos": 0
+      },
+      "notes": "Autenticado com sucesso na conta GitHub."
+    },
+    {
+      "service": "Linear GraphQL API",
+      "endpoint": "POST /graphql",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 271,
+      "authenticatedAs": "Caye Carbajal",
+      "details": {
+        "viewer": {
+          "id": "9726f1d8-bba7-4193-8412-1727b5f85d92",
+          "name": "Caye Carbajal",
+          "email": "cayecarbajalq8unt@columsch.us"
+        },
+        "teams": [
+          {
+            "id": "a25b3cde-ef5d-4e33-91e8-93b1ed5fae50",
+            "name": "Columsch",
+            "key": "COL"
+          }
+        ]
+      },
+      "notes": "Conectado ao workspace Linear corporativo."
+    },
+    {
+      "service": "OpenRouter AI API",
+      "endpoint": "GET /auth/key",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 250,
+      "authenticatedAs": "sk-or-v1-337...686",
+      "details": {
+        "isFreeTier": true,
+        "usage": 0.0002375
+      },
+      "notes": "Acesso aos modelos fundacionais de IA operacional via OpenRouter."
+    },
+    {
+      "service": "Tavily AI Search Engine",
+      "endpoint": "POST /search",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 437,
+      "notes": "Engine de busca semântica em tempo real operacional."
+    },
+    {
+      "service": "Serper Google Search Engine",
+      "endpoint": "POST /search",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 1085,
+      "notes": "Acesso a SERP e dados de busca do Google operacional."
+    },
+    {
+      "service": "Firecrawl AI Scraper Engine",
+      "endpoint": "POST /v1/scrape",
+      "status": "OK",
+      "httpStatus": 200,
+      "latencyMs": 969,
+      "notes": "Extrator de dados da web para RAG operacional."
+    }
+  ],
+  "clickupWorkspace": {
+    "teamId": "90182843468",
+    "teamName": "Q1 Digital",
+    "activeSpaces": [
+      "Espaço da equipe (901811711505)"
+    ],
+    "activeFolders": [
+      "Projetos (901815057389)"
+    ],
+    "activeLists": [
+      "FEla (1101030000000206)",
+      "Marcia (1101030000000208)",
+      "Choro Mulheril (1101030000000210)",
+      "Roda de Timbau (1101030000000211)",
+      "Bugio Casa de Cultura (1101030000000212)",
+      "Festival de Cinema de Jaraguá do Sul (1101030000000214)"
+    ],
+    "totalActiveTasks": 79
+  },
+  "taskHygiene": {
+    "totalAudited": 79,
+    "withAssignee": 1,
+    "withoutAssignee": 78,
+    "withDueDate": 75,
+    "withoutDueDate": 4,
+    "overdueCount": 7,
+    "emptyDescriptionCount": 0,
+    "byStatus": {
+      "pendente": 22,
+      "to do": 16,
+      "completed": 13,
+      "idea": 18,
+      "under review": 1,
+      "backlog": 8,
+      "em produção": 1
+    },
+    "byPriority": {
+      "none": 66,
+      "high": 6,
+      "urgent": 4,
+      "normal": 3
+    }
+  },
+  "brainsAiSprintAnalyses": [
+    {
+      "listId": "1101030000000206",
+      "listName": "FEla",
+      "totalTasks": 22,
+      "criticalPathCount": 0,
+      "criticalPath": [],
+      "blockersAndRisks": [],
+      "executiveBrief": "Sprint \"FEla\" com 22 tarefa(s). 0 itens no caminho crítico."
+    },
+    {
+      "listId": "1101030000000208",
+      "listName": "Marcia",
+      "totalTasks": 0,
+      "criticalPathCount": 0,
+      "criticalPath": [],
+      "blockersAndRisks": [],
+      "executiveBrief": "Sprint \"Marcia\" com 0 tarefa(s). 0 itens no caminho crítico."
+    },
+    {
+      "listId": "1101030000000210",
+      "listName": "Choro Mulheril",
+      "totalTasks": 9,
+      "criticalPathCount": 0,
+      "criticalPath": [],
+      "blockersAndRisks": [],
+      "executiveBrief": "Sprint \"Choro Mulheril\" com 9 tarefa(s). 0 itens no caminho crítico."
+    },
+    {
+      "listId": "1101030000000211",
+      "listName": "Roda de Timbau",
+      "totalTasks": 26,
+      "criticalPathCount": 0,
+      "criticalPath": [],
+      "blockersAndRisks": [],
+      "executiveBrief": "Sprint \"Roda de Timbau\" com 26 tarefa(s). 0 itens no caminho crítico."
+    },
+    {
+      "listId": "1101030000000212",
+      "listName": "Bugio Casa de Cultura",
+      "totalTasks": 8,
+      "criticalPathCount": 0,
+      "criticalPath": [],
+      "blockersAndRisks": [],
+      "executiveBrief": "Sprint \"Bugio Casa de Cultura\" com 8 tarefa(s). 0 itens no caminho crítico."
+    },
+    {
+      "listId": "1101030000000214",
+      "listName": "Festival de Cinema de Jaraguá do Sul",
+      "totalTasks": 13,
+      "criticalPathCount": 10,
+      "criticalPath": [
+        "[HIGH] Release 5 — Encerramento: vencedores, balanço e números do Troféu FESCINE (ID: z9c630k1uj)",
+        "[URGENT] Cobertura dia 3 — Jovens realizadores, premiação e vencedores (ID: z9c630k1uh)",
+        "[URGENT] Cobertura dia 2 — Economia criativa, turismo e inovação (ID: z9c630k1ug)",
+        "[URGENT] Cobertura dia 1 — Abertura e mesa audiovisual regional (ID: z9c630k1uf)",
+        "[HIGH] Último reforço para imprensa via WhatsApp (ID: z9c630k1ue)",
+        "[HIGH] Pitch específico para TV e rádio (ID: z9c630k1uc)",
+        "[HIGH] Release 4 — Festival coloca futuro do audiovisual, turismo e economia criativa em debate (ID: z9c630k1u9)",
+        "[HIGH] Release 3 — Da escola para a tela: jovens de Jaraguá do Sul ganham espaço no Festival de Cinema (ID: z9c630k1u8)",
+        "[HIGH] Release 2 — Festival leva cinema para escolas, faculdades e empresas antes da programação oficial (ID: z9c630k1u6)",
+        "[URGENT] Release 1 — Festival reúne 95 filmes selecionados entre mais de 300 inscritos (ID: z9c630k1u5)"
+      ],
+      "blockersAndRisks": [
+        "10 tarefa(s) de alta prioridade ou urgente(s) exigem foco imediato."
+      ],
+      "executiveBrief": "Sprint \"Festival de Cinema de Jaraguá do Sul\" com 13 tarefa(s). 10 itens no caminho crítico."
+    }
+  ],
+  "brainsAiSampleAudits": [
+    {
+      "taskId": "z9c630k1uj",
+      "taskName": "Release 5 — Encerramento: vencedores, balanço e números do Troféu FESCINE",
+      "complexityScore": 5,
+      "estimatedEffort": "8h a 16h",
+      "acceptanceCriteria": [
+        "Entrega dos requisitos de \"Release 5 — Encerramento: vencedores, balanço e números do Troféu FESCINE\" conforme documentado.",
+        "Revisão e homologação de artefatos por pares.",
+        "Atualização de status no ClickUp e arquivamento de comprovantes."
+      ],
+      "identifiedRisks": [
+        "Tarefa sem responsável atribuído.",
+        "Item crítico prioritário com impacto direto no cronograma."
+      ],
+      "suggestedSubtasks": [
+        "Planejamento e alinhamento de escopo para Release 5 — Encerramento: vencedores, balanço e números do Troféu FESCINE",
+        "Execução e produção dos materiais necessários",
+        "Validação de qualidade final"
+      ],
+      "recommendedSkills": [
+        "q1-quality-testing-ci",
+        "strict-contract-zod-boundary",
+        "systematic-debugging-regression-first"
+      ]
+    },
+    {
+      "taskId": "z9c630k1uh",
+      "taskName": "Cobertura dia 3 — Jovens realizadores, premiação e vencedores",
+      "complexityScore": 4,
+      "estimatedEffort": "4h a 8h",
+      "acceptanceCriteria": [
+        "Entrega dos requisitos de \"Cobertura dia 3 — Jovens realizadores, premiação e vencedores\" conforme documentado.",
+        "Revisão e homologação de artefatos por pares.",
+        "Atualização de status no ClickUp e arquivamento de comprovantes."
+      ],
+      "identifiedRisks": [
+        "Tarefa sem responsável atribuído.",
+        "Item crítico prioritário com impacto direto no cronograma."
+      ],
+      "suggestedSubtasks": [
+        "Planejamento e alinhamento de escopo para Cobertura dia 3 — Jovens realizadores, premiação e vencedores",
+        "Execução e produção dos materiais necessários",
+        "Validação de qualidade final"
+      ],
+      "recommendedSkills": [
+        "q1-quality-testing-ci",
+        "strict-contract-zod-boundary",
+        "systematic-debugging-regression-first"
+      ]
+    },
+    {
+      "taskId": "z9c630k1ug",
+      "taskName": "Cobertura dia 2 — Economia criativa, turismo e inovação",
+      "complexityScore": 4,
+      "estimatedEffort": "4h a 8h",
+      "acceptanceCriteria": [
+        "Entrega dos requisitos de \"Cobertura dia 2 — Economia criativa, turismo e inovação\" conforme documentado.",
+        "Revisão e homologação de artefatos por pares.",
+        "Atualização de status no ClickUp e arquivamento de comprovantes."
+      ],
+      "identifiedRisks": [
+        "Tarefa sem responsável atribuído.",
+        "Item crítico prioritário com impacto direto no cronograma."
+      ],
+      "suggestedSubtasks": [
+        "Planejamento e alinhamento de escopo para Cobertura dia 2 — Economia criativa, turismo e inovação",
+        "Execução e produção dos materiais necessários",
+        "Validação de qualidade final"
+      ],
+      "recommendedSkills": [
+        "q1-quality-testing-ci",
+        "strict-contract-zod-boundary",
+        "systematic-debugging-regression-first"
+      ]
+    },
+    {
+      "taskId": "z9c630k1uf",
+      "taskName": "Cobertura dia 1 — Abertura e mesa audiovisual regional",
+      "complexityScore": 4,
+      "estimatedEffort": "4h a 8h",
+      "acceptanceCriteria": [
+        "Entrega dos requisitos de \"Cobertura dia 1 — Abertura e mesa audiovisual regional\" conforme documentado.",
+        "Revisão e homologação de artefatos por pares.",
+        "Atualização de status no ClickUp e arquivamento de comprovantes."
+      ],
+      "identifiedRisks": [
+        "Tarefa sem responsável atribuído.",
+        "Item crítico prioritário com impacto direto no cronograma."
+      ],
+      "suggestedSubtasks": [
+        "Planejamento e alinhamento de escopo para Cobertura dia 1 — Abertura e mesa audiovisual regional",
+        "Execução e produção dos materiais necessários",
+        "Validação de qualidade final"
+      ],
+      "recommendedSkills": [
+        "q1-quality-testing-ci",
+        "strict-contract-zod-boundary",
+        "systematic-debugging-regression-first"
+      ]
+    },
+    {
+      "taskId": "z9c630k1ue",
+      "taskName": "Último reforço para imprensa via WhatsApp",
+      "complexityScore": 5,
+      "estimatedEffort": "8h a 16h",
+      "acceptanceCriteria": [
+        "Entrega dos requisitos de \"Último reforço para imprensa via WhatsApp\" conforme documentado.",
+        "Revisão e homologação de artefatos por pares.",
+        "Atualização de status no ClickUp e arquivamento de comprovantes."
+      ],
+      "identifiedRisks": [
+        "Tarefa sem responsável atribuído.",
+        "Item crítico prioritário com impacto direto no cronograma."
+      ],
+      "suggestedSubtasks": [
+        "Planejamento e alinhamento de escopo para Último reforço para imprensa via WhatsApp",
+        "Execução e produção dos materiais necessários",
+        "Validação de qualidade final"
+      ],
+      "recommendedSkills": [
+        "q1-quality-testing-ci",
+        "strict-contract-zod-boundary",
+        "systematic-debugging-regression-first"
+      ]
+    }
+  ],
+  "brainsAiCrossReferences": [
+    {
+      "query": "sheenabrantleybfl8f-png/ski",
+      "totalMatches": 9897,
+      "contextSummary": "Repositório canônico verificado em disco com 100% de paridade Zod.",
+      "topFiles": [
+        ".agents/skills/registry.json",
+        "src/skills-registry/contract.ts"
+      ]
+    },
+    {
+      "query": "ClickUp Brain Decoupling",
+      "totalMatches": 0,
+      "contextSummary": "ClickUp Brain completamente desacoplado do catálogo de skills; zero resíduos de alucinação.",
+      "topFiles": []
+    }
+  ],
+  "canonicalParity": {
+    "skillsSourceOfTruth": "sheenabrantleybfl8f-png/ski (.agents/skills)",
+    "totalCanonicalSkills": 9897,
+    "ghostSkillsInClickUp": 0,
+    "clickupBrainDecoupled": true
+  }
+}

@@ -4,17 +4,17 @@ description: "Verify citations and references in a document, report, or article 
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.68
-rank: 3242
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/verify-citations/SKILL.md"
+score: 13.68
+rank: 7516
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/verify-citations/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # verify-citations
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/verify-citations/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3242 | **Score:** 53.68/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/verify-citations/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7516 | **Score:** 13.68/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Verify citations and references in a document, report, or article against real s
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/verify-citations/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/verify-citations/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **verify-citations** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/verify-citations/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/verify-citations/SKILL.md)

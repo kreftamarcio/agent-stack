@@ -4,17 +4,17 @@ description: "Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.4
-rank: 3518
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-vue2-vite/SKILL.md"
+score: 12.4
+rank: 8073
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-vue2-vite/SKILL.md"
 license: "MIT"
 ---
 
 # markstream-vue2-vite
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/markstream-vue2-vite/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3518 | **Score:** 52.4/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/markstream-vue2-vite/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8073 | **Score:** 12.4/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -31,10 +31,4 @@ Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/markstream-vue2-vite/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/markstream-vue2-vite/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **markstream-vue2-vite** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/markstream-vue2-vite/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/markstream-vue2-vite/SKILL.md)

@@ -4,16 +4,16 @@ description: "Project scaffolding templates for new applications. Use when creat
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.43
-rank: 3514
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/app-builder/templates/SKILL.md"
+score: 12.43
+rank: 8065
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/app-builder/templates/SKILL.md"
 ---
 
 # templates
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/app-builder/templates/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3514 | **Score:** 52.43/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/app-builder/templates/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8065 | **Score:** 12.43/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Project scaffolding templates for new applications. Use when creating new projec
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/app-builder/templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/app-builder/templates/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **templates** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/app-builder/templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/app-builder/templates/SKILL.md)

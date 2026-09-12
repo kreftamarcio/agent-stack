@@ -1,7 +1,6 @@
 ---
 name: postgresql-code-review
 description: 'PostgreSQL-specific code review assistant focusing on PostgreSQL best practices, anti-patterns, and unique quality standards. Covers JSONB operations, array usage, custom types, schema design, function optimization, and PostgreSQL-exclusive security features like Row Level Security (RLS).'
-category: "Data, ML & Research"
 ---
 
 # PostgreSQL Code Review Assistant
@@ -211,9 +210,3 @@ GRANT USAGE ON SEQUENCE specific_table_id_seq TO app_user;
 7. **Security Implementation**: Review PostgreSQL-specific security features
 
 Focus on PostgreSQL's unique capabilities and ensure the code leverages what makes PostgreSQL special rather than treating it as a generic SQL database.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **postgresql-code-review** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,7 +1,6 @@
 ---
 name: git-flow-branch-creator
 description: 'Intelligent Git Flow branch creator that analyzes git status/diff and creates appropriate branches following the nvie Git Flow branching model.'
-category: "Coding, DevOps & Infra"
 ---
 
 ### Instructions
@@ -291,9 +290,3 @@ category: "Coding, DevOps & Infra"
 	</merge-strategy>
 </gitflow-reference>
 ```
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **git-flow-branch-creator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

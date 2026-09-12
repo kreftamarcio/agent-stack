@@ -4,16 +4,16 @@ description: "One sentence - what this skill does and when to invoke it"
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2945
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-proof-architect/SKILL.md"
+score: 14.21
+rank: 6922
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-proof-architect/SKILL.md"
 ---
 
 # social-proof-architect
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/social-proof-architect/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2945 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/social-proof-architect/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #6922 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ One sentence - what this skill does and when to invoke it
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/social-proof-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/social-proof-architect/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **social-proof-architect** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/social-proof-architect/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/social-proof-architect/SKILL.md)

@@ -4,7 +4,6 @@ description: Official skill for integrating Firebase AI Logic (Gemini API) into 
 version: 1.0.1
 metadata:
   category: AiAndMachineLearning
-category: "AI Agents & LLM Engineering"
 ---
 
 # Firebase AI Logic Basics
@@ -206,9 +205,3 @@ without deploying new client code. See
 [Flutter SDK code examples and usage patterns](references/flutter_setup.md)
 
 [Android (Kotlin) SDK usage patterns](references/usage_patterns_android.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-ai-logic-basics** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

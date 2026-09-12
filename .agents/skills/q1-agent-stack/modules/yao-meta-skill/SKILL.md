@@ -4,17 +4,17 @@ description: "Create, refactor, evaluate, and package agent skills from workflow
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 56.61
-rank: 1764
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yao-meta-skill/SKILL.md"
+score: 16.61
+rank: 4498
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yao-meta-skill/SKILL.md"
 license: "MIT"
 ---
 
 # yao-meta-skill
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/yao-meta-skill/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1764 | **Score:** 56.61/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/yao-meta-skill/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4498 | **Score:** 16.61/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Create, refactor, evaluate, and package agent skills from workflows, prompts, tr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/yao-meta-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/yao-meta-skill/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **yao-meta-skill** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/yao-meta-skill/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/yao-meta-skill/SKILL.md)

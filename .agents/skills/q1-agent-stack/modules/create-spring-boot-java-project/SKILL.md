@@ -1,7 +1,6 @@
 ---
 name: create-spring-boot-java-project
 description: 'Create Spring Boot Java Project Skeleton'
-category: "Coding, DevOps & Infra"
 ---
 
 # Create Spring Boot Java project prompt
@@ -162,9 +161,3 @@ spring.data.mongodb.database=test
 - (Optional) `docker-compose up -d` to start the services, `./mvnw spring-boot:run` to run the Spring Boot project, `docker-compose rm -sf` to stop the services.
 
 ## Let's do this step by step
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **create-spring-boot-java-project** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

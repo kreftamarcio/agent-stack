@@ -4,16 +4,16 @@ description: "Identifies outdated elements in provided content and suggests upda
 category: "Product, Growth & Communication"
 company: "Community"
 tier: aggregator
-score: 53.25
-rank: 3328
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-content-refresher/SKILL.md"
+score: 13.25
+rank: 7674
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-content-refresher/SKILL.md"
 ---
 
 # seo-content-refresher
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/seo-content-refresher/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3328 | **Score:** 53.25/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/seo-content-refresher/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7674 | **Score:** 13.25/100  
 > **Category:** Product, Growth & Communication  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Identifies outdated elements in provided content and suggests updates to maintai
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/seo-content-refresher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/seo-content-refresher/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **seo-content-refresher** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/seo-content-refresher/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/seo-content-refresher/SKILL.md)

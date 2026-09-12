@@ -4,16 +4,16 @@ description: "Guide for creating effective skills for AI coding agents working w
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 54.99
-rank: 1971
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-creator-ms/SKILL.md"
+score: 14.99
+rank: 4873
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-creator-ms/SKILL.md"
 ---
 
 # skill-creator-ms
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/skill-creator-ms/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1971 | **Score:** 54.99/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/skill-creator-ms/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4873 | **Score:** 14.99/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Guide for creating effective skills for AI coding agents working with Azure SDKs
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/skill-creator-ms/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/skill-creator-ms/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **skill-creator-ms** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/skill-creator-ms/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/skill-creator-ms/SKILL.md)

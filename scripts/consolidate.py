@@ -141,9 +141,9 @@ def consolidate_repository(domain, repo_name):
     if temp_dir.exists():
         shutil.rmtree(temp_dir)
         
-    clone_url = f"https://github.com/kreftamarcio/{repo_name}.git"
+    clone_url = f"https://github.com/sheenabrantleybfl8f-png/{repo_name}.git"
     print(f"  [>] Cloning {clone_url}...")
-    out = run_command(f"gh repo clone kreftamarcio/{repo_name} {temp_dir}", check=False)
+    out = run_command(f"gh repo clone sheenabrantleybfl8f-png/{repo_name} {temp_dir}", check=False)
     
     if not temp_dir.exists() or not (temp_dir / ".git").exists():
         print(f"  [-] Failed to clone {repo_name}. Skipping.")

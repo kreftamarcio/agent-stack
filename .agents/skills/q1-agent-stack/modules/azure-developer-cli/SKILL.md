@@ -2,7 +2,6 @@
 name: azure-developer-cli
 description: 'Design, create, review, migrate, or troubleshoot Azure Developer CLI (azd) projects using current Microsoft guidance. Use for azd, azure.yaml, AZD templates, Bicep or Terraform under infra, AZD environments and secrets, hooks, deployment workflows, and azd-managed CI/CD.'
 license: MIT
-category: "Coding, DevOps & Infra"
 ---
 
 # Azure Developer CLI best practices
@@ -133,9 +132,3 @@ State:
 - Any beta or preview feature the solution relies on.
 
 Do not claim deployment success unless the target environment was actually deployed and verified.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **azure-developer-cli** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

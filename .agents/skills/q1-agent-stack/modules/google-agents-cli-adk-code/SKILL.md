@@ -17,7 +17,6 @@ metadata:
     bins:
       - agents-cli
     install: "uv tool install google-agents-cli"
-category: "Coding, DevOps & Infra"
 ---
 
 # ADK Code Reference
@@ -77,9 +76,3 @@ Use cheatsheets for common patterns. For deep knowledge, fetch the docs index or
 - `/google-agents-cli-scaffold` — Project creation and enhancement with `agents-cli scaffold create` / `scaffold enhance`
 - `/google-agents-cli-eval` — Evaluation methodology, dataset schema, and the eval-fix loop
 - `/google-agents-cli-deploy` — Deployment targets, CI/CD pipelines, and production workflows
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **google-agents-cli-adk-code** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

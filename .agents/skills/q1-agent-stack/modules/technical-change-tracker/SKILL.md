@@ -4,16 +4,16 @@ description: "Track code changes with structured JSON records, state machine enf
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 52.44
-rank: 3509
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/technical-change-tracker/SKILL.md"
+score: 12.44
+rank: 8054
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/technical-change-tracker/SKILL.md"
 ---
 
 # technical-change-tracker
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/technical-change-tracker/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3509 | **Score:** 52.44/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/technical-change-tracker/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8054 | **Score:** 12.44/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Track code changes with structured JSON records, state machine enforcement, and 
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/technical-change-tracker/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/technical-change-tracker/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **technical-change-tracker** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/technical-change-tracker/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/technical-change-tracker/SKILL.md)

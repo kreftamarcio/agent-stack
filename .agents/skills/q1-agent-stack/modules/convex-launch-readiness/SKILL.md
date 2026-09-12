@@ -1,7 +1,6 @@
 ---
 name: convex-launch-readiness
 description: "Run every Convex audit (authz, reviewer, advisor, insights) into one scored, deduped readiness report with an ordered fix plan — Lighthouse for your backend."
-category: "Coding, DevOps & Infra"
 ---
 
 <!-- GENERATED from convex-agents content/capabilities/launch-readiness.json — do not edit by hand. -->
@@ -34,9 +33,3 @@ Readiness is not one check — it's the union of the checks, deduped, ranked, an
 - Re-run affected passes after fixes and show the score delta — a readiness number that doesn't move when you fix things is theater.
 - Never claim more than was run: header lists ran/skipped passes; a code-only run yields a code-only score, explicitly labeled.
 - This is a read + aggregate + dispatch pass; fixes happen in the fixer capabilities, gated by their own consent/deploy-target rules.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **convex-launch-readiness** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (get-convex).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

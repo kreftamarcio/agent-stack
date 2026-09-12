@@ -3,7 +3,6 @@ name: docs-writer
 description:
   Always use this skill when the task involves writing, reviewing, or editing
   files in the `/docs` directory or any `.md` files in the repository.
-category: "Coding, DevOps & Infra"
 ---
 
 # `docs-writer` skill instructions
@@ -193,9 +192,3 @@ formatted and that all links are functional.
     install` first to ensure all formatting dependencies are available. Once all
     changes are complete, ask to execute `npm run format` to ensure consistent
     formatting across the project. If the user confirms, execute the command.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **docs-writer** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Google.
-- Consulta a padrões canônicos de implementação e boas práticas.

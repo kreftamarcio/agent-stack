@@ -1,7 +1,6 @@
 ---
 name: technology-stack-blueprint-generator
 description: 'Comprehensive technology stack blueprint generator that analyzes codebases to create detailed architectural documentation. Automatically detects technology stacks, programming languages, and implementation patterns across multiple platforms (.NET, Java, JavaScript, React, Python). Generates configurable blueprints with version information, licensing details, usage patterns, coding conventions, and visual diagrams. Provides implementation-ready templates and maintains architectural consistency for guided development.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Comprehensive Technology Stack Blueprint Generator
@@ -241,9 +240,3 @@ Format the output as ${OUTPUT_FORMAT} and categorize technologies by ${CATEGORIZ
 
 Save the output as 'Technology_Stack_Blueprint.${OUTPUT_FORMAT == "Markdown" ? "md" : OUTPUT_FORMAT.toLowerCase()}'
 "
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **technology-stack-blueprint-generator** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -1,42 +1,33 @@
 ---
-name: wiki-changelog
-description: Analyzes git commit history and generates structured changelogs categorized by change type. Use when the user asks about recent changes, wants a changelog, or needs to understand what changed in the repository.
-license: MIT
-metadata:
-  author: Microsoft
-  version: "1.0.0"
+name: "wiki-changelog"
+description: "Generate structured changelogs from git history. Use when user asks \"what changed recently\", \"generate a changelog\", \"summarize commits\" or user wants to understand recent development activity."
+category: "Coding, DevOps & Infra"
+company: "Community"
+tier: aggregator
+score: 11.87
+rank: 8327
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wiki-changelog/SKILL.md"
 ---
 
-# Wiki Changelog
+# wiki-changelog
 
-Generate structured changelogs from git history.
+> **Company:** Community  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wiki-changelog/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8327 | **Score:** 11.87/100  
+> **Category:** Coding, DevOps & Infra  
+> **AI Engineer Relevance:** `medium`  
 
-## Source Repository Resolution (MUST DO FIRST)
+## Description
+Generate structured changelogs from git history. Use when user asks "what changed recently", "generate a changelog", "summarize commits" or user wants to understand recent development activity.
 
-Before generating any changelog, you MUST determine the source repository context:
+## Validation & Provenance
+- **Standard Compliant Name:** True
+- **Frontmatter Present:** True
+- **Files in Skill Hierarchy:** 1 (1318 bytes)
+- **Embedded Scripts:** 0
+- **Embedded References:** 0
+- **Upstream Stars:** 46120 | **Forks:** 6738
+- **Registry Installs:** N/A
 
-1. **Check for git remote**: Run `git remote get-url origin` to detect if a remote exists
-2. **Ask the user**: _"Is this a local-only repository, or do you have a source repository URL (e.g., GitHub, Azure DevOps)?"_
-   - Remote URL provided → store as `REPO_URL`, use **linked citations** for commit hashes and file references
-   - Local-only → use plain commit hashes and file references
-3. **Do NOT proceed** until source repo context is resolved
-
-## When to Activate
-
-- User asks "what changed recently", "generate a changelog", "summarize commits"
-- User wants to understand recent development activity
-
-## Procedure
-
-1. Examine git log (commits, dates, authors, messages)
-2. Group by time period: daily (last 7 days), weekly (older)
-3. Classify each commit: Features (🆕), Fixes (🐛), Refactoring (🔄), Docs (📝), Config (🔧), Dependencies (📦), Breaking (⚠️)
-4. Generate concise user-facing descriptions using project terminology
-
-## Constraints
-
-- Focus on user-facing changes
-- Merge related commits into coherent descriptions
-- Use project terminology from README
-- Highlight breaking changes prominently with migration notes
-- When `REPO_URL` is available, link commit hashes: `[abc1234](REPO_URL/commit/abc1234)` and changed files: `[file_path](REPO_URL/blob/BRANCH/file_path)`
+## Source & Upstream Code
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wiki-changelog/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wiki-changelog/SKILL.md)

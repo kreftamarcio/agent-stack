@@ -4,16 +4,16 @@ description: "Codified expertise for customs documentation, tariff classificatio
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1579
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/customs-trade-compliance/SKILL.md"
+score: 17.21
+rank: 4100
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/customs-trade-compliance/SKILL.md"
 ---
 
 # customs-trade-compliance
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/customs-trade-compliance/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1579 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/customs-trade-compliance/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4100 | **Score:** 17.21/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Codified expertise for customs documentation, tariff classification, duty optimi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/customs-trade-compliance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/customs-trade-compliance/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **customs-trade-compliance** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/customs-trade-compliance/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/customs-trade-compliance/SKILL.md)

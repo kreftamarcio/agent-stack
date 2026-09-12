@@ -4,16 +4,16 @@ description: "Integration skill for searching and fetching high-quality, free-to
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 52.8
-rank: 3433
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unsplash-integration/SKILL.md"
+score: 12.8
+rank: 7893
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unsplash-integration/SKILL.md"
 ---
 
 # unsplash-integration
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/unsplash-integration/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3433 | **Score:** 52.8/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/unsplash-integration/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7893 | **Score:** 12.8/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Integration skill for searching and fetching high-quality, free-to-use professio
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/unsplash-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/unsplash-integration/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **unsplash-integration** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/unsplash-integration/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/unsplash-integration/SKILL.md)

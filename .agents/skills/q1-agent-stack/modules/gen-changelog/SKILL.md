@@ -1,7 +1,6 @@
 ---
 name: gen-changelog
 description: Generate changelog entries for code changes.
-category: "Coding, DevOps & Infra"
 ---
 
 Generate changelog entries for changes on the current branch relative to `main`, then sync to the docs site.
@@ -54,9 +53,3 @@ When unsure, match an existing entry of the same kind. Prefer this list; if you 
 ## Highlights
 
 Starting from the next release, add `**Highlights**: …` under each version header (1–3 items most users will notice); mirror it as `**亮点**：…` in Chinese. Skip on releases that are only internal or `Lib:`. Highlights summarize — every highlighted item still needs its full bullet below. **Do not backfill historical versions.**
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **gen-changelog** (automation).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Moonshot (Kimi).
-- Consulta a padrões canônicos de implementação e boas práticas.

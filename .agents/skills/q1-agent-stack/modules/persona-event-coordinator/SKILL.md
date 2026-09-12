@@ -14,7 +14,6 @@ metadata:
         - gws-drive
         - gws-chat
         - gws-sheets
-category: "AI Agents & LLM Engineering"
 ---
 
 # Event Coordinator
@@ -39,9 +38,3 @@ Plan and manage events — scheduling, invitations, and logistics.
 - Use `gws calendar +agenda --days 30` for long-range event planning.
 - Create a dedicated calendar for each major event series.
 - Use `--attendee` flag multiple times on `gws calendar +insert` for bulk invites.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **persona-event-coordinator** (domínio: context).
-- Execução de procedimentos técnicos e automações especializadas (googleworkspace).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

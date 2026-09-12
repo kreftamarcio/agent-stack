@@ -4,16 +4,16 @@ description: "Build real-time conversational AI voice engines using async worker
 category: "Coding, DevOps & Infra"
 company: "Community"
 tier: aggregator
-score: 55.97
-rank: 1831
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/voice-ai-engine-development/SKILL.md"
+score: 15.97
+rank: 4595
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/voice-ai-engine-development/SKILL.md"
 ---
 
 # voice-ai-engine-development
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/voice-ai-engine-development/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1831 | **Score:** 55.97/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/voice-ai-engine-development/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4595 | **Score:** 15.97/100  
 > **Category:** Coding, DevOps & Infra  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Build real-time conversational AI voice engines using async worker pipelines, st
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/voice-ai-engine-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/voice-ai-engine-development/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **voice-ai-engine-development** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/voice-ai-engine-development/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/voice-ai-engine-development/SKILL.md)

@@ -4,7 +4,6 @@ description: Comprehensive guide for Firebase Crashlytics, including provisionin
 compatibility: This skill is best used with the Firebase CLI, but does not require it. Firebase CLI can be accessed through `npx -y firebase-tools@latest`.
 metadata:
   category: CloudObservabilityAndMonitoring
-category: "Coding, DevOps & Infra"
 ---
 
 # Crashlytics
@@ -43,9 +42,3 @@ consult the documentation for your platform.
   [Customize Crash Reports for Android](https://firebase.google.com/docs/crashlytics/android/customize-crash-reports.md)
 - **iOS**:
   [Customize Crash Reports for Apple Platforms](https://firebase.google.com/docs/crashlytics/ios/customize-crash-reports.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **firebase-crashlytics** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (firebase).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

@@ -4,17 +4,17 @@ description: "Train object detection, image classification, and SAM or SAM2 segm
 category: "Data, ML & Research"
 company: "Community"
 tier: aggregator
-score: 60.07
-rank: 1471
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-vision-trainer/SKILL.md"
+score: 20.07
+rank: 3906
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer/SKILL.md"
 license: "Apache-2.0"
 ---
 
 # hugging-face-vision-trainer
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/hugging-face-vision-trainer/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1471 | **Score:** 60.07/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3906 | **Score:** 20.07/100  
 > **Category:** Data, ML & Research  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Train object detection, image classification, and SAM or SAM2 segmentation model
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/hugging-face-vision-trainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-vision-trainer/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **hugging-face-vision-trainer** (domínio: mlops).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer/SKILL.md)

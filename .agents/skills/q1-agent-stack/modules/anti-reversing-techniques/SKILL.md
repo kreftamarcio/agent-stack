@@ -4,16 +4,16 @@ description: "AUTHORIZED USE ONLY: This skill contains dual-use security techniq
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 53.24
-rank: 3330
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/anti-reversing-techniques/SKILL.md"
+score: 13.24
+rank: 7678
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/anti-reversing-techniques/SKILL.md"
 ---
 
 # anti-reversing-techniques
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/anti-reversing-techniques/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3330 | **Score:** 53.24/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/anti-reversing-techniques/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7678 | **Score:** 13.24/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ AUTHORIZED USE ONLY: This skill contains dual-use security techniques. Before pr
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/anti-reversing-techniques/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/anti-reversing-techniques/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **anti-reversing-techniques** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/anti-reversing-techniques/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/anti-reversing-techniques/SKILL.md)

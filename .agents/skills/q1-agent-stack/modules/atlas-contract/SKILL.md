@@ -32,9 +32,3 @@ Goal-integrity skill. Use for backend/API/persistence, preserve/do-not-change, t
 
 ## Source & Upstream Code
 Inspect upstream files directly on GitHub: [skills/atlas-contract/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/atlas-contract/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **atlas-contract** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

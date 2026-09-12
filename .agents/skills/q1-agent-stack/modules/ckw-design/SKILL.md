@@ -4,17 +4,17 @@ description: "Frontend design entry point: direction, design system, visual phil
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2301
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ckw-design/SKILL.md"
+score: 14.21
+rank: 5536
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ckw-design/SKILL.md"
 license: "MIT"
 ---
 
 # ckw-design
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ckw-design/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2301 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ckw-design/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5536 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Frontend design entry point: direction, design system, visual philosophy. Use wh
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ckw-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ckw-design/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ckw-design** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ckw-design/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ckw-design/SKILL.md)

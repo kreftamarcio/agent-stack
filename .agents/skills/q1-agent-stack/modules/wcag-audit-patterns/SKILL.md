@@ -4,16 +4,16 @@ description: "Comprehensive guide to auditing web content against WCAG 2.2 guide
 category: "Security & Compliance"
 company: "Community"
 tier: aggregator
-score: 52.26
-rank: 3547
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wcag-audit-patterns/SKILL.md"
+score: 12.26
+rank: 8130
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wcag-audit-patterns/SKILL.md"
 ---
 
 # wcag-audit-patterns
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/wcag-audit-patterns/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3547 | **Score:** 52.26/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/wcag-audit-patterns/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #8130 | **Score:** 12.26/100  
 > **Category:** Security & Compliance  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Comprehensive guide to auditing web content against WCAG 2.2 guidelines with act
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/wcag-audit-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/wcag-audit-patterns/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **wcag-audit-patterns** (domínio: security).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/wcag-audit-patterns/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/wcag-audit-patterns/SKILL.md)

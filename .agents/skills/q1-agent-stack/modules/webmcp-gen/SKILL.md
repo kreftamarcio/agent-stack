@@ -1,8 +1,7 @@
 ---
 name: webmcp-gen
 description: Build and validate experimental WebMCP tools for an existing web page. Use when an agent needs to expose a site's real workflows as page tools, create webmcp.init.js, define deterministic checks, or compare WebMCP with accessibility-tree automation.
-allowed-tools: "Bash(agent-browser:*)"
-category: "Coding, DevOps & Infra"
+allowed-tools: Bash(agent-browser:*)
 ---
 
 # Generate and validate page WebMCP tools
@@ -51,9 +50,3 @@ Do not claim that JSON Schema enforces authorization. The page tool executor mus
 ## Completion
 
 Finish only when the tool appears in `webmcp list`, accepts the intended fixture, produces the expected UI effect, fails safely on malformed or invalid state, and the artifact directory contains all four required files.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **webmcp-gen** (domínio: agents).
-- Execução de procedimentos técnicos e automações especializadas (Vercel).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

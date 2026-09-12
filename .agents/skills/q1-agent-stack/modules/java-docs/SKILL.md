@@ -1,7 +1,6 @@
 ---
 name: java-docs
 description: 'Ensure that Java types are documented with Javadoc comments and follow best practices for documentation.'
-category: "Documents & Office"
 ---
 
 # Java Documentation (Javadoc) Best Practices
@@ -22,9 +21,3 @@ category: "Documents & Office"
 - Use `@version` to specify the version of the member.
 - Use `@author` to specify the author of the code.
 - Use `@deprecated` to mark a member as deprecated and provide an alternative.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **java-docs** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

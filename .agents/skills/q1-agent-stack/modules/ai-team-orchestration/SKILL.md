@@ -1,7 +1,6 @@
 ---
 name: ai-team-orchestration
 description: 'Bootstrap and run a lightweight multi-agent development team. Use when starting or adopting a project, planning work, coordinating implementation and optional QA, brainstorming with distinct perspectives, or preserving context across sessions.'
-category: "Evals, Testing & Quality"
 ---
 
 # AI Team Orchestration
@@ -91,9 +90,3 @@ If the environment exposes too many tools, deselect irrelevant tools or MCP serv
 - Preserve unknown work and ask before destructive or privileged actions.
 - Keep bugs and important decisions in durable project systems, not only chat.
 - See [anti-patterns](./references/anti-patterns.md) for concise lessons.
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ai-team-orchestration** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

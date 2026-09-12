@@ -4,16 +4,16 @@ description: "Codified expertise for handling freight exceptions, shipment delay
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 57.21
-rank: 1641
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logistics-exception-management/SKILL.md"
+score: 17.21
+rank: 4230
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logistics-exception-management/SKILL.md"
 ---
 
 # logistics-exception-management
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/logistics-exception-management/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #1641 | **Score:** 57.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/logistics-exception-management/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #4230 | **Score:** 17.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `low`  
 
@@ -30,10 +30,4 @@ Codified expertise for handling freight exceptions, shipment delays, damages, lo
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/logistics-exception-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/logistics-exception-management/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **logistics-exception-management** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/logistics-exception-management/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/logistics-exception-management/SKILL.md)

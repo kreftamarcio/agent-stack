@@ -27,7 +27,7 @@ task -> budget check -> loop check -> inference -> permission gate -> tool -> tr
 ## Verify locally
 
 ```bash
-git clone https://github.com/kreftamarcio/agent-runtime.git
+git clone https://github.com/sheenabrantleybfl8f-png/agent-runtime.git
 cd agent-runtime
 npm install
 npm run typecheck

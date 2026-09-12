@@ -4,16 +4,16 @@ description: "Master TDD orchestrator specializing in red-green-refactor discipl
 category: "Evals, Testing & Quality"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2988
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-orchestrator/SKILL.md"
+score: 14.21
+rank: 7019
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-orchestrator/SKILL.md"
 ---
 
 # tdd-orchestrator
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/tdd-orchestrator/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2988 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/tdd-orchestrator/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7019 | **Score:** 14.21/100  
 > **Category:** Evals, Testing & Quality  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Master TDD orchestrator specializing in red-green-refactor discipline, multi-age
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/tdd-orchestrator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tdd-orchestrator/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **tdd-orchestrator** (domínio: quality).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/tdd-orchestrator/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/tdd-orchestrator/SKILL.md)

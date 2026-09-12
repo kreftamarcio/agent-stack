@@ -1,7 +1,6 @@
 ---
 name: auto-pr
 description: Automated PR submission assistant, including code review, documentation generation, and PR creation
-category: "Coding, DevOps & Infra"
 ---
 
 # Auto PR - Automated PR Submission Assistant
@@ -115,9 +114,3 @@ node ./scripts/create-pr.js \
 - PR descriptions will automatically search for templates in the project
 - Supports GitHub (requires gh CLI installation)
 - Temporary description files will be offered for deletion after PR submission
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **auto-pr** (domínio: automation).
-- Execução de procedimentos técnicos e automações especializadas (Alibaba (Qwen)).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

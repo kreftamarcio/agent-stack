@@ -4,17 +4,17 @@ description: "Interactive setup wizard \u2014 guides you step-by-step to configu
 category: "Design, Frontend & Creative"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 3033
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-setup/SKILL.md"
+score: 14.21
+rank: 7113
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-setup/SKILL.md"
 license: "MIT"
 ---
 
 # ui-setup
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/ui-setup/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3033 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/ui-setup/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7113 | **Score:** 14.21/100  
 > **Category:** Design, Frontend & Creative  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,10 +31,4 @@ Interactive setup wizard — guides you step-by-step to configure the design sys
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/ui-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ui-setup/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **ui-setup** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/ui-setup/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/ui-setup/SKILL.md)

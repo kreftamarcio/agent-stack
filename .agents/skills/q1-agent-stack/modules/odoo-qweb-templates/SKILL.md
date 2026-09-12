@@ -4,16 +4,16 @@ description: "Expert in Odoo QWeb templating for PDF reports, email templates, a
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 53.68
-rank: 3240
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-qweb-templates/SKILL.md"
+score: 13.68
+rank: 7512
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-qweb-templates/SKILL.md"
 ---
 
 # odoo-qweb-templates
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/odoo-qweb-templates/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #3240 | **Score:** 53.68/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/odoo-qweb-templates/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #7512 | **Score:** 13.68/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `medium`  
 
@@ -30,10 +30,4 @@ Expert in Odoo QWeb templating for PDF reports, email templates, and website pag
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/odoo-qweb-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/odoo-qweb-templates/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **odoo-qweb-templates** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/odoo-qweb-templates/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/odoo-qweb-templates/SKILL.md)

@@ -4,16 +4,16 @@ description: "Persistent memory systems for LLM conversations including short-te
 category: "Documents & Office"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2357
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conversation-memory/SKILL.md"
+score: 14.21
+rank: 5645
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conversation-memory/SKILL.md"
 ---
 
 # conversation-memory
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/conversation-memory/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2357 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/conversation-memory/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5645 | **Score:** 14.21/100  
 > **Category:** Documents & Office  
 > **AI Engineer Relevance:** `high`  
 
@@ -30,10 +30,4 @@ Persistent memory systems for LLM conversations including short-term, long-term,
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/conversation-memory/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/conversation-memory/SKILL.md)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **conversation-memory** (domínio: integration).
-- Execução de procedimentos técnicos e automações especializadas (Community).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/conversation-memory/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/conversation-memory/SKILL.md)

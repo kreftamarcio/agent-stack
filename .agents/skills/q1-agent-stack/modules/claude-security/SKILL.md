@@ -25,7 +25,6 @@ allowed-tools:
   - Bash(python3 "${CLAUDE_PLUGIN_ROOT}/scripts/patch_artifacts.py" *)
   - Bash(sleep *)
   - Bash(GIT_TERMINAL_PROMPT=0 git *)
-category: "Coding, DevOps & Infra"
 ---
 
 # Claude Security
@@ -68,9 +67,3 @@ Describe only these guarantees; do not describe isolation that is unavailable. F
 - Existing reports (blank when none): !`find . -maxdepth 1 -type d -name "CLAUDE-SECURITY-2*"`
 
 @${CLAUDE_SKILL_DIR}/role.md
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **claude-security** (agents).
-- Execução de tarefas de engenharia de software, automação e arquitetura envolvendo Anthropic.
-- Consulta a padrões canônicos de implementação e boas práticas.

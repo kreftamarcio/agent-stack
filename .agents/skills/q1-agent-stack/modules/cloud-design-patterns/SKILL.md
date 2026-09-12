@@ -1,7 +1,6 @@
 ---
 name: cloud-design-patterns
 description: 'Cloud design patterns for distributed systems architecture covering 42 industry-standard patterns across reliability, performance, messaging, security, and deployment categories. Use when designing, reviewing, or implementing distributed system architectures.'
-category: "Coding, DevOps & Infra"
 ---
 
 # Cloud Design Patterns
@@ -61,9 +60,3 @@ These misconceptions can result in flawed workload designs. Design patterns don'
 
 - [Cloud Design Patterns - Azure Architecture Center](https://learn.microsoft.com/azure/architecture/patterns/)
 - [Azure Well-Architected Framework](https://learn.microsoft.com/azure/architecture/framework/)
-
-
-## Quando Usar (Triggers de Ativação)
-- Ative esta skill quando houver demandas relacionadas a **cloud-design-patterns** (domínio: design).
-- Execução de procedimentos técnicos e automações especializadas (GitHub).
-- Integração com ClickUp Brain sob contratos determinísticos Zod.

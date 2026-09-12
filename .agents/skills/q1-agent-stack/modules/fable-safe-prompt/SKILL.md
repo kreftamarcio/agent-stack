@@ -4,17 +4,17 @@ description: "Rewrite allowed prompts to reduce false-positive safety triggers w
 category: "AI Agents & LLM Engineering"
 company: "Community"
 tier: aggregator
-score: 54.21
-rank: 2471
-url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fable-safe-prompt/SKILL.md"
+score: 14.21
+rank: 5892
+url: "https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fable-safe-prompt/SKILL.md"
 license: "MIT"
 ---
 
 # fable-safe-prompt
 
 > **Company:** Community  
-> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`skills/fable-safe-prompt/SKILL.md`)  
-> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #2471 | **Score:** 54.21/100  
+> **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (`plugins/agentic-awesome-skills/skills/fable-safe-prompt/SKILL.md`)  
+> **Tier:** `aggregator` | **Official:** False | **Global Rank:** #5892 | **Score:** 14.21/100  
 > **Category:** AI Agents & LLM Engineering  
 > **AI Engineer Relevance:** `high`  
 
@@ -31,4 +31,4 @@ Rewrite allowed prompts to reduce false-positive safety triggers without bypassi
 - **Registry Installs:** N/A
 
 ## Source & Upstream Code
-Inspect upstream files directly on GitHub: [skills/fable-safe-prompt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fable-safe-prompt/SKILL.md)
+Inspect upstream files directly on GitHub: [plugins/agentic-awesome-skills/skills/fable-safe-prompt/SKILL.md](https://github.com/sickn33/agentic-awesome-skills/blob/main/plugins/agentic-awesome-skills/skills/fable-safe-prompt/SKILL.md)
