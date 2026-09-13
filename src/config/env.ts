@@ -6,6 +6,7 @@ export const EnvSchema = z.object({
   GITLAB_PERSONAL_ACCESS_TOKEN: z.string().optional(),
   GITLAB_PROJECT_ID: z.string().default('86161811'),
   GITLAB_CI: z.string().optional(),
+  GITLAB_WEBHOOK_SECRET: z.string().optional(),
 
   // Scrapers & Execution
   FIRECRAWL_API_KEY: z.string().optional(),
@@ -107,6 +108,7 @@ export class EnvironmentManager {
       GITLAB_PERSONAL_ACCESS_TOKEN: process.env.GITLAB_PERSONAL_ACCESS_TOKEN,
       GITLAB_PROJECT_ID: process.env.GITLAB_PROJECT_ID,
       GITLAB_CI: process.env.GITLAB_CI,
+      GITLAB_WEBHOOK_SECRET: process.env.GITLAB_WEBHOOK_SECRET,
 
       FIRECRAWL_API_KEY: process.env.FIRECRAWL_API_KEY,
       FIRECRAWL_API_KEY_2: process.env.FIRECRAWL_API_KEY_2,
