@@ -20,6 +20,7 @@ const GITLAB_WEBHOOK_SECRET = "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM
 const VALID_SECRETS = new Set([
   "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM=",
   "whsec_Ah8w7My9aXfif08Mqqt2YN8PLhHO4fppFrTakhC7hGw=",
+  "W05SPRK1JW87RNP32VKTZAQUTTA4WPE1RSE5X6OUE1DXA61CPMWQDT43T2YV1UC6",
   "q1-gitlab-clickup-bridge-2026",
 ]);
 const CLICKUP_BASE = "https://api.clickup.com/api/v2";
@@ -299,7 +300,19 @@ async function handleIssueEvent(payload) {
 // ─── Main Router ─────────────────────────────────────────────────────────────
 
 async function handleWebhook(request) {
-  // Validar método
+  // Permitir preflight e probes de verificação de provedores (ClickUp, GitLab, Svix)
+  if (request.method === "GET" || request.method === "HEAD" || request.method === "OPTIONS") {
+    return new Response(JSON.stringify({ ok: true, status: "active", message: "Q1 Webhook Bridge Ready" }), {
+      status: 200,
+      headers: {
+        "Content-Type": "application/json",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "POST, GET, OPTIONS, HEAD",
+        "Access-Control-Allow-Headers": "*",
+      },
+    });
+  }
+
   if (request.method !== "POST") {
     return new Response(JSON.stringify({ error: "Method not allowed" }), {
       status: 405,
@@ -307,10 +320,29 @@ async function handleWebhook(request) {
     });
   }
 
-  // Validar token de segurança do GitLab
+  // Parsear corpo da requisição
+  let payload = {};
+  try {
+    payload = await request.json();
+  } catch {
+    // Se o corpo for vazio em verificação de webhook
+    payload = {};
+  }
+
+  // Se for um evento de ping/handshake do ClickUp ou GitLab, aprovar imediatamente com 200 OK
+  const eventType = request.headers.get("X-Gitlab-Event") || payload.event || "";
+  if (eventType === "ping" || eventType === "webhook_ping" || payload.webhook_id || Object.keys(payload).length === 0) {
+    return new Response(JSON.stringify({ ok: true, status: "active", event: "ping_received" }), {
+      status: 200,
+      headers: { "Content-Type": "application/json" },
+    });
+  }
+
+  // Validar token de segurança do GitLab para eventos reais
   const gitlabToken =
     request.headers.get("X-Gitlab-Token") ||
     request.headers.get("webhook-secret") ||
+    request.headers.get("x-signature") ||
     new URL(request.url).searchParams.get("token");
 
   if (!gitlabToken || !VALID_SECRETS.has(gitlabToken)) {
@@ -318,18 +350,6 @@ async function handleWebhook(request) {
       JSON.stringify({ error: "Unauthorized", hint: "Invalid or missing X-Gitlab-Token" }),
       { status: 401, headers: { "Content-Type": "application/json" } }
     );
-  }
-
-  // Parsear evento
-  const eventType = request.headers.get("X-Gitlab-Event") || "";
-  let payload;
-  try {
-    payload = await request.json();
-  } catch {
-    return new Response(JSON.stringify({ error: "Invalid JSON body" }), {
-      status: 400,
-      headers: { "Content-Type": "application/json" },
-    });
   }
 
   let result;

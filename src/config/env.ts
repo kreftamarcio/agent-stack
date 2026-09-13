@@ -35,6 +35,9 @@ export const EnvSchema = z.object({
   CLICKUP_CLIENT_ID: z.string().optional(),
   CLICKUP_CLIENT_SECRET: z.string().optional(),
   CLICKUP_TEAM_ID: z.string().optional(),
+  CLICKUP_WEBHOOK_ID: z.string().optional(),
+  CLICKUP_WEBHOOK_SECRET: z.string().optional(),
+  CLICKUP_WEBHOOK_ENDPOINT: z.string().optional(),
   WORKSPACE_ID: z.string().optional(),
 
   LINEAR_API_KEY: z.string().optional(),
@@ -134,6 +137,9 @@ export class EnvironmentManager {
       CLICKUP_CLIENT_ID: process.env.CLICKUP_CLIENT_ID,
       CLICKUP_CLIENT_SECRET: process.env.CLICKUP_CLIENT_SECRET,
       CLICKUP_TEAM_ID: process.env.CLICKUP_TEAM_ID,
+      CLICKUP_WEBHOOK_ID: process.env.CLICKUP_WEBHOOK_ID,
+      CLICKUP_WEBHOOK_SECRET: process.env.CLICKUP_WEBHOOK_SECRET,
+      CLICKUP_WEBHOOK_ENDPOINT: process.env.CLICKUP_WEBHOOK_ENDPOINT,
       WORKSPACE_ID: process.env.WORKSPACE_ID,
 
       LINEAR_API_KEY: process.env.LINEAR_API_KEY,
