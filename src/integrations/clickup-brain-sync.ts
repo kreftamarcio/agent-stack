@@ -144,7 +144,7 @@ export class ClickUpBrainSyncEngine {
       ? join(baseDir, ".agents", "skills")
       : join(baseDir, "skills");
 
-    const header = `# 🧠 Q1 AGENT STACK — CLICKUP BRAIN CANONICAL KNOWLEDGE PACK\n\n> Documento canônico sincronizado automaticamente pelo pipeline de CI/CD.\n> Workspace: 90182843468 | Doc: 2kzn1z2c-3358 | Page: 2kzn1z2c-2218\n> Versão: 1.0.0 | Gerado em: ${new Date().toISOString()}\n\n---\n`;
+    const header = `# 🧠 Q1 AGENT STACK — CLICKUP BRAIN CANONICAL KNOWLEDGE PACK\n\n> Documento canônico sincronizado automaticamente pelo pipeline de CI/CD.\n> Workspace: 90182843468 | Doc: 2kzn1z2c-3498 | Page: 2kzn1z2c-2438\n> Versão: 1.0.0 | Gerado em: ${new Date().toISOString()}\n\n---\n`;
 
     const registryPath = join(skillsDir, "registry.json");
     let content = header;
@@ -168,6 +168,19 @@ export class ClickUpBrainSyncEngine {
         content += `  - **${dom.toUpperCase()}:** ${count} skills\n`;
       }
       content += `\n---\n\n`;
+
+      content += `## 🚀 HUGGING FACE AI HUB & MODELOS SERVERLESS\n\n`;
+      content += `> Espaço Hugging Face Live: [https://mkfdev12-q1-agent-stack.static.hf.space](https://mkfdev12-q1-agent-stack.static.hf.space)\n`;
+      content += `> Documento Oficial no Brain: [Doc 2kzn1z2c-3498 / Page 2kzn1z2c-2438](https://app.clickup.com/90182843468/docs/2kzn1z2c-3498/2kzn1z2c-2438)\n`;
+      content += `> Storage S3: \`https://s3.hf.co/mkfdev12\` (Bucket: \`q1-storage\`)\n\n`;
+      content += `| Tarefa | Modelo Homologado | Latência | Finalidade no Brain |\n`;
+      content += `|---|---|---|---|\n`;
+      content += `| **Similaridade Semântica** | \`sentence-transformers/all-MiniLM-L6-v2\` | ~250ms | Busca e deduplicação de tarefas |\n`;
+      content += `| **Embeddings Vetoriais** | \`sentence-transformers/all-mpnet-base-v2\` | ~380ms | RAG de alta densidade no Knowledge Pack |\n`;
+      content += `| **Fill-Mask** | \`bert-base-uncased\` | ~300ms | Sugestão e completude contextual de textos |\n`;
+      content += `| **Classificação Zero-Shot** | \`facebook/bart-large-mnli\` | ~550ms | Triagem e roteamento de tickets |\n`;
+      content += `| **Análise de Sentimento** | \`distilbert-base-uncased-finetuned-sst-2-english\` | ~220ms | Análise de tom e priorização de backlog |\n\n`;
+      content += `---\n\n`;
 
       content += `## ⚡ CALIBRAÇÃO DEFINITIVA: CLAUDE OPUS 5, GPT-6 ASTRA & GEMINI 3.8 FLASH\n\n`;
       content += `> Documento de Calibração Canônica: [Doc 2kzn1z2c-3278 / Page 2kzn1z2c-2198](https://app.clickup.com/90182843468/docs/2kzn1z2c-3278/2kzn1z2c-2198)\n\n`;
