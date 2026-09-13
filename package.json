@@ -21,7 +21,9 @@
     "auto-update": "node scripts/run-autonomous-update.mjs",
     "deploy:cloudflare": "node --env-file=.env node_modules/.bin/tsx scripts/cloudflare-provision.ts",
     "deploy:hf": "node --env-file=.env node_modules/.bin/tsx scripts/deploy-hf-space.ts",
-    "auth:hf": "node --env-file=.env node_modules/.bin/tsx scripts/verify-hf-s3.ts",
+    "auth:hf": "node --env-file=.env node_modules/.bin/tsx scripts/verify-hf-all.ts",
+    "auth:hf:ai": "node --env-file=.env node_modules/.bin/tsx scripts/verify-hf-ai.ts",
+    "auth:hf:s3": "node --env-file=.env node_modules/.bin/tsx scripts/verify-hf-s3.ts",
     "validate:webhooks": "node --env-file=.env node_modules/.bin/tsx scripts/validate-clickup-gitlab-webhooks.ts",
     "auth:github": "node --env-file=.env scripts/github-pat/verify-access.mjs",
     "auth:github:info": "node --env-file=.env scripts/github-pat/read.mjs info",
@@ -53,6 +55,8 @@
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npm run test"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.4.1",
     "tsx": "^4.19.0",
     "typescript": "^5.4.5"

@@ -14,7 +14,7 @@
  */
 
 // ─── Configuração (injetada via env vars do Worker) ──────────────────────────
-const CLICKUP_API_KEY = "***REMOVED***";
+const CLICKUP_API_KEY = (typeof process !== "undefined" && process.env?.CLICKUP_API_KEY) || "your_key_placeholder";
 const CLICKUP_TEAM_ID = "90182843468";
 const GITLAB_WEBHOOK_SECRET = "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM=";
 const VALID_SECRETS = new Set([

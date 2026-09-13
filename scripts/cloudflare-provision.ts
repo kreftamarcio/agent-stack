@@ -120,6 +120,28 @@ async function main() {
       });
     }
 
+    if (process.env.GITLAB_WEBHOOK_SECRET) {
+      metadata.bindings.push({
+        type: "plain_text",
+        name: "GITLAB_WEBHOOK_SECRET",
+        text: process.env.GITLAB_WEBHOOK_SECRET
+      });
+    }
+    if (process.env.GITLAB_WEBHOOK_SECRETS) {
+      metadata.bindings.push({
+        type: "plain_text",
+        name: "GITLAB_WEBHOOK_SECRETS",
+        text: process.env.GITLAB_WEBHOOK_SECRETS
+      });
+    }
+    if (process.env.CLICKUP_API_KEY) {
+      metadata.bindings.push({
+        type: "plain_text",
+        name: "CLICKUP_API_KEY",
+        text: process.env.CLICKUP_API_KEY
+      });
+    }
+
     const formData = new FormData();
     formData.append("metadata", JSON.stringify(metadata));
     formData.append("index.js", new Blob([workerCode], { type: "application/javascript+module" }), "index.js");

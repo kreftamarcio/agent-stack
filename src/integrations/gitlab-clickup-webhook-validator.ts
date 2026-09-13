@@ -457,7 +457,11 @@ export function resolveEnvironmentConfig(): {
   projectIds: string[];
   baseUrl?: string;
 } {
-  let gitlabToken = process.env.GITLAB_TOKEN || process.env.GITLAB_ACCESS_TOKEN || "";
+  let gitlabToken =
+    process.env.GITLAB_TOKEN ||
+    process.env.GITLAB_ACCESS_TOKEN ||
+    process.env.GITLAB_PERSONAL_ACCESS_TOKEN ||
+    "";
   let rawProjectId = process.env.GITLAB_PROJECT_ID || process.env.PROJECT_ID || "";
 
   // Suporte a extração de glab keyring caso token não esteja explícito no shell

@@ -78,4 +78,94 @@ describe('Production Server & Health Gate (Hugging Face Spaces & Docker)', () =>
     assert.equal(data.ok, true);
     assert.equal(data.authenticated, true);
   });
+
+  it('GET /api/oauth/callback deve responder 200 com status ACTIVE', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/oauth/callback`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.status, 'ACTIVE');
+  });
+
+  it('POST /api/master-webhook deve processar evento com sucesso', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/master-webhook`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ event: 'test_event' })
+    });
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.status, 'SUCCESS');
+    assert.equal(data.circuit_breaker, 'CLOSED');
+  });
+
+  it('GET /api/ai deve reportar 80 skills e 568 modelos Hugging Face Free', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/ai`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.success, true);
+    assert.equal(data.total_catalog_skills, 80);
+    assert.ok(data.total_free_ai_models >= 500);
+  });
+
+  it('GET /api/shield-audit deve reportar status ENFORCING', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/shield-audit`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.status, 'ENFORCING');
+  });
+
+  it('GET /api/auth/repair deve executar auto-correção cirúrgica', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/auth/repair`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.ok(Array.isArray(data.checks?.repaired_items));
+  });
+
+  it('GET /api/skills-catalog deve listar skills com limite', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/skills-catalog?limit=3`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.skills.length, 3);
+  });
+
+  it('GET /api/ai/models/huggingface deve entregar o catálogo de modelos gratuitos', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/ai/models/huggingface`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.ok(data.total_models >= 500);
+    assert.ok(Array.isArray(data.models));
+  });
+
+  it('GET /api/ai/auth deve retornar status de autenticação das IAs Hugging Face', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/ai/auth`);
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.authenticated, true);
+    assert.equal(data.username, 'mkfdev12');
+    assert.equal(data.serverless_inference_enabled, true);
+  });
+
+  it('POST /api/ai/infer deve executar inferência serverless sob contrato', async () => {
+    const res = await fetch(`http://127.0.0.1:${TEST_PORT}/api/ai/infer`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        task: 'fill-mask',
+        model: 'distilbert/distilbert-base-uncased',
+        inputs: { text: 'Artificial Intelligence is very [MASK].' }
+      })
+    });
+    assert.equal(res.status, 200);
+    const data = await res.json() as any;
+    assert.equal(data.ok, true);
+    assert.equal(data.task, 'fill-mask');
+    assert.ok(Array.isArray(data.data));
+  });
 });

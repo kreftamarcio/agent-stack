@@ -68,6 +68,15 @@ Dashboard Corporativo de Agentes Autônomos, MCP Servers e Invariantes Zod.
     fs.copyFileSync(sourceManifest, path.join(tmpDir, 'PACKAGES_MANIFEST.md'));
   }
 
+  // 5. huggingface-free-models.json
+  const sourceModels = path.resolve('data/huggingface-free-models.json');
+  if (fs.existsSync(sourceModels)) {
+    fs.copyFileSync(sourceModels, path.join(tmpDir, 'huggingface-free-models.json'));
+    const tmpDataDir = path.join(tmpDir, 'data');
+    if (!fs.existsSync(tmpDataDir)) fs.mkdirSync(tmpDataDir, { recursive: true });
+    fs.copyFileSync(sourceModels, path.join(tmpDataDir, 'huggingface-free-models.json'));
+  }
+
   console.log('📤 Realizando commit e push para o Space...');
   execSync('git config user.name "Marcio Dev Teste"', { cwd: tmpDir });
   execSync('git config user.email "dev@q1stack.com"', { cwd: tmpDir });
