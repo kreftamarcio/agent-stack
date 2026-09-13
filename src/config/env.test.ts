@@ -101,19 +101,22 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     assert.equal(env.isGitLabCI(), false);
   });
 
-  it('deve agregar e deduplicar chaves de OpenRouter em pool multi-conta', () => {
+  it('deve agregar e deduplicar chaves de OpenRouter em pool multi-conta incluindo Free Models', () => {
     process.env.OPENROUTER_API_KEYS = 'sk-or-v1-key1,sk-or-v1-key2';
     process.env.OPENROUTER_API_KEY = 'sk-or-v1-key1';
     process.env.OPENROUTER_API_KEY_2 = 'sk-or-v1-key3';
+    process.env.OPENROUTER_API_KEY_FREE = 'sk-or-v1-free-key';
 
     EnvironmentManager.resetInstance();
     const env = EnvironmentManager.getInstance();
 
     const keys = env.getOpenRouterKeys();
-    assert.equal(keys.length, 3);
+    assert.equal(keys.length, 4);
     assert.ok(keys.includes('sk-or-v1-key1'));
     assert.ok(keys.includes('sk-or-v1-key2'));
     assert.ok(keys.includes('sk-or-v1-key3'));
+    assert.ok(keys.includes('sk-or-v1-free-key'));
+    assert.equal(env.getOpenRouterFreeKey(), 'sk-or-v1-free-key');
   });
 
   it('deve agregar e deduplicar chaves de CodeRabbit em pool multi-conta incluindo Agentic', () => {
