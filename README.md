@@ -1,3 +1,13 @@
+---
+title: Q1 Agent Stack
+emoji: ⚡
+colorFrom: purple
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # ⚡ SKI
 
 **The Enterprise-Grade, Autonomous AI Multi-Agent & Graph Architecture Monorepo**

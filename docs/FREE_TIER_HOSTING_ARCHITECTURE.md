@@ -24,14 +24,37 @@ Para suportar o **Q1 Agent Stack** (execução contínua de agentes autônomos, 
 
 | Provedor | Especificações | Custo | Tipo de Cota | Veredito para o Q1 Agent Stack |
 |---|---|---|---|---|
-| **Oracle Cloud (OCI)** | **4 OCPU, 24 GB RAM (Ampere ARM64)**, 200 GB NVMe | **$0/mês** | **Always Free** (Perpétuo) | 🟢 **Vencedor Absoluto (Core Compute)**: Perfeito para agentes, background tasks e compiladores. |
-| **Cloudflare Free Tier** | **Workers** (100k req/dia), **R2** (10GB), **D1** (5GB), **KV** (1GB), **Tunnels** | **$0/mês** | **Always Free** (Perpétuo) | 🟢 **Vencedor da Borda (Edge Gateway)**: Já integrado e autenticado no projeto! Elimina IPs públicos expostos. |
+| **Hugging Face Spaces** | **Live Space (Static/Frontend)** + **HF S3 Buckets** | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **ATIVO & DEPLOYED**: Portal ativo em `mkfdev12-q1-agent-stack.static.hf.space` e Object Storage em `s3.hf.co/mkfdev12`! |
+| **Cloudflare Free Tier** | **Workers** (100k req/dia), **R2** (10GB), **D1** (5GB), **KV** (1GB), **Tunnels** | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **ATIVO NA BORDA**: Worker `q1-gitlab-clickup-bridge` e KV `Q1_IDEMPOTENCY` publicados e operacionais. |
+| **Oracle Cloud (OCI)** | **4 OCPU, 24 GB RAM (Ampere ARM64)**, 200 GB NVMe | **$0/mês** | **Always Free** (Perpétuo) | 🟢 **Core Compute Opcional**: Se/quando desejar provisionar uma VM dedicada para modelos locais pesados. |
 | **Google Cloud (GCP)** | 1 VM `e2-micro` (0.25 vCPU, 1 GB RAM, 30 GB HDD) | $0/mês | Always Free (Perpétuo) | 🟡 **Secundário**: Pouca RAM para o monorepo inteiro; ideal como observador/watchdog externo. |
-| **Hugging Face Spaces (Docker)** | **2 vCPU, 16 GB RAM** (Container Docker) | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **Melhor Opção em Nuvem Sem Cartão**: 16 GB de RAM, suporta nosso Dockerfile.production 24/7. |
-| **Koyeb / Render** | 0.25 vCPU, 512 MB RAM, SSL Automático | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **Excelente para Webhooks**: Deploy direto via GitHub com 1 clique. |
 | **Self-Hosted + Cloudflare Tunnel** | Recursos ilimitados da sua máquina atual | **$0/mês** | **100% Grátis (SEM CARTÃO)** | 🟢 **Imediato e Poderoso**: Usa o script `start_tunnel.sh` sem abrir portas de roteador. |
-| **AWS Free Tier** | 1 VM `t2.micro` / `t3.micro` (1 vCPU, 1 GB RAM, 30 GB EBS) | $0/mês | **Expira em 12 meses** | 🔴 **Exige Cartão** e expira em 1 ano. |
-| **Oracle Cloud (OCI)** | 4 OCPU, 24 GB RAM (Ampere ARM64) | $0/mês | Always Free | 🟡 **Exige Cartão** para validação inicial de identidade no cadastro. |
+| **Koyeb / Render** | 0.25 vCPU, 512 MB RAM, SSL Automático | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **Alternativa de Backup**: Deploy direto via repositório. |
+
+---
+
+## 2.1 Ambientes Provisionados e Ativos Sem Cartão
+
+O Q1 Agent Stack possui hoje **três camadas de infraestrutura gratuita 100% provisionadas e operacionais**, sem requerer cartão de crédito:
+
+1. **Camada de Apresentação & Dashboard (Hugging Face Spaces):**
+   - **URL Pública:** [https://mkfdev12-q1-agent-stack.static.hf.space](https://mkfdev12-q1-agent-stack.static.hf.space)
+   - **Repositório Hugging Face:** [https://huggingface.co/spaces/mkfdev12/q1-agent-stack](https://huggingface.co/spaces/mkfdev12/q1-agent-stack)
+   - **Status:** `RUNNING` (CloudFront SSL, CDN global).
+   - **Comando de Deploy:** `npm run deploy:hf`
+
+2. **Camada de Armazenamento Persistente (Hugging Face S3 Buckets):**
+   - **Endpoint S3:** `https://s3.hf.co/mkfdev12`
+   - **Bucket Principal:** `q1-storage`
+   - **Autenticação:** AWS SigV4 via Access Key / Secret Key nativos.
+   - **Status:** Ciclo de `CreateBucket`, `PutObject` e `GetObject` validado com HTTP 200.
+   - **Comando de Verificação:** `npm run auth:hf`
+
+3. **Camada de Borda & Webhooks (Cloudflare Workers & KV):**
+   - **Worker:** `q1-gitlab-clickup-bridge.marciokrefta.workers.dev`
+   - **KV Namespace:** `Q1_IDEMPOTENCY` (`0eb8d11dd01a45ba9dff941ffe49bb63`)
+   - **Status:** Deploy ativo com idempotência distribuída e zero secrets expostos.
+   - **Comando de Provisionamento:** `npm run deploy:cloudflare`
 
 ---
 
