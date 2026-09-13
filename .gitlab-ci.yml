@@ -30,7 +30,7 @@ gate_and_types:
     - npm run gate:no-fake-auth
     - npx tsc --noEmit
   rules:
-    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"'
 
 # ── 2. Suíte de Testes Automatizados & MCP Tool Gateway ───────────────
 test_suite:
@@ -42,7 +42,7 @@ test_suite:
     - npx tsx --test src/scraper/global-saas-skill-scraper.test.ts
     - npx tsx --test src/config/env.test.ts
   rules:
-    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"'
 
 # ── 3. Portão de Integridade Férrea do Acervo ──────────────────────────
 integrity_gate:
@@ -50,7 +50,7 @@ integrity_gate:
   script:
     - python3 scripts/skills_integrity_check.py
   rules:
-    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api"'
 
 # ── 4. Q1 Global Agent Benchmark & Relatórios ─────────────────────────
 run_benchmark:
