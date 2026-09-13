@@ -47,7 +47,12 @@ export const EnvSchema = z.object({
 
   // LLMs & Intelligence
   OPENROUTER_API_KEY: z.string().optional(),
+  OPENROUTER_API_KEY_2: z.string().optional(),
+  OPENROUTER_API_KEYS: z.string().optional(),
+
   CODERABBIT_API_KEY: z.string().optional(),
+  CODERABBIT_API_KEY_2: z.string().optional(),
+  CODERABBIT_API_KEYS: z.string().optional(),
 
   // Git Hub (Legacy / Sync)
   GITHUB_TOKEN: z.string().optional(),
@@ -117,7 +122,12 @@ export class EnvironmentManager {
       CLOUDFLARE_R2_SECRET_ACCESS_KEY: process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY,
 
       OPENROUTER_API_KEY: process.env.OPENROUTER_API_KEY,
+      OPENROUTER_API_KEY_2: process.env.OPENROUTER_API_KEY_2,
+      OPENROUTER_API_KEYS: process.env.OPENROUTER_API_KEYS,
+
       CODERABBIT_API_KEY: process.env.CODERABBIT_API_KEY,
+      CODERABBIT_API_KEY_2: process.env.CODERABBIT_API_KEY_2,
+      CODERABBIT_API_KEYS: process.env.CODERABBIT_API_KEYS,
 
       GITHUB_TOKEN: process.env.GITHUB_TOKEN,
       GITHUB_PERSONAL_ACCESS_TOKEN: process.env.GITHUB_PERSONAL_ACCESS_TOKEN
@@ -218,6 +228,28 @@ export class EnvironmentManager {
     return {
       apiKey: this.config.OPENROUTER_API_KEY
     };
+  }
+
+  public getOpenRouterKeys(): string[] {
+    const keys: string[] = [];
+    if (this.config.OPENROUTER_API_KEYS) {
+      keys.push(...this.config.OPENROUTER_API_KEYS.split(',').map(k => k.trim()).filter(Boolean));
+    }
+    if (this.config.OPENROUTER_API_KEY) keys.push(this.config.OPENROUTER_API_KEY);
+    if (this.config.OPENROUTER_API_KEY_2) keys.push(this.config.OPENROUTER_API_KEY_2);
+
+    return Array.from(new Set(keys));
+  }
+
+  public getCodeRabbitKeys(): string[] {
+    const keys: string[] = [];
+    if (this.config.CODERABBIT_API_KEYS) {
+      keys.push(...this.config.CODERABBIT_API_KEYS.split(',').map(k => k.trim()).filter(Boolean));
+    }
+    if (this.config.CODERABBIT_API_KEY) keys.push(this.config.CODERABBIT_API_KEY);
+    if (this.config.CODERABBIT_API_KEY_2) keys.push(this.config.CODERABBIT_API_KEY_2);
+
+    return Array.from(new Set(keys));
   }
 }
 

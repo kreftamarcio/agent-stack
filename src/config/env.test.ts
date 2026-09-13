@@ -100,4 +100,34 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     env = EnvironmentManager.getInstance();
     assert.equal(env.isGitLabCI(), false);
   });
+
+  it('deve agregar e deduplicar chaves de OpenRouter em pool multi-conta', () => {
+    process.env.OPENROUTER_API_KEYS = 'sk-or-v1-key1,sk-or-v1-key2';
+    process.env.OPENROUTER_API_KEY = 'sk-or-v1-key1';
+    process.env.OPENROUTER_API_KEY_2 = 'sk-or-v1-key3';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const keys = env.getOpenRouterKeys();
+    assert.equal(keys.length, 3);
+    assert.ok(keys.includes('sk-or-v1-key1'));
+    assert.ok(keys.includes('sk-or-v1-key2'));
+    assert.ok(keys.includes('sk-or-v1-key3'));
+  });
+
+  it('deve agregar e deduplicar chaves de CodeRabbit em pool multi-conta', () => {
+    process.env.CODERABBIT_API_KEYS = 'cr-key1,cr-key2';
+    process.env.CODERABBIT_API_KEY = 'cr-key1';
+    process.env.CODERABBIT_API_KEY_2 = 'cr-key3';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const keys = env.getCodeRabbitKeys();
+    assert.equal(keys.length, 3);
+    assert.ok(keys.includes('cr-key1'));
+    assert.ok(keys.includes('cr-key2'));
+    assert.ok(keys.includes('cr-key3'));
+  });
 });
