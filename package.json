@@ -19,6 +19,7 @@
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all",
     "auto-update": "node scripts/run-autonomous-update.mjs",
+    "deploy:cloudflare": "node --env-file=.env node_modules/.bin/tsx scripts/cloudflare-provision.ts",
     "validate:webhooks": "node --env-file=.env node_modules/.bin/tsx scripts/validate-clickup-gitlab-webhooks.ts",
     "auth:github": "node --env-file=.env scripts/github-pat/verify-access.mjs",
     "auth:github:info": "node --env-file=.env scripts/github-pat/read.mjs info",
