@@ -142,4 +142,18 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     assert.ok(keys.includes('cr-key5'));
     assert.equal(env.getCodeRabbitAgenticKey(), 'cr-key5');
   });
+
+  it('deve extrair configurações do OpenClaw e ClawRouter com defaultModel openrouter/free', () => {
+    process.env.OPENCLAW_API_KEY = 'clh_test_key_1';
+    process.env.CLAWHUB_TOKEN = 'clh_test_token_1';
+    process.env.CLAWROUTER_API_KEY = 'clh_test_router_key';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const oc = env.getOpenClawConfig();
+    assert.equal(oc.apiKey, 'clh_test_key_1');
+    assert.equal(oc.token, 'clh_test_token_1');
+    assert.equal(oc.defaultModel, 'openrouter/free');
+  });
 });

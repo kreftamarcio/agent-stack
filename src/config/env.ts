@@ -59,6 +59,11 @@ export const EnvSchema = z.object({
   CODERABBIT_API_KEY_AGENTIC: z.string().optional(),
   CODERABBIT_API_KEYS: z.string().optional(),
 
+  // OpenClaw & Multi-Provider ClawRouter
+  OPENCLAW_API_KEY: z.string().optional(),
+  CLAWHUB_TOKEN: z.string().optional(),
+  CLAWROUTER_API_KEY: z.string().optional(),
+
   // Git Hub (Legacy / Sync)
   GITHUB_TOKEN: z.string().optional(),
   GITHUB_PERSONAL_ACCESS_TOKEN: z.string().optional()
@@ -138,6 +143,10 @@ export class EnvironmentManager {
       CODERABBIT_API_KEY_3: process.env.CODERABBIT_API_KEY_3,
       CODERABBIT_API_KEY_AGENTIC: process.env.CODERABBIT_API_KEY_AGENTIC,
       CODERABBIT_API_KEYS: process.env.CODERABBIT_API_KEYS,
+
+      OPENCLAW_API_KEY: process.env.OPENCLAW_API_KEY,
+      CLAWHUB_TOKEN: process.env.CLAWHUB_TOKEN,
+      CLAWROUTER_API_KEY: process.env.CLAWROUTER_API_KEY,
 
       GITHUB_TOKEN: process.env.GITHUB_TOKEN,
       GITHUB_PERSONAL_ACCESS_TOKEN: process.env.GITHUB_PERSONAL_ACCESS_TOKEN
@@ -273,6 +282,14 @@ export class EnvironmentManager {
 
   public getCodeRabbitAgenticKey(): string | undefined {
     return this.config.CODERABBIT_API_KEY_AGENTIC || this.config.CODERABBIT_API_KEY_3;
+  }
+
+  public getOpenClawConfig(): { apiKey?: string; token?: string; defaultModel: string } {
+    return {
+      apiKey: this.config.OPENCLAW_API_KEY || this.config.CLAWROUTER_API_KEY,
+      token: this.config.CLAWHUB_TOKEN || this.config.OPENCLAW_API_KEY,
+      defaultModel: 'openrouter/free'
+    };
   }
 }
 
