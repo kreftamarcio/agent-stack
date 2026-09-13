@@ -50,8 +50,58 @@ test('FirecrawlClient — Validação Estrita de Contratos Zod', async (t) => {
   });
 });
 
+test('Firecrawl Credit Usage Schema & Method Suite', async (t) => {
+  await t.test('valida e parseia dados de credit usage com sucesso', async () => {
+    const originalFetch = globalThis.fetch;
+    try {
+      globalThis.fetch = (async () => ({
+        ok: true,
+        json: async () => ({
+          success: true,
+          data: {
+            remaining_credits: 500,
+            plan_credits: 1000
+          }
+        })
+      })) as typeof fetch;
+
+      const client = new FirecrawlClient({ apiKey: 'fc-test' });
+      const credits = await client.getCreditUsage();
+      assert.equal(credits.success, true);
+      assert.ok(credits.data);
+      assert.equal(credits.data.remaining_credits, 500);
+      assert.equal(credits.data.plan_credits, 1000);
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+
+  await t.test('trata erro HTTP da API de credit usage', async () => {
+    const originalFetch = globalThis.fetch;
+    try {
+      globalThis.fetch = (async () => ({
+        ok: false,
+        status: 401,
+        statusText: 'Unauthorized',
+        json: async () => ({ error: 'Invalid API key' })
+      })) as typeof fetch;
+
+      const client = new FirecrawlClient({ apiKey: 'fc-test' });
+      const credits = await client.getCreditUsage();
+      assert.equal(credits.success, false);
+      assert.equal(credits.error, 'Invalid API key');
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+});
+
 test('Firecrawl API Live Authentication & Health Check', async (t) => {
-  const apiKey = process.env.FIRECRAWL_API_KEY || 'fc-137090d12c1947a8a6037d39ceffa93e';
+  const apiKey = process.env.FIRECRAWL_API_KEY;
+  if (!apiKey) {
+    t.skip('FIRECRAWL_API_KEY ausente no ambiente');
+    return;
+  }
 
   await t.test('autentica com sucesso e consulta saldo de créditos do plano', async () => {
     const client = new FirecrawlClient({ apiKey });

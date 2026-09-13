@@ -10,10 +10,21 @@ describe('verifyVercelToken', () => {
   });
 
   it('returns api_unauthorized on invalid token', async () => {
-    const res = await verifyVercelToken('invalid_token_123', 'prj_test');
-    expect(res.ok).toBe(false);
-    expect(res.authenticated).toBe(false);
-    expect(res.reason).toBe('api_unauthorized');
+    const originalFetch = globalThis.fetch;
+    try {
+      globalThis.fetch = (async () => ({
+        ok: false,
+        status: 401,
+        statusText: 'Unauthorized'
+      })) as typeof fetch;
+
+      const res = await verifyVercelToken('invalid_token_123', 'prj_test');
+      expect(res.ok).toBe(false);
+      expect(res.authenticated).toBe(false);
+      expect(res.reason).toBe('api_unauthorized');
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
   });
 
   it('authenticates successfully with live valid token if available in env', async () => {

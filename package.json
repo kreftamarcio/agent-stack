@@ -13,7 +13,7 @@
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
-    "audit:security": "npm audit --audit-level=high",
+    "audit:deps": "npm audit --audit-level=high",
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all",
     "auto-update": "node scripts/run-autonomous-update.mjs",
@@ -50,8 +50,7 @@
   "devDependencies": {
     "@types/node": "^26.4.1",
     "tsx": "^4.19.0",
-    "typescript": "^5.4.5",
-    "zod": "^3.23.8"
+    "typescript": "^5.4.5"
   },
   "engines": {
     "node": ">=20.0.0"
@@ -61,6 +60,7 @@
     "@modelcontextprotocol/sdk": "^1.30.0",
     "cors": "^2.8.6",
     "e2b": "^2.49.1",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "zod": "^3.23.8"
   }
 }
