@@ -52,6 +52,8 @@ export const EnvSchema = z.object({
 
   CODERABBIT_API_KEY: z.string().optional(),
   CODERABBIT_API_KEY_2: z.string().optional(),
+  CODERABBIT_API_KEY_3: z.string().optional(),
+  CODERABBIT_API_KEY_AGENTIC: z.string().optional(),
   CODERABBIT_API_KEYS: z.string().optional(),
 
   // Git Hub (Legacy / Sync)
@@ -127,6 +129,8 @@ export class EnvironmentManager {
 
       CODERABBIT_API_KEY: process.env.CODERABBIT_API_KEY,
       CODERABBIT_API_KEY_2: process.env.CODERABBIT_API_KEY_2,
+      CODERABBIT_API_KEY_3: process.env.CODERABBIT_API_KEY_3,
+      CODERABBIT_API_KEY_AGENTIC: process.env.CODERABBIT_API_KEY_AGENTIC,
       CODERABBIT_API_KEYS: process.env.CODERABBIT_API_KEYS,
 
       GITHUB_TOKEN: process.env.GITHUB_TOKEN,
@@ -248,8 +252,14 @@ export class EnvironmentManager {
     }
     if (this.config.CODERABBIT_API_KEY) keys.push(this.config.CODERABBIT_API_KEY);
     if (this.config.CODERABBIT_API_KEY_2) keys.push(this.config.CODERABBIT_API_KEY_2);
+    if (this.config.CODERABBIT_API_KEY_3) keys.push(this.config.CODERABBIT_API_KEY_3);
+    if (this.config.CODERABBIT_API_KEY_AGENTIC) keys.push(this.config.CODERABBIT_API_KEY_AGENTIC);
 
     return Array.from(new Set(keys));
+  }
+
+  public getCodeRabbitAgenticKey(): string | undefined {
+    return this.config.CODERABBIT_API_KEY_AGENTIC || this.config.CODERABBIT_API_KEY_3;
   }
 }
 

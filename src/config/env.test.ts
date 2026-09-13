@@ -116,18 +116,23 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     assert.ok(keys.includes('sk-or-v1-key3'));
   });
 
-  it('deve agregar e deduplicar chaves de CodeRabbit em pool multi-conta', () => {
+  it('deve agregar e deduplicar chaves de CodeRabbit em pool multi-conta incluindo Agentic', () => {
     process.env.CODERABBIT_API_KEYS = 'cr-key1,cr-key2';
     process.env.CODERABBIT_API_KEY = 'cr-key1';
     process.env.CODERABBIT_API_KEY_2 = 'cr-key3';
+    process.env.CODERABBIT_API_KEY_3 = 'cr-key4';
+    process.env.CODERABBIT_API_KEY_AGENTIC = 'cr-key5';
 
     EnvironmentManager.resetInstance();
     const env = EnvironmentManager.getInstance();
 
     const keys = env.getCodeRabbitKeys();
-    assert.equal(keys.length, 3);
+    assert.equal(keys.length, 5);
     assert.ok(keys.includes('cr-key1'));
     assert.ok(keys.includes('cr-key2'));
     assert.ok(keys.includes('cr-key3'));
+    assert.ok(keys.includes('cr-key4'));
+    assert.ok(keys.includes('cr-key5'));
+    assert.equal(env.getCodeRabbitAgenticKey(), 'cr-key5');
   });
 });
