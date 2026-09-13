@@ -41,6 +41,7 @@
     "scraper:galaxy": "npx tsx scripts/run-galaxy-ultramaster-scraper.ts",
     "branch:protect": "npx tsx scripts/enforce-branch-protection.ts",
     "bench:global": "node --env-file=.env node_modules/.bin/tsx scripts/run-global-agent-benchmark.ts",
+    "sync:gitlab-env": "node --env-file=.env node_modules/.bin/tsx scripts/sync-gitlab-env.ts",
     "prepare": "git config core.hooksPath .githooks",
     "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
   },

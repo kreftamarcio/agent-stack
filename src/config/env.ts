@@ -1,0 +1,224 @@
+import { z } from 'zod';
+
+export const EnvSchema = z.object({
+  // GitLab
+  GITLAB_API_URL: z.string().url().default('https://gitlab.com/api/v4'),
+  GITLAB_PERSONAL_ACCESS_TOKEN: z.string().optional(),
+  GITLAB_PROJECT_ID: z.string().default('86161811'),
+  GITLAB_CI: z.string().optional(),
+
+  // Scrapers & Execution
+  FIRECRAWL_API_KEY: z.string().optional(),
+  FIRECRAWL_API_KEY_2: z.string().optional(),
+  FIRECRAWL_API_KEY_3: z.string().optional(),
+  FIRECRAWL_API_KEY_PROMPT: z.string().optional(),
+  FIRECRAWL_API_KEYS: z.string().optional(),
+
+  E2B_API_KEY: z.string().optional(),
+  E2B_API_KEY_2: z.string().optional(),
+  E2B_API_KEYS: z.string().optional(),
+
+  CRAWLFORGE_API_KEY: z.string().optional(),
+  ZYTE_API_KEY: z.string().optional(),
+  SHUB_APIKEY: z.string().optional(),
+
+  // Search & Knowledge
+  TAVILY_API_KEY: z.string().optional(),
+  SERPER_API_KEY: z.string().optional(),
+  SERPER_API_KEY_2: z.string().optional(),
+  CONTEXT7_API_KEY: z.string().optional(),
+
+  // Work Management
+  CLICKUP_API_KEY: z.string().optional(),
+  CLICKUP_API_TOKEN: z.string().optional(),
+  CLICKUP_CLIENT_ID: z.string().optional(),
+  CLICKUP_CLIENT_SECRET: z.string().optional(),
+  CLICKUP_TEAM_ID: z.string().optional(),
+  WORKSPACE_ID: z.string().optional(),
+
+  LINEAR_API_KEY: z.string().optional(),
+  LINEAR_ACCESS_TOKEN: z.string().optional(),
+
+  // Cloud & Edge
+  CLOUDFLARE_ACCOUNT_ID: z.string().optional(),
+  CLOUDFLARE_API_TOKEN: z.string().optional(),
+  CLOUDFLARE_R2_ACCESS_KEY_ID: z.string().optional(),
+  CLOUDFLARE_R2_SECRET_ACCESS_KEY: z.string().optional(),
+
+  // LLMs & Intelligence
+  OPENROUTER_API_KEY: z.string().optional(),
+  CODERABBIT_API_KEY: z.string().optional(),
+
+  // Git Hub (Legacy / Sync)
+  GITHUB_TOKEN: z.string().optional(),
+  GITHUB_PERSONAL_ACCESS_TOKEN: z.string().optional()
+});
+
+export type EnvConfig = z.infer<typeof EnvSchema>;
+
+export class EnvironmentManager {
+  private static instance: EnvironmentManager;
+  private config: EnvConfig;
+
+  private constructor() {
+    this.config = this.loadConfig();
+  }
+
+  public static getInstance(): EnvironmentManager {
+    if (!EnvironmentManager.instance) {
+      EnvironmentManager.instance = new EnvironmentManager();
+    }
+    return EnvironmentManager.instance;
+  }
+
+  public static resetInstance(): void {
+    EnvironmentManager.instance = new EnvironmentManager();
+  }
+
+  private loadConfig(): EnvConfig {
+    const raw = {
+      GITLAB_API_URL: process.env.GITLAB_API_URL,
+      GITLAB_PERSONAL_ACCESS_TOKEN: process.env.GITLAB_PERSONAL_ACCESS_TOKEN,
+      GITLAB_PROJECT_ID: process.env.GITLAB_PROJECT_ID,
+      GITLAB_CI: process.env.GITLAB_CI,
+
+      FIRECRAWL_API_KEY: process.env.FIRECRAWL_API_KEY,
+      FIRECRAWL_API_KEY_2: process.env.FIRECRAWL_API_KEY_2,
+      FIRECRAWL_API_KEY_3: process.env.FIRECRAWL_API_KEY_3,
+      FIRECRAWL_API_KEY_PROMPT: process.env.FIRECRAWL_API_KEY_PROMPT,
+      FIRECRAWL_API_KEYS: process.env.FIRECRAWL_API_KEYS,
+
+      E2B_API_KEY: process.env.E2B_API_KEY,
+      E2B_API_KEY_2: process.env.E2B_API_KEY_2,
+      E2B_API_KEYS: process.env.E2B_API_KEYS,
+
+      CRAWLFORGE_API_KEY: process.env.CRAWLFORGE_API_KEY,
+      ZYTE_API_KEY: process.env.ZYTE_API_KEY,
+      SHUB_APIKEY: process.env.SHUB_APIKEY,
+
+      TAVILY_API_KEY: process.env.TAVILY_API_KEY,
+      SERPER_API_KEY: process.env.SERPER_API_KEY,
+      SERPER_API_KEY_2: process.env.SERPER_API_KEY_2,
+      CONTEXT7_API_KEY: process.env.CONTEXT7_API_KEY,
+
+      CLICKUP_API_KEY: process.env.CLICKUP_API_KEY,
+      CLICKUP_API_TOKEN: process.env.CLICKUP_API_TOKEN,
+      CLICKUP_CLIENT_ID: process.env.CLICKUP_CLIENT_ID,
+      CLICKUP_CLIENT_SECRET: process.env.CLICKUP_CLIENT_SECRET,
+      CLICKUP_TEAM_ID: process.env.CLICKUP_TEAM_ID,
+      WORKSPACE_ID: process.env.WORKSPACE_ID,
+
+      LINEAR_API_KEY: process.env.LINEAR_API_KEY,
+      LINEAR_ACCESS_TOKEN: process.env.LINEAR_ACCESS_TOKEN,
+
+      CLOUDFLARE_ACCOUNT_ID: process.env.CLOUDFLARE_ACCOUNT_ID,
+      CLOUDFLARE_API_TOKEN: process.env.CLOUDFLARE_API_TOKEN,
+      CLOUDFLARE_R2_ACCESS_KEY_ID: process.env.CLOUDFLARE_R2_ACCESS_KEY_ID,
+      CLOUDFLARE_R2_SECRET_ACCESS_KEY: process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY,
+
+      OPENROUTER_API_KEY: process.env.OPENROUTER_API_KEY,
+      CODERABBIT_API_KEY: process.env.CODERABBIT_API_KEY,
+
+      GITHUB_TOKEN: process.env.GITHUB_TOKEN,
+      GITHUB_PERSONAL_ACCESS_TOKEN: process.env.GITHUB_PERSONAL_ACCESS_TOKEN
+    };
+
+    return EnvSchema.parse(raw);
+  }
+
+  public getRaw(): EnvConfig {
+    return this.config;
+  }
+
+  public isGitLabCI(): boolean {
+    return Boolean(this.config.GITLAB_CI && this.config.GITLAB_CI.toLowerCase() === 'true');
+  }
+
+  public getFirecrawlKeys(): string[] {
+    const keys: string[] = [];
+    if (this.config.FIRECRAWL_API_KEYS) {
+      keys.push(...this.config.FIRECRAWL_API_KEYS.split(',').map(k => k.trim()).filter(Boolean));
+    }
+    if (this.config.FIRECRAWL_API_KEY) keys.push(this.config.FIRECRAWL_API_KEY);
+    if (this.config.FIRECRAWL_API_KEY_2) keys.push(this.config.FIRECRAWL_API_KEY_2);
+    if (this.config.FIRECRAWL_API_KEY_3) keys.push(this.config.FIRECRAWL_API_KEY_3);
+    if (this.config.FIRECRAWL_API_KEY_PROMPT) keys.push(this.config.FIRECRAWL_API_KEY_PROMPT);
+
+    return Array.from(new Set(keys));
+  }
+
+  public getE2BKeys(): string[] {
+    const keys: string[] = [];
+    if (this.config.E2B_API_KEYS) {
+      keys.push(...this.config.E2B_API_KEYS.split(',').map(k => k.trim()).filter(Boolean));
+    }
+    if (this.config.E2B_API_KEY) keys.push(this.config.E2B_API_KEY);
+    if (this.config.E2B_API_KEY_2) keys.push(this.config.E2B_API_KEY_2);
+
+    return Array.from(new Set(keys));
+  }
+
+  public getGitLabConfig(): { apiUrl: string; token?: string; projectId: string } {
+    return {
+      apiUrl: this.config.GITLAB_API_URL,
+      token: this.config.GITLAB_PERSONAL_ACCESS_TOKEN,
+      projectId: this.config.GITLAB_PROJECT_ID
+    };
+  }
+
+  public getClickUpConfig(): { apiToken?: string; clientId?: string; clientSecret?: string; teamId?: string } {
+    return {
+      apiToken: this.config.CLICKUP_API_TOKEN || this.config.CLICKUP_API_KEY,
+      clientId: this.config.CLICKUP_CLIENT_ID,
+      clientSecret: this.config.CLICKUP_CLIENT_SECRET,
+      teamId: this.config.CLICKUP_TEAM_ID || this.config.WORKSPACE_ID
+    };
+  }
+
+  public getCloudflareConfig(): { accountId?: string; apiToken?: string; r2AccessKeyId?: string; r2SecretAccessKey?: string } {
+    return {
+      accountId: this.config.CLOUDFLARE_ACCOUNT_ID,
+      apiToken: this.config.CLOUDFLARE_API_TOKEN,
+      r2AccessKeyId: this.config.CLOUDFLARE_R2_ACCESS_KEY_ID,
+      r2SecretAccessKey: this.config.CLOUDFLARE_R2_SECRET_ACCESS_KEY
+    };
+  }
+
+  public getLinearConfig(): { apiKey?: string } {
+    return {
+      apiKey: this.config.LINEAR_API_KEY || this.config.LINEAR_ACCESS_TOKEN
+    };
+  }
+
+  public getContext7Config(): { apiKey?: string } {
+    return {
+      apiKey: this.config.CONTEXT7_API_KEY
+    };
+  }
+
+  public getTavilyConfig(): { apiKey?: string } {
+    return {
+      apiKey: this.config.TAVILY_API_KEY
+    };
+  }
+
+  public getCrawlforgeConfig(): { apiKey?: string } {
+    return {
+      apiKey: this.config.CRAWLFORGE_API_KEY
+    };
+  }
+
+  public getZyteConfig(): { apiKey?: string } {
+    return {
+      apiKey: this.config.ZYTE_API_KEY || this.config.SHUB_APIKEY
+    };
+  }
+
+  public getOpenRouterConfig(): { apiKey?: string } {
+    return {
+      apiKey: this.config.OPENROUTER_API_KEY
+    };
+  }
+}
+
+export const envManager = EnvironmentManager.getInstance();

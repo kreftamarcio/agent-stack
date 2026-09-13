@@ -1,0 +1,103 @@
+import { describe, it, beforeEach, afterEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { EnvironmentManager } from './env.js';
+
+describe('EnvironmentManager — Centralized Secrets & Config', () => {
+  const originalEnv = { ...process.env };
+
+  beforeEach(() => {
+    process.env = { ...originalEnv };
+  });
+
+  afterEach(() => {
+    process.env = { ...originalEnv };
+    EnvironmentManager.resetInstance();
+  });
+
+  it('deve inicializar com valores padrão seguros quando o ambiente estiver limpo', () => {
+    process.env.GITLAB_API_URL = 'https://gitlab.com/api/v4';
+    process.env.GITLAB_PROJECT_ID = '86161811';
+    delete process.env.FIRECRAWL_API_KEYS;
+    delete process.env.FIRECRAWL_API_KEY;
+    delete process.env.FIRECRAWL_API_KEY_2;
+    delete process.env.FIRECRAWL_API_KEY_3;
+    delete process.env.FIRECRAWL_API_KEY_PROMPT;
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    assert.equal(env.getGitLabConfig().apiUrl, 'https://gitlab.com/api/v4');
+    assert.equal(env.getGitLabConfig().projectId, '86161811');
+    assert.deepEqual(env.getFirecrawlKeys(), []);
+  });
+
+  it('deve agregar e deduplicar chaves de Firecrawl de múltiplas fontes', () => {
+    process.env.FIRECRAWL_API_KEYS = 'fc-key1,fc-key2';
+    process.env.FIRECRAWL_API_KEY = 'fc-key1';
+    process.env.FIRECRAWL_API_KEY_2 = 'fc-key3';
+    process.env.FIRECRAWL_API_KEY_PROMPT = 'fc-key4';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const keys = env.getFirecrawlKeys();
+    assert.equal(keys.length, 4);
+    assert.ok(keys.includes('fc-key1'));
+    assert.ok(keys.includes('fc-key2'));
+    assert.ok(keys.includes('fc-key3'));
+    assert.ok(keys.includes('fc-key4'));
+  });
+
+  it('deve agregar chaves de E2B corretamente', () => {
+    process.env.E2B_API_KEYS = 'e2b_test_1,e2b_test_2';
+    process.env.E2B_API_KEY_2 = 'e2b_test_3';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const keys = env.getE2BKeys();
+    assert.equal(keys.length, 3);
+    assert.ok(keys.includes('e2b_test_1'));
+    assert.ok(keys.includes('e2b_test_2'));
+    assert.ok(keys.includes('e2b_test_3'));
+  });
+
+  it('deve extrair configurações dos serviços corporativos (ClickUp, Cloudflare, Linear)', () => {
+    process.env.CLICKUP_API_TOKEN = 'pk_test_token';
+    process.env.CLICKUP_CLIENT_ID = 'cid_123';
+    process.env.CLICKUP_CLIENT_SECRET = 'csec_456';
+    process.env.CLICKUP_TEAM_ID = '90182843468';
+
+    process.env.CLOUDFLARE_ACCOUNT_ID = 'acc_cf_1';
+    process.env.CLOUDFLARE_API_TOKEN = 'tok_cf_1';
+
+    process.env.LINEAR_API_KEY = 'lin_api_test';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const cu = env.getClickUpConfig();
+    assert.equal(cu.apiToken, 'pk_test_token');
+    assert.equal(cu.clientId, 'cid_123');
+    assert.equal(cu.teamId, '90182843468');
+
+    const cf = env.getCloudflareConfig();
+    assert.equal(cf.accountId, 'acc_cf_1');
+    assert.equal(cf.apiToken, 'tok_cf_1');
+
+    const lin = env.getLinearConfig();
+    assert.equal(lin.apiKey, 'lin_api_test');
+  });
+
+  it('deve detectar corretamente a execução em runners GitLab CI', () => {
+    process.env.GITLAB_CI = 'true';
+    EnvironmentManager.resetInstance();
+    let env = EnvironmentManager.getInstance();
+    assert.equal(env.isGitLabCI(), true);
+
+    process.env.GITLAB_CI = 'false';
+    EnvironmentManager.resetInstance();
+    env = EnvironmentManager.getInstance();
+    assert.equal(env.isGitLabCI(), false);
+  });
+});

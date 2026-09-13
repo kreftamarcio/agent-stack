@@ -1,13 +1,13 @@
 # 🦊 Guia Operacional — Q1 Agent Stack no GitLab Startup
 
-Este documento estabelece o protocolo de execução, integração de APIs e configuração de pipelines do **Q1 Agent Stack** no **GitLab**, aproveitando 100% dos créditos aprovados do programa **GitLab for Startups**.
+Este documento estabelece o protocolo de execução, integração de APIs e sincronização de credenciais do **Q1 Agent Stack** no **GitLab**, aproveitando 100% dos créditos aprovados do programa **GitLab for Startups**.
 
 ---
 
 ## 1. Repositório Oficial e Estrutura de Remotes
 
-O repositório principal agora tem o GitLab como **origem canônica (`origin`)**:
-- **Repositório GitLab Principal:** `git@gitlab.com:q1570030/q1-agent-stack.git`
+O repositório oficial do projeto tem o GitLab como **origem canônica (`origin`)**:
+- **Repositório GitLab Principal:** `git@gitlab.com:q1570030/q1-agent-stack.git` (ou `Q1digital/q1-agent-stack`, Projeto ID: `86161811`)
 - **Espelho Secundário GitHub:** `https://github.com/kreftamarcio/q1-agent-stack.git`
 
 ### Comandos de Sincronização:
@@ -22,23 +22,27 @@ O repositório principal agora tem o GitLab como **origem canônica (`origin`)**
 
 ---
 
-## 2. Configuração de Credenciais & APIs no GitLab CI/CD
+## 2. Sincronização Automática de APIs & Credenciais
 
-Para que os jobs de CI/CD, benchmarks automatizados e scrapers de SaaS executem utilizando os créditos de compute do GitLab, configure as seguintes variáveis em:
-👉 **GitLab > Seu Projeto (`q1570030/q1-agent-stack`) > Settings > CI/CD > Variables**
+O projeto conta com um sincronizador automatizado e idempotente:
+```bash
+npm run sync:gitlab-env
+```
 
-| Nome da Variável | Tipo | Mascarada (Masked) | Descrição |
-| :--- | :--- | :--- | :--- |
-| `FIRECRAWL_API_KEYS` | Variável | Sim | Pool de chaves separadas por vírgula para failover do Firecrawl v2 |
-| `FIRECRAWL_API_KEY_3` | Variável | Sim | Chave primária da conta autenticada Firecrawl |
-| `E2B_API_KEYS` | Variável | Sim | Pool de chaves E2B para microVMs Firecracker sandbox |
-| `E2B_API_KEY` | Variável | Sim | Chave primária E2B |
-| `CLICKUP_API_TOKEN` | Variável | Sim | Token pessoal da API do ClickUp para sincronização de tarefas |
-| `GITLAB_TOKEN` | Variável | Sim | Personal Access Token do GitLab para automações de MR e CI |
-| `GITHUB_TOKEN` | Variável | Sim | Personal Access Token do GitHub para descoberta de repositórios |
-| `SERPER_API_KEY` | Variável | Sim | Chave Serper para buscas no Google |
-| `TAVILY_API_KEY` | Variável | Sim | Chave Tavily AI Search |
-| `CLOUDFLARE_API_TOKEN`| Variável | Sim | Token Cloudflare para deploy de Workers e D1 |
+Esse comando lê as variáveis do arquivo local `.env` (protegido por `chmod 600` e ignorado no Git) e atualiza diretamente as variáveis em:
+👉 **GitLab > Settings > CI/CD > Variables** via GitLab REST API v4.
+
+### 38 Credenciais e Variáveis Ativas Sincronizadas:
+1. **GitLab:** `GITLAB_API_URL`, `GITLAB_PERSONAL_ACCESS_TOKEN`, `GITLAB_PROJECT_ID`
+2. **Firecrawl v2:** `FIRECRAWL_API_KEY`, `FIRECRAWL_API_KEY_2`, `FIRECRAWL_API_KEY_3`, `FIRECRAWL_API_KEY_PROMPT`, `FIRECRAWL_API_KEYS`
+3. **E2B MicroVMs:** `E2B_API_KEY`, `E2B_API_KEY_2`, `E2B_API_KEYS`
+4. **Crawlers:** `CRAWLFORGE_API_KEY`, `CRAWLFORGE_API_KEY_OLD`, `ZYTE_API_KEY`, `SHUB_APIKEY`
+5. **Busca & Contexto:** `TAVILY_API_KEY`, `SERPER_API_KEY`, `SERPER_API_KEY_2`, `CONTEXT7_API_KEY`
+6. **ClickUp Brain:** `CLICKUP_API_KEY`, `CLICKUP_API_TOKEN`, `CLICKUP_CLIENT_ID`, `CLICKUP_CLIENT_SECRET`, `CLICKUP_TEAM_ID`, `WORKSPACE_ID`
+7. **Linear:** `LINEAR_API_KEY`, `LINEAR_ACCESS_TOKEN`
+8. **Cloudflare:** `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_TOKEN_ID`, `CLOUDFLARE_SECRET_KEY`, `CLOUDFLARE_R2_ACCESS_KEY_ID`, `CLOUDFLARE_R2_SECRET_ACCESS_KEY`
+9. **LLMs & Reviewers:** `OPENROUTER_API_KEY`, `CODERABBIT_API_KEY`
+10. **GitHub Sync:** `GITHUB_TOKEN`, `GITHUB_PERSONAL_ACCESS_TOKEN`, `GH_PAT`
 
 ---
 
@@ -59,9 +63,10 @@ flowchart LR
     end
     
     subgraph Estágio 2
-    C1[npm test - 427 testes]
+    C1[npm test - 437+ testes]
     C2[MasterMcpGateway Tests]
     C3[GlobalSaaSSkillScraper Tests]
+    C4[EnvironmentManager Tests]
     end
     
     subgraph Estágio 3
@@ -78,10 +83,13 @@ flowchart LR
 
 ## 4. Execução Local vs. Execução no GitLab Runner
 
-| Ação | Localmente (Seu Ambiente) | No GitLab CI/CD |
+| Ação | Localmente (Seu Ambiente) | No GitLab CI/CD (Startup Credits) |
 | :--- | :--- | :--- |
+| **Sincronizar Credenciais** | `npm run sync:gitlab-env` | Injetado automaticamente nos jobs |
 | **Verificação Completa** | `npm run verify` | Executado no job `gate_and_types` |
 | **Testes Gerais** | `npm test` | Executado no job `test_suite` |
 | **Testes MCP Gateway** | `npx tsx --test src/mcp/master-mcp-gateway.test.ts` | Executado no job `test_suite` |
 | **Scraper de SaaS Globais** | `npx tsx --test src/scraper/global-saas-skill-scraper.test.ts` | Executado no job `test_suite` |
+| **Gerenciador de Credenciais** | `npx tsx --test src/config/env.test.ts` | Executado no job `test_suite` |
+| **Integridade Férrea** | `python3 scripts/skills_integrity_check.py` | Executado no job `integrity_gate` |
 | **Benchmark dos Agentes** | `npx tsx scripts/run-global-agent-benchmark.ts` | Acionável via botão manual ou Cron no GitLab |

@@ -40,6 +40,7 @@ test_suite:
     - npm test
     - npx tsx --test src/mcp/master-mcp-gateway.test.ts
     - npx tsx --test src/scraper/global-saas-skill-scraper.test.ts
+    - npx tsx --test src/config/env.test.ts
   rules:
     - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
 
