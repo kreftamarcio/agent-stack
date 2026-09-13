@@ -27,8 +27,11 @@ Para suportar o **Q1 Agent Stack** (execução contínua de agentes autônomos, 
 | **Oracle Cloud (OCI)** | **4 OCPU, 24 GB RAM (Ampere ARM64)**, 200 GB NVMe | **$0/mês** | **Always Free** (Perpétuo) | 🟢 **Vencedor Absoluto (Core Compute)**: Perfeito para agentes, background tasks e compiladores. |
 | **Cloudflare Free Tier** | **Workers** (100k req/dia), **R2** (10GB), **D1** (5GB), **KV** (1GB), **Tunnels** | **$0/mês** | **Always Free** (Perpétuo) | 🟢 **Vencedor da Borda (Edge Gateway)**: Já integrado e autenticado no projeto! Elimina IPs públicos expostos. |
 | **Google Cloud (GCP)** | 1 VM `e2-micro` (0.25 vCPU, 1 GB RAM, 30 GB HDD) | $0/mês | Always Free (Perpétuo) | 🟡 **Secundário**: Pouca RAM para o monorepo inteiro; ideal como observador/watchdog externo. |
-| **AWS Free Tier** | 1 VM `t2.micro` / `t3.micro` (1 vCPU, 1 GB RAM, 30 GB EBS) | $0/mês | **Expira em 12 meses** | 🔴 **Descartado**: Não é Always Free; cobrança automática após 1 ano. |
-| **Fly.io / Render / Koyeb** | 0.25 vCPU, 512 MB RAM | $0/mês | Modo Sleep | 🔴 **Descartado**: Entra em suspensão após 15 min sem tráfego HTTP. Inviável para agentes autônomos. |
+| **Hugging Face Spaces (Docker)** | **2 vCPU, 16 GB RAM** (Container Docker) | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **Melhor Opção em Nuvem Sem Cartão**: 16 GB de RAM, suporta nosso Dockerfile.production 24/7. |
+| **Koyeb / Render** | 0.25 vCPU, 512 MB RAM, SSL Automático | **$0/mês** | **Always Free (SEM CARTÃO)** | 🟢 **Excelente para Webhooks**: Deploy direto via GitHub com 1 clique. |
+| **Self-Hosted + Cloudflare Tunnel** | Recursos ilimitados da sua máquina atual | **$0/mês** | **100% Grátis (SEM CARTÃO)** | 🟢 **Imediato e Poderoso**: Usa o script `start_tunnel.sh` sem abrir portas de roteador. |
+| **AWS Free Tier** | 1 VM `t2.micro` / `t3.micro` (1 vCPU, 1 GB RAM, 30 GB EBS) | $0/mês | **Expira em 12 meses** | 🔴 **Exige Cartão** e expira em 1 ano. |
+| **Oracle Cloud (OCI)** | 4 OCPU, 24 GB RAM (Ampere ARM64) | $0/mês | Always Free | 🟡 **Exige Cartão** para validação inicial de identidade no cadastro. |
 
 ---
 
@@ -167,3 +170,32 @@ docker compose restart
 # Rodar verificação de testes dentro do container
 docker compose exec q1-core npm test
 ```
+
+---
+
+## 8. Guia Prático: Como Rodar 100% Grátis SEM CARTÃO DE CRÉDITO
+
+Se você **não possui cartão de crédito**, aqui estão as 3 melhores formas de rodar o Q1 Agent Stack imediatamente com zero burocracia:
+
+### 🌟 Alternativa 1: Hugging Face Spaces (16 GB de RAM Docker — 100% Sem Cartão)
+O **Hugging Face** permite rodar containers Docker gratuitamente com **16 GB de Memória RAM e 2 vCPUs**, sem solicitar nenhum cartão de crédito!
+1. Crie uma conta gratuita em [huggingface.co](https://huggingface.co) (login via GitHub ou e-mail).
+2. Vá em **New Space** > Selecione **Space SDK: Docker** (Blank).
+3. Conecte ao seu repositório GitHub ou faça o push dos arquivos.
+4. O Hugging Face construirá o container usando o nosso `Dockerfile.production` e gerará uma URL pública HTTPS automática (ex: `https://seu-usuario-q1-agent.hf.space`).
+5. Cole as variáveis do `.env` na aba **Settings > Variables and secrets**.
+
+### ⚡ Alternativa 2: Cloudflare Workers (Borda Serverless — Já Ativo!)
+Para o gateway de webhooks (ClickUp, GitLab, GitHub):
+- O Worker `q1-gitlab-clickup-bridge` **já foi publicado com sucesso** na sua conta Cloudflare Free!
+- A Cloudflare **NÃO exige cartão** para Workers gratuitos (até 100.000 requisições/dia).
+- O KV de Idempotência `Q1_IDEMPOTENCY` também já está ativo na sua conta sem cartão.
+
+### 🏠 Alternativa 3: Self-Hosted na sua Máquina Linux com Cloudflare Tunnel (Zero Custo)
+Você pode rodar os agentes direto no seu computador atual (`/home/marcio/`) e usar o Cloudflare Tunnel para expor os webhooks para a internet sem abrir nenhuma porta no roteador:
+```bash
+# Iniciar o gateway com túnel público automático trycloudflare (sem cartão, sem cadastro):
+./start_tunnel.sh
+```
+O script gera na hora uma URL pública HTTPS segura (ex: `https://random-words.trycloudflare.com`) que aponta diretamente para o seu stack local!
+
