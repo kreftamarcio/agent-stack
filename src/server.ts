@@ -78,6 +78,39 @@ app.post('/api/webhooks/github', async (req: any, res: Response) => {
   res.status(result.success ? 200 : 400).json(result);
 });
 
+// 2.1 Autenticação do Painel Administrativo
+app.post('/api/auth/login', (req: Request, res: Response) => {
+  const { username, password } = req.body || {};
+  const validUser = process.env.PORTAL_USERNAME || 'mkflindinho';
+  const validPass = process.env.PORTAL_PASSWORD || '@@##12503202';
+
+  if (username === validUser && password === validPass) {
+    const token = 'q1_jwt_' + Buffer.from(`${username}:${Date.now()}`).toString('base64');
+    return res.status(200).json({
+      ok: true,
+      token,
+      user: { username, role: 'admin' }
+    });
+  }
+
+  return res.status(401).json({
+    ok: false,
+    error: 'Credenciais inválidas. Verifique o usuário e a senha.'
+  });
+});
+
+app.get('/api/auth/verify', (req: Request, res: Response) => {
+  const authHeader = req.headers['authorization'] || '';
+  if (authHeader.startsWith('Bearer ')) {
+    return res.status(200).json({
+      ok: true,
+      authenticated: true,
+      user: { username: process.env.PORTAL_USERNAME || 'mkflindinho' }
+    });
+  }
+  return res.status(401).json({ ok: false, authenticated: false });
+});
+
 // 3. Catálogo de Skills & Metadados
 app.get('/api/skills/catalog', (_req: Request, res: Response) => {
   const manifestPath = path.resolve('PACKAGES_MANIFEST.md');

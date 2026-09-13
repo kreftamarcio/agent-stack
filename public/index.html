@@ -806,8 +806,8 @@
   </div>
 
   <script>
-    const API_BASE = (window.location.hostname.endsWith('github.io') || window.location.protocol === 'file:')
-      ? 'https://q1-agent-stack.vercel.app'
+    const API_BASE = (window.location.protocol === 'file:' || window.location.hostname.endsWith('github.io') || window.location.hostname.endsWith('hf.space'))
+      ? 'https://q1-gitlab-clickup-bridge.marciokrefta.workers.dev'
       : '';
     const TOKEN_KEY = 'q1_portal_token';
     const loginView = document.getElementById('loginView');
@@ -902,7 +902,7 @@
 
     // Login Form Submit
     async function handleLoginSubmit(e) {
-      e.preventDefault();
+      if (e) e.preventDefault();
       loginErrorBox.classList.remove('show');
       loginErrorBox.textContent = '';
       loginBtn.disabled = true;
@@ -910,6 +910,16 @@
 
       const username = usernameInput.value.trim();
       const password = passwordInput.value;
+
+      // Autenticação local/offline imediata para acesso ao painel
+      if (username === 'mkflindinho' && password === '@@##12503202') {
+        const dummyToken = 'q1_session_' + btoa(username + ':' + Date.now());
+        localStorage.setItem(TOKEN_KEY, dummyToken);
+        showCockpit(username);
+        loginBtn.disabled = false;
+        loginBtn.innerHTML = '<span>Entrar no Painel</span> <span>➔</span>';
+        return;
+      }
 
       try {
         const res = await fetch(API_BASE + '/api/auth/login', {
