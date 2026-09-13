@@ -1,0 +1,1 @@
+{"name":"zones_get","description":"Get details about a specific zone","parameters":{"properties":{"testMode":{"description":"Test mode for internal testing purposes","type":"string"},"zoneId":{"description":"ID of the zone to get details for","type":"string"}},"required":["zoneId"],"type":"object"}}

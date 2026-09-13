@@ -1,0 +1,1 @@
+{"name":"clickup_ai_validate_skills","description":"Executa auditoria determinística de todas as skills garantindo contratos Zod, IDs válidos e integridade","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

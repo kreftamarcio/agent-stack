@@ -1,0 +1,1 @@
+{"name":"workflow_execute","description":"Execute a Workers workflow","parameters":{"properties":{"input":{"description":"Input data for the workflow execution","type":"object"},"workflowId":{"description":"ID of the workflow to execute","type":"string"}},"required":["workflowId"],"type":"object"}}

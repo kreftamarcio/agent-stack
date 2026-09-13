@@ -1,0 +1,1 @@
+{"name":"service_binding_delete","description":"Delete a service binding","parameters":{"properties":{"bindingName":{"description":"Name of the service binding to delete","type":"string"},"scriptName":{"description":"The name of the Worker script containing the binding","type":"string"}},"required":["scriptName","bindingName"],"type":"object"}}

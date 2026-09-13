@@ -1,0 +1,23 @@
+{
+  "name": "get_release",
+  "description": "Retrieve details of a release by ID or slug.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Release ID or slug"
+      },
+      "includeReleaseNotes": {
+        "default": false,
+        "description": "Include associated release notes",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "id"
+    ],
+    "additionalProperties": false
+  }
+}

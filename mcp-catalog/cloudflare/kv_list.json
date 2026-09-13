@@ -1,0 +1,1 @@
+{"name":"kv_list","description":"List keys in Cloudflare KV store","parameters":{"properties":{"limit":{"description":"Maximum number of keys to return","type":"number"},"namespaceId":{"description":"The KV namespace ID","type":"string"},"prefix":{"description":"Optional prefix to filter keys","type":"string"}},"required":["namespaceId"],"type":"object"}}

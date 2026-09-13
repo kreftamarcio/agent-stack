@@ -1,0 +1,28 @@
+{
+  "name": "merge_diff",
+  "description": "Merge a Linear diff or add it to the repository's merge queue",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "urlOrId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Linear review URL, diff slug, pull request ID, Linear full identifier, or GitHub PR URL"
+      },
+      "mergeMethod": {
+        "description": "Merge method; omit to use the repository default",
+        "type": "string",
+        "enum": [
+          "MERGE",
+          "REBASE",
+          "SQUASH"
+        ]
+      }
+    },
+    "required": [
+      "urlOrId"
+    ],
+    "additionalProperties": false
+  }
+}

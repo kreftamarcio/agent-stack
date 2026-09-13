@@ -1,0 +1,1 @@
+{"name":"wfp_remove_custom_domain","description":"Remove a custom domain from a dispatch namespace","parameters":{"properties":{"hostname":{"description":"The custom domain hostname to remove","type":"string"},"namespaceId":{"description":"ID of the dispatch namespace","type":"string"}},"required":["namespaceId","hostname"],"type":"object"}}

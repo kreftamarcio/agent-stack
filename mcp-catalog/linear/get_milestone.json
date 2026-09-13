@@ -1,0 +1,23 @@
+{
+  "name": "get_milestone",
+  "description": "Retrieve details of a specific milestone by ID or name",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "project": {
+        "type": "string",
+        "description": "Project name, ID, identifier (e.g., P-ENG-123), or slug"
+      },
+      "query": {
+        "type": "string",
+        "description": "Milestone name or ID"
+      }
+    },
+    "required": [
+      "project",
+      "query"
+    ],
+    "additionalProperties": false
+  }
+}

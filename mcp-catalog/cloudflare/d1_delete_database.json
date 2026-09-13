@@ -1,0 +1,1 @@
+{"name":"d1_delete_database","description":"Delete a D1 database","parameters":{"properties":{"databaseId":{"description":"ID of the database to delete","type":"string"}},"required":["databaseId"],"type":"object"}}

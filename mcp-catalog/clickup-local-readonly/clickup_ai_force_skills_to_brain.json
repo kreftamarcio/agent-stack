@@ -1,0 +1,1 @@
+{"name":"clickup_ai_force_skills_to_brain","description":"Força a injeção e reconstrução de todas as skills do catálogo nos índices locais do Brains e valida persistência","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

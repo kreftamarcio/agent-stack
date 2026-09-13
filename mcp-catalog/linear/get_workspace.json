@@ -1,0 +1,8 @@
+{
+  "name": "get_workspace",
+  "description": "Retrieve the connected Linear workspace",
+  "parameters": {
+    "type": "object",
+    "properties": {}
+  }
+}

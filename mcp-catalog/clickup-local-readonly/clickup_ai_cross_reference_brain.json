@@ -1,0 +1,1 @@
+{"name":"clickup_ai_cross_reference_brain","description":"Cruza termos da tarefa com a base de conhecimento e artefatos de código locais do Brains","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"query":{"description":"Termo, nome da tarefa ou contexto para busca cruzada no Brain","type":"string"}},"required":["query"],"type":"object"}}

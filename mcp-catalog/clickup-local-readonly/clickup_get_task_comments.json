@@ -1,0 +1,1 @@
+{"name":"clickup_get_task_comments","description":"Obtém a lista de comentários de uma tarefa (/task/{task_id}/comment)","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"task_id":{"description":"ID da tarefa","type":"string"}},"required":["task_id"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"env_var_list","description":"List environment variables for a Worker","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"}},"required":["scriptName"],"type":"object"}}

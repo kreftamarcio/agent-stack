@@ -1,0 +1,1 @@
+{"name":"zones_list","description":"List all zones in your account","parameters":{"properties":{"testMode":{"description":"Test mode for internal testing purposes","type":"string"}},"type":"object"}}

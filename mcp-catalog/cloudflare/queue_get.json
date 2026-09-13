@@ -1,0 +1,1 @@
+{"name":"queue_get","description":"Get details about a specific queue","parameters":{"properties":{"queueId":{"description":"ID of the queue to get details for","type":"string"}},"required":["queueId"],"type":"object"}}

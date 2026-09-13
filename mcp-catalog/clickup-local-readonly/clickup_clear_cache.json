@@ -1,0 +1,1 @@
+{"name":"clickup_clear_cache","description":"Limpa ou invalida chaves específicas do cache em memória","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"key_pattern":{"description":"Padrão de chave para invalidar (se omitido, limpa todo o cache)","type":"string"}},"type":"object"}}

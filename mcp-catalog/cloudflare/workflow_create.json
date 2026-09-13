@@ -1,0 +1,1 @@
+{"name":"workflow_create","description":"Create a new Workers workflow","parameters":{"properties":{"content":{"description":"The workflow definition content","type":"object"},"name":{"description":"Name for the new workflow","type":"string"}},"required":["name","content"],"type":"object"}}

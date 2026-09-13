@@ -1,0 +1,1 @@
+{"name":"ai_get_model","description":"Get details about a specific AI model","parameters":{"properties":{"model":{"description":"The model to get details for","type":"string"}},"required":["model"],"type":"object"}}

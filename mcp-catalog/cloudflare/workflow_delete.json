@@ -1,0 +1,1 @@
+{"name":"workflow_delete","description":"Delete a Workers workflow","parameters":{"properties":{"workflowId":{"description":"ID of the workflow to delete","type":"string"}},"required":["workflowId"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"version_get","description":"Get a specific version of a Worker","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"},"versionId":{"description":"ID of the version to get","type":"string"}},"required":["scriptName","versionId"],"type":"object"}}

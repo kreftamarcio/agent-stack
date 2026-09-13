@@ -1,0 +1,51 @@
+{
+  "name": "save_status_update",
+  "description": "Create or update a project/initiative status update. Omit `id` to create, provide `id` to update.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": [
+          "project",
+          "initiative"
+        ],
+        "description": "Type of status update"
+      },
+      "id": {
+        "description": "Status update ID - if provided, updates this existing update",
+        "type": "string"
+      },
+      "project": {
+        "description": "Project name, ID, identifier (e.g., P-ENG-123), or slug",
+        "type": "string"
+      },
+      "initiative": {
+        "description": "Initiative name, ID, identifier (e.g., I-123), or slug",
+        "type": "string"
+      },
+      "body": {
+        "description": "Content as Markdown. Do not escape the string \u2014 use literal newlines and special characters, not escape sequences. To mention a user, use @displayName (e.g., @johndoe)",
+        "type": "string"
+      },
+      "health": {
+        "description": "onTrack | atRisk | offTrack",
+        "type": "string",
+        "enum": [
+          "onTrack",
+          "atRisk",
+          "offTrack"
+        ]
+      },
+      "isDiffHidden": {
+        "description": "Deprecated. Hide diff with previous update (create only)",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "type"
+    ],
+    "additionalProperties": false
+  }
+}

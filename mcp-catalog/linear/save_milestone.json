@@ -1,0 +1,37 @@
+{
+  "name": "save_milestone",
+  "description": "Create or update a milestone in a Linear project. If `id` is provided, updates the existing milestone; otherwise creates a new one. When creating, `name` is required.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "project": {
+        "type": "string",
+        "description": "Project name, ID, identifier (e.g., P-ENG-123), or slug"
+      },
+      "id": {
+        "description": "Milestone name or ID",
+        "type": "string"
+      },
+      "name": {
+        "description": "Milestone name (required when creating)",
+        "type": "string"
+      },
+      "description": {
+        "description": "Milestone description",
+        "type": "string"
+      },
+      "targetDate": {
+        "description": "Target completion date (ISO format, null to remove)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "project"
+    ],
+    "additionalProperties": false
+  }
+}

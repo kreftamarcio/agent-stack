@@ -1,0 +1,1 @@
+{"name":"queue_create","description":"Create a new queue","parameters":{"properties":{"name":{"description":"Name for the new queue","type":"string"}},"required":["name"],"type":"object"}}

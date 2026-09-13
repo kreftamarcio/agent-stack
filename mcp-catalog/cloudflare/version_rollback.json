@@ -1,0 +1,1 @@
+{"name":"version_rollback","description":"Rollback to a previous version","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"},"versionId":{"description":"ID of the version to rollback to","type":"string"}},"required":["scriptName","versionId"],"type":"object"}}

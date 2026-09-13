@@ -1,0 +1,1 @@
+{"name":"route_list","description":"List all routes","parameters":{"properties":{"zoneId":{"description":"ID of the zone to list routes for","type":"string"}},"required":["zoneId"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"do_delete_namespace","description":"Delete a Durable Objects namespace","parameters":{"properties":{"namespaceId":{"description":"ID of the Durable Objects namespace to delete","type":"string"}},"required":["namespaceId"],"type":"object"}}

@@ -1,0 +1,27 @@
+{
+  "name": "list_cycles",
+  "description": "Retrieve cycles for a specific Linear team",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "teamId": {
+        "type": "string",
+        "description": "Team ID"
+      },
+      "type": {
+        "description": "Filter: current, previous, next, or all",
+        "type": "string",
+        "enum": [
+          "current",
+          "previous",
+          "next"
+        ]
+      }
+    },
+    "required": [
+      "teamId"
+    ],
+    "additionalProperties": false
+  }
+}

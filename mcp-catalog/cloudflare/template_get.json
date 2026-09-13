@@ -1,0 +1,1 @@
+{"name":"template_get","description":"Get details for a specific template","parameters":{"properties":{"templateId":{"description":"ID of the template to get details for","type":"string"}},"required":["templateId"],"type":"object"}}

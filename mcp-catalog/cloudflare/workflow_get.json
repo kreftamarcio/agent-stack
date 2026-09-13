@@ -1,0 +1,1 @@
+{"name":"workflow_get","description":"Get details about a Workers workflow","parameters":{"properties":{"workflowId":{"description":"ID of the workflow to get details for","type":"string"}},"required":["workflowId"],"type":"object"}}

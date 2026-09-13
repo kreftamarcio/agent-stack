@@ -1,0 +1,1 @@
+{"name":"wrangler_config_update","description":"Update the wrangler.toml configuration","parameters":{"properties":{"config":{"description":"The wrangler.toml configuration content","type":"string"},"scriptName":{"description":"The name of the Worker script","type":"string"}},"required":["scriptName","config"],"type":"object"}}

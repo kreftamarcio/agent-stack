@@ -1,0 +1,39 @@
+{
+  "name": "create_issue_label",
+  "description": "Create a new Linear issue label. Deprecated: use `save_issue_label`, which can also update labels.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Label name"
+      },
+      "description": {
+        "description": "Label description",
+        "type": "string"
+      },
+      "color": {
+        "description": "Hex color code",
+        "type": "string"
+      },
+      "teamId": {
+        "description": "Team UUID (omit for workspace label)",
+        "type": "string"
+      },
+      "parent": {
+        "description": "Parent label group name or ID",
+        "type": "string"
+      },
+      "isGroup": {
+        "default": false,
+        "description": "Whether the label is a group",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "name"
+    ],
+    "additionalProperties": false
+  }
+}

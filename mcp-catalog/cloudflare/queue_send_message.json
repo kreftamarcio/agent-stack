@@ -1,0 +1,1 @@
+{"name":"queue_send_message","description":"Send a message to a queue","parameters":{"properties":{"message":{"description":"The message to send (will be serialized as JSON)","type":"string"},"queueId":{"description":"ID of the queue to send a message to","type":"string"}},"required":["queueId","message"],"type":"object"}}

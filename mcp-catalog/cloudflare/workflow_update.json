@@ -1,0 +1,1 @@
+{"name":"workflow_update","description":"Update a Workers workflow","parameters":{"properties":{"content":{"description":"The updated workflow definition content","type":"object"},"workflowId":{"description":"ID of the workflow to update","type":"string"}},"required":["workflowId","content"],"type":"object"}}

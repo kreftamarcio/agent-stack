@@ -1,0 +1,1 @@
+{"name":"wfp_list_custom_domains","description":"List all custom domains in a dispatch namespace","parameters":{"properties":{"namespaceId":{"description":"ID of the dispatch namespace","type":"string"}},"required":["namespaceId"],"type":"object"}}

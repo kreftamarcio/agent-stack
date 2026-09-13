@@ -1,0 +1,1 @@
+{"name":"r2_list_buckets","description":"List all R2 buckets in your account","parameters":{"properties":{},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"clickup_ai_sprint_summary","description":"Gera um resumo executivo com caminho crítico, distribuição de prioridades e riscos de uma lista","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"list_id":{"description":"ID da lista no ClickUp","type":"string"}},"required":["list_id"],"type":"object"}}

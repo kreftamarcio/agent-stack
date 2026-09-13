@@ -1,0 +1,1 @@
+{"name":"worker_delete","description":"Delete a Worker script","parameters":{"properties":{"name":{"description":"Name of the Worker script","type":"string"}},"required":["name"],"type":"object"}}

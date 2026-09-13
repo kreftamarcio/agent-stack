@@ -1,0 +1,1 @@
+{"name":"version_list","description":"List versions of a Worker","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"}},"required":["scriptName"],"type":"object"}}

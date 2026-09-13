@@ -1,0 +1,1 @@
+{"name":"wfp_delete_dispatch_namespace","description":"Delete a dispatch namespace","parameters":{"properties":{"namespaceId":{"description":"ID of the dispatch namespace to delete","type":"string"}},"required":["namespaceId"],"type":"object"}}

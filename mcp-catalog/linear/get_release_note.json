@@ -1,0 +1,23 @@
+{
+  "name": "get_release_note",
+  "description": "Retrieve release notes by ID or slug, including markdown content.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Release notes ID or slug"
+      },
+      "includeReleases": {
+        "default": false,
+        "description": "Include associated releases",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "id"
+    ],
+    "additionalProperties": false
+  }
+}

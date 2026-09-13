@@ -1,0 +1,201 @@
+{
+  "name": "save_document",
+  "description": "Create or update a Linear document. If `id` is provided, edits the existing document; otherwise creates a new one. When creating, `title` is required and exactly one parent (`project`, `issue`, `initiative`, `cycle`, or `team`) must be specified. On update, passing a parent reparents the document. To change parts of the content without resending all of it, pass `patch` instead of `content`.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "id": {
+        "description": "Document ID or slug to update. Omit to create a new document.",
+        "type": "string"
+      },
+      "title": {
+        "description": "Document title (required when creating)",
+        "type": "string"
+      },
+      "content": {
+        "description": "Content as Markdown. Do not escape the string \u2014 use literal newlines and special characters, not escape sequences. To mention a user, use @displayName (e.g., @johndoe)",
+        "type": "string"
+      },
+      "patch": {
+        "description": "Partial edits applied to the current content, in order and atomically (one failing operation aborts the whole save). Every anchor string must match the current content exactly once. Only valid on update, in place of the full content/description field",
+        "minItems": 1,
+        "maxItems": 50,
+        "type": "array",
+        "items": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "replace"
+                },
+                "old_string": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact text to replace. Must match the current content exactly once"
+                },
+                "new_string": {
+                  "type": "string",
+                  "description": "Replacement text. Empty string deletes the match"
+                },
+                "replace_all": {
+                  "description": "Replace every occurrence instead of requiring a unique match",
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "op",
+                "old_string",
+                "new_string"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "insert_before"
+                },
+                "anchor": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact text to insert before. Must match the current content exactly once"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Text to insert directly before the anchor. Include separators (e.g. \"\\n\\n\")"
+                }
+              },
+              "required": [
+                "op",
+                "anchor",
+                "text"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "insert_after"
+                },
+                "anchor": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact text to insert after. Must match the current content exactly once"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Text to insert directly after the anchor. Include separators (e.g. \"\\n\\n\")"
+                }
+              },
+              "required": [
+                "op",
+                "anchor",
+                "text"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "prepend"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Text to insert at the very start of the content"
+                }
+              },
+              "required": [
+                "op",
+                "text"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "append"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Text to insert at the very end of the content"
+                }
+              },
+              "required": [
+                "op",
+                "text"
+              ]
+            },
+            {
+              "type": "object",
+              "properties": {
+                "op": {
+                  "type": "string",
+                  "const": "replace_range"
+                },
+                "from": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact text where the range starts (inclusive). Must match exactly once"
+                },
+                "to": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact text where the range ends (exclusive, stays in place). Must match exactly once after `from`"
+                },
+                "new_string": {
+                  "type": "string",
+                  "description": "Text replacing the range. Empty string deletes it"
+                }
+              },
+              "required": [
+                "op",
+                "from",
+                "to",
+                "new_string"
+              ]
+            }
+          ]
+        }
+      },
+      "project": {
+        "description": "Project name, ID, identifier (e.g., P-ENG-123), or slug",
+        "type": "string"
+      },
+      "issue": {
+        "description": "Issue ID or identifier (e.g., LIN-123). P-prefixed identifiers (e.g., P-ENG-123) are projects, not issues",
+        "type": "string"
+      },
+      "initiative": {
+        "description": "Initiative name, ID, identifier (e.g., I-123), or slug",
+        "type": "string"
+      },
+      "cycle": {
+        "description": "Cycle name, number, or ID. When passing a name or number, also pass `team` to disambiguate.",
+        "type": "string"
+      },
+      "team": {
+        "description": "Team name or ID. Attaches the document to the team, unless `cycle` is also passed, in which case it disambiguates the cycle.",
+        "type": "string"
+      },
+      "icon": {
+        "description": "Icon name or emoji code (e.g. \"Rocket\" or \":eagle:\"), not a raw Unicode emoji",
+        "type": "string"
+      },
+      "color": {
+        "description": "Hex color",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

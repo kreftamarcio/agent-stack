@@ -1,0 +1,1 @@
+{"name":"wfp_create_dispatch_namespace","description":"Create a namespace for dispatching custom domains","parameters":{"properties":{"name":{"description":"Name for the new dispatch namespace","type":"string"}},"required":["name"],"type":"object"}}

@@ -1,0 +1,70 @@
+# 🦊 GitLab CI/CD Pipeline — Q1 Agent Stack Enterprise
+# Pipeline de alta performance com suporte aos créditos GitLab for Startups
+
+stages:
+  - lint_and_types
+  - test_evals
+  - integrity_gate
+  - benchmark_and_reports
+
+default:
+  image: node:22-bookworm
+  before_script:
+    - node -v
+    - npm -v
+    - apt-get update -qq && apt-get install -y -qq python3 python3-pip ripgrep > /dev/null
+
+cache:
+  key:
+    files:
+      - package-lock.json
+  paths:
+    - .npm/
+    - node_modules/
+
+# ── 1. Validação de Tipos e Portão Anti Fake-Auth ──────────────────────
+gate_and_types:
+  stage: lint_and_types
+  script:
+    - npm ci --cache .npm --prefer-offline
+    - npm run gate:no-fake-auth
+    - npx tsc --noEmit
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+
+# ── 2. Suíte de Testes Automatizados & MCP Tool Gateway ───────────────
+test_suite:
+  stage: test_evals
+  script:
+    - npm ci --cache .npm --prefer-offline
+    - npm test
+    - npx tsx --test src/mcp/master-mcp-gateway.test.ts
+    - npx tsx --test src/scraper/global-saas-skill-scraper.test.ts
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+
+# ── 3. Portão de Integridade Férrea do Acervo ──────────────────────────
+integrity_gate:
+  stage: integrity_gate
+  script:
+    - python3 scripts/skills_integrity_check.py
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"'
+
+# ── 4. Q1 Global Agent Benchmark & Relatórios ─────────────────────────
+run_benchmark:
+  stage: benchmark_and_reports
+  script:
+    - npm ci --cache .npm --prefer-offline
+    - npx tsx scripts/run-global-agent-benchmark.ts
+  artifacts:
+    name: "q1-benchmark-report-$CI_COMMIT_SHORT_SHA"
+    expire_in: 30 days
+    paths:
+      - reports/global_benchmark_latest.json
+      - reports/global_benchmark_latest.md
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+      when: manual
+      allow_failure: true
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'

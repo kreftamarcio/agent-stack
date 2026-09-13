@@ -1,0 +1,1 @@
+{"name":"do_get_object","description":"Get a specific Durable Object instance","parameters":{"properties":{"namespaceId":{"description":"ID of the Durable Objects namespace","type":"string"},"objectId":{"description":"ID of the Durable Object instance","type":"string"}},"required":["namespaceId","objectId"],"type":"object"}}

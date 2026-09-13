@@ -1,0 +1,1 @@
+{"name":"kv_delete","description":"Delete a key from Cloudflare KV store","parameters":{"properties":{"key":{"description":"The key to delete","type":"string"},"namespaceId":{"description":"The KV namespace ID","type":"string"}},"required":["namespaceId","key"],"type":"object"}}

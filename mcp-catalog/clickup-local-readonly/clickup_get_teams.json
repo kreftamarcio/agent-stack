@@ -1,0 +1,1 @@
+{"name":"clickup_get_teams","description":"Lista todos os workspaces (teams) aos quais o usuário tem acesso (/team)","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

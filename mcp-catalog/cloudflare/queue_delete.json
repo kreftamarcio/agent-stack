@@ -1,0 +1,1 @@
+{"name":"queue_delete","description":"Delete a queue","parameters":{"properties":{"queueId":{"description":"ID of the queue to delete","type":"string"}},"required":["queueId"],"type":"object"}}

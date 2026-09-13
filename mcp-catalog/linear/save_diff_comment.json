@@ -1,0 +1,53 @@
+{
+  "name": "save_diff_comment",
+  "description": "Create, reply to, or edit a comment or persisted draft on a Linear diff. Set draft to true to save without submitting. Provide draftId to edit or submit a persisted draft, and commentId only to edit a submitted comment. Submitting an inline draft reuses its saved anchor; submitting a reply draft requires parentId again.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "urlOrId": {
+        "description": "Linear review URL, diff slug, pull request ID, Linear full identifier, or GitHub PR URL",
+        "type": "string",
+        "minLength": 1
+      },
+      "commentId": {
+        "description": "Existing comment ID to edit",
+        "type": "string"
+      },
+      "draftId": {
+        "description": "Existing persisted draft ID to edit or submit",
+        "type": "string"
+      },
+      "draft": {
+        "default": false,
+        "description": "Save as a private persisted draft without submitting",
+        "type": "boolean"
+      },
+      "parentId": {
+        "description": "Top-level comment ID to reply to; also required when submitting a persisted reply draft",
+        "type": "string"
+      },
+      "body": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Content as Markdown. Do not escape the string \u2014 use literal newlines and special characters, not escape sequences"
+      },
+      "anchor": {
+        "description": "Optional comment anchor copied from a diff thread or built for a file or diff hunk",
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {}
+      },
+      "anchorContent": {
+        "description": "Exact source text of the anchor's end line; stored with an inline draft so it can be re-anchored after the diff receives new revisions",
+        "type": "string"
+      }
+    },
+    "required": [
+      "body"
+    ],
+    "additionalProperties": false
+  }
+}

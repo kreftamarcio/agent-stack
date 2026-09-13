@@ -1,0 +1,24 @@
+{
+  "name": "list_templates",
+  "description": "List the Linear issue, project, and document templates available to the authenticated user. Use this to find the template a team expects, then call get_template for its content.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "type": {
+        "description": "Filter by template type. Omit to return every type",
+        "type": "string",
+        "enum": [
+          "issue",
+          "project",
+          "document"
+        ]
+      },
+      "team": {
+        "description": "Team name or ID. Returns that team's templates plus workspace-level ones",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}

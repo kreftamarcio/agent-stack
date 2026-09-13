@@ -1,0 +1,1 @@
+{"name":"queue_get_message","description":"Get a message from a queue","parameters":{"properties":{"queueId":{"description":"ID of the queue to get a message from","type":"string"},"visibilityTimeout":{"description":"How long the message should be invisible to other consumers (in seconds)","type":"number"}},"required":["queueId"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"r2_delete_object","description":"Delete an object from an R2 bucket","parameters":{"properties":{"bucket":{"description":"Name of the bucket","type":"string"},"key":{"description":"Key of the object to delete","type":"string"}},"required":["bucket","key"],"type":"object"}}

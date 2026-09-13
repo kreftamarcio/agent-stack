@@ -1,0 +1,1 @@
+{"name":"route_delete","description":"Delete a route","parameters":{"properties":{"routeId":{"description":"ID of the route to delete","type":"string"},"zoneId":{"description":"ID of the zone containing the route","type":"string"}},"required":["zoneId","routeId"],"type":"object"}}

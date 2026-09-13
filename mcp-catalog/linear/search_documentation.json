@@ -1,0 +1,23 @@
+{
+  "name": "search_documentation",
+  "description": "Search Linear's documentation to learn about features and usage",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "Search query"
+      },
+      "page": {
+        "default": 0,
+        "description": "Page number",
+        "type": "number"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false
+  }
+}

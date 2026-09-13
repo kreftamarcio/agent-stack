@@ -1,0 +1,1 @@
+{"name":"ai_embeddings","description":"Generate embeddings from text using Workers AI","parameters":{"properties":{"model":{"description":"The embedding model to use","type":"string"},"text":{"description":"The text to generate embeddings for","type":"string"}},"required":["model","text"],"type":"object"}}

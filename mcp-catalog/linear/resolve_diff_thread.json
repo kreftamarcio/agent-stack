@@ -1,0 +1,24 @@
+{
+  "name": "resolve_diff_thread",
+  "description": "Resolve or reopen a top-level comment thread on a Linear diff",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "threadId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Top-level diff thread/comment ID"
+      },
+      "resolved": {
+        "default": true,
+        "description": "True to resolve the thread; false to reopen it",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "threadId"
+    ],
+    "additionalProperties": false
+  }
+}

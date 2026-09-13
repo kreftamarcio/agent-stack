@@ -1,0 +1,1 @@
+{"name":"d1_create_database","description":"Create a new D1 database","parameters":{"properties":{"name":{"description":"Name of the database to create","type":"string"}},"required":["name"],"type":"object"}}

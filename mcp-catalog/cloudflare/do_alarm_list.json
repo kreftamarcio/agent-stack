@@ -1,0 +1,1 @@
+{"name":"do_alarm_list","description":"List alarms for a Durable Object","parameters":{"properties":{"namespaceId":{"description":"ID of the Durable Objects namespace","type":"string"},"objectId":{"description":"ID of the Durable Object instance","type":"string"}},"required":["namespaceId","objectId"],"type":"object"}}

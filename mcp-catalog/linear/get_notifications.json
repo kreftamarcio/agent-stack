@@ -1,0 +1,26 @@
+{
+  "name": "get_notifications",
+  "description": "Get a page of notifications from the authenticated user's Linear inbox.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "limit": {
+        "default": 50,
+        "description": "Max results (default 50, max 250)",
+        "type": "number",
+        "maximum": 250
+      },
+      "cursor": {
+        "description": "Next page cursor",
+        "type": "string"
+      },
+      "unreadOnly": {
+        "default": false,
+        "description": "Only return unread notifications",
+        "type": "boolean"
+      }
+    },
+    "additionalProperties": false
+  }
+}

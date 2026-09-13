@@ -1,0 +1,1 @@
+{"name":"analytics_get","description":"Get analytics data from Cloudflare","parameters":{"properties":{"since":{"description":"Start time for analytics (ISO string)","type":"string"},"until":{"description":"End time for analytics (ISO string)","type":"string"},"zoneId":{"description":"The zone ID to get analytics for","type":"string"}},"required":["zoneId"],"type":"object"}}

@@ -1,0 +1,34 @@
+{
+  "name": "submit_diff_review",
+  "description": "Approve a Linear diff, request changes, or submit a review comment",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "urlOrId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Linear review URL, diff slug, pull request ID, Linear full identifier, or GitHub PR URL"
+      },
+      "decision": {
+        "type": "string",
+        "enum": [
+          "approved",
+          "changesRequested",
+          "commented"
+        ],
+        "description": "Review decision: approved, changesRequested, or commented"
+      },
+      "body": {
+        "description": "Content as Markdown. Do not escape the string \u2014 use literal newlines and special characters, not escape sequences. Required when requesting changes or commenting",
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "urlOrId",
+      "decision"
+    ],
+    "additionalProperties": false
+  }
+}

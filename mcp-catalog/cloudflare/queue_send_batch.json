@@ -1,0 +1,1 @@
+{"name":"queue_send_batch","description":"Send multiple messages to a queue","parameters":{"properties":{"messages":{"description":"An array of messages to send","items":{"type":"string"},"type":"array"},"queueId":{"description":"ID of the queue to send messages to","type":"string"}},"required":["queueId","messages"],"type":"object"}}

@@ -1,0 +1,41 @@
+{
+  "name": "save_project_label",
+  "description": "Create or update a Linear project label. If `id` is provided, updates the existing label; otherwise creates a new one. When creating, `name` is required.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "id": {
+        "description": "Label name or ID. If provided, updates the existing label",
+        "type": "string"
+      },
+      "name": {
+        "description": "Label name (required when creating)",
+        "type": "string"
+      },
+      "description": {
+        "description": "Label description. Null to clear it",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "color": {
+        "description": "Hex color code",
+        "type": "string"
+      },
+      "parent": {
+        "description": "Parent label group name or ID. Null to remove from its group",
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "isGroup": {
+        "description": "Whether the label is a group",
+        "type": "boolean"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"cron_list","description":"List CRON triggers for a Worker","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"}},"required":["scriptName"],"type":"object"}}

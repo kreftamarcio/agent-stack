@@ -1,0 +1,1 @@
+{"name":"do_list_objects","description":"List Durable Object instances","parameters":{"properties":{"limit":{"description":"Maximum number of objects to return","type":"number"},"namespaceId":{"description":"ID of the Durable Objects namespace","type":"string"}},"required":["namespaceId"],"type":"object"}}

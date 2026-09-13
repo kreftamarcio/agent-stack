@@ -1,0 +1,1 @@
+{"name":"env_var_bulk_set","description":"Set multiple environment variables at once","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"},"vars":{"description":"Object containing key-value pairs for environment variables","type":"object"}},"required":["scriptName","vars"],"type":"object"}}

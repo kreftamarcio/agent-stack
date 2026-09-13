@@ -1,0 +1,35 @@
+{
+  "name": "create_initiative_label",
+  "description": "Create a new Linear initiative label. Deprecated: use `save_initiative_label`, which can also update labels.",
+  "parameters": {
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Label name"
+      },
+      "description": {
+        "description": "Label description",
+        "type": "string"
+      },
+      "color": {
+        "description": "Hex color code",
+        "type": "string"
+      },
+      "parent": {
+        "description": "Parent label group name or ID",
+        "type": "string"
+      },
+      "isGroup": {
+        "default": false,
+        "description": "Whether the label is a group",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "name"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"clickup_ai_analyze_task","description":"Utiliza a IA do Brains para analisar complexidade, riscos, critérios de aceite e subtarefas de uma tarefa","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"task_id":{"description":"ID da tarefa no ClickUp","type":"string"}},"required":["task_id"],"type":"object"}}

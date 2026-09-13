@@ -1,0 +1,1 @@
+{"name":"r2_create_bucket","description":"Create a new R2 bucket","parameters":{"properties":{"name":{"description":"Name of the bucket to create","type":"string"}},"required":["name"],"type":"object"}}

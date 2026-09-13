@@ -1,0 +1,1 @@
+{"name":"firecrawl_interact_stop","description":"Stop the live interact session associated with a `scrapeId` and release its resources. Returns a success confirmation.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"scrapeId":{"type":"string"}},"required":["scrapeId"],"additionalProperties":false}}

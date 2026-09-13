@@ -1,0 +1,1 @@
+{"name":"template_create_worker","description":"Create a Worker from a template","parameters":{"properties":{"config":{"description":"Configuration values for the template","type":"object"},"name":{"description":"Name for the new Worker","type":"string"},"templateId":{"description":"ID of the template to use","type":"string"}},"required":["templateId","name"],"type":"object"}}

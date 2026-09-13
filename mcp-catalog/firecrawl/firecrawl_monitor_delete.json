@@ -1,0 +1,1 @@
+{"name":"firecrawl_monitor_delete","description":"Permanently delete a monitor by ID and stop its future schedule. This operation cannot be undone and returns deletion status.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"id":{"type":"string"}},"required":["id"],"additionalProperties":false}}

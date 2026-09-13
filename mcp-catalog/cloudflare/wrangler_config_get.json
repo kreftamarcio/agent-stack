@@ -1,0 +1,1 @@
+{"name":"wrangler_config_get","description":"Get the wrangler.toml configuration","parameters":{"properties":{"scriptName":{"description":"The name of the Worker script","type":"string"}},"required":["scriptName"],"type":"object"}}

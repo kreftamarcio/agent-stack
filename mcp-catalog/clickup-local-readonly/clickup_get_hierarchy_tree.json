@@ -1,0 +1,1 @@
+{"name":"clickup_get_hierarchy_tree","description":"Obtém a árvore completa de Spaces, Folders e Listas em uma única chamada de alta performance","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"team_id":{"description":"ID do workspace/team","type":"string"}},"type":"object"}}
