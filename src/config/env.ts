@@ -48,6 +48,7 @@ export const EnvSchema = z.object({
   // LLMs & Intelligence
   OPENROUTER_API_KEY: z.string().optional(),
   OPENROUTER_API_KEY_2: z.string().optional(),
+  OPENROUTER_API_KEY_3: z.string().optional(),
   OPENROUTER_API_KEY_FREE: z.string().optional(),
   OPENROUTER_API_KEYS: z.string().optional(),
 
@@ -126,6 +127,7 @@ export class EnvironmentManager {
 
       OPENROUTER_API_KEY: process.env.OPENROUTER_API_KEY,
       OPENROUTER_API_KEY_2: process.env.OPENROUTER_API_KEY_2,
+      OPENROUTER_API_KEY_3: process.env.OPENROUTER_API_KEY_3,
       OPENROUTER_API_KEY_FREE: process.env.OPENROUTER_API_KEY_FREE,
       OPENROUTER_API_KEYS: process.env.OPENROUTER_API_KEYS,
 
@@ -243,6 +245,7 @@ export class EnvironmentManager {
     }
     if (this.config.OPENROUTER_API_KEY) keys.push(this.config.OPENROUTER_API_KEY);
     if (this.config.OPENROUTER_API_KEY_2) keys.push(this.config.OPENROUTER_API_KEY_2);
+    if (this.config.OPENROUTER_API_KEY_3) keys.push(this.config.OPENROUTER_API_KEY_3);
     if (this.config.OPENROUTER_API_KEY_FREE) keys.push(this.config.OPENROUTER_API_KEY_FREE);
 
     return Array.from(new Set(keys));
