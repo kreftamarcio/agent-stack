@@ -56,7 +56,9 @@ export const EnvSchema = z.object({
   CODERABBIT_API_KEY: z.string().optional(),
   CODERABBIT_API_KEY_2: z.string().optional(),
   CODERABBIT_API_KEY_3: z.string().optional(),
+  CODERABBIT_API_KEY_4: z.string().optional(),
   CODERABBIT_API_KEY_AGENTIC: z.string().optional(),
+  CODERABBIT_API_KEY_AGENTIC_2: z.string().optional(),
   CODERABBIT_API_KEYS: z.string().optional(),
 
   // OpenClaw & Multi-Provider ClawRouter
@@ -141,7 +143,9 @@ export class EnvironmentManager {
       CODERABBIT_API_KEY: process.env.CODERABBIT_API_KEY,
       CODERABBIT_API_KEY_2: process.env.CODERABBIT_API_KEY_2,
       CODERABBIT_API_KEY_3: process.env.CODERABBIT_API_KEY_3,
+      CODERABBIT_API_KEY_4: process.env.CODERABBIT_API_KEY_4,
       CODERABBIT_API_KEY_AGENTIC: process.env.CODERABBIT_API_KEY_AGENTIC,
+      CODERABBIT_API_KEY_AGENTIC_2: process.env.CODERABBIT_API_KEY_AGENTIC_2,
       CODERABBIT_API_KEYS: process.env.CODERABBIT_API_KEYS,
 
       OPENCLAW_API_KEY: process.env.OPENCLAW_API_KEY,
@@ -275,13 +279,33 @@ export class EnvironmentManager {
     if (this.config.CODERABBIT_API_KEY) keys.push(this.config.CODERABBIT_API_KEY);
     if (this.config.CODERABBIT_API_KEY_2) keys.push(this.config.CODERABBIT_API_KEY_2);
     if (this.config.CODERABBIT_API_KEY_3) keys.push(this.config.CODERABBIT_API_KEY_3);
+    if (this.config.CODERABBIT_API_KEY_4) keys.push(this.config.CODERABBIT_API_KEY_4);
     if (this.config.CODERABBIT_API_KEY_AGENTIC) keys.push(this.config.CODERABBIT_API_KEY_AGENTIC);
+    if (this.config.CODERABBIT_API_KEY_AGENTIC_2) keys.push(this.config.CODERABBIT_API_KEY_AGENTIC_2);
 
     return Array.from(new Set(keys));
   }
 
   public getCodeRabbitAgenticKey(): string | undefined {
-    return this.config.CODERABBIT_API_KEY_AGENTIC || this.config.CODERABBIT_API_KEY_3;
+    return this.config.CODERABBIT_API_KEY_AGENTIC_2 || this.config.CODERABBIT_API_KEY_4 || this.config.CODERABBIT_API_KEY_AGENTIC || this.config.CODERABBIT_API_KEY_3;
+  }
+
+  public getCodeRabbitAgenticKeys(): string[] {
+    const agentic = [
+      this.config.CODERABBIT_API_KEY_AGENTIC_2,
+      this.config.CODERABBIT_API_KEY_4,
+      this.config.CODERABBIT_API_KEY_AGENTIC,
+      this.config.CODERABBIT_API_KEY_3
+    ].filter((k): k is string => Boolean(k));
+    return Array.from(new Set(agentic));
+  }
+
+  public getCodeRabbitUserKeys(): string[] {
+    const userKeys = [
+      this.config.CODERABBIT_API_KEY,
+      this.config.CODERABBIT_API_KEY_2
+    ].filter((k): k is string => Boolean(k));
+    return Array.from(new Set(userKeys));
   }
 
   public getOpenClawConfig(): { apiKey?: string; token?: string; defaultModel: string } {

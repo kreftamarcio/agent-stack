@@ -129,18 +129,34 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     process.env.CODERABBIT_API_KEY_2 = 'cr-key3';
     process.env.CODERABBIT_API_KEY_3 = 'cr-key4';
     process.env.CODERABBIT_API_KEY_AGENTIC = 'cr-key5';
+    process.env.CODERABBIT_API_KEY_4 = 'cr-key6';
+    process.env.CODERABBIT_API_KEY_AGENTIC_2 = 'cr-key7';
 
     EnvironmentManager.resetInstance();
     const env = EnvironmentManager.getInstance();
 
     const keys = env.getCodeRabbitKeys();
-    assert.equal(keys.length, 5);
+    assert.equal(keys.length, 7);
     assert.ok(keys.includes('cr-key1'));
     assert.ok(keys.includes('cr-key2'));
     assert.ok(keys.includes('cr-key3'));
     assert.ok(keys.includes('cr-key4'));
     assert.ok(keys.includes('cr-key5'));
-    assert.equal(env.getCodeRabbitAgenticKey(), 'cr-key5');
+    assert.ok(keys.includes('cr-key6'));
+    assert.ok(keys.includes('cr-key7'));
+    assert.equal(env.getCodeRabbitAgenticKey(), 'cr-key7');
+
+    const agenticKeys = env.getCodeRabbitAgenticKeys();
+    assert.equal(agenticKeys.length, 4);
+    assert.ok(agenticKeys.includes('cr-key4'));
+    assert.ok(agenticKeys.includes('cr-key5'));
+    assert.ok(agenticKeys.includes('cr-key6'));
+    assert.ok(agenticKeys.includes('cr-key7'));
+
+    const userKeys = env.getCodeRabbitUserKeys();
+    assert.equal(userKeys.length, 2);
+    assert.ok(userKeys.includes('cr-key1'));
+    assert.ok(userKeys.includes('cr-key3'));
   });
 
   it('deve extrair configurações do OpenClaw e ClawRouter com defaultModel openrouter/free', () => {
