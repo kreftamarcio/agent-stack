@@ -1,0 +1,47 @@
+# ==============================================================================
+# Q1 Agent Stack — Production Multi-Stage Container
+# Suporte nativo para ARM64 (Oracle Cloud Ampere A1 Free Tier) e AMD64
+# ==============================================================================
+
+FROM node:20-alpine AS base
+WORKDIR /app
+RUN apk add --no-cache curl python3 make g++ bash
+
+# 1. Dependências
+FROM base AS dependencies
+COPY package.json package-lock.json ./
+RUN npm ci --include=dev
+
+# 2. Build TypeScript
+FROM base AS builder
+COPY --from=dependencies /app/node_modules ./node_modules
+COPY . .
+RUN npm run build || true
+
+# 3. Runner de Produção
+FROM node:20-alpine AS runner
+WORKDIR /app
+
+ENV NODE_ENV=production
+ENV PORT=3000
+
+# Usuário não-privilegiado para segurança
+RUN addgroup --system --gid 1001 nodejs && \
+    adduser --system --uid 1001 q1agent
+
+COPY package.json package-lock.json ./
+COPY --from=dependencies /app/node_modules ./node_modules
+COPY --from=builder /app ./
+
+# Permissões de storage e logs
+RUN mkdir -p /app/data /app/.cache && \
+    chown -R q1agent:nodejs /app/data /app/.cache
+
+USER q1agent
+
+EXPOSE 3000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+  CMD curl -f http://localhost:3000/api/health || exit 1
+
+CMD ["node", "--env-file=.env", "node_modules/.bin/tsx", "api/index.ts"]

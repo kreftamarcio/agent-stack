@@ -72,66 +72,112 @@ export class GitHubEngineAdapter implements IEngineAdapter {
   }
 
   public async fetch(
-    target: DiscoveredTarget
+    target: DiscoveredTarget,
+    options?: { maxRetries?: number; maxWaitMs?: number }
   ): Promise<{ content: string; sha256: string; headers?: Record<string, string> }> {
     if (!this.circuitBreaker.canExecute()) {
       throw new Error(`GitHub Circuit Breaker OPEN: drenando requisições até resfriamento`);
     }
 
-    try {
-      const headers: Record<string, string> = {
-        'User-Agent': 'Q1-Skill-Harvester-SOTA/1.0',
-        Accept: 'application/vnd.github.v3.raw'
-      };
+    const maxRetries = options?.maxRetries ?? 3;
+    const maxWaitMs = options?.maxWaitMs ?? 30000;
+    let attempt = 0;
 
-      if (this.token) {
-        headers['Authorization'] = `Bearer ${this.token}`;
-      }
+    while (attempt <= maxRetries) {
+      try {
+        const headers: Record<string, string> = {
+          'User-Agent': 'Q1-Skill-Harvester-SOTA/1.0',
+          Accept: 'application/vnd.github.v3.raw'
+        };
 
-      const cachedEtag = this.etagCache.get(target.sourceUrl);
-      if (cachedEtag) {
-        headers['If-None-Match'] = cachedEtag;
-      }
+        if (this.token) {
+          headers['Authorization'] = `Bearer ${this.token}`;
+        }
 
-      const res = await fetch(target.sourceUrl, { headers });
+        const cachedEtag = this.etagCache.get(target.sourceUrl);
+        if (cachedEtag) {
+          headers['If-None-Match'] = cachedEtag;
+        }
 
-      if (res.headers.has('x-ratelimit-remaining')) {
-        this.rateLimitRemaining = parseInt(res.headers.get('x-ratelimit-remaining') || '5000', 10);
-      }
-      if (res.headers.has('x-ratelimit-reset')) {
-        this.rateLimitReset = parseInt(res.headers.get('x-ratelimit-reset') || '0', 10);
-      }
+        const res = await fetch(target.sourceUrl, { headers });
 
-      if (res.status === 304 && cachedEtag) {
-        // Usa CAS se cached
+        if (res.headers.has('x-ratelimit-remaining')) {
+          this.rateLimitRemaining = parseInt(res.headers.get('x-ratelimit-remaining') || '5000', 10);
+        }
+        if (res.headers.has('x-ratelimit-reset')) {
+          this.rateLimitReset = parseInt(res.headers.get('x-ratelimit-reset') || '0', 10);
+        }
+
+        if (res.status === 304 && cachedEtag) {
+          // Usa CAS se cached
+          this.circuitBreaker.recordSuccess();
+          const content = this.cas.get(target.rawBlobSha256 || '') || '';
+          return { content, sha256: target.rawBlobSha256 || '', headers: {} };
+        }
+
+        // Tratamento de Rate Limit: 429 Too Many Requests ou 403 Forbidden com quota esgotada
+        const isRateLimited = res.status === 429 || (res.status === 403 && this.rateLimitRemaining === 0);
+        if (isRateLimited) {
+          this.rateLimitRemaining = 0;
+          let delayMs = 1000 * Math.pow(2, attempt) + Math.floor(Math.random() * 250);
+
+          const retryAfterHeader = res.headers.get('retry-after');
+          if (retryAfterHeader) {
+            const parsedSeconds = parseInt(retryAfterHeader, 10);
+            if (!isNaN(parsedSeconds)) {
+              delayMs = parsedSeconds * 1000;
+            }
+          } else if (this.rateLimitReset > 0) {
+            const resetInMs = (this.rateLimitReset * 1000) - Date.now();
+            if (resetInMs > 0 && resetInMs <= maxWaitMs) {
+              delayMs = resetInMs;
+            }
+          }
+
+          if (attempt < maxRetries && delayMs <= maxWaitMs) {
+            attempt++;
+            await new Promise((resolve) => setTimeout(resolve, delayMs));
+            continue;
+          }
+
+          this.circuitBreaker.recordFailure(429);
+          throw new Error(
+            `GitHub Rate Limit atingido (HTTP ${res.status}). Reset em: ${new Date(this.rateLimitReset * 1000).toISOString()}`
+          );
+        }
+
+        if (!res.ok) {
+          this.circuitBreaker.recordFailure(res.status);
+          throw new Error(`GitHub fetch failed: HTTP ${res.status}`);
+        }
+
+        const etag = res.headers.get('etag');
+        if (etag) this.etagCache.set(target.sourceUrl, etag);
+
+        const content = await res.text();
+        const casResult = this.cas.save(content);
+
+        this.triadLogger.logFact({
+          primaryUrl: target.sourceUrl,
+          blobSha256: casResult.sha256,
+          literalSnippet: content.slice(0, 100)
+        });
+
         this.circuitBreaker.recordSuccess();
-        const content = this.cas.get(target.rawBlobSha256 || '') || '';
-        return { content, sha256: target.rawBlobSha256 || '', headers: {} };
+        return { content, sha256: casResult.sha256 };
+      } catch (err: any) {
+        if (attempt >= maxRetries || err.message?.includes('Rate Limit atingido') || err.message?.includes('Circuit Breaker OPEN')) {
+          this.circuitBreaker.recordFailure();
+          throw err;
+        }
+        attempt++;
+        const backoffMs = Math.min(1000 * Math.pow(2, attempt) + Math.floor(Math.random() * 200), maxWaitMs);
+        await new Promise((resolve) => setTimeout(resolve, backoffMs));
       }
-
-      if (!res.ok) {
-        this.circuitBreaker.recordFailure(res.status);
-        throw new Error(`GitHub fetch failed: HTTP ${res.status}`);
-      }
-
-      const etag = res.headers.get('etag');
-      if (etag) this.etagCache.set(target.sourceUrl, etag);
-
-      const content = await res.text();
-      const casResult = this.cas.save(content);
-
-      this.triadLogger.logFact({
-        primaryUrl: target.sourceUrl,
-        blobSha256: casResult.sha256,
-        literalSnippet: content.slice(0, 100)
-      });
-
-      this.circuitBreaker.recordSuccess();
-      return { content, sha256: casResult.sha256 };
-    } catch (err: any) {
-      this.circuitBreaker.recordFailure();
-      throw err;
     }
+
+    this.circuitBreaker.recordFailure();
+    throw new Error(`GitHub fetch excedeu o número máximo de retentativas (${maxRetries})`);
   }
 
   public cost(): number {
@@ -139,10 +185,12 @@ export class GitHubEngineAdapter implements IEngineAdapter {
   }
 
   public async health(): Promise<EngineHealth> {
+    const isRateLimited = this.rateLimitRemaining <= 0;
+    const isDegraded = this.rateLimitRemaining > 0 && this.rateLimitRemaining <= 50;
     return {
-      status: this.rateLimitRemaining > 50 ? 'healthy' : 'degraded',
+      status: isRateLimited ? 'rate_limited' : (isDegraded ? 'degraded' : 'healthy'),
       remainingQuota: this.rateLimitRemaining,
-      rateLimitReset: new Date(this.rateLimitReset * 1000).toISOString(),
+      rateLimitReset: this.rateLimitReset > 0 ? new Date(this.rateLimitReset * 1000).toISOString() : undefined,
       costUsdEstimated: 0
     };
   }

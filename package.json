@@ -12,7 +12,9 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
+    "test:node": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts'",
+    "test:vitest": "npx vitest run",
+    "test": "npx tsx --test 'src/**/*.test.ts' 'src/*.test.ts' && npx vitest run",
     "audit:deps": "npm audit --audit-level=high",
     "consolidate:manifest": "python3 scripts/consolidate.py --manifest-only",
     "consolidate:all": "python3 scripts/consolidate.py --all",
@@ -45,7 +47,7 @@
     "sync:github-secrets": "npx tsx scripts/sync-github-secrets.ts",
     "audit:security": "node_modules/.bin/tsx scripts/audit-security.ts",
     "prepare": "git config core.hooksPath .githooks",
-    "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npx vitest run"
+    "verify": "npm run gate:no-fake-auth && npx tsc --noEmit && npm run test"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",

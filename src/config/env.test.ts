@@ -172,4 +172,38 @@ describe('EnvironmentManager — Centralized Secrets & Config', () => {
     assert.equal(oc.token, 'clh_test_token_1');
     assert.equal(oc.defaultModel, 'openrouter/free');
   });
+
+  it('deve suportar pool multi-conta Cloudflare (Primary e Free Tier) com isolamento e resolução de tier', () => {
+    process.env.CLOUDFLARE_ACCOUNT_ID = 'acc_primary_123';
+    process.env.CLOUDFLARE_API_TOKEN = 'cfat_primary_tok';
+    process.env.CLOUDFLARE_R2_ACCESS_KEY_ID = 'r2_key_primary';
+    process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY = 'r2_sec_primary';
+
+    process.env.CLOUDFLARE_ACCOUNT_ID_FREE = 'acc_free_456';
+    process.env.CLOUDFLARE_API_TOKEN_FREE = 'cfat_free_tok';
+    process.env.CLOUDFLARE_R2_ACCESS_KEY_ID_FREE = 'r2_key_free';
+    process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY_FREE = 'r2_sec_free';
+
+    process.env.CLOUDFLARE_ACCOUNTS = 'acc_primary_123,acc_free_456';
+
+    EnvironmentManager.resetInstance();
+    const env = EnvironmentManager.getInstance();
+
+    const primary = env.getCloudflareConfig('primary');
+    assert.equal(primary.accountId, 'acc_primary_123');
+    assert.equal(primary.apiToken, 'cfat_primary_tok');
+    assert.equal(primary.r2AccessKeyId, 'r2_key_primary');
+    assert.equal(primary.r2SecretAccessKey, 'r2_sec_primary');
+
+    const freeTier = env.getCloudflareConfig('free');
+    assert.equal(freeTier.accountId, 'acc_free_456');
+    assert.equal(freeTier.apiToken, 'cfat_free_tok');
+    assert.equal(freeTier.r2AccessKeyId, 'r2_key_free');
+    assert.equal(freeTier.r2SecretAccessKey, 'r2_sec_free');
+
+    const accounts = env.getCloudflareAccounts();
+    assert.equal(accounts.length, 2);
+    assert.ok(accounts.includes('acc_primary_123'));
+    assert.ok(accounts.includes('acc_free_456'));
+  });
 });

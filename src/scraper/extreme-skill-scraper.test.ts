@@ -79,6 +79,13 @@ Do not use for trivial scripts.
     const clean = sanitizeIdentity(leaked);
     assert(!clean.includes(legacy));
     assert(clean.includes("kreftamarcio"));
+
+    // Valida word-boundary: previne falsos positivos em conteúdo legítimo contendo substring
+    const legitimateContent = "O termo demarcio ou marciocorp não deve ser corrompido, mas marcio sim.";
+    const result = sanitizeIdentity(legitimateContent);
+    assert(result.includes("demarcio"));
+    assert(result.includes("marciocorp"));
+    assert(result.includes("kreftamarcio sim."));
   });
 
   it("deve instanciar os motores auxiliares CrawlForge, GitHub e Zyte com segurança", () => {

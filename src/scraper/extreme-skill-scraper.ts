@@ -123,9 +123,10 @@ export function scoreSkill(
  */
 export function sanitizeIdentity(content: string): string {
   const legacyHandles = [
-    "marcio-souza-de-oliveira-filho",
-    "marciosouza",
-    "q1570030"
+    "\\bmarcio-souza-de-oliveira-filho\\b",
+    "\\bmarciosouza\\b",
+    "\\bq1570030\\b",
+    "\\bmarcio\\b"
   ];
   let result = content;
   for (const handle of legacyHandles) {

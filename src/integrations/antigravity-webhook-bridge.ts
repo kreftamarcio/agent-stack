@@ -8,6 +8,7 @@
 
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
+import { IdempotencyStore, MemoryIdempotencyStore } from "../idempotency/idempotency-store.js";
 
 // ============================================================================
 // 1. SCHEMAS E CONTRATOS ESTRITOS (Zod)
@@ -222,15 +223,17 @@ export interface BridgeEngineConfig {
   gitlabSecret: string;
   githubSecret?: string;
   maxAttempts?: number;
+  idempotencyStore?: IdempotencyStore;
   onDispatch?: (action: AntigravityActionType, payload: unknown) => Promise<void>;
 }
 
 export class AntigravityWebhookBridgeEngine {
-  private readonly processedEvents = new Set<string>();
+  private readonly idempotencyStore: IdempotencyStore;
   private readonly maxAttempts: number;
 
   constructor(private readonly config: BridgeEngineConfig) {
     this.maxAttempts = config.maxAttempts ?? 3;
+    this.idempotencyStore = config.idempotencyStore ?? new MemoryIdempotencyStore();
   }
 
   /**
@@ -263,7 +266,7 @@ export class AntigravityWebhookBridgeEngine {
     const payload = parsed.data;
     const dedupeKey = `${payload.webhook_id}:${payload.task_id}:${payload.event}`;
 
-    if (this.processedEvents.has(dedupeKey)) {
+    if (await this.idempotencyStore.has(dedupeKey)) {
       return {
         success: true,
         action: "PASS_THROUGH",
@@ -272,7 +275,7 @@ export class AntigravityWebhookBridgeEngine {
         message: "Evento duplicado ignorado com sucesso (idempotência garantida).",
       };
     }
-    this.processedEvents.add(dedupeKey);
+    await this.idempotencyStore.add(dedupeKey);
 
     // Decisão da Ação Autônoma
     let action: AntigravityActionType = "PASS_THROUGH";
@@ -343,7 +346,7 @@ export class AntigravityWebhookBridgeEngine {
     const payload = parsed.data;
     const dedupeKey = `gitlab:${payload.project.id}:${payload.object_kind}:${payload.checkout_sha || payload.before || "0"}`;
 
-    if (this.processedEvents.has(dedupeKey)) {
+    if (await this.idempotencyStore.has(dedupeKey)) {
       return {
         success: true,
         action: "PASS_THROUGH",
@@ -352,7 +355,7 @@ export class AntigravityWebhookBridgeEngine {
         message: "Evento do GitLab duplicado ignorado com sucesso.",
       };
     }
-    this.processedEvents.add(dedupeKey);
+    await this.idempotencyStore.add(dedupeKey);
 
     let action: AntigravityActionType = "CODE_AUDIT";
     let message = `Evento '${payload.object_kind}' no projeto ${payload.project.name} recebido.`;
@@ -411,7 +414,7 @@ export class AntigravityWebhookBridgeEngine {
     const payload = parsed.data;
     const dedupeKey = `github:${payload.repository.id}:${payload.after || payload.action || "dispatch"}:${payload.ref || "root"}`;
 
-    if (this.processedEvents.has(dedupeKey)) {
+    if (await this.idempotencyStore.has(dedupeKey)) {
       return {
         success: true,
         action: "PASS_THROUGH",
@@ -420,7 +423,7 @@ export class AntigravityWebhookBridgeEngine {
         message: "Evento do GitHub duplicado ignorado com sucesso (idempotência garantida).",
       };
     }
-    this.processedEvents.add(dedupeKey);
+    await this.idempotencyStore.add(dedupeKey);
 
     let action: AntigravityActionType = "CODE_AUDIT";
     let message = `Evento recebido do repositório ${payload.repository.full_name}.`;

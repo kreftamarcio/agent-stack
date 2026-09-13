@@ -6,9 +6,39 @@ import {
   TaskContextSchema
 } from './schemas.js';
 
+export interface IdempotencyAdapter {
+  has(key: string): boolean | Promise<boolean>;
+  add(key: string, ttlSeconds?: number): void | Promise<void>;
+}
+
+export class MemoryIdempotencyAdapter implements IdempotencyAdapter {
+  private store = new Map<string, number>();
+
+  constructor(private readonly ttlMs: number = 86400 * 1000) {}
+
+  public has(key: string): boolean {
+    const exp = this.store.get(key);
+    if (!exp) return false;
+    if (Date.now() > exp) {
+      this.store.delete(key);
+      return false;
+    }
+    return true;
+  }
+
+  public add(key: string, ttlSeconds?: number): void {
+    const ms = ttlSeconds ? ttlSeconds * 1000 : this.ttlMs;
+    this.store.set(key, Date.now() + ms);
+  }
+}
+
 export class ClickUpGraphEngine {
   private stateStore = new Map<string, TaskContext>();
-  private processedEvents = new Set<string>();
+  private idempotencyStore: IdempotencyAdapter;
+
+  constructor(idempotencyStore?: IdempotencyAdapter) {
+    this.idempotencyStore = idempotencyStore ?? new MemoryIdempotencyAdapter();
+  }
 
   /**
    * Process incoming webhook event with idempotency and Zod validation
@@ -23,8 +53,9 @@ export class ClickUpGraphEngine {
     const payload: ClickUpWebhookPayload = parsedPayload.data;
     const idempotencyKey = `${payload.webhook_id}_${payload.task_id}_${payload.event}_${payload.timestamp}`;
 
-    // 2. Idempotency Check
-    if (this.processedEvents.has(idempotencyKey)) {
+    // 2. Idempotency Check (sync fast path)
+    const hasKey = this.idempotencyStore.has(idempotencyKey);
+    if (hasKey === true) {
       const existing = this.stateStore.get(payload.task_id)!;
       return {
         success: true,
@@ -32,7 +63,7 @@ export class ClickUpGraphEngine {
         message: `Evento duplicado ignorado (Idempotência garantida). Chave: ${idempotencyKey}`
       };
     }
-    this.processedEvents.add(idempotencyKey);
+    this.idempotencyStore.add(idempotencyKey);
 
     // 3. Retrieve or Initialize Task Context
     let context = this.stateStore.get(payload.task_id);

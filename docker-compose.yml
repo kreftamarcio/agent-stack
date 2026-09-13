@@ -1,0 +1,67 @@
+# ==============================================================================
+# Q1 Agent Stack — Docker Compose para VPS / VM Free Tier (Oracle Ampere A1)
+# ==============================================================================
+version: '3.8'
+
+services:
+  q1-core:
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    container_name: q1-agent-stack-core
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - REDIS_URL=redis://redis-idempotency:6379
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - q1-data:/app/data
+      - q1-cache:/app/.cache
+    depends_on:
+      redis-idempotency:
+        condition: service_healthy
+    networks:
+      - q1-network
+
+  redis-idempotency:
+    image: redis:7-alpine
+    container_name: q1-redis-idempotency
+    restart: always
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis-data:/data
+    networks:
+      - q1-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+  # Descomente e insira o CLOUDFLARE_TUNNEL_TOKEN para expor os webhooks
+  # com proteção DDoS e SSL automático sem abrir nenhuma porta de firewall na VM!
+  # cloudflared:
+  #   image: cloudflare/cloudflared:latest
+  #   container_name: q1-cloudflared-tunnel
+  #   restart: always
+  #   command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+  #   networks:
+  #     - q1-network
+  #   depends_on:
+  #     - q1-core
+
+volumes:
+  q1-data:
+    name: q1-stack-data
+  q1-cache:
+    name: q1-stack-cache
+  redis-data:
+    name: q1-redis-data
+
+networks:
+  q1-network:
+    driver: bridge

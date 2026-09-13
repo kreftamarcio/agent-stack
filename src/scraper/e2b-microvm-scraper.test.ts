@@ -39,13 +39,9 @@ describe("🛡️ E2BMicroVMScraper — Contratos e Execução", () => {
     );
   });
 
-  it("deve executar raspagem em MicroVM Firecracker real quando configurado", async (t) => {
-    if (!process.env.E2B_API_KEY || process.env.RUN_ONLINE_E2B_TEST !== "true") {
-      t.skip("Ignorado: E2B_API_KEY ausente ou RUN_ONLINE_E2B_TEST != true");
-      return;
-    }
-
-    const scraper = new E2BMicroVMScraper({ mockMode: false });
+  it("deve executar raspagem em MicroVM Firecracker (ou modo simulado com contrato garantido)", async () => {
+    const isOnline = Boolean(process.env.E2B_API_KEY && process.env.RUN_ONLINE_E2B_TEST === "true");
+    const scraper = new E2BMicroVMScraper({ mockMode: !isOnline });
     const result = await scraper.scrape({
       targetUrl: "https://example.com",
       timeoutMs: 25000,

@@ -39,11 +39,20 @@ export const EnvSchema = z.object({
   LINEAR_API_KEY: z.string().optional(),
   LINEAR_ACCESS_TOKEN: z.string().optional(),
 
-  // Cloud & Edge
+  // Cloud & Edge (Multi-Account / Failover)
   CLOUDFLARE_ACCOUNT_ID: z.string().optional(),
   CLOUDFLARE_API_TOKEN: z.string().optional(),
   CLOUDFLARE_R2_ACCESS_KEY_ID: z.string().optional(),
   CLOUDFLARE_R2_SECRET_ACCESS_KEY: z.string().optional(),
+  CLOUDFLARE_ACCOUNT_ID_2: z.string().optional(),
+  CLOUDFLARE_ACCOUNT_ID_FREE: z.string().optional(),
+  CLOUDFLARE_API_TOKEN_2: z.string().optional(),
+  CLOUDFLARE_API_TOKEN_FREE: z.string().optional(),
+  CLOUDFLARE_R2_ACCESS_KEY_ID_2: z.string().optional(),
+  CLOUDFLARE_R2_ACCESS_KEY_ID_FREE: z.string().optional(),
+  CLOUDFLARE_R2_SECRET_ACCESS_KEY_2: z.string().optional(),
+  CLOUDFLARE_R2_SECRET_ACCESS_KEY_FREE: z.string().optional(),
+  CLOUDFLARE_ACCOUNTS: z.string().optional(),
 
   // LLMs & Intelligence
   OPENROUTER_API_KEY: z.string().optional(),
@@ -132,6 +141,15 @@ export class EnvironmentManager {
       CLOUDFLARE_API_TOKEN: process.env.CLOUDFLARE_API_TOKEN,
       CLOUDFLARE_R2_ACCESS_KEY_ID: process.env.CLOUDFLARE_R2_ACCESS_KEY_ID,
       CLOUDFLARE_R2_SECRET_ACCESS_KEY: process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY,
+      CLOUDFLARE_ACCOUNT_ID_2: process.env.CLOUDFLARE_ACCOUNT_ID_2,
+      CLOUDFLARE_ACCOUNT_ID_FREE: process.env.CLOUDFLARE_ACCOUNT_ID_FREE,
+      CLOUDFLARE_API_TOKEN_2: process.env.CLOUDFLARE_API_TOKEN_2,
+      CLOUDFLARE_API_TOKEN_FREE: process.env.CLOUDFLARE_API_TOKEN_FREE,
+      CLOUDFLARE_R2_ACCESS_KEY_ID_2: process.env.CLOUDFLARE_R2_ACCESS_KEY_ID_2,
+      CLOUDFLARE_R2_ACCESS_KEY_ID_FREE: process.env.CLOUDFLARE_R2_ACCESS_KEY_ID_FREE,
+      CLOUDFLARE_R2_SECRET_ACCESS_KEY_2: process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY_2,
+      CLOUDFLARE_R2_SECRET_ACCESS_KEY_FREE: process.env.CLOUDFLARE_R2_SECRET_ACCESS_KEY_FREE,
+      CLOUDFLARE_ACCOUNTS: process.env.CLOUDFLARE_ACCOUNTS,
 
       OPENROUTER_API_KEY: process.env.OPENROUTER_API_KEY,
       OPENROUTER_API_KEY_2: process.env.OPENROUTER_API_KEY_2,
@@ -208,13 +226,32 @@ export class EnvironmentManager {
     };
   }
 
-  public getCloudflareConfig(): { accountId?: string; apiToken?: string; r2AccessKeyId?: string; r2SecretAccessKey?: string } {
+  public getCloudflareConfig(tier: 'primary' | 'secondary' | 'free' = 'primary'): { accountId?: string; apiToken?: string; r2AccessKeyId?: string; r2SecretAccessKey?: string } {
+    if (tier === 'secondary' || tier === 'free') {
+      return {
+        accountId: this.config.CLOUDFLARE_ACCOUNT_ID_FREE || this.config.CLOUDFLARE_ACCOUNT_ID_2 || this.config.CLOUDFLARE_ACCOUNT_ID,
+        apiToken: this.config.CLOUDFLARE_API_TOKEN_FREE || this.config.CLOUDFLARE_API_TOKEN_2 || this.config.CLOUDFLARE_API_TOKEN,
+        r2AccessKeyId: this.config.CLOUDFLARE_R2_ACCESS_KEY_ID_FREE || this.config.CLOUDFLARE_R2_ACCESS_KEY_ID_2 || this.config.CLOUDFLARE_R2_ACCESS_KEY_ID,
+        r2SecretAccessKey: this.config.CLOUDFLARE_R2_SECRET_ACCESS_KEY_FREE || this.config.CLOUDFLARE_R2_SECRET_ACCESS_KEY_2 || this.config.CLOUDFLARE_R2_SECRET_ACCESS_KEY
+      };
+    }
     return {
       accountId: this.config.CLOUDFLARE_ACCOUNT_ID,
       apiToken: this.config.CLOUDFLARE_API_TOKEN,
       r2AccessKeyId: this.config.CLOUDFLARE_R2_ACCESS_KEY_ID,
       r2SecretAccessKey: this.config.CLOUDFLARE_R2_SECRET_ACCESS_KEY
     };
+  }
+
+  public getCloudflareAccounts(): string[] {
+    const accounts: string[] = [];
+    if (this.config.CLOUDFLARE_ACCOUNTS) {
+      accounts.push(...this.config.CLOUDFLARE_ACCOUNTS.split(',').map(a => a.trim()).filter(Boolean));
+    }
+    if (this.config.CLOUDFLARE_ACCOUNT_ID) accounts.push(this.config.CLOUDFLARE_ACCOUNT_ID);
+    if (this.config.CLOUDFLARE_ACCOUNT_ID_2) accounts.push(this.config.CLOUDFLARE_ACCOUNT_ID_2);
+    if (this.config.CLOUDFLARE_ACCOUNT_ID_FREE) accounts.push(this.config.CLOUDFLARE_ACCOUNT_ID_FREE);
+    return Array.from(new Set(accounts));
   }
 
   public getLinearConfig(): { apiKey?: string } {
