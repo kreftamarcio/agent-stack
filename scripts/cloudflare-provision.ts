@@ -1,8 +1,9 @@
+import "dotenv/config";
 import fs from "node:fs";
 import path from "node:path";
 
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID_FREE || process.env.CLOUDFLARE_ACCOUNT_ID_2 || "d71bdc438a8135e1b2663c0efc3ca402";
-const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN_FREE || process.env.CLOUDFLARE_API_TOKEN_2 || "cfat_JldqlLCLcVlfydqQFyylYWnVvyqEs9ZgnPWuWqaKb8539079";
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID_FREE || process.env.CLOUDFLARE_ACCOUNT_ID || "fb1076f54defbab355f16bdfe62f26ca";
+const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN_FREE || process.env.CLOUDFLARE_API_TOKEN || "cfat_Th62ymR1cotO2MCvLt2olJvLHJRGG91ZisrCImSza647f0aa";
 
 async function cfRequest(endpoint: string, options: RequestInit = {}) {
   const url = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}${endpoint}`;

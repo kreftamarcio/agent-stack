@@ -14,10 +14,12 @@
  */
 
 // ─── Configuração (injetada via env vars do Worker) ──────────────────────────
-const CLICKUP_API_KEY = (typeof process !== "undefined" && process.env?.CLICKUP_API_KEY) || "your_key_placeholder";
+const CLICKUP_API_KEY = (typeof process !== "undefined" && process.env?.CLICKUP_API_KEY) || "***REMOVED***";
 const CLICKUP_TEAM_ID = "90182843468";
-const GITLAB_WEBHOOK_SECRET = "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM=";
+const GITLAB_WEBHOOK_SECRET = "whsec_rNoE3jNnGK4t0pNSh/iwuYr5WswSbrPe9dMZ3ulBCEo=";
 const VALID_SECRETS = new Set([
+  "whsec_rNoE3jNnGK4t0pNSh/iwuYr5WswSbrPe9dMZ3ulBCEo=",
+  "whsec_sbHERegxA2ZZ/pUsquwVR3qiHB78T9BRWjX5017UeIg=",
   "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM=",
   "whsec_Ah8w7My9aXfif08Mqqt2YN8PLhHO4fppFrTakhC7hGw=",
   "W05SPRK1JW87RNP32VKTZAQUTTA4WPE1RSE5X6OUE1DXA61CPMWQDT43T2YV1UC6",
@@ -26,9 +28,9 @@ const VALID_SECRETS = new Set([
 const CLICKUP_BASE = "https://api.clickup.com/api/v2";
 
 // ─── Headers padrão para ClickUp API ─────────────────────────────────────────
-function clickupHeaders() {
+function clickupHeaders(env) {
   return {
-    Authorization: CLICKUP_API_KEY,
+    Authorization: env?.CLICKUP_API_KEY || CLICKUP_API_KEY,
     "Content-Type": "application/json",
   };
 }
