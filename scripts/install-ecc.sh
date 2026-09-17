@@ -1,7 +1,7 @@
 #!/bin/bash
 # ─────────────────────────────────────────────────────────────────────
 # q1-agent-stack
-# Copyright (C) 2026 Marcio Krefta <kreftamarcio@columsch.us>
+# Copyright (C) 2026 Q1 Digital <contato@q1digital.com.br>
 # Licensed under MIT. See LICENSE file in the project root.
 # https://github.com/kreftamarcio/q1-agent-stack
 # ─────────────────────────────────────────────────────────────────────
