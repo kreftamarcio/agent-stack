@@ -55,7 +55,7 @@ class NumberedCanvas(canvas.Canvas):
         self.setLineWidth(0.5)
         self.line(40, 45, 555, 45)
         
-        self.drawString(40, 32, "Mantenedor: Marcio Krefta | Desenvolvedor de Software com IA")
+        self.drawString(40, 32, "Mantenedor: Marcio Krefta | Engenheiro de Prompt")
         self.drawRightString(555, 32, f"Página {self._pageNumber} de {page_count}")
         self.restoreState()
 
@@ -187,7 +187,7 @@ def build_pdf():
         ],
         [
             Paragraph("<b>Autor & Mantenedor:</b> Marcio Krefta", body_style),
-            Paragraph("<b>Qualificação:</b> Desenvolvedor de Software com IA | Estudante de ADS", body_style)
+            Paragraph("<b>Qualificação:</b> Engenheiro de Prompt | Estudante de ADS", body_style)
         ],
         [
             Paragraph("<b>Repositório GitHub:</b> github.com/kreftamarcio/q1-agent-stack", body_style),
@@ -289,7 +289,7 @@ def build_pdf():
         "<b>2. Direitos Autorais do Criador de Software (Lei nº 9.609/1998):</b> "
         "Qualquer pessoa física (estudante, autodidata ou graduado) que desenvolve um programa de computador detém legalmente a autoria e os direitos patrimoniais sobre a obra.<br/><br/>"
         "<b>3. Titulação Adequada para Estudante de ADS:</b> "
-        "A titulação adotada de <b>'Desenvolvedor de Software com IA'</b> e <b>'Estudante de Análise e Desenvolvimento de Sistemas'</b> é juridicamente inatacável, ética e transparente, "
+        "A titulação adotada de <b>'Engenheiro de Prompt'</b> e <b>'Estudante de Análise e Desenvolvimento de Sistemas'</b> é juridicamente inatacável, ética e transparente, "
         "respeitando integralmente a vedação do uso indevido de títulos privativos (Lei 5.194/66)."
     )
     

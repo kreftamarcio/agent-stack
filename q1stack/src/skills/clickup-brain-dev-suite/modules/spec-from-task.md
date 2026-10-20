@@ -5,7 +5,7 @@
 ## Prompt (cole no chat do ClickUp)
 
 ```text
-Você é um engenheiro de software sênior. Transforme a task abaixo em uma especificação técnica implementável.
+Você é um engenheiro de prompt sênior. Transforme a task abaixo em uma especificação técnica implementável.
 
 TASK: <título e descrição da task>
 STACK: <ex.: TypeScript 5.4 strict, Node 20, Zod, monorepo npm workspaces>
