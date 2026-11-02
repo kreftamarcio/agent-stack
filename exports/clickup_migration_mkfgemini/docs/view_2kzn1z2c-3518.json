@@ -1,0 +1,20 @@
+{
+  "view": {
+    "id": "2kzn1z2c-3518",
+    "name": "Q1 Agent Stack Hub",
+    "type": "doc",
+    "parent": {
+      "id": "90182843468",
+      "type": 7
+    },
+    "date_created": "1790026840369",
+    "creator": 222110487,
+    "visibility": "public",
+    "protected": false,
+    "protected_note": null,
+    "protected_by": null,
+    "date_protected": null,
+    "orderindex": 7,
+    "public": false
+  }
+}

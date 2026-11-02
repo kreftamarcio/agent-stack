@@ -1,0 +1,19 @@
+[project]
+name = "ai-repo-scraper"
+version = "0.1.0"
+description = "Token-Economy Repository Scraper & Compressor for Antigravity & Google Gemini (80-95% Token Savings)"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.15.1",
+    "rich>=13.9.4",
+    "pydantic>=2.10.6",
+    "httpx>=0.28.1",
+]
+
+[project.scripts]
+ai-repo-scraper = "ai_repo_scraper.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+

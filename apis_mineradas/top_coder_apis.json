@@ -1,0 +1,92 @@
+[
+  {
+    "id": "deepseek/deepseek-v4-flash",
+    "nome": "DeepSeek: DeepSeek V4 Flash 0423",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.091
+  },
+  {
+    "id": "deepseek/deepseek-v4-pro",
+    "nome": "DeepSeek: DeepSeek V4 Pro 0423",
+    "contexto_max": 1048576,
+    "preco_input_1M": 1.5999999999999999
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash-0731",
+    "nome": "DeepSeek: DeepSeek V4 Flash 0731",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.119
+  },
+  {
+    "id": "~deepseek/deepseek-v4-flash-latest",
+    "nome": "DeepSeek: DeepSeek V4 Flash Latest",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.0434
+  },
+  {
+    "id": "deepseek/deepseek-v4-pro-0813",
+    "nome": "DeepSeek: DeepSeek V4 Pro 0813",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.11499999999999999
+  },
+  {
+    "id": "qwen/qwen3.8-2.4t-a95b",
+    "nome": "Qwen: Qwen3.8 2.4T A95B",
+    "contexto_max": 1048576,
+    "preco_input_1M": 2
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash-vision-exp",
+    "nome": "DeepSeek: DeepSeek V4 Flash Vision Exp",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.21559999999999999
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash:batch",
+    "nome": "DeepSeek: DeepSeek V4.1 Flash (batch)",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.049999999999999996
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash",
+    "nome": "DeepSeek: DeepSeek V4.1 Flash",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.045
+  },
+  {
+    "id": "~deepseek/deepseek-flash-latest",
+    "nome": "DeepSeek: DeepSeek Flash Latest",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.035
+  },
+  {
+    "id": "~deepseek/deepseek-pro-latest",
+    "nome": "DeepSeek: DeepSeek Pro Latest",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.1035
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "nome": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "contexto_max": 1048576,
+    "preco_input_1M": 0.15
+  },
+  {
+    "id": "qwen/qwen-plus",
+    "nome": "Qwen: Qwen-Plus",
+    "contexto_max": 1000000,
+    "preco_input_1M": 0.26
+  },
+  {
+    "id": "qwen/qwen3-coder-flash",
+    "nome": "Qwen: Qwen3 Coder Flash",
+    "contexto_max": 1000000,
+    "preco_input_1M": 0.195
+  },
+  {
+    "id": "anthropic/claude-sonnet-4.5:batch",
+    "nome": "Anthropic: Claude Sonnet 4.5 (batch)",
+    "contexto_max": 1000000,
+    "preco_input_1M": 1.5
+  }
+]

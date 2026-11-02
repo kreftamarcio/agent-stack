@@ -1,0 +1,23 @@
+[project]
+name = "tri-engine-router"
+version = "0.1.0"
+description = "Adaptive Multi-LLM Routing & Consensus Engine (Google Gemini, Groq LPU, Anthropic Claude, Ollama) with DuckDB Telemetry"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx[http2]>=0.28.1",
+    "pydantic>=2.10.6",
+    "duckdb>=1.2.0",
+    "polars>=1.22.3",
+    "loguru>=0.7.3",
+    "tenacity>=9.0.0",
+    "gemini-tank-core",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+gemini-tank-core = { workspace = true }
+extreme-stealth-crawl = { workspace = true }
+

@@ -1,0 +1,23 @@
+[project]
+name = "gemini-tank-core"
+version = "0.1.0"
+description = "Elite Google Gemini Pro/Flash SDK Wrapper with Context Caching, Strict Pydantic Schemas, Tenacity Auto-Healing, and DuckDB SQL Analytics"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.0.0",
+    "pydantic>=2.10.6",
+    "pydantic-settings>=2.7.1",
+    "tenacity>=9.0.0",
+    "duckdb>=1.2.0",
+    "polars>=1.22.3",
+    "loguru>=0.7.3",
+    "extreme-stealth-crawl",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+extreme-stealth-crawl = { workspace = true }
+

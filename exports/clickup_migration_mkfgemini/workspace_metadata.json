@@ -1,0 +1,298 @@
+{
+  "export_timestamp": "2026-10-31 16:16:57 UTC",
+  "user": {
+    "id": 222110487,
+    "username": "Q1 Digital",
+    "email": "q1digitalfreela@gmail.com",
+    "color": "#595d66",
+    "profilePicture": null,
+    "initials": "QD",
+    "week_start_day": 0,
+    "global_font_support": true,
+    "timezone": "America/Sao_Paulo"
+  },
+  "team": {
+    "id": "90182843468",
+    "name": "Q1 Digital",
+    "color": "#40BC86",
+    "avatar": "https://attachments.clickup.com/team_logos/90182843468_TYn.blob",
+    "members": [
+      {
+        "user": {
+          "id": 222110487,
+          "username": "Q1 Digital",
+          "email": "q1digitalfreela@gmail.com",
+          "color": "#595d66",
+          "profilePicture": null,
+          "initials": "QD",
+          "role": 1,
+          "role_subtype": 0,
+          "role_key": "owner",
+          "custom_role": null,
+          "last_active": "1793463015918",
+          "date_joined": "1783373869243",
+          "date_invited": "1783373869243"
+        }
+      }
+    ]
+  },
+  "spaces": [
+    {
+      "id": "901811711505",
+      "name": "Espaço da equipe",
+      "color": "#e5484d",
+      "private": false,
+      "avatar": null,
+      "admin_can_manage": true,
+      "statuses": [
+        {
+          "id": "p901811711505_fix0kgBc",
+          "status": "pendente",
+          "type": "open",
+          "orderindex": 0,
+          "color": "#87909e"
+        },
+        {
+          "id": "p901811711505_yXH7FPLn",
+          "status": "em progresso",
+          "type": "custom",
+          "orderindex": 1,
+          "color": "#5f55ee"
+        },
+        {
+          "id": "p901811711505_obHtRIHE",
+          "status": "concluído",
+          "type": "closed",
+          "orderindex": 2,
+          "color": "#008844"
+        }
+      ],
+      "multiple_assignees": true,
+      "features": {
+        "due_dates": {
+          "enabled": true,
+          "start_date": true,
+          "remap_due_dates": false,
+          "remap_closed_due_date": false
+        },
+        "sprints": {
+          "enabled": false
+        },
+        "time_tracking": {
+          "enabled": true,
+          "harvest": false,
+          "rollup": true,
+          "default_to_billable": 2
+        },
+        "points": {
+          "enabled": false
+        },
+        "custom_items": {
+          "enabled": false
+        },
+        "priorities": {
+          "enabled": true,
+          "priorities": [
+            {
+              "color": "#f50000",
+              "id": "1",
+              "orderindex": "1",
+              "priority": "urgent"
+            },
+            {
+              "color": "#f8ae00",
+              "id": "2",
+              "orderindex": "2",
+              "priority": "high"
+            },
+            {
+              "color": "#6fddff",
+              "id": "3",
+              "orderindex": "3",
+              "priority": "normal"
+            },
+            {
+              "color": "#d8d8d8",
+              "id": "4",
+              "orderindex": "4",
+              "priority": "low"
+            }
+          ]
+        },
+        "tags": {
+          "enabled": true
+        },
+        "time_estimates": {
+          "enabled": true,
+          "rollup": true,
+          "per_assignee": false
+        },
+        "check_unresolved": {
+          "enabled": true,
+          "subtasks": null,
+          "checklists": null,
+          "comments": null
+        },
+        "milestones": {
+          "enabled": true
+        },
+        "custom_fields": {
+          "enabled": true
+        },
+        "remap_dependencies": {
+          "enabled": true
+        },
+        "dependency_warning": {
+          "enabled": true
+        },
+        "status_pies": {
+          "enabled": true
+        },
+        "multiple_assignees": {
+          "enabled": true
+        },
+        "emails": {
+          "enabled": true
+        },
+        "scheduler_enabled": false,
+        "dependency_type_enabled": false,
+        "remap_dependency_settings": {
+          "enabled": true,
+          "enforcement_mode": 2,
+          "reschedule_closed_dependencies": true
+        },
+        "reschedule_closed_dependencies": {
+          "enabled": true
+        }
+      },
+      "archived": false
+    },
+    {
+      "id": "1101030000004812",
+      "name": "arquivos",
+      "color": null,
+      "private": false,
+      "avatar": null,
+      "admin_can_manage": null,
+      "statuses": [
+        {
+          "id": "p1101030000004812_ET8gFpwB",
+          "status": "to do",
+          "type": "open",
+          "orderindex": 0,
+          "color": "#87909e"
+        },
+        {
+          "id": "p1101030000004812_m4Xl3Nq8",
+          "status": "in progress",
+          "type": "custom",
+          "orderindex": 1,
+          "color": "#5f55ee"
+        },
+        {
+          "id": "p1101030000004812_wno0f4Ai",
+          "status": "complete",
+          "type": "closed",
+          "orderindex": 2,
+          "color": "#008844"
+        }
+      ],
+      "multiple_assignees": false,
+      "features": {
+        "due_dates": {
+          "enabled": true,
+          "start_date": true,
+          "remap_due_dates": false,
+          "remap_closed_due_date": false
+        },
+        "sprints": {
+          "enabled": false
+        },
+        "time_tracking": {
+          "enabled": true,
+          "harvest": false,
+          "rollup": true,
+          "default_to_billable": 2
+        },
+        "points": {
+          "enabled": false
+        },
+        "custom_items": {
+          "enabled": false
+        },
+        "priorities": {
+          "enabled": true,
+          "priorities": [
+            {
+              "color": "#f50000",
+              "id": "1",
+              "orderindex": "1",
+              "priority": "urgent"
+            },
+            {
+              "color": "#f8ae00",
+              "id": "2",
+              "orderindex": "2",
+              "priority": "high"
+            },
+            {
+              "color": "#6fddff",
+              "id": "3",
+              "orderindex": "3",
+              "priority": "normal"
+            },
+            {
+              "color": "#d8d8d8",
+              "id": "4",
+              "orderindex": "4",
+              "priority": "low"
+            }
+          ]
+        },
+        "tags": {
+          "enabled": true
+        },
+        "time_estimates": {
+          "enabled": true,
+          "rollup": true,
+          "per_assignee": false
+        },
+        "check_unresolved": {
+          "enabled": true,
+          "subtasks": null,
+          "checklists": null,
+          "comments": null
+        },
+        "milestones": {
+          "enabled": true
+        },
+        "custom_fields": {
+          "enabled": true
+        },
+        "remap_dependencies": {
+          "enabled": true
+        },
+        "dependency_warning": {
+          "enabled": true
+        },
+        "status_pies": {
+          "enabled": true
+        },
+        "emails": {
+          "enabled": true
+        },
+        "scheduler_enabled": false,
+        "dependency_type_enabled": false,
+        "remap_dependency_settings": {
+          "enabled": true,
+          "enforcement_mode": 2,
+          "reschedule_closed_dependencies": true
+        },
+        "reschedule_closed_dependencies": {
+          "enabled": true
+        }
+      },
+      "archived": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+0043.1 ms	[TLS: 037.0 ms | HTTP 404]	Anthropic_API       	https://api.anthropic.com
+0079.5 ms	[TLS: 051.9 ms | HTTP 200]	OpenRouter_Gateway  	https://openrouter.ai/api/v1/models
+0096.0 ms	[TLS: 040.5 ms | HTTP 200]	Cloudflare_Edge     	https://api.cloudflare.com/client/v4/ips
+0241.9 ms	[TLS: 051.7 ms | HTTP 403]	Cerebras_Wafer      	https://api.cerebras.ai/v1/models
+0250.0 ms	[TLS: 051.1 ms | HTTP 404]	Mistral_Codestral   	https://api.mistral.ai
+0253.5 ms	[TLS: 051.4 ms | HTTP 401]	Groq_LPU            	https://api.groq.com/openai/v1/models
+0266.6 ms	[TLS: 064.9 ms | HTTP 401]	OpenAI_API          	https://api.openai.com/v1/models
+0270.8 ms	[TLS: 064.7 ms | HTTP 200]	GitHub_API          	https://api.github.com
+0289.7 ms	[TLS: 046.2 ms | HTTP 200]	Together_AI         	https://api.together.xyz
+0540.3 ms	[TLS: 088.4 ms | HTTP 401]	DeepSeek_Coder      	https://api.deepseek.com
+0783.3 ms	[TLS: 624.5 ms | HTTP 404]	Fireworks_AI        	https://api.fireworks.ai

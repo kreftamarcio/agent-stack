@@ -1,0 +1,20 @@
+[project]
+name = "sovereign-voice"
+version = "0.1.0"
+description = "Sovereign Voice Command Engine for Antigravity & Linux with PipeWire Capture, Groq LPU Whisper Ultra-Low Latency (~200ms) and Active Window Injection"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.10.6",
+    "rich>=13.9.4",
+    "typer>=0.15.1",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+sovereign-voice = "sovereign_voice.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+

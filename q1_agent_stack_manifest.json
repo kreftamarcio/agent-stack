@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-02T06:04:33.465935+00:00",
+  "generatedAt": "2026-11-02T06:07:42.567909+00:00",
   "hub": "ai-engineer-skills-hub",
   "targetRepo": "kreftamarcio/agent-stack",
-  "totalSkills": 291,
+  "totalSkills": 298,
   "domains": {
     "accessibility-arrm": 4,
     "gcp-data-engineering": 14,
     "ai-safety-governance": 6,
     "token-economy": 10,
-    "core-engineering": 80,
+    "core-engineering": 87,
     "anti-hallucination": 9,
     "fullstack-architecture": 12,
     "evaluation-benchmarking": 21,
@@ -53,7 +53,7 @@
         },
         "words": 8615,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.542633+00:00"
+        "measuredAt": "2026-11-02T06:07:41.354906+00:00"
       }
     },
     {
@@ -88,7 +88,7 @@
         },
         "words": 160,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.542814+00:00"
+        "measuredAt": "2026-11-02T06:07:41.355688+00:00"
       }
     },
     {
@@ -125,7 +125,7 @@
         },
         "words": 9702,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.543795+00:00"
+        "measuredAt": "2026-11-02T06:07:41.357581+00:00"
       }
     },
     {
@@ -160,7 +160,7 @@
         },
         "words": 86,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.543928+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358319+00:00"
       }
     },
     {
@@ -195,7 +195,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544047+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358436+00:00"
       }
     },
     {
@@ -230,7 +230,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544157+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358551+00:00"
       }
     },
     {
@@ -265,7 +265,7 @@
         },
         "words": 87,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544261+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358657+00:00"
       }
     },
     {
@@ -300,7 +300,7 @@
         },
         "words": 63,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544371+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358767+00:00"
       }
     },
     {
@@ -335,7 +335,7 @@
         },
         "words": 229,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544496+00:00"
+        "measuredAt": "2026-11-02T06:07:41.358891+00:00"
       }
     },
     {
@@ -370,7 +370,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544603+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359008+00:00"
       }
     },
     {
@@ -405,7 +405,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544710+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359114+00:00"
       }
     },
     {
@@ -440,7 +440,7 @@
         },
         "words": 55,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544809+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359214+00:00"
       }
     },
     {
@@ -475,7 +475,7 @@
         },
         "words": 680,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.544996+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359375+00:00"
       }
     },
     {
@@ -510,7 +510,7 @@
         },
         "words": 248,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545116+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359493+00:00"
       }
     },
     {
@@ -545,7 +545,7 @@
         },
         "words": 786,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545260+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359637+00:00"
       }
     },
     {
@@ -580,7 +580,7 @@
         },
         "words": 748,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545482+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359805+00:00"
       }
     },
     {
@@ -615,7 +615,7 @@
         },
         "words": 1182,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545657+00:00"
+        "measuredAt": "2026-11-02T06:07:41.359978+00:00"
       }
     },
     {
@@ -650,7 +650,7 @@
         },
         "words": 302,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545776+00:00"
+        "measuredAt": "2026-11-02T06:07:41.360098+00:00"
       }
     },
     {
@@ -687,7 +687,7 @@
         },
         "words": 870,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.545953+00:00"
+        "measuredAt": "2026-11-02T06:07:41.360992+00:00"
       }
     },
     {
@@ -722,7 +722,7 @@
         },
         "words": 651,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.546174+00:00"
+        "measuredAt": "2026-11-02T06:07:41.361571+00:00"
       }
     },
     {
@@ -757,7 +757,7 @@
         },
         "words": 63,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.546336+00:00"
+        "measuredAt": "2026-11-02T06:07:41.361682+00:00"
       }
     },
     {
@@ -792,7 +792,7 @@
         },
         "words": 60,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.546457+00:00"
+        "measuredAt": "2026-11-02T06:07:41.361794+00:00"
       }
     },
     {
@@ -829,7 +829,7 @@
         },
         "words": 914,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.546620+00:00"
+        "measuredAt": "2026-11-02T06:07:41.362378+00:00"
       }
     },
     {
@@ -864,7 +864,7 @@
         },
         "words": 184,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.546756+00:00"
+        "measuredAt": "2026-11-02T06:07:41.362831+00:00"
       }
     },
     {
@@ -899,7 +899,7 @@
         },
         "words": 345,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.546891+00:00"
+        "measuredAt": "2026-11-02T06:07:41.362979+00:00"
       }
     },
     {
@@ -936,7 +936,7 @@
         },
         "words": 1686,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.547112+00:00"
+        "measuredAt": "2026-11-02T06:07:41.363184+00:00"
       }
     },
     {
@@ -971,7 +971,7 @@
         },
         "words": 69,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547211+00:00"
+        "measuredAt": "2026-11-02T06:07:41.363283+00:00"
       }
     },
     {
@@ -1009,7 +1009,7 @@
         },
         "words": 714,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547372+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364157+00:00"
       }
     },
     {
@@ -1044,7 +1044,7 @@
         },
         "words": 42,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547477+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364267+00:00"
       }
     },
     {
@@ -1079,7 +1079,7 @@
         },
         "words": 59,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547571+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364363+00:00"
       }
     },
     {
@@ -1114,7 +1114,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547668+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364458+00:00"
       }
     },
     {
@@ -1149,7 +1149,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547771+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364562+00:00"
       }
     },
     {
@@ -1184,7 +1184,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.547879+00:00"
+        "measuredAt": "2026-11-02T06:07:41.364663+00:00"
       }
     },
     {
@@ -1219,7 +1219,7 @@
         },
         "words": 2874,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.548224+00:00"
+        "measuredAt": "2026-11-02T06:07:41.365741+00:00"
       }
     },
     {
@@ -1254,7 +1254,7 @@
         },
         "words": 98,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.548339+00:00"
+        "measuredAt": "2026-11-02T06:07:41.365872+00:00"
       }
     },
     {
@@ -1291,7 +1291,7 @@
         },
         "words": 806,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.548534+00:00"
+        "measuredAt": "2026-11-02T06:07:41.366453+00:00"
       }
     },
     {
@@ -1328,7 +1328,7 @@
         },
         "words": 4966,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549012+00:00"
+        "measuredAt": "2026-11-02T06:07:41.367591+00:00"
       }
     },
     {
@@ -1363,7 +1363,7 @@
         },
         "words": 913,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549202+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368300+00:00"
       }
     },
     {
@@ -1398,7 +1398,7 @@
         },
         "words": 238,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549314+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368416+00:00"
       }
     },
     {
@@ -1433,7 +1433,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549414+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368516+00:00"
       }
     },
     {
@@ -1468,7 +1468,7 @@
         },
         "words": 69,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549514+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368616+00:00"
       }
     },
     {
@@ -1503,7 +1503,7 @@
         },
         "words": 55,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549613+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368712+00:00"
       }
     },
     {
@@ -1538,7 +1538,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549706+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368805+00:00"
       }
     },
     {
@@ -1573,7 +1573,7 @@
         },
         "words": 59,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549809+00:00"
+        "measuredAt": "2026-11-02T06:07:41.368906+00:00"
       }
     },
     {
@@ -1608,7 +1608,7 @@
         },
         "words": 39,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.549903+00:00"
+        "measuredAt": "2026-11-02T06:07:41.369010+00:00"
       }
     },
     {
@@ -1643,7 +1643,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550009+00:00"
+        "measuredAt": "2026-11-02T06:07:41.369106+00:00"
       }
     },
     {
@@ -1678,7 +1678,7 @@
         },
         "words": 37,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550103+00:00"
+        "measuredAt": "2026-11-02T06:07:41.369199+00:00"
       }
     },
     {
@@ -1713,7 +1713,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550206+00:00"
+        "measuredAt": "2026-11-02T06:07:41.369308+00:00"
       }
     },
     {
@@ -1750,7 +1750,7 @@
         },
         "words": 1577,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.550437+00:00"
+        "measuredAt": "2026-11-02T06:07:41.370230+00:00"
       }
     },
     {
@@ -1785,7 +1785,7 @@
         },
         "words": 1577,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550663+00:00"
+        "measuredAt": "2026-11-02T06:07:41.370809+00:00"
       }
     },
     {
@@ -1820,7 +1820,7 @@
         },
         "words": 1555,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550887+00:00"
+        "measuredAt": "2026-11-02T06:07:41.371385+00:00"
       }
     },
     {
@@ -1855,7 +1855,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.550996+00:00"
+        "measuredAt": "2026-11-02T06:07:41.371487+00:00"
       }
     },
     {
@@ -1890,7 +1890,7 @@
         },
         "words": 48,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.551101+00:00"
+        "measuredAt": "2026-11-02T06:07:41.371592+00:00"
       }
     },
     {
@@ -1925,7 +1925,7 @@
         },
         "words": 82,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.551212+00:00"
+        "measuredAt": "2026-11-02T06:07:41.371697+00:00"
       }
     },
     {
@@ -1960,7 +1960,7 @@
         },
         "words": 169,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.551323+00:00"
+        "measuredAt": "2026-11-02T06:07:41.371808+00:00"
       }
     },
     {
@@ -1995,7 +1995,7 @@
         },
         "words": 1364,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.551545+00:00"
+        "measuredAt": "2026-11-02T06:07:41.372712+00:00"
       }
     },
     {
@@ -2030,7 +2030,7 @@
         },
         "words": 4799,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552002+00:00"
+        "measuredAt": "2026-11-02T06:07:41.373167+00:00"
       }
     },
     {
@@ -2068,7 +2068,7 @@
         },
         "words": 1403,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.552223+00:00"
+        "measuredAt": "2026-11-02T06:07:41.374085+00:00"
       }
     },
     {
@@ -2103,7 +2103,7 @@
         },
         "words": 1284,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552391+00:00"
+        "measuredAt": "2026-11-02T06:07:41.374684+00:00"
       }
     },
     {
@@ -2138,7 +2138,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552496+00:00"
+        "measuredAt": "2026-11-02T06:07:41.374794+00:00"
       }
     },
     {
@@ -2173,7 +2173,7 @@
         },
         "words": 489,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552640+00:00"
+        "measuredAt": "2026-11-02T06:07:41.375359+00:00"
       }
     },
     {
@@ -2208,7 +2208,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552745+00:00"
+        "measuredAt": "2026-11-02T06:07:41.375469+00:00"
       }
     },
     {
@@ -2243,7 +2243,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552848+00:00"
+        "measuredAt": "2026-11-02T06:07:41.375571+00:00"
       }
     },
     {
@@ -2278,7 +2278,7 @@
         },
         "words": 71,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.552950+00:00"
+        "measuredAt": "2026-11-02T06:07:41.375665+00:00"
       }
     },
     {
@@ -2313,7 +2313,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.553056+00:00"
+        "measuredAt": "2026-11-02T06:07:41.375768+00:00"
       }
     },
     {
@@ -2350,7 +2350,7 @@
         },
         "words": 3235,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.553389+00:00"
+        "measuredAt": "2026-11-02T06:07:41.376107+00:00"
       }
     },
     {
@@ -2385,7 +2385,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.553493+00:00"
+        "measuredAt": "2026-11-02T06:07:41.376212+00:00"
       }
     },
     {
@@ -2420,7 +2420,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.553586+00:00"
+        "measuredAt": "2026-11-02T06:07:41.376306+00:00"
       }
     },
     {
@@ -2455,7 +2455,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.553688+00:00"
+        "measuredAt": "2026-11-02T06:07:41.376408+00:00"
       }
     },
     {
@@ -2490,7 +2490,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.553790+00:00"
+        "measuredAt": "2026-11-02T06:07:41.376510+00:00"
       }
     },
     {
@@ -2527,7 +2527,7 @@
         },
         "words": 1415,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.554027+00:00"
+        "measuredAt": "2026-11-02T06:07:41.377439+00:00"
       }
     },
     {
@@ -2562,7 +2562,7 @@
         },
         "words": 1009,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.554216+00:00"
+        "measuredAt": "2026-11-02T06:07:41.378063+00:00"
       }
     },
     {
@@ -2599,7 +2599,7 @@
         },
         "words": 2392,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.554450+00:00"
+        "measuredAt": "2026-11-02T06:07:41.378722+00:00"
       }
     },
     {
@@ -2637,7 +2637,7 @@
         },
         "words": 2684,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.554779+00:00"
+        "measuredAt": "2026-11-02T06:07:41.379425+00:00"
       }
     },
     {
@@ -2674,7 +2674,7 @@
         },
         "words": 762,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.554934+00:00"
+        "measuredAt": "2026-11-02T06:07:41.379988+00:00"
       }
     },
     {
@@ -2711,7 +2711,7 @@
         },
         "words": 1449,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.555164+00:00"
+        "measuredAt": "2026-11-02T06:07:41.380713+00:00"
       }
     },
     {
@@ -2749,7 +2749,7 @@
         },
         "words": 3191,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.555526+00:00"
+        "measuredAt": "2026-11-02T06:07:41.381764+00:00"
       }
     },
     {
@@ -2784,7 +2784,7 @@
         },
         "words": 1970,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.555807+00:00"
+        "measuredAt": "2026-11-02T06:07:41.382057+00:00"
       }
     },
     {
@@ -2819,7 +2819,7 @@
         },
         "words": 403,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.555956+00:00"
+        "measuredAt": "2026-11-02T06:07:41.382198+00:00"
       }
     },
     {
@@ -2854,7 +2854,7 @@
         },
         "words": 1910,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556216+00:00"
+        "measuredAt": "2026-11-02T06:07:41.382471+00:00"
       }
     },
     {
@@ -2889,7 +2889,7 @@
         },
         "words": 3461,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556573+00:00"
+        "measuredAt": "2026-11-02T06:07:41.382827+00:00"
       }
     },
     {
@@ -2924,7 +2924,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556667+00:00"
+        "measuredAt": "2026-11-02T06:07:41.382923+00:00"
       }
     },
     {
@@ -2959,7 +2959,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556758+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383024+00:00"
       }
     },
     {
@@ -2994,7 +2994,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556849+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383117+00:00"
       }
     },
     {
@@ -3029,7 +3029,7 @@
         },
         "words": 62,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.556946+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383209+00:00"
       }
     },
     {
@@ -3064,7 +3064,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557038+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383300+00:00"
       }
     },
     {
@@ -3099,7 +3099,7 @@
         },
         "words": 60,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557131+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383392+00:00"
       }
     },
     {
@@ -3134,7 +3134,7 @@
         },
         "words": 159,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557229+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383490+00:00"
       }
     },
     {
@@ -3169,7 +3169,7 @@
         },
         "words": 33,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557319+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383581+00:00"
       }
     },
     {
@@ -3204,7 +3204,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557409+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383672+00:00"
       }
     },
     {
@@ -3239,7 +3239,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557500+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383762+00:00"
       }
     },
     {
@@ -3274,7 +3274,7 @@
         },
         "words": 65,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557590+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383854+00:00"
       }
     },
     {
@@ -3309,7 +3309,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557681+00:00"
+        "measuredAt": "2026-11-02T06:07:41.383953+00:00"
       }
     },
     {
@@ -3344,7 +3344,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557772+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384048+00:00"
       }
     },
     {
@@ -3379,7 +3379,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557863+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384138+00:00"
       }
     },
     {
@@ -3414,7 +3414,7 @@
         },
         "words": 68,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.557961+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384229+00:00"
       }
     },
     {
@@ -3449,7 +3449,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558054+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384321+00:00"
       }
     },
     {
@@ -3484,7 +3484,7 @@
         },
         "words": 86,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558147+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384426+00:00"
       }
     },
     {
@@ -3519,7 +3519,7 @@
         },
         "words": 62,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558238+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384522+00:00"
       }
     },
     {
@@ -3554,7 +3554,7 @@
         },
         "words": 36,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558327+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384612+00:00"
       }
     },
     {
@@ -3589,7 +3589,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558417+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384702+00:00"
       }
     },
     {
@@ -3624,7 +3624,7 @@
         },
         "words": 39,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558505+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384792+00:00"
       }
     },
     {
@@ -3659,7 +3659,7 @@
         },
         "words": 42,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558595+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384883+00:00"
       }
     },
     {
@@ -3694,7 +3694,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558686+00:00"
+        "measuredAt": "2026-11-02T06:07:41.384984+00:00"
       }
     },
     {
@@ -3729,7 +3729,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558777+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385077+00:00"
       }
     },
     {
@@ -3764,7 +3764,7 @@
         },
         "words": 66,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558869+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385169+00:00"
       }
     },
     {
@@ -3799,7 +3799,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.558968+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385260+00:00"
       }
     },
     {
@@ -3834,7 +3834,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559059+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385351+00:00"
       }
     },
     {
@@ -3869,7 +3869,7 @@
         },
         "words": 64,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559149+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385443+00:00"
       }
     },
     {
@@ -3904,7 +3904,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559241+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385534+00:00"
       }
     },
     {
@@ -3939,7 +3939,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559332+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385623+00:00"
       }
     },
     {
@@ -3974,7 +3974,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559422+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385715+00:00"
       }
     },
     {
@@ -4009,7 +4009,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559519+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385816+00:00"
       }
     },
     {
@@ -4044,7 +4044,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559608+00:00"
+        "measuredAt": "2026-11-02T06:07:41.385906+00:00"
       }
     },
     {
@@ -4079,7 +4079,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559698+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386004+00:00"
       }
     },
     {
@@ -4114,7 +4114,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559794+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386100+00:00"
       }
     },
     {
@@ -4149,7 +4149,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559885+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386193+00:00"
       }
     },
     {
@@ -4184,7 +4184,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.559990+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386285+00:00"
       }
     },
     {
@@ -4219,7 +4219,7 @@
         },
         "words": 48,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560081+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386381+00:00"
       }
     },
     {
@@ -4254,7 +4254,7 @@
         },
         "words": 55,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560172+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386476+00:00"
       }
     },
     {
@@ -4289,7 +4289,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560263+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386568+00:00"
       }
     },
     {
@@ -4324,7 +4324,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560354+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386660+00:00"
       }
     },
     {
@@ -4359,7 +4359,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560452+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386751+00:00"
       }
     },
     {
@@ -4394,7 +4394,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560584+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386842+00:00"
       }
     },
     {
@@ -4429,7 +4429,7 @@
         },
         "words": 62,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560687+00:00"
+        "measuredAt": "2026-11-02T06:07:41.386982+00:00"
       }
     },
     {
@@ -4464,7 +4464,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560791+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387076+00:00"
       }
     },
     {
@@ -4499,7 +4499,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.560891+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387167+00:00"
       }
     },
     {
@@ -4534,7 +4534,7 @@
         },
         "words": 69,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561005+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387258+00:00"
       }
     },
     {
@@ -4569,7 +4569,7 @@
         },
         "words": 55,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561103+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387349+00:00"
       }
     },
     {
@@ -4604,7 +4604,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561202+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387440+00:00"
       }
     },
     {
@@ -4639,7 +4639,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561343+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387531+00:00"
       }
     },
     {
@@ -4674,7 +4674,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561441+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387621+00:00"
       }
     },
     {
@@ -4709,7 +4709,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561539+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387711+00:00"
       }
     },
     {
@@ -4744,7 +4744,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561638+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387800+00:00"
       }
     },
     {
@@ -4779,7 +4779,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561735+00:00"
+        "measuredAt": "2026-11-02T06:07:41.387891+00:00"
       }
     },
     {
@@ -4814,7 +4814,7 @@
         },
         "words": 566,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561881+00:00"
+        "measuredAt": "2026-11-02T06:07:41.388726+00:00"
       }
     },
     {
@@ -4849,7 +4849,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.561995+00:00"
+        "measuredAt": "2026-11-02T06:07:41.388848+00:00"
       }
     },
     {
@@ -4884,7 +4884,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562099+00:00"
+        "measuredAt": "2026-11-02T06:07:41.388983+00:00"
       }
     },
     {
@@ -4919,7 +4919,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562202+00:00"
+        "measuredAt": "2026-11-02T06:07:41.389085+00:00"
       }
     },
     {
@@ -4954,7 +4954,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562305+00:00"
+        "measuredAt": "2026-11-02T06:07:41.389182+00:00"
       }
     },
     {
@@ -4989,7 +4989,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562423+00:00"
+        "measuredAt": "2026-11-02T06:07:41.389275+00:00"
       }
     },
     {
@@ -5024,7 +5024,7 @@
         },
         "words": 1413,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562672+00:00"
+        "measuredAt": "2026-11-02T06:07:41.389479+00:00"
       }
     },
     {
@@ -5061,7 +5061,7 @@
         },
         "words": 1020,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.562886+00:00"
+        "measuredAt": "2026-11-02T06:07:41.390377+00:00"
       }
     },
     {
@@ -5098,7 +5098,7 @@
         },
         "words": 872,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563081+00:00"
+        "measuredAt": "2026-11-02T06:07:41.390877+00:00"
       }
     },
     {
@@ -5133,7 +5133,7 @@
         },
         "words": 51,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563182+00:00"
+        "measuredAt": "2026-11-02T06:07:41.390989+00:00"
       }
     },
     {
@@ -5168,7 +5168,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563284+00:00"
+        "measuredAt": "2026-11-02T06:07:41.391092+00:00"
       }
     },
     {
@@ -5203,7 +5203,7 @@
         },
         "words": 212,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563415+00:00"
+        "measuredAt": "2026-11-02T06:07:41.391293+00:00"
       }
     },
     {
@@ -5238,7 +5238,7 @@
         },
         "words": 55,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563509+00:00"
+        "measuredAt": "2026-11-02T06:07:41.391391+00:00"
       }
     },
     {
@@ -5273,7 +5273,7 @@
         },
         "words": 674,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563682+00:00"
+        "measuredAt": "2026-11-02T06:07:41.392237+00:00"
       }
     },
     {
@@ -5308,7 +5308,7 @@
         },
         "words": 532,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563848+00:00"
+        "measuredAt": "2026-11-02T06:07:41.392890+00:00"
       }
     },
     {
@@ -5343,7 +5343,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.563951+00:00"
+        "measuredAt": "2026-11-02T06:07:41.392999+00:00"
       }
     },
     {
@@ -5378,7 +5378,7 @@
         },
         "words": 41,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564045+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393092+00:00"
       }
     },
     {
@@ -5413,7 +5413,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564136+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393183+00:00"
       }
     },
     {
@@ -5448,7 +5448,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564226+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393273+00:00"
       }
     },
     {
@@ -5483,7 +5483,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564316+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393365+00:00"
       }
     },
     {
@@ -5518,7 +5518,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564407+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393457+00:00"
       }
     },
     {
@@ -5553,7 +5553,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564499+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393550+00:00"
       }
     },
     {
@@ -5588,7 +5588,7 @@
         },
         "words": 69,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564591+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393643+00:00"
       }
     },
     {
@@ -5623,7 +5623,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564682+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393735+00:00"
       }
     },
     {
@@ -5658,7 +5658,7 @@
         },
         "words": 67,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564773+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393826+00:00"
       }
     },
     {
@@ -5693,7 +5693,7 @@
         },
         "words": 41,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564863+00:00"
+        "measuredAt": "2026-11-02T06:07:41.393917+00:00"
       }
     },
     {
@@ -5728,7 +5728,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.564961+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394018+00:00"
       }
     },
     {
@@ -5763,7 +5763,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565053+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394112+00:00"
       }
     },
     {
@@ -5798,7 +5798,7 @@
         },
         "words": 48,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565143+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394203+00:00"
       }
     },
     {
@@ -5833,7 +5833,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565233+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394293+00:00"
       }
     },
     {
@@ -5868,7 +5868,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565323+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394385+00:00"
       }
     },
     {
@@ -5903,7 +5903,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565414+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394476+00:00"
       }
     },
     {
@@ -5938,7 +5938,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565505+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394568+00:00"
       }
     },
     {
@@ -5973,7 +5973,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565595+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394659+00:00"
       }
     },
     {
@@ -6008,7 +6008,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565685+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394749+00:00"
       }
     },
     {
@@ -6043,7 +6043,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565775+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394839+00:00"
       }
     },
     {
@@ -6078,7 +6078,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565865+00:00"
+        "measuredAt": "2026-11-02T06:07:41.394928+00:00"
       }
     },
     {
@@ -6113,7 +6113,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.565967+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395028+00:00"
       }
     },
     {
@@ -6148,7 +6148,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566061+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395119+00:00"
       }
     },
     {
@@ -6183,7 +6183,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566151+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395210+00:00"
       }
     },
     {
@@ -6218,7 +6218,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566241+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395302+00:00"
       }
     },
     {
@@ -6253,7 +6253,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566331+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395393+00:00"
       }
     },
     {
@@ -6288,7 +6288,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566422+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395483+00:00"
       }
     },
     {
@@ -6323,7 +6323,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566511+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395574+00:00"
       }
     },
     {
@@ -6358,7 +6358,7 @@
         },
         "words": 60,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566603+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395666+00:00"
       }
     },
     {
@@ -6393,7 +6393,7 @@
         },
         "words": 59,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566694+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395757+00:00"
       }
     },
     {
@@ -6428,7 +6428,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566784+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395848+00:00"
       }
     },
     {
@@ -6463,7 +6463,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566874+00:00"
+        "measuredAt": "2026-11-02T06:07:41.395938+00:00"
       }
     },
     {
@@ -6498,7 +6498,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.566974+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396041+00:00"
       }
     },
     {
@@ -6533,7 +6533,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567065+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396132+00:00"
       }
     },
     {
@@ -6568,7 +6568,7 @@
         },
         "words": 63,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567156+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396223+00:00"
       }
     },
     {
@@ -6603,7 +6603,7 @@
         },
         "words": 175,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567254+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396322+00:00"
       }
     },
     {
@@ -6638,7 +6638,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567345+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396413+00:00"
       }
     },
     {
@@ -6673,7 +6673,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567449+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396511+00:00"
       }
     },
     {
@@ -6708,7 +6708,7 @@
         },
         "words": 59,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567545+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396606+00:00"
       }
     },
     {
@@ -6743,7 +6743,7 @@
         },
         "words": 48,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567636+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396698+00:00"
       }
     },
     {
@@ -6778,7 +6778,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567732+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396789+00:00"
       }
     },
     {
@@ -6813,7 +6813,7 @@
         },
         "words": 60,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567823+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396885+00:00"
       }
     },
     {
@@ -6848,7 +6848,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.567914+00:00"
+        "measuredAt": "2026-11-02T06:07:41.396985+00:00"
       }
     },
     {
@@ -6883,7 +6883,7 @@
         },
         "words": 49,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568014+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397077+00:00"
       }
     },
     {
@@ -6918,7 +6918,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568104+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397167+00:00"
       }
     },
     {
@@ -6953,7 +6953,7 @@
         },
         "words": 64,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568195+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397259+00:00"
       }
     },
     {
@@ -6988,7 +6988,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568284+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397349+00:00"
       }
     },
     {
@@ -7023,7 +7023,7 @@
         },
         "words": 63,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568373+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397439+00:00"
       }
     },
     {
@@ -7058,7 +7058,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568463+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397529+00:00"
       }
     },
     {
@@ -7093,7 +7093,7 @@
         },
         "words": 56,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568554+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397620+00:00"
       }
     },
     {
@@ -7128,7 +7128,7 @@
         },
         "words": 60,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568645+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397711+00:00"
       }
     },
     {
@@ -7163,7 +7163,7 @@
         },
         "words": 62,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568734+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397802+00:00"
       }
     },
     {
@@ -7198,7 +7198,7 @@
         },
         "words": 69,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568825+00:00"
+        "measuredAt": "2026-11-02T06:07:41.397895+00:00"
       }
     },
     {
@@ -7233,7 +7233,7 @@
         },
         "words": 186,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.568934+00:00"
+        "measuredAt": "2026-11-02T06:07:41.398009+00:00"
       }
     },
     {
@@ -7268,7 +7268,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569045+00:00"
+        "measuredAt": "2026-11-02T06:07:41.398114+00:00"
       }
     },
     {
@@ -7303,7 +7303,7 @@
         },
         "words": 916,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569234+00:00"
+        "measuredAt": "2026-11-02T06:07:41.398971+00:00"
       }
     },
     {
@@ -7338,7 +7338,7 @@
         },
         "words": 1344,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569403+00:00"
+        "measuredAt": "2026-11-02T06:07:41.399492+00:00"
       }
     },
     {
@@ -7373,7 +7373,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569502+00:00"
+        "measuredAt": "2026-11-02T06:07:41.399597+00:00"
       }
     },
     {
@@ -7408,7 +7408,7 @@
         },
         "words": 57,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569595+00:00"
+        "measuredAt": "2026-11-02T06:07:41.399691+00:00"
       }
     },
     {
@@ -7443,7 +7443,7 @@
         },
         "words": 48,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569697+00:00"
+        "measuredAt": "2026-11-02T06:07:41.399794+00:00"
       }
     },
     {
@@ -7478,7 +7478,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569799+00:00"
+        "measuredAt": "2026-11-02T06:07:41.399896+00:00"
       }
     },
     {
@@ -7513,7 +7513,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569892+00:00"
+        "measuredAt": "2026-11-02T06:07:41.400000+00:00"
       }
     },
     {
@@ -7548,7 +7548,7 @@
         },
         "words": 53,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.569994+00:00"
+        "measuredAt": "2026-11-02T06:07:41.400094+00:00"
       }
     },
     {
@@ -7583,7 +7583,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.570096+00:00"
+        "measuredAt": "2026-11-02T06:07:41.400197+00:00"
       }
     },
     {
@@ -7620,7 +7620,7 @@
         },
         "words": 5012,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.570693+00:00"
+        "measuredAt": "2026-11-02T06:07:41.401535+00:00"
       }
     },
     {
@@ -7655,7 +7655,7 @@
         },
         "words": 2994,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.571064+00:00"
+        "measuredAt": "2026-11-02T06:07:41.402511+00:00"
       }
     },
     {
@@ -7692,7 +7692,7 @@
         },
         "words": 1612,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.571310+00:00"
+        "measuredAt": "2026-11-02T06:07:41.403143+00:00"
       }
     },
     {
@@ -7729,7 +7729,7 @@
         },
         "words": 6601,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.572015+00:00"
+        "measuredAt": "2026-11-02T06:07:41.404654+00:00"
       }
     },
     {
@@ -7764,7 +7764,7 @@
         },
         "words": 1891,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.572280+00:00"
+        "measuredAt": "2026-11-02T06:07:41.405533+00:00"
       }
     },
     {
@@ -7801,7 +7801,7 @@
         },
         "words": 2126,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.572565+00:00"
+        "measuredAt": "2026-11-02T06:07:41.406215+00:00"
       }
     },
     {
@@ -7839,7 +7839,7 @@
         },
         "words": 2193,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.572876+00:00"
+        "measuredAt": "2026-11-02T06:07:41.406916+00:00"
       }
     },
     {
@@ -7874,7 +7874,7 @@
         },
         "words": 1742,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.573130+00:00"
+        "measuredAt": "2026-11-02T06:07:41.407565+00:00"
       }
     },
     {
@@ -7909,7 +7909,7 @@
         },
         "words": 1427,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.573354+00:00"
+        "measuredAt": "2026-11-02T06:07:41.408227+00:00"
       }
     },
     {
@@ -7946,7 +7946,7 @@
         },
         "words": 1816,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.573554+00:00"
+        "measuredAt": "2026-11-02T06:07:41.408798+00:00"
       }
     },
     {
@@ -7983,7 +7983,7 @@
         },
         "words": 1010,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.573731+00:00"
+        "measuredAt": "2026-11-02T06:07:41.409350+00:00"
       }
     },
     {
@@ -8018,7 +8018,7 @@
         },
         "words": 2960,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574115+00:00"
+        "measuredAt": "2026-11-02T06:07:41.410114+00:00"
       }
     },
     {
@@ -8053,7 +8053,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574213+00:00"
+        "measuredAt": "2026-11-02T06:07:41.410219+00:00"
       }
     },
     {
@@ -8090,7 +8090,7 @@
         },
         "words": 1370,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574432+00:00"
+        "measuredAt": "2026-11-02T06:07:41.410801+00:00"
       }
     },
     {
@@ -8125,7 +8125,7 @@
         },
         "words": 223,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574547+00:00"
+        "measuredAt": "2026-11-02T06:07:41.411565+00:00"
       }
     },
     {
@@ -8160,7 +8160,7 @@
         },
         "words": 63,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574644+00:00"
+        "measuredAt": "2026-11-02T06:07:41.411669+00:00"
       }
     },
     {
@@ -8195,7 +8195,7 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574736+00:00"
+        "measuredAt": "2026-11-02T06:07:41.411764+00:00"
       }
     },
     {
@@ -8230,7 +8230,7 @@
         },
         "words": 46,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574830+00:00"
+        "measuredAt": "2026-11-02T06:07:41.411859+00:00"
       }
     },
     {
@@ -8265,7 +8265,7 @@
         },
         "words": 64,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.574933+00:00"
+        "measuredAt": "2026-11-02T06:07:41.411971+00:00"
       }
     },
     {
@@ -8300,7 +8300,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575045+00:00"
+        "measuredAt": "2026-11-02T06:07:41.412076+00:00"
       }
     },
     {
@@ -8335,7 +8335,7 @@
         },
         "words": 879,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575218+00:00"
+        "measuredAt": "2026-11-02T06:07:41.412243+00:00"
       }
     },
     {
@@ -8370,7 +8370,7 @@
         },
         "words": 405,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575362+00:00"
+        "measuredAt": "2026-11-02T06:07:41.412389+00:00"
       }
     },
     {
@@ -8405,7 +8405,42 @@
         },
         "words": 43,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575456+00:00"
+        "measuredAt": "2026-11-02T06:07:41.412484+00:00"
+      }
+    },
+    {
+      "id": "retool-ready",
+      "name": "retool-ready",
+      "domain": "core-engineering",
+      "path": "skills/retool-ready/SKILL.md",
+      "description": "'Use when writing, editing, scaffolding, debugging, or publishing a code-based Retool app: a React/TypeScript project stored in local files and managed with the `retool` CLI (`init`, `check`, `push`, `publish`). Covers new apps, migrations from an existing Vite/React project, serverless functions, resources, and `retool check` failures. Load this even when Retool MCP tools (`retool_*`) are connected; run `retool skill show retool-ready` to pick between the CLI and MCP. Skip for the Retool GUI, workflows, pricing, cloud-vs-on-prem questions, or changes to the CLI source.'",
+      "words": 337,
+      "chars": 2614,
+      "subdirs": [],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 337,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.412607+00:00"
       }
     },
     {
@@ -8440,7 +8475,7 @@
         },
         "words": 1498,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575633+00:00"
+        "measuredAt": "2026-11-02T06:07:41.413522+00:00"
       }
     },
     {
@@ -8475,7 +8510,7 @@
         },
         "words": 532,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575781+00:00"
+        "measuredAt": "2026-11-02T06:07:41.413680+00:00"
       }
     },
     {
@@ -8510,7 +8545,7 @@
         },
         "words": 696,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.575950+00:00"
+        "measuredAt": "2026-11-02T06:07:41.413845+00:00"
       }
     },
     {
@@ -8545,7 +8580,7 @@
         },
         "words": 3117,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.576251+00:00"
+        "measuredAt": "2026-11-02T06:07:41.414160+00:00"
       }
     },
     {
@@ -8580,7 +8615,7 @@
         },
         "words": 2190,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.576512+00:00"
+        "measuredAt": "2026-11-02T06:07:41.414474+00:00"
       }
     },
     {
@@ -8615,7 +8650,7 @@
         },
         "words": 2311,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.576789+00:00"
+        "measuredAt": "2026-11-02T06:07:41.414803+00:00"
       }
     },
     {
@@ -8650,7 +8685,7 @@
         },
         "words": 1782,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.577017+00:00"
+        "measuredAt": "2026-11-02T06:07:41.415079+00:00"
       }
     },
     {
@@ -8685,7 +8720,7 @@
         },
         "words": 503,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.577155+00:00"
+        "measuredAt": "2026-11-02T06:07:41.415223+00:00"
       }
     },
     {
@@ -8720,7 +8755,7 @@
         },
         "words": 407,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.577286+00:00"
+        "measuredAt": "2026-11-02T06:07:41.415359+00:00"
       }
     },
     {
@@ -8755,7 +8790,7 @@
         },
         "words": 3026,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.577663+00:00"
+        "measuredAt": "2026-11-02T06:07:41.415804+00:00"
       }
     },
     {
@@ -8790,7 +8825,7 @@
         },
         "words": 2939,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578003+00:00"
+        "measuredAt": "2026-11-02T06:07:41.416123+00:00"
       }
     },
     {
@@ -8825,7 +8860,7 @@
         },
         "words": 169,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578130+00:00"
+        "measuredAt": "2026-11-02T06:07:41.416242+00:00"
       }
     },
     {
@@ -8860,7 +8895,7 @@
         },
         "words": 41,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578243+00:00"
+        "measuredAt": "2026-11-02T06:07:41.416348+00:00"
       }
     },
     {
@@ -8895,7 +8930,7 @@
         },
         "words": 33,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578344+00:00"
+        "measuredAt": "2026-11-02T06:07:41.416443+00:00"
       }
     },
     {
@@ -8930,7 +8965,7 @@
         },
         "words": 161,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578477+00:00"
+        "measuredAt": "2026-11-02T06:07:41.416566+00:00"
       }
     },
     {
@@ -8965,7 +9000,7 @@
         },
         "words": 217,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578601+00:00"
+        "measuredAt": "2026-11-02T06:07:41.417365+00:00"
       }
     },
     {
@@ -9000,7 +9035,7 @@
         },
         "words": 599,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.578775+00:00"
+        "measuredAt": "2026-11-02T06:07:41.417514+00:00"
       }
     },
     {
@@ -9035,7 +9070,7 @@
         },
         "words": 1560,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579045+00:00"
+        "measuredAt": "2026-11-02T06:07:41.417725+00:00"
       }
     },
     {
@@ -9070,7 +9105,7 @@
         },
         "words": 407,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579202+00:00"
+        "measuredAt": "2026-11-02T06:07:41.417871+00:00"
       }
     },
     {
@@ -9105,7 +9140,7 @@
         },
         "words": 533,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579351+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418025+00:00"
       }
     },
     {
@@ -9140,7 +9175,7 @@
         },
         "words": 1699,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579597+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418266+00:00"
       }
     },
     {
@@ -9175,7 +9210,7 @@
         },
         "words": 348,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579745+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418406+00:00"
       }
     },
     {
@@ -9210,7 +9245,7 @@
         },
         "words": 912,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.579929+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418584+00:00"
       }
     },
     {
@@ -9245,7 +9280,7 @@
         },
         "words": 331,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580072+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418719+00:00"
       }
     },
     {
@@ -9280,7 +9315,7 @@
         },
         "words": 180,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580192+00:00"
+        "measuredAt": "2026-11-02T06:07:41.418894+00:00"
       }
     },
     {
@@ -9315,7 +9350,7 @@
         },
         "words": 1628,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580425+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419134+00:00"
       }
     },
     {
@@ -9350,7 +9385,7 @@
         },
         "words": 972,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580587+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419298+00:00"
       }
     },
     {
@@ -9385,7 +9420,7 @@
         },
         "words": 706,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580735+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419452+00:00"
       }
     },
     {
@@ -9420,7 +9455,7 @@
         },
         "words": 1208,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.580927+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419651+00:00"
       }
     },
     {
@@ -9455,7 +9490,7 @@
         },
         "words": 107,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581042+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419755+00:00"
       }
     },
     {
@@ -9490,7 +9525,7 @@
         },
         "words": 59,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581146+00:00"
+        "measuredAt": "2026-11-02T06:07:41.419861+00:00"
       }
     },
     {
@@ -9527,7 +9562,7 @@
         },
         "words": 56,
         "executableTestPresent": true,
-        "measuredAt": "2026-11-02T06:04:32.581316+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420003+00:00"
       }
     },
     {
@@ -9562,7 +9597,7 @@
         },
         "words": 79,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581418+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420105+00:00"
       }
     },
     {
@@ -9597,7 +9632,7 @@
         },
         "words": 47,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581517+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420204+00:00"
       }
     },
     {
@@ -9632,7 +9667,7 @@
         },
         "words": 65,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581617+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420302+00:00"
       }
     },
     {
@@ -9667,7 +9702,7 @@
         },
         "words": 61,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581716+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420403+00:00"
       }
     },
     {
@@ -9702,7 +9737,7 @@
         },
         "words": 45,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581810+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420497+00:00"
       }
     },
     {
@@ -9737,7 +9772,7 @@
         },
         "words": 84,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.581915+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420602+00:00"
       }
     },
     {
@@ -9772,7 +9807,223 @@
         },
         "words": 1436,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582204+00:00"
+        "measuredAt": "2026-11-02T06:07:41.420886+00:00"
+      }
+    },
+    {
+      "id": "tavily-best-practices",
+      "name": "tavily-best-practices",
+      "domain": "core-engineering",
+      "path": "skills/tavily-best-practices/SKILL.md",
+      "description": "\"Build production-ready Tavily integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implement web search, content extraction, crawling, and research in agentic workflows, RAG systems, or autonomous agents.\"",
+      "words": 426,
+      "chars": 4377,
+      "subdirs": [
+        "references"
+      ],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 426,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421032+00:00"
+      }
+    },
+    {
+      "id": "tavily-entity",
+      "name": "tavily-entity",
+      "domain": "core-engineering",
+      "path": "skills/tavily-entity/SKILL.md",
+      "description": "|",
+      "words": 856,
+      "chars": 5203,
+      "subdirs": [],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 856,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421207+00:00"
+      }
+    },
+    {
+      "id": "tavily-list",
+      "name": "tavily-list",
+      "domain": "core-engineering",
+      "path": "skills/tavily-list/SKILL.md",
+      "description": "|",
+      "words": 630,
+      "chars": 4092,
+      "subdirs": [],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 630,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421365+00:00"
+      }
+    },
+    {
+      "id": "tavily-monitor",
+      "name": "tavily-monitor",
+      "domain": "core-engineering",
+      "path": "skills/tavily-monitor/SKILL.md",
+      "description": "|",
+      "words": 769,
+      "chars": 4946,
+      "subdirs": [],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 769,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421508+00:00"
+      }
+    },
+    {
+      "id": "tavily-research",
+      "name": "tavily-research",
+      "domain": "core-engineering",
+      "path": "skills/tavily-research/SKILL.md",
+      "description": "|",
+      "words": 344,
+      "chars": 2644,
+      "subdirs": [
+        "references"
+      ],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 344,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421638+00:00"
+      }
+    },
+    {
+      "id": "tavily-search",
+      "name": "tavily-search",
+      "domain": "core-engineering",
+      "path": "skills/tavily-search/SKILL.md",
+      "description": "|",
+      "words": 850,
+      "chars": 5476,
+      "subdirs": [
+        "references"
+      ],
+      "status": "structurally_verified",
+      "guardrails": {
+        "maxAttempts": 3,
+        "timeoutMs": 120000,
+        "evidenceRequired": true,
+        "humanApprovalForWrites": true
+      },
+      "validation": {
+        "method": "static_structural_v1",
+        "score": 8,
+        "maxScore": 8,
+        "signals": {
+          "frontmatterValido": true,
+          "descricaoDiscriminante": true,
+          "procedimentoExecutavel": true,
+          "limitacoesDeclaradas": true,
+          "casoDeRecusa": true,
+          "licencaDeclarada": true,
+          "estruturaEmSecoes": true,
+          "referenciaRecursos": true
+        },
+        "words": 850,
+        "executableTestPresent": false,
+        "measuredAt": "2026-11-02T06:07:41.421787+00:00"
       }
     },
     {
@@ -9809,7 +10060,7 @@
         },
         "words": 549,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582374+00:00"
+        "measuredAt": "2026-11-02T06:07:41.422613+00:00"
       }
     },
     {
@@ -9844,7 +10095,7 @@
         },
         "words": 1459,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582587+00:00"
+        "measuredAt": "2026-11-02T06:07:41.422831+00:00"
       }
     },
     {
@@ -9879,7 +10130,7 @@
         },
         "words": 54,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582687+00:00"
+        "measuredAt": "2026-11-02T06:07:41.422929+00:00"
       }
     },
     {
@@ -9914,7 +10165,7 @@
         },
         "words": 50,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582785+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423033+00:00"
       }
     },
     {
@@ -9949,7 +10200,7 @@
         },
         "words": 196,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.582908+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423157+00:00"
       }
     },
     {
@@ -9984,7 +10235,7 @@
         },
         "words": 58,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583013+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423252+00:00"
       }
     },
     {
@@ -10019,7 +10270,7 @@
         },
         "words": 51,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583111+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423348+00:00"
       }
     },
     {
@@ -10054,7 +10305,7 @@
         },
         "words": 52,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583205+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423442+00:00"
       }
     },
     {
@@ -10089,7 +10340,7 @@
         },
         "words": 79,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583310+00:00"
+        "measuredAt": "2026-11-02T06:07:41.423546+00:00"
       }
     },
     {
@@ -10124,7 +10375,7 @@
         },
         "words": 1177,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583519+00:00"
+        "measuredAt": "2026-11-02T06:07:41.424418+00:00"
       }
     },
     {
@@ -10159,7 +10410,7 @@
         },
         "words": 1035,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583702+00:00"
+        "measuredAt": "2026-11-02T06:07:41.424680+00:00"
       }
     },
     {
@@ -10194,7 +10445,7 @@
         },
         "words": 68,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583807+00:00"
+        "measuredAt": "2026-11-02T06:07:41.424787+00:00"
       }
     },
     {
@@ -10229,7 +10480,7 @@
         },
         "words": 44,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.583910+00:00"
+        "measuredAt": "2026-11-02T06:07:41.424889+00:00"
       }
     },
     {
@@ -10264,7 +10515,7 @@
         },
         "words": 1619,
         "executableTestPresent": false,
-        "measuredAt": "2026-11-02T06:04:32.584135+00:00"
+        "measuredAt": "2026-11-02T06:07:41.425112+00:00"
       }
     }
   ]
