@@ -101,7 +101,7 @@ function getRecommendedTask(pipelineTag: string = ''): string {
 }
 
 async function main() {
-  const token = process.env.HF_TOKEN || process.env.HUGGINGFACE_TOKEN || '***REMOVED***';
+  const token = process.env.HF_TOKEN || process.env.HUGGINGFACE_TOKEN || '';
 
   console.log('====================================================');
   console.log('🤗 INICIANDO EXTRAÇÃO DE TODOS OS MODELOS FREE DE IA DO HUGGING FACE');
