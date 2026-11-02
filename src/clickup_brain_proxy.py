@@ -23,7 +23,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 logger = logging.getLogger("clickup_brain_proxy")
 
 # Configuration constants
-CLICKUP_API_KEY = "***REMOVED***"
+CLICKUP_API_KEY = os.getenv("CLICKUP_API_KEY", "")
 WORKSPACE_ID = "90182843468"
 ASK_AI_CHANNEL_ID = "2kzn1z2c-2378"
 CLICKUP_MCP_URL = "https://mcp.clickup.com/mcp"

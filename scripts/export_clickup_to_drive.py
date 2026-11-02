@@ -21,7 +21,7 @@ from pathlib import Path
 
 WORKSPACE_ROOT = Path("/home/doido/05_meu_hub_privado/ai-engineer-skills-hub")
 EXPORT_DIR = WORKSPACE_ROOT / "exports/clickup_migration_mkfgemini"
-CLICKUP_API_KEY = "***REMOVED***"
+CLICKUP_API_KEY = os.getenv("CLICKUP_API_KEY", "")
 WORKSPACE_ID = "90182843468"
 
 ctx = ssl.create_default_context()

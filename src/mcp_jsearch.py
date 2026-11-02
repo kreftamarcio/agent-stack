@@ -14,7 +14,7 @@ import urllib.request
 import urllib.parse
 from typing import Any, Dict, Optional
 
-RAPIDAPI_KEY = "***REMOVED***"
+RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")
 RAPIDAPI_HOST = "jsearch.p.rapidapi.com"
 
 def make_request(path: str, params: Dict[str, Any]) -> Dict[str, Any]:

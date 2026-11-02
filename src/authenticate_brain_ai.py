@@ -27,7 +27,7 @@ YELLOW = "\033[1;33m"
 BLUE = "\033[1;34m"
 MAGENTA = "\033[1;35m"
 
-CLICKUP_API_KEY = "***REMOVED***"
+CLICKUP_API_KEY = os.getenv("CLICKUP_API_KEY", "")
 WORKSPACE_ID = "90182843468"
 CLICKUP_MCP_URL = "https://mcp.clickup.com/mcp"
 PROXY_BASE = "http://127.0.0.1:8123/v1"

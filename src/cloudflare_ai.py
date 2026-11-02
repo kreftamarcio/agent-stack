@@ -11,7 +11,7 @@ import urllib.request
 import urllib.error
 
 DEFAULT_ACCOUNT_ID = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "58b6fc72dfa3a2056aa772f81e31f871")
-DEFAULT_API_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "***REMOVED***")
+DEFAULT_API_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", os.getenv("CLOUDFLARE_API_TOKEN", ""))
 
 # Modelos 100% Free Tier Ativos
 MODELS = {

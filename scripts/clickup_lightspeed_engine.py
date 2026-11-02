@@ -20,7 +20,7 @@ import duckdb
 
 WORKSPACE_ROOT = Path("/home/doido/05_meu_hub_privado/ai-engineer-skills-hub")
 DB_PATH = WORKSPACE_ROOT / "router_telemetry.duckdb"
-CLICKUP_API_KEY = "***REMOVED***"
+CLICKUP_API_KEY = os.getenv("CLICKUP_API_KEY", "")
 WORKSPACE_ID = "90182843468"
 TARGET_THREAD_URL = "https://q1digital.clickup.com/90182843468/chat/r/2kzn1z2c-2378/t/80180085490459"
 TARGET_CHANNEL_ID = "2kzn1z2c-2378"

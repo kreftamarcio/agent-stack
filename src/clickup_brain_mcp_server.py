@@ -215,7 +215,7 @@ def query_proxy(model: str, prompt: str) -> str:
 def query_cloudflare_ai(model_alias: str, prompt: str) -> str:
     """Invoca Cloudflare Workers AI diretamente com credenciais soberanas."""
     cf_account = "58b6fc72dfa3a2056aa772f81e31f871"
-    cf_token = "***REMOVED***"
+    cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "")
     
     model_name = "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b" if model_alias == "deepseek-r1" else "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     url = f"https://api.cloudflare.com/client/v4/accounts/{cf_account}/ai/run/{model_name}"

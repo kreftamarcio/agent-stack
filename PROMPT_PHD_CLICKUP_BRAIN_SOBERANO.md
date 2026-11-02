@@ -37,7 +37,7 @@ Você está conectado e autenticado nos 8 modelos de fronteira do ClickUp Brain 
 
 ### 3. PROTOCOLO DE CONECTIVIDADE MODEL CONTEXT PROTOCOL (MCP)
 - **ClickUp Hosted MCP Server**: `https://mcp.clickup.com/mcp`
-  - Header: `Authorization: Bearer ***REMOVED***`
+  - Header: `Authorization: Bearer os.getenv("CLICKUP_API_KEY", "")`
   - Workspace ID: `90182843468`
   - Canal ASK_AI: `2kzn1z2c-2378` (Bot ClickUp Brain ID: `-4`)
 - **ClickUp Brain Stdio MCP Server**:

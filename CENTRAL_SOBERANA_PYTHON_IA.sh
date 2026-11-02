@@ -76,7 +76,7 @@ setup_env() {
     export VENV_PYTHON="$HUB_DIR/.venv/bin/python"
 
     # Autenticação ClickUp Brain
-    export CLICKUP_API_KEY="${CLICKUP_API_KEY:-***REMOVED***}"
+    export CLICKUP_API_KEY="${CLICKUP_API_KEY:-os.getenv("CLICKUP_API_KEY", "")}"
     export CLICKUP_API_TOKEN="$CLICKUP_API_KEY"
     export CLICKUP_WORKSPACE_ID="90182843468"
     export CLICKUP_CHANNEL_ID="2kzn1z2c-2378"

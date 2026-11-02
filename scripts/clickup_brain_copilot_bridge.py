@@ -17,7 +17,7 @@ import duckdb
 
 WORKSPACE_ID = '90182843468'
 CHANNEL_ID = '2kzn1z2c-2378'
-TOKEN = '***REMOVED***'
+TOKEN = os.getenv("CLICKUP_API_KEY", "")
 MCP_ENDPOINT = 'https://mcp.clickup.com/mcp'
 DB_PATH = '/home/doido/05_meu_hub_privado/ai-engineer-skills-hub/data/clickup_lightspeed.duckdb'
 

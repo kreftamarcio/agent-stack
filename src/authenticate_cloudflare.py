@@ -42,9 +42,9 @@ BLUE = "\033[1;34m"
 MAGENTA = "\033[1;35m"
 
 ACCOUNT_ID = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "58b6fc72dfa3a2056aa772f81e31f871")
-API_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "***REMOVED***")
-R2_ACCESS_KEY = os.environ.get("CLOUDFLARE_R2_ACCESS_KEY_ID", "992d5cfa6b7ef6fb2b993831d5788646")
-R2_SECRET_KEY = os.environ.get("CLOUDFLARE_R2_SECRET_ACCESS_KEY", "***REMOVED***")
+API_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", os.getenv("CLOUDFLARE_API_TOKEN", ""))
+R2_ACCESS_KEY = os.environ.get("CLOUDFLARE_R2_ACCESS_KEY_ID", os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", ""))
+R2_SECRET_KEY = os.environ.get("CLOUDFLARE_R2_SECRET_ACCESS_KEY", os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", ""))
 R2_BUCKET = "sovereign-hub-files"
 
 AI_BASE = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/run"

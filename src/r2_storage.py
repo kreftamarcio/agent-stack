@@ -20,8 +20,8 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # Credenciais R2
 R2_ENDPOINT = os.getenv("R2_ENDPOINT_URL", "https://58b6fc72dfa3a2056aa772f81e31f871.r2.cloudflarestorage.com")
-R2_ACCESS_KEY = os.getenv("R2_ACCESS_KEY_ID", "992d5cfa6b7ef6fb2b993831d5788646")
-R2_SECRET_KEY = os.getenv("R2_SECRET_ACCESS_KEY", "***REMOVED***")
+R2_ACCESS_KEY = os.getenv("R2_ACCESS_KEY_ID", os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", ""))
+R2_SECRET_KEY = os.getenv("R2_SECRET_ACCESS_KEY", os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", ""))
 DEFAULT_BUCKET = os.getenv("R2_DEFAULT_BUCKET", "sovereign-hub-files")
 
 

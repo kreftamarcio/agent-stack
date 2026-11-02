@@ -15,7 +15,7 @@ import urllib.request
 import urllib.parse
 from typing import Any, Dict, Optional
 
-RAPIDAPI_KEY = "***REMOVED***"
+RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")
 
 def execute_rapidapi_request(
     host: str,

@@ -21,7 +21,7 @@ import duckdb
 
 WORKSPACE_ROOT = Path("/home/doido/05_meu_hub_privado/ai-engineer-skills-hub")
 DB_PATH = WORKSPACE_ROOT / "router_telemetry.duckdb"
-CLICKUP_API_KEY = "***REMOVED***"
+CLICKUP_API_KEY = os.getenv("CLICKUP_API_KEY", "")
 WORKSPACE_ID = "90182843468"
 DESKTOP_DIR = Path.home() / "Área de trabalho"
 BIN_DIR = Path.home() / "bin"

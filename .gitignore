@@ -44,3 +44,28 @@ Thumbs.db
 scratch/
 *.key.json
 
+# ==========================================
+# BLINDAGEM DE SEGURANÇA EXTREMA & PRIVACIDADE
+# ==========================================
+.env
+.env.*
+*.env
+auth.json
+*/auth.json
+auth_audit_report.json
+*.key
+*.token
+*.pem
+*.pfx
+*.cert
+id_rsa*
+id_ed25519*
+credentials.json
+client_secret*.json
+service_account*.json
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+router_telemetry.duckdb
+scraping_mesh_audit.json
+

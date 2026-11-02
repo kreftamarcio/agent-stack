@@ -25,7 +25,7 @@ CODESTRAL_URL = "https://codestral.mistral.ai/v1"
 MISTRAL_KEY = os.environ.get("MISTRAL_API_KEY", "mstrl_fGA0OAKRf61zar2sd1xEeHEsnTELccx0_3EdgMQ")
 
 CF_ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "58b6fc72dfa3a2056aa772f81e31f871")
-CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "***REMOVED***")
+CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", os.getenv("CLOUDFLARE_API_TOKEN", ""))
 
 GROQ_URL = "https://api.groq.com/openai/v1"
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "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")

@@ -141,9 +141,9 @@ async def execute_turbo_bash_audit() -> str:
     linear_key = os.getenv("LINEAR_API_KEY") or ""
     context7_key = os.getenv("CONTEXT7_API_KEY") or ""
     cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID") or "58b6fc72dfa3a2056aa772f81e31f871"
-    cf_token = os.getenv("CLOUDFLARE_API_TOKEN") or "***REMOVED***"
-    r2_key = os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID") or "992d5cfa6b7ef6fb2b993831d5788646"
-    r2_secret = os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY") or "***REMOVED***"
+    cf_token = os.getenv("CLOUDFLARE_API_TOKEN") or os.getenv("CLOUDFLARE_API_TOKEN", "")
+    r2_key = os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID") or os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", "")
+    r2_secret = os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY") or os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", "")
 
     # Definições dos 20 testes
     async def t01():
