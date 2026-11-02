@@ -1,0 +1,80 @@
+#!/usr/bin/env bash
+# chrome-conta — Abre o Google Chrome diretamente no perfil do e-mail especificado
+# Suporta todas as 25 contas Google com plano AI Pro / Jio
+# Uso: chrome-conta [email ou apelido] [url_opcional]
+
+declare -A PROFILES=(
+    ["q1digitalfreela@gmail.com"]="Profile 3"
+    ["q1"]="Profile 3"
+    ["kreftamarcio1@gmail.com"]="Profile 1"
+    ["krefta1"]="Profile 1"
+    ["mkfgemini@gmail.com"]="Profile 12"
+    ["gemini"]="Profile 12"
+    ["mkfcopilot@gmail.com"]="Profile 18"
+    ["copilot"]="Profile 18"
+    ["mkfgemini2@gmail.com"]="Profile 19"
+    ["gemini2"]="Profile 19"
+    ["tacoassessoria@gmail.com"]="Profile 22"
+    ["taco"]="Profile 22"
+    ["ferreiradedetizadora252@gmail.com"]="Profile 14"
+    ["ferreira"]="Profile 14"
+    ["marifatsaptareal@gmail.com"]="Profile 15"
+    ["mari"]="Profile 15"
+    ["devtest1960@gmail.com"]="Profile 2"
+    ["devteste1961@gmail.com"]="Profile 5"
+    ["devteste1962@gmail.com"]="Profile 10"
+    ["devtest1963@gmail.com"]="Profile 17"
+    ["devteste1964@gmail.com"]="Profile 16"
+    ["marciokrefta1@gmail.com"]="Profile 4"
+    ["kreftamarcio4@gmail.com"]="Profile 7"
+    ["marciokrefta05@gmail.com"]="Profile 11"
+    ["kreftamarcio5@gmail.com"]="Profile 13"
+    ["marciokrefta09@gmail.com"]="Profile 9"
+    ["marciokrefta10@gmail.com"]="Profile 6"
+    ["krefta10"]="Profile 6"
+    ["marcinholindinhu@gmail.com"]="Profile 8"
+    ["marcinho"]="Profile 8"
+    ["mkfdev123@gmail.com"]="Profile 20"
+    ["mkfdev12@gmail.com"]="Profile 21"
+    ["sakibulahmedur2787@gmail.com"]="Profile 23"
+    ["mmkflindo@gmail.com"]="Profile 24"
+    ["fkmf19958@gmail.com"]="Profile 25"
+)
+
+TARGET="$1"
+
+if [ -z "$TARGET" ]; then
+    echo "================================================================================"
+    echo " 🌐 CONTAS GOOGLE / JIO AI PRO CONFIGURADAS NO CHROME (25 CONTAS)"
+    echo "================================================================================"
+    for email in $(echo "${!PROFILES[@]}" | tr ' ' '\n' | grep "@" | sort); do
+        echo "  ⚡ $email -> ${PROFILES[$email]}"
+    done
+    echo ""
+    echo "Uso: chrome-conta <email_ou_apelido> [url]"
+    echo "Exemplo: chrome-conta gemini https://gemini.google.com"
+    exit 0
+fi
+
+PROF_DIR="${PROFILES[$TARGET]}"
+
+if [ -z "$PROF_DIR" ]; then
+    for email in "${!PROFILES[@]}"; do
+        if [[ "$email" == *"$TARGET"* ]]; then
+            PROF_DIR="${PROFILES[$email]}"
+            TARGET="$email"
+            break
+        fi
+    done
+fi
+
+if [ -z "$PROF_DIR" ]; then
+    echo "Conta ou perfil não encontrado: $TARGET"
+    exit 1
+fi
+
+URL="${2:-https://gemini.google.com}"
+
+echo "Abrindo Google Chrome (Jio AI Pro): $TARGET ($PROF_DIR) -> $URL"
+flatpak run com.google.Chrome --profile-directory="$PROF_DIR" "$URL" >/dev/null 2>&1 &
+disown

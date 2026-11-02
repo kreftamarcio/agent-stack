@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""
+skill-hub — Gerenciador de Skills Otimizado para Economia de Tokens
+Permite ativar/desativar skills sob demanda entre 'skills/' e 'reference/skills-catalog/'.
+"""
+
+import sys
+import os
+import shutil
+import argparse
+from pathlib import Path
+
+HUB_DIR = Path("/home/doido/ai-skills-workspace/05_meu_hub_privado/ai-engineer-skills-hub")
+ACTIVE_DIR = HUB_DIR / "skills"
+REF_DIR = HUB_DIR / "reference" / "skills-catalog"
+
+def get_skill_meta(skill_path: Path):
+    skill_file = skill_path / "SKILL.md"
+    name = skill_path.name
+    desc = "Sem descrição"
+    if skill_file.exists():
+        try:
+            with open(skill_file, "r", encoding="utf-8") as f:
+                lines = f.readlines()
+            for line in lines[1:20]:
+                if line.startswith("description:"):
+                    desc = line.replace("description:", "").strip()
+                    break
+        except Exception:
+            pass
+    return name, desc
+
+def cmd_status():
+    actives = sorted([d for d in ACTIVE_DIR.iterdir() if d.is_dir() or d.is_symlink()]) if ACTIVE_DIR.exists() else []
+    archived = sorted([d for d in REF_DIR.iterdir() if d.is_dir() or d.is_symlink()]) if REF_DIR.exists() else []
+    
+    print(f"📊 SKILL HUB STATUS")
+    print(f"   🟢 Skills Ativas (Injetadas no Gemini IDE): {len(actives)}")
+    print(f"   📦 Skills Arquivadas (Catálogo de Referência): {len(archived)}")
+    print(f"   💰 Economia de Contexto estimada: ~{(len(archived) * 220):,} tokens poupados por turno!\n")
+    print("Skills Ativas Atualmente:")
+    for a in actives:
+        print(f"  • {a.name}")
+
+def cmd_search(query: str):
+    q = query.lower()
+    print(f"🔍 Buscando por '{query}' no catálogo de referência...\n")
+    found = 0
+    if REF_DIR.exists():
+        for d in sorted(REF_DIR.iterdir()):
+            if not d.is_dir(): continue
+            name, desc = get_skill_meta(d)
+            if q in name.lower() or q in desc.lower():
+                print(f"📦 [ARQUIVADA] {name}")
+                print(f"   {desc[:110]}...")
+                print(f"   👉 Para ativar: skill-hub activate {name}\n")
+                found += 1
+    if ACTIVE_DIR.exists():
+        for d in sorted(ACTIVE_DIR.iterdir()):
+            if not d.is_dir(): continue
+            name, desc = get_skill_meta(d)
+            if q in name.lower() or q in desc.lower():
+                print(f"🟢 [ATIVA] {name}")
+                print(f"   {desc[:110]}...\n")
+                found += 1
+    if found == 0:
+        print(f"Nenhuma skill encontrada para '{query}'.")
+
+def cmd_activate(name: str):
+    src = REF_DIR / name
+    dst = ACTIVE_DIR / name
+    if not src.exists():
+        print(f"❌ Erro: Skill '{name}' não encontrada em {REF_DIR}")
+        return
+    if dst.exists():
+        print(f"⚠️  Aviso: Skill '{name}' já está ativa em {ACTIVE_DIR}")
+        return
+    shutil.move(src, dst)
+    print(f"✅ Skill '{name}' ATIVADA com sucesso!")
+    print(f"   Agora disponível na IDE Antigravity.")
+
+def cmd_archive(name: str):
+    src = ACTIVE_DIR / name
+    dst = REF_DIR / name
+    if not src.exists():
+        print(f"❌ Erro: Skill '{name}' não está ativa em {ACTIVE_DIR}")
+        return
+    if dst.exists():
+        if dst.is_dir(): shutil.rmtree(dst)
+        elif dst.is_symlink(): dst.unlink()
+    shutil.move(src, dst)
+    print(f"📦 Skill '{name}' ARQUIVADA em {REF_DIR}")
+    print(f"   Tokens poupados no prompt do Gemini.")
+
+def main():
+    parser = argparse.ArgumentParser(description="Gerenciador de Skills do Hub")
+    subparsers = parser.add_subparsers(dest="command")
+
+    subparsers.add_parser("status", help="Exibe resumo de skills ativas e arquivadas")
+    
+    search_p = subparsers.add_parser("search", help="Busca skills por nome ou descrição")
+    search_p.add_argument("query", help="Termo de busca")
+
+    act_p = subparsers.add_parser("activate", help="Ativa uma skill do catálogo")
+    act_p.add_argument("name", help="Nome da skill")
+
+    arc_p = subparsers.add_parser("archive", help="Arquiva uma skill ativa")
+    arc_p.add_argument("name", help="Nome da skill")
+
+    args = parser.parse_args()
+    if not args.command or args.command == "status":
+        cmd_status()
+    elif args.command == "search":
+        cmd_search(args.query)
+    elif args.command == "activate":
+        cmd_activate(args.name)
+    elif args.command == "archive":
+        cmd_archive(args.name)
+
+if __name__ == "__main__":
+    main()

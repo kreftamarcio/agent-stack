@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=🚨 URGÊNCIA HARD DEV
+Comment=Protocolo Mestre de Otimização, CPU Turbo, Dual DDR4, Perfil SSD em Todos os Discos e Rede
+Exec=xfce4-terminal --title="🚨 URGÊNCIA HARD DEV — MASTER OPTIMIZER" --geometry=105x36 --hold -e "sudo bash /home/doido/bin/URGENCIA_HARD_DEV.sh"
+Icon=utilities-terminal
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true
