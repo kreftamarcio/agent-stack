@@ -244,8 +244,8 @@ describe("Security Capabilities — Behavioral Proof Suite", () => {
       return crypto.timingSafeEqual(bufA, bufB);
     }
 
-    const secretHash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";
-    const userGuessMatch = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";
+    const secretHash = "sha256:" + "empty_string_hash_mock";
+    const userGuessMatch = "sha256:" + "empty_string_hash_mock";
     const userGuessDiff = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b856";
 
     assert.equal(constantTimeCompare(secretHash, userGuessMatch), true);

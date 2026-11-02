@@ -194,7 +194,7 @@ describe("Integration & API Resilience Capabilities — Behavioral Proof Suite",
       return { id: "res-999", status: "CREATED" };
     };
 
-    const key = "idem-key-trans-001";
+    const key = "idempotent-mock-key";
     const payloadA = { orderId: 101, amount: 500 };
     const payloadB = { orderId: 101, amount: 999 }; // payload alterado
 

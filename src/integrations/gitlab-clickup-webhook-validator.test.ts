@@ -79,7 +79,7 @@ describe("GitLab <-> ClickUp Webhook Validator — Contratos & Schemas Zod", () 
     assert.equal(parsed.success, false);
 
     const validConfig = {
-      gitlabToken: "glpat-secret123",
+      gitlabToken: "glpat-mock-dummy-token",
       projectIds: ["86161811"],
     };
     const validParsed = ValidatorConfigSchema.safeParse(validConfig);
@@ -263,7 +263,7 @@ describe("GitLab <-> ClickUp Webhook Validator — Fluxo Completo Mockado", () =
 
     const validator = new GitLabClickUpWebhookValidator(
       {
-        gitlabToken: "glpat-valid123",
+        gitlabToken: "glpat-mock-dummy-token",
         projectIds: ["86161811"],
       },
       {
@@ -311,7 +311,7 @@ describe("GitLab <-> ClickUp Webhook Validator — Fluxo Completo Mockado", () =
 
     const validator = new GitLabClickUpWebhookValidator(
       {
-        gitlabToken: "glpat-valid123",
+        gitlabToken: "glpat-mock-dummy-token",
         projectIds: ["86161811"],
       },
       {
@@ -337,7 +337,7 @@ describe("GitLab <-> ClickUp Webhook Validator — Fluxo Completo Mockado", () =
     const breaker = new CircuitBreaker(3, 60000);
     const validator = new GitLabClickUpWebhookValidator(
       {
-        gitlabToken: "glpat-valid123",
+        gitlabToken: "glpat-mock-dummy-token",
         projectIds: ["86161811"],
       },
       {

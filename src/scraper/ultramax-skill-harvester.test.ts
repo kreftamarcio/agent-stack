@@ -8,17 +8,17 @@ import { ScrapedSkillCandidateSchema } from "./types.js";
 describe("🚀 Ultramax Skill Harvester — AI Systems & SWE SOTA", () => {
   it("deve validar schemas de configuração para Tavily e Firecrawl", () => {
     const tavilyConf = TavilyConfigSchema.parse({
-      apiKey: "tvly-test-key-12345",
+      apiKey: "tvly-mock-test-key",
       timeoutMs: 10000,
     });
-    assert.strictEqual(tavilyConf.apiKey, "tvly-test-key-12345");
+    assert.strictEqual(tavilyConf.apiKey, "tvly-mock-test-key");
     assert.strictEqual(tavilyConf.timeoutMs, 10000);
 
     const firecrawlConf = FirecrawlConfigSchema.parse({
-      apiKey: "fc-test-key-12345",
+      apiKey: "fc-mock-test-key",
       timeoutMs: 20000,
     });
-    assert.strictEqual(firecrawlConf.apiKey, "fc-test-key-12345");
+    assert.strictEqual(firecrawlConf.apiKey, "fc-mock-test-key");
     assert.strictEqual(firecrawlConf.timeoutMs, 20000);
   });
 

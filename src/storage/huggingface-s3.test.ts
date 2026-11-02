@@ -4,8 +4,8 @@ import { HuggingFaceS3Client, HfS3ConfigSchema } from './huggingface-s3.js';
 
 describe('🤗 Hugging Face S3 Client & Storage Layer', () => {
   const validConfig = {
-    accessKeyId: 'HFAKsMQSipnY5cD9q5oPnf0Dty11eHJ',
-    secretAccessKey: 'acd9dc8fc0f0b92a253435cbd6861960b6f421841ed4006e81f5ffb95c41bd14',
+    accessKeyId: 'HF_DUMMY_MOCK_ACCESS_KEY_00000',
+    secretAccessKey: '0000000000000000000000000000000000000000000000000000000000000000',
     endpoint: 'https://s3.hf.co/mkfdev12',
     region: 'us-east-1',
   };
@@ -44,7 +44,7 @@ describe('🤗 Hugging Face S3 Client & Storage Layer', () => {
     });
 
     assert.ok(signed.headers['Authorization']);
-    assert.ok(signed.headers['Authorization'].startsWith('AWS4-HMAC-SHA256 Credential=HFAKsMQSipnY5cD9q5oPnf0Dty11eHJ/20260913/us-east-1/s3/aws4_request'));
+    assert.ok(signed.headers['Authorization'].startsWith('AWS4-HMAC-SHA256 Credential=HF_DUMMY_MOCK_ACCESS_KEY_00000/20260913/us-east-1/s3/aws4_request'));
     assert.ok(signed.headers['x-amz-date'].startsWith('20260913'));
     assert.ok(signed.headers['x-amz-content-sha256']);
   });
