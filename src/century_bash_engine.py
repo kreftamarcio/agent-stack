@@ -74,9 +74,10 @@ async def execute_century_audit():
     print(f"\n{BOLD}{CYAN}╔════════════════════════════════════════════════════════════════════════════════════════════════╗{RESET}")
     print(f"{BOLD}{CYAN}║     🏛️  CENTURY BASH SOBERANO — AUDITORIA HISTÓRICA DOS 110 SUBSISTEMAS DE IA (2026)          ║{RESET}")
     print(f"{BOLD}{CYAN}║         Engenharia de Prompt PhD Claude 3 Opus | 100% dos Bashes Unificados | Custo \b$0.00      ║{RESET}")
-    print(f"{BOLD}{CYAN}╚════════════════════════════════════════════════════════════════════════════════════════════════╝{RESET}\n")
+    print(f"{BOLD}{CYAN}╚═══════════════════════════════════════════════════════════════════════════════════════════════╝{RESET}\n")
 
     # Credenciais
+    # Segurança: todas as chaves vêm apenas do .env / ambiente (nunca do código)
     gemini_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY") or ""
     groq_k1 = os.getenv("GROQ_API_KEY") or ""
     groq_k2 = os.getenv("GROQ_API_KEY_2") or ""
@@ -92,13 +93,13 @@ async def execute_century_audit():
     clickup_key = os.getenv("CLICKUP_API_KEY") or ""
     linear_key = os.getenv("LINEAR_API_KEY") or ""
     context7_key = os.getenv("CONTEXT7_API_KEY") or ""
-    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID") or "58b6fc72dfa3a2056aa772f81e31f871"
+    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID") or ""
     cf_token = os.getenv("CLOUDFLARE_API_TOKEN") or os.getenv("CLOUDFLARE_API_TOKEN", "")
     r2_key = os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID") or os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", "")
     r2_secret = os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY") or os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", "")
     mistral_key = os.getenv("MISTRAL_API_KEY") or ""
     zai_key = os.getenv("ZAI_API_KEY") or ""
-    zenmux_key = os.getenv("ZENMUX_API_KEY", "sk-payg-cezBgsXzgHihdnJg3M4v5PXcCWVkfx_AAzjhZoQY2pYREo_uli-k8pytTIW8IWIhnMGrW88Krzjidin7_y_Mg1EYwJdCpJ_pSG2aFfRnljqgSf9bk5fXLoLKjAym8VSj8rDfazJN6WyWPZi50P-Ub6KFKW7m") or ""
+    zenmux_key = os.getenv("ZENMUX_API_KEY") or ""
 
     results = []
 
