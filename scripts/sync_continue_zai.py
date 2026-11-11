@@ -10,8 +10,9 @@ import yaml
 
 continue_dir = os.path.expanduser("~/.continue")
 
+# Segurança: as chaves são lidas apenas do ambiente (.env, nunca commitado)
 key_1 = os.getenv("ZAI_API_KEY", "")
-key_2 = "19eb310019d946f2b1f7fcf4ddac66c5.PhrfJW2nfFilEPDa"
+key_2 = os.getenv("ZAI_API_KEY_2", "")
 
 # 1. Update .env
 env_path = os.path.join(continue_dir, ".env")

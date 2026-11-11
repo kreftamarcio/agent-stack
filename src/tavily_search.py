@@ -7,7 +7,8 @@ import os
 from typing import Dict, Any, List, Optional
 from tavily import TavilyClient
 
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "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")
+# Security: key is read only from the environment (.env, never committed)
+TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "")
 
 
 def get_tavily_client(api_key: Optional[str] = None) -> TavilyClient:

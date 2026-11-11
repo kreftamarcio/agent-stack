@@ -9,7 +9,8 @@ import json
 import urllib.request
 import urllib.error
 
-DEFAULT_MISTRAL_KEY = os.environ.get("MISTRAL_API_KEY", "mstrl_fGA0OAKRf61zar2sd1xEeHEsnTELccx0_3EdgMQ")
+# Security: key is read only from the environment (.env, never committed)
+DEFAULT_MISTRAL_KEY = os.environ.get("MISTRAL_API_KEY", "")
 CODESTRAL_BASE_URL = "https://codestral.mistral.ai/v1"
 MISTRAL_BASE_URL = "https://api.mistral.ai/v1"
 
