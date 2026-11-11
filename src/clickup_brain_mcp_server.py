@@ -4,6 +4,7 @@
 Conecta Continue.dev, Antigravity e agentes ao ClickUp Brain AI via Model Context Protocol.
 """
 
+import os
 import sys
 import json
 import urllib.request
@@ -213,8 +214,8 @@ def query_proxy(model: str, prompt: str) -> str:
         return f"Erro ao consultar ClickUp Brain Proxy (Porta 8123): {e}"
 
 def query_cloudflare_ai(model_alias: str, prompt: str) -> str:
-    """Invoca Cloudflare Workers AI diretamente com credenciais soberanas."""
-    cf_account = "58b6fc72dfa3a2056aa772f81e31f871"
+    """Invoca Cloudflare Workers AI diretamente com credenciais do ambiente (.env)."""
+    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "")
     cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "")
     
     model_name = "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b" if model_alias == "deepseek-r1" else "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
