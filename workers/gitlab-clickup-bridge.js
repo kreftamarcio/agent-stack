@@ -14,17 +14,19 @@
  */
 
 // ─── Configuração (injetada via env vars do Worker) ──────────────────────────
-const CLICKUP_API_KEY = (typeof process !== "undefined" && process.env?.CLICKUP_API_KEY) || "***REMOVED***";
+// Nenhum segredo fica no código. Defina no ambiente do Worker:
+//   CLICKUP_API_KEY          token pessoal do ClickUp
+//   GITLAB_WEBHOOK_SECRET    segredo principal do webhook do GitLab
+//   GITLAB_WEBHOOK_SECRETS   (opcional) segredos extras, separados por vírgula
+const ENV = (typeof process !== "undefined" && process.env) || {};
+const CLICKUP_API_KEY = ENV.CLICKUP_API_KEY || "";
 const CLICKUP_TEAM_ID = "90182843468";
-const GITLAB_WEBHOOK_SECRET = "whsec_rNoE3jNnGK4t0pNSh/iwuYr5WswSbrPe9dMZ3ulBCEo=";
-const VALID_SECRETS = new Set([
-  "whsec_rNoE3jNnGK4t0pNSh/iwuYr5WswSbrPe9dMZ3ulBCEo=",
-  "whsec_sbHERegxA2ZZ/pUsquwVR3qiHB78T9BRWjX5017UeIg=",
-  "whsec_JJAUeTATaxk9tvlfenBvlIr1IYbqwnRsizmMQ4MhnqM=",
-  "whsec_Ah8w7My9aXfif08Mqqt2YN8PLhHO4fppFrTakhC7hGw=",
-  "W05SPRK1JW87RNP32VKTZAQUTTA4WPE1RSE5X6OUE1DXA61CPMWQDT43T2YV1UC6",
-  "q1-gitlab-clickup-bridge-2026",
-]);
+const GITLAB_WEBHOOK_SECRET = ENV.GITLAB_WEBHOOK_SECRET || "";
+const VALID_SECRETS = new Set(
+  [GITLAB_WEBHOOK_SECRET, ...String(ENV.GITLAB_WEBHOOK_SECRETS || "").split(",")]
+    .map((s) => s.trim())
+    .filter(Boolean)
+);
 const CLICKUP_BASE = "https://api.clickup.com/api/v2";
 
 // ─── Headers padrão para ClickUp API ─────────────────────────────────────────
@@ -417,7 +419,7 @@ function handleInfo() {
   );
 }
 
-// ─── Entry Point ─────────────────────────────────────────────────────────────
+// ─── Entry Point ────────────────────────────────────────────────────────────
 
 export default {
   async fetch(request) {
