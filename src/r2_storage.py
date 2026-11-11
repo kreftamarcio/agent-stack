@@ -19,7 +19,9 @@ from botocore.exceptions import ClientError
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # Credenciais R2
-R2_ENDPOINT = os.getenv("R2_ENDPOINT_URL", "https://58b6fc72dfa3a2056aa772f81e31f871.r2.cloudflarestorage.com")
+# Segurança: id da conta e chaves vêm apenas do ambiente (.env, nunca commitado)
+_CF_ACCOUNT_ID = os.getenv("CLOUDFLARE_ACCOUNT_ID", "")
+R2_ENDPOINT = os.getenv("R2_ENDPOINT_URL", os.getenv("CLOUDFLARE_R2_ENDPOINT", f"https://{_CF_ACCOUNT_ID}.r2.cloudflarestorage.com"))
 R2_ACCESS_KEY = os.getenv("R2_ACCESS_KEY_ID", os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", ""))
 R2_SECRET_KEY = os.getenv("R2_SECRET_ACCESS_KEY", os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", ""))
 DEFAULT_BUCKET = os.getenv("R2_DEFAULT_BUCKET", "sovereign-hub-files")
