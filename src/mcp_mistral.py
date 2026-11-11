@@ -11,7 +11,8 @@ import os
 import urllib.request
 import urllib.error
 
-API_KEY = os.environ.get("MISTRAL_API_KEY", "mstrl_fGA0OAKRf61zar2sd1xEeHEsnTELccx0_3EdgMQ")
+# Security: key is read only from the environment (.env, never committed)
+API_KEY = os.environ.get("MISTRAL_API_KEY", "")
 CODESTRAL_URL = "https://codestral.mistral.ai/v1"
 
 TOOLS = [

@@ -18,30 +18,31 @@ import urllib.error
 from typing import Dict, Any, Optional, List
 
 # Endpoints & Credentials
+# Segurança: todas as chaves são lidas apenas do ambiente (.env, nunca commitado)
 CLICKUP_PROXY = "http://127.0.0.1:8123/v1"
 CLICKUP_KEY = "sovereign-brain-key"
 
 CODESTRAL_URL = "https://codestral.mistral.ai/v1"
-MISTRAL_KEY = os.environ.get("MISTRAL_API_KEY", "mstrl_fGA0OAKRf61zar2sd1xEeHEsnTELccx0_3EdgMQ")
+MISTRAL_KEY = os.environ.get("MISTRAL_API_KEY", "")
 
-CF_ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "58b6fc72dfa3a2056aa772f81e31f871")
-CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", os.getenv("CLOUDFLARE_API_TOKEN", ""))
+CF_ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
+CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "")
 
 GROQ_URL = "https://api.groq.com/openai/v1"
-GROQ_KEY = os.environ.get("GROQ_API_KEY", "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")
+GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
 
 ZAI_URL = "https://api.z.ai/api/paas/v4"
-ZAI_KEY = os.environ.get("ZAI_API_KEY", "19eb310019d946f2b1f7fcf4ddac66c5.PhrfJW2nfFilEPDa")
+ZAI_KEY = os.environ.get("ZAI_API_KEY", "")
 
 ZENMUX_URL = "https://zenmux.ai/api/v1"
-ZENMUX_KEY = os.environ.get("ZENMUX_API_KEY", "sk-payg-cezBgsXzgHihdnJg3M4v5PXcCWVkfx_AAzjhZoQY2pYREo_uli-k8pytTIW8IWIhnMGrW88Krzjidin7_y_Mg1EYwJdCpJ_pSG2aFfRnljqgSf9bk5fXLoLKjAym8VSj8rDfazJN6WyWPZi50P-Ub6KFKW7m")
+ZENMUX_KEY = os.environ.get("ZENMUX_API_KEY", "")
 ZENMUX_FREE_WHITELIST = {
     "atria-asi/atria-dawn",
     "z-ai/glm-4.7-flash-free",
     "z-ai/glm-4.6v-flash-free"
 }
 
-TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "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")
+TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "")
 
 
 class SovereignLLMHub:
