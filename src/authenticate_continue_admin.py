@@ -41,24 +41,28 @@ env_vars = load_env(CONTINUE_ENV_FILE)
 os.environ.update(env_vars)
 
 # Chaves
-CF_ACCOUNT_ID = env_vars.get("CLOUDFLARE_ACCOUNT_ID", "58b6fc72dfa3a2056aa772f81e31f871")
-CF_API_TOKEN = env_vars.get("CLOUDFLARE_API_TOKEN", os.getenv("CLOUDFLARE_API_TOKEN", ""))
-CF_R2_ACCESS = env_vars.get("CLOUDFLARE_R2_ACCESS_KEY_ID", os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", ""))
-CF_R2_SECRET = env_vars.get("CLOUDFLARE_R2_SECRET_ACCESS_KEY", os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", ""))
+# Segurança: nenhuma chave fica no código. Tudo vem de ~/.continue/.env ou de variáveis de ambiente.
+def _secret(name: str) -> str:
+    return env_vars.get(name, os.getenv(name, ""))
+
+CF_ACCOUNT_ID = _secret("CLOUDFLARE_ACCOUNT_ID")
+CF_API_TOKEN = _secret("CLOUDFLARE_API_TOKEN")
+CF_R2_ACCESS = _secret("CLOUDFLARE_R2_ACCESS_KEY_ID")
+CF_R2_SECRET = _secret("CLOUDFLARE_R2_SECRET_ACCESS_KEY")
 CF_R2_BUCKET = env_vars.get("CLOUDFLARE_R2_BUCKET", "sovereign-hub-files")
 CF_R2_ENDPOINT = env_vars.get("CLOUDFLARE_R2_ENDPOINT", f"https://{CF_ACCOUNT_ID}.r2.cloudflarestorage.com")
 
-GEMINI_API_KEY = env_vars.get("GEMINI_API_KEY", "AQ.Ab8RN6K4Ag2O3fMCwNDr_ve77bsIcbCB9xMgKZ8M0akW6Sl90Q")
-CLICKUP_API_KEY = env_vars.get("CLICKUP_API_KEY", os.getenv("CLICKUP_API_KEY", ""))
-GROQ_API_KEY = env_vars.get("GROQ_API_KEY", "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")
-MISTRAL_API_KEY = env_vars.get("MISTRAL_API_KEY", "mstrl_fGA0OAKRf61zar2sd1xEeHEsnTELccx0_3EdgMQ")
-GITHUB_TOKEN = env_vars.get("GITHUB_PERSONAL_ACCESS_TOKEN", env_vars.get("GITHUB_TOKEN", ""))
-E2B_API_KEY = env_vars.get("E2B_API_KEY", "")
-CONTEXT7_API_KEY = env_vars.get("CONTEXT7_API_KEY", "ctx7sk-3b7fdd2c-d8e8-440e-a580-2178173bc296")
-FIRECRAWL_API_KEY = env_vars.get("FIRECRAWL_API_KEY", "fc-a034d6ae9909441b8ce02668af71e398")
-TAVILY_API_KEY = env_vars.get("TAVILY_API_KEY", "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")
-LINEAR_API_KEY = env_vars.get("LINEAR_API_KEY", os.getenv("LINEAR_API_KEY", ""))
-HOSTINGER_API_TOKEN = env_vars.get("HOSTINGER_API_TOKEN", "Boffx9M8eiQbGDuMe1D9aibhfC7NeXrRuG8O1nfS3f609b17")
+GEMINI_API_KEY = _secret("GEMINI_API_KEY")
+CLICKUP_API_KEY = _secret("CLICKUP_API_KEY")
+GROQ_API_KEY = _secret("GROQ_API_KEY")
+MISTRAL_API_KEY = _secret("MISTRAL_API_KEY")
+GITHUB_TOKEN = env_vars.get("GITHUB_PERSONAL_ACCESS_TOKEN", env_vars.get("GITHUB_TOKEN", os.getenv("GITHUB_TOKEN", "")))
+E2B_API_KEY = _secret("E2B_API_KEY")
+CONTEXT7_API_KEY = _secret("CONTEXT7_API_KEY")
+FIRECRAWL_API_KEY = _secret("FIRECRAWL_API_KEY")
+TAVILY_API_KEY = _secret("TAVILY_API_KEY")
+LINEAR_API_KEY = _secret("LINEAR_API_KEY")
+HOSTINGER_API_TOKEN = _secret("HOSTINGER_API_TOKEN")
 
 ADMIN_SYSTEM_MESSAGE = """Você é o Assistente Administrador Soberano do Sistema (Sovereign Root AI Administrator & Senior Staff AI Engineer), operando no Continue.dev com paridade absoluta ao Antigravity IDE.
 
@@ -399,8 +403,8 @@ def build_complete_continue_config():
             "args": [str(HUB_SRC_DIR / "clickup_brain_mcp_server.py")],
             "env": {
                 "CLICKUP_API_KEY": CLICKUP_API_KEY,
-                "CLICKUP_WORKSPACE_ID": "90182843468",
-                "CLICKUP_CHANNEL_ID": "2kzn1z2c-2378",
+                "CLICKUP_WORKSPACE_ID": env_vars.get("CLICKUP_WORKSPACE_ID", os.getenv("CLICKUP_WORKSPACE_ID", "")),
+                "CLICKUP_CHANNEL_ID": env_vars.get("CLICKUP_CHANNEL_ID", os.getenv("CLICKUP_CHANNEL_ID", "")),
                 "PATH": "/home/doido/.gemini/antigravity/bin:/home/doido/.local/bin:/usr/bin:/bin"
             }
         },
