@@ -125,6 +125,7 @@ async def execute_turbo_bash_audit() -> str:
     print(f"{BOLD}{MAGENTA}        ⚡ TURBO BASH — AUDITORIA GERAL & SUITE SOBERANA DEFINITIVA (2026)      {RESET}")
     print(f"{BOLD}{CYAN}================================================================================{RESET}\n")
 
+    # Segurança: todas as chaves e o id da conta vêm apenas do .env / ambiente
     gemini_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY") or ""
     groq_k1 = os.getenv("GROQ_API_KEY") or ""
     groq_k2 = os.getenv("GROQ_API_KEY_2") or ""
@@ -140,7 +141,7 @@ async def execute_turbo_bash_audit() -> str:
     clickup_key = os.getenv("CLICKUP_API_KEY") or ""
     linear_key = os.getenv("LINEAR_API_KEY") or ""
     context7_key = os.getenv("CONTEXT7_API_KEY") or ""
-    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID") or "58b6fc72dfa3a2056aa772f81e31f871"
+    cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID") or ""
     cf_token = os.getenv("CLOUDFLARE_API_TOKEN") or os.getenv("CLOUDFLARE_API_TOKEN", "")
     r2_key = os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID") or os.getenv("CLOUDFLARE_R2_ACCESS_KEY_ID", "")
     r2_secret = os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY") or os.getenv("CLOUDFLARE_R2_SECRET_ACCESS_KEY", "")
@@ -296,15 +297,15 @@ async def execute_turbo_bash_audit() -> str:
     raw_payload = f"{serial}:{passed}/{total}:{now_utc.isoformat()}"
     sig_hash = hashlib.sha256(raw_payload.encode()).hexdigest()
 
-    print(f"\n{BOLD}{CYAN}╔══════════════════════════════════════════════════════════════════════════════════════╗{RESET}")
+    print(f"\n{BOLD}{CYAN}╔════════════════════════════════════════════════════════════════════════════════════╗{RESET}")
     print(f"{BOLD}{CYAN}║     ⚡ SELO DE AUTENTICAÇÃO TURBO BASH — NUMERAÇÃO EXCLUSIVA (ESTADO DA ARTE)          ║{RESET}")
-    print(f"{BOLD}{CYAN}╠══════════════════════════════════════════════════════════════════════════════════════╣{RESET}")
+    print(f"{BOLD}{CYAN}╠════════════════════════════════════════════════════════════════════════════════════╣{RESET}")
     print(f"{BOLD}{CYAN}║  {BOLD}NUMERAÇÃO EXCLUSIVA:{RESET} {BOLD}{GREEN}{serial:<61}{RESET}{BOLD}{CYAN}║{RESET}")
     print(f"{BOLD}{CYAN}║  {BOLD}SUBSISTEMAS ATIVOS :{RESET} {BOLD}{GREEN}{passed}/{total} SUBSISTEMAS VALIDADOS (ZERO ERROS / 100% OPERACIONAL){RESET}{BOLD}{CYAN}    ║{RESET}")
     print(f"{BOLD}{CYAN}║  {BOLD}TIMESTAMP (UTC)    :{RESET} {CYAN}{now_utc.strftime('%Y-%m-%d %H:%M:%S UTC'):<61}{RESET}{BOLD}{CYAN}║{RESET}")
     print(f"{BOLD}{CYAN}║  {BOLD}INTEGRIDADE SHA256 :{RESET} {YELLOW}{sig_hash[:48]}...{RESET}{BOLD}{CYAN}║{RESET}")
     print(f"{BOLD}{CYAN}║  {BOLD}CERTIFICAÇÃO FINAL :{RESET} {BOLD}{GREEN}TURBO BASH 100% OPERACIONAL & HOMOLOGADO (APROVAÇÃO MÁXIMA){RESET}{BOLD}{CYAN}       ║{RESET}")
-    print(f"{BOLD}{CYAN}╚══════════════════════════════════════════════════════════════════════════════════════╝{RESET}\n")
+    print(f"{BOLD}{CYAN}╚════════════════════════════════════════════════════════════════════════════════════╝{RESET}\n")
 
     cert_text = (
         f"================================================================================\n"
@@ -364,4 +365,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
