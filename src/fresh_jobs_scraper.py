@@ -81,7 +81,8 @@ def hunt_fresh_jsearch() -> List[Dict[str, Any]]:
 
 
 def hunt_fresh_linkedin_tavily() -> List[Dict[str, Any]]:
-    tavily_key = os.getenv("TAVILY_API_KEY", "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")
+    # Segurança: chave lida apenas do ambiente (.env, nunca commitado)
+    tavily_key = os.getenv("TAVILY_API_KEY", "")
     queries = [
         'site:linkedin.com/jobs ("AI Engineer" OR "Python AI") ("Remote" OR "Contract") ("USD" OR "EUR" OR "hourly")',
         'site:linkedin.com/jobs ("AI Training" OR "LLM Evaluation" OR "Agentic AI") ("Remote" OR "$")'

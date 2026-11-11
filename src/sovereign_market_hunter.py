@@ -31,7 +31,8 @@ class SovereignMarketHunter:
     """Orquestrador de Inteligência de Mercado e Offload R2."""
 
     def __init__(self):
-        self.tavily_key = os.getenv("TAVILY_API_KEY", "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")
+        # Segurança: chave lida apenas do ambiente (.env, nunca commitado)
+        self.tavily_key = os.getenv("TAVILY_API_KEY", "")
         self.output_dir = WORKSPACE_ROOT / "data" / "market_radar"
         self.output_dir.mkdir(parents=True, exist_ok=True)
 
