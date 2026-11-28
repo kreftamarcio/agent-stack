@@ -1,8 +1,9 @@
 # Testes das bibliotecas Python (libs/*).
 #
 # O ci.yml deste repositorio cobre so o monorepo Node. Esta suite valida o
-# nucleo Python puro (cache Radix) e o contrato estrutural das 7 libs, sem
-# instalar playwright, crawl4ai ou qualquer dependencia pesada.
+# nucleo Python puro (cache Radix) e o contrato das 7 libs (modulos parseiam,
+# __all__ resolve, import relativo existe, pyproject legivel), sem instalar
+# playwright, crawl4ai ou qualquer dependencia pesada.
 name: Python Tests
 
 on:
@@ -20,13 +21,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  sorcerer-core:
-    name: unittest (radix cache + contrato das libs)
+  python:
+    name: unittest (radix cache + contrato das 7 libs)
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    defaults:
-      run:
-        working-directory: .
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -38,7 +36,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Rodar suite (sem dependencia externa)
+      - name: Suite do sorcerer-core (logica pura)
         env:
           PYTHONPATH: libs/sorcerer-core/src
         run: python -m unittest discover -s libs/sorcerer-core/tests -v
+
+      - name: Contrato de API das 7 libs (sem importar dependencia pesada)
+        run: python -m unittest discover -s tests -p "test_libs_api_contract.py" -v
