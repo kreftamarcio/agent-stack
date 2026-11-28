@@ -1,0 +1,44 @@
+# Testes das bibliotecas Python (libs/*).
+#
+# O ci.yml deste repositorio cobre so o monorepo Node. Esta suite valida o
+# nucleo Python puro (cache Radix) e o contrato estrutural das 7 libs, sem
+# instalar playwright, crawl4ai ou qualquer dependencia pesada.
+name: Python Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: python-tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sorcerer-core:
+    name: unittest (radix cache + contrato das libs)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rodar suite (sem dependencia externa)
+        env:
+          PYTHONPATH: libs/sorcerer-core/src
+        run: python -m unittest discover -s libs/sorcerer-core/tests -v
