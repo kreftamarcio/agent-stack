@@ -1,0 +1,54 @@
+# Portao L9 do repositorio (Python).
+#
+# O ci.yml deste repositorio cobre apenas o monorepo Node (typecheck, test,
+# npm audit, lockfile drift). As 7 bibliotecas Python em libs/* ficavam sem
+# nenhuma verificacao de servidor: este workflow fecha essa lacuna.
+#
+# Bloqueia: crivo 1 (ast.parse), crivo 4 (segredos) e erros reais do ruff
+# (nome indefinido, sintaxe). Avisa sem bloquear: crivo 3 (stubs) e o ruff
+# completo, ate a linha de base ser zerada.
+#
+# Nao instala as dependencias das libs: o portao mede o codigo versionado.
+name: Python L9 Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: python-l9-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  l9:
+    name: L9 Python (AST, stubs, segredos, ruff)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Crivos 1, 3 e 4 (sem dependencias)
+        run: python3 .github/scripts/l9_gate.py
+
+      - name: Crivo 2 bloqueante (ruff: nome indefinido e erro de sintaxe)
+        run: |
+          python3 -m pip install --quiet "ruff>=0.9.6"
+          ruff check --select F821,F822,F823,E9 --output-format=github .
+
+      - name: Crivo 2 completo (aviso ate a linha de base ser limpa)
+        continue-on-error: true
+        run: ruff check --output-format=github .
